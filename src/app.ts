@@ -8,8 +8,9 @@ import {
   toggleBookmark,
   isBookmarked,
 } from "./state.js";
-import { renderTree, markActiveLeaf } from "./tree.js";
+import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js";
 import { loadChunk, renderSegments } from "./reader.js";
+import { findDossier, loadAndRenderDossier, type DossierController } from "./dossier.js";
 import { initDictionaryPanel } from "./dictionary.js";
 import { initSearchPanel } from "./search.js";
 import { initExportPanel } from "./export.js";
@@ -39,6 +40,8 @@ interface AppState {
   partKey: string | null;
   chunkIndex: number;
   segments: Segment[];
+  dossierId: string | null;
+  dossierCtrl: DossierController | null;
 }
 
 const state: AppState = {
@@ -47,6 +50,8 @@ const state: AppState = {
   partKey: null,
   chunkIndex: 0,
   segments: [],
+  dossierId: null,
+  dossierCtrl: null,
 };
 
 function findWork(workId: string): WorkEntry | null {
@@ -149,7 +154,9 @@ function updateHash(): void {
   const panel = activeBtn ? (activeBtn.dataset.panel || "tipitaka") : "tipitaka";
   
   let base = `#/${panel}`;
-  if (panel !== "srs" && state.work && state.partKey && state.chunkIndex !== undefined) {
+  if (panel !== "srs" && state.dossierId) {
+    base = `#/dossier/${state.dossierId}`;
+  } else if (panel !== "srs" && state.work && state.partKey && state.chunkIndex !== undefined) {
     base += `/${state.work.id}/${state.partKey}/${state.chunkIndex}`;
   }
   
@@ -167,6 +174,13 @@ function updateHash(): void {
 function renderBreadcrumb(): void {
   const breadcrumb = el("breadcrumb");
   breadcrumb.innerHTML = "";
+  if (state.dossierId) {
+    const dossier = findDossier(state.dossierId);
+    if (dossier) {
+      breadcrumb.textContent = `${t("groupTitle_dossiers", settings.uiLang)} › ${dossier.title}`;
+    }
+    return;
+  }
   if (!state.work || !state.manifest) {
     return;
   }
@@ -300,6 +314,53 @@ function renderChapterNav(): void {
   const navEl = el("chapter-nav");
   navEl.innerHTML = "";
 
+  if (state.dossierId && state.dossierCtrl && state.dossierCtrl.passages.length > 0) {
+    const passages = state.dossierCtrl.passages;
+    navEl.hidden = false;
+
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "chapter-nav-btn";
+    btn.setAttribute("aria-expanded", "false");
+    btn.innerHTML =
+      `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><circle cx="3" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="3" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="3" cy="18" r="1" fill="currentColor" stroke="none"/></svg>` +
+      `<span>${passages.length}</span><span class="chap-arrow">▾</span>`;
+
+    const list = document.createElement("ul");
+    list.className = "chapter-nav-list";
+    list.hidden = true;
+
+    for (const item of passages) {
+      const li = document.createElement("li");
+      const numSpan = document.createElement("span");
+      numSpan.className = "chap-num";
+      numSpan.textContent = `${item.num}.`;
+      const textSpan = document.createElement("span");
+      textSpan.className = "chap-text";
+      textSpan.textContent = item.title.replace(/^\d+\.\s*/, "");
+      li.appendChild(numSpan);
+      li.appendChild(textSpan);
+      li.addEventListener("click", () => {
+        closeChapterNav();
+        state.dossierCtrl?.scrollToPassage(item.num);
+      });
+      list.appendChild(li);
+    }
+
+    btn.addEventListener("click", (e) => {
+      const opening = list.hidden !== false;
+      list.hidden = !opening;
+      btn.classList.toggle("open", opening);
+      btn.setAttribute("aria-expanded", String(opening));
+      if (opening) clampChapterNavList(list);
+      e.stopPropagation();
+    });
+
+    navEl.appendChild(btn);
+    navEl.appendChild(list);
+    return;
+  }
+
   if (!state.work || !state.partKey) { navEl.hidden = true; return; }
   const part = state.work.parts[state.partKey];
   if (!part) { navEl.hidden = true; return; }
@@ -419,11 +480,15 @@ async function selectWork(workId: string, partKey: string, chunkIndex: number, s
   }
 
   const reqSeq = ++selectWorkSeq;
+  state.dossierId = null;
+  state.dossierCtrl = null;
   state.work = work;
   state.partKey = partKey;
   state.chunkIndex = Math.max(0, Math.min(chunkIndex, part.files.length - 1));
   state.segments = [];
 
+  el("toc-nav").style.display = "";
+  el("content").classList.remove("dossier-content-mode");
   el("content").innerHTML = `<p class="loading">${t("loading", settings.uiLang)}</p>`;
   renderBreadcrumb();
   renderPartTabs();
@@ -469,6 +534,56 @@ async function selectWork(workId: string, partKey: string, chunkIndex: number, s
     title: `${work.title} — ${t(`part_${partKey}`, settings.uiLang)}`,
   });
   renderHistory();
+  updateSettingsLabels();
+  updateHash();
+
+  if (window.innerWidth <= 860) {
+    const sidePanel = document.getElementById("side-panel");
+    const collapseBtn = document.getElementById("panel-collapse");
+    if (sidePanel && !sidePanel.classList.contains("collapsed")) {
+      sidePanel.classList.add("collapsed");
+      document.documentElement.style.setProperty("--panel-w", "0px");
+      if (collapseBtn) collapseBtn.textContent = "›";
+    }
+  }
+}
+
+async function selectDossier(dossierId: string, passageNum?: number | null): Promise<void> {
+  const entry = findDossier(dossierId);
+  if (!entry) {
+    log.warn(`dossiê desconhecido: ${dossierId}`);
+    return;
+  }
+
+  const reqSeq = ++selectWorkSeq;
+  state.work = null;
+  state.partKey = null;
+  state.segments = [];
+  state.dossierId = entry.id;
+  state.dossierCtrl = null;
+
+  clearSelection();
+  const contentEl = el("content");
+  contentEl.classList.add("dossier-content-mode");
+  contentEl.innerHTML = `<p class="loading">${t("loading", settings.uiLang)}</p>`;
+  el("toc-nav").style.display = "none";
+  renderBreadcrumb();
+  renderPartTabs();
+  renderChapterNav();
+  markActiveDossierLeaf(el("tree"), entry.id);
+
+  try {
+    const ctrl = await loadAndRenderDossier(entry.id, contentEl, settings.uiLang, passageNum);
+    if (reqSeq !== selectWorkSeq) return;
+    state.dossierCtrl = ctrl;
+  } catch (err) {
+    if (reqSeq !== selectWorkSeq) return;
+    log.error("não foi possível carregar o dossiê", err);
+    contentEl.innerHTML = `<p class="loading">${t("noResults", settings.uiLang)}</p>`;
+    return;
+  }
+
+  renderChapterNav();
   updateSettingsLabels();
   updateHash();
 
@@ -582,7 +697,7 @@ function wireIconRail(): void {
     const isFullscreen = target && FULLSCREEN_PANELS.has(target);
     readerHeader.style.display = isFullscreen ? "none" : "";
     readerContent.style.display = isFullscreen ? "none" : "";
-    tocNav.style.display = isFullscreen ? "none" : "";
+    tocNav.style.display = isFullscreen || state.dossierId ? "none" : "";
     const isSrsOverlay =
       target === "srs" || target === "abhidhamma-srs" || target === "mnemonic-srs";
     readerSrs.style.display = isSrsOverlay ? "flex" : "none";
@@ -770,8 +885,10 @@ async function cacheAllForOffline(btn: HTMLButtonElement): Promise<void> {
       './data/dictionary/common_pali.json',
       './data/srs/abhidhamma_cards.json',
       './data/srs/vocabulary.json',
+      './data/dossiers/sukkhavipassaka.html',
       './js/app.js',
       './js/dictionary.js',
+      './js/dossier.js',
       './js/export.js',
       './js/graph.js',
       './js/i18n.js',
@@ -1000,10 +1117,20 @@ function refreshLocalizedUI(): void {
   if (mnemonicLabInstance) {
     mnemonicLabInstance.setLang(settings.uiLang);
   }
+  if (state.dossierCtrl) {
+    state.dossierCtrl.localize(settings.uiLang);
+  }
   if (!state.manifest) return;
-  renderTree(state.manifest, el("tree"), (workId, partKey, chunkIndex) => void selectWork(workId, partKey, chunkIndex));
+  renderTree(
+    state.manifest,
+    el("tree"),
+    (workId, partKey, chunkIndex) => void selectWork(workId, partKey, chunkIndex),
+    (dossierId) => void selectDossier(dossierId)
+  );
   if (state.work && state.partKey) {
     markActiveLeaf(el("tree"), state.work.id, state.partKey);
+  } else if (state.dossierId) {
+    markActiveDossierLeaf(el("tree"), state.dossierId);
   }
   renderBreadcrumb();
   renderPartTabs();
@@ -1109,6 +1236,8 @@ interface Route {
   partKey?: string;
   chunkIndex?: number;
   segId?: number;
+  dossierId?: string;
+  passageNum?: number;
   q?: string;
 }
 
@@ -1121,9 +1250,14 @@ function parseHash(): Route | null {
   
   let panel = "tipitaka";
   let workId, partKey, chunkIndexStr;
+  let dossierId: string | undefined;
   
   const knownPanels = new Set(["tipitaka", "dictionary", "history", "search", "settings", "export", "srs", "abhidhamma-srs", "mnemonic-srs"]);
-  if (parts[0] === "srs" && parts[1] === "abhidhamma") {
+  if (parts[0] === "dossier" && parts[1]) {
+    parts.shift();
+    dossierId = parts.shift();
+    panel = "tipitaka";
+  } else if (parts[0] === "srs" && parts[1] === "abhidhamma") {
     parts.shift();
     parts.shift();
     panel = "abhidhamma-srs";
@@ -1135,11 +1269,14 @@ function parseHash(): Route | null {
     panel = parts.shift() as string;
   }
   
-  if (parts.length >= 3) {
+  if (!dossierId && parts.length >= 3) {
     [workId, partKey, chunkIndexStr] = parts;
   }
 
   const route: Route = { panel };
+  if (dossierId) {
+    route.dossierId = dossierId;
+  }
   if (workId && partKey && chunkIndexStr) {
     route.workId = workId;
     route.partKey = partKey;
@@ -1151,6 +1288,10 @@ function parseHash(): Route | null {
   if (urlParams.has("seg")) {
     const s = parseInt(urlParams.get("seg")!, 10);
     if (!isNaN(s)) route.segId = s;
+  }
+  if (urlParams.has("p")) {
+    const p = parseInt(urlParams.get("p")!, 10);
+    if (!isNaN(p)) route.passageNum = p;
   }
   if (urlParams.has("q")) {
     route.q = urlParams.get("q")!;
@@ -1167,6 +1308,18 @@ function wireRouting(): void {
     const activeBtn = document.querySelector(".rail-btn.active") as HTMLElement;
     if (!activeBtn || activeBtn.dataset.panel !== route.panel || route.panel === "srs" || route.panel === "abhidhamma-srs" || route.panel === "mnemonic-srs") {
        switchPanel?.(route.panel, true);
+    }
+
+    if (route.dossierId) {
+      if (state.dossierId === route.dossierId) {
+        if (route.passageNum != null) {
+          if (window.innerWidth <= 860) collapseSidePanel?.();
+          state.dossierCtrl?.scrollToPassage(route.passageNum);
+        }
+      } else {
+        void selectDossier(route.dossierId, route.passageNum);
+      }
+      return;
     }
     
     if (route.workId && route.partKey && route.chunkIndex !== undefined) {
@@ -1187,6 +1340,16 @@ function wireRouting(): void {
       }
     }
   });
+}
+
+function renderWelcome(): void {
+  const contentEl = el("content");
+  contentEl.classList.remove("dossier-content-mode");
+  contentEl.innerHTML = `
+    <div class="welcome">
+      <img src="img/logo.png" alt="Dhammacakka" class="welcome-logo" />
+      <p class="welcome-text">${t("welcomeBody", settings.uiLang)}</p>
+    </div>`;
 }
 
 async function init(): Promise<void> {
@@ -1217,7 +1380,12 @@ async function init(): Promise<void> {
 
   applySettingsToUI();
   applyStaticI18n();
-  renderTree(state.manifest, el("tree"), (workId, partKey, chunkIndex) => void selectWork(workId, partKey, chunkIndex));
+  renderTree(
+    state.manifest,
+    el("tree"),
+    (workId, partKey, chunkIndex) => void selectWork(workId, partKey, chunkIndex),
+    (dossierId) => void selectDossier(dossierId)
+  );
   renderBreadcrumb();
   renderHistory();
   renderBookmarks();
@@ -1251,21 +1419,15 @@ async function init(): Promise<void> {
     if (route.panel !== "tipitaka") {
        switchPanel?.(route.panel, true);
     }
-    if (route.workId && route.partKey && route.chunkIndex !== undefined) {
+    if (route.dossierId) {
+      await selectDossier(route.dossierId, route.passageNum);
+    } else if (route.workId && route.partKey && route.chunkIndex !== undefined) {
       await selectWork(route.workId as string, route.partKey as string, route.chunkIndex as number, route.segId);
     } else {
-            el("content").innerHTML = `
-        <div class="welcome">
-          <img src="img/logo.png" alt="Dhammacakka" class="welcome-logo" />
-          <p class="welcome-text">${t("welcomeBody", settings.uiLang)}</p>
-        </div>`;
+      renderWelcome();
     }
   } else {
-          el("content").innerHTML = `
-        <div class="welcome">
-          <img src="img/logo.png" alt="Dhammacakka" class="welcome-logo" />
-          <p class="welcome-text">${t("welcomeBody", settings.uiLang)}</p>
-        </div>`;
+    renderWelcome();
   }
 }
 

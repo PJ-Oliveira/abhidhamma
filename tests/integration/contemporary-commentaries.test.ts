@@ -44,10 +44,14 @@ describe("Contemporary Commentaries — Full Integration (3 New Works & 5 Versio
     await new Promise((r) => setTimeout(r, 100));
 
     const groups = Array.from(document.querySelectorAll("#tree > ul > li"));
-    expect(groups.length).toBe(4);
+    expect(groups.length).toBe(5);
     const commGroup = groups[3]!;
     expect(commGroup.querySelector(".group-title")?.textContent?.trim()).toBe(
       "Contemporary Commentaries"
+    );
+    const dossierGroup = groups[4]!;
+    expect(dossierGroup.querySelector(".group-title")?.textContent?.trim()).toBe(
+      "Thematic Dossiers"
     );
 
     const commTitles = Array.from(

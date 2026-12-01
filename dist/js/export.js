@@ -1,6 +1,6 @@
-import { t } from "./i18n.js?v=ed8676ed";
-import { settings } from "./state.js?v=ed8676ed";
-import { createLogger } from "./logger.js?v=ed8676ed";
+import { t } from "./i18n.js?v=36b7ca77";
+import { settings } from "./state.js?v=36b7ca77";
+import { createLogger } from "./logger.js?v=36b7ca77";
 const log = createLogger("export");
 let glossaryData = null;
 async function loadGlossary() {

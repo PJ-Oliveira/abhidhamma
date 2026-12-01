@@ -187,6 +187,10 @@ describe("Multi-Viewport Real Browser UI & Responsiveness Suite (Phone → Table
             inspect('panel-' + panelId);
           }
 
+          document.querySelector('.node-label.leaf[data-dossier-id="sukkhavipassaka"]')?.click();
+          await new Promise(r => setTimeout(r, 250));
+          inspect('dossier-sukkhavipassaka');
+
           document.querySelector('.node-label.leaf[data-work-id="lessons-in-abhidhamma"][data-part-key="texto"]')?.click();
           await new Promise(r => setTimeout(r, 250));
           inspect('reader');
