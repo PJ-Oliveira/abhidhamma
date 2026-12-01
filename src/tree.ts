@@ -1,12 +1,19 @@
 import { t } from "./i18n.js";
 import { settings } from "./state.js";
+import { DOSSIERS } from "./dossier.js";
 import type { Manifest, WorkEntry } from "./types.js";
 
 const GROUP_ORDER = ["abhidhamma", "outros", "visuddhimagga", "comentarios"] as const;
 
 export type SelectHandler = (workId: string, partKey: string, chunkIndex: number, segId: number | null) => void;
+export type DossierSelectHandler = (dossierId: string) => void;
 
-export function renderTree(manifest: Manifest, container: HTMLElement, onSelect: SelectHandler): void {
+export function renderTree(
+  manifest: Manifest,
+  container: HTMLElement,
+  onSelect: SelectHandler,
+  onSelectDossier?: DossierSelectHandler
+): void {
   container.innerHTML = "";
   const root = document.createElement("ul");
 
@@ -27,6 +34,29 @@ export function renderTree(manifest: Manifest, container: HTMLElement, onSelect:
     groupLi.appendChild(workUl);
     root.appendChild(groupLi);
   }
+
+  if (onSelectDossier && DOSSIERS.length > 0) {
+    const dossierGroupLi = document.createElement("li");
+    const dossierGroupTitle = document.createElement("div");
+    dossierGroupTitle.className = "group-title";
+    dossierGroupTitle.textContent = t("groupTitle_dossiers", settings.uiLang);
+    dossierGroupLi.appendChild(dossierGroupTitle);
+
+    const dossierUl = document.createElement("ul");
+    for (const dossier of DOSSIERS) {
+      const li = document.createElement("li");
+      const leaf = document.createElement("div");
+      leaf.className = "node-label leaf dossier-leaf";
+      leaf.dataset.dossierId = dossier.id;
+      leaf.textContent = dossier.title;
+      leaf.addEventListener("click", () => onSelectDossier(dossier.id));
+      li.appendChild(leaf);
+      dossierUl.appendChild(li);
+    }
+    dossierGroupLi.appendChild(dossierUl);
+    root.appendChild(dossierGroupLi);
+  }
+
   container.appendChild(root);
 }
 
@@ -93,5 +123,17 @@ export function markActiveLeaf(container: HTMLElement, workId: string, partKey: 
     const parentCaret = parentLi?.querySelector(".caret");
     parentCaret?.classList.add("open");
     parent = parentLi?.parentElement?.closest("ul") ?? null;
+  }
+}
+
+export function markActiveDossierLeaf(container: HTMLElement, dossierId: string): void {
+  container.querySelectorAll(".node-label.leaf-active").forEach((el) => {
+    el.classList.remove("leaf-active");
+  });
+  const el = container.querySelector<HTMLElement>(
+    `.node-label.leaf[data-dossier-id="${dossierId}"]`
+  );
+  if (el) {
+    el.classList.add("leaf-active");
   }
 }

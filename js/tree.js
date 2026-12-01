@@ -1,7 +1,8 @@
-import { t } from "./i18n.js?v=ed8676ed";
-import { settings } from "./state.js?v=ed8676ed";
+import { t } from "./i18n.js?v=36b7ca77";
+import { settings } from "./state.js?v=36b7ca77";
+import { DOSSIERS } from "./dossier.js?v=36b7ca77";
 const GROUP_ORDER = ["abhidhamma", "outros", "visuddhimagga", "comentarios"];
-export function renderTree(manifest, container, onSelect) {
+export function renderTree(manifest, container, onSelect, onSelectDossier) {
     container.innerHTML = "";
     const root = document.createElement("ul");
     for (const group of GROUP_ORDER) {
@@ -19,6 +20,26 @@ export function renderTree(manifest, container, onSelect) {
         }
         groupLi.appendChild(workUl);
         root.appendChild(groupLi);
+    }
+    if (onSelectDossier && DOSSIERS.length > 0) {
+        const dossierGroupLi = document.createElement("li");
+        const dossierGroupTitle = document.createElement("div");
+        dossierGroupTitle.className = "group-title";
+        dossierGroupTitle.textContent = t("groupTitle_dossiers", settings.uiLang);
+        dossierGroupLi.appendChild(dossierGroupTitle);
+        const dossierUl = document.createElement("ul");
+        for (const dossier of DOSSIERS) {
+            const li = document.createElement("li");
+            const leaf = document.createElement("div");
+            leaf.className = "node-label leaf dossier-leaf";
+            leaf.dataset.dossierId = dossier.id;
+            leaf.textContent = dossier.title;
+            leaf.addEventListener("click", () => onSelectDossier(dossier.id));
+            li.appendChild(leaf);
+            dossierUl.appendChild(li);
+        }
+        dossierGroupLi.appendChild(dossierUl);
+        root.appendChild(dossierGroupLi);
     }
     container.appendChild(root);
 }
@@ -77,6 +98,15 @@ export function markActiveLeaf(container, workId, partKey) {
         const parentCaret = parentLi?.querySelector(".caret");
         parentCaret?.classList.add("open");
         parent = parentLi?.parentElement?.closest("ul") ?? null;
+    }
+}
+export function markActiveDossierLeaf(container, dossierId) {
+    container.querySelectorAll(".node-label.leaf-active").forEach((el) => {
+        el.classList.remove("leaf-active");
+    });
+    const el = container.querySelector(`.node-label.leaf[data-dossier-id="${dossierId}"]`);
+    if (el) {
+        el.classList.add("leaf-active");
     }
 }
 //# sourceMappingURL=tree.js.map

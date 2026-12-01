@@ -1,5 +1,5 @@
-import { AllCittas } from './citta.js?v=ed8676ed';
-import { AllCetasikas } from './cetasika.js?v=ed8676ed';
+import { AllCittas } from './citta.js?v=36b7ca77';
+import { AllCetasikas } from './cetasika.js?v=36b7ca77';
 export var Operator;
 (function (Operator) {
     Operator["AND"] = "AND";
