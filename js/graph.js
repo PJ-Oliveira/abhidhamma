@@ -1,6 +1,6 @@
-import { t } from "./i18n.js?v=36b7ca77";
-import { settings } from "./state.js?v=36b7ca77";
-import { createLogger } from "./logger.js?v=36b7ca77";
+import { t } from "./i18n.js?v=d08123af";
+import { settings } from "./state.js?v=d08123af";
+import { createLogger } from "./logger.js?v=d08123af";
 const log = createLogger("graph");
 const GROUP_COLORS = {
     citta: "#c96b32",
@@ -355,8 +355,8 @@ export function initGraphPanel(container) {
     };
     const KHANDHA_LABELS = {
         rupa: { en: "Materiality", pt: "Materialidade", es: "Materialidad" },
-        vedana: { en: "Feeling", pt: "Sensação", es: "Sensación" },
-        sanna: { en: "Perception", pt: "Percepção", es: "Percepción" },
+        vedana: { en: "Feeling", pt: "Vedanā", es: "Vedanā" },
+        sanna: { en: "Perception", pt: "Saññā", es: "Saññā" },
         sankhara: { en: "Formations", pt: "Formações", es: "Formaciones" },
         vinnana: { en: "Consciousness", pt: "Consciência", es: "Conciencia" },
     };

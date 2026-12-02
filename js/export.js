@@ -1,6 +1,6 @@
-import { t } from "./i18n.js?v=36b7ca77";
-import { settings } from "./state.js?v=36b7ca77";
-import { createLogger } from "./logger.js?v=36b7ca77";
+import { t } from "./i18n.js?v=d08123af";
+import { settings } from "./state.js?v=d08123af";
+import { createLogger } from "./logger.js?v=d08123af";
 const log = createLogger("export");
 let glossaryData = null;
 async function loadGlossary() {
@@ -141,12 +141,12 @@ export function buildGlossaryHtml(terms, langMode, termsMap) {
         let tId = termsMap.get(headwordBase);
         if (!tId || usedIds.has(tId)) {
             tId = String(idx);
+            let collisionCount = 0;
             while (usedIds.has(tId)) {
-                tId = `${tId}_${idx}`;
+                collisionCount++;
+                tId = `${String(idx)}_${collisionCount}`;
             }
-            if (!termsMap.has(headwordBase)) {
-                termsMap.set(headwordBase, tId);
-            }
+            termsMap.set(headwordBase, tId);
         }
         usedIds.add(tId);
         const parts = [`<strong>${escHtml(term.h)}</strong>`];
@@ -197,7 +197,7 @@ const GROUP_TITLES_BY_LANG = {
 const PART_TITLES_BY_LANG = {
     pt: {
         mula: "Mūla (Texto Raiz)",
-        nidanakatha: "Nidānakathā (Introdução Comentarial)",
+        nidanakatha: "Nidānakathā (Introdução do Comentário)",
         attha: "Aṭṭhakathā (Comentário)",
         tika: "Ṭīkā (Subcomentário)",
         anutika: "Anuṭīkā (Sub-subcomentário)",
@@ -659,11 +659,30 @@ export function extractHeadingLabel(seg, langMode) {
     const combined = secondary ? `${primary} — ${secondary}` : primary;
     return combined.length > 120 ? combined.slice(0, 117) + "…" : combined;
 }
+export function toRoman(n) {
+    if (!Number.isInteger(n) || n < 1 || n > 3999)
+        return String(n);
+    const table = [
+        [1000, "M"], [900, "CM"], [500, "D"], [400, "CD"], [100, "C"], [90, "XC"],
+        [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"],
+    ];
+    let out = "";
+    let rest = n;
+    for (const [v, sym] of table) {
+        while (rest >= v) {
+            out += sym;
+            rest -= v;
+        }
+    }
+    return out;
+}
 export function buildSectionBodyAndToc(segs, langMode, termsMap, idPrefix, linkPrefix, isCommentary = false) {
     const chapters = [];
     const bodyParts = [];
     let chCounter = 0;
     let subCounter = 0;
+    let lastRawLabel = "";
+    const labelOccurrences = new Map();
     for (let segIdx = 0; segIdx < segs.length; segIdx++) {
         const seg = segs[segIdx];
         const rend = seg.rend;
@@ -676,13 +695,17 @@ export function buildSectionBodyAndToc(segs, langMode, termsMap, idPrefix, linkP
             const isDuplicateRunningTitle = rend === "title" &&
                 prevChapter != null &&
                 label !== "" &&
-                prevChapter.label.toLowerCase() === label.toLowerCase();
+                lastRawLabel.toLowerCase() === label.toLowerCase();
             if (label && !isDuplicateRunningTitle) {
                 chCounter++;
                 anchorId = `${idPrefix}_ch${chCounter}`;
+                const key = label.toLowerCase();
+                const occurrence = (labelOccurrences.get(key) ?? 0) + 1;
+                labelOccurrences.set(key, occurrence);
+                lastRawLabel = label;
                 chapters.push({
                     id: anchorId,
-                    label,
+                    label: occurrence > 1 ? `${label} (${toRoman(occurrence)})` : label,
                     rend,
                     subchapters: [],
                 });
@@ -694,6 +717,8 @@ export function buildSectionBodyAndToc(segs, langMode, termsMap, idPrefix, linkP
                 if (chapters.length === 0) {
                     chCounter++;
                     const implicitId = `${idPrefix}_ch${chCounter}`;
+                    lastRawLabel = label;
+                    labelOccurrences.set(label.toLowerCase(), 1);
                     chapters.push({
                         id: implicitId,
                         label,
@@ -1164,6 +1189,11 @@ html, body {
   adobe-hyphenate: auto;
   font-kerning: normal;
   text-rendering: optimizeLegibility;
+}
+
+/* The page margin belongs to <body> only; applying it to <html> as well doubled the side margins. */
+html {
+  margin: 0;
 }
 
 h1, h2, h3, h4 {

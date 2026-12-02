@@ -14,7 +14,7 @@
     "paranum": "85",
     "pali": "Pariyāpannaṃ kusalaṃ dhammaṃ paṭicca pariyāpanno kusalo dhammo uppajjati hetupaccayā. (1)",
     "en": "85. In dependence on an included wholesome state, an included wholesome state arises by root condition. (1)",
-    "pt": "85. Em dependência de um dhamma benéfico incluído, surge um dhamma benéfico incluído por condição de causa. (1)",
+    "pt": "85. Em dependência de um dhamma kusala incluído, surge um dhamma kusala incluído por condição de causa. (1)",
     "es": "85.  Dependiendo de un dhamma benéfico incluido [en la existencia], surge un dhamma benéfico incluido [en la existencia] por la condición de causa. (1)"
   },
   {
@@ -23,7 +23,7 @@
     "paranum": null,
     "pali": "Apariyāpannaṃ kusalaṃ dhammaṃ paṭicca apariyāpanno kusalo dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "In dependence on an unincluded wholesome state, an unincluded wholesome state arises by root condition. (1) (In brief.)",
-    "pt": "Em dependência de um dhamma benéfico não-incluído, surge um dhamma benéfico não-incluído por condição de causa. (1) (Resumo.)",
+    "pt": "Em dependência de um dhamma kusala não-incluído, surge um dhamma kusala não-incluído por condição de causa. (1) (Resumo.)",
     "es": "Dependiendo de un dhamma benéfico no incluido [en la existencia], surge un dhamma benéfico no incluido [en la existencia] por la condición de causa. (1) (Resumido)."
   },
   {
@@ -41,7 +41,7 @@
     "paranum": "87",
     "pali": "Pariyāpannaṃ akusalaṃ dhammaṃ paṭicca pariyāpanno akusalo dhammo uppajjati hetupaccayā (saṃkhittaṃ).",
     "en": "87. In dependence on an included unwholesome state, an included unwholesome state arises by root condition. (In brief.)",
-    "pt": "87. Em dependência de um dhamma prejudicial incluído, surge um dhamma prejudicial incluído por condição de causa (resumo).",
+    "pt": "87. Em dependência de um dhamma akusala incluído, surge um dhamma akusala incluído por condição de causa (resumo).",
     "es": "87.  Dependiendo de un dhamma no benéfico incluido [en la existencia], surge un dhamma no benéfico incluido [en la existencia] por la condición de causa (resumido)."
   },
   {
@@ -104,7 +104,7 @@
     "paranum": null,
     "pali": "97-1. Niyyānikaduka-kusalattikaṃ",
     "en": "97-1. The Deliverance Dyad and the Wholesome Triad",
-    "pt": "97-1. Díade do que Conduz à Libertação e Tríade dos Estados Benéficos",
+    "pt": "97-1. Díade do que Conduz à Libertação e Tríade dos Estados Kusala",
     "es": "97-1.  Díada de lo que conduce a la liberación y tríada de lo benéfico."
   },
   {
@@ -131,7 +131,7 @@
     "paranum": "90",
     "pali": "Niyyānikaṃ kusalaṃ dhammaṃ paṭicca niyyāniko kusalo dhammo uppajjati hetupaccayā. (1)",
     "en": "90. In dependence on a liberating wholesome state, a liberating wholesome state arises by root condition. (1)",
-    "pt": "90. Em dependência de um dhamma benéfico que conduz à libertação, surge um dhamma benéfico que conduz à libertação por condição de causa. (1)",
+    "pt": "90. Em dependência de um dhamma kusala que conduz à libertação, surge um dhamma kusala que conduz à libertação por condição de causa. (1)",
     "es": "90.  Dependiendo de un dhamma benéfico que conduce a la liberación, surge un dhamma benéfico que conduce a la liberación por la condición de causa. (1)"
   },
   {
@@ -140,7 +140,7 @@
     "paranum": null,
     "pali": "Aniyyānikaṃ kusalaṃ dhammaṃ paṭicca aniyyāniko kusalo dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "In dependence on a non-liberating wholesome state, a non-liberating wholesome state arises by root condition. (1) (In brief.)",
-    "pt": "Em dependência de um dhamma benéfico que não conduz à libertação, surge um dhamma benéfico que não conduz à libertação por condição de causa. (1) (Resumo.)",
+    "pt": "Em dependência de um dhamma kusala que não conduz à libertação, surge um dhamma kusala que não conduz à libertação por condição de causa. (1) (Resumo.)",
     "es": "Dependiendo de un dhamma benéfico que no conduce a la liberación, surge un dhamma benéfico que no conduce a la liberación por la condición de causa. (1) (Resumido)."
   },
   {
@@ -158,7 +158,7 @@
     "paranum": "92",
     "pali": "Aniyyānikaṃ akusalaṃ dhammaṃ paṭicca aniyyāniko akusalo dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "92. In dependence on a non-liberating unwholesome state, a non-liberating unwholesome state arises by root condition. (1) (In brief.)",
-    "pt": "92. Em dependência de um dhamma prejudicial que não conduz à libertação, surge um dhamma prejudicial que não conduz à libertação por condição de causa. (1) (Resumo.)",
+    "pt": "92. Em dependência de um dhamma akusala que não conduz à libertação, surge um dhamma akusala que não conduz à libertação por condição de causa. (1) (Resumo.)",
     "es": "92.  Dependiendo de un dhamma no benéfico que no conduce a la liberación, surge un dhamma no benéfico que no conduce a la liberación por la condición de causa. (1) (Resumido)."
   },
   {
@@ -212,7 +212,7 @@
     "paranum": null,
     "pali": "98-1. Niyataduka-kusalattikaṃ",
     "en": "98-1. The Fixed Dyad and the Wholesome Triad",
-    "pt": "98-1. Díade do Determinado e Tríade dos Estados Benéficos",
+    "pt": "98-1. Díade do Determinado e Tríade dos Estados Kusala",
     "es": "98-1.  Díada de lo determinado y tríada de lo benéfico."
   },
   {
@@ -239,7 +239,7 @@
     "paranum": "94",
     "pali": "Niyataṃ kusalaṃ dhammaṃ paṭicca niyato kusalo dhammo uppajjati hetupaccayā. (1)",
     "en": "94. In dependence on a fixed wholesome state, a fixed wholesome state arises by root condition. (1)",
-    "pt": "94. Em dependência de um dhamma benéfico determinado, surge um dhamma benéfico determinado por condição de causa. (1)",
+    "pt": "94. Em dependência de um dhamma kusala determinado, surge um dhamma kusala determinado por condição de causa. (1)",
     "es": "94.  Dependiendo de un dhamma benéfico determinado, surge un dhamma benéfico determinado por la condición de causa. (1)"
   },
   {
@@ -248,7 +248,7 @@
     "paranum": null,
     "pali": "Aniyataṃ kusalaṃ dhammaṃ paṭicca aniyato kusalo dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "In dependence on an unfixed wholesome state, an unfixed wholesome state arises by way of root condition. (1) (In brief.)",
-    "pt": "Em dependência de um dhamma benéfico não-determinado, surge um dhamma benéfico não-determinado por condição de causa. (1) (Resumo.)",
+    "pt": "Em dependência de um dhamma kusala não-determinado, surge um dhamma kusala não-determinado por condição de causa. (1) (Resumo.)",
     "es": "Dependiendo de un dhamma benéfico no determinado, surge un dhamma benéfico no determinado por la condición de causa. (1) (Resumido)."
   },
   {
@@ -266,7 +266,7 @@
     "paranum": "96",
     "pali": "Niyataṃ akusalaṃ dhammaṃ paṭicca niyato akusalo dhammo uppajjati hetupaccayā. (1)",
     "en": "96. In dependence on a fixed unwholesome state, a fixed unwholesome state arises by way of root condition. (1)",
-    "pt": "96. Em dependência de um dhamma prejudicial determinado, surge um dhamma prejudicial determinado por condição de causa. (1)",
+    "pt": "96. Em dependência de um dhamma akusala determinado, surge um dhamma akusala determinado por condição de causa. (1)",
     "es": "96.  Dependiendo de un dhamma no benéfico determinado, surge un dhamma no benéfico determinado por la condición de causa. (1)"
   },
   {
@@ -275,7 +275,7 @@
     "paranum": null,
     "pali": "Aniyataṃ akusalaṃ dhammaṃ paṭicca aniyato akusalo dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "In dependence on an unfixed unwholesome state, an unfixed unwholesome state arises by way of root condition. (1) (In brief.)",
-    "pt": "Em dependência de um dhamma prejudicial não-determinado, surge um dhamma prejudicial não-determinado por condição de causa. (1) (Resumo.)",
+    "pt": "Em dependência de um dhamma akusala não-determinado, surge um dhamma akusala não-determinado por condição de causa. (1) (Resumo.)",
     "es": "Dependiendo de un dhamma no benéfico no determinado, surge un dhamma no benéfico no determinado por la condición de causa. (1) (Resumido)."
   },
   {
@@ -302,7 +302,7 @@
     "paranum": "98",
     "pali": "Niyato akusalo dhammo niyatassa akusalassa dhammassa hetupaccayena paccayo. (1)",
     "en": "98. A fixed unwholesome state is a condition for a fixed unwholesome state by way of root condition. (1)",
-    "pt": "98. Um dhamma prejudicial determinado é condição para um dhamma prejudicial determinado por condição de causa. (1)",
+    "pt": "98. Um dhamma akusala determinado é condição para um dhamma akusala determinado por condição de causa. (1)",
     "es": "98.  Un dhamma no benéfico determinado es una condición para un dhamma no benéfico determinado por la condición de causa. (1)"
   },
   {
@@ -311,7 +311,7 @@
     "paranum": null,
     "pali": "Aniyato akusalo dhammo aniyatassa akusalassa dhammassa hetupaccayena paccayo. (1) (Saṃkhittaṃ.)",
     "en": "An unfixed unwholesome state is a condition for an unfixed unwholesome state by way of root condition. (1) (In brief.)",
-    "pt": "Um dhamma prejudicial não-determinado é condição para um dhamma prejudicial não-determinado por condição de causa. (1) (Resumo.)",
+    "pt": "Um dhamma akusala não-determinado é condição para um dhamma akusala não-determinado por condição de causa. (1) (Resumo.)",
     "es": "Un dhamma no benéfico no determinado es una condición para un dhamma no benéfico no determinado por la condición de causa. (1) (Resumido)."
   },
   {
@@ -347,7 +347,7 @@
     "paranum": null,
     "pali": "99-1. Sauttaraduka-kusalattikaṃ",
     "en": "99-1. The Dyad with a Superior–The Wholesome Triad.",
-    "pt": "99-1. Díade do Superável e Tríade dos Estados Benéficos",
+    "pt": "99-1. Díade do Superável e Tríade dos Estados Kusala",
     "es": "99-1.  Dúo de lo superable y trío de lo benéfico"
   },
   {
@@ -374,7 +374,7 @@
     "paranum": "101",
     "pali": "Sauttaraṃ kusalaṃ dhammaṃ paṭicca sauttaro kusalo dhammo uppajjati hetupaccayā. (1)",
     "en": "101. Dependent on a wholesome state with a superior, a wholesome state with a superior arises by way of root condition. (1)",
-    "pt": "101. Em dependência de um dhamma benéfico superável, surge um dhamma benéfico superável por condição de causa. (1)",
+    "pt": "101. Em dependência de um dhamma kusala superável, surge um dhamma kusala superável por condição de causa. (1)",
     "es": "101.  Dependiendo de un dhamma benéfico superable, surge un dhamma benéfico superable por la condición de causa. (1)"
   },
   {
@@ -383,7 +383,7 @@
     "paranum": null,
     "pali": "Anuttaraṃ kusalaṃ dhammaṃ paṭicca anuttaro kusalo dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "Dependent on an unsurpassed wholesome state, an unsurpassed wholesome state arises by way of root condition. (1) (Abbreviated.)",
-    "pt": "Em dependência de um dhamma benéfico insuperável, surge um dhamma benéfico insuperável por condição de causa. (1) (Resumo.)",
+    "pt": "Em dependência de um dhamma kusala insuperável, surge um dhamma kusala insuperável por condição de causa. (1) (Resumo.)",
     "es": "Dependiendo de un dhamma benéfico insuperable, surge un dhamma benéfico insuperable por la condición de causa. (1) (Resumido)."
   },
   {
@@ -401,7 +401,7 @@
     "paranum": "103",
     "pali": "Sauttaraṃ akusalaṃ dhammaṃ paṭicca sauttaro akusalo dhammo uppajjati hetupaccayā (saṃkhittaṃ).",
     "en": "103. Dependent on an unwholesome state with a superior, an unwholesome state with a superior arises by way of root condition. (Abbreviated.)",
-    "pt": "103. Em dependência de um dhamma prejudicial com superior, surge um dhamma prejudicial com superior pela condição de causa (resumo).",
+    "pt": "103. Em dependência de um dhamma akusala com superior, surge um dhamma akusala com superior pela condição de causa (resumo).",
     "es": "103.  Dependiendo de un dhamma no benéfico superable, surge un dhamma no benéfico superable por la condición de causa (resumido)."
   },
   {
@@ -455,7 +455,7 @@
     "paranum": null,
     "pali": "100-1. Saraṇaduka-kusalattikaṃ",
     "en": "100-1. The Dyad with Defilements–The Wholesome Triad.",
-    "pt": "100-1. A Dupla 'Com Conflito' e a Tríade 'Salubre'",
+    "pt": "100-1. A Dupla 'Com Conflito' e a Tríade 'Kusala'",
     "es": "100-1.  Dúo con aflicción y trío de lo benéfico"
   },
   {
@@ -482,7 +482,7 @@
     "paranum": "105",
     "pali": "Araṇaṃ kusalaṃ dhammaṃ paṭicca araṇo kusalo dhammo uppajjati hetupaccayā (saṃkhittaṃ).",
     "en": "105. Dependent on a wholesome state without defilements, a wholesome state without defilements arises by way of root condition. (Abbreviated.)",
-    "pt": "105. Em dependência de um dhamma salubre sem conflito, surge um dhamma salubre sem conflito pela condição de causa (resumo).",
+    "pt": "105. Em dependência de um dhamma kusala sem conflito, surge um dhamma kusala sem conflito pela condição de causa (resumo).",
     "es": "105.  Dependiendo de un dhamma benéfico sin aflicción, surge un dhamma benéfico sin aflicción por la condición de causa (resumido)."
   },
   {
@@ -500,7 +500,7 @@
     "paranum": "106",
     "pali": "Saraṇaṃ akusalaṃ dhammaṃ paṭicca saraṇo akusalo dhammo uppajjati hetupaccayā (saṃkhittaṃ).",
     "en": "106. Dependent on an unwholesome state with defilements, an unwholesome state with defilements arises by way of root condition. (Abbreviated.)",
-    "pt": "106. Em dependência de um dhamma prejudicial com conflito, surge um dhamma prejudicial com conflito pela condição de causa (resumo).",
+    "pt": "106. Em dependência de um dhamma akusala com conflito, surge um dhamma akusala com conflito pela condição de causa (resumo).",
     "es": "106.  Dependiendo de un dhamma no benéfico con aflicción, surge un dhamma no benéfico con aflicción por la condición de causa (resumido)."
   },
   {
@@ -554,7 +554,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ evaṃ vitthāretabbaṃ.)",
     "en": "(The Question Section should be elaborated in full just as in the Wholesome Triad.)",
-    "pt": "(Assim como na seção das perguntas da tríade salubre, deve ser detalhado da mesma forma.)",
+    "pt": "(Assim como na seção das perguntas da tríade kusala, deve ser detalhado da mesma forma.)",
     "es": "(Debe detallarse como la sección de preguntas en el trío de lo benéfico)."
   },
   {
@@ -563,7 +563,7 @@
     "paranum": null,
     "pali": "Piṭṭhidukakusalattikaṃ niṭṭhitaṃ.",
     "en": "The Supplementary Duka and the Wholesome Triad is finished.",
-    "pt": "A Dupla Posterior e a Tríade Salubre estão concluídas.",
+    "pt": "A Dupla Posterior e a Tríade Kusala estão concluídas.",
     "es": "El dúo final y el trío de lo benéfico han concluido."
   },
   {
@@ -572,8 +572,8 @@
     "paranum": null,
     "pali": "100-2. Saraṇaduka-vedanāttikaṃ",
     "en": "100-2. The Duka on Defilements–The Triad on Feeling",
-    "pt": "100-2. A Dupla 'Com Conflito' e a Tríade 'Sensação'",
-    "es": "100-2.  Dúo con aflicción y trío de la sensación"
+    "pt": "100-2. A Dupla 'Com Conflito' e a Tríade 'Vedanā'",
+    "es": "100-2.  Dúo con aflicción y trío de la vedanā"
   },
   {
     "id": 5428,
@@ -599,8 +599,8 @@
     "paranum": "1",
     "pali": "Saraṇaṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca saraṇo sukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā. (1)",
     "en": "1. Dependent on a state with defilements associated with pleasant feeling, a state with defilements associated with pleasant feeling arises by way of root-condition. (1)",
-    "pt": "1. Em dependência de um dhamma com conflito associado à sensação agradável, surge um dhamma com conflito associado à sensação agradável pela condição de causa. (1)",
-    "es": "1.  Dependiendo de un dhamma asociado con la sensación placentera con aflicción, surge un dhamma asociado con la sensación placentera con aflicción por la condición de causa. (1)"
+    "pt": "1. Em dependência de um dhamma com conflito associado à vedanā agradável, surge um dhamma com conflito associado à vedanā agradável pela condição de causa. (1)",
+    "es": "1.  Dependiendo de un dhamma asociado con la vedanā placentera con aflicción, surge un dhamma asociado con la vedanā placentera con aflicción por la condición de causa. (1)"
   },
   {
     "id": 5431,
@@ -608,8 +608,8 @@
     "paranum": null,
     "pali": "Araṇaṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca araṇo sukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "Dependent on a state without defilements associated with pleasant feeling, a state without defilements associated with pleasant feeling arises by way of root-condition. (1) (Abbreviated.)",
-    "pt": "Em dependência de um dhamma sem conflito associado à sensação agradável, surge um dhamma sem conflito associado à sensação agradável pela condição de causa. (1) (Resumo.)",
-    "es": "Dependiendo de un dhamma asociado con la sensación placentera sin aflicción, surge un dhamma asociado con la sensación placentera sin aflicción por la condición de causa. (1) (Resumido)."
+    "pt": "Em dependência de um dhamma sem conflito associado à vedanā agradável, surge um dhamma sem conflito associado à vedanā agradável pela condição de causa. (1) (Resumo.)",
+    "es": "Dependiendo de un dhamma asociado con la vedanā placentera sin aflicción, surge un dhamma asociado con la vedanā placentera sin aflicción por la condición de causa. (1) (Resumido)."
   },
   {
     "id": 5432,
@@ -626,8 +626,8 @@
     "paranum": "3",
     "pali": "Saraṇaṃ dukkhāya vedanāya sampayuttaṃ dhammaṃ paṭicca saraṇo dukkhāya vedanāya sampayutto dhammo uppajjati hetupaccayā. (1)",
     "en": "3. Dependent on a state with defilements associated with painful feeling, a state with defilements associated with painful feeling arises by way of root-condition. (1)",
-    "pt": "3. Em dependência de um dhamma com conflito associado à sensação desagradável, surge um dhamma com conflito associado à sensação desagradável pela condição de causa. (1)",
-    "es": "3.  En dependencia de un dhamma con aflicciones y asociado con la sensación de dolor, surge un dhamma con aflicciones y asociado con la sensación de dolor por la condición de raíz. (1)"
+    "pt": "3. Em dependência de um dhamma com conflito associado à vedanā desagradável, surge um dhamma com conflito associado à vedanā desagradável pela condição de causa. (1)",
+    "es": "3.  En dependencia de un dhamma con aflicciones y asociado con la vedanā de dolor, surge un dhamma con aflicciones y asociado con la vedanā de dolor por la condición de raíz. (1)"
   },
   {
     "id": 5434,
@@ -635,8 +635,8 @@
     "paranum": null,
     "pali": "Saraṇaṃ dukkhāya vedanāya sampayuttaṃ dhammaṃ paṭicca saraṇo dukkhāya vedanāya sampayutto dhammo uppajjati ārammaṇapaccayā. (1) (Saṃkhittaṃ.)",
     "en": "Dependent on a state with defilements associated with painful feeling, a state with defilements associated with painful feeling arises by way of object-condition. (1) (Abbreviated.)",
-    "pt": "Em dependência de um dhamma com conflito associado à sensação desagradável, surge um dhamma com conflito associado à sensação desagradável pela condição de objeto. (1) (Resumo.)",
-    "es": "En dependencia de un dhamma con aflicciones y asociado con la sensación de dolor, surge un dhamma con aflicciones y asociado con la sensación de dolor por la condición de objeto. (1) (Resumen)."
+    "pt": "Em dependência de um dhamma com conflito associado à vedanā desagradável, surge um dhamma com conflito associado à vedanā desagradável pela condição de objeto. (1) (Resumo.)",
+    "es": "En dependencia de un dhamma con aflicciones y asociado con la vedanā de dolor, surge un dhamma con aflicciones y asociado con la vedanā de dolor por la condición de objeto. (1) (Resumen)."
   },
   {
     "id": 5435,
@@ -653,8 +653,8 @@
     "paranum": "5",
     "pali": "Saraṇaṃ adukkhamasukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca saraṇo adukkhamasukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā. (1)",
     "en": "5. Dependent on a state with defilements associated with neither-painful-nor-pleasant feeling, a state with defilements associated with neither-painful-nor-pleasant feeling arises by way of root-condition. (1)",
-    "pt": "5. Em dependência de um dhamma com conflito associado à sensação nem agradável nem desagradável, surge um dhamma com conflito associado à sensação nem agradável nem desagradável pela condição de causa. (1)",
-    "es": "5.  En dependencia de un dhamma con aflicciones y asociado con la sensación ni-dolorosa-ni-placentera, surge un dhamma con aflicciones y asociado con la sensación ni-dolorosa-ni-placentera por la condición de raíz. (1)"
+    "pt": "5. Em dependência de um dhamma com conflito associado à vedanā nem agradável nem desagradável, surge um dhamma com conflito associado à vedanā nem agradável nem desagradável pela condição de causa. (1)",
+    "es": "5.  En dependencia de un dhamma con aflicciones y asociado con la vedanā ni-dolorosa-ni-placentera, surge un dhamma con aflicciones y asociado con la vedanā ni-dolorosa-ni-placentera por la condición de raíz. (1)"
   },
   {
     "id": 5437,
@@ -662,8 +662,8 @@
     "paranum": null,
     "pali": "Araṇaṃ adukkhamasukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca araṇo adukkhamasukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā (saṃkhittaṃ).",
     "en": "Dependent on a state without defilements associated with neither-painful-nor-pleasant feeling, a state without defilements associated with neither-painful-nor-pleasant feeling arises by way of root-condition. (Abbreviated.)",
-    "pt": "Em dependência de um dhamma sem conflito associado à sensação nem agradável nem desagradável, surge um dhamma sem conflito associado à sensação nem agradável nem desagradável pela condição de causa (resumo).",
-    "es": "En dependencia de un dhamma sin aflicciones y asociado con la sensación ni-dolorosa-ni-placentera, surge un dhamma sin aflicciones y asociado con la sensación ni-dolorosa-ni-placentera por la condición de raíz (Resumen)."
+    "pt": "Em dependência de um dhamma sem conflito associado à vedanā nem agradável nem desagradável, surge um dhamma sem conflito associado à vedanā nem agradável nem desagradável pela condição de causa (resumo).",
+    "es": "En dependencia de un dhamma sin aflicciones y asociado con la vedanā ni-dolorosa-ni-placentera, surge un dhamma sin aflicciones y asociado con la vedanā ni-dolorosa-ni-placentera por la condición de raíz (Resumen)."
   },
   {
     "id": 5438,
@@ -680,8 +680,8 @@
     "paranum": null,
     "pali": "Saraṇadukavedanāttikaṃ niṭṭhitaṃ.",
     "en": "The Duka on Defilements and the Triad on Feeling is finished.",
-    "pt": "A Dupla 'Com Conflito' e a Tríade 'Sensação' estão concluídas.",
-    "es": "Ha concluido el triple de las sensaciones combinado con el par con y sin aflicciones."
+    "pt": "A Dupla 'Com Conflito' e a Tríade 'Vedanā' estão concluídas.",
+    "es": "Ha concluido el triple de las vedanās combinado con el par con y sin aflicciones."
   },
   {
     "id": 5440,
@@ -806,8 +806,8 @@
     "paranum": "11",
     "pali": "Araṇaṃ upādinnupādāniyaṃ dhammaṃ paṭicca araṇo upādinnupādāniyo dhammo uppajjati hetupaccayā (saṃkhittaṃ).",
     "en": "11. Dependent on a state without conflict that is grasped and is a fuel for clinging, a state without conflict that is grasped and is a fuel for clinging arises by way of root condition. (Abbreviated.)",
-    "pt": "11. Em dependência de um dhamma sem conflito, apegado e propício ao apego, surge um dhamma sem conflito, apegado e propício ao apego pela condição de causa (resumo).",
-    "es": "11.  En dependencia de un dhamma aferrado y propenso al aferramiento y sin aflicciones, surge un dhamma aferrado y propenso al aferramiento y sin aflicciones por la condición de raíz (Resumen)."
+    "pt": "11. Em dependência de um dhamma sem conflito, apegado e propício ao upādāna, surge um dhamma sem conflito, apegado e propício ao upādāna pela condição de causa (resumo).",
+    "es": "11.  En dependencia de un dhamma aferrado y propenso al upādāna y sin aflicciones, surge un dhamma aferrado y propenso al upādāna y sin aflicciones por la condición de raíz (Resumen)."
   },
   {
     "id": 5454,
@@ -824,8 +824,8 @@
     "paranum": "12",
     "pali": "Saraṇaṃ anupādinnupādāniyaṃ dhammaṃ paṭicca saraṇo anupādinnupādāniyo dhammo uppajjati hetupaccayā… tīṇi.",
     "en": "12. Dependent on a state with conflict that is not grasped but is a fuel for clinging, a state with conflict that is not grasped but is a fuel for clinging arises by way of root condition … three.",
-    "pt": "12. Em dependência de um dhamma com conflito, não apegado mas propício ao apego, surge um dhamma com conflito, não apegado mas propício ao apego pela condição de causa... três.",
-    "es": "12.  En dependencia de un dhamma no aferrado pero propenso al aferramiento y con aflicciones, surge un dhamma no aferrado pero propenso al aferramiento y con aflicciones por la condición de raíz... tres."
+    "pt": "12. Em dependência de um dhamma com conflito, não apegado mas propício ao upādāna, surge um dhamma com conflito, não apegado mas propício ao upādāna pela condição de causa... três.",
+    "es": "12.  En dependencia de un dhamma no aferrado pero propenso al upādāna y con aflicciones, surge un dhamma no aferrado pero propenso al upādāna y con aflicciones por la condición de raíz... tres."
   },
   {
     "id": 5456,
@@ -833,8 +833,8 @@
     "paranum": null,
     "pali": "Araṇaṃ anupādinnupādāniyaṃ dhammaṃ paṭicca araṇo anupādinnupādāniyo dhammo uppajjati hetupaccayā. (1)",
     "en": "Dependent on a state without conflict that is not grasped but is a fuel for clinging, a state without conflict that is not grasped but is a fuel for clinging arises by way of root condition. (1)",
-    "pt": "Em dependência de um dhamma sem conflito, não apegado mas propício ao apego, surge um dhamma sem conflito, não apegado mas propício ao apego pela condição de causa. (1)",
-    "es": "En dependencia de un dhamma no aferrado pero propenso al aferramiento y sin aflicciones, surge un dhamma no aferrado pero propenso al aferramiento y sin aflicciones por la condición de raíz. (1)"
+    "pt": "Em dependência de um dhamma sem conflito, não apegado mas propício ao upādāna, surge um dhamma sem conflito, não apegado mas propício ao upādāna pela condição de causa. (1)",
+    "es": "En dependencia de un dhamma no aferrado pero propenso al upādāna y sin aflicciones, surge un dhamma no aferrado pero propenso al upādāna y sin aflicciones por la condición de raíz. (1)"
   },
   {
     "id": 5457,
@@ -842,8 +842,8 @@
     "paranum": null,
     "pali": "Saraṇaṃ anupādinnupādāniyañca araṇaṃ anupādinnupādāniyañca dhammaṃ paṭicca araṇo anupādinnupādāniyo dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "Dependent on a state with conflict that is not grasped but is a fuel for clinging and on a state without conflict that is not grasped but is a fuel for clinging, a state without conflict that is not grasped but is a fuel for clinging arises by way of root condition. (1) (Abbreviated.)",
-    "pt": "Em dependência de um dhamma com conflito, não apegado mas propício ao apego, e de um dhamma sem conflito, não apegado mas propício ao apego, surge um dhamma sem conflito, não apegado mas propício ao apego pela condição de causa. (1) (Resumo.)",
-    "es": "En dependencia de un dhamma no aferrado pero propenso al aferramiento con aflicciones, y de un dhamma no aferrado pero propenso al aferramiento sin aflicciones, surge un dhamma no aferrado pero propenso al aferramiento sin aflicciones por la condición de raíz. (1) (Resumen)."
+    "pt": "Em dependência de um dhamma com conflito, não apegado mas propício ao upādāna, e de um dhamma sem conflito, não apegado mas propício ao upādāna, surge um dhamma sem conflito, não apegado mas propício ao upādāna pela condição de causa. (1) (Resumo.)",
+    "es": "En dependencia de un dhamma no aferrado pero propenso al upādāna con aflicciones, y de un dhamma no aferrado pero propenso al upādāna sin aflicciones, surge un dhamma no aferrado pero propenso al upādāna sin aflicciones por la condición de raíz. (1) (Resumen)."
   },
   {
     "id": 5458,
@@ -860,8 +860,8 @@
     "paranum": "14",
     "pali": "Araṇaṃ anupādinnaanupādāniyaṃ dhammaṃ paṭicca araṇo anupādinnaanupādāniyo dhammo uppajjati hetupaccayā (saṃkhittaṃ).",
     "en": "14. Dependent on a state without conflict that is not grasped and is not a fuel for clinging, a state without conflict that is not grasped and is not a fuel for clinging arises by way of root condition. (Abbreviated.)",
-    "pt": "14. Em dependência de um dhamma sem conflito, não apegado e não propício ao apego, surge um dhamma sem conflito, não apegado e não propício ao apego pela condição de causa (resumo).",
-    "es": "14.  En dependencia de un dhamma ni aferrado ni propenso al aferramiento y sin aflicciones, surge un dhamma ni aferrado ni propenso al aferramiento y sin aflicciones por la condición de raíz (Resumen)."
+    "pt": "14. Em dependência de um dhamma sem conflito, não apegado e não propício ao upādāna, surge um dhamma sem conflito, não apegado e não propício ao upādāna pela condição de causa (resumo).",
+    "es": "14.  En dependencia de un dhamma ni aferrado ni propenso al upādāna y sin aflicciones, surge un dhamma ni aferrado ni propenso al upādāna y sin aflicciones por la condición de raíz (Resumen)."
   },
   {
     "id": 5460,
@@ -2048,7 +2048,7 @@
     "paranum": "59",
     "pali": "Hetuyā cattāri, ārammaṇe dve…pe… avigate satta. (Saṃkhittaṃ.) (Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "59. In root condition, four; in object condition, two …pe… in non-disappearance condition, seven. (Abbreviated.) (This should be elaborated as in the question section of the Wholesome Triad.)",
-    "pt": "59. Quatro em causa raiz, dois em objeto... pe... sete em não-desaparecimento. (Em resumo.) (Como na seção das perguntas da tríade dos salutares, assim deve ser detalhado.)",
+    "pt": "59. Quatro em causa raiz, dois em objeto... pe... sete em não-desaparecimento. (Em resumo.) (Como na seção das perguntas da tríade dos kusala, assim deve ser detalhado.)",
     "es": "59.  En la condición de causa cuatro, en la condición de objeto dos... y en la condición de no-desaparecido siete. (Resumen). (Como en la sección de preguntas de la tríada de lo benéfico, así debe detallarse)."
   },
   {
@@ -2102,7 +2102,7 @@
     "paranum": null,
     "pali": "Hetuyā cattāri, ārammaṇe dve…pe… avigate satta. (Saṃkhittaṃ.) (Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "In root condition, four; in object condition, two …pe… in non-disappearance condition, seven. (Abbreviated.) (This should be elaborated as in the question section of the Wholesome Triad.)",
-    "pt": "Quatro em causa raiz, dois em objeto... pe... sete em não-desaparecimento. (Em resumo.) (Como na seção das perguntas da tríade dos salutares, assim deve ser detalhado.)",
+    "pt": "Quatro em causa raiz, dois em objeto... pe... sete em não-desaparecimento. (Em resumo.) (Como na seção das perguntas da tríade dos kusala, assim deve ser detalhado.)",
     "es": "En la condición de causa cuatro, en la condición de objeto dos... y en la condición de no-desaparecido siete. (Resumen). (Como en la sección de preguntas de la tríada de lo benéfico, así debe detallarse)."
   },
   {
@@ -2543,7 +2543,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the enumeration was done for the positive, the negative, the positive-negative, and the negative-positive in the question section of the Wholesome Triad, so too should it be enumerated here.)",
-    "pt": "(Como a contagem da seção das perguntas da tríade dos salutares foi feita em ordem direta, em ordem inversa, em ordem direta-inversa e em ordem inversa-direta, assim deve ser contado.)",
+    "pt": "(Como a contagem da seção das perguntas da tríade dos kusala foi feita em ordem direta, em ordem inversa, em ordem direta-inversa e em ordem inversa-direta, assim deve ser contado.)",
     "es": "(Así como se realizó el conteo para la Sección de Preguntas de la Tríada de lo Benéfico en los métodos directo, indirecto, directo-indirecto e indirecto-directo, así debe contarse)."
   },
   {
@@ -2570,7 +2570,7 @@
     "paranum": null,
     "pali": "1-1. Kusalattika-hetudukaṃ",
     "en": "1-1. The Wholesome Triad, the Root Dyad",
-    "pt": "1-1. A tríade dos benéficos e o par das causas",
+    "pt": "1-1. A tríade dos kusala e o par das causas",
     "es": "1-1.  Tríada de lo Benéfico - Díada de la Raíz."
   },
   {
@@ -2615,7 +2615,7 @@
     "paranum": "1",
     "pali": "Kusalaṃ hetuṃ dhammaṃ paṭicca kusalo hetu dhammo uppajjati hetupaccayā.",
     "en": "1. Dependent on a wholesome root phenomenon, a wholesome root phenomenon arises by way of root condition.",
-    "pt": "1. Dependendo de um dhamma que é uma causa benéfico, surge um dhamma que é uma causa benéfico, devido à condição de causa.",
+    "pt": "1. Dependendo de um dhamma que é uma causa kusala, surge um dhamma que é uma causa kusala, devido à condição de causa.",
     "es": "1.  Dependiendo de un dhamma de raíz benéfica, surge un dhamma de raíz benéfica por condición de raíz."
   },
   {
@@ -2624,7 +2624,7 @@
     "paranum": null,
     "pali": "Akusalaṃ hetuṃ dhammaṃ paṭicca akusalo hetu dhammo uppajjati hetupaccayā. (1)",
     "en": "Dependent on an unwholesome root phenomenon, an unwholesome root phenomenon arises by way of root condition. (1)",
-    "pt": "Dependendo de um dhamma que é uma causa não benéfico, surge um dhamma que é uma causa não benéfico, devido à condição de causa. (1)",
+    "pt": "Dependendo de um dhamma que é uma causa akusala, surge um dhamma que é uma causa akusala, devido à condição de causa. (1)",
     "es": "Dependiendo de un dhamma de raíz no benéfica, surge un dhamma de raíz no benéfica por condición de raíz. (1)"
   },
   {
@@ -2642,7 +2642,7 @@
     "paranum": "2",
     "pali": "Kusalaṃ hetuṃ dhammaṃ paṭicca kusalo hetu dhammo uppajjati ārammaṇapaccayā. (1)",
     "en": "2. Dependent on a wholesome root phenomenon, a wholesome root phenomenon arises by way of object condition. (1)",
-    "pt": "2. Dependendo de um dhamma que é uma causa benéfico, surge um dhamma que é uma causa benéfico, devido à condição de objeto. (1)",
+    "pt": "2. Dependendo de um dhamma que é uma causa kusala, surge um dhamma que é uma causa kusala, devido à condição de objeto. (1)",
     "es": "2.  Dependiendo de un dhamma de raíz benéfica, surge un dhamma de raíz benéfica por condición de objeto. (1)"
   },
   {
@@ -2651,7 +2651,7 @@
     "paranum": null,
     "pali": "Akusalaṃ hetuṃ dhammaṃ paṭicca akusalo hetu dhammo uppajjati ārammaṇapaccayā. (1)",
     "en": "Dependent on an unwholesome root phenomenon, an unwholesome root phenomenon arises by way of object condition. (1)",
-    "pt": "Dependendo de um dhamma que é uma causa não benéfico, surge um dhamma que é uma causa não benéfico, devido à condição de objeto. (1)",
+    "pt": "Dependendo de um dhamma que é uma causa akusala, surge um dhamma que é uma causa akusala, devido à condição de objeto. (1)",
     "es": "Dependiendo de un dhamma de raíz no benéfica, surge un dhamma de raíz no benéfica por condición de objeto. (1)"
   },
   {
@@ -2687,7 +2687,7 @@
     "paranum": "4",
     "pali": "Kusalaṃ hetuṃ dhammaṃ paṭicca kusalo hetu dhammo uppajjati naadhipatipaccayā. (1)",
     "en": "4. Dependent on a wholesome root state, a wholesome root state arises, not by way of dominance condition. (1)",
-    "pt": "4. Dependendo de um dhamma que é uma causa benéfico, surge um dhamma que é uma causa benéfico, devido à condição de não-predominância. (1)",
+    "pt": "4. Dependendo de um dhamma que é uma causa kusala, surge um dhamma que é uma causa kusala, devido à condição de não-predominância. (1)",
     "es": "4.  Dependiendo de un dhamma de raíz benéfica, surge un dhamma de raíz benéfica por condición de no-predominio. (1)"
   },
   {
@@ -2696,7 +2696,7 @@
     "paranum": null,
     "pali": "Akusalaṃ hetuṃ dhammaṃ paṭicca akusalo hetu dhammo uppajjati naadhipatipaccayā. (1)",
     "en": "Dependent on an unwholesome root state, an unwholesome root state arises, not by way of dominance condition. (1)",
-    "pt": "Dependendo de um dhamma que é uma causa não benéfico, surge um dhamma que é uma causa não benéfico, devido à condição de não-predominância. (1)",
+    "pt": "Dependendo de um dhamma que é uma causa akusala, surge um dhamma que é uma causa akusala, devido à condição de não-predominância. (1)",
     "es": "Dependiendo de un dhamma de raíz no benéfica, surge un dhamma de raíz no benéfica por condición de no-predominio. (1)"
   },
   {
@@ -2777,7 +2777,7 @@
     "paranum": "6",
     "pali": "Kusalo hetu dhammo kusalassa hetussa dhammassa hetupaccayena paccayo. (1)",
     "en": "6. A wholesome root state is a condition for a wholesome root state by way of root condition. (1)",
-    "pt": "6. Um dhamma que é uma causa benéfico é condição para um dhamma que é uma causa benéfico por meio da condição de causa. (1)",
+    "pt": "6. Um dhamma que é uma causa kusala é condição para um dhamma que é uma causa kusala por meio da condição de causa. (1)",
     "es": "6.  Un dhamma de raíz hábil es una condición para un dhamma de raíz hábil por vía de la condición de raíz. (1)"
   },
   {
@@ -2786,7 +2786,7 @@
     "paranum": null,
     "pali": "Akusalo hetu dhammo akusalassa hetussa dhammassa hetupaccayena paccayo. (1)",
     "en": "An unwholesome root state is a condition for an unwholesome root state by way of root condition. (1)",
-    "pt": "Um dhamma que é uma causa não benéfico é condição para um dhamma que é uma causa não benéfico por meio da condição de causa. (1)",
+    "pt": "Um dhamma que é uma causa akusala é condição para um dhamma que é uma causa akusala por meio da condição de causa. (1)",
     "es": "Un dhamma de raíz inhábil es una condición para un dhamma de raíz inhábil por vía de la condición de raíz. (1)"
   },
   {
@@ -2804,7 +2804,7 @@
     "paranum": "7",
     "pali": "Kusalo hetu dhammo kusalassa hetussa dhammassa ārammaṇapaccayena paccayo. Kusalo hetu dhammo akusalassa hetussa dhammassa ārammaṇapaccayena paccayo. Kusalo hetu dhammo abyākatassa hetussa dhammassa ārammaṇapaccayena paccayo. (3)",
     "en": "7. A wholesome root state is a condition for a wholesome root state by way of object condition. A wholesome root state is a condition for an unwholesome root state by way of object condition. A wholesome root state is a condition for an indeterminate root state by way of object condition. (3)",
-    "pt": "7. Um dhamma que é uma causa benéfico é condição para um dhamma que é uma causa benéfico por meio da condição de objeto. Um dhamma que é uma causa benéfico é condição para um dhamma que é uma causa não benéfico por meio da condição de objeto. Um dhamma que é uma causa benéfico é condição para um dhamma que é uma causa indeterminada por meio da condição de objeto. (3)",
+    "pt": "7. Um dhamma que é uma causa kusala é condição para um dhamma que é uma causa kusala por meio da condição de objeto. Um dhamma que é uma causa kusala é condição para um dhamma que é uma causa akusala por meio da condição de objeto. Um dhamma que é uma causa kusala é condição para um dhamma que é uma causa indeterminada por meio da condição de objeto. (3)",
     "es": "7.  Un dhamma de raíz hábil es una condición para un dhamma de raíz hábil por vía de la condición de objeto. Un dhamma de raíz hábil es una condición para un dhamma de raíz inhábil por vía de la condición de objeto. Un dhamma de raíz hábil es una condición para un dhamma de raíz indeterminado por vía de la condición de objeto. (3)"
   },
   {
@@ -2813,7 +2813,7 @@
     "paranum": null,
     "pali": "Akusalo hetu dhammo akusalassa hetussa dhammassa ārammaṇapaccayena paccayo… tīṇi.",
     "en": "An unwholesome root state is a condition for an unwholesome root state by way of object condition… three.",
-    "pt": "Um dhamma que é uma causa não benéfico é condição para um dhamma que é uma causa não benéfico por meio da condição de objeto... três.",
+    "pt": "Um dhamma que é uma causa akusala é condição para um dhamma que é uma causa akusala por meio da condição de objeto... três.",
     "es": "Un dhamma de raíz inhábil es una condición para un dhamma de raíz inhábil por vía de la condición de objeto... tres [casos]."
   },
   {
@@ -2831,7 +2831,7 @@
     "paranum": "8",
     "pali": "Kusalo hetu dhammo kusalassa hetussa dhammassa adhipatipaccayena paccayo. Kusalo hetu dhammo akusalassa hetussa dhammassa adhipatipaccayena paccayo. Kusalo hetu dhammo abyākatassa hetussa dhammassa adhipatipaccayena paccayo… tīṇi.",
     "en": "8. A wholesome root state is a condition for a wholesome root state by way of dominance condition. A wholesome root state is a condition for an unwholesome root state by way of dominance condition. A wholesome root state is a condition for an indeterminate root state by way of dominance condition… three.",
-    "pt": "8. Um dhamma que é uma causa benéfico é condição para um dhamma que é uma causa benéfico por meio da condição de predominância. Um dhamma que é uma causa benéfico é condição para um dhamma que é uma causa não benéfico por meio da condição de predominância. Um dhamma que é uma causa benéfico é condição para um dhamma que é uma causa indeterminada por meio da condição de predominância... três.",
+    "pt": "8. Um dhamma que é uma causa kusala é condição para um dhamma que é uma causa kusala por meio da condição de predominância. Um dhamma que é uma causa kusala é condição para um dhamma que é uma causa akusala por meio da condição de predominância. Um dhamma que é uma causa kusala é condição para um dhamma que é uma causa indeterminada por meio da condição de predominância... três.",
     "es": "8.  Un dhamma de raíz hábil es una condición para un dhamma de raíz hábil por vía de la condición de predominio. Un dhamma de raíz hábil es una condición para un dhamma de raíz inhábil por vía de la condición de predominio. Un dhamma de raíz hábil es una condición para un dhamma de raíz indeterminado por vía de la condición de predominio... tres [casos]."
   },
   {
@@ -2840,7 +2840,7 @@
     "paranum": null,
     "pali": "Akusalo hetu dhammo akusalassa hetussa dhammassa adhipatipaccayena paccayo. (1)",
     "en": "An unwholesome root state is a condition for an unwholesome root state by way of dominance condition. (1)",
-    "pt": "Um dhamma que é uma causa não benéfico é condição para um dhamma que é uma causa não benéfico por meio da condição de predominância. (1)",
+    "pt": "Um dhamma que é uma causa akusala é condição para um dhamma que é uma causa akusala por meio da condição de predominância. (1)",
     "es": "Un dhamma de raíz inhábil es una condición para un dhamma de raíz inhábil por vía de la condición de predominio. (1)"
   },
   {
@@ -2849,7 +2849,7 @@
     "paranum": null,
     "pali": "Abyākato hetu dhammo abyākatassa hetussa dhammassa adhipatipaccayena paccayo. Abyākato hetu dhammo kusalassa hetussa dhammassa adhipatipaccayena paccayo. Abyākato hetu dhammo akusalassa hetussa dhammassa adhipatipaccayena paccayo… tīṇi.",
     "en": "An indeterminate root state is a condition for an indeterminate root state by way of dominance condition. An indeterminate root state is a condition for a wholesome root state by way of dominance condition. An indeterminate root state is a condition for an unwholesome root state by way of dominance condition… three.",
-    "pt": "Um dhamma que é uma causa indeterminada é condição para um dhamma que é uma causa indeterminada por meio da condição de predominância. Um dhamma que é uma causa indeterminada é condição para um dhamma que é uma causa benéfico por meio da condição de predominância. Um dhamma que é uma causa indeterminada é condição para um dhamma que é uma causa não benéfico por meio da condição de predominância... três.",
+    "pt": "Um dhamma que é uma causa indeterminada é condição para um dhamma que é uma causa indeterminada por meio da condição de predominância. Um dhamma que é uma causa indeterminada é condição para um dhamma que é uma causa kusala por meio da condição de predominância. Um dhamma que é uma causa indeterminada é condição para um dhamma que é uma causa akusala por meio da condição de predominância... três.",
     "es": "Un dhamma de raíz indeterminado es una condición para un dhamma de raíz indeterminado por vía de la condición de predominio. Un dhamma de raíz indeterminado es una condición para un dhamma de raíz hábil por vía de la condición de predominio. Un dhamma de raíz indeterminado es una condición para un dhamma de raíz inhábil por vía de la condición de predominio... tres [casos]."
   },
   {
@@ -2867,7 +2867,7 @@
     "paranum": "9",
     "pali": "Kusalo hetu dhammo kusalassa hetussa dhammassa anantarapaccayena paccayo… dve.",
     "en": "9. A wholesome root state is a condition for a wholesome root state by way of contiguity condition… two.",
-    "pt": "9. Um dhamma que é uma causa benéfico é condição para um dhamma que é uma causa benéfico por meio da condição de proximidade... dois.",
+    "pt": "9. Um dhamma que é uma causa kusala é condição para um dhamma que é uma causa kusala por meio da condição de proximidade... dois.",
     "es": "9.  Un dhamma de raíz hábil es una condición para un dhamma de raíz hábil por vía de la condición de contigüidad... dos [casos]."
   },
   {
@@ -2876,7 +2876,7 @@
     "paranum": null,
     "pali": "Akusalo hetu dhammo akusalassa hetussa dhammassa anantarapaccayena paccayo… dve.",
     "en": "An unwholesome root state is a condition for an unwholesome root state by way of contiguity condition… two.",
-    "pt": "Um dhamma que é uma causa não benéfico é condição para um dhamma que é uma causa não benéfico por meio da condição de proximidade... dois.",
+    "pt": "Um dhamma que é uma causa akusala é condição para um dhamma que é uma causa akusala por meio da condição de proximidade... dois.",
     "es": "Un dhamma de raíz inhábil es una condición para un dhamma de raíz inhábil por vía de la condición de contigüidad... dos [casos]."
   },
   {
@@ -2894,7 +2894,7 @@
     "paranum": "10",
     "pali": "Kusalo hetu dhammo kusalassa hetussa dhammassa sahajātapaccayena paccayo. (1)",
     "en": "10. A wholesome root state is a condition for a wholesome root state by way of co-nascence condition. (1)",
-    "pt": "10. Um dhamma que é uma causa benéfico é condição para um dhamma que é uma causa benéfico por meio da condição de co-nascimento. (1)",
+    "pt": "10. Um dhamma que é uma causa kusala é condição para um dhamma que é uma causa kusala por meio da condição de co-nascimento. (1)",
     "es": "10.  Un dhamma de raíz hábil es una condición para un dhamma de raíz hábil por vía de la condición de co-nacimiento. (1)"
   },
   {
@@ -2903,7 +2903,7 @@
     "paranum": null,
     "pali": "Akusalo hetu dhammo akusalassa hetussa dhammassa sahajātapaccayena paccayo. (1)",
     "en": "An unwholesome root state is a condition for an unwholesome root state by way of co-nascence condition. (1)",
-    "pt": "Um dhamma que é uma causa não benéfico é condição para um dhamma que é uma causa não benéfico por meio da condição de co-nascimento. (1)",
+    "pt": "Um dhamma que é uma causa akusala é condição para um dhamma que é uma causa akusala por meio da condição de co-nascimento. (1)",
     "es": "Un dhamma de raíz inhábil es una condición para un dhamma de raíz inhábil por vía de la condición de co-nacimiento. (1)"
   },
   {
@@ -2939,7 +2939,7 @@
     "paranum": "11",
     "pali": "Kusalo hetu dhammo kusalassa hetussa dhammassa upanissayapaccayena paccayo. Kusalo hetu dhammo akusalassa hetussa dhammassa upanissayapaccayena paccayo. Kusalo hetu dhammo abyākatassa hetussa dhammassa upanissayapaccayena paccayo. (3)",
     "en": "11. A wholesome root state is a condition for a wholesome root state by way of decisive support condition. A wholesome root state is a condition for an unwholesome root state by way of decisive support condition. A wholesome root state is a condition for an indeterminate root state by way of decisive support condition. (3)",
-    "pt": "11. Um dhamma que é uma causa benéfico é condição para um dhamma que é uma causa benéfico por meio da condição de dependência decisiva. Um dhamma que é uma causa benéfico é condição para um dhamma que é uma causa não benéfico por meio da condição de dependência decisiva. Um dhamma que é uma causa benéfico é condição para um dhamma que é uma causa indeterminada por meio da condição de dependência decisiva. (3)",
+    "pt": "11. Um dhamma que é uma causa kusala é condição para um dhamma que é uma causa kusala por meio da condição de dependência decisiva. Um dhamma que é uma causa kusala é condição para um dhamma que é uma causa akusala por meio da condição de dependência decisiva. Um dhamma que é uma causa kusala é condição para um dhamma que é uma causa indeterminada por meio da condição de dependência decisiva. (3)",
     "es": "11.  Un dhamma de raíz hábil es una condición para un dhamma de raíz hábil por vía de la condición de apoyo decisivo. Un dhamma de raíz hábil es una condición para un dhamma de raíz inhábil por vía de la condición de apoyo decisivo. Un dhamma de raíz hábil es una condición para un dhamma de raíz indeterminado por vía de la condición de apoyo decisivo. (3)"
   },
   {
@@ -2948,7 +2948,7 @@
     "paranum": null,
     "pali": "Akusalo hetu dhammo akusalassa hetussa dhammassa upanissayapaccayena paccayo. Akusalo hetu dhammo kusalassa hetussa dhammassa upanissayapaccayena paccayo. Akusalo hetu dhammo abyākatassa hetussa dhammassa upanissayapaccayena paccayo… tīṇi. (3)",
     "en": "An unwholesome root-state is a condition for an unwholesome root-state by decisive support condition. An unwholesome root-state is a condition for a wholesome root-state by decisive support condition. An unwholesome root-state is a condition for an indeterminate root-state by decisive support condition… three. (3)",
-    "pt": "Um dhamma que é uma causa não benéfico é condição para um dhamma que é uma causa não benéfico por meio da condição de dependência decisiva. Um dhamma que é uma causa não benéfico é condição para um dhamma que é uma causa benéfico por meio da condição de dependência decisiva. Um dhamma que é uma causa não benéfico é condição para um dhamma que é uma causa indeterminada por meio da condição de dependência decisiva... três. (3)",
+    "pt": "Um dhamma que é uma causa akusala é condição para um dhamma que é uma causa akusala por meio da condição de dependência decisiva. Um dhamma que é uma causa akusala é condição para um dhamma que é uma causa kusala por meio da condição de dependência decisiva. Um dhamma que é uma causa akusala é condição para um dhamma que é uma causa indeterminada por meio da condição de dependência decisiva... três. (3)",
     "es": "Un dhamma de raíz inhábil es una condición para un dhamma de raíz inhábil por vía de la condición de apoyo decisivo. Un dhamma de raíz inhábil es una condición para un dhamma de raíz hábil por vía de la condición de apoyo decisivo. Un dhamma de raíz inhábil es una condición para un dhamma de raíz indeterminado por vía de la condición de apoyo decisivo... tres [casos]. (3)"
   },
   {
@@ -2957,7 +2957,7 @@
     "paranum": null,
     "pali": "Abyākato hetu dhammo abyākatassa hetussa dhammassa upanissayapaccayena paccayo. Abyākato hetu dhammo kusalassa hetussa dhammassa upanissayapaccayena paccayo. Abyākato hetu dhammo akusalassa hetussa dhammassa upanissayapaccayena paccayo. (3)",
     "en": "An indeterminate root-state is a condition for an indeterminate root-state by decisive support condition. An indeterminate root-state is a condition for a wholesome root-state by decisive support condition. An indeterminate root-state is a condition for an unwholesome root-state by decisive support condition. (3)",
-    "pt": "Um dhamma que é uma causa indeterminada é condição para um dhamma que é uma causa indeterminada por meio da condição de dependência decisiva. Um dhamma que é uma causa indeterminada é condição para um dhamma que é uma causa benéfico por meio da condição de dependência decisiva. Um dhamma que é uma causa indeterminada é condição para um dhamma que é uma causa não benéfico por meio da condição de dependência decisiva. (3)",
+    "pt": "Um dhamma que é uma causa indeterminada é condição para um dhamma que é uma causa indeterminada por meio da condição de dependência decisiva. Um dhamma que é uma causa indeterminada é condição para um dhamma que é uma causa kusala por meio da condição de dependência decisiva. Um dhamma que é uma causa indeterminada é condição para um dhamma que é uma causa akusala por meio da condição de dependência decisiva. (3)",
     "es": "Un dhamma de raíz indeterminado es una condición para un dhamma de raíz indeterminado por vía de la condición de apoyo decisivo. Un dhamma de raíz indeterminado es una condición para un dhamma de raíz hábil por vía de la condición de apoyo decisivo. Un dhamma de raíz indeterminado es una condición para un dhamma de raíz inhábil por vía de la condición de apoyo decisivo. (3)"
   },
   {
@@ -2993,7 +2993,7 @@
     "paranum": "13",
     "pali": "Kusalo hetu dhammo kusalassa hetussa dhammassa ārammaṇapaccayena paccayo… sahajātapaccayena paccayo… upanissayapaccayena paccayo. Kusalo hetu dhammo akusalassa hetussa dhammassa ārammaṇapaccayena paccayo… upanissayapaccayena paccayo. Kusalo hetu dhammo abyākatassa hetussa dhammassa ārammaṇapaccayena paccayo… upanissayapaccayena paccayo. (3)",
     "en": "13. A wholesome root-state is a condition for a wholesome root-state by object condition… by conascence condition… by decisive support condition. A wholesome root-state is a condition for an unwholesome root-state by object condition… by decisive support condition. A wholesome root-state is a condition for an indeterminate root-state by object condition… by decisive support condition. (3)",
-    "pt": "13. Um dhamma que é uma causa benéfico é condição para um dhamma que é uma causa benéfico por meio da condição de objeto... por meio da condição de co-nascimento... por meio da condição de dependência decisiva. Um dhamma que é uma causa benéfico é condição para um dhamma que é uma causa não benéfico por meio da condição de objeto... por meio da condição de dependência decisiva. Um dhamma que é uma causa benéfico é condição para um dhamma que é uma causa indeterminada por meio da condição de objeto... por meio da condição de dependência decisiva. (3)",
+    "pt": "13. Um dhamma que é uma causa kusala é condição para um dhamma que é uma causa kusala por meio da condição de objeto... por meio da condição de co-nascimento... por meio da condição de dependência decisiva. Um dhamma que é uma causa kusala é condição para um dhamma que é uma causa akusala por meio da condição de objeto... por meio da condição de dependência decisiva. Um dhamma que é uma causa kusala é condição para um dhamma que é uma causa indeterminada por meio da condição de objeto... por meio da condição de dependência decisiva. (3)",
     "es": "13.  Un dhamma de raíz hábil es una condición para un dhamma de raíz hábil por vía de la condición de objeto... por vía de la condición de co-nacimiento... por vía de la condición de apoyo decisivo. Un dhamma de raíz hábil es una condición para un dhamma de raíz inhábil por vía de la condición de objeto... por vía de la condición de apoyo decisivo. Un dhamma de raíz hábil es una condición para un dhamma de raíz indeterminado por vía de la condición de objeto... por vía de la condición de apoyo decisivo. (3)"
   },
   {
@@ -3002,7 +3002,7 @@
     "paranum": null,
     "pali": "Akusalo hetu dhammo akusalassa hetussa dhammassa ārammaṇapaccayena paccayo… sahajātapaccayena paccayo… upanissayapaccayena paccayo. Akusalo hetu dhammo kusalassa hetussa dhammassa ārammaṇapaccayena paccayo… upanissayapaccayena paccayo. Akusalo hetu dhammo abyākatassa hetussa dhammassa ārammaṇapaccayena paccayo… upanissayapaccayena paccayo. (3)",
     "en": "An unwholesome root-state is a condition for an unwholesome root-state by object condition… by conascence condition… by decisive support condition. An unwholesome root-state is a condition for a wholesome root-state by object condition… by decisive support condition. An unwholesome root-state is a condition for an indeterminate root-state by object condition… by decisive support condition. (3)",
-    "pt": "Um dhamma que é uma causa não benéfico é condição para um dhamma que é uma causa não benéfico por meio da condição de objeto... por meio da condição de co-nascimento... por meio da condição de dependência decisiva. Um dhamma que é uma causa não benéfico é condição para um dhamma que é uma causa benéfico por meio da condição de objeto... por meio da condição de dependência decisiva. Um dhamma que é uma causa não benéfico é condição para um dhamma que é uma causa indeterminada por meio da condição de objeto... por meio da condição de dependência decisiva. (3)",
+    "pt": "Um dhamma que é uma causa akusala é condição para um dhamma que é uma causa akusala por meio da condição de objeto... por meio da condição de co-nascimento... por meio da condição de dependência decisiva. Um dhamma que é uma causa akusala é condição para um dhamma que é uma causa kusala por meio da condição de objeto... por meio da condição de dependência decisiva. Um dhamma que é uma causa akusala é condição para um dhamma que é uma causa indeterminada por meio da condição de objeto... por meio da condição de dependência decisiva. (3)",
     "es": "Un dhamma de raíz inhábil es una condición para un dhamma de raíz inhábil por vía de la condición de objeto... por vía de la condición de co-nacimiento... por vía de la condición de apoyo decisivo. Un dhamma de raíz inhábil es una condición para un dhamma de raíz hábil por vía de la condición de objeto... por vía de la condición de apoyo decisivo. Un dhamma de raíz inhábil es una condición para un dhamma de raíz indeterminado por vía de la condición de objeto... por vía de la condición de apoyo decisivo. (3)"
   },
   {
@@ -3047,7 +3047,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the enumeration was done for the positive, the negative, the positive-negative, and the negative-positive in the Question Section on the Wholesome Triad, so it should be done here.)",
-    "pt": "(Assim como na tríade dos benéficos a seção das perguntas foi calculada no método direto, no método negativo, no método direto-negativo e no método negativo-direto, assim deve ser calculada.)",
+    "pt": "(Assim como na tríade dos kusala a seção das perguntas foi calculada no método direto, no método negativo, no método direto-negativo e no método negativo-direto, assim deve ser calculada.)",
     "es": "(Como en la sección de preguntas de la tríada de lo benéfico se contó el orden directo, el orden inverso, el orden directo-inverso y el orden inverso-directo, así debe contarse)."
   },
   {
@@ -3092,7 +3092,7 @@
     "paranum": "15",
     "pali": "Kusalaṃ nahetuṃ dhammaṃ paṭicca kusalo nahetu dhammo uppajjati hetupaccayā. Kusalaṃ nahetuṃ dhammaṃ paṭicca abyākato nahetu dhammo uppajjati hetupaccayā. Kusalaṃ nahetuṃ dhammaṃ paṭicca kusalo nahetu ca abyākato nahetu ca dhammā uppajjanti hetupaccayā. (3)",
     "en": "15. Dependent on a wholesome non-root state, a wholesome non-root state arises by root condition. Dependent on a wholesome non-root state, an indeterminate non-root state arises by root condition. Dependent on a wholesome non-root state, both wholesome non-root and indeterminate non-root states arise by root condition. (3)",
-    "pt": "15. Dependendo de um dhamma benéfico que não é causa, surge um dhamma benéfico que não é causa, devido à condição de causa. Dependendo de um dhamma benéfico que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de causa. Dependendo de um dhamma benéfico que não é causa, surgem dhammas benéficos que não são causas e indeterminados que não são causas, devido à condição de causa. (3)",
+    "pt": "15. Dependendo de um dhamma kusala que não é causa, surge um dhamma kusala que não é causa, devido à condição de causa. Dependendo de um dhamma kusala que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de causa. Dependendo de um dhamma kusala que não é causa, surgem dhammas kusala que não são causas e indeterminados que não são causas, devido à condição de causa. (3)",
     "es": "15.  Dependiendo de un dhamma benéfico que no es una causa, surge un dhamma benéfico que no es una causa por la condición de causa. Dependiendo de un dhamma benéfico que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de causa. Dependiendo de un dhamma benéfico que no es una causa, surgen dhammas benéficos e indeterminados que no son causas por la condición de causa. (3)"
   },
   {
@@ -3101,7 +3101,7 @@
     "paranum": null,
     "pali": "Akusalaṃ nahetuṃ dhammaṃ paṭicca akusalo nahetu dhammo uppajjati hetupaccayā. Akusalaṃ nahetuṃ dhammaṃ paṭicca abyākato nahetu dhammo uppajjati hetupaccayā. Akusalaṃ nahetuṃ dhammaṃ paṭicca akusalo nahetu ca abyākato nahetu ca dhammā uppajjanti hetupaccayā. (3)",
     "en": "Dependent on an unwholesome non-root state, an unwholesome non-root state arises by root condition. Dependent on an unwholesome non-root state, an indeterminate non-root state arises by root condition. Dependent on an unwholesome non-root state, both unwholesome non-root and indeterminate non-root states arise by root condition. (3)",
-    "pt": "Dependendo de um dhamma prejudicial que não é causa, surge um dhamma prejudicial que não é causa, devido à condição de causa. Dependendo de um dhamma prejudicial que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de causa. Dependendo de um dhamma prejudicial que não é causa, surgem dhammas prejudiciais que não são causas e indeterminados que não são causas, devido à condição de causa. (3)",
+    "pt": "Dependendo de um dhamma akusala que não é causa, surge um dhamma akusala que não é causa, devido à condição de causa. Dependendo de um dhamma akusala que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de causa. Dependendo de um dhamma akusala que não é causa, surgem dhammas akusala que não são causas e indeterminados que não são causas, devido à condição de causa. (3)",
     "es": "Dependiendo de un dhamma no benéfico que no es una causa, surge un dhamma no benéfico que no es una causa por la condición de causa. Dependiendo de un dhamma no benéfico que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de causa. Dependiendo de un dhamma no benéfico que no es una causa, surgen dhammas no benéficos e indeterminados que no son causas por la condición de causa. (3)"
   },
   {
@@ -3119,7 +3119,7 @@
     "paranum": null,
     "pali": "Kusalaṃ nahetuñca abyākataṃ nahetuñca dhammaṃ paṭicca abyākato nahetu dhammo uppajjati hetupaccayā. (1)",
     "en": "Dependent on a wholesome non-root state and an indeterminate non-root state, an indeterminate non-root state arises by root condition. (1)",
-    "pt": "Dependendo de um dhamma benéfico que não é causa e de um dhamma indeterminado que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de causa. (1)",
+    "pt": "Dependendo de um dhamma kusala que não é causa e de um dhamma indeterminado que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de causa. (1)",
     "es": "Dependiendo de un dhamma benéfico que no es una causa y de un dhamma indeterminado que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de causa. (1)"
   },
   {
@@ -3128,7 +3128,7 @@
     "paranum": null,
     "pali": "Akusalaṃ nahetuñca abyākataṃ nahetuñca dhammaṃ paṭicca abyākato nahetu dhammo uppajjati hetupaccayā. (1)",
     "en": "Dependent on an unwholesome non-root state and an indeterminate non-root state, an indeterminate non-root state arises by root condition. (1)",
-    "pt": "Dependendo de um dhamma prejudicial que não é causa e de um dhamma indeterminado que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de causa. (1)",
+    "pt": "Dependendo de um dhamma akusala que não é causa e de um dhamma indeterminado que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de causa. (1)",
     "es": "Dependiendo de un dhamma no benéfico que no es una causa y de un dhamma indeterminado que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de causa. (1)"
   },
   {
@@ -3137,7 +3137,7 @@
     "paranum": "16",
     "pali": "Kusalaṃ nahetuṃ dhammaṃ paṭicca kusalo nahetu dhammo uppajjati ārammaṇapaccayā. (1)",
     "en": "16. Dependent on a wholesome non-root state, a wholesome non-root state arises by object condition. (1)",
-    "pt": "16. Dependendo de um dhamma benéfico que não é causa, surge um dhamma benéfico que não é causa, devido à condição de objeto. (1)",
+    "pt": "16. Dependendo de um dhamma kusala que não é causa, surge um dhamma kusala que não é causa, devido à condição de objeto. (1)",
     "es": "16.  Dependiendo de un dhamma benéfico que no es una causa, surge un dhamma benéfico que no es una causa por la condición de objeto. (1)"
   },
   {
@@ -3146,7 +3146,7 @@
     "paranum": null,
     "pali": "Akusalaṃ nahetuṃ dhammaṃ paṭicca akusalo nahetu dhammo uppajjati ārammaṇapaccayā. (1)",
     "en": "Dependent on an unwholesome non-root state, an unwholesome non-root state arises by object condition. (1)",
-    "pt": "Dependendo de um dhamma prejudicial que não é causa, surge um dhamma prejudicial que não é causa, devido à condição de objeto. (1)",
+    "pt": "Dependendo de um dhamma akusala que não é causa, surge um dhamma akusala que não é causa, devido à condição de objeto. (1)",
     "es": "Dependiendo de un dhamma no benéfico que no es una causa, surge un dhamma no benéfico que no es una causa por la condición de objeto. (1)"
   },
   {
@@ -3191,7 +3191,7 @@
     "paranum": null,
     "pali": "Kusalaṃ nahetuṃ dhammaṃ paṭicca abyākato nahetu dhammo uppajjati naārammaṇapaccayā. (1)",
     "en": "Dependent on a wholesome non-root state, an indeterminate non-root state arises by not-object condition. (1)",
-    "pt": "Dependendo de um dhamma benéfico que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de não-objeto. (1)",
+    "pt": "Dependendo de um dhamma kusala que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de não-objeto. (1)",
     "es": "Dependiendo de un dhamma benéfico que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de no-objeto. (1)"
   },
   {
@@ -3200,7 +3200,7 @@
     "paranum": null,
     "pali": "Akusalaṃ nahetuṃ dhammaṃ paṭicca abyākato nahetu dhammo uppajjati naārammaṇapaccayā. (1)",
     "en": "Dependent on an unwholesome non-root state, an indeterminate non-root state arises by not-object condition. (1)",
-    "pt": "Dependendo de um dhamma prejudicial que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de não-objeto. (1)",
+    "pt": "Dependendo de um dhamma akusala que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de não-objeto. (1)",
     "es": "Dependiendo de un dhamma no benéfico que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de no-objeto. (1)"
   },
   {
@@ -3218,7 +3218,7 @@
     "paranum": null,
     "pali": "Kusalaṃ nahetuñca abyākataṃ nahetuñca dhammaṃ paṭicca abyākato nahetu dhammo uppajjati naārammaṇapaccayā. (1)",
     "en": "In dependence on a wholesome rootless phenomenon and an indeterminate rootless phenomenon, an indeterminate rootless phenomenon arises by not-object condition. (1)",
-    "pt": "Dependendo de um dhamma benéfico que não é causa e de um dhamma indeterminado que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de não-objeto. (1)",
+    "pt": "Dependendo de um dhamma kusala que não é causa e de um dhamma indeterminado que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de não-objeto. (1)",
     "es": "Dependiendo de un dhamma benéfico que no es una causa y de un dhamma indeterminado que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de no-objeto. (1)"
   },
   {
@@ -3227,7 +3227,7 @@
     "paranum": null,
     "pali": "Akusalaṃ nahetuñca abyākataṃ nahetuñca dhammaṃ paṭicca abyākato nahetu dhammo uppajjati naārammaṇapaccayā. (1) (Saṃkhittaṃ.)",
     "en": "In dependence on an unwholesome rootless phenomenon and an indeterminate rootless phenomenon, an indeterminate rootless phenomenon arises by not-object condition. (1) (In brief.)",
-    "pt": "Dependendo de um dhamma prejudicial que não é causa e de um dhamma indeterminado que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de não-objeto. (1) (Resumido.)",
+    "pt": "Dependendo de um dhamma akusala que não é causa e de um dhamma indeterminado que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de não-objeto. (1) (Resumido.)",
     "es": "Dependiendo de un dhamma no benéfico que no es una causa y de un dhamma indeterminado que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de no-objeto. (1) (abreviado)."
   },
   {
@@ -3299,7 +3299,7 @@
     "paranum": "20",
     "pali": "Kusalo nahetu dhammo kusalassa nahetussa dhammassa ārammaṇapaccayena paccayo. Kusalo nahetu dhammo akusalassa nahetussa dhammassa ārammaṇapaccayena paccayo. Kusalo nahetu dhammo abyākatassa nahetussa dhammassa ārammaṇapaccayena paccayo. (3)",
     "en": "20. A wholesome rootless phenomenon is a condition for a wholesome rootless phenomenon by object condition. A wholesome rootless phenomenon is a condition for an unwholesome rootless phenomenon by object condition. A wholesome rootless phenomenon is a condition for an indeterminate rootless phenomenon by object condition. (3)",
-    "pt": "20. Um dhamma benéfico que não é causa é condição para um dhamma benéfico que não é causa por meio da condição de objeto. Um dhamma benéfico que não é causa é condição para um dhamma prejudicial que não é causa por meio da condição de objeto. Um dhamma benéfico que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de objeto. (3)",
+    "pt": "20. Um dhamma kusala que não é causa é condição para um dhamma kusala que não é causa por meio da condição de objeto. Um dhamma kusala que não é causa é condição para um dhamma akusala que não é causa por meio da condição de objeto. Um dhamma kusala que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de objeto. (3)",
     "es": "20.  Un dhamma benéfico que no es una causa es una condición para un dhamma benéfico que no es una causa por la condición de objeto. Un dhamma benéfico que no es una causa es una condición para un dhamma no benéfico que no es una causa por la condición de objeto. Un dhamma benéfico que no es una causa es una condición para un dhamma indeterminado que no es una causa por la condición de objeto. (3)"
   },
   {
@@ -3308,7 +3308,7 @@
     "paranum": null,
     "pali": "Akusalo nahetu dhammo akusalassa nahetussa dhammassa ārammaṇapaccayena paccayo. Akusalo nahetu dhammo kusalassa nahetussa dhammassa ārammaṇapaccayena paccayo. Akusalo nahetu dhammo abyākatassa nahetussa dhammassa ārammaṇapaccayena paccayo. (3)",
     "en": "An unwholesome rootless phenomenon is a condition for an unwholesome rootless phenomenon by object condition. An unwholesome rootless phenomenon is a condition for a wholesome rootless phenomenon by object condition. An unwholesome rootless phenomenon is a condition for an indeterminate rootless phenomenon by object condition. (3)",
-    "pt": "Um dhamma prejudicial que não é causa é condição para um dhamma prejudicial que não é causa por meio da condição de objeto. Um dhamma prejudicial que não é causa é condição para um dhamma benéfico que não é causa por meio da condição de objeto. Um dhamma prejudicial que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de objeto. (3)",
+    "pt": "Um dhamma akusala que não é causa é condição para um dhamma akusala que não é causa por meio da condição de objeto. Um dhamma akusala que não é causa é condição para um dhamma kusala que não é causa por meio da condição de objeto. Um dhamma akusala que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de objeto. (3)",
     "es": "Un dhamma no benéfico que no es una causa es una condición para un dhamma no benéfico que no es una causa por la condición de objeto. Un dhamma no benéfico que no es una causa es una condición para un dhamma benéfico que no es una causa por la condición de objeto. Un dhamma no benéfico que no es una causa es una condición para un dhamma indeterminado que no es una causa por la condición de objeto. (3)"
   },
   {
@@ -3317,7 +3317,7 @@
     "paranum": null,
     "pali": "Abyākato nahetu dhammo abyākatassa nahetussa dhammassa ārammaṇapaccayena paccayo. Abyākato nahetu dhammo kusalassa nahetussa dhammassa ārammaṇapaccayena paccayo. Abyākato nahetu dhammo akusalassa nahetussa dhammassa ārammaṇapaccayena paccayo. (3)",
     "en": "An indeterminate rootless phenomenon is a condition for an indeterminate rootless phenomenon by object condition. An indeterminate rootless phenomenon is a condition for a wholesome rootless phenomenon by object condition. An indeterminate rootless phenomenon is a condition for an unwholesome rootless phenomenon by object condition. (3)",
-    "pt": "Um dhamma indeterminado que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de objeto. Um dhamma indeterminado que não é causa é condição para um dhamma benéfico que não é causa por meio da condição de objeto. Um dhamma indeterminado que não é causa é condição para um dhamma prejudicial que não é causa por meio da condição de objeto. (3)",
+    "pt": "Um dhamma indeterminado que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de objeto. Um dhamma indeterminado que não é causa é condição para um dhamma kusala que não é causa por meio da condição de objeto. Um dhamma indeterminado que não é causa é condição para um dhamma akusala que não é causa por meio da condição de objeto. (3)",
     "es": "Un dhamma indeterminado que no es una raíz es una condición para un dhamma indeterminado que no es una raíz por vía de la condición de objeto. Un dhamma indeterminado que no es una raíz es una condición para un dhamma hábil que no es una raíz por vía de la condición de objeto. Un dhamma indeterminado que no es una raíz es una condición para un dhamma no hábil que no es una raíz por vía de la condición de objeto. (3)"
   },
   {
@@ -3326,7 +3326,7 @@
     "paranum": "21",
     "pali": "Kusalo nahetu dhammo kusalassa nahetussa dhammassa adhipatipaccayena paccayo. Kusalo nahetu dhammo akusalassa nahetussa dhammassa adhipatipaccayena paccayo. Kusalo nahetu dhammo abyākatassa nahetussa dhammassa adhipatipaccayena paccayo. Kusalo nahetu dhammo kusalassa nahetussa ca abyākatassa nahetussa ca dhammassa adhipatipaccayena paccayo… cattāri.",
     "en": "21. A wholesome rootless phenomenon is a condition for a wholesome rootless phenomenon by dominance condition. A wholesome rootless phenomenon is a condition for an unwholesome rootless phenomenon by dominance condition. A wholesome rootless phenomenon is a condition for an indeterminate rootless phenomenon by dominance condition. A wholesome rootless phenomenon is a condition for a wholesome rootless phenomenon and an indeterminate rootless phenomenon by dominance condition… four.",
-    "pt": "21. Um dhamma benéfico que não é causa é condição para um dhamma benéfico que não é causa por meio da condição de predominância. Um dhamma benéfico que não é causa é condição para um dhamma prejudicial que não é causa por meio da condição de predominância. Um dhamma benéfico que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de predominância. Um dhamma benéfico que não é causa é condição para um dhamma benéfico que não é causa e para um dhamma indeterminado que não é causa por meio da condição de predominância... quatro.",
+    "pt": "21. Um dhamma kusala que não é causa é condição para um dhamma kusala que não é causa por meio da condição de predominância. Um dhamma kusala que não é causa é condição para um dhamma akusala que não é causa por meio da condição de predominância. Um dhamma kusala que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de predominância. Um dhamma kusala que não é causa é condição para um dhamma kusala que não é causa e para um dhamma indeterminado que não é causa por meio da condição de predominância... quatro.",
     "es": "21.  Un dhamma hábil que no es una raíz es una condición para un dhamma hábil que no es una raíz por vía de la condición de predominio. Un dhamma hábil que no es una raíz es una condición para un dhamma no hábil que no es una raíz por vía de la condición de predominio. Un dhamma hábil que no es una raíz es una condición para un dhamma indeterminado que no es una raíz por vía de la condición de predominio. Un dhamma hábil que no es una raíz es una condición para un dhamma hábil que no es una raíz y para un dhamma indeterminado que no es una raíz por vía de la condición de predominio… cuatro."
   },
   {
@@ -3335,7 +3335,7 @@
     "paranum": null,
     "pali": "Akusalo nahetu dhammo akusalassa nahetussa dhammassa adhipatipaccayena paccayo… tīṇi.",
     "en": "An unwholesome rootless phenomenon is a condition for an unwholesome rootless phenomenon by dominance condition… three.",
-    "pt": "Um dhamma prejudicial que não é causa é condição para um dhamma prejudicial que não é causa por meio da condição de predominância... três.",
+    "pt": "Um dhamma akusala que não é causa é condição para um dhamma akusala que não é causa por meio da condição de predominância... três.",
     "es": "Un dhamma no hábil que no es una raíz es una condición para un dhamma no hábil que no es una raíz por vía de la condición de predominio… tres."
   },
   {
@@ -3344,7 +3344,7 @@
     "paranum": null,
     "pali": "Abyākato nahetu dhammo abyākatassa nahetussa dhammassa adhipatipaccayena paccayo. Abyākato nahetu dhammo kusalassa nahetussa dhammassa adhipatipaccayena paccayo… tīṇi.",
     "en": "An indeterminate rootless phenomenon is a condition for an indeterminate rootless phenomenon by dominance condition. An indeterminate rootless phenomenon is a condition for a wholesome rootless phenomenon by dominance condition… three.",
-    "pt": "Um dhamma indeterminado que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de predominância. Um dhamma indeterminado que não é causa é condição para um dhamma benéfico que não é causa por meio da condição de predominância... três.",
+    "pt": "Um dhamma indeterminado que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de predominância. Um dhamma indeterminado que não é causa é condição para um dhamma kusala que não é causa por meio da condição de predominância... três.",
     "es": "Un dhamma indeterminado que no es una raíz es una condición para un dhamma indeterminado que no es una raíz por vía de la condición de predominio. Un dhamma indeterminado que no es una raíz es una condición para un dhamma hábil que no es una raíz por vía de la condición de predominio… tres."
   },
   {
@@ -3353,7 +3353,7 @@
     "paranum": "22",
     "pali": "Kusalo nahetu dhammo kusalassa nahetussa dhammassa anantarapaccayena paccayo. Kusalo nahetu dhammo abyākatassa nahetussa dhammassa anantarapaccayena paccayo. (2)",
     "en": "22. A wholesome rootless phenomenon is a condition for a wholesome rootless phenomenon by proximity condition. A wholesome rootless phenomenon is a condition for an indeterminate rootless phenomenon by proximity condition. (2)",
-    "pt": "22. Um dhamma benéfico que não é causa é condição para um dhamma benéfico que não é causa por meio da condição de proximidade. Um dhamma benéfico que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de proximidade. (2)",
+    "pt": "22. Um dhamma kusala que não é causa é condição para um dhamma kusala que não é causa por meio da condição de proximidade. Um dhamma kusala que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de proximidade. (2)",
     "es": "22.  Un dhamma hábil que no es una raíz es una condición para un dhamma hábil que no es una raíz por vía de la condición de contigüidad. Un dhamma hábil que no es una raíz es una condición para un dhamma indeterminado que no es una raíz por vía de la condición de contigüidad. (2)"
   },
   {
@@ -3362,7 +3362,7 @@
     "paranum": null,
     "pali": "Akusalo nahetu dhammo akusalassa nahetussa dhammassa anantarapaccayena paccayo. Akusalo nahetu dhammo abyākatassa nahetussa dhammassa anantarapaccayena paccayo. (2)",
     "en": "An unwholesome rootless phenomenon is a condition for an unwholesome rootless phenomenon by proximity condition. An unwholesome rootless phenomenon is a condition for an indeterminate rootless phenomenon by proximity condition. (2)",
-    "pt": "Um dhamma prejudicial que não é causa é condição para um dhamma prejudicial que não é causa por meio da condição de proximidade. Um dhamma prejudicial que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de proximidade. (2)",
+    "pt": "Um dhamma akusala que não é causa é condição para um dhamma akusala que não é causa por meio da condição de proximidade. Um dhamma akusala que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de proximidade. (2)",
     "es": "Un dhamma no hábil que no es una raíz es una condición para un dhamma no hábil que no es una raíz por vía de la condición de contigüidad. Un dhamma no hábil que no es una raíz es una condición para un dhamma indeterminado que no es una raíz por vía de la condición de contigüidad. (2)"
   },
   {
@@ -3389,7 +3389,7 @@
     "paranum": "23",
     "pali": "Kusalo nahetu dhammo kusalassa nahetussa dhammassa upanissayapaccayena paccayo. Kusalo nahetu dhammo akusalassa nahetussa dhammassa upanissayapaccayena paccayo. Kusalo nahetu dhammo abyākatassa nahetussa dhammassa upanissayapaccayena paccayo. (3)",
     "en": "23. A wholesome rootless phenomenon is a condition for a wholesome rootless phenomenon by decisive support condition. A wholesome rootless phenomenon is a condition for an unwholesome rootless phenomenon by decisive support condition. A wholesome rootless phenomenon is a condition for an indeterminate rootless phenomenon by decisive support condition. (3)",
-    "pt": "23. Um dhamma benéfico que não é causa é condição para um dhamma benéfico que não é causa por meio da condição de dependência decisiva. Um dhamma benéfico que não é causa é condição para um dhamma prejudicial que não é causa por meio da condição de dependência decisiva. Um dhamma benéfico que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de dependência decisiva. (3)",
+    "pt": "23. Um dhamma kusala que não é causa é condição para um dhamma kusala que não é causa por meio da condição de dependência decisiva. Um dhamma kusala que não é causa é condição para um dhamma akusala que não é causa por meio da condição de dependência decisiva. Um dhamma kusala que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de dependência decisiva. (3)",
     "es": "23.  Un dhamma hábil que no es una raíz es una condición para un dhamma hábil que no es una raíz por vía de la condición de apoyo decisivo. Un dhamma hábil que no es una raíz es una condición para un dhamma no hábil que no es una raíz por vía de la condición de apoyo decisivo. Un dhamma hábil que no es una raíz es una condición para un dhamma indeterminado que no es una raíz por vía de la condición de apoyo decisivo. (3)"
   },
   {
@@ -3398,7 +3398,7 @@
     "paranum": null,
     "pali": "Akusalo nahetu dhammo akusalassa nahetussa dhammassa upanissayapaccayena paccayo. Akusalo nahetu dhammo kusalassa nahetussa dhammassa upanissayapaccayena paccayo. Akusalo nahetu dhammo abyākatassa nahetussa dhammassa upanissayapaccayena paccayo. (3)",
     "en": "An unwholesome rootless phenomenon is a condition for an unwholesome rootless phenomenon by decisive support condition. An unwholesome rootless phenomenon is a condition for a wholesome rootless phenomenon by decisive support condition. An unwholesome rootless phenomenon is a condition for an indeterminate rootless phenomenon by decisive support condition. (3)",
-    "pt": "Um dhamma prejudicial que não é causa é condição para um dhamma prejudicial que não é causa por meio da condição de dependência decisiva. Um dhamma prejudicial que não é causa é condição para um dhamma benéfico que não é causa por meio da condição de dependência decisiva. Um dhamma prejudicial que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de dependência decisiva. (3)",
+    "pt": "Um dhamma akusala que não é causa é condição para um dhamma akusala que não é causa por meio da condição de dependência decisiva. Um dhamma akusala que não é causa é condição para um dhamma kusala que não é causa por meio da condição de dependência decisiva. Um dhamma akusala que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de dependência decisiva. (3)",
     "es": "Un dhamma no hábil que no es una raíz es una condición para un dhamma no hábil que no es una raíz por vía de la condición de apoyo decisivo. Un dhamma no hábil que no es una raíz es una condición para un dhamma hábil que no es una raíz por vía de la condición de apoyo decisivo. Un dhamma no hábil que no es una raíz es una condición para un dhamma indeterminado que no es una raíz por vía de la condición de apoyo decisivo. (3)"
   },
   {
@@ -3407,7 +3407,7 @@
     "paranum": null,
     "pali": "Abyākato nahetu dhammo abyākatassa nahetussa dhammassa upanissayapaccayena paccayo. Abyākato nahetu dhammo kusalassa nahetussa dhammassa upanissayapaccayena paccayo. Abyākato nahetu dhammo akusalassa nahetussa dhammassa upanissayapaccayena paccayo. (3) (Saṃkhittaṃ.)",
     "en": "An indeterminate rootless phenomenon is a condition for an indeterminate rootless phenomenon by decisive support condition. An indeterminate rootless phenomenon is a condition for a wholesome rootless phenomenon by decisive support condition. An indeterminate rootless phenomenon is a condition for an unwholesome rootless phenomenon by decisive support condition. (3) (In brief.)",
-    "pt": "Um dhamma indeterminado que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de dependência decisiva. Um dhamma indeterminado que não é causa é condição para um dhamma benéfico que não é causa por meio da condição de dependência decisiva. Um dhamma indeterminado que não é causa é condição para um dhamma prejudicial que não é causa por meio da condição de dependência decisiva. (3) (Resumido.)",
+    "pt": "Um dhamma indeterminado que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de dependência decisiva. Um dhamma indeterminado que não é causa é condição para um dhamma kusala que não é causa por meio da condição de dependência decisiva. Um dhamma indeterminado que não é causa é condição para um dhamma akusala que não é causa por meio da condição de dependência decisiva. (3) (Resumido.)",
     "es": "Un dhamma indeterminado que no es una raíz es una condición para un dhamma indeterminado que no es una raíz por vía de la condición de apoyo decisivo. Un dhamma indeterminado que no es una raíz es una condición para un dhamma hábil que no es una raíz por vía de la condición de apoyo decisivo. Un dhamma indeterminado que no es una raíz es una condición para un dhamma no hábil que no es una raíz por vía de la condición de apoyo decisivo. (3) (Resumen)."
   },
   {
@@ -3452,7 +3452,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in the same way as the Question Section of the Wholesome Triad.)",
-    "pt": "(Deve ser detalhado da mesma forma que a seção de perguntas na tríade dos benéficos.)",
+    "pt": "(Deve ser detalhado da mesma forma que a seção de perguntas na tríade dos kusala.)",
     "es": "(Como en la sección de preguntas de la tríada de lo hábil, así debe detallarse)."
   },
   {
@@ -3461,8 +3461,8 @@
     "paranum": null,
     "pali": "2-1. Vedanāttika-hetudukaṃ",
     "en": "2-1. The Feeling Triad and the Root Dyad",
-    "pt": "2-1. Tríade da Sensação e Díade da Causa",
-    "es": "2-1.  Tríada de la sensación - Díada de la raíz"
+    "pt": "2-1. Tríade da Vedanā e Díade da Causa",
+    "es": "2-1.  Tríada de la vedanā - Díada de la raíz"
   },
   {
     "id": 5749,
@@ -3488,8 +3488,8 @@
     "paranum": "25",
     "pali": "Sukhāya vedanāya sampayuttaṃ hetuṃ dhammaṃ paṭicca sukhāya vedanāya sampayutto hetu dhammo uppajjati hetupaccayā. (1)",
     "en": "25. Dependent on a root-state associated with pleasant feeling, a root-state associated with pleasant feeling arises by way of root condition. (1)",
-    "pt": "25. Dependendo de um dhamma que é causa associado à sensação agradável, surge um dhamma que é causa associado à sensação agradável, devido à condição de causa. (1)",
-    "es": "25.  Dependiendo de un dhamma de raíz asociado con la sensación placentera, surge un dhamma de raíz asociado con la sensación placentera por vía de la condición de raíz. (1)"
+    "pt": "25. Dependendo de um dhamma que é causa associado à vedanā agradável, surge um dhamma que é causa associado à vedanā agradável, devido à condição de causa. (1)",
+    "es": "25.  Dependiendo de un dhamma de raíz asociado con la vedanā placentera, surge un dhamma de raíz asociado con la vedanā placentera por vía de la condición de raíz. (1)"
   },
   {
     "id": 5752,
@@ -3497,8 +3497,8 @@
     "paranum": null,
     "pali": "Dukkhāya vedanāya sampayuttaṃ hetuṃ dhammaṃ paṭicca dukkhāya vedanāya sampayutto hetu dhammo uppajjati hetupaccayā. (1)",
     "en": "Dependent on a root-state associated with painful feeling, a root-state associated with painful feeling arises by way of root condition. (1)",
-    "pt": "Dependendo de um dhamma que é causa associado à sensação dolorosa, surge um dhamma que é causa associado à sensação dolorosa, devido à condição de causa. (1)",
-    "es": "Dependiendo de un dhamma de raíz asociado con la sensación dolorosa, surge un dhamma de raíz asociado con la sensación dolorosa por vía de la condición de raíz. (1)"
+    "pt": "Dependendo de um dhamma que é causa associado à vedanā dolorosa, surge um dhamma que é causa associado à vedanā dolorosa, devido à condição de causa. (1)",
+    "es": "Dependiendo de un dhamma de raíz asociado con la vedanā dolorosa, surge un dhamma de raíz asociado con la vedanā dolorosa por vía de la condición de raíz. (1)"
   },
   {
     "id": 5753,
@@ -3506,8 +3506,8 @@
     "paranum": null,
     "pali": "Adukkhamasukhāya vedanāya sampayuttaṃ hetuṃ dhammaṃ paṭicca adukkhamasukhāya vedanāya sampayutto hetu dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "Dependent on a root-state associated with neither-painful-nor-pleasant feeling, a root-state associated with neither-painful-nor-pleasant feeling arises by way of root condition. (1) (Abridged.)",
-    "pt": "Dependendo de um dhamma que é causa associado à sensação nem dolorosa nem agradável, surge um dhamma que é causa associado à sensação nem dolorosa nem agradável, devido à condição de causa. (1) (Resumido.)",
-    "es": "Dependiendo de un dhamma de raíz asociado con la sensación ni dolorosa ni placentera, surge un dhamma de raíz asociado con la sensación ni dolorosa ni placentera por vía de la condición de raíz. (1) (Resumen)."
+    "pt": "Dependendo de um dhamma que é causa associado à vedanā nem dolorosa nem agradável, surge um dhamma que é causa associado à vedanā nem dolorosa nem agradável, devido à condição de causa. (1) (Resumido.)",
+    "es": "Dependiendo de un dhamma de raíz asociado con la vedanā ni dolorosa ni placentera, surge un dhamma de raíz asociado con la vedanā ni dolorosa ni placentera por vía de la condición de raíz. (1) (Resumen)."
   },
   {
     "id": 5754,
@@ -3569,8 +3569,8 @@
     "paranum": "27",
     "pali": "Sukhāya vedanāya sampayutto hetu dhammo sukhāya vedanāya sampayuttassa hetussa dhammassa hetupaccayena paccayo. (1)",
     "en": "27. A root-state associated with pleasant feeling is a condition for a root-state associated with pleasant feeling by way of root condition. (1)",
-    "pt": "27. Um dhamma que é causa associado à sensação agradável é condição para um dhamma que é causa associado à sensação agradável por meio da condição de causa. (1)",
-    "es": "27.  Un dhamma de raíz asociado con la sensación placentera es una condición para un dhamma de raíz asociado con la sensación placentera por vía de la condición de raíz. (1)"
+    "pt": "27. Um dhamma que é causa associado à vedanā agradável é condição para um dhamma que é causa associado à vedanā agradável por meio da condição de causa. (1)",
+    "es": "27.  Un dhamma de raíz asociado con la vedanā placentera es una condición para un dhamma de raíz asociado con la vedanā placentera por vía de la condición de raíz. (1)"
   },
   {
     "id": 5761,
@@ -3578,8 +3578,8 @@
     "paranum": null,
     "pali": "Dukkhāya vedanāya sampayutto hetu dhammo dukkhāya vedanāya sampayuttassa hetussa dhammassa hetupaccayena paccayo. (1)",
     "en": "A root-state associated with painful feeling is a condition for a root-state associated with painful feeling by way of root condition. (1)",
-    "pt": "Um dhamma que é causa associado à sensação dolorosa é condição para um dhamma que é causa associado à sensação dolorosa por meio da condição de causa. (1)",
-    "es": "Un dhamma de raíz asociado con la sensación dolorosa es una condición para un dhamma de raíz asociado con la sensación dolorosa por vía de la condición de raíz. (1)"
+    "pt": "Um dhamma que é causa associado à vedanā dolorosa é condição para um dhamma que é causa associado à vedanā dolorosa por meio da condição de causa. (1)",
+    "es": "Un dhamma de raíz asociado con la vedanā dolorosa es una condición para un dhamma de raíz asociado con la vedanā dolorosa por vía de la condición de raíz. (1)"
   },
   {
     "id": 5762,
@@ -3587,8 +3587,8 @@
     "paranum": null,
     "pali": "Adukkhamasukhāya vedanāya sampayutto hetu dhammo adukkhamasukhāya vedanāya sampayuttassa hetussa dhammassa hetupaccayena paccayo. (1)",
     "en": "A root-state associated with neither-painful-nor-pleasant feeling is a condition for a root-state associated with neither-painful-nor-pleasant feeling by way of root condition. (1)",
-    "pt": "Um dhamma que é causa associado à sensação nem dolorosa nem agradável é condição para um dhamma que é causa associado à sensação nem dolorosa nem agradável por meio da condição de causa. (1)",
-    "es": "Un dhamma de causa asociado con la sensación ni dolorosa ni placentera es condición, por la condición de causa, para un dhamma de causa asociado con la sensación ni dolorosa ni placentera. (1)"
+    "pt": "Um dhamma que é causa associado à vedanā nem dolorosa nem agradável é condição para um dhamma que é causa associado à vedanā nem dolorosa nem agradável por meio da condição de causa. (1)",
+    "es": "Un dhamma de causa asociado con la vedanā ni dolorosa ni placentera es condición, por la condición de causa, para un dhamma de causa asociado con la vedanā ni dolorosa ni placentera. (1)"
   },
   {
     "id": 5763,
@@ -3596,8 +3596,8 @@
     "paranum": "28",
     "pali": "Sukhāya vedanāya sampayutto hetu dhammo sukhāya vedanāya sampayuttassa hetussa dhammassa ārammaṇapaccayena paccayo… tīṇi.",
     "en": "28. A root-state associated with pleasant feeling is a condition for a root-state associated with pleasant feeling by way of object condition … three.",
-    "pt": "28. Um dhamma que é causa associado à sensação agradável é condição para um dhamma que é causa associado à sensação agradável por meio da condição de objeto... três.",
-    "es": "28.  Un dhamma de causa asociado con la sensación placentera es condición, por la condición de objeto, para un dhamma de causa asociado con la sensación placentera... tres."
+    "pt": "28. Um dhamma que é causa associado à vedanā agradável é condição para um dhamma que é causa associado à vedanā agradável por meio da condição de objeto... três.",
+    "es": "28.  Un dhamma de causa asociado con la vedanā placentera es condición, por la condición de objeto, para un dhamma de causa asociado con la vedanā placentera... tres."
   },
   {
     "id": 5764,
@@ -3605,8 +3605,8 @@
     "paranum": null,
     "pali": "Dukkhāya vedanāya sampayutto hetu dhammo dukkhāya vedanāya sampayuttassa hetussa dhammassa ārammaṇapaccayena paccayo… tīṇi.",
     "en": "A root-state associated with painful feeling is a condition for a root-state associated with painful feeling by way of object condition … three.",
-    "pt": "Um dhamma que é causa associado à sensação dolorosa é condição para um dhamma que é causa associado à sensação dolorosa por meio da condição de objeto... três.",
-    "es": "Un dhamma de causa asociado con la sensación dolorosa es condición, por la condición de objeto, para un dhamma de causa asociado con la sensación dolorosa... tres."
+    "pt": "Um dhamma que é causa associado à vedanā dolorosa é condição para um dhamma que é causa associado à vedanā dolorosa por meio da condição de objeto... três.",
+    "es": "Un dhamma de causa asociado con la vedanā dolorosa es condición, por la condición de objeto, para un dhamma de causa asociado con la vedanā dolorosa... tres."
   },
   {
     "id": 5765,
@@ -3614,8 +3614,8 @@
     "paranum": null,
     "pali": "Adukkhamasukhāya vedanāya sampayutto hetu dhammo adukkhamasukhāya vedanāya sampayuttassa hetussa dhammassa ārammaṇapaccayena paccayo… tīṇi (saṃkhittaṃ).",
     "en": "A root-state associated with neither-painful-nor-pleasant feeling is a condition for a root-state associated with neither-painful-nor-pleasant feeling by way of object condition … three. (Abridged.)",
-    "pt": "Um dhamma que é causa associado à sensação nem dolorosa nem agradável é condição para um dhamma que é causa associado à sensação nem dolorosa nem agradável por meio da condição de objeto... três. (Resumido.)",
-    "es": "Un dhamma de causa asociado con la sensación ni dolorosa ni placentera es condición, por la condición de objeto, para un dhamma de causa asociado con la sensación ni dolorosa ni placentera... tres (resumido)."
+    "pt": "Um dhamma que é causa associado à vedanā nem dolorosa nem agradável é condição para um dhamma que é causa associado à vedanā nem dolorosa nem agradável por meio da condição de objeto... três. (Resumido.)",
+    "es": "Un dhamma de causa asociado con la vedanā ni dolorosa ni placentera es condición, por la condición de objeto, para un dhamma de causa asociado con la vedanā ni dolorosa ni placentera... tres (resumido)."
   },
   {
     "id": 5766,
@@ -3659,7 +3659,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(Just as the question section in the wholesome triplet, so too should this be elaborated in detail.)",
-    "pt": "(Como na seção das perguntas da tríade dos salutares, assim deve ser detalhado.)",
+    "pt": "(Como na seção das perguntas da tríade dos kusala, assim deve ser detalhado.)",
     "es": "(Como en la sección de preguntas de la tríada de lo benéfico, así debe detallarse)."
   },
   {
@@ -3686,8 +3686,8 @@
     "paranum": "30",
     "pali": "Sukhāya vedanāya sampayuttaṃ nahetuṃ dhammaṃ paṭicca sukhāya vedanāya sampayutto nahetu dhammo uppajjati hetupaccayā. (1)",
     "en": "30. Dependent on a non-root state associated with pleasant feeling, a non-root state associated with pleasant feeling arises by way of root condition. (1)",
-    "pt": "30. Dependendo de um dhamma não-causa associado à sensação agradável, surge um dhamma não-causa associado à sensação agradável pela condição de causa. (1)",
-    "es": "30.  Dependiendo de un dhamma que no es una causa asociado con la sensación placentera, surge un dhamma que no es una causa asociado con la sensación placentera por la condición de causa. (1)"
+    "pt": "30. Dependendo de um dhamma não-causa associado à vedanā agradável, surge um dhamma não-causa associado à vedanā agradável pela condição de causa. (1)",
+    "es": "30.  Dependiendo de un dhamma que no es una causa asociado con la vedanā placentera, surge un dhamma que no es una causa asociado con la vedanā placentera por la condición de causa. (1)"
   },
   {
     "id": 5774,
@@ -3695,8 +3695,8 @@
     "paranum": null,
     "pali": "Dukkhāya vedanāya sampayuttaṃ nahetuṃ dhammaṃ paṭicca dukkhāya vedanāya sampayutto nahetu dhammo uppajjati hetupaccayā. (1)",
     "en": "Dependent on a non-root state associated with painful feeling, a non-root state associated with painful feeling arises by way of root condition. (1)",
-    "pt": "Dependendo de um dhamma não-causa associado à sensação dolorosa, surge um dhamma não-causa associado à sensação dolorosa pela condição de causa. (1)",
-    "es": "Dependiendo de un dhamma que no es una causa asociado con la sensación dolorosa, surge un dhamma que no es una causa asociado con la sensación dolorosa por la condición de causa. (1)"
+    "pt": "Dependendo de um dhamma não-causa associado à vedanā dolorosa, surge um dhamma não-causa associado à vedanā dolorosa pela condição de causa. (1)",
+    "es": "Dependiendo de un dhamma que no es una causa asociado con la vedanā dolorosa, surge un dhamma que no es una causa asociado con la vedanā dolorosa por la condición de causa. (1)"
   },
   {
     "id": 5775,
@@ -3704,8 +3704,8 @@
     "paranum": null,
     "pali": "Adukkhamasukhāya vedanāya sampayuttaṃ nahetuṃ dhammaṃ paṭicca adukkhamasukhāya vedanāya sampayutto nahetu dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "Dependent on a non-root state associated with neither-painful-nor-pleasant feeling, a non-root state associated with neither-painful-nor-pleasant feeling arises by way of root condition. (1) (Abridged.)",
-    "pt": "Dependendo de um dhamma não-causa associado à sensação nem dolorosa nem agradável, surge um dhamma não-causa associado à sensação nem dolorosa nem agradável pela condição de causa. (1) (Resumido.)",
-    "es": "Dependiendo de un dhamma que no es una causa asociado con la sensación ni dolorosa ni placentera, surge un dhamma que no es una causa asociado con la sensación ni dolorosa ni placentera por la condición de causa. (1) (Resumido)."
+    "pt": "Dependendo de um dhamma não-causa associado à vedanā nem dolorosa nem agradável, surge um dhamma não-causa associado à vedanā nem dolorosa nem agradável pela condição de causa. (1) (Resumido.)",
+    "es": "Dependiendo de un dhamma que no es una causa asociado con la vedanā ni dolorosa ni placentera, surge un dhamma que no es una causa asociado con la vedanā ni dolorosa ni placentera por la condición de causa. (1) (Resumido)."
   },
   {
     "id": 5776,
@@ -3767,8 +3767,8 @@
     "paranum": "32",
     "pali": "Sukhāya vedanāya sampayutto nahetu dhammo sukhāya vedanāya sampayuttassa nahetussa dhammassa ārammaṇapaccayena paccayo. Sukhāya vedanāya sampayutto nahetu dhammo dukkhāya vedanāya sampayuttassa nahetussa dhammassa ārammaṇapaccayena paccayo. Sukhāya vedanāya sampayutto nahetu dhammo adukkhamasukhāya vedanāya sampayuttassa nahetussa dhammassa ārammaṇapaccayena paccayo. (3)",
     "en": "32. A non-root state associated with pleasant feeling is a condition for a non-root state associated with pleasant feeling by way of object condition. A non-root state associated with pleasant feeling is a condition for a non-root state associated with painful feeling by way of object condition. A non-root state associated with pleasant feeling is a condition for a non-root state associated with neither-painful-nor-pleasant feeling by way of object condition. (3)",
-    "pt": "32. Um dhamma não-causa associado à sensação agradável é condição para um dhamma não-causa associado à sensação agradável pela condição de objeto. Um dhamma não-causa associado à sensação agradável é condição para um dhamma não-causa associado à sensação dolorosa pela condição de objeto. Um dhamma não-causa associado à sensação agradável é condição para um dhamma não-causa associado à sensação nem dolorosa nem agradável pela condição de objeto. (3)",
-    "es": "32.  Un dhamma que no es una causa asociado con la sensación placentera es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la sensación placentera. Un dhamma que no es una causa asociado con la sensación placentera es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la sensación dolorosa. Un dhamma que no es una causa asociado con la sensación placentera es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la sensación ni dolorosa ni placentera. (3)"
+    "pt": "32. Um dhamma não-causa associado à vedanā agradável é condição para um dhamma não-causa associado à vedanā agradável pela condição de objeto. Um dhamma não-causa associado à vedanā agradável é condição para um dhamma não-causa associado à vedanā dolorosa pela condição de objeto. Um dhamma não-causa associado à vedanā agradável é condição para um dhamma não-causa associado à vedanā nem dolorosa nem agradável pela condição de objeto. (3)",
+    "es": "32.  Un dhamma que no es una causa asociado con la vedanā placentera es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la vedanā placentera. Un dhamma que no es una causa asociado con la vedanā placentera es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la vedanā dolorosa. Un dhamma que no es una causa asociado con la vedanā placentera es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la vedanā ni dolorosa ni placentera. (3)"
   },
   {
     "id": 5783,
@@ -3776,8 +3776,8 @@
     "paranum": null,
     "pali": "Dukkhāya vedanāya sampayutto nahetu dhammo dukkhāya vedanāya sampayuttassa nahetussa dhammassa ārammaṇapaccayena paccayo. Dukkhāya vedanāya sampayutto nahetu dhammo sukhāya vedanāya sampayuttassa nahetussa dhammassa ārammaṇapaccayena paccayo. Dukkhāya vedanāya sampayutto nahetu dhammo adukkhamasukhāya vedanāya sampayuttassa nahetussa dhammassa ārammaṇapaccayena paccayo. (3)",
     "en": "A non-root state associated with painful feeling is a condition for a non-root state associated with painful feeling by way of object condition. A non-root state associated with painful feeling is a condition for a non-root state associated with pleasant feeling by way of object condition. A non-root state associated with painful feeling is a condition for a non-root state associated with neither-painful-nor-pleasant feeling by way of object condition. (3)",
-    "pt": "Um dhamma não-causa associado à sensação dolorosa é condição para um dhamma não-causa associado à sensação dolorosa pela condição de objeto. Um dhamma não-causa associado à sensação dolorosa é condição para um dhamma não-causa associado à sensação agradável pela condição de objeto. Um dhamma não-causa associado à sensação dolorosa é condição para um dhamma não-causa associado à sensação nem dolorosa nem agradável pela condição de objeto. (3)",
-    "es": "Un dhamma que no es una causa asociado con la sensación dolorosa es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la sensación dolorosa. Un dhamma que no es una causa asociado con la sensación dolorosa es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la sensación placentera. Un dhamma que no es una causa asociado con la sensación dolorosa es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la sensación ni dolorosa ni placentera. (3)"
+    "pt": "Um dhamma não-causa associado à vedanā dolorosa é condição para um dhamma não-causa associado à vedanā dolorosa pela condição de objeto. Um dhamma não-causa associado à vedanā dolorosa é condição para um dhamma não-causa associado à vedanā agradável pela condição de objeto. Um dhamma não-causa associado à vedanā dolorosa é condição para um dhamma não-causa associado à vedanā nem dolorosa nem agradável pela condição de objeto. (3)",
+    "es": "Un dhamma que no es una causa asociado con la vedanā dolorosa es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la vedanā dolorosa. Un dhamma que no es una causa asociado con la vedanā dolorosa es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la vedanā placentera. Un dhamma que no es una causa asociado con la vedanā dolorosa es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la vedanā ni dolorosa ni placentera. (3)"
   },
   {
     "id": 5784,
@@ -3785,8 +3785,8 @@
     "paranum": null,
     "pali": "Adukkhamasukhāya vedanāya sampayutto nahetu dhammo adukkhamasukhāya vedanāya sampayuttassa nahetussa dhammassa ārammaṇapaccayena paccayo. Adukkhamasukhāya vedanāya sampayutto nahetu dhammo sukhāya vedanāya sampayuttassa nahetussa dhammassa ārammaṇapaccayena paccayo. Adukkhamasukhāya vedanāya sampayutto nahetu dhammo dukkhāya vedanāya sampayuttassa nahetussa dhammassa ārammaṇapaccayena paccayo. (3)",
     "en": "A non-root state associated with neither-painful-nor-pleasant feeling is a condition for a non-root state associated with neither-painful-nor-pleasant feeling by way of object condition. A non-root state associated with neither-painful-nor-pleasant feeling is a condition for a non-root state associated with pleasant feeling by way of object condition. A non-root state associated with neither-painful-nor-pleasant feeling is a condition for a non-root state associated with painful feeling by way of object condition. (3)",
-    "pt": "Um dhamma não-causa associado à sensação nem dolorosa nem agradável é condição para um dhamma não-causa associado à sensação nem dolorosa nem agradável pela condição de objeto. Um dhamma não-causa associado à sensação nem dolorosa nem agradável é condição para um dhamma não-causa associado à sensação agradável pela condição de objeto. Um dhamma não-causa associado à sensação nem dolorosa nem agradável é condição para um dhamma não-causa associado à sensação dolorosa pela condição de objeto. (3)",
-    "es": "Un dhamma que no es una causa asociado con la sensación ni dolorosa ni placentera es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la sensación ni dolorosa ni placentera. Un dhamma que no es una causa asociado con la sensación ni dolorosa ni placentera es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la sensación placentera. Un dhamma que no es una causa asociado con la sensación ni dolorosa ni placentera es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la sensación dolorosa. (3)"
+    "pt": "Um dhamma não-causa associado à vedanā nem dolorosa nem agradável é condição para um dhamma não-causa associado à vedanā nem dolorosa nem agradável pela condição de objeto. Um dhamma não-causa associado à vedanā nem dolorosa nem agradável é condição para um dhamma não-causa associado à vedanā agradável pela condição de objeto. Um dhamma não-causa associado à vedanā nem dolorosa nem agradável é condição para um dhamma não-causa associado à vedanā dolorosa pela condição de objeto. (3)",
+    "es": "Un dhamma que no es una causa asociado con la vedanā ni dolorosa ni placentera es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la vedanā ni dolorosa ni placentera. Un dhamma que no es una causa asociado con la vedanā ni dolorosa ni placentera es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la vedanā placentera. Un dhamma que no es una causa asociado con la vedanā ni dolorosa ni placentera es condición, por la condición de objeto, para un dhamma que no es una causa asociado con la vedanā dolorosa. (3)"
   },
   {
     "id": 5785,
@@ -3794,8 +3794,8 @@
     "paranum": "33",
     "pali": "Sukhāya vedanāya sampayutto nahetu dhammo sukhāya vedanāya sampayuttassa nahetussa dhammassa adhipatipaccayena paccayo. Sukhāya vedanāya sampayutto nahetu dhammo adukkhamasukhāya vedanāya sampayuttassa nahetussa dhammassa adhipatipaccayena paccayo. (2)",
     "en": "33. A non-root state associated with pleasant feeling is a condition for a non-root state associated with pleasant feeling by way of dominance condition. A non-root state associated with pleasant feeling is a condition for a non-root state associated with neither-painful-nor-pleasant feeling by way of dominance condition. (2)",
-    "pt": "33. Um dhamma não-causa associado à sensação agradável é condição para um dhamma não-causa associado à sensação agradável pela condição de predominância. Um dhamma não-causa associado à sensação agradável é condição para um dhamma não-causa associado à sensação nem dolorosa nem agradável pela condição de predominância. (2)",
-    "es": "33.  Un dhamma que no es una causa asociado con la sensación placentera es condición, por la condición de predominio, para un dhamma que no es una causa asociado con la sensación placentera. Un dhamma que no es una causa asociado con la sensación placentera es condición, por la condición de predominio, para un dhamma que no es una causa asociado con la sensación ni dolorosa ni placentera. (2)"
+    "pt": "33. Um dhamma não-causa associado à vedanā agradável é condição para um dhamma não-causa associado à vedanā agradável pela condição de predominância. Um dhamma não-causa associado à vedanā agradável é condição para um dhamma não-causa associado à vedanā nem dolorosa nem agradável pela condição de predominância. (2)",
+    "es": "33.  Un dhamma que no es una causa asociado con la vedanā placentera es condición, por la condición de predominio, para un dhamma que no es una causa asociado con la vedanā placentera. Un dhamma que no es una causa asociado con la vedanā placentera es condición, por la condición de predominio, para un dhamma que no es una causa asociado con la vedanā ni dolorosa ni placentera. (2)"
   },
   {
     "id": 5786,
@@ -3803,8 +3803,8 @@
     "paranum": null,
     "pali": "Dukkhāya vedanāya sampayutto nahetu dhammo dukkhāya vedanāya sampayuttassa nahetussa dhammassa adhipatipaccayena paccayo. (1)",
     "en": "A non-root state associated with painful feeling is a condition for a non-root state associated with painful feeling by way of dominance condition. (1)",
-    "pt": "Um dhamma não-causa associado à sensação dolorosa é condição para um dhamma não-causa associado à sensação dolorosa pela condição de predominância. (1)",
-    "es": "Un dhamma que no es una causa asociado con la sensación dolorosa es condición, por la condición de predominio, para un dhamma que no es una causa asociado con la sensación dolorosa. (1)"
+    "pt": "Um dhamma não-causa associado à vedanā dolorosa é condição para um dhamma não-causa associado à vedanā dolorosa pela condição de predominância. (1)",
+    "es": "Un dhamma que no es una causa asociado con la vedanā dolorosa es condición, por la condición de predominio, para un dhamma que no es una causa asociado con la vedanā dolorosa. (1)"
   },
   {
     "id": 5787,
@@ -3812,8 +3812,8 @@
     "paranum": null,
     "pali": "Adukkhamasukhāya vedanāya sampayutto nahetu dhammo adukkhamasukhāya vedanāya sampayuttassa nahetussa dhammassa adhipatipaccayena paccayo. Adukkhamasukhāya vedanāya sampayutto nahetu dhammo sukhāya vedanāya sampayuttassa nahetussa dhammassa adhipatipaccayena paccayo. (2)",
     "en": "A non-root state associated with neither-painful-nor-pleasant feeling is a condition for a non-root state associated with neither-painful-nor-pleasant feeling by way of dominance condition. A non-root state associated with neither-painful-nor-pleasant feeling is a condition for a non-root state associated with pleasant feeling by way of dominance condition. (2)",
-    "pt": "Um dhamma não-causa associado à sensação nem dolorosa nem agradável é condição para um dhamma não-causa associado à sensação nem dolorosa nem agradável pela condição de predominância. Um dhamma não-causa associado à sensação nem dolorosa nem agradável é condição para um dhamma não-causa associado à sensação agradável pela condição de predominância. (2)",
-    "es": "Un dhamma que no es una causa asociado con la sensación ni dolorosa ni placentera es condición, por la condición de predominio, para un dhamma que no es una causa asociado con la sensación ni dolorosa ni placentera. Un dhamma que no es una causa asociado con la sensación ni dolorosa ni placentera es condición, por la condición de predominio, para un dhamma que no es una causa asociado con la sensación placentera. (2)"
+    "pt": "Um dhamma não-causa associado à vedanā nem dolorosa nem agradável é condição para um dhamma não-causa associado à vedanā nem dolorosa nem agradável pela condição de predominância. Um dhamma não-causa associado à vedanā nem dolorosa nem agradável é condição para um dhamma não-causa associado à vedanā agradável pela condição de predominância. (2)",
+    "es": "Un dhamma que no es una causa asociado con la vedanā ni dolorosa ni placentera es condición, por la condición de predominio, para un dhamma que no es una causa asociado con la vedanā ni dolorosa ni placentera. Un dhamma que no es una causa asociado con la vedanā ni dolorosa ni placentera es condición, por la condición de predominio, para un dhamma que no es una causa asociado con la vedanā placentera. (2)"
   },
   {
     "id": 5788,
@@ -3830,8 +3830,8 @@
     "paranum": "34",
     "pali": "Sukhāya vedanāya sampayutto nahetu dhammo sukhāya vedanāya sampayuttassa nahetussa dhammassa anantarapaccayena paccayo… dve.",
     "en": "34. A non-root state associated with pleasant feeling is a condition for a non-root state associated with pleasant feeling by way of contiguity condition... two.",
-    "pt": "34. Um dhamma não-causa associado à sensação agradável é condição para um dhamma não-causa associado à sensação agradável pela condição de proximidade... dois.",
-    "es": "34.  Un dhamma que no es una causa asociado con la sensación placentera es condición, por la condición de contigüidad, para un dhamma que no es una causa asociado con la sensación placentera... dos."
+    "pt": "34. Um dhamma não-causa associado à vedanā agradável é condição para um dhamma não-causa associado à vedanā agradável pela condição de proximidade... dois.",
+    "es": "34.  Un dhamma que no es una causa asociado con la vedanā placentera es condición, por la condición de contigüidad, para un dhamma que no es una causa asociado con la vedanā placentera... dos."
   },
   {
     "id": 5790,
@@ -3839,8 +3839,8 @@
     "paranum": null,
     "pali": "Dukkhāya vedanāya sampayutto nahetu dhammo dukkhāya vedanāya sampayuttassa nahetussa dhammassa anantarapaccayena paccayo… dve.",
     "en": "A non-root state associated with painful feeling is a condition for a non-root state associated with painful feeling by way of contiguity condition... two.",
-    "pt": "Um dhamma não-causa associado à sensação dolorosa é condição para um dhamma não-causa associado à sensação dolorosa pela condição de proximidade... dois.",
-    "es": "Un dhamma que no es una causa asociado con la sensación dolorosa es condición, por la condición de contigüidad, para un dhamma que no es una causa asociado con la sensación dolorosa... dos."
+    "pt": "Um dhamma não-causa associado à vedanā dolorosa é condição para um dhamma não-causa associado à vedanā dolorosa pela condição de proximidade... dois.",
+    "es": "Un dhamma que no es una causa asociado con la vedanā dolorosa es condición, por la condición de contigüidad, para un dhamma que no es una causa asociado con la vedanā dolorosa... dos."
   },
   {
     "id": 5791,
@@ -3848,8 +3848,8 @@
     "paranum": null,
     "pali": "Adukkhamasukhāya vedanāya sampayutto nahetu dhammo adukkhamasukhāya vedanāya sampayuttassa nahetussa dhammassa anantarapaccayena paccayo… tīṇi…pe….",
     "en": "A non-root state associated with neither-painful-nor-pleasant feeling is a condition for a non-root state associated with neither-painful-nor-pleasant feeling by way of contiguity condition... three... etc.",
-    "pt": "Um dhamma não-causa associado à sensação nem dolorosa nem agradável é condição para um dhamma não-causa associado à sensação nem dolorosa nem agradável pela condição de proximidade... três...",
-    "es": "Un dhamma que no es una causa asociado con la sensación ni dolorosa ni placentera es condición, por la condición de contigüidad, para un dhamma que no es una causa asociado con la sensación ni dolorosa ni placentera... tres... pe...."
+    "pt": "Um dhamma não-causa associado à vedanā nem dolorosa nem agradável é condição para um dhamma não-causa associado à vedanā nem dolorosa nem agradável pela condição de proximidade... três...",
+    "es": "Un dhamma que no es una causa asociado con la vedanā ni dolorosa ni placentera es condición, por la condición de contigüidad, para un dhamma que no es una causa asociado con la vedanā ni dolorosa ni placentera... tres... pe...."
   },
   {
     "id": 5792,
@@ -3857,8 +3857,8 @@
     "paranum": "35",
     "pali": "Sukhāya vedanāya sampayutto nahetu dhammo sukhāya vedanāya sampayuttassa nahetussa dhammassa upanissayapaccayena paccayo… tīṇi.",
     "en": "35. A non-root state associated with pleasant feeling is a condition for a non-root state associated with pleasant feeling by way of decisive support condition... three.",
-    "pt": "35. Um dhamma não-causa associado à sensação agradável é condição para um dhamma não-causa associado à sensação agradável pela condição de dependência decisiva... três.",
-    "es": "35.  Un dhamma que no es una causa, asociado con una sensación de placer, es una condición para un dhamma que no es una causa, asociado con una sensación de placer, por la condición de apoyo decisivo... tres."
+    "pt": "35. Um dhamma não-causa associado à vedanā agradável é condição para um dhamma não-causa associado à vedanā agradável pela condição de dependência decisiva... três.",
+    "es": "35.  Un dhamma que no es una causa, asociado con una vedanā de placer, es una condición para un dhamma que no es una causa, asociado con una vedanā de placer, por la condición de apoyo decisivo... tres."
   },
   {
     "id": 5793,
@@ -3866,8 +3866,8 @@
     "paranum": null,
     "pali": "Dukkhāya vedanāya sampayutto nahetu dhammo dukkhāya vedanāya sampayuttassa nahetussa dhammassa upanissayapaccayena paccayo… tīṇi.",
     "en": "A non-root state associated with painful feeling is a condition for a non-root state associated with painful feeling by way of decisive support condition... three.",
-    "pt": "Um dhamma não-causa associado à sensação dolorosa é condição para um dhamma não-causa associado à sensação dolorosa pela condição de dependência decisiva... três.",
-    "es": "Un dhamma que no es una causa, asociado con una sensación de dolor, es una condición para un dhamma que no es una causa, asociado con una sensación de dolor, por la condición de apoyo decisivo... tres."
+    "pt": "Um dhamma não-causa associado à vedanā dolorosa é condição para um dhamma não-causa associado à vedanā dolorosa pela condição de dependência decisiva... três.",
+    "es": "Un dhamma que no es una causa, asociado con una vedanā de dolor, es una condición para un dhamma que no es una causa, asociado con una vedanā de dolor, por la condición de apoyo decisivo... tres."
   },
   {
     "id": 5794,
@@ -3875,8 +3875,8 @@
     "paranum": null,
     "pali": "Adukkhamasukhāya vedanāya sampayutto nahetu dhammo adukkhamasukhāya vedanāya sampayuttassa nahetussa dhammassa upanissayapaccayena paccayo… tīṇi (saṃkhittaṃ).",
     "en": "A non-root state associated with neither-painful-nor-pleasant feeling is a condition for a non-root state associated with neither-painful-nor-pleasant feeling by way of decisive support condition... three (abridged).",
-    "pt": "Um dhamma não-causa associado à sensação nem dolorosa nem agradável é condição para um dhamma não-causa associado à sensação nem dolorosa nem agradável pela condição de dependência decisiva... três (resumido).",
-    "es": "Un dhamma que no es una causa, asociado con una sensación ni dolorosa ni placentera, es una condición para un dhamma que no es una causa, asociado con una sensación ni dolorosa ni placentera, por la condición de apoyo decisivo... tres (resumido)."
+    "pt": "Um dhamma não-causa associado à vedanā nem dolorosa nem agradável é condição para um dhamma não-causa associado à vedanā nem dolorosa nem agradável pela condição de dependência decisiva... três (resumido).",
+    "es": "Un dhamma que no es una causa, asociado con una vedanā ni dolorosa ni placentera, es una condición para un dhamma que no es una causa, asociado con una vedanā ni dolorosa ni placentera, por la condición de apoyo decisivo... tres (resumido)."
   },
   {
     "id": 5795,
@@ -3920,7 +3920,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(As in the Question Section of the Wholesome Triad, so it should be elaborated in detail.)",
-    "pt": "(Como na seção das perguntas da tríade dos salutares, assim deve ser detalhado.)",
+    "pt": "(Como na seção das perguntas da tríade dos kusala, assim deve ser detalhado.)",
     "es": "(Como en el capítulo de preguntas de la tríada de lo benéfico, así debe detallarse)."
   },
   {
@@ -4145,7 +4145,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(As in the Question Section of the Wholesome Triad, so it should be elaborated in detail.)",
-    "pt": "(Como na seção das perguntas da tríade dos salutares, assim deve ser detalhado.)",
+    "pt": "(Como na seção das perguntas da tríade dos kusala, assim deve ser detalhado.)",
     "es": "(Como la sección de preguntas en el triplete de lo benéfico, así debe ser expandido)."
   },
   {
@@ -4397,7 +4397,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in the same way as the question section in the Wholesome Triad.)",
-    "pt": "(Assim como na Seção das Perguntas da tríade dos dhammas benéficos, deve ser detalhado.)",
+    "pt": "(Assim como na Seção das Perguntas da tríade dos dhammas kusala, deve ser detalhado.)",
     "es": "(Al igual que en la sección de preguntas del triplete de lo benéfico, así debe expandirse)."
   },
   {
@@ -4433,8 +4433,8 @@
     "paranum": "51",
     "pali": "Upādinnupādāniyaṃ hetuṃ dhammaṃ paṭicca upādinnupādāniyo hetu dhammo uppajjati hetupaccayā. (1)",
     "en": "51. Dependent on a root-state that is clung to and fuel for clinging, a root-state that is clung to and fuel for clinging arises by way of root condition. (1)",
-    "pt": "51. Em dependência de um dhamma que é apropriado e propício ao apego e que é uma causa, surge um dhamma que é apropriado e propício ao apego e que é uma causa, devido à condição de causa. (1)",
-    "es": "51.  En dependencia de un dhamma de raíz que es adquirido y sujeto a apego, surge un dhamma de raíz adquirido y sujeto a apego por la condición de raíz. (1)"
+    "pt": "51. Em dependência de um dhamma que é apropriado e propício ao upādāna e que é uma causa, surge um dhamma que é apropriado e propício ao upādāna e que é uma causa, devido à condição de causa. (1)",
+    "es": "51.  En dependencia de un dhamma de raíz que es adquirido y sujeto a upādāna, surge un dhamma de raíz adquirido y sujeto a upādāna por la condición de raíz. (1)"
   },
   {
     "id": 5857,
@@ -4442,8 +4442,8 @@
     "paranum": null,
     "pali": "Anupādinnupādāniyaṃ hetuṃ dhammaṃ paṭicca anupādinnupādāniyo hetu dhammo uppajjati hetupaccayā. (1)",
     "en": "Dependent on a root-state that is not clung to but is fuel for clinging, a root-state that is not clung to but is fuel for clinging arises by way of root condition. (1)",
-    "pt": "Em dependência de um dhamma que não é apropriado mas é propício ao apego e que é uma causa, surge um dhamma que não é apropriado mas é propício ao apego e que é uma causa, devido à condição de causa. (1)",
-    "es": "En dependencia de un dhamma de raíz que no es adquirido pero es sujeto a apego, surge un dhamma de raíz que no es adquirido pero es sujeto a apego por la condición de raíz. (1)"
+    "pt": "Em dependência de um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa, surge um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa, devido à condição de causa. (1)",
+    "es": "En dependencia de un dhamma de raíz que no es adquirido pero es sujeto a upādāna, surge un dhamma de raíz que no es adquirido pero es sujeto a upādāna por la condición de raíz. (1)"
   },
   {
     "id": 5858,
@@ -4451,8 +4451,8 @@
     "paranum": null,
     "pali": "Anupādinnaanupādāniyaṃ hetuṃ dhammaṃ paṭicca anupādinnaanupādāniyo hetu dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "Dependent on a root-state that is not clung to and not fuel for clinging, a root-state that is not clung to and not fuel for clinging arises by way of root condition. (1) (In brief.)",
-    "pt": "Em dependência de um dhamma que não é apropriado nem propício ao apego e que é uma causa, surge um dhamma que não é apropriado nem propício ao apego e que é uma causa, devido à condição de causa. (1) (Resumido.)",
-    "es": "En dependencia de un dhamma de raíz que no es adquirido ni sujeto a apego, surge un dhamma de raíz que no es adquirido ni sujeto a apego por la condición de raíz. (1) (Resumido)."
+    "pt": "Em dependência de um dhamma que não é apropriado nem propício ao upādāna e que é uma causa, surge um dhamma que não é apropriado nem propício ao upādāna e que é uma causa, devido à condição de causa. (1) (Resumido.)",
+    "es": "En dependencia de un dhamma de raíz que no es adquirido ni sujeto a upādāna, surge un dhamma de raíz que no es adquirido ni sujeto a upādāna por la condición de raíz. (1) (Resumido)."
   },
   {
     "id": 5859,
@@ -4496,8 +4496,8 @@
     "paranum": "53",
     "pali": "Upādinnupādāniyo hetu dhammo upādinnupādāniyassa hetussa dhammassa hetupaccayena paccayo. (1)",
     "en": "53. A root-state that is clung to and fuel for clinging is a condition for a root-state that is clung to and fuel for clinging by way of root condition. (1)",
-    "pt": "53. Um dhamma que é apropriado e propício ao apego e que é uma causa é condição para um dhamma que é apropriado e propício ao apego e que é uma causa por meio da condição de causa. (1)",
-    "es": "53.  Un dhamma de raíz adquirido y sujeto a apego es condición para un dhamma de raíz adquirido y sujeto a apego por la condición de raíz. (1)"
+    "pt": "53. Um dhamma que é apropriado e propício ao upādāna e que é uma causa é condição para um dhamma que é apropriado e propício ao upādāna e que é uma causa por meio da condição de causa. (1)",
+    "es": "53.  Un dhamma de raíz adquirido y sujeto a upādāna es condición para un dhamma de raíz adquirido y sujeto a upādāna por la condición de raíz. (1)"
   },
   {
     "id": 5864,
@@ -4505,8 +4505,8 @@
     "paranum": null,
     "pali": "Anupādinnupādāniyo hetu dhammo anupādinnupādāniyassa hetussa dhammassa hetupaccayena paccayo. (1)",
     "en": "A root-state that is not clung to but is fuel for clinging is a condition for a root-state that is not clung to but is fuel for clinging by way of root condition. (1)",
-    "pt": "Um dhamma que não é apropriado mas é propício ao apego e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao apego e que é uma causa por meio da condição de causa. (1)",
-    "es": "Un dhamma de raíz no adquirido pero sujeto a apego es condición para un dhamma de raíz no adquirido pero sujeto a apego por la condición de raíz. (1)"
+    "pt": "Um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa por meio da condição de causa. (1)",
+    "es": "Un dhamma de raíz no adquirido pero sujeto a upādāna es condición para un dhamma de raíz no adquirido pero sujeto a upādāna por la condición de raíz. (1)"
   },
   {
     "id": 5865,
@@ -4514,8 +4514,8 @@
     "paranum": null,
     "pali": "Anupādinnaanupādāniyo hetu dhammo anupādinnaanupādāniyassa hetussa dhammassa hetupaccayena paccayo. (1)",
     "en": "A root-state that is not clung to and not fuel for clinging is a condition for a root-state that is not clung to and not fuel for clinging by way of root condition. (1)",
-    "pt": "Um dhamma que não é apropriado nem propício ao apego e que é uma causa é condição para um dhamma que não é apropriado nem propício ao apego e que é uma causa por meio da condição de causa. (1)",
-    "es": "Un dhamma de raíz no adquirido ni sujeto a apego es condición para un dhamma de raíz no adquirido ni sujeto a apego por la condición de raíz. (1)"
+    "pt": "Um dhamma que não é apropriado nem propício ao upādāna e que é uma causa é condição para um dhamma que não é apropriado nem propício ao upādāna e que é uma causa por meio da condição de causa. (1)",
+    "es": "Un dhamma de raíz no adquirido ni sujeto a upādāna es condición para un dhamma de raíz no adquirido ni sujeto a upādāna por la condición de raíz. (1)"
   },
   {
     "id": 5866,
@@ -4523,8 +4523,8 @@
     "paranum": "54",
     "pali": "Upādinnupādāniyo hetu dhammo upādinnupādāniyassa hetussa dhammassa ārammaṇapaccayena paccayo. Upādinnupādāniyo hetu dhammo anupādinnupādāniyassa hetussa dhammassa ārammaṇapaccayena paccayo. (2)",
     "en": "54. A root-state that is clung to and fuel for clinging is a condition for a root-state that is clung to and fuel for clinging by way of object condition. A root-state that is clung to and fuel for clinging is a condition for a root-state that is not clung to but is fuel for clinging by way of object condition. (2)",
-    "pt": "54. Um dhamma que é apropriado e propício ao apego e que é uma causa é condição para um dhamma que é apropriado e propício ao apego e que é uma causa por meio da condição de objeto. Um dhamma que é apropriado e propício ao apego e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao apego e que é uma causa por meio da condição de objeto. (2)",
-    "es": "54.  Un dhamma de raíz adquirido y sujeto a apego es condición para un dhamma de raíz adquirido y sujeto a apego por la condición de objeto. Un dhamma de raíz adquirido y sujeto a apego es condición para un dhamma de raíz no adquirido pero sujeto a apego por la condición de objeto. (2)"
+    "pt": "54. Um dhamma que é apropriado e propício ao upādāna e que é uma causa é condição para um dhamma que é apropriado e propício ao upādāna e que é uma causa por meio da condição de objeto. Um dhamma que é apropriado e propício ao upādāna e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa por meio da condição de objeto. (2)",
+    "es": "54.  Un dhamma de raíz adquirido y sujeto a upādāna es condición para un dhamma de raíz adquirido y sujeto a upādāna por la condición de objeto. Un dhamma de raíz adquirido y sujeto a upādāna es condición para un dhamma de raíz no adquirido pero sujeto a upādāna por la condición de objeto. (2)"
   },
   {
     "id": 5867,
@@ -4532,8 +4532,8 @@
     "paranum": null,
     "pali": "Anupādinnupādāniyo hetu dhammo anupādinnupādāniyassa hetussa dhammassa ārammaṇapaccayena paccayo. Anupādinnupādāniyo hetu dhammo upādinnupādāniyassa hetussa dhammassa ārammaṇapaccayena paccayo. (2)",
     "en": "A root-state that is not clung to but is fuel for clinging is a condition for a root-state that is not clung to but is fuel for clinging by way of object condition. A root-state that is not clung to but is fuel for clinging is a condition for a root-state that is clung to and fuel for clinging by way of object condition. (2)",
-    "pt": "Um dhamma que não é apropriado mas é propício ao apego e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao apego e que é uma causa por meio da condição de objeto. Um dhamma que não é apropriado mas é propício ao apego e que é uma causa é condição para um dhamma que é apropriado e propício ao apego e que é uma causa por meio da condição de objeto. (2)",
-    "es": "Un dhamma de raíz no adquirido pero sujeto a apego es condición para un dhamma de raíz no adquirido pero sujeto a apego por la condición de objeto. Un dhamma de raíz no adquirido pero sujeto a apego es condición para un dhamma de raíz adquirido y sujeto a apego por la condición de objeto. (2)"
+    "pt": "Um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa por meio da condição de objeto. Um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa é condição para um dhamma que é apropriado e propício ao upādāna e que é uma causa por meio da condição de objeto. (2)",
+    "es": "Un dhamma de raíz no adquirido pero sujeto a upādāna es condición para un dhamma de raíz no adquirido pero sujeto a upādāna por la condición de objeto. Un dhamma de raíz no adquirido pero sujeto a upādāna es condición para un dhamma de raíz adquirido y sujeto a upādāna por la condición de objeto. (2)"
   },
   {
     "id": 5868,
@@ -4541,8 +4541,8 @@
     "paranum": null,
     "pali": "Anupādinnaanupādāniyo hetu dhammo anupādinnupādāniyassa hetussa dhammassa ārammaṇapaccayena paccayo. (1)",
     "en": "A root-state that is not clung to and not fuel for clinging is a condition for a root-state that is not clung to but is fuel for clinging by way of object condition. (1)",
-    "pt": "Um dhamma que não é apropriado nem propício ao apego e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao apego e que é uma causa por meio da condição de objeto. (1)",
-    "es": "Un dhamma de raíz no adquirido ni sujeto a apego es condición para un dhamma de raíz no adquirido pero sujeto a apego por la condición de objeto. (1)"
+    "pt": "Um dhamma que não é apropriado nem propício ao upādāna e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa por meio da condição de objeto. (1)",
+    "es": "Un dhamma de raíz no adquirido ni sujeto a upādāna es condición para un dhamma de raíz no adquirido pero sujeto a upādāna por la condición de objeto. (1)"
   },
   {
     "id": 5869,
@@ -4550,8 +4550,8 @@
     "paranum": "55",
     "pali": "Upādinnupādāniyo hetu dhammo anupādinnupādāniyassa hetussa dhammassa adhipatipaccayena paccayo. (1)",
     "en": "55. A root-phenomenon that is clung to and fuel for clinging is a condition for a root-phenomenon that is not clung to but is fuel for clinging by way of dominance condition. (1)",
-    "pt": "55. Um dhamma que é apropriado e propício ao apego e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao apego e que é uma causa por meio da condição de predominância. (1)",
-    "es": "55.  Un dhamma de raíz adquirido y sujeto a apego es condición para un dhamma de raíz no adquirido pero sujeto a apego por la condición de predominio. (1)"
+    "pt": "55. Um dhamma que é apropriado e propício ao upādāna e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa por meio da condição de predominância. (1)",
+    "es": "55.  Un dhamma de raíz adquirido y sujeto a upādāna es condición para un dhamma de raíz no adquirido pero sujeto a upādāna por la condición de predominio. (1)"
   },
   {
     "id": 5870,
@@ -4559,8 +4559,8 @@
     "paranum": null,
     "pali": "Anupādinnupādāniyo hetu dhammo anupādinnupādāniyassa hetussa dhammassa adhipatipaccayena paccayo. (1)",
     "en": "A root-phenomenon that is not clung to but is fuel for clinging is a condition for a root-phenomenon that is not clung to but is fuel for clinging by way of dominance condition. (1)",
-    "pt": "Um dhamma que não é apropriado mas é propício ao apego e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao apego e que é uma causa por meio da condição de predominância. (1)",
-    "es": "Un dhamma de raíz no adquirido pero sujeto a apego es condición para un dhamma de raíz no adquirido pero sujeto a apego por la condición de predominio. (1)"
+    "pt": "Um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa por meio da condição de predominância. (1)",
+    "es": "Un dhamma de raíz no adquirido pero sujeto a upādāna es condición para un dhamma de raíz no adquirido pero sujeto a upādāna por la condición de predominio. (1)"
   },
   {
     "id": 5871,
@@ -4568,8 +4568,8 @@
     "paranum": null,
     "pali": "Anupādinnaanupādāniyo hetu dhammo anupādinnaanupādāniyassa hetussa dhammassa adhipatipaccayena paccayo. Anupādinnaanupādāniyo hetu dhammo anupādinnupādāniyassa hetussa dhammassa adhipatipaccayena paccayo. (1)",
     "en": "A root-phenomenon that is not clung to and not fuel for clinging is a condition for a root-phenomenon that is not clung to and not fuel for clinging by way of dominance condition. A root-phenomenon that is not clung to and not fuel for clinging is a condition for a root-phenomenon that is not clung to but is fuel for clinging by way of dominance condition. (1)",
-    "pt": "Um dhamma que não é apropriado nem propício ao apego e que é uma causa é condição para um dhamma que não é apropriado nem propício ao apego e que é uma causa por meio da condição de predominância. Um dhamma que não é apropriado nem propício ao apego e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao apego e que é uma causa por meio da condição de predominância. (1)",
-    "es": "Un dhamma de raíz no adquirido ni sujeto a apego es condición para un dhamma de raíz no adquirido ni sujeto a apego por la condición de predominio. Un dhamma de raíz no adquirido ni sujeto a apego es condición para un dhamma de raíz no adquirido pero sujeto a apego por la condición de predominio. (1)"
+    "pt": "Um dhamma que não é apropriado nem propício ao upādāna e que é uma causa é condição para um dhamma que não é apropriado nem propício ao upādāna e que é uma causa por meio da condição de predominância. Um dhamma que não é apropriado nem propício ao upādāna e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa por meio da condição de predominância. (1)",
+    "es": "Un dhamma de raíz no adquirido ni sujeto a upādāna es condición para un dhamma de raíz no adquirido ni sujeto a upādāna por la condición de predominio. Un dhamma de raíz no adquirido ni sujeto a upādāna es condición para un dhamma de raíz no adquirido pero sujeto a upādāna por la condición de predominio. (1)"
   },
   {
     "id": 5872,
@@ -4586,8 +4586,8 @@
     "paranum": "56",
     "pali": "Upādinnupādāniyo hetu dhammo upādinnupādāniyassa hetussa dhammassa anantarapaccayena paccayo. (1)",
     "en": "56. A root-phenomenon that is clung to and fuel for clinging is a condition for a root-phenomenon that is clung to and fuel for clinging by way of contiguity condition. (1)",
-    "pt": "56. Um dhamma que é apropriado e propício ao apego e que é uma causa é condição para um dhamma que é apropriado e propício ao apego e que é uma causa por meio da condição de proximidade. (1)",
-    "es": "56.  Un dhamma de raíz adquirido y sujeto a apego es condición para un dhamma de raíz adquirido y sujeto a apego por la condición de proximidad. (1)"
+    "pt": "56. Um dhamma que é apropriado e propício ao upādāna e que é uma causa é condição para um dhamma que é apropriado e propício ao upādāna e que é uma causa por meio da condição de proximidade. (1)",
+    "es": "56.  Un dhamma de raíz adquirido y sujeto a upādāna es condición para un dhamma de raíz adquirido y sujeto a upādāna por la condición de proximidad. (1)"
   },
   {
     "id": 5874,
@@ -4595,8 +4595,8 @@
     "paranum": null,
     "pali": "Anupādinnupādāniyo hetu dhammo anupādinnupādāniyassa hetussa dhammassa anantarapaccayena paccayo… tīṇi.",
     "en": "A root-phenomenon that is not clung to but is fuel for clinging is a condition for a root-phenomenon that is not clung to but is fuel for clinging by way of contiguity condition… three.",
-    "pt": "Um dhamma que não é apropriado mas é propício ao apego e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao apego e que é uma causa por meio da condição de proximidade... três.",
-    "es": "Un dhamma de raíz no adquirido pero sujeto a apego es condición para un dhamma de raíz no adquirido pero sujeto a apego por la condición de proximidad... tres."
+    "pt": "Um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa por meio da condição de proximidade... três.",
+    "es": "Un dhamma de raíz no adquirido pero sujeto a upādāna es condición para un dhamma de raíz no adquirido pero sujeto a upādāna por la condición de proximidad... tres."
   },
   {
     "id": 5875,
@@ -4604,8 +4604,8 @@
     "paranum": null,
     "pali": "Anupādinnaanupādāniyo hetu dhammo anupādinnaanupādāniyassa hetussa dhammassa anantarapaccayena paccayo. Anupādinnaanupādāniyo hetu dhammo upādinnupādāniyassa hetussa dhammassa anantarapaccayena paccayo…pe…. (2)",
     "en": "A root-phenomenon that is not clung to and not fuel for clinging is a condition for a root-phenomenon that is not clung to and not fuel for clinging by way of contiguity condition. A root-phenomenon that is not clung to and not fuel for clinging is a condition for a root-phenomenon that is clung to and fuel for clinging by way of contiguity condition …pe… (2)",
-    "pt": "Um dhamma que não é apropriado nem propício ao apego e que é uma causa é condição para um dhamma que não é apropriado nem propício ao apego e que é uma causa por meio da condição de proximidade. Um dhamma que não é apropriado nem propício ao apego e que é uma causa é condição para um dhamma que é apropriado e propício ao apego e que é uma causa por meio da condição de proximidade... pe... (2)",
-    "es": "Un dhamma de raíz no adquirido ni sujeto a apego es condición para un dhamma de raíz no adquirido ni sujeto a apego por la condición de proximidad. Un dhamma de raíz no adquirido ni sujeto a apego es condición para un dhamma de raíz adquirido y sujeto a apego por la condición de proximidad... y así sucesivamente... (2)"
+    "pt": "Um dhamma que não é apropriado nem propício ao upādāna e que é uma causa é condição para um dhamma que não é apropriado nem propício ao upādāna e que é uma causa por meio da condição de proximidade. Um dhamma que não é apropriado nem propício ao upādāna e que é uma causa é condição para um dhamma que é apropriado e propício ao upādāna e que é uma causa por meio da condição de proximidade... pe... (2)",
+    "es": "Un dhamma de raíz no adquirido ni sujeto a upādāna es condición para un dhamma de raíz no adquirido ni sujeto a upādāna por la condición de proximidad. Un dhamma de raíz no adquirido ni sujeto a upādāna es condición para un dhamma de raíz adquirido y sujeto a upādāna por la condición de proximidad... y así sucesivamente... (2)"
   },
   {
     "id": 5876,
@@ -4613,8 +4613,8 @@
     "paranum": "57",
     "pali": "Upādinnupādāniyo hetu dhammo upādinnupādāniyassa hetussa dhammassa upanissayapaccayena paccayo. Upādinnupādāniyo hetu dhammo anupādinnupādāniyassa hetussa dhammassa upanissayapaccayena paccayo. Upādinnupādāniyo hetu dhammo anupādinnaanupādāniyassa hetussa dhammassa upanissayapaccayena paccayo. (3)",
     "en": "57. A root-phenomenon that is clung to and fuel for clinging is a condition for a root-phenomenon that is clung to and fuel for clinging by way of decisive support condition. A root-phenomenon that is clung to and fuel for clinging is a condition for a root-phenomenon that is not clung to but is fuel for clinging by way of decisive support condition. A root-phenomenon that is clung to and fuel for clinging is a condition for a root-phenomenon that is not clung to and not fuel for clinging by way of decisive support condition. (3)",
-    "pt": "57. Um dhamma que é apropriado e propício ao apego e que é uma causa é condição para um dhamma que é apropriado e propício ao apego e que é uma causa por meio da condição de forte apoio. Um dhamma que é apropriado e propício ao apego e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao apego e que é uma causa por meio da condição de forte apoio. Um dhamma que é apropriado e propício ao apego e que é uma causa é condição para um dhamma que não é apropriado nem propício ao apego e que é uma causa por meio da condição de forte apoio. (3)",
-    "es": "57.  Un dhamma de raíz adquirido y sujeto a apego es condición para un dhamma de raíz adquirido y sujeto a apego por la condición de apoyo decisivo. Un dhamma de raíz adquirido y sujeto a apego es condición para un dhamma de raíz no adquirido pero sujeto a apego por la condición de apoyo decisivo. Un dhamma de raíz adquirido y sujeto a apego es condición para un dhamma de raíz no adquirido ni sujeto a apego por la condición de apoyo decisivo. (3)"
+    "pt": "57. Um dhamma que é apropriado e propício ao upādāna e que é uma causa é condição para um dhamma que é apropriado e propício ao upādāna e que é uma causa por meio da condição de forte apoio. Um dhamma que é apropriado e propício ao upādāna e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa por meio da condição de forte apoio. Um dhamma que é apropriado e propício ao upādāna e que é uma causa é condição para um dhamma que não é apropriado nem propício ao upādāna e que é uma causa por meio da condição de forte apoio. (3)",
+    "es": "57.  Un dhamma de raíz adquirido y sujeto a upādāna es condición para un dhamma de raíz adquirido y sujeto a upādāna por la condición de apoyo decisivo. Un dhamma de raíz adquirido y sujeto a upādāna es condición para un dhamma de raíz no adquirido pero sujeto a upādāna por la condición de apoyo decisivo. Un dhamma de raíz adquirido y sujeto a upādāna es condición para un dhamma de raíz no adquirido ni sujeto a upādāna por la condición de apoyo decisivo. (3)"
   },
   {
     "id": 5877,
@@ -4622,8 +4622,8 @@
     "paranum": null,
     "pali": "Anupādinnupādāniyo hetu dhammo anupādinnupādāniyassa hetussa dhammassa upanissayapaccayena paccayo… tīṇi.",
     "en": "A root-phenomenon that is not clung to but is fuel for clinging is a condition for a root-phenomenon that is not clung to but is fuel for clinging by way of decisive support condition… three.",
-    "pt": "Um dhamma que não é apropriado mas é propício ao apego e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao apego e que é uma causa por meio da condição de forte apoio... três.",
-    "es": "Un dhamma de raíz no adquirido pero sujeto a apego es condición para un dhamma de raíz no adquirido pero sujeto a apego por la condición de apoyo decisivo... tres."
+    "pt": "Um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa é condição para um dhamma que não é apropriado mas é propício ao upādāna e que é uma causa por meio da condição de forte apoio... três.",
+    "es": "Un dhamma de raíz no adquirido pero sujeto a upādāna es condición para un dhamma de raíz no adquirido pero sujeto a upādāna por la condición de apoyo decisivo... tres."
   },
   {
     "id": 5878,
@@ -4631,8 +4631,8 @@
     "paranum": null,
     "pali": "Anupādinnaanupādāniyo hetu dhammo anupādinnaanupādāniyassa hetussa dhammassa upanissayapaccayena paccayo… tīṇi (saṃkhittaṃ).",
     "en": "A root-phenomenon that is not clung to and not fuel for clinging is a condition for a root-phenomenon that is not clung to and not fuel for clinging by way of decisive support condition… three. (In brief.)",
-    "pt": "Um dhamma que não é apropriado nem propício ao apego e que é uma causa é condição para um dhamma que não é apropriado nem propício ao apego e que é uma causa por meio da condição de forte apoio... três (resumido).",
-    "es": "Un dhamma de raíz no adquirido ni sujeto a apego es condición para un dhamma de raíz no adquirido ni sujeto a apego por la condición de apoyo decisivo... tres (resumido)."
+    "pt": "Um dhamma que não é apropriado nem propício ao upādāna e que é uma causa é condição para um dhamma que não é apropriado nem propício ao upādāna e que é uma causa por meio da condição de forte apoio... três (resumido).",
+    "es": "Un dhamma de raíz no adquirido ni sujeto a upādāna es condición para un dhamma de raíz no adquirido ni sujeto a upādāna por la condición de apoyo decisivo... tres (resumido)."
   },
   {
     "id": 5879,
@@ -4676,7 +4676,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in the same way as the Question Section in the Wholesome Triad.)",
-    "pt": "(Assim como na Seção das Perguntas da tríade dos dhammas benéficos, deve ser detalhado.)",
+    "pt": "(Assim como na Seção das Perguntas da tríade dos dhammas kusala, deve ser detalhado.)",
     "es": "(Al igual que en la sección de preguntas de la tríada de lo benéfico, así debe detallarse)."
   },
   {
@@ -4694,8 +4694,8 @@
     "paranum": "59",
     "pali": "Upādinnupādāniyaṃ nahetuṃ dhammaṃ paṭicca upādinnupādāniyo nahetu dhammo uppajjati hetupaccayā. Upādinnupādāniyaṃ nahetuṃ dhammaṃ paṭicca anupādinnupādāniyo nahetu dhammo uppajjati hetupaccayā. Upādinnupādāniyaṃ nahetuṃ dhammaṃ paṭicca upādinnupādāniyo nahetu ca anupādinnupādāniyo nahetu ca dhammā uppajjanti hetupaccayā. (3)",
     "en": "59. Dependent on a non-root phenomenon that is clung to and fuel for clinging, a non-root phenomenon that is clung to and fuel for clinging arises by way of root condition. Dependent on a non-root phenomenon that is clung to and fuel for clinging, a non-root phenomenon that is not clung to but is fuel for clinging arises by way of root condition. Dependent on a non-root phenomenon that is clung to and fuel for clinging, a non-root phenomenon that is clung to and fuel for clinging and a non-root phenomenon that is not clung to but is fuel for clinging arise by way of root condition. (3)",
-    "pt": "59. Em dependência de um dhamma que é apropriado e propício ao apego e que não é uma causa, surge um dhamma que é apropriado e propício ao apego e que não é uma causa, devido à condição de causa. Em dependência de um dhamma que é apropriado e propício ao apego e que não é uma causa, surge um dhamma que não é apropriado mas é propício ao apego e que não é uma causa, devido à condição de causa. Em dependência de um dhamma que é apropriado e propício ao apego e que não é uma causa, surgem um dhamma que é apropriado e propício ao apego e que não é uma causa e um dhamma que não é apropriado mas é propício ao apego e que não é uma causa, devido à condição de causa. (3)",
-    "es": "59.  Dependiendo de un dhamma que es no-raíz y que es aferrado y favorable al aferramiento, surge un dhamma que es no-raíz y que es aferrado y favorable al aferramiento por condición de raíz. Dependiendo de un dhamma que es no-raíz y que es aferrado y favorable al aferramiento, surge un dhamma que es no-raíz y que no es aferrado pero es favorable al aferramiento por condición de raíz. Dependiendo de un dhamma que es no-raíz y que es aferrado y favorable al aferramiento, surgen dhammas que son no-raíz y que son aferrados y favorables al aferramiento, y no-raíz y no aferrados pero favorables al aferramiento por condición de raíz. (3)"
+    "pt": "59. Em dependência de um dhamma que é apropriado e propício ao upādāna e que não é uma causa, surge um dhamma que é apropriado e propício ao upādāna e que não é uma causa, devido à condição de causa. Em dependência de um dhamma que é apropriado e propício ao upādāna e que não é uma causa, surge um dhamma que não é apropriado mas é propício ao upādāna e que não é uma causa, devido à condição de causa. Em dependência de um dhamma que é apropriado e propício ao upādāna e que não é uma causa, surgem um dhamma que é apropriado e propício ao upādāna e que não é uma causa e um dhamma que não é apropriado mas é propício ao upādāna e que não é uma causa, devido à condição de causa. (3)",
+    "es": "59.  Dependiendo de un dhamma que es no-raíz y que es aferrado y favorable al upādāna, surge un dhamma que es no-raíz y que es aferrado y favorable al upādāna por condición de raíz. Dependiendo de un dhamma que es no-raíz y que es aferrado y favorable al upādāna, surge un dhamma que es no-raíz y que no es aferrado pero es favorable al upādāna por condición de raíz. Dependiendo de un dhamma que es no-raíz y que es aferrado y favorable al upādāna, surgen dhammas que son no-raíz y que son aferrados y favorables al upādāna, y no-raíz y no aferrados pero favorables al upādāna por condición de raíz. (3)"
   },
   {
     "id": 5886,
@@ -4703,8 +4703,8 @@
     "paranum": null,
     "pali": "Anupādinnupādāniyaṃ nahetuṃ dhammaṃ paṭicca anupādinnupādāniyo nahetu dhammo uppajjati hetupaccayā. (1)",
     "en": "Dependent on a non-root phenomenon that is not clung to but is fuel for clinging, a non-root phenomenon that is not clung to but is fuel for clinging arises by way of root condition. (1)",
-    "pt": "Em dependência de um dhamma que não é apropriado mas é propício ao apego e que não é uma causa, surge um dhamma que não é apropriado mas é propício ao apego e que não é uma causa, devido à condição de causa. (1)",
-    "es": "Dependiendo de un dhamma que es no-raíz y que no es aferrado pero es favorable al aferramiento, surge un dhamma que es no-raíz y que no es aferrado pero es favorable al aferramiento por condición de raíz. (1)"
+    "pt": "Em dependência de um dhamma que não é apropriado mas é propício ao upādāna e que não é uma causa, surge um dhamma que não é apropriado mas é propício ao upādāna e que não é uma causa, devido à condição de causa. (1)",
+    "es": "Dependiendo de un dhamma que es no-raíz y que no es aferrado pero es favorable al upādāna, surge un dhamma que es no-raíz y que no es aferrado pero es favorable al upādāna por condición de raíz. (1)"
   },
   {
     "id": 5887,
@@ -4712,8 +4712,8 @@
     "paranum": null,
     "pali": "Anupādinnaanupādāniyaṃ nahetuṃ dhammaṃ paṭicca anupādinnaanupādāniyo nahetu dhammo uppajjati hetupaccayā. Anupādinnaanupādāniyaṃ nahetuṃ dhammaṃ paṭicca anupādinnupādāniyo nahetu dhammo uppajjati hetupaccayā. Anupādinnaanupādāniyaṃ nahetuṃ dhammaṃ paṭicca anupādinnupādāniyo nahetu ca anupādinnaanupādāniyo nahetu ca dhammā uppajjanti hetupaccayā. (3)",
     "en": "Dependent on a non-root phenomenon that is not clung to and not fuel for clinging, a non-root phenomenon that is not clung to and not fuel for clinging arises by way of root condition. Dependent on a non-root phenomenon that is not clung to and not fuel for clinging, a non-root phenomenon that is not clung to but is fuel for clinging arises by way of root condition. Dependent on a non-root phenomenon that is not clung to and not fuel for clinging, a non-root phenomenon that is not clung to but is fuel for clinging and a non-root phenomenon that is not clung to and not fuel for clinging arise by way of root condition. (3)",
-    "pt": "Em dependência de um dhamma que não é adquirido, não é sujeito ao apego e não é uma raiz, surge um dhamma que não é adquirido, não é sujeito ao apego e não é uma raiz, pela condição de raiz. Em dependência de um dhamma que não é adquirido, não é sujeito ao apego e não é uma raiz, surge um dhamma que não é adquirido, mas é sujeito ao apego e não é uma raiz, pela condição de raiz. Em dependência de um dhamma que não é adquirido, não é sujeito ao apego e não é uma raiz, surgem um dhamma que não é adquirido, mas é sujeito ao apego e não é uma raiz, e um dhamma que não é adquirido, não é sujeito ao apego e não é uma raiz, pela condição de raiz. (3)",
-    "es": "Dependiendo de un dhamma que es no-raíz y que no es aferrado ni favorable al aferramiento, surge un dhamma que es no-raíz y que no es aferrado ni favorable al aferramiento por condición de raíz. Dependiendo de un dhamma que es no-raíz y que no es aferrado ni favorable al aferramiento, surge un dhamma que es no-raíz y que no es aferrado pero es favorable al aferramiento por condición de raíz. Dependiendo de un dhamma que es no-raíz y que no es aferrado ni favorable al aferramiento, surgen dhammas que son no-raíz y que no es aferrado pero es favorable al aferramiento, y no-raíz y no aferrado ni favorable al aferramiento por condición de raíz. (3)"
+    "pt": "Em dependência de um dhamma que não é adquirido, não é sujeito ao upādāna e não é uma raiz, surge um dhamma que não é adquirido, não é sujeito ao upādāna e não é uma raiz, pela condição de raiz. Em dependência de um dhamma que não é adquirido, não é sujeito ao upādāna e não é uma raiz, surge um dhamma que não é adquirido, mas é sujeito ao upādāna e não é uma raiz, pela condição de raiz. Em dependência de um dhamma que não é adquirido, não é sujeito ao upādāna e não é uma raiz, surgem um dhamma que não é adquirido, mas é sujeito ao upādāna e não é uma raiz, e um dhamma que não é adquirido, não é sujeito ao upādāna e não é uma raiz, pela condição de raiz. (3)",
+    "es": "Dependiendo de un dhamma que es no-raíz y que no es aferrado ni favorable al upādāna, surge un dhamma que es no-raíz y que no es aferrado ni favorable al upādāna por condición de raíz. Dependiendo de un dhamma que es no-raíz y que no es aferrado ni favorable al upādāna, surge un dhamma que es no-raíz y que no es aferrado pero es favorable al upādāna por condición de raíz. Dependiendo de un dhamma que es no-raíz y que no es aferrado ni favorable al upādāna, surgen dhammas que son no-raíz y que no es aferrado pero es favorable al upādāna, y no-raíz y no aferrado ni favorable al upādāna por condición de raíz. (3)"
   },
   {
     "id": 5888,
@@ -4721,8 +4721,8 @@
     "paranum": null,
     "pali": "Upādinnupādāniyaṃ nahetuñca anupādinnupādāniyaṃ nahetuñca dhammaṃ paṭicca anupādinnupādāniyo nahetu dhammo uppajjati hetupaccayā. (1)",
     "en": "Dependent on a non-root phenomenon that is clung to and fuel for clinging and on a non-root phenomenon that is not clung to but is fuel for clinging, a non-root phenomenon that is not clung to but is fuel for clinging arises by way of root condition. (1)",
-    "pt": "Em dependência de um dhamma que é adquirido, sujeito ao apego e não é uma raiz, e de um dhamma que não é adquirido, mas é sujeito ao apego e não é uma raiz, surge um dhamma que não é adquirido, mas é sujeito ao apego e não é uma raiz, pela condição de raiz. (1)",
-    "es": "Dependiendo de un dhamma que es no-raíz y que es aferrado y favorable al aferramiento y de un dhamma que es no-raíz y que no es aferrado pero es favorable al aferramiento, surge un dhamma que es no-raíz y que no es aferrado pero es favorable al aferramiento por condición de raíz. (1)"
+    "pt": "Em dependência de um dhamma que é adquirido, sujeito ao upādāna e não é uma raiz, e de um dhamma que não é adquirido, mas é sujeito ao upādāna e não é uma raiz, surge um dhamma que não é adquirido, mas é sujeito ao upādāna e não é uma raiz, pela condição de raiz. (1)",
+    "es": "Dependiendo de un dhamma que es no-raíz y que es aferrado y favorable al upādāna y de un dhamma que es no-raíz y que no es aferrado pero es favorable al upādāna, surge un dhamma que es no-raíz y que no es aferrado pero es favorable al upādāna por condición de raíz. (1)"
   },
   {
     "id": 5889,
@@ -4730,8 +4730,8 @@
     "paranum": null,
     "pali": "Anupādinnupādāniyaṃ nahetuñca anupādinnaanupādāniyaṃ nahetuñca dhammaṃ paṭicca anupādinnupādāniyo nahetu dhammo uppajjati hetupaccayā. (1)",
     "en": "Dependent on a non-root phenomenon that is not clung to but is fuel for clinging and on a non-root phenomenon that is not clung to and not fuel for clinging, a non-root phenomenon that is not clung to but is fuel for clinging arises by way of root condition. (1)",
-    "pt": "Em dependência de um dhamma que não é adquirido, mas é sujeito ao apego e não é uma raiz, e de um dhamma que não é adquirido, não é sujeito ao apego e não é uma raiz, surge um dhamma que não é adquirido, mas é sujeito ao apego e não é uma raiz, pela condição de raiz. (1)",
-    "es": "Dependiendo de un dhamma que es no-raíz y que no es aferrado pero es favorable al aferramiento y de un dhamma que es no-raíz y que no es aferrado ni favorable al aferramiento, surge un dhamma que es no-raíz y que no es aferrado pero es favorable al aferramiento por condición de raíz. (1)"
+    "pt": "Em dependência de um dhamma que não é adquirido, mas é sujeito ao upādāna e não é uma raiz, e de um dhamma que não é adquirido, não é sujeito ao upādāna e não é uma raiz, surge um dhamma que não é adquirido, mas é sujeito ao upādāna e não é uma raiz, pela condição de raiz. (1)",
+    "es": "Dependiendo de un dhamma que es no-raíz y que no es aferrado pero es favorable al upādāna y de un dhamma que es no-raíz y que no es aferrado ni favorable al upādāna, surge un dhamma que es no-raíz y que no es aferrado pero es favorable al upādāna por condición de raíz. (1)"
   },
   {
     "id": 5890,
@@ -4739,8 +4739,8 @@
     "paranum": "60",
     "pali": "Upādinnupādāniyaṃ nahetuṃ dhammaṃ paṭicca upādinnupādāniyo nahetu dhammo uppajjati ārammaṇapaccayā. (1)",
     "en": "60. Dependent on a non-root phenomenon that is clung to and fuel for clinging, a non-root phenomenon that is clung to and fuel for clinging arises by way of object condition. (1)",
-    "pt": "60. Em dependência de um dhamma que é adquirido, sujeito ao apego e não é uma raiz, surge um dhamma que é adquirido, sujeito ao apego e não é uma raiz, pela condição de objeto. (1)",
-    "es": "60.  Dependiendo de un dhamma que es no-raíz y que es aferrado y favorable al aferramiento, surge un dhamma que es no-raíz y que es aferrado y favorable al aferramiento por condición de objeto. (1)"
+    "pt": "60. Em dependência de um dhamma que é adquirido, sujeito ao upādāna e não é uma raiz, surge um dhamma que é adquirido, sujeito ao upādāna e não é uma raiz, pela condição de objeto. (1)",
+    "es": "60.  Dependiendo de un dhamma que es no-raíz y que es aferrado y favorable al upādāna, surge un dhamma que es no-raíz y que es aferrado y favorable al upādāna por condición de objeto. (1)"
   },
   {
     "id": 5891,
@@ -4748,8 +4748,8 @@
     "paranum": null,
     "pali": "Anupādinnupādāniyaṃ nahetuṃ dhammaṃ paṭicca anupādinnupādāniyo nahetu dhammo uppajjati ārammaṇapaccayā. (1)",
     "en": "Dependent on a non-root phenomenon that is not clung to but is fuel for clinging, a non-root phenomenon that is not clung to but is fuel for clinging arises by way of object condition. (1)",
-    "pt": "Em dependência de um dhamma que não é adquirido, mas é sujeito ao apego e não é uma raiz, surge um dhamma que não é adquirido, mas é sujeito ao apego e não é uma raiz, pela condição de objeto. (1)",
-    "es": "Dependiendo de un dhamma que es no-raíz y que no es aferrado pero es favorable al aferramiento, surge un dhamma que es no-raíz y que no es aferrado pero es favorable al aferramiento por condición de objeto. (1)"
+    "pt": "Em dependência de um dhamma que não é adquirido, mas é sujeito ao upādāna e não é uma raiz, surge um dhamma que não é adquirido, mas é sujeito ao upādāna e não é uma raiz, pela condição de objeto. (1)",
+    "es": "Dependiendo de un dhamma que es no-raíz y que no es aferrado pero es favorable al upādāna, surge un dhamma que es no-raíz y que no es aferrado pero es favorable al upādāna por condición de objeto. (1)"
   },
   {
     "id": 5892,
@@ -4757,8 +4757,8 @@
     "paranum": null,
     "pali": "Anupādinnaanupādāniyaṃ nahetuṃ dhammaṃ paṭicca anupādinnaanupādāniyo nahetu dhammo uppajjati ārammaṇapaccayā. (1) (Saṃkhittaṃ.)",
     "en": "Dependent on a non-root phenomenon that is not clung to and not fuel for clinging, a non-root phenomenon that is not clung to and not fuel for clinging arises by way of object condition. (1) (In brief.)",
-    "pt": "Em dependência de um dhamma que não é adquirido, não é sujeito ao apego e não é uma raiz, surge um dhamma que não é adquirido, não é sujeito ao apego e não é uma raiz, pela condição de objeto. (1) (Resumido.)",
-    "es": "Dependiendo de un dhamma que es no-raíz y que no es aferrado ni favorable al aferramiento, surge un dhamma que es no-raíz y que no es aferrado ni favorable al aferramiento por condición de objeto. (1) (Resumen)."
+    "pt": "Em dependência de um dhamma que não é adquirido, não é sujeito ao upādāna e não é uma raiz, surge um dhamma que não é adquirido, não é sujeito ao upādāna e não é uma raiz, pela condição de objeto. (1) (Resumido.)",
+    "es": "Dependiendo de un dhamma que es no-raíz y que no es aferrado ni favorable al upādāna, surge un dhamma que es no-raíz y que no es aferrado ni favorable al upādāna por condición de objeto. (1) (Resumen)."
   },
   {
     "id": 5893,
@@ -4784,8 +4784,8 @@
     "paranum": "62",
     "pali": "Upādinnupādāniyaṃ nahetuṃ dhammaṃ paṭicca upādinnupādāniyo nahetu dhammo uppajjati nahetupaccayā… tīṇi.",
     "en": "62. Dependent on a non-root phenomenon that is clung to and fuel for clinging, a non-root phenomenon that is clung to and fuel for clinging arises by way of not-root condition. … three.",
-    "pt": "62. Em dependência de um dhamma que é adquirido, sujeito ao apego e não é uma raiz, surge um dhamma que é adquirido, sujeito ao apego e não é uma raiz, pela condição de não-raiz... três.",
-    "es": "62.  Dependiendo de un dhamma que es no-raíz y que es aferrado y favorable al aferramiento, surge un dhamma que es no-raíz y que es aferrado y favorable al aferramiento por condición de no-raíz... tres."
+    "pt": "62. Em dependência de um dhamma que é adquirido, sujeito ao upādāna e não é uma raiz, surge um dhamma que é adquirido, sujeito ao upādāna e não é uma raiz, pela condição de não-raiz... três.",
+    "es": "62.  Dependiendo de un dhamma que es no-raíz y que es aferrado y favorable al upādāna, surge un dhamma que es no-raíz y que es aferrado y favorable al upādāna por condición de no-raíz... tres."
   },
   {
     "id": 5896,
@@ -4793,8 +4793,8 @@
     "paranum": null,
     "pali": "Anupādinnupādāniyaṃ nahetuṃ dhammaṃ paṭicca anupādinnupādāniyo nahetu dhammo uppajjati nahetupaccayā. (1)",
     "en": "Dependent on a non-root phenomenon that is not clung to but is fuel for clinging, a non-root phenomenon that is not clung to but is fuel for clinging arises by way of not-root condition. (1)",
-    "pt": "Em dependência de um dhamma que não é adquirido, mas é sujeito ao apego e não é uma raiz, surge um dhamma que não é adquirido, mas é sujeito ao apego e não é uma raiz, pela condição de não-raiz. (1)",
-    "es": "Dependiendo de un dhamma que es no-raíz y que no es aferrado pero es favorable al aferramiento, surge un dhamma que es no-raíz y que no es aferrado pero es favorable al aferramiento por condición de no-raíz. (1)"
+    "pt": "Em dependência de um dhamma que não é adquirido, mas é sujeito ao upādāna e não é uma raiz, surge um dhamma que não é adquirido, mas é sujeito ao upādāna e não é uma raiz, pela condição de não-raiz. (1)",
+    "es": "Dependiendo de un dhamma que es no-raíz y que no es aferrado pero es favorable al upādāna, surge un dhamma que es no-raíz y que no es aferrado pero es favorable al upādāna por condición de no-raíz. (1)"
   },
   {
     "id": 5897,
@@ -4802,8 +4802,8 @@
     "paranum": null,
     "pali": "Upādinnupādāniyaṃ nahetuñca anupādinnupādāniyaṃ nahetuñca dhammaṃ paṭicca anupādinnupādāniyo nahetu dhammo uppajjati nahetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "Dependent on a non-root phenomenon that is clung to and fuel for clinging and on a non-root phenomenon that is not clung to but is fuel for clinging, a non-root phenomenon that is not clung to but is fuel for clinging arises by way of not-root condition. (1) (In brief.)",
-    "pt": "Em dependência de um dhamma que é adquirido, sujeito ao apego e não é uma raiz, e de um dhamma que não é adquirido, mas é sujeito ao apego e não é uma raiz, surge um dhamma que não é adquirido, mas é sujeito ao apego e não é uma raiz, pela condição de não-raiz. (1) (Resumido.)",
-    "es": "Dependiendo de un dhamma que es no-raíz y que es aferrado y favorable al aferramiento y de un dhamma que es no-raíz y que no es aferrado pero es favorable al aferramiento, surge un dhamma que es no-raíz y que no es aferrado pero es favorable al aferramiento por condición de no-raíz. (1) (Resumen)."
+    "pt": "Em dependência de um dhamma que é adquirido, sujeito ao upādāna e não é uma raiz, e de um dhamma que não é adquirido, mas é sujeito ao upādāna e não é uma raiz, surge um dhamma que não é adquirido, mas é sujeito ao upādāna e não é uma raiz, pela condição de não-raiz. (1) (Resumido.)",
+    "es": "Dependiendo de un dhamma que es no-raíz y que es aferrado y favorable al upādāna y de un dhamma que es no-raíz y que no es aferrado pero es favorable al upādāna, surge un dhamma que es no-raíz y que no es aferrado pero es favorable al upādāna por condición de no-raíz. (1) (Resumen)."
   },
   {
     "id": 5898,
@@ -4838,7 +4838,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in full, just as the question section in the Wholesome Triad.)",
-    "pt": "(Como na seção das perguntas da tríade dos dhammas benéficos, assim deve ser detalhado.)",
+    "pt": "(Como na seção das perguntas da tríade dos dhammas kusala, assim deve ser detalhado.)",
     "es": "(Al igual que en la sección de preguntas de la tríada de lo benéfico, así debe detallarse)."
   },
   {
@@ -5099,7 +5099,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in full, just as the question section in the Wholesome Triad.)",
-    "pt": "(Como na seção das perguntas da tríade dos dhammas benéficos, assim deve ser detalhado.)",
+    "pt": "(Como na seção das perguntas da tríade dos dhammas kusala, assim deve ser detalhado.)",
     "es": "(Al igual que la sección de preguntas de la tríada de lo benéfico, así debe detallarse)."
   },
   {
@@ -5351,7 +5351,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in full, just as in the question section of the Wholesome Triad.)",
-    "pt": "(Como o capítulo das perguntas na tríade dos benéficos, assim deve ser detalhado.)",
+    "pt": "(Como o capítulo das perguntas na tríade dos kusala, assim deve ser detalhado.)",
     "es": "(Como en el capítulo de las preguntas del triplete de lo benéfico, así debe detallarse)."
   },
   {
@@ -5612,7 +5612,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in detail in the same way as the Question Section in the Wholesome Triad.)",
-    "pt": "(Como o capítulo das perguntas na tríade dos benéficos, assim deve ser detalhado.)",
+    "pt": "(Como o capítulo das perguntas na tríade dos kusala, assim deve ser detalhado.)",
     "es": "(Como la sección de preguntas de la tríada de lo benéfico, así debe detallarse)."
   },
   {
@@ -6035,7 +6035,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in the same way as the Question Section of the Wholesome Triad.)",
-    "pt": "(Assim como na seção de perguntas da tríade dos dhammas benéficos, deve ser detalhado.)",
+    "pt": "(Assim como na seção de perguntas da tríade dos dhammas kusala, deve ser detalhado.)",
     "es": "(Tal como en la sección de preguntas de la tríada de lo benéfico, así debe detallarse)."
   },
   {
@@ -6278,7 +6278,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in the same way as the Question Section of the Wholesome Triad.)",
-    "pt": "(Como na Seção de Perguntas da tríade dos dhammas salutares, assim deve ser detalhado.)",
+    "pt": "(Como na Seção de Perguntas da tríade dos dhammas kusala, assim deve ser detalhado.)",
     "es": "(Debe expandirse de la misma manera que el capítulo de las preguntas en la tríada de lo benéfico)."
   },
   {
@@ -6593,7 +6593,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(As the Question Section in the Wholesome Triad, so this should be elaborated.)",
-    "pt": "(Como na Seção de Perguntas da tríade dos dhammas salutares, assim deve ser detalhado.)",
+    "pt": "(Como na Seção de Perguntas da tríade dos dhammas kusala, assim deve ser detalhado.)",
     "es": "(Como en la sección de preguntas de la tríada de lo benéfico, así debe ser detallado)."
   },
   {
@@ -6728,7 +6728,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(Just as the question section in the Wholesome Triplet, so too should this be elaborated.)",
-    "pt": "(Como a seção de perguntas na tríade dos benéficos, assim deve ser detalhado.)",
+    "pt": "(Como a seção de perguntas na tríade dos kusala, assim deve ser detalhado.)",
     "es": "(Como en la sección de preguntas de la tríada de lo benéfico, así debe expandirse)."
   },
   {
@@ -7034,7 +7034,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in full in the same way as the Section of Questions in the Wholesome Triad.)",
-    "pt": "(Como a seção de perguntas na tríade dos benéficos, assim deve ser detalhado.)",
+    "pt": "(Como a seção de perguntas na tríade dos kusala, assim deve ser detalhado.)",
     "es": "(Debe detallarse igual que la sección de preguntas de la tríada de lo benéfico)."
   },
   {
@@ -7169,7 +7169,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in full in the same way as the Section of Questions in the Wholesome Triad.)",
-    "pt": "(Como a seção de perguntas na tríade dos benéficos, assim deve ser detalhado.)",
+    "pt": "(Como a seção de perguntas na tríade dos kusala, assim deve ser detalhado.)",
     "es": "(Debe detallarse igual que la sección de preguntas de la tríada de lo benéfico)."
   },
   {
@@ -7385,7 +7385,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in full in the same way as the Section on Questions in the Wholesome Triad.)",
-    "pt": "(Assim como o método de perguntas na tríade dos benéficos, assim deve ser detalhado.)",
+    "pt": "(Assim como o método de perguntas na tríade dos kusala, assim deve ser detalhado.)",
     "es": "(Debe detallarse igual que la sección de preguntas en el triplete de lo benéfico.)"
   },
   {
@@ -7655,7 +7655,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(As in the Question Section of the Wholesome Triad, so this should be elaborated.)",
-    "pt": "(Assim como o método de perguntas na tríade dos benéficos, assim deve ser detalhado.)",
+    "pt": "(Assim como o método de perguntas na tríade dos kusala, assim deve ser detalhado.)",
     "es": "(Debe expandirse tal como la sección de preguntas en la tríada de lo benéfico)."
   },
   {
@@ -7988,7 +7988,7 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(Just as the question section in the wholesome triad, so this should be elaborated.)",
-    "pt": "(Assim como o capítulo das perguntas na tríade dos dhammas benéficos, deve ser detalhado.)",
+    "pt": "(Assim como o capítulo das perguntas na tríade dos dhammas kusala, deve ser detalhado.)",
     "es": "(Como en el capítulo de preguntas de la tríada de lo benéfico, así debe ser detallado.)"
   },
   {

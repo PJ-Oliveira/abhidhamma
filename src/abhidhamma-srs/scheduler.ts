@@ -134,7 +134,24 @@ export function createInitialAnkiCardState(
   };
 }
 
-export function createInitialAnkiStats(todayStr = new Date().toISOString().slice(0, 10)): AnkiStats {
+/**
+ * Calendar day (YYYY-MM-DD) in the user's LOCAL timezone.
+ * "Today" for streaks, daily new-card quotas and due-date comparison must roll over at local
+ * midnight; using the UTC date shifted the rollover by up to 14h (e.g. 21:00 in UTC-3).
+ */
+export function localDayString(ms: number): string {
+  const d = new Date(ms);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+/** Local calendar day preceding the one that contains `ms` (DST-safe: uses calendar arithmetic, not -24h). */
+export function previousLocalDayString(ms: number): string {
+  const d = new Date(ms);
+  d.setDate(d.getDate() - 1);
+  return localDayString(d.getTime());
+}
+
+export function createInitialAnkiStats(todayStr = localDayString(Date.now())): AnkiStats {
   return {
     totalReviewed: 0,
     reviewedToday: 0,
@@ -165,15 +182,27 @@ export function saveAnkiCardStates(states: Record<string, AnkiCardState>): void 
 }
 
 export function loadAnkiStats(nowMs = Date.now()): AnkiStats {
-  const today = new Date(nowMs).toISOString().slice(0, 10);
-  const yesterday = new Date(nowMs - DAY_MS).toISOString().slice(0, 10);
+  const today = localDayString(nowMs);
+  const yesterday = previousLocalDayString(nowMs);
   try {
     const raw = localStorage.getItem(STORAGE_STATS_KEY);
     if (raw) {
-      const parsed = JSON.parse(raw) as AnkiStats;
-      if (parsed.lastSessionDate === today) {
-        return parsed;
+      const parsed = JSON.parse(raw) as Partial<AnkiStats> | null;
+      if (parsed && typeof parsed === "object") {
+        if (parsed.lastSessionDate === today) {
+          // Coalesce missing/corrupted counters so a partial payload can never yield NaN downstream.
+          const num = (v: unknown): number => (typeof v === "number" && Number.isFinite(v) ? v : 0);
+          return {
+            totalReviewed: num(parsed.totalReviewed),
+            reviewedToday: num(parsed.reviewedToday),
+            correctToday: num(parsed.correctToday),
+            newStudiedToday: num(parsed.newStudiedToday),
+            streak: num(parsed.streak),
+            lastSessionDate: today,
+          };
+        }
       }
+      if (!parsed || typeof parsed !== "object") return createInitialAnkiStats(today);
       return {
         totalReviewed: parsed.totalReviewed ?? 0,
         reviewedToday: 0,
@@ -269,7 +298,7 @@ export function ensurePaceTarget(config: AnkiConfig, nowMs = Date.now()): AnkiCo
 }
 
 function toDayString(nowMs: number): string {
-  return new Date(nowMs).toISOString().slice(0, 10);
+  return localDayString(nowMs);
 }
 
 /**
@@ -652,12 +681,12 @@ export function scheduleAnkiCard(
       };
     }
 
-    // rating === 4 (Easy)
+    // rating === 4 (Easy): interval uses OLD ease factor (Anki SM-2 spec); ease is updated after
     const nextEase = round2(prev.easeFactor + 0.15);
     const nextDays = capInterval(
       Math.max(
         baseInterval + 2,
-        Math.round(baseInterval * nextEase * safeCfg.easyBonus)
+        Math.round(baseInterval * prev.easeFactor * safeCfg.easyBonus)
       )
     );
     return {
@@ -754,7 +783,7 @@ export function formatIntervalDuration(deltaMs: number, lang: Lang): string {
   }
   if (days < 365) {
     const months = Math.round((days / 30) * 10) / 10;
-    return `${months} ${lang === "pt" ? "m" : lang === "es" ? "mes" : "mo"}`;
+    return `${months} ${lang === "pt" ? "m" : lang === "es" ? (months === 1 ? "mes" : "meses") : "mo"}`;
   }
   const years = Math.round((days / 365) * 10) / 10;
   return `${years} ${lang === "pt" || lang === "es" ? "a" : "y"}`;

@@ -28,7 +28,7 @@ export const SYNTHESIS_AXIS_META = [
         label: {
             pt: "Análogos & Exceções Inter-Capítulos",
             en: "Cross-Chapter Analogues & Exceptions",
-            es: "Análogos y Excepciones Inter-Capítulos",
+            es: "Análogos y Excepciones Intercapítulos",
         },
     },
 ];
@@ -47,9 +47,9 @@ export const MULA_SYNTHESIS_ITEMS = [
         },
         answerPali: "Cittaṃ (Consciência · 1 Sabhāva)",
         answer: {
-            pt: "Citta — Consciência (1 realidade intrínseca · 89 / 121 modos)",
+            pt: "Citta (1 realidade intrínseca · 89 / 121 modos)",
             en: "Citta — Consciousness (1 intrinsic reality · 89 / 121 modes)",
-            es: "Citta — Conciencia (1 realidad intrínseca · 89 / 121 modos)",
+            es: "Citta (1 realidad intrínseca · 89 / 121 modos)",
         },
         explanation: {
             pt: "AS 0.2: Citta é o 1.º dos 4 Paramatthas; conhece o objeto (ārammaṇa-vijānana), é condicionado (Saṅkhata) e pertence a Nāma.",
@@ -72,9 +72,9 @@ export const MULA_SYNTHESIS_ITEMS = [
         },
         answerPali: "Cetasikaṃ (52 Fatores Mentais)",
         answer: {
-            pt: "Cetasika — Fatores Mentais (52 = 13 + 14 + 25)",
+            pt: "Cetasika (52 = 13 + 14 + 25)",
             en: "Cetasika — Mental Factors (52 = 13 + 14 + 25)",
-            es: "Cetasika — Factores Mentales (52 = 13 + 14 + 25)",
+            es: "Cetasika (52 = 13 + 14 + 25)",
         },
         explanation: {
             pt: "AS 0.2 e II.1: Os 52 Cetasikas possuem as 4 marcas de Sampayoga e formam 3 agregados (Vedanā, Saññā e 50 Saṅkhāras).",
@@ -93,7 +93,7 @@ export const MULA_SYNTHESIS_ITEMS = [
         prompt: {
             pt: "Qual Paramattha é sempre sem raiz, sem objeto, condicionado e da esfera sensual, dividindo-se em 18 concretos + 10 não-concretos?",
             en: "Which Paramattha is always rootless, objectless, conditioned, and sense-sphere, dividing into 18 concrete + 10 non-concrete?",
-            es: "¿Cuál Paramattha es siempre sin raíz, sin objeto, condicionado y sensual, dividiéndose en 18 concretos + 10 no concretos?",
+            es: "¿Cuál Paramattha es siempre sin raíz, sin objeto, condicionado y de la esfera sensual, dividiéndose en 18 concretos + 10 no concretos?",
         },
         answerPali: "Rūpaṃ (28 Matérias: 18 Nipphanna + 10 Anipphanna)",
         answer: {
@@ -229,7 +229,7 @@ export const MULA_SYNTHESIS_ITEMS = [
         explanation: {
             pt: "AS I.43: Akusala (12) e Kiriya (20) permanecem fixos; Kusala sobe 21→37 (+16 Maggas) e Vipāka sobe 36→52 (+16 Phalas).",
             en: "AS I.43: Akusala (12) and Kiriya (20) stay constant; Kusala rises 21→37 (+16 Paths) and Vipāka 36→52 (+16 Fruits).",
-            es: "AS I.43: Akusala (12) y Kiriya (20) permanecen fijos; Kusala sube 21→37 y Vipāka 36→52.",
+            es: "AS I.43: Akusala (12) y Kiriya (20) permanecen fijos; Kusala sube 21→37 (+16 Maggas) y Vipāka 36→52 (+16 Phalas).",
         },
         chaptersLinked: [1],
     },
@@ -254,7 +254,7 @@ export const MULA_SYNTHESIS_ITEMS = [
         explanation: {
             pt: "AS I.14: Ekūnasaṭṭhi cittāni, athekanavutīpi vā. Essa soma conecta Cap. 1 diretamente ao Sampayoga (59 / 91) dos 19 Sobhana universais no Cap. 2.",
             en: "AS I.14: 59 or 91 Beautiful Cittas. This directly links Ch. 1 to the 59/91 Sampayoga count of the 19 Beautiful Universals in Ch. 2.",
-            es: "AS I.14: 59 o 91 Cittas Sobhana. Conecta directamente Cap. 1 con los 19 Sobhanasādhāraṇas en Cap. 2.",
+            es: "AS I.14: 59 o 91 Cittas Sobhana. Conecta directamente el Cap. 1 con el conteo Sampayoga 59/91 de los 19 Sobhanasādhāraṇas del Cap. 2.",
         },
         chaptersLinked: [1, 2],
     },
@@ -268,7 +268,7 @@ export const MULA_SYNTHESIS_ITEMS = [
         prompt: {
             pt: "No verso resumo do Cap. 1 (AS I.20), como se agrupam as 54 Cittas da esfera sensual em Vipāka, Kamma (Aku+Kus) e Kiriya?",
             en: "In the Ch. 1 summary verse (AS I.20), how do the 54 Sense-Sphere Cittas group into Vipāka, Kamma (Aku+Kus), and Kiriya?",
-            es: "En el verso resumen del Cap. 1 (AS I.20), ¿cómo se agrupan las 54 Cittas sensuales en Vipāka, Kamma (Aku+Kus) y Kiriya?",
+            es: "En el verso resumen del Cap. 1 (AS I.20), ¿cómo se agrupan los 54 Cittas sensuales en Vipāka, Kamma (Aku+Kus) y Kiriya?",
         },
         answerPali: "23 Vipāka (7+8+8) + 20 Puññāpuñña (12+8) + 11 Kiriya (3+8) = 54",
         answer: {
@@ -279,7 +279,7 @@ export const MULA_SYNTHESIS_ITEMS = [
         explanation: {
             pt: "AS I.20: Tevīsa pākapuññāni, puññāpuññāni vīsati; Ekādasa kiriyā ceti, catupaññāsa sabbathā.",
             en: "AS I.20: 23 resultants, 20 wholesome/unwholesome, and 11 functional = 54 Sense-Sphere Cittas.",
-            es: "AS I.20: 23 resultantes, 20 hábiles/inhábiles y 11 funcionales = 54 Cittas Kāmāvacara.",
+            es: "AS I.20: 23 resultantes, 20 kusala/akusala y 11 funcionales = 54 Cittas Kāmāvacara.",
         },
         chaptersLinked: [1, 5],
     },
@@ -329,7 +329,7 @@ export const MULA_SYNTHESIS_ITEMS = [
         explanation: {
             pt: "AS I.36 e VII.50: As 81 Cittas mundanas (Tebhūmaka) compõem o Viññāṇupādānakkhandha; apenas as 8 [40] Lokuttaras escapam dos Upādānakkhandhas.",
             en: "AS I.36 & VII.50: The 81 mundane Cittas form the clinging-aggregate of consciousness; only the 8 [40] Lokuttara escape it.",
-            es: "AS I.36 y VII.50: Las 81 Cittas mundanas forman Viññāṇupādānakkhandha; solo las 8 [40] Lokuttara escapan a ello.",
+            es: "AS I.36 y VII.50: Los 81 Cittas mundanos forman Viññāṇupādānakkhandha; solo las 8 [40] Lokuttara escapan a ello.",
         },
         chaptersLinked: [1, 7],
     },
@@ -416,15 +416,15 @@ export const MULA_SYNTHESIS_ITEMS = [
         pali: "Asaññasattabhūmi (Ekavokāra): 0 Citta · 17 Rūpa · Jīvitanavaka · 500 Kappas",
         promptPali: "0 Citta · 17 Rūpa · 1 Kalāpa (Jīvitanavaka) · Saññāvirāga 5.º Jhāna · 500 Kappas?",
         prompt: {
-            pt: "Qual plano possui 0 Cittas, 17 Rūpas (apenas Jīvitanavaka + Utuja), dura 500 kappas, proíbe Ariyas e resulta do 5.º Jhāna com aversão à percepção?",
+            pt: "Qual plano possui 0 Cittas, 17 Rūpas (apenas Jīvitanavaka + Utuja), dura 500 kappas, proíbe Ariyas e resulta do 5.º Jhāna com aversão à saññā?",
             en: "Which plane has 0 Cittas, 17 Rūpas (only Jīvitanavaka + Utuja), lasts 500 kappas, excludes Ariyas, and results from 5th Jhāna with aversion to perception?",
             es: "¿Qué plano posee 0 Cittas, 17 Rūpas (solo Jīvitanavaka + Utuja), dura 500 kappas, excluye Ariyas y resulta del 5.º Jhāna Saññāvirāga?",
         },
         answerPali: "Asaññasattabhūmi (Ekavokāra · 0 Citta · 17 Rūpa)",
         answer: {
-            pt: "Asaññasatta — Seres Sem Percepção (0 cittas · 17 rūpas · Jīvitanavaka · 500 kappas)",
+            pt: "Asaññasatta — Seres Sem Saññā (0 cittas · 17 rūpas · Jīvitanavaka · 500 kappas)",
             en: "Asaññasatta — Non-Percipient Beings (0 cittas · 17 rūpas · Jīvitanavaka · 500 kappas)",
-            es: "Asaññasatta — Seres Sin Percepción (0 cittas · 17 rūpas · Jīvitanavaka · 500 kappas)",
+            es: "Asaññasatta — Seres Sin Saññā (0 cittas · 17 rūpas · Jīvitanavaka · 500 kappas)",
         },
         explanation: {
             pt: "Único plano de 1 agregado (Ekavokāra): apenas Rūpakkhandha (8 Avinibbhoga + Jīvita + Ākāsa + 3 Vikāra + 4 Lakkhaṇa = 17).",
@@ -493,7 +493,7 @@ export const MULA_SYNTHESIS_ITEMS = [
         prompt: {
             pt: "Quais são as ÚNICAS 2 Cittas de todas as 89 que exercem 5 funções (Pañcakicca) — e também geram renascimento Ahetuka?",
             en: "Which are the ONLY 2 Cittas out of 89 that perform 5 functions (Pañcakicca) — and also link Ahetuka rebirth?",
-            es: "¿Cuáles son las ÚNICAS 2 Cittas de 89 que ejercen 5 funciones (Pañcakicca) — y también enlazan renacimiento Ahetuka?",
+            es: "¿Cuáles son los ÚNICOS 2 Cittas de 89 que ejercen 5 funciones (Pañcakicca) — y también enlazan renacimiento Ahetuka?",
         },
         answerPali: "2 Upekkhā-santīraṇa (#19 Akusalavipāka & #27 Kusalavipāka)",
         answer: {
@@ -518,7 +518,7 @@ export const MULA_SYNTHESIS_ITEMS = [
         prompt: {
             pt: "Entre as 8 [40] Cittas Lokuttara, qual é a ÚNICA que depende exclusivamente do Hadayavatthu (e nunca surge pela 1.ª vez em Arūpaloka)?",
             en: "Among the 8 [40] Lokuttara Cittas, which is the ONLY one strictly dependent on Hadayavatthu (and never first arises in Arūpaloka)?",
-            es: "Entre las 8 [40] Cittas Lokuttara, ¿cuál es la ÚNICA que depende exclusivamente de Hadayavatthu (ausente en Arūpaloka)?",
+            es: "Entre los 8 [40] Cittas Lokuttara, ¿cuál es la ÚNICA que depende exclusivamente de Hadayavatthu (ausente en Arūpaloka)?",
         },
         answerPali: "Paṭhamamagga / Sotāpattimagga (1 em 8 · 5 em 40)",
         answer: {
@@ -543,7 +543,7 @@ export const MULA_SYNTHESIS_ITEMS = [
         prompt: {
             pt: "Entre as 12 Cittas Akusala, qual é a ÚNICA incapaz de gerar Paṭisandhi nos Apāyas (gerando apenas os 7 Vipākas durante a vida)?",
             en: "Among the 12 Akusala Cittas, which is the ONLY one unable to produce rebirth in Apāya (producing only the 7 Vipākas during life)?",
-            es: "Entre las 12 Cittas Akusala, ¿cuál es la ÚNICA incapaz de generar Paṭisandhi en Apāya (dando solo 7 Vipākas en pavatti)?",
+            es: "Entre los 12 Cittas Akusala, ¿cuál es la ÚNICA incapaz de generar Paṭisandhi en Apāya (dando solo 7 Vipākas en pavatti)?",
         },
         answerPali: "Uddhacca-sampayutta (#12 Mohamūla · 11 dão Paṭisandhi)",
         answer: {
@@ -674,7 +674,7 @@ export const MULA_SYNTHESIS_ITEMS = [
         answer: {
             pt: "69 = 52 Cetasikas + 16 Rūpas sutis + 1 Nibbāna · Fora das 4 Verdades: 29 associados ao Magga (incl. Maggacitta) e os 4 Phalas (+36 cetasikas)",
             en: "69 = 52 Cetasikas + 16 Subtle Rūpas + 1 Nibbāna · Outside 4 Truths: 29 Path-conjoined states (incl. Path-citta) and 4 Fruits (+36 cetasikas)",
-            es: "69 = 52 Cetasikas + 16 Rūpas sutiles + 1 Nibbāna · Fuera de 4 Verdades: 29 asociados al Magga y los 4 Phalas",
+            es: "69 = 52 Cetasikas + 16 Rūpas sutiles + 1 Nibbāna · Fuera de 4 Verdades: 29 asociados al Magga (incl. el Maggacitta) y los 4 Phalas (+36 cetasikas)",
         },
         explanation: {
             pt: "AS VII.47 e 53: Nas 4 Verdades, Maggasacca inclui apenas os 8 fatores do caminho; o resto do Maggacitta e os 4 Phalas são Catusacca-vinissaṭa.",
@@ -693,13 +693,13 @@ export const MULA_SYNTHESIS_ITEMS = [
         prompt: {
             pt: "Como os 37 Fatores da Iluminação (4+4+4+5+5+7+8) se reduzem a 14 Sabhāva-dhammas, e qual deles é o único Citta?",
             en: "How do the 37 Wings to Awakening (4+4+4+5+5+7+8) reduce to 14 Sabhāva-dhammas, and which single one is Citta?",
-            es: "¿Cómo se reducen los 37 Factores del Despertar a 14 Sabhāva-dhammas, y cuál de ellos es la única Citta?",
+            es: "¿Cómo se reducen los 37 Factores del Despertar a 14 Sabhāva-dhammas, y cuál de ellos es el único Citta?",
         },
         answerPali: "14 Sabhāva (Vīriya 9, Sati 8, Paññā 5, Samādhi 4, Saddhā 2, 9×1) · Citta = Cittiddhipāda",
         answer: {
-            pt: "14 Sabhāvas: Vīriya (9), Sati (8), Paññā (5), Samādhi (4), Saddhā (2) e 9 de 1 lugar — sendo Citta (em Cittiddhipāda) a única consciência",
+            pt: "14 Sabhāvas: Vīriya (9), Sati (8), Paññā (5), Samādhi (4), Saddhā (2) e 9 de 1 lugar — sendo Citta (em Cittiddhipāda) o único citta",
             en: "14 Sabhāvas: Vīriya (9), Sati (8), Paññā (5), Samādhi (4), Saddhā (2), and 9 single-place — Citta (in Cittiddhipāda) is the sole consciousness",
-            es: "14 Sabhāvas: Vīriya (9), Sati (8), Paññā (5), Samādhi (4), Saddhā (2) y 9 de 1 lugar — Citta (en Cittiddhipāda) es la única conciencia",
+            es: "14 Sabhāvas: Vīriya (9), Sati (8), Paññā (5), Samādhi (4), Saddhā (2) y 9 de 1 lugar — Citta (en Cittiddhipāda) es el único citta",
         },
         explanation: {
             pt: "AS VII.39–40: Todos os demais 13 são Cetasikas (incluindo os 3 Viratis). Em Lokuttara J2–J5 faltam Sammāsaṅkappa (Vitakka) e/ou Pīti (AS VII.41).",
@@ -774,7 +774,7 @@ export const MULA_SYNTHESIS_ITEMS = [
         answer: {
             pt: "Anattā → Suññata (Vazio) · Anicca → Animitta (Sem-Signos) · Dukkha → Appaṇihita (Sem-Desejo)",
             en: "Anattā → Suññata (Empty) · Anicca → Animitta (Signless) · Dukkha → Appaṇihita (Undirected)",
-            es: "Anattā → Suññata (Vacío) · Anicca → Animitta (Sin-Signos) · Dukkha → Appaṇihita (Sin-Deseo)",
+            es: "Anattā → Suññata (Vacío) · Anicca → Animitta (Sin Signos) · Dukkha → Appaṇihita (Sin Deseo)",
         },
         explanation: {
             pt: "AS VI.64 e IX.61–66: A porta de contemplação de Vuṭṭhānagāminī-vipassanā nomeia tanto o Magga quanto o Phala na mesma via.",
@@ -793,13 +793,13 @@ export const MULA_SYNTHESIS_ITEMS = [
         prompt: {
             pt: "Como se conectam as 58 Cittas de Appanā (32+12+8+6 no Cap. 4) e os 30 objetos de Samatha que atingem Appanā (Cap. 9)?",
             en: "How do the 58 Appanā Cittas (32+12+8+6 in Ch. 4) connect to the 30 Samatha subjects reaching Appanā (Ch. 9)?",
-            es: "¿Cómo se conectan las 58 Cittas de Appanā (32+12+8+6 en Cap. 4) con los 30 objetos de Samatha que alcanzan Appanā (Cap. 9)?",
+            es: "¿Cómo se conectan los 58 Cittas de Appanā (32+12+8+6 en Cap. 4) con los 30 objetos de Samatha que alcanzan Appanā (Cap. 9)?",
         },
         answerPali: "58 Appanā (32 Som-Kus + 12 Upe-Kus + 8 Som-Kir + 6 Upe-Kir) · 30 Objetos = 11(5J) + 11(1J) + 3(4J) + 1(5J) + 4(Arūpa)",
         answer: {
-            pt: "58 Appanās (32+12+8+6 por sensação e Jāti) e 30 objetos Appanā (11 cinco-jhānas + 11 1.º-jhāna + 3 quatro-jhānas + 1 só-5.º + 4 Āruppas)",
+            pt: "58 Appanās (32+12+8+6 por vedanā e Jāti) e 30 objetos Appanā (11 cinco-jhānas + 11 1.º-jhāna + 3 quatro-jhānas + 1 só-5.º + 4 Āruppas)",
             en: "58 Appanās (32+12+8+6 by feeling & Jāti) and 30 Appanā subjects (11 five-jhāna + 11 1st-jhāna + 3 four-jhāna + 1 fifth-only + 4 Āruppas)",
-            es: "58 Appanās (32+12+8+6 por sensación y Jāti) y 30 objetos Appanā (11 cinco-jhānas + 11 1.º + 3 cuatro + 1 solo-5.º + 4 Āruppas)",
+            es: "58 Appanās (32+12+8+6 por vedanā y Jāti) y 30 objetos Appanā (11 de cinco jhānas + 11 de 1.er jhāna + 3 de cuatro jhānas + 1 solo de 5.º jhāna + 4 Āruppas)",
         },
         explanation: {
             pt: "AS IV.22–24 e IX.19–25: Dos 40 objetos de Samatha, 10 ficam em Upacāra e 30 alcançam Appanā; a transição exige igualdade de Vedanā e Jāti.",
@@ -822,14 +822,14 @@ export const MULA_SYNTHESIS_ITEMS = [
         },
         answerPali: "5 + 5 + 5 + 4 = 19 (Arahant não tem Avasesa-kilesa / impurezas restantes!)",
         answer: {
-            pt: "19 (5 + 5 + 5 + 4): o Arahant erradicou todas as impurezas, logo não existe revisão de impurezas remanescentes (Avasesa-kilesa)",
+            pt: "19 (5 + 5 + 5 + 4): o Arahant erradicou todos os kilesas, logo não existe revisão de kilesas remanescentes (Avasesa-kilesa)",
             en: "19 (5 + 5 + 5 + 4): the Arahant has eradicated all defilements, so there is no reviewing of remaining defilements (Avasesa-kilesa)",
-            es: "19 (5 + 5 + 5 + 4): el Arahant erradicó todas las impurezas, por lo que no existe revisión de impurezas restantes",
+            es: "19 (5 + 5 + 5 + 4): el Arahant erradicó todas las kilesas, por lo que no existe revisión de kilesas restantes (Avasesa-kilesa)",
         },
         explanation: {
             pt: "AS IX.60: Magga, Phala e Nibbāna são revisados obrigatoriamente; kilesas abandonados e restantes são opcionais (e este último inexiste no Arahant).",
             en: "AS IX.60: Path, Fruit, and Nibbāna are necessarily reviewed; abandoned and remaining defilements are optional (the latter impossible for an Arahant).",
-            es: "AS IX.60: Magga, Phala y Nibbāna son revisados necesariamente; kilesas abandonados y restantes son opcionales (este último no existe en el Arahant).",
+            es: "AS IX.60: Magga, Phala y Nibbāna son revisados necesariamente; kilesas abandonadas y restantes son opcionales (esta última no existe en el Arahant).",
         },
         chaptersLinked: [1, 9],
     },

@@ -118,7 +118,7 @@ describe('src/app.ts full interactive coverage', () => {
     const deletedCaches: string[] = [];
     const storedUrls = new Set<string>();
     (globalThis as any).caches = {
-      keys: async () => ['old-cache-v1', 'abhidhamma-cache-v34', 'abhidhamma-anki-vault-v1'],
+      keys: async () => ['old-cache-v1', 'abhidhamma-cache-v35', 'abhidhamma-anki-vault-v1'],
       delete: async (k: string) => {
         deletedCaches.push(k);
         return true;

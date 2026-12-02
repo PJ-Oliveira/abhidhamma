@@ -11,7 +11,7 @@ export type DebateState =
 
 /**
  * The 22 Niggahaṭṭhānāni (Grounds for Defeat in Debate)
- * Based on the Kathāvatthu and standard Theravada logic.
+ * Based on the Kathāvatthu and standard Theravāda logic.
  */
 export enum Niggahatthana {
     NONE = 0,
@@ -43,10 +43,10 @@ export enum Niggahatthana {
  * Meta-Logical Principles of the Theravāda (Kathāvatthu / Anuṭīkā Epistemology)
  */
 export enum MetaLogicPrinciple {
-    HETVABHASA = "Hetvābhāsā (Fallacious Reason)", // The reason provided is unestablished, inconclusive, or contradictory.
-    EXCLUDED_MIDDLE = "Law of Excluded Middle (A or ¬A)", // Rejection of Catuṣkoṭi for Paramattha. Forces binary choice.
-    DOUBLE_NEGATION = "Law of Double Negation (Anuloma/Paṭiloma)", // "A is not non-B" equates to "A is B". Used to force Paṭiññāvirodho.
-    THAPANIYA_PANHA = "Ṭhapanīyapañha (Unanswerable Question)" // A question built on a non-existent or flawed premise (Avyākata).
+    HETVABHASA = "Hetvābhāsa (Fallacious Reason)", // The reason provided is unestablished, inconclusive, or contradictory.
+    EXCLUDED_MIDDLE = "Law of Excluded Middle (A or ¬A)", // Rejection of Catukoṭi for Paramattha. Forces binary choice.
+    DOUBLE_NEGATION = "Contrapositive Argument (Anuloma/Paṭiloma method)", // Forward (anuloma) and reverse (paṭiloma) lines of questioning used to force the opponent into contradiction.
+    THAPANIYA_PANHA = "Ṭhapanīyapañha (Unanswerable Question)" // A question with a flawed or non-referential premise that must be set aside (ṭhapanīya), distinct from the four avyākata categories.
 }
 
 export interface DebateClaim {

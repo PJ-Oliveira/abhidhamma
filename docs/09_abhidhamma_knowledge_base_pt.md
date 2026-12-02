@@ -194,7 +194,7 @@ Arise with **all 89 cittas**.
 
 | # | Pāli | EN | PT | Lakkhaṇa | Rasa |
 |---|---|---|---|---|---|
-| 1 | **Phassa** | Contact | Contacto | Touching the object (*ārammaṇe ghaṭṭana*) | Impinging / Connection (*saṅgaṭṭana*) |
+| 1 | **Phassa** | Contact | Contato | Touching the object (*ārammaṇe ghaṭṭana*) | Impinging / Connection (*saṅgaṭṭana*) |
 | 2 | **Vedanā** | Feeling | Sensação | Experiencing (*anubhavana*) | Enjoying the object |
 | 3 | **Saññā** | Perception | Percepção | Recognizing (*sañjānana*) | Making a mark (*nimitta-karaṇa*) |
 | 4 | **Cetanā** | Volition | Volição | Coordinating (*abhisandahana*) | Activating/accumulating kamma |
@@ -223,7 +223,7 @@ Arise with **certain** cittas (not with all).
 | 16 | **Anottappa** | Fearlessness of wrongdoing | Destemor moral | Absence of fear of consequences |
 | 17 | **Uddhacca** | Restlessness | Agitação | Turmoil, like water ruffled by the wind |
 | 18 | **Lobha** | Greed | Avidez | Clinging to the object (*ārammaṇa-gahaṇa*) |
-| 19 | **Diṭṭhi** | Wrong view | Visão errónea | Seeing incorrectly (*micchā-dassana*) |
+| 19 | **Diṭṭhi** | Wrong view | Visão errônea | Seeing incorrectly (*micchā-dassana*) |
 | 20 | **Māna** | Conceit | Presunção | Inflativeness (*unnati*), self-exaltation |
 | 21 | **Dosa** | Aversion | Aversão | Fierceness (*caṇḍikka*), destruction |
 | 22 | **Issā** | Envy | Inveja | Envying others' success/possessions |
@@ -267,9 +267,9 @@ Arise with **certain** cittas (not with all).
 
 | # | Pāli | EN | PT |
 |---|---|---|---|
-| 47 | **Sammā-vācā** | Right speech | Fala correcta |
-| 48 | **Sammā-kammanta** | Right action | Acção correcta |
-| 49 | **Sammā-ājīva** | Right livelihood | Meio de vida correcto |
+| 47 | **Sammā-vācā** | Right speech | Fala correta |
+| 48 | **Sammā-kammanta** | Right action | Ação correta |
+| 49 | **Sammā-ājīva** | Right livelihood | Meio de vida correto |
 
 > In the sense sphere they arise separately; in lokuttara cittas, they arise together.
 
@@ -373,7 +373,7 @@ The Paṭṭhāna is the seventh and crowning treatise of the Abhidhamma Piṭak
 | # | Pāli | EN | PT | Main Type |
 |---|---|---|---|---|
 | 1 | **Hetu-paccaya** | Root condition | Condição de raiz | The 6 roots (lobha, dosa, moha, alobha, adosa, amoha) condition co-nascent dhammas |
-| 2 | **Ārammaṇa-paccaya** | Object condition | Condição de objecto | Every object conditions the consciousness and cetasikas that cognize it |
+| 2 | **Ārammaṇa-paccaya** | Object condition | Condição de objeto | Every object conditions the consciousness and cetasikas that cognize it |
 | 3 | **Adhipati-paccaya** | Predominance | Predominância | The dominant factor (chanda, vīriya, citta, vīmaṃsā) governs concomitants |
 | 4 | **Anantara-paccaya** | Proximity | Proximidade | The immediately preceding citta conditions the subsequent one |
 | 5 | **Samanantara-paccaya** | Contiguity | Contiguidade | Identical to the preceding but emphasizes immediacy |
@@ -546,10 +546,10 @@ The Kathāvatthu, attributed to Moggaliputta Tissa (c. 250 BCE), employs a forma
 
 | Pāli | ✅ Correct (PT) | ❌ Incorrect | Justification |
 |---|---|---|---|
-| dhamma | realidade / dhamma | fenómeno | "Fenómeno" is Kantian; dhamma is sabhāva |
+| dhamma | realidade / dhamma | fenômeno | "Fenômeno" is Kantian; dhamma is sabhāva |
 | kamma | kamma | karma | Pāli, not Sanskrit |
-| citta | citta / consciência | mente, espírito | citta ≠ manas ≠ viññāṇa in technical context |
-| cetasika | cetasika / factor mental | — | Retain Pāli when possible |
+| citta | citta (não traduzir) | mente, consciência, espírito | Política 2026-12: Pāli mantido; citta ≠ manas ≠ viññāṇa |
+| cetasika | cetasika (não traduzir) | fator mental, concomitante | Política 2026-12: Pāli mantido |
 | rūpa | rūpa / materialidade | matéria, forma | "Matéria" is too physicalist |
 | vedanā | sensação / vedanā | sentimento, emoção | vedanā ≠ emotion (which is a complex) |
 | saññā | percepção | noção, ideia | Perception in the sense of recognition |
@@ -560,13 +560,15 @@ The Kathāvatthu, attributed to Moggaliputta Tissa (c. 250 BCE), employs a forma
 | sati | atenção plena / sati | consciência | Avoid confusion with viññāṇa |
 | samādhi | concentração / samādhi | meditação | Meditation is bhāvanā, not samādhi |
 | jhāna | jhāna | absorção, transe | Retain Pāli |
-| kusala | salubre / kusala | bom, virtuoso, hábil | "Salubre" = conducive to spiritual health |
-| akusala | insalubre / akusala | mau, prejudicial | Consistent antonym |
+| kusala | kusala (não traduzir) | benéfico, salutar, salubre, hábil, bom, virtuoso | Política 2026-12: Pāli mantido, invariável |
+| akusala | akusala (não traduzir) | prejudicial, insalutar, insalubre, inábil, mau | Política 2026-12: Pāli mantido, invariável |
+| kilesa | kilesa (não traduzir) | defilamento, contaminação, impureza | Política 2026-12: Pāli mantido (kilesas no plural) |
+| manas / mano | manas (não traduzir) | mente | Política 2026-12: Pāli mantido |
 | lobha | avidez / lobha | desejo, ganância | "Desejo" = chanda or taṇhā, not lobha |
 | dosa | aversão / dosa | ódio, raiva | "Ódio" is too strong for subtle uses |
 | moha | ilusão / moha | ignorância | avijjā = ignorance; moha = delusion/obfuscation |
 | vipāka | vipāka / resultado | efeito, consequência | Retain Pāli; "resultado" when necessary |
-| ārammaṇa | objecto | fenómeno | Object of cognition |
+| ārammaṇa | objeto | fenômeno | Object of cognition |
 | sabhāva | natureza própria | essência, substância | Avoid essentialist connotations |
 | paṭiccasamuppāda | surgimento dependente | originação dependente | Both acceptable |
 | taṇhā | apego / taṇhā | sede, desejo | "Sede" (literal) works; "desejo" is lobha |

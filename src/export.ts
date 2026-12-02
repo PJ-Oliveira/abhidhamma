@@ -186,12 +186,12 @@ export function buildGlossaryHtml(
     let tId = termsMap.get(headwordBase);
     if (!tId || usedIds.has(tId)) {
       tId = String(idx);
+      let collisionCount = 0;
       while (usedIds.has(tId)) {
-        tId = `${tId}_${idx}`;
+        collisionCount++;
+        tId = `${String(idx)}_${collisionCount}`;
       }
-      if (!termsMap.has(headwordBase)) {
-        termsMap.set(headwordBase, tId);
-      }
+      termsMap.set(headwordBase, tId);
     }
     usedIds.add(tId);
     const parts: string[] = [`<strong>${escHtml(term.h)}</strong>`];
@@ -253,7 +253,7 @@ const GROUP_TITLES_BY_LANG: Record<"pt" | "en" | "es", Record<string, string>> =
 const PART_TITLES_BY_LANG: Record<"pt" | "en" | "es", Record<string, string>> = {
   pt: {
     mula: "Mūla (Texto Raiz)",
-    nidanakatha: "Nidānakathā (Introdução Comentarial)",
+    nidanakatha: "Nidānakathā (Introdução do Comentário)",
     attha: "Aṭṭhakathā (Comentário)",
     tika: "Ṭīkā (Subcomentário)",
     anutika: "Anuṭīkā (Sub-subcomentário)",
@@ -793,6 +793,24 @@ export function extractHeadingLabel(seg: Segment, langMode: LangMode): string {
   return combined.length > 120 ? combined.slice(0, 117) + "…" : combined;
 }
 
+/** Small roman-numeral formatter used to qualify recurring chapter titles in the TOC (II, III, IV…). */
+export function toRoman(n: number): string {
+  if (!Number.isInteger(n) || n < 1 || n > 3999) return String(n);
+  const table: Array<[number, string]> = [
+    [1000, "M"], [900, "CM"], [500, "D"], [400, "CD"], [100, "C"], [90, "XC"],
+    [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"],
+  ];
+  let out = "";
+  let rest = n;
+  for (const [v, sym] of table) {
+    while (rest >= v) {
+      out += sym;
+      rest -= v;
+    }
+  }
+  return out;
+}
+
 export function buildSectionBodyAndToc(
   segs: Segment[],
   langMode: LangMode,
@@ -805,6 +823,12 @@ export function buildSectionBodyAndToc(
   const bodyParts: string[] = [];
   let chCounter = 0;
   let subCounter = 0;
+  // Raw (un-qualified) label of the last emitted chapter: used to detect consecutive running headers.
+  let lastRawLabel = "";
+  // Occurrence counter per raw chapter label. Several works bundle more than one treatise in a
+  // single part (e.g. Abhidhammāvatāra + Nāmarūpapariccheda + Paramatthavinicchaya), so labels such
+  // as "1. Paṭhamo paricchedo" legitimately recur; the TOC entry must be disambiguated.
+  const labelOccurrences = new Map<string, number>();
 
   for (let segIdx = 0; segIdx < segs.length; segIdx++) {
     const seg = segs[segIdx]!;
@@ -822,14 +846,18 @@ export function buildSectionBodyAndToc(
         rend === "title" &&
         prevChapter != null &&
         label !== "" &&
-        prevChapter.label.toLowerCase() === label.toLowerCase();
+        lastRawLabel.toLowerCase() === label.toLowerCase();
 
       if (label && !isDuplicateRunningTitle) {
         chCounter++;
         anchorId = `${idPrefix}_ch${chCounter}`;
+        const key = label.toLowerCase();
+        const occurrence = (labelOccurrences.get(key) ?? 0) + 1;
+        labelOccurrences.set(key, occurrence);
+        lastRawLabel = label;
         chapters.push({
           id: anchorId,
-          label,
+          label: occurrence > 1 ? `${label} (${toRoman(occurrence)})` : label,
           rend,
           subchapters: [],
         });
@@ -841,6 +869,8 @@ export function buildSectionBodyAndToc(
           // Create an implicit opening section if a subhead appears before any chapter tag
           chCounter++;
           const implicitId = `${idPrefix}_ch${chCounter}`;
+          lastRawLabel = label;
+          labelOccurrences.set(label.toLowerCase(), 1);
           chapters.push({
             id: implicitId,
             label,
@@ -1322,6 +1352,11 @@ html, body {
   adobe-hyphenate: auto;
   font-kerning: normal;
   text-rendering: optimizeLegibility;
+}
+
+/* The page margin belongs to <body> only; applying it to <html> as well doubled the side margins. */
+html {
+  margin: 0;
 }
 
 h1, h2, h3, h4 {

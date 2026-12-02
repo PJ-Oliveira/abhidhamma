@@ -51,7 +51,8 @@ describe("Abhidhammatthasaṅgaha Anki SRS Engine & Exhaustive Dataset", () => {
     const ch3 = dataset.chapters.find((c) => c.chapter === 3)!;
     const ch4 = dataset.chapters.find((c) => c.chapter === 4)!;
     const ch6 = dataset.chapters.find((c) => c.chapter === 6)!;
-    expect(ch3.subtitle.pt).toContain("5 sensações (vedanā)");
+    expect(ch3.subtitle.pt).toContain("5 vedanās");
+    expect(ch3.subtitle.es).toContain("5 vedanās");
     expect(ch3.subtitle.en).toContain("5 feelings (vedanā)");
     expect(ch4.title.en).not.toContain("17 Moments");
     expect(ch4.title.pt).not.toContain("17 Momentos");
@@ -119,11 +120,11 @@ describe("Abhidhammatthasaṅgaha Anki SRS Engine & Exhaustive Dataset", () => {
     expect(st.phase).toBe("review");
     expect(st.intervalDays).toBe(3);
 
-    // Review Easy -> ease increases (+0.15 -> 2.65) and 1.3x bonus
+    // Review Easy -> interval uses OLD ease (2.5) × easyBonus (1.3), then ease increases (+0.15 → 2.65)
     const t3 = t2 + 3 * DAY_MS;
     st = scheduleAnkiCard(st, 4, t3);
     expect(st.easeFactor).toBe(2.65);
-    expect(st.intervalDays).toBe(Math.round(3 * 2.65 * 1.3)); // 10
+    expect(st.intervalDays).toBe(Math.round(3 * 2.5 * 1.3)); // 10
 
     // Review Again -> Lapse! lapses=1, ease drops by 0.20, phase=relearning
     const t4 = t3 + st.intervalDays * DAY_MS;

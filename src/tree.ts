@@ -1,6 +1,7 @@
 import { t } from "./i18n.js";
 import { settings } from "./state.js";
 import { DOSSIERS } from "./dossier.js";
+import { makeActivatable } from "./a11y.js";
 import type { Manifest, WorkEntry } from "./types.js";
 
 const GROUP_ORDER = ["abhidhamma", "outros", "visuddhimagga", "comentarios"] as const;
@@ -47,6 +48,7 @@ export function renderTree(
       const li = document.createElement("li");
       const leaf = document.createElement("div");
       leaf.className = "node-label leaf dossier-leaf";
+      makeActivatable(leaf);
       leaf.dataset.dossierId = dossier.id;
       leaf.textContent = dossier.title;
       leaf.addEventListener("click", () => onSelectDossier(dossier.id));
@@ -64,6 +66,7 @@ function buildWorkNode(work: WorkEntry, onSelect: SelectHandler): HTMLLIElement 
   const li = document.createElement("li");
   const label = document.createElement("div");
   label.className = "node-label";
+  makeActivatable(label);
 
   const caret = document.createElement("span");
   caret.className = "caret";
@@ -84,6 +87,7 @@ function buildWorkNode(work: WorkEntry, onSelect: SelectHandler): HTMLLIElement 
     const partLi = document.createElement("li");
     const partLabel = document.createElement("div");
     partLabel.className = "node-label leaf";
+    makeActivatable(partLabel);
     partLabel.dataset.workId = work.id;
     partLabel.dataset.partKey = partKey;
     partLabel.textContent = t(`part_${partKey}`, settings.uiLang) || part.label;

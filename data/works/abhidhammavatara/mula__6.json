@@ -176,7 +176,7 @@
     "paranum": null,
     "pali": "Visuddho paṭhamaṃ tāva, sādhu <b>sīlavisuddhiyā</b>;</p><p rend=\"gathalast\">Upacārappanāyañca, ṭhatvā <b>cittavisuddhiyaṃ</b>.",
     "en": "First, one is properly purified by the purification of morality; and having been established in the purification of mind through access and absorption,",
-    "pt": "Primeiramente, purificado de forma excelente pela purificação da virtude, e estabelecido na purificação da mente por meio do acesso e da absorção.",
+    "pt": "Primeiramente, purificado de forma excelente pela purificação da virtude, e estabelecido na purificação do citta por meio do acesso e da absorção.",
     "es": "Habiéndose purificado primero debidamente mediante la purificación de la virtud, y estableciéndose en la purificación de la mente a través del acceso y la absorción."
   },
   {
@@ -230,7 +230,7 @@
     "paranum": null,
     "pali": "Ādānanikkhepanato,</p><p rend=\"gatha2\">Vayovuddhatthagāmito;</p><p rend=\"gatha3\">Āhāratopi ututo,</p><p rend=\"gathalast\">Kammato cāpi cittato.",
     "en": "From taking up and putting down, from the process of decay and growth, from nutriment and from climate, from kamma and also from mind.",
-    "pt": "Por meio do assumir e do descartar, do declínio com o avanço da idade, e também partindo do alimento, da temperatura, do kamma e da mente.",
+    "pt": "Por meio do assumir e do descartar, do declínio com o avanço da idade, e também partindo do alimento, da temperatura, do kamma e do citta.",
     "es": "Por medio del surgir y el cesar, por medio de la declinación de las etapas de la vida, por medio del alimento, del clima, del kamma y también de la mente."
   },
   {
@@ -321,7 +321,7 @@
     "pali": "Tadaniccā khayaṭṭhena, dukkhā nāma bhayaṭṭhato;</p><p rend=\"gathalast\">Anattāsārakaṭṭhena, saṅkhārāti vibhāvayaṃ.",
     "en": "Thus one should discern formations: as impermanent in the sense of destruction, as suffering in the sense of being fearful, and as not-self in the sense of being without essence.",
     "pt": "Compreendendo que as formações são impermanentes no sentido de destruição, dolorosas no sentido de perigo, e não-eu no sentido de ausência de essência.",
-    "es": "Así, explicando: 'Son impermanentes en el sentido de destrucción, sufrimientos en el sentido de temor, y no-yo en el sentido de carecer de esencia; estas son las formaciones'."
+    "es": "Así, explicando: 'Son impermanentes en el sentido de destrucción, dukkhas en el sentido de temor, y no-yo en el sentido de carecer de esencia; estas son las formaciones'."
   },
   {
     "id": 6579,
@@ -410,8 +410,8 @@
     "paranum": null,
     "pali": "Taṇhāsammohakammehi,</p><p rend=\"gatha2\">Khandhapañcakasabhāvo;</p><p rend=\"gatha3\">Rūpamāhārato hoti,</p><p rend=\"gathalast\">Phassato vedanādayo.",
     "en": "From craving, delusion, and kamma is the nature of the five aggregates; form is from nutriment, and feeling and so on are from contact.",
-    "pt": "Através do desejo, da ilusão e do kamma, surge a natureza do grupo dos cinco agregados; a matéria surge do alimento, e a sensação e os demais surgem do contato.",
-    "es": "Debido al deseo, la ignorancia y el kamma, surge la naturaleza de los cinco agregados; la materia surge del alimento, la sensación y los demás del contacto."
+    "pt": "Através da taṇhā, da ilusão e do kamma, surge a natureza do grupo dos cinco agregados; a matéria surge do alimento, e a vedanā e os demais surgem do contato.",
+    "es": "Debido a la taṇhā, la ignorancia y el kamma, surge la naturaleza de los cinco agregados; la materia surge del alimento, la vedanā y los demás del contacto."
   },
   {
     "id": 6589,
@@ -446,8 +446,8 @@
     "paranum": null,
     "pali": "Taṇhādīnaṃ nirodhā ca,</p><p rend=\"gatha2\">Nirodho hoti passato;</p><p rend=\"gatha3\">Tathā vīsatidhā hoti,</p><p rend=\"gathalast\">Tattheva vayadassanaṃ.",
     "en": "And for one who sees that from the cessation of craving and so on, cessation occurs, likewise the vision of dissolution occurs right there in twenty ways.",
-    "pt": "E, ao ver que a cessação ocorre partindo da cessação do desejo e dos demais fatores, há, da mesma forma, em vinte aspectos, a visão do desaparecimento ali mesmo.",
-    "es": "Y para quien ve que por el cese del deseo y otros factores hay cese; de ese modo hay una visión de la desaparición en veinte formas allí mismo."
+    "pt": "E, ao ver que a cessação ocorre partindo da cessação da taṇhā e dos demais fatores, há, da mesma forma, em vinte aspectos, a visão do desaparecimento ali mesmo.",
+    "es": "Y para quien ve que por el cese de la taṇhā y otros factores hay cese; de ese modo hay una visión de la desaparición en veinte formas allí mismo."
   },
   {
     "id": 6593,
@@ -501,7 +501,7 @@
     "pali": "Tadevamanupassanto, khandhāyatanadhātuyo;</p><p rend=\"gathalast\">Aniccā dukkhānattāti, bhāveti bahudhā budho.",
     "en": "Thus contemplating the aggregates, sense-bases, and elements, the wise one develops them in many ways as impermanent, suffering, and not-self.",
     "pt": "Contemplando dessa maneira os agregados, as bases e os elementos como impermanentes, dolorosos e não-eu, o sábio medita de muitas formas.",
-    "es": "Contemplando así los agregados, las bases y los elementos como impermanentes, sufrimientos y no-yo, el sabio cultiva de múltiples maneras."
+    "es": "Contemplando así los agregados, las bases y los elementos como impermanentes, dukkhas y no-yo, el sabio cultiva de múltiples maneras."
   },
   {
     "id": 6599,
@@ -573,7 +573,7 @@
     "pali": "Yathāvatthusabhāvena, tato saddhādhimuccati;</p><p rend=\"gathalast\">Sati sūpaṭṭhitā hoti, pariggayha sabhāvato.",
     "en": "Then, in accordance with the intrinsic nature of the object, faith becomes resolute; mindfulness becomes well-established, having comprehended that intrinsic nature.",
     "pt": "De acordo com a real natureza das coisas, a fé então se convence; a atenção estabelece-se firmemente, apreendendo as coisas por sua própria natureza.",
-    "es": "De acuerdo con la naturaleza real de las cosas, surge entonces la convicción; la atención plena se establece firmemente, aprehendiendo la realidad según su propia naturaleza."
+    "es": "De acuerdo con la naturaleza real de las cosas, surge entonces la convicción; la sati se establece firmemente, aprehendiendo la realidad según su propia naturaleza."
   },
   {
     "id": 6607,
@@ -590,8 +590,8 @@
     "paranum": null,
     "pali": "Paññā sampaṭivijjhantī, samāhacca vipassati;</p><p rend=\"gathalast\">Paggahetvāna vāyāmo, paṭipādeti bhāvanaṃ.",
     "en": "Wisdom, penetrating and focusing, sees with insight; energy, having been exerted, accomplishes the development.",
-    "pt": "A sabedoria, penetrando, atinge o alvo e discerne com clareza; o esforço, tendo se empenhado, conduz o cultivo meditativo.",
-    "es": "La sabiduría, penetrando profundamente, observa con discernimiento; habiendo aplicado el esfuerzo, se lleva a cabo el proceso del desarrollo mental."
+    "pt": "A paññā, penetrando, atinge o alvo e discerne com clareza; o esforço, tendo se empenhado, conduz o cultivo meditativo.",
+    "es": "La paññā, penetrando profundamente, observa con discernimiento; habiendo aplicado el esfuerzo, se lleva a cabo el proceso del desarrollo mental."
   },
   {
     "id": 6609,
@@ -770,7 +770,7 @@
     "paranum": null,
     "pali": "Na taṇhādiṭṭhimānehi, pariyogāhahetuto;</p><p rend=\"gathalast\">Lakkhaṇālambaṇattā ca, lokiyāyaṃ vipassanā.",
     "en": "Because it is overwhelmed by craving, views, and conceit, and because it has characteristics as its object, this insight is mundane.",
-    "pt": "Esta visão sutil mundana não deve ser influenciada pelo desejo, pela visão incorreta ou pelo orgulho, pois seu propósito é o aprofundamento e seu objeto são as características.",
+    "pt": "Esta visão sutil mundana não deve ser influenciada pela taṇhā, pela visão incorreta ou pelo orgulho, pois seu propósito é o aprofundamento e seu objeto são as características.",
     "es": "Debido a que no se sumerge en el anhelo, las opiniones o el orgullo, y por tener como objeto las características de la existencia, este conocimiento intuitivo es mundano."
   },
   {
@@ -1148,8 +1148,8 @@
     "paranum": null,
     "pali": "Udayabbayabhaṅgesu, pākaṭā hi aniccatā;</p><p rend=\"gathalast\">Bhayādīnavanibbede, dukkhatānattatā tato.",
     "en": "In arising, passing away, and dissolution, impermanence is manifest; from that, in fear, danger, and disenchantment, suffering and not-self become manifest.",
-    "pt": "Pois no surgimento, no desaparecimento e na dissolução, a impermanência torna-se evidente; partindo daí, na contemplação do medo, do perigo e do desencanto, revelam-se o sofrimento e o não-eu.",
-    "es": "En el surgimiento, el cese y la disolución, la impermanencia es evidente; en el conocimiento del miedo, del peligro y del desencanto, se vuelven evidentes el sufrimiento y la carencia de un yo."
+    "pt": "Pois no surgimento, no desaparecimento e na dissolução, a impermanência torna-se evidente; partindo daí, na contemplação do medo, do perigo e do desencanto, revelam-se o dukkha e o não-eu.",
+    "es": "En el surgimiento, el cese y la disolución, la impermanencia es evidente; en el conocimiento del miedo, del peligro y del desencanto, se vuelven evidentes el dukkha y la carencia de un yo."
   },
   {
     "id": 6671,
@@ -1256,8 +1256,8 @@
     "paranum": null,
     "pali": "Maccunabbhāhatā niccaṃ, dukkhabhārasamotthaṭā;</p><p rend=\"gathalast\">Sokopāyāsanissandā, paridevaparāyaṇā.",
     "en": "Always struck by death, overwhelmed by the burden of suffering, they are an outflow of sorrow and despair, given over to lamentation.",
-    "pt": "Constantemente golpeados pela morte, sobrecarregados pelo fardo do sofrimento; transbordando de tristeza e desespero, entregues à lamentação.",
-    "es": "Siempre golpeados por la muerte, cubiertos por la carga del sufrimiento; desbordantes de pesar y desesperación, entregados al lamento."
+    "pt": "Constantemente golpeados pela morte, sobrecarregados pelo fardo do dukkha; transbordando de tristeza e desespero, entregues à lamentação.",
+    "es": "Siempre golpeados por la muerte, cubiertos por la carga del dukkha; desbordantes de pesar y desesperación, entregados al lamento."
   },
   {
     "id": 6683,
@@ -1274,8 +1274,8 @@
     "paranum": null,
     "pali": "Taṇhādiṭṭhimamattena, sattā etthādhimucchitā;</p><p rend=\"gathalast\">Baddhā bhayena baddhāva, muttāva bhayamuttakā.",
     "en": "Deluded by craving, views, and the sense of 'mine', beings here are deeply infatuated; bound by fear like captives, while those freed are freed from fear.",
-    "pt": "Pelo apego ao desejo, às visões e ao 'meu', os seres aqui estão obcecados; aprisionados, eles estão de fato aprisionados pelo medo, enquanto os libertos estão livres do medo.",
-    "es": "Por la obsesión del deseo y los puntos de vista, los seres están aquí infatuados; atados como si fuera por el miedo, o liberados si están libres de temor."
+    "pt": "Pelo apego à taṇhā, às visões e ao 'meu', os seres aqui estão obcecados; aprisionados, eles estão de fato aprisionados pelo medo, enquanto os libertos estão livres do medo.",
+    "es": "Por la obsesión de la taṇhā y los puntos de vista, los seres están aquí infatuados; atados como si fuera por el miedo, o liberados si están libres de temor."
   },
   {
     "id": 6685,
@@ -1508,8 +1508,8 @@
     "paranum": null,
     "pali": "Mohandhakārapihitā, caturoghasamotthaṭā;</p><p rend=\"gathalast\">Vitunnā dukkhasallena, vihaññanti vighātino.",
     "en": "Shrouded in the darkness of delusion, swept away by the four floods; pierced by the dart of suffering, the destructive ones are afflicted.",
-    "pt": "Encobertos pela escuridão da ilusão, arrastados pelas quatro torrentes; transpassados pelo dardo do sofrimento, eles se afligem em sua destruição.",
-    "es": "Cubiertos por la oscuridad de la ignorancia, abrumados por las cuatro inundaciones; atravesados por el dardo del sufrimiento, los afligidos se consumen."
+    "pt": "Encobertos pela escuridão da ilusão, arrastados pelas quatro torrentes; transpassados pelo dardo do dukkha, eles se afligem em sua destruição.",
+    "es": "Cubiertos por la oscuridad de la ignorancia, abrumados por las cuatro inundaciones; atravesados por el dardo del dukkha, los afligidos se consumen."
   },
   {
     "id": 6711,
@@ -1526,8 +1526,8 @@
     "paranum": null,
     "pali": "Itthañca visapupphaṃva, nānānatthaphalāvahaṃ;</p><p rend=\"gathalast\">Dukkhānubandhasambādhaṃ, ābādhaṃva samuṭṭhitaṃ.",
     "en": "Thus, like a poisonous flower, bearing fruits of diverse harm; oppressed by suffering's consequence, like a disease arisen.",
-    "pt": "E assim, como uma flor venenosa que traz frutos de diversos males; repleto da perseguição do sofrimento, como uma doença que se manifestou.",
-    "es": "Y así, como una flor venenosa que trae diversos frutos dañinos, plagada por la continuidad del sufrimiento, surgida como una enfermedad."
+    "pt": "E assim, como uma flor venenosa que traz frutos de diversos males; repleto da perseguição do dukkha, como uma doença que se manifestou.",
+    "es": "Y así, como una flor venenosa que trae diversos frutos dañinos, plagada por la continuidad del dukkha, surgida como una enfermedad."
   },
   {
     "id": 6713,
@@ -1544,8 +1544,8 @@
     "paranum": null,
     "pali": "Āsīvisaṃva kupitaṃ, ghoraṃ bhayanibandhanaṃ;</p><p rend=\"gathalast\">Asisūnaṃva sārambhaṃ, dukkhāyūhanakaṃ padaṃ.",
     "en": "Like an angry viper, fearsome, the source of danger; like the violence of a sword-blade, a state that heaps up suffering.",
-    "pt": "Como uma serpente venenosa enfurecida, terrível, ligada ao medo; como um matadouro de espadas em plena atividade, um estado que acumula sofrimento.",
-    "es": "Como una serpiente venenosa enfurecida, causa de un horror terrible; como un bloque de carnicero, un estado que acumula sufrimiento."
+    "pt": "Como uma serpente venenosa enfurecida, terrível, ligada ao medo; como um matadouro de espadas em plena atividade, um estado que acumula dukkha.",
+    "es": "Como una serpiente venenosa enfurecida, causa de un horror terrible; como un bloque de carnicero, un estado que acumula dukkha."
   },
   {
     "id": 6715,
@@ -1634,8 +1634,8 @@
     "paranum": null,
     "pali": "Dukkhānusayasambādhe, bādhamāne vibhāvayaṃ;</p><p rend=\"gathalast\">Saṃvejeti nirānande, paripanthabhayākule.",
     "en": "Discerning the oppressive affliction from the latent tendencies of suffering, one feels spiritual urgency towards that which is joyless, perilous, and filled with fear.",
-    "pt": "Discernindo-as como opressivas, repletas de sofrimento e tendências latentes, isso desperta um senso de urgência espiritual naquilo que é desprovido de alegria, cheio de obstáculos e temores.",
-    "es": "Comprendiendo las opresivas tendencias latentes del sufrimiento, uno siente urgencia espiritual en lo que carece de deleite y está plagado de peligros y obstáculos."
+    "pt": "Discernindo-as como opressivas, repletas de dukkha e tendências latentes, isso desperta um senso de urgência espiritual naquilo que é desprovido de alegria, cheio de obstáculos e temores.",
+    "es": "Comprendiendo las opresivas tendencias latentes del dukkha, uno siente urgencia espiritual en lo que carece de deleite y está plagado de peligros y obstáculos."
   },
   {
     "id": 6725,
@@ -1814,8 +1814,8 @@
     "paranum": null,
     "pali": "Madappamādāvarodhe, bhavataṇhāvakaḍḍhane;</p><p rend=\"gathalast\">Vippayogasamuttāse, niccāpāyabhayākule.",
     "en": "Obstructed by intoxication and heedlessness, dragged down by craving for becoming, terrified by separation, agitated by constant fear of the lower realms.",
-    "pt": "Confinado pela embriaguez e pela negligência, arrastado pelo desejo de existir; aterrorizado pela separação, sempre ansioso com o medo dos dhammas de privação.",
-    "es": "Obstruido por la embriaguez y la negligencia, arrastrado por el deseo de existir, aterrorizado por la separación, siempre lleno de temor a los estados de privación."
+    "pt": "Confinado pela embriaguez e pela negligência, arrastado pela taṇhā de existir; aterrorizado pela separação, sempre ansioso com o medo dos dhammas de privação.",
+    "es": "Obstruido por la embriaguez y la negligencia, arrastrado por la taṇhā de existir, aterrorizado por la separación, siempre lleno de temor a los estados de privación."
   },
   {
     "id": 6745,
@@ -1832,8 +1832,8 @@
     "paranum": null,
     "pali": "Chālambābhihate niccaṃ, phassadvārādhikuṭṭane;</p><p rend=\"gathalast\">Sañcetanākāraṇike, vedanākammakāraṇe.",
     "en": "Constantly struck by the six sense-objects, battered at the door of contact, caused by volition, with feeling as a cause for kamma.",
-    "pt": "Constantemente golpeado pelos seis objetos dos sentidos, açoitado nas portas do contato; torturado pela volição, torturado pela sensação e pelo kamma.",
-    "es": "Constantemente golpeado por los seis objetos, azotado en las puertas del contacto, bajo el tormento de la volición y el suplicio de la sensación."
+    "pt": "Constantemente golpeado pelos seis objetos dos sentidos, açoitado nas portas do contato; torturado pela volição, torturado pela vedanā e pelo kamma.",
+    "es": "Constantemente golpeado por los seis objetos, azotado en las puertas del contacto, bajo el tormento de la volición y el suplicio de la vedanā."
   },
   {
     "id": 6747,
@@ -1994,8 +1994,8 @@
     "paranum": null,
     "pali": "Aniccā dukkhānattāti, satimā susamāhito;</p><p rend=\"gathalast\">Āhacca paṭivijjhanto, lakkhaṇāni vipassati.",
     "en": "Mindful and well-concentrated, penetrating them directly, one sees with insight the characteristics as impermanent, suffering, and non-self.",
-    "pt": "Como 'impermanentes, sofrimento e não-eu', atento e bem concentrado, atingindo e penetrando, a pessoa contempla as características com discernimento.",
-    "es": "«Impermanente, sufrimiento, no-yo»: con atención y bien concentrado, penetrando profundamente, uno contempla las características mediante la visión clara."
+    "pt": "Como 'impermanentes, dukkha e não-eu', atento e bem concentrado, atingindo e penetrando, a pessoa contempla as características com discernimento.",
+    "es": "«Impermanente, dukkha, no-yo»: con atención y bien concentrado, penetrando profundamente, uno contempla las características mediante la visión clara."
   },
   {
     "id": 6765,
@@ -2048,8 +2048,8 @@
     "paranum": null,
     "pali": "Aniccā vata saṅkhārā, niccāti gahitā pure;</p><p rend=\"gathalast\">Dukkhāva sukhato diṭṭhā, anattāva panattato.",
     "en": "Alas, formations are impermanent, though formerly they were grasped as permanent; they are indeed suffering, though seen as happiness; and they are indeed non-self, though seen as self.",
-    "pt": "Impermanentes, de fato, são as formações, antes consideradas permanentes; são apenas sofrimento, embora vistas como felicidade; são apenas não-eu, embora vistas como eu.",
-    "es": "«Impermanentes son, en verdad, las formaciones», que antes se tomaban como permanentes; lo que se veía como felicidad es solo sufrimiento, y lo que se tomaba como un yo es solo no-yo."
+    "pt": "Impermanentes, de fato, são as formações, antes consideradas permanentes; são apenas dukkha, embora vistas como felicidade; são apenas não-eu, embora vistas como eu.",
+    "es": "«Impermanentes son, en verdad, las formaciones», que antes se tomaban como permanentes; lo que se veía como felicidad es solo dukkha, y lo que se tomaba como un yo es solo no-yo."
   },
   {
     "id": 6771,
@@ -2066,8 +2066,8 @@
     "paranum": null,
     "pali": "Aniccā dukkhānattā ca, saṅkhatā puna sabbathā;</p><p rend=\"gathalast\">Alabbhaneyyadhammā ca, tathevākāmakāriyā.",
     "en": "Moreover, in every way, conditioned things are impermanent, suffering, and non-self; they have a nature that cannot be obtained, and likewise they act against one's will.",
-    "pt": "Impermanentes, sofrimento e não-eu, e condicionados de todas as maneiras; são coisas que não podem ser retidas e que não agem conforme a nossa vontade.",
-    "es": "Impermanentes, sufrimiento y no-yo, condicionadas en todos los sentidos; son cosas que no se pueden retener y que actúan en contra de nuestros deseos."
+    "pt": "Impermanentes, dukkha e não-eu, e condicionados de todas as maneiras; são coisas que não podem ser retidas e que não agem conforme a nossa vontade.",
+    "es": "Impermanentes, dukkha y no-yo, condicionadas en todos los sentidos; son cosas que no se pueden retener y que actúan en contra de nuestros deseos."
   },
   {
     "id": 6773,
@@ -2174,8 +2174,8 @@
     "paranum": null,
     "pali": "Jāyamānā ca jiyyantā, miyyamānā ca saṅkhatā;</p><p rend=\"gathalast\">Attāva dukkhitā hete, na tu dukkhāya kassaci.",
     "en": "Being born, decaying, and dying—such are conditioned things. Indeed, these are themselves afflicted with suffering, but the suffering belongs to no one.",
-    "pt": "Nascendo, envelhecendo e morrendo, estas coisas condicionadas são em si mesmas o sofrimento, mas não o sofrimento de alguém.",
-    "es": "Lo condicionado nace, envejece y muere; estas son solo las formaciones mismas las que sufren, no es el sufrimiento de nadie."
+    "pt": "Nascendo, envelhecendo e morrendo, estas coisas condicionadas são em si mesmas o dukkha, mas não o dukkha de alguém.",
+    "es": "Lo condicionado nace, envejece y muere; estas son solo las formaciones mismas las que sufren, no es el dukkha de nadie."
   },
   {
     "id": 6785,
@@ -2192,8 +2192,8 @@
     "paranum": null,
     "pali": "Dukkhameva hi sambhoti, dukkhaṃ tiṭṭhati veti ca;</p><p rend=\"gathalast\">Nāññatra dukkhā sambhoti, nāññaṃ dukkhā nirujjhati.",
     "en": "Suffering alone arises, suffering persists and passes away. Nothing other than suffering arises, nothing other than suffering ceases.",
-    "pt": "Pois apenas o sofrimento surge, o sofrimento permanece e desaparece; nada além do sofrimento surge, nada além do sofrimento cessa.",
-    "es": "Solo el sufrimiento surge, el sufrimiento permanece y desaparece; nada más que el sufrimiento surge, nada más que el sufrimiento cesa."
+    "pt": "Pois apenas o dukkha surge, o dukkha permanece e desaparece; nada além do dukkha surge, nada além do dukkha cessa.",
+    "es": "Solo el dukkha surge, el dukkha permanece y desaparece; nada más que el dukkha surge, nada más que el dukkha cesa."
   },
   {
     "id": 6787,
@@ -2336,7 +2336,7 @@
     "paranum": null,
     "pali": "Na pasārīyatī cittaṃ, na tu sajjati bajjhati;</p><p rend=\"gathalast\">Ālayā patilīyanti, parivattati vaṭṭato.",
     "en": "The mind does not spread outwards, nor does it cling or become bound; attachments recede, and one turns away from the round of existence.",
-    "pt": "A mente não se estende, não se apega nem se amarra; ela recua dos apegos, afasta-se do ciclo da existência.",
+    "pt": "O citta não se estende, não se apega nem se amarra; ela recua dos apegos, afasta-se do ciclo da existência.",
     "es": "La mente no se extiende hacia ellas, ni se apega ni se encadena; se retira de los apegos y se aparta del ciclo de la existencia."
   },
   {
@@ -2390,8 +2390,8 @@
     "paranum": null,
     "pali": "Ajarāmaramaccantaṃ, asaṅkhāramanāsavaṃ;</p><p rend=\"gathalast\">Sabbadukkhakkhayaṃ ṭhānaṃ, nibbānamabhikaṅkhati.",
     "en": "He longs for Nibbāna—the ageless, deathless, and ultimate state, the unconditioned and taintless, the destruction of all suffering.",
-    "pt": "Ele anseia pelo Nibbāna, o estado livre de velhice e morte, supremo, incondicionado, livre de influxos, a destruição de todo o sofrimento.",
-    "es": "Uno anhela el Nibbāna: el estado absoluto donde cesa todo sufrimiento, lo incondicionado, libre de impurezas, sin vejez y sin muerte."
+    "pt": "Ele anseia pelo Nibbāna, o estado livre de velhice e morte, supremo, incondicionado, livre de influxos, a destruição de todo o dukkha.",
+    "es": "Uno anhela el Nibbāna: el estado absoluto donde cesa todo dukkha, lo incondicionado, libre de impurezas, sin vejez y sin muerte."
   },
   {
     "id": 6809,
@@ -2444,8 +2444,8 @@
     "paranum": null,
     "pali": "Upacārasamādhīti, kāmāvacarabhāvanā;</p><p rend=\"gathalast\">Muttoyaṃ lokiyo maggo, pubbabhāgavipassanā.",
     "en": "Development in the sense sphere is access concentration; this mundane path is preliminary insight.",
-    "pt": "A concentração de acesso é o desenvolvimento na esfera dos sentidos; este caminho mundano é livre, sendo o visão profunda da fase preliminar.",
-    "es": "La concentración de acceso es desarrollo del reino de los sentidos; este camino mundano es libre, siendo la visión cabal de la etapa preliminar."
+    "pt": "O samādhi de acesso é o desenvolvimento na esfera dos sentidos; este caminho mundano é livre, sendo o visão profunda da fase preliminar.",
+    "es": "El samādhi de acceso es desarrollo del reino de los sentidos; este camino mundano es libre, siendo la visión cabal de la etapa preliminar."
   },
   {
     "id": 6815,
@@ -2606,8 +2606,8 @@
     "paranum": null,
     "pali": "Tato <b>maggo</b> kilesamhā, vimuccanto pavattati;</p><p rend=\"gathalast\">Vuṭṭhānaṃ ubhato tasmā, khandhato ca kilesato.",
     "en": "Then the path proceeds, liberating one from the defilements. Therefore it is an emergence from both: from the aggregates and from the defilements.",
-    "pt": "Então o caminho prossegue, libertando das impurezas; portanto, há emergência de ambos: dos agregados e das impurezas.",
-    "es": "Después de eso, surge el camino liberándose de las impurezas; por lo tanto, es un 'surgimiento' de ambos: de los agregados y de las impurezas."
+    "pt": "Então o caminho prossegue, libertando das kilesas; portanto, há emergência de ambos: dos agregados e das kilesas.",
+    "es": "Después de eso, surge el camino liberándose de las kilesas; por lo tanto, es un 'surgimiento' de ambos: de los agregados y de las kilesas."
   },
   {
     "id": 6833,
@@ -2642,7 +2642,7 @@
     "paranum": null,
     "pali": "Maggaṃ phalañca nibbānaṃ, paccavekkhati paṇḍito;</p><p rend=\"gathalast\">Hīne kilese sese ca, paccavekkhati vā na vā.",
     "en": "The wise one reviews the path, the fruit, and Nibbāna. He may or may not review the defilements that have been abandoned and those that still remain.",
-    "pt": "O sábio revisa o caminho, a fruição e o Nibbāna; ele pode ou não revisar as impurezas abandonadas e as restantes.",
+    "pt": "O sábio revisa o caminho, a fruição e o Nibbāna; ele pode ou não revisar as kilesas abandonadas e as restantes.",
     "es": "El sabio reflexiona sobre el camino, el fruto y el Nibbāna; sobre las impurezas eliminadas y las restantes, puede reflexionar o no."
   },
   {
@@ -2786,8 +2786,8 @@
     "paranum": null,
     "pali": "Pariññā ca pahānañca, sacchikiriyā ca bhāvanā;</p><p rend=\"gathalast\">Iti dukkhādisaccesu, <b>kicca</b>māhu catubbidhaṃ.",
     "en": "Full understanding, abandoning, realization, and development: thus, concerning the Truths of Suffering and so forth, the task is said to be fourfold.",
-    "pt": "A plena compreensão, o abandono, a realização e o desenvolvimento: assim dizem ser o dever quádruplo em relação às verdades do sofrimento e demais.",
-    "es": "El pleno entendimiento, el abandono, la realización y el desarrollo: así dicen que es la cuádruple tarea respecto a las verdades del sufrimiento y las demás."
+    "pt": "A plena compreensão, o abandono, a realização e o desenvolvimento: assim dizem ser o dever quádruplo em relação às verdades do dukkha e demais.",
+    "es": "El pleno entendimiento, el abandono, la realización y el desarrollo: así dicen que es la cuádruple tarea respecto a las verdades del dukkha y las demás."
   },
   {
     "id": 6853,
@@ -2949,7 +2949,7 @@
     "pali": "Maggo eva hi niyyāti, sesā tassopakārakā;</p><p rend=\"gathalast\">Appentā jhānadhammā ca, bujjhantā bodhipakkhiyā.",
     "en": "For the path alone leads out; the rest are its helpers: the jhana factors applying it, and the factors of enlightenment awakening.",
     "pt": "Pois apenas o caminho conduz à libertação, os demais são seus auxiliares; os fatores de jhāna que alcançam a absorção e os fatores do despertar que despertam.",
-    "es": "Pues solo el Camino conduce a la liberación; los demás son sus ayudantes: los factores de absorción que se alcanzan y los factores de iluminación que despiertan."
+    "es": "Pues solo el Camino conduce a la liberación; los demás son sus ayudantes: los factores de jhāna que se alcanzan y los factores de iluminación que despiertan."
   },
   {
     "id": 6871,
@@ -2966,7 +2966,7 @@
     "paranum": null,
     "pali": "Tasmā tasseva vuṭṭhānaṃ, pakāsenti visesato;</p><p rend=\"gathalast\">Khandhehi ca kilesehi, vimokkhattayato kathaṃ.",
     "en": "Therefore, they explain in particular the emergence from that, and how liberation from the aggregates and defilements is threefold.",
-    "pt": "Portanto, eles explicam a sua emergência em particular; como ocorre a emergência dos agregados e das impurezas por meio das três libertações?",
+    "pt": "Portanto, eles explicam a sua emergência em particular; como ocorre a emergência dos agregados e das kilesas por meio das três libertações?",
     "es": "Por lo tanto, declaran específicamente su \"emergencia\"; ¿cómo es que hay liberación de los agregados y de las impurezas a través de los tres tipos de liberación?"
   },
   {
@@ -3038,8 +3038,8 @@
     "paranum": null,
     "pali": "Ante paññāvimuttoti, tamīrenti tathāgatā;</p><p rend=\"gathalast\">Saṅkhāre dukkhato disvā, vuṭṭhahanto sa puggalo.",
     "en": "and at the end, the one liberated by wisdom—thus the Tathāgatas declare. That person, having seen formations as suffering, emerges.",
-    "pt": "E no fim, 'um libertado pela sabedoria', assim declaram os Tathagatas; aquele indivíduo emergindo após ver as formações condicionadas como sofrimento.",
-    "es": "Al final, se le llama \"liberado por la sabiduría\", así lo declaran los Tathāgatas; aquella persona que emerge viendo las formaciones como sufrimiento."
+    "pt": "E no fim, 'um libertado pela paññā', assim declaram os Tathagatas; aquele indivíduo emergindo após ver as formações condicionadas como dukkha.",
+    "es": "Al final, se le llama \"liberado por la paññā\", así lo declaran los Tathāgatas; aquella persona que emerge viendo las formaciones como dukkha."
   },
   {
     "id": 6881,
@@ -3056,8 +3056,8 @@
     "paranum": null,
     "pali": "Passaddhibahulo hutvā, samādhindriyalābhato;</p><p rend=\"gathalast\">Tathevāppaṇihitena, niyyanto tividho bhave.",
     "en": "Having become one abounding in tranquility, through the acquisition of the faculty of concentration, just so, leading out by way of the desireless, one becomes threefold.",
-    "pt": "Sendo cheio de tranquilidade, através da obtenção da faculdade da concentração, da mesma forma conduzido à libertação pelo incondicionado, ele seria de três tipos.",
-    "es": "Estando lleno de tranquilidad, debido al logro de la facultad de la concentración, aquel que es liberado por la liberación sin deseo de la misma manera, sería de tres tipos."
+    "pt": "Sendo cheio de tranquilidade, através da obtenção da faculdade do samādhi, da mesma forma conduzido à libertação pelo incondicionado, ele seria de três tipos.",
+    "es": "Estando lleno de tranquilidad, debido al logro de la facultad del samādhi, aquel que es liberado por la liberación sin deseo de la misma manera, sería de tres tipos."
   },
   {
     "id": 6883,
@@ -3074,8 +3074,8 @@
     "paranum": null,
     "pali": "Anattato vuṭṭhahitvā, vedabāhulyayogato;</p><p rend=\"gathalast\">Suññatenātha niyyanto, paññindriyavisesato.",
     "en": "Having emerged through non-self, due to the application of abundant insight, then leading out through emptiness, specifically by the faculty of wisdom.",
-    "pt": "Emergindo do não-eu, através da conexão com a abundância de inspiração, então conduzido à libertação pelo vazio, através da distinção da faculdade da sabedoria.",
-    "es": "Habiendo emergido a través de la contemplación del no-yo, debido a la práctica de un conocimiento profundo, entonces uno es liberado por la liberación de la vacuidad debido a la excelencia de la facultad de la sabiduría."
+    "pt": "Emergindo do não-eu, através da conexão com a abundância de inspiração, então conduzido à libertação pelo vazio, através da distinção da faculdade da paññā.",
+    "es": "Habiendo emergido a través de la contemplación del no-yo, debido a la práctica de un conocimiento profundo, entonces uno es liberado por la liberación de la vacuidad debido a la excelencia de la facultad de la paññā."
   },
   {
     "id": 6885,
@@ -3092,8 +3092,8 @@
     "paranum": null,
     "pali": "Dhammānusārī paṭhame, diṭṭhippatto tato paraṃ;</p><p rend=\"gathalast\">Ante paññāvimuttoti, tampi dīpenti paṇḍitā.",
     "en": "The Dhamma-follower is at the first stage, the view-attainer after that; and at the end, the one liberated by wisdom—this too the wise illuminate.",
-    "pt": "Um seguidor do Dhamma no primeiro, um que alcançou a visão depois disso, e no fim, um libertado pela sabedoria: assim também os sábios explicam.",
-    "es": "Un seguidor del Dhamma en el primer Camino, después de eso, uno que ha alcanzado la visión; al final, es \"liberado por la sabiduría\", así también lo explican los sabios."
+    "pt": "Um seguidor do Dhamma no primeiro, um que alcançou a visão depois disso, e no fim, um libertado pela paññā: assim também os sábios explicam.",
+    "es": "Un seguidor del Dhamma en el primer Camino, después de eso, uno que ha alcanzado la visión; al final, es \"liberado por la paññā\", así también lo explican los sabios."
   },
   {
     "id": 6887,
@@ -3111,7 +3111,7 @@
     "pali": "Āneñjapādakajjhāna-nāmakāyavisesato;</p><p rend=\"gathalast\">Sacchikatvāna nibbānaṃ, majjhe cha kāyasakkhino.",
     "en": "Having realized Nibbāna specifically through the mental body that has the imperturbable jhānas as its basis, six types of persons in the middle stages are body-witnesses.",
     "pt": "Através da distinção do corpo mental e do jhāna imperturbável como base, tendo realizado o Nibbāna, os seis no meio são testemunhas corporais.",
-    "es": "Debido a la excelencia del cuerpo mental y de las absorciones que son la base de lo imperturbable, habiendo realizado el Nibbāna, los seis intermedios son \"testigos corporales\"."
+    "es": "Debido a la excelencia del cuerpo mental y de los jhānas que son la base de lo imperturbable, habiendo realizado el Nibbāna, los seis intermedios son \"testigos corporales\"."
   },
   {
     "id": 6889,
@@ -3164,8 +3164,8 @@
     "paranum": null,
     "pali": "Adhimuccati saddhā ca, yathāvatthusabhāvato;</p><p rend=\"gathalast\">Ñeyyadhammesu sabbattha, paññā ca paṭivijjhati.",
     "en": "Faith is resolved according to the true nature of the object; and wisdom penetrates everywhere among all knowable phenomena.",
-    "pt": "A fé se decide de acordo com a natureza real das coisas; e a sabedoria penetra em todos os lugares entre as coisas a serem conhecidas.",
-    "es": "La fe se resuelve según la naturaleza de la realidad tal como es; y la sabiduría penetra en todas las cosas que deben ser conocidas."
+    "pt": "A fé se decide de acordo com a natureza real das coisas; e a paññā penetra em todos os lugares entre as coisas a serem conhecidas.",
+    "es": "La fe se resuelve según la naturaleza de la realidad tal como es; y la paññā penetra en todas las cosas que deben ser conocidas."
   },
   {
     "id": 6895,
@@ -3182,8 +3182,8 @@
     "paranum": null,
     "pali": "Tasmā saddhā ca paññā ca, vatthunicchayalakkhaṇā;</p><p rend=\"gathalast\">Vatthuppatiṭṭhitā cāyaṃ, tilakkhaṇavipassanā.",
     "en": "Therefore, faith and wisdom are characterized by the determination of the object. And this insight into the three characteristics is established upon that object.",
-    "pt": "Portanto, tanto a fé quanto a sabedoria têm a característica de determinar o objeto; e este visão profunda sobre as três características está estabelecido sobre o objeto.",
-    "es": "Por lo tanto, la fe y la sabiduría se caracterizan por la determinación del objeto; y esta visión cabal de las tres características se establece sobre el objeto."
+    "pt": "Portanto, tanto a fé quanto a paññā têm a característica de determinar o objeto; e este visão profunda sobre as três características está estabelecido sobre o objeto.",
+    "es": "Por lo tanto, la fe y la paññā se caracterizan por la determinación del objeto; y esta visión cabal de las tres características se establece sobre el objeto."
   },
   {
     "id": 6897,
@@ -3218,8 +3218,8 @@
     "paranum": null,
     "pali": "Tassevamadhimuttassa, saddhā vā pana kevalā;</p><p rend=\"gathalast\">Samādhindriyādhikā ca, vuṭṭhānaghaṭikā bhave.",
     "en": "For one who is thus resolved, faith, or even faith alone, along with the predominant faculty of concentration, becomes the condition for emergence.",
-    "pt": "Para aquele que está assim decidido, ou a fé sozinha, ou com um excesso da faculdade da concentração, seria a causa da emergência.",
-    "es": "Para aquel que está así resuelto, ya sea la fe sola o la predominancia de la facultad de la concentración, se convierte en el factor de surgimiento para la emergencia."
+    "pt": "Para aquele que está assim decidido, ou a fé sozinha, ou com um excesso da faculdade do samādhi, seria a causa da emergência.",
+    "es": "Para aquel que está así resuelto, ya sea la fe sola o la predominancia de la facultad del samādhi, se convierte en el factor de surgimiento para la emergencia."
   },
   {
     "id": 6901,
@@ -3236,8 +3236,8 @@
     "paranum": null,
     "pali": "Thūlalakkhaṇamohāya, paññādhure vipassato;</p><p rend=\"gathalast\">Dhammasabhāvamāhacca, sukhumaṃ paṭivijjhati.",
     "en": "For one led by wisdom who practices insight to dispel delusion regarding gross characteristics, having penetrated the true nature of phenomena, one penetrates the subtle.",
-    "pt": "Para quem contempla tendo a sabedoria como principal, a fim de dissipar a ilusão sobre a característica grosseira, tocando a natureza dos dhammas, ele penetra o sutil.",
-    "es": "Para quien practica la visión cabal liderado por la sabiduría, eliminando el engaño sobre las características groseras y recurriendo a la naturaleza intrínseca de los dhammas, penetra lo sutil."
+    "pt": "Para quem contempla tendo a paññā como principal, a fim de dissipar a ilusão sobre a característica grosseira, tocando a natureza dos dhammas, ele penetra o sutil.",
+    "es": "Para quien practica la visión cabal liderado por la paññā, eliminando el engaño sobre las características groseras y recurriendo a la naturaleza intrínseca de los dhammas, penetra lo sutil."
   },
   {
     "id": 6903,
@@ -3254,8 +3254,8 @@
     "paranum": null,
     "pali": "Tasmā saddhādhurasseva, vuṭṭhānadvayamādito;</p><p rend=\"gathalast\">Ante saddhānugatassa, paññā suparipūrati.",
     "en": "Therefore, for one led by faith, the two kinds of emergence are from the beginning; at the end, for one who follows faith, wisdom becomes fully perfected.",
-    "pt": "Portanto, para quem tem a fé como principal, há duas emergências no início; no fim, para quem segue a fé, a sabedoria é plenamente aperfeiçoada.",
-    "es": "Por lo tanto, para quien es liderado por la fe, desde el principio de las dos emergencias, al final, para el seguidor por la fe, la sabiduría se perfecciona plenamente."
+    "pt": "Portanto, para quem tem a fé como principal, há duas emergências no início; no fim, para quem segue a fé, a paññā é plenamente aperfeiçoada.",
+    "es": "Por lo tanto, para quien es liderado por la fe, desde el principio de las dos emergencias, al final, para el seguidor por la fe, la paññā se perfecciona plenamente."
   },
   {
     "id": 6905,
@@ -3272,8 +3272,8 @@
     "paranum": null,
     "pali": "Paññādhurassa sesanti, keci ācariyā pana;</p><p rend=\"gathalast\">Dhurasaṃsandanaṃ nāma, vuṭṭhānesu vibhāvayuṃ.",
     "en": "Some teachers, however, say the rest pertains to the one led by wisdom; they explained the 'confluence of faculties' in the emergences.",
-    "pt": "'Para quem tem a sabedoria como principal, o restante', mas alguns mestres explicaram o que é chamado de combinação de fatores principais nas emergências.",
-    "es": "\"Para el que es liderado por la sabiduría, lo demás es igual\", dicen algunos maestros; ellos explicaron la llamada concordancia de los liderazgos en las emergencias."
+    "pt": "'Para quem tem a paññā como principal, o restante', mas alguns mestres explicaram o que é chamado de combinação de fatores principais nas emergências.",
+    "es": "\"Para el que es liderado por la paññā, lo demás es igual\", dicen algunos maestros; ellos explicaron la llamada concordancia de los liderazgos en las emergencias."
   },
   {
     "id": 6907,
@@ -3326,7 +3326,7 @@
     "paranum": null,
     "pali": "Antarāparinibbāyī, upahaccāparo tathā;</p><p rend=\"gathalast\">Asaṅkhāraṃ sasaṅkhāraṃ, uddhaṃsototi pañcadhā.",
     "en": "The one who attains Nibbāna in the interim, and likewise the one who attains Nibbāna upon landing; the one who attains it without exertion, with exertion, and the one who goes upstream—thus they are fivefold.",
-    "pt": "Aquele que alcança o parinibbana no intervalo, aquele que alcança após a redução do tempo de vida, aquele sem esforço, aquele com esforço e aquele que vai correnteza acima; assim são os cinco tipos.",
+    "pt": "Aquele que alcança o parinibbāna no intervalo, aquele que alcança após a redução do tempo de vida, aquele sem esforço, aquele com esforço e aquele que vai correnteza acima; assim são os cinco tipos.",
     "es": "Aquel que alcanza el parinibbana en el intervalo, aquel que lo alcanza tras el aterrizaje, el que lo alcanza sin esfuerzo, el que lo alcanza con esfuerzo y el que fluye hacia arriba; estos son los cinco tipos [de los que no retornan]."
   },
   {
@@ -3470,7 +3470,7 @@
     "paranum": null,
     "pali": "Hetu cāriyamaggo ca, bhāsitañca tathāparaṃ;</p><p rend=\"gathalast\">Kusalākusalañceti, pañca <b>dhammo</b> pakāsito.",
     "en": "The cause, the noble path, and likewise what was spoken, the wholesome, and the unwholesome—these five are declared as 'Dhamma'.",
-    "pt": "A causa, o nobre caminho, o que é falado, e também o que é benéfico e prejudicial; estes cinco são declarados como 'ensinamento' (dhamma).",
+    "pt": "A causa, o nobre caminho, o que é falado, e também o que é kusala e akusala; estes cinco são declarados como 'ensinamento' (dhamma).",
     "es": "La causa, el noble sendero, lo que ha sido dicho, lo benéfico y lo no benéfico: estos cinco se declaran como \"doctrina\"."
   },
   {
@@ -3704,7 +3704,7 @@
     "paranum": null,
     "pali": "Phalacittasamuppādā, vuṭṭhānaṃ tassa dīpitaṃ;</p><p rend=\"gathalast\">Tato bhavaṅgaṃ chetvāna, paccavekkhati buddhimā.",
     "en": "From the arising of the fruit-consciousness, his emergence is indicated. Then, having cut off the life-continuum, the wise one reviews.",
-    "pt": "Sua emergência é indicada pelo surgimento da consciência do fruto; então, interrompendo o fluxo do bhavaṅga, o sábio realiza a revisão reflexiva.",
+    "pt": "Sua emergência é indicada pelo surgimento do citta do fruto; então, interrompendo o fluxo do bhavaṅga, o sábio realiza a revisão reflexiva.",
     "es": "Con el surgimiento de la conciencia del fruto, se explica su emergencia; luego, habiendo interrumpido el flujo del continuo vital, el sabio reflexiona."
   },
   {
@@ -3722,8 +3722,8 @@
     "paranum": null,
     "pali": "Iccānekaguṇādhāraṃ, paññābhāvanamuttamaṃ;</p><p rend=\"gathalast\">Bhāveyya matimā yogī, patthento hitamattano.",
     "en": "Thus, the wise yogi, desiring his own welfare, should cultivate the supreme development of wisdom, the support of many virtues.",
-    "pt": "Assim, o iogue sábio, desejando o seu próprio bem, deve desenvolver este supremo desenvolvimento da sabedoria, que é o suporte de inúmeras virtudes.",
-    "es": "Así, aquel sabio practicante (yogī) que anhela su propio bienestar, debería cultivar el supremo desarrollo de la sabiduría, que es el receptáculo de innumerables virtudes."
+    "pt": "Assim, o iogue sábio, desejando o seu próprio bem, deve desenvolver este supremo desenvolvimento da paññā, que é o suporte de inúmeras virtudes.",
+    "es": "Así, aquel sabio practicante (yogī) que anhela su propio bienestar, debería cultivar el supremo desarrollo de la paññā, que es el receptáculo de innumerables virtudes."
   },
   {
     "id": 6957,
@@ -3740,8 +3740,8 @@
     "paranum": null,
     "pali": "Itthaṃ susampāditasīlacitta-</p><p rend=\"gatha2\">Paññāvisuddhī paṭipādayantā;</p><p rend=\"gatha3\">Patvāna sambodhimapetasokā,</p><p rend=\"gathalast\">Pālenti sotthiṃ paramaṃ cirāya.",
     "en": "Thus, undertaking the well-accomplished purity of virtue, mind, and wisdom, having attained enlightenment and become sorrowless, they maintain the supreme welfare for a long time.",
-    "pt": "Praticando assim a purificação da virtude, da mente e da sabedoria plenamente realizadas, tendo alcançado a iluminação e libertos da dor, eles desfrutam da paz suprema por muito tempo.",
-    "es": "Habiendo cumplido así la purificación de la virtud, de la mente y de la sabiduría, y habiendo alcanzado la iluminación libres de pesar, mantienen la paz suprema por largo tiempo."
+    "pt": "Praticando assim a purificação da virtude, do citta e da paññā plenamente realizadas, tendo alcançado a iluminação e libertos da dor, eles desfrutam da paz suprema por muito tempo.",
+    "es": "Habiendo cumplido así la purificación de la virtud, de la mente y de la paññā, y habiendo alcanzado la iluminación libres de pesar, mantienen la paz suprema por largo tiempo."
   },
   {
     "id": 6959,
@@ -3794,7 +3794,7 @@
     "paranum": null,
     "pali": "Niṭṭhito ca sabbathāpi vipassanāvibhāgo.",
     "en": "Thus, the exposition of insight is completely finished.",
-    "pt": "E está completamente concluída a seção sobre o discernimento (vipassana).",
+    "pt": "E está completamente concluída a seção sobre o discernimento (vipassanā).",
     "es": "Y el análisis de la visión cabal (vipassanā) ha terminado por completo."
   },
   {
@@ -3893,7 +3893,7 @@
     "paranum": null,
     "pali": "Manogatatamuddhaṃsī, raviraṃsīva paṇḍito;</p><p rend=\"gathalast\">Dassetu ciramālokaṃ, saddhammaratanālaye.",
     "en": "May the wise one, like the sun's rays dispelling the darkness of a bewildered mind, long reveal the light in the abode of the jewel of the true Dhamma.",
-    "pt": "Dispersando a escuridão da mente como os raios do sol, possa ela mostrar por muito tempo a luz no templo do tesouro do verdadeiro Dhamma.",
+    "pt": "Dispersando a escuridão do manas como os raios do sol, possa ela mostrar por muito tempo a luz no templo do tesouro do verdadeiro Dhamma.",
     "es": "Que el sabio, destruyendo la oscuridad en la mente como los rayos del sol, muestre por mucho tiempo la luz en la morada de las joyas del verdadero Dhamma."
   },
   {
@@ -4064,8 +4064,8 @@
     "paranum": null,
     "pali": "1. Cittavibhāgo",
     "en": "1. The Analysis of Consciousness",
-    "pt": "1. A Divisão da Consciência",
-    "es": "1.  Análisis de la conciencia (Citta)."
+    "pt": "1. A Divisão do Citta",
+    "es": "1.  Análisis del citta (Citta)."
   },
   {
     "id": 6995,
@@ -4091,8 +4091,8 @@
     "paranum": null,
     "pali": "Cittaṃ cetasikaṃ rūpaṃ, nibbānanti niruttaro;</p><p rend=\"gathalast\">Catudhā desayī dhamme, catusaccappakāsano.",
     "en": "The Unsurpassed One, the Illuminator of the Four Noble Truths, taught the phenomena as fourfold: consciousness, mental factors, material form, and Nibbāna.",
-    "pt": "O Incomparável, o revelador das Quatro Verdades, ensinou as realidades em quatro categorias: consciência, fatores mentais, matéria e Nibbāna.",
-    "es": "Conciencia (citta), factores mentales (cetasika), forma (rūpa) y Nibbāna: estas cuatro cosas enseñó aquel Insuperable, el Proclamador de las Cuatro Verdades."
+    "pt": "O Incomparável, o revelador das Quatro Verdades, ensinou as realidades em quatro categorias: citta, cetasikas, matéria e Nibbāna.",
+    "es": "Citta (citta), cetasikas (cetasika), forma (rūpa) y Nibbāna: estas cuatro cosas enseñó aquel Insuperable, el Proclamador de las Cuatro Verdades."
   },
   {
     "id": 6998,
@@ -4109,8 +4109,8 @@
     "paranum": null,
     "pali": "Cittamekūnanavutividhaṃ tattha vibhāvaye;</p><p rend=\"gathalast\">Ekanavutividhaṃ vā, ekavīsasatampi vā.",
     "en": "Therein, one should understand consciousness to be of eighty-nine kinds, or of ninety-one kinds, or of one hundred and twenty-one kinds.",
-    "pt": "Nelas, deve-se compreender que a consciência é de oitenta e nove tipos, ou de noventa e um tipos, ou mesmo de cento e vinte e um tipos.",
-    "es": "Allí, se debe comprender que la conciencia es de ochenta y nueve tipos, o noventa y un tipos, o incluso ciento veintiún tipos."
+    "pt": "Nelas, deve-se compreender que o citta é de oitenta e nove tipos, ou de noventa e um tipos, ou mesmo de cento e vinte e um tipos.",
+    "es": "Allí, se debe comprender que el citta es de ochenta y nueve tipos, o noventa y un tipos, o incluso ciento veintiún tipos."
   },
   {
     "id": 7000,
@@ -4127,7 +4127,7 @@
     "paranum": null,
     "pali": "Dvepaññāsa sarūpena, dhammā cetasikā matā;</p><p rend=\"gathalast\">Cittuppādavasā bhinnā, sampayogānusārato.",
     "en": "The mental factors are held to be fifty-two in essence; they are distinguished according to their association with the consciousness with which they arise.",
-    "pt": "Cinquenta e dois dhammas são conhecidos individualmente como fatores mentais; eles são diferenciados de acordo com a associação e o surgimento da consciência.",
+    "pt": "Cinquenta e dois dhammas são conhecidos individualmente como cetasikas; eles são diferenciados de acordo com a associação e o surgimento do citta.",
     "es": "Según su propia naturaleza, se consideran cincuenta y dos factores mentales (cetasika), los cuales se distinguen por el surgimiento de la conciencia, de acuerdo con su asociación."
   },
   {
@@ -4199,8 +4199,8 @@
     "paranum": null,
     "pali": "Kusalādivibhāgena, tattha cittaṃ catubbidhaṃ;</p><p rend=\"gathalast\">Tathā bhūmivibhāgena, kāmabhūmādito kathaṃ.",
     "en": "Therein, consciousness is fourfold by classification as wholesome, etc. Likewise, by classification according to plane, it is explained as beginning with the sense-sphere plane.",
-    "pt": "Nisso, a consciência é de quatro tipos pela divisão em benéfica e assim por diante; e como ela é dividida por planos de existência, começando pelo plano sensorial?",
-    "es": "Allí, la conciencia es de cuatro tipos según la división en benéfico y demás; asimismo, según la división de los planos, comenzando por el plano del deseo."
+    "pt": "Nisso, o citta é de quatro tipos pela divisão em kusala e assim por diante; e como ela é dividida por planos de existência, começando pelo plano sensorial?",
+    "es": "Allí, el citta es de cuatro tipos según la división en benéfico y demás; asimismo, según la división de los planos, comenzando por el plano del deseo."
   },
   {
     "id": 7010,
@@ -4253,8 +4253,8 @@
     "paranum": null,
     "pali": "Takkacārapītisukha-cittassekaggatāyutaṃ;</p><p rend=\"gathalast\">Paṭhamajjhānakusalaṃ, pañcaṅgikamudāhaṭaṃ.",
     "en": "Accompanied by initial application, sustained application, rapture, happiness, and one-pointedness of mind, the wholesome first jhāna is declared to have five factors.",
-    "pt": "Dotada de aplicação inicial, aplicação sustentada, êxtase, felicidade e unifocalização da mente, a consciência benéfica do primeiro jhāna é declarada como tendo cinco fatores.",
-    "es": "Dotada de pensamiento aplicado, pensamiento sostenido, alborozo, felicidad y unificación de la mente; se dice que la conciencia benéfica del primer jhana tiene cinco factores."
+    "pt": "Dotada de aplicação inicial, aplicação sustentada, êxtase, felicidade e unifocalização do citta, o citta benéfico do primeiro jhāna é declarada como tendo cinco fatores.",
+    "es": "Dotada de pensamiento aplicado, pensamiento sostenido, alborozo, felicidad y unificación de la mente; se dice que el citta benéfica del primer jhana tiene cinco factores."
   },
   {
     "id": 7016,
@@ -4307,8 +4307,8 @@
     "paranum": null,
     "pali": "Evaṃ jhānaṅgabhedena, cittaṃ pañcavidhaṃ bhave;</p><p rend=\"gathalast\"><b>Rūpāvacarakusalaṃ,</b> rūpabhūmipavattakaṃ.",
     "en": "Thus, by the distinction of the jhāna factors, this consciousness becomes fivefold. This is the fine-material sphere wholesome consciousness, which occurs on the fine-material plane.",
-    "pt": "Assim, pela divisão dos fatores de jhāna, a consciência benéfica da esfera da matéria sutil, que ocorre no plano da matéria sutil, torna-se de cinco tipos.",
-    "es": "Así, según la división de los factores del jhana, la conciencia es de cinco tipos; es la conciencia benéfica del ámbito de la forma, que se manifiesta en el plano de la forma."
+    "pt": "Assim, pela divisão dos fatores de jhāna, o citta benéfico da esfera da matéria sutil, que ocorre no plano da matéria sutil, torna-se de cinco tipos.",
+    "es": "Así, según la división de los factores del jhana, el citta es de cinco tipos; es el citta benéfica del ámbito de la forma, que se manifiesta en el plano de la forma."
   },
   {
     "id": 7022,
@@ -4325,7 +4325,7 @@
     "paranum": null,
     "pali": "Ākāsānañcāyatanaṃ, kusalaṃ paṭhamaṃ bhave;</p><p rend=\"gathalast\">Viññāṇañcāyatananti, dutiyaṃ tatiyaṃ tathā.",
     "en": "The wholesome consciousness of the base of infinite space is the first; the consciousness of the base of infinite consciousness is the second, and the third is likewise.",
-    "pt": "A esfera do espaço infinito torna-se a primeira consciência benéfica [imaterial]; a esfera da consciência infinita é a segunda, e assim também a terceira [esfera do nada].",
+    "pt": "A esfera do espaço infinito torna-se a primeira consciência kusala [imaterial]; a esfera da consciência infinita é a segunda, e assim também a terceira [esfera do nada].",
     "es": "La conciencia benéfica de la esfera del espacio infinito es la primera; la de la esfera de la conciencia infinita es la segunda, y la tercera es similar."
   },
   {
@@ -4379,7 +4379,7 @@
     "paranum": null,
     "pali": "Sotāpattimaggacittaṃ, paṭhamānuttaraṃ tathā;</p><p rend=\"gathalast\">Sakadāgāmi anāgāmi, arahattanti sabbathā.",
     "en": "The path consciousness of stream-entry is the first supramundane consciousness. Likewise there are the paths of the once-returner, the non-returner, and arahantship.",
-    "pt": "A consciência do caminho da entrada na corrente é a primeira supramundana; assim também, em todos os aspectos, são as do retorno único, do não-retorno e do estado de Arahant.",
+    "pt": "O citta do caminho da entrada na corrente é a primeira supramundana; assim também, em todos os aspectos, são as do retorno único, do não-retorno e do estado de Arahant.",
     "es": "La conciencia del camino de la entrada en la corriente es la primera de las supremas; igualmente, las de aquel que retorna una sola vez, el que no retorna y el estado de arahant."
   },
   {
@@ -4397,7 +4397,7 @@
     "paranum": null,
     "pali": "Catudhā maggabhedena, jhānabhedena pañcadhā;</p><p rend=\"gathalast\">Vīsatā<b>pariyāpannakusalaṃ</b> dvayamissitaṃ.",
     "en": "By division of path it is fourfold, and by division of jhāna, fivefold. Thus the supramundane wholesome consciousness is of twenty kinds.",
-    "pt": "De quatro formas pela divisão dos caminhos, e de cinco formas pela divisão dos jhanas, a consciência benéfica supramundana totaliza vinte tipos ao combinar ambos.",
+    "pt": "De quatro formas pela divisão dos caminhos, e de cinco formas pela divisão dos jhānas, a consciência benéfica supramundana totaliza vinte tipos ao combinar ambos.",
     "es": "Siendo de cuatro tipos según la división de los caminos y de cinco según la de los jhanas, la conciencia benéfica supramundana, que combina ambos, resulta en veinte tipos."
   },
   {
@@ -4415,7 +4415,7 @@
     "paranum": null,
     "pali": "Itthaṃ bhūmivibhāgena, <b>kusalaṃ</b> tu catubbidhaṃ;</p><p rend=\"gathalast\">Ekavīsāpi bāvīsaṃ, sattatiṃsavidhampi vā.",
     "en": "Thus, by classification according to plane, wholesome consciousness is fourfold. In total, it is of twenty-one kinds, or twenty-two, or even thirty-seven kinds.",
-    "pt": "Assim, pela divisão dos planos, o benéfico é de quatro tipos, totalizando vinte e um, vinte e dois ou mesmo trinta e sete tipos.",
+    "pt": "Assim, pela divisão dos planos, o kusala é de quatro tipos, totalizando vinte e um, vinte e dois ou mesmo trinta e sete tipos.",
     "es": "De este modo, según la división por planos, lo benéfico es de cuatro tipos; ya sea de veintiuna, veintidós o incluso de treinta y siete clases."
   },
   {
@@ -4505,8 +4505,8 @@
     "paranum": null,
     "pali": "Upekkhāvedanāyuttaṃ, momūhaṃ duvidhaṃ pana;</p><p rend=\"gathalast\"><b>Mohamūlaṃ</b> pakāsenti, mohenevekahetukaṃ.",
     "en": "These two types of consciousness rooted in sheer delusion are accompanied by equanimous feeling. They are declared to be rooted in delusion, having only one cause, which is delusion itself.",
-    "pt": "Unido com a sensação de equanimidade, o tipo intensamente iludido é de duas formas; eles declaram que estas são as consciências enraizadas na ilusão, tendo apenas uma única causa: a ilusão.",
-    "es": "Asociada con la sensación de ecuanimidad, la conciencia ofuscada es de dos tipos; explican que la basada en la ofuscación tiene únicamente a la ofuscación como raíz."
+    "pt": "Unido com a vedanā de equanimidade, o tipo intensamente iludido é de duas formas; eles declaram que estas são as consciências enraizadas na ilusão, tendo apenas uma única causa: a ilusão.",
+    "es": "Asociada con la vedanā de ecuanimidad, la conciencia ofuscada es de dos tipos; explican que la basada en la ofuscación tiene únicamente a la ofuscación como raíz."
   },
   {
     "id": 7044,
@@ -4613,8 +4613,8 @@
     "paranum": null,
     "pali": "Pañcadvāramanodvāra-vasena duvidhaṃ pana;</p><p rend=\"gathalast\">Upekkhāvedanāyuttaṃ, kriyāvajjananāmakaṃ.",
     "en": "The functional adverting consciousness, accompanied by equanimous feeling, is twofold: five-door-adverting and mind-door-adverting.",
-    "pt": "Além disso, de dois tipos por meio da porta dos cinco sentidos e da porta da mente, unido com a sensação de equanimidade, está o chamado advertência funcional.",
-    "es": "Además, por la vía de las cinco puertas y la puerta de la mente, hay dos tipos de conciencias denominadas funcionales de advertencia, asociadas con la sensación de ecuanimidad."
+    "pt": "Além disso, de dois tipos por meio da porta dos cinco sentidos e da porta da mente, unido com a vedanā de equanimidade, está o chamado advertência funcional.",
+    "es": "Además, por la vía de las cinco puertas y la puerta de la mente, hay dos tipos de conciencias denominadas funcionales de advertencia, asociadas con la vedanā de ecuanimidad."
   },
   {
     "id": 7056,
@@ -4649,7 +4649,7 @@
     "paranum": null,
     "pali": "Aṭṭheva puññapākāni, pāpapākāni sattadhā;</p><p rend=\"gathalast\">Kriyacittāni tīṇīti, <b>aṭṭhārasa ahetukā</b>.",
     "en": "There are eight wholesome-resultants, seven unwholesome-resultants, and three functional types of consciousness. Thus there are eighteen rootless types in all.",
-    "pt": "Oito resultantes de mérito, sete tipos de resultantes de demérito e três consciências funcionais; assim são as dezoito consciências sem causa (ahetuka).",
+    "pt": "Oito resultantes de mérito, sete tipos de resultantes de demérito e três cittas funcionais; assim são os dezoito cittas sem causa (ahetuka).",
     "es": "Hay ocho resultados del mérito, siete resultados del demérito y tres conciencias funcionales; así, las conciencias sin raíz son dieciocho."
   },
   {
@@ -4667,7 +4667,7 @@
     "paranum": null,
     "pali": "Sapuññehi samānā ca, mahāpākamahākriyā;</p><p rend=\"gathalast\">Mahaggatakriyā pākā, phalacittāni ca kamā.",
     "en": "Similarly, there are the great resultants and great functional types of consciousness; the sublime resultants and functional types; and the fruition consciousnesses, in order.",
-    "pt": "Similares às benéficas [da esfera dos sentidos] são as grandes resultantes e as grandes funcionais; e, respectivamente, as funcionais e resultantes sublimes, e as consciências de fruto.",
+    "pt": "Similares às benéficas [da esfera dos sentidos] são as grandes resultantes e as grandes funcionais; e, respectivamente, as funcionais e resultantes sublimes, e os cittas de fruto.",
     "es": "Similares a las conciencias meritorias son los grandes resultados y las grandes funcionales; seguidos por los resultados y las funcionales de los estados sublimes, y las conciencias del fruto, en su orden."
   },
   {
@@ -4685,7 +4685,7 @@
     "paranum": null,
     "pali": "Itthamekūnanavuti-vidhaṃ cittaṃ bhave tathā;</p><p rend=\"gathalast\">Ekanavutividhaṃ vā, ekavīsasatampi vā.",
     "en": "Thus consciousness may be of eighty-nine kinds; or of ninety-one kinds; or of one hundred and twenty-one kinds.",
-    "pt": "Assim, a consciência torna-se de oitenta e nove tipos, ou de noventa e um tipos, ou mesmo de cento e vinte e um tipos.",
+    "pt": "Assim, o citta torna-se de oitenta e nove tipos, ou de noventa e um tipos, ou mesmo de cento e vinte e um tipos.",
     "es": "Así, el pensamiento es de ochenta y nueve tipos; de igual modo, puede ser de noventa y un tipos, o incluso de ciento veintiuno."
   },
   {
@@ -4703,7 +4703,7 @@
     "paranum": null,
     "pali": "Takkacārapītisukhacittassekaggatāyutaṃ;</p><p rend=\"gathalast\">Sotāpattimaggacittaṃ, paṭhamajjhānikaṃ mataṃ.",
     "en": "The path consciousness of stream-entry, when accompanied by initial application, sustained application, rapture, happiness, and one-pointedness, is considered to be of the first jhāna level.",
-    "pt": "Dotada de pensamento aplicado (vitakka), pensamento sustentado (vicāra), alegria (pīti), felicidade (sukha) e unifocabilidade mental (ekaggatā), a consciência do caminho da entrada na corrente é considerada a primeira supramundana.",
+    "pt": "Dotada de pensamento aplicado (vitakka), pensamento sustentado (vicāra), alegria (pīti), felicidade (sukha) e unifocabilidade mental (ekaggatā), o citta do caminho da entrada na corrente é considerada a primeira supramundana.",
     "es": "Dotado de aplicación inicial, aplicación sostenida, alegría, felicidad y unificación de la mente, el pensamiento del sendero de la entrada en la corriente es conocido como perteneciente al primer jhāna."
   },
   {
@@ -4757,7 +4757,7 @@
     "paranum": null,
     "pali": "Tatheva sakadāgāmimaggacittañca pañcadhā;</p><p rend=\"gathalast\">Rāgadosamohattayatanuttakaramīritaṃ.",
     "en": "Similarly, the path-consciousness of a once-returner is fivefold; it is said to weaken lust, hatred, and delusion.",
-    "pt": "Da mesma forma, a consciência do caminho do retorno único é de cinco tipos, declarada como aquela que enfraquece a tríade de cobiça, ódio e ilusão.",
+    "pt": "Da mesma forma, o citta do caminho do retorno único é de cinco tipos, declarada como aquela que enfraquece a tríade de cobiça, ódio e ilusão.",
     "es": "Del mismo modo, el pensamiento del sendero de quien retorna una sola vez es de cinco clases; se dice que debilita la pasión, el odio y el engaño."
   },
   {
@@ -4775,7 +4775,7 @@
     "paranum": null,
     "pali": "Kāmadosasamugghātakaraṃ niravasesato;</p><p rend=\"gathalast\">Tatiyānuttarañcāpi, kusalaṃ pañcadhā tathā.",
     "en": "Completely eradicating sensual lust and ill-will, the third unsurpassed path, likewise, is fivefold wholesome.",
-    "pt": "E a terceira consciência benéfica supramundana, que erradica completamente o desejo sensorial e a aversão, é similarmente de cinco tipos.",
+    "pt": "E a terceira consciência kusala supramundana, que erradica completamente o desejo sensorial e a aversão, é similarmente de cinco tipos.",
     "es": "Efectuando la erradicación total del deseo sensorial y el odio, el tercer pensamiento benéfico supramundano es también de cinco clases."
   },
   {
@@ -4811,7 +4811,7 @@
     "paranum": null,
     "pali": "Saṃyojanānaṃ sesānaṃ, samugghātakaraṃ paraṃ;</p><p rend=\"gathalast\">Catutthānuttaraṃ maggacittaṃ pañcavidhanti ca.",
     "en": "The fourth unsurpassed path-consciousness, which completely uproots the remaining fetters, is also fivefold.",
-    "pt": "A quarta consciência do caminho supramundano, que realiza a erradicação completa dos grilhões restantes, é também de cinco tipos.",
+    "pt": "O quarto citta do caminho supramundano, que realiza a erradicação completa dos grilhões restantes, é também de cinco tipos.",
     "es": "El siguiente pensamiento del cuarto sendero supramundano, que efectúa la erradicación de los grilletes restantes, es también de cinco tipos."
   },
   {
@@ -4874,7 +4874,7 @@
     "paranum": null,
     "pali": "Iti cittavibhāge sarūpasaṅgahakathā niṭṭhitā.",
     "en": "Thus concludes the exposition summarizing the nature of consciousness in the Analysis of Consciousness.",
-    "pt": "Assim termina a exposição resumida das formas na divisão da consciência.",
+    "pt": "Assim termina a exposição resumida das formas na divisão do citta.",
     "es": "Así termina la exposición del resumen de las naturalezas individuales en la clasificación del pensamiento."
   },
   {
@@ -4919,7 +4919,7 @@
     "paranum": null,
     "pali": "Kusalānekavīseva, dvādasākusalāni ca;</p><p rend=\"gathalast\">Chattiṃsati vipākāni, kriyācittāni vīsati.",
     "en": "Twenty-one are wholesome, and twelve unwholesome; thirty-six are resultant, and twenty are functional consciousnesses.",
-    "pt": "As consciências benéficas são exatamente vinte e uma, as prejudiciais são doze, as resultantes são trinta e seis, e as consciências funcionais são vinte.",
+    "pt": "Os cittas kusala são exatamente vinte e uma, as prejudiciais são doze, as resultantes são trinta e seis, e os cittas funcionais são vinte.",
     "es": "Hay exactamente veintiún estados benéficos, doce estados no benéficos, treinta y seis estados resultantes y veinte pensamientos funcionales."
   },
   {
@@ -4937,7 +4937,7 @@
     "paranum": null,
     "pali": "Kāmesu catupaññāsa, rūpesu dasa pañca ca;</p><p rend=\"gathalast\">Dvādasāruppacittāni, aṭṭhānuttaramānasā.",
     "en": "Fifty-four in the sense-sphere, fifteen in the form-sphere; twelve formless-sphere consciousnesses, eight supramundane minds.",
-    "pt": "Cinquenta e quatro pertencem à esfera dos sentidos, quinze à esfera da matéria sutil, doze são consciências imateriais e oito são mentes supramundanas.",
+    "pt": "Cinquenta e quatro pertencem à esfera dos sentidos, quinze à esfera da matéria sutil, doze são cittas imateriais e oito são cittas supramundanos.",
     "es": "En la esfera de los sentidos hay cincuenta y cuatro, quince en la esfera de la materia pura, doce pensamientos inmateriales y ocho estados mentales supramundanos."
   },
   {
@@ -4991,7 +4991,7 @@
     "paranum": null,
     "pali": "Catumaggaphalānaṃ tu, vasenaṭṭhapi jhānato;</p><p rend=\"gathalast\">Dasobhayampi missetvā, tālīsānuttarā siyuṃ.",
     "en": "The eight consciousnesses of the four paths and fruits, by way of the jhānas, become forty supramundane consciousnesses.",
-    "pt": "Por meio dos quatro caminhos e frutos, que são oito, e combinando-os com os cinco jhanas, as consciências supramundanas seriam quarenta.",
+    "pt": "Por meio dos quatro caminhos e frutos, que são oito, e combinando-os com os cinco jhānas, as consciências supramundanas seriam quarenta.",
     "es": "Por medio de los cuatro senderos y frutos, aunque son ocho, según los jhānas, al combinar ambos resultan en cuarenta estados supramundanos."
   },
   {
@@ -5027,7 +5027,7 @@
     "paranum": null,
     "pali": "Pāpāhetukamuttāni, anavajjāni sabbathā;</p><p rend=\"gathalast\">Ekūnasaṭṭhi cittāni, puññapākakriyāvasā.",
     "en": "Fifty-nine consciousnesses—comprising wholesome, resultant, and functional types—are entirely blameless, being distinct from the unwholesome and the rootless.",
-    "pt": "Livres de consciências prejudiciais e sem causa, totalmente irrepreensíveis, há cinquenta e nove consciências pelo poder das benéficas, resultantes e funcionais.",
+    "pt": "Livres de cittas prejudiciais e sem causa, totalmente irrepreensíveis, há cinquenta e nove cittas pelo poder das benéficas, resultantes e funcionais.",
     "es": "Libres de mal y de estados sin causa, hay en total cincuenta y nueve pensamientos irreprochables, clasificados como mérito, resultado y funcional."
   },
   {
@@ -5045,7 +5045,7 @@
     "paranum": null,
     "pali": "Kammacittāni tettiṃsa, puññāpuññāni sabbathā;</p><p rend=\"gathalast\">Chattiṃsa tesaṃ pākāni, kriyā vīsa na cobhayaṃ.",
     "en": "Thirty-three are kamma-producing consciousnesses, comprising all wholesome and unwholesome types. Thirty-six are their resultants, and twenty are functional, being neither kamma-producing nor resultant.",
-    "pt": "As consciências geradoras de kamma são trinta e três, sendo benéficas e prejudiciais em todos os aspectos; trinta e seis são os seus resultados, e as funcionais são vinte, não sendo nenhuma das duas coisas.",
+    "pt": "Os cittas geradores de kamma são trinta e três, sendo benéficas e prejudiciais em todos os aspectos; trinta e seis são os seus resultados, e as funcionais são vinte, não sendo nenhuma das duas coisas.",
     "es": "Los pensamientos de kamma son treinta y tres, incluyendo méritos y deméritos de todas las clases; sus resultados son treinta y seis, los funcionales veinte y no hay ninguno que sea de ambas categorías."
   },
   {
@@ -5135,7 +5135,7 @@
     "paranum": null,
     "pali": "Voṭṭhabbanañca javanaṃ, tadārammaṇanāmakaṃ;</p><p rend=\"gathalast\">Bhavaṅgaṃ cuti sandhīti, cittaṃ cuddasadhā ṭhitaṃ.",
     "en": "Determining, impulsion, and registration; life-continuum, decease, and rebirth-linking—thus consciousness is established with fourteen functions.",
-    "pt": "determinação, javana, o chamado registro, o fluxo do ser, a morte e o renascimento; assim, a consciência atua de quatorze formas.",
+    "pt": "determinação, javana, o chamado registro, o fluxo do ser, a morte e o renascimento; assim, o citta atua de quatorze formas.",
     "es": "Determinación, proceso impulsivo, el llamado registro, factor de existencia, muerte y reconexión: así el pensamiento se establece en catorce funciones."
   },
   {
@@ -5153,7 +5153,7 @@
     "paranum": null,
     "pali": "Āvajjanādayo dve dve, yugā satta yathākkamaṃ;</p><p rend=\"gathalast\">Tīṇi tīraṇacittāni, ekaṃ voṭṭhabbanaṃ mataṃ.",
     "en": "The seven functions beginning with adverting are performed by pairs of consciousnesses in due order; three are the investigating consciousnesses, and one is reckoned as the determining consciousness.",
-    "pt": "A advertência e as funções seguintes ocorrem em sete pares sucessivos; três são as consciências de investigação, e uma é considerada de determinação.",
+    "pt": "A advertência e as funções seguintes ocorrem em sete pares sucessivos; três são os cittas de investigação, e uma é considerada de determinação.",
     "es": "Hay dos de advertencia y demás, en siete pares sucesivamente; se conocen tres pensamientos de investigación y uno de determinación."
   },
   {
@@ -5171,7 +5171,7 @@
     "paranum": null,
     "pali": "Kusalākusalā sabbe, phalā cāvajjanaṃ vinā;</p><p rend=\"gathalast\">Kriyā ca pañcapaññāsa, javananti pavuccare.",
     "en": "All wholesome and unwholesome consciousnesses, the fruit consciousnesses, and the functional consciousnesses apart from adverting—these fifty-five are called impulsion.",
-    "pt": "Todas as benéficas e prejudiciais, as de fruto, e as funcionais exceto as de advertência, totalizando cinquenta e cinco, são chamadas de javana.",
+    "pt": "Todas as kusala e akusala, as de fruto, e as funcionais exceto as de advertência, totalizando cinquenta e cinco, são chamadas de javana.",
     "es": "Todos los benéficos y no benéficos, los frutos y los funcionales, a excepción de la advertencia, suman cincuenta y cinco y se llaman javana."
   },
   {
@@ -5207,7 +5207,7 @@
     "paranum": null,
     "pali": "Mahaggatamahāpākā, upekkhātīraṇadvayaṃ;</p><p rend=\"gathalast\">Cutisandhibhavaṅgāni, cittānekūnavīsati.",
     "en": "The sublime-resultant, the great-resultant, and the two investigating consciousnesses with equanimity—these nineteen consciousnesses perform the functions of decease, rebirth-linking, and life-continuum.",
-    "pt": "As resultantes sublimes, as grandes resultantes e o par de investigação com equanimidade realizam as funções de morte, renascimento e fluxo do ser, totalizando dezenove consciências.",
+    "pt": "As resultantes sublimes, as grandes resultantes e o par de investigação com equanimidade realizam as funções de morte, renascimento e fluxo do ser, totalizando dezenove cittas.",
     "es": "Las nueve resultantes sublimes, las ocho grandes resultantes y las dos investigaciones con ecuanimidad; estas diecinueve conciencias actúan como muerte, renacimiento y continuo vital."
   },
   {
@@ -5333,7 +5333,7 @@
     "paranum": null,
     "pali": "Rūpaṃ janenti cittāni, sattasattati sabbathā;</p><p rend=\"gathalast\">Aṭṭhapaññāsa cittāni, paṇāmentiriyāpathaṃ.",
     "en": "Seventy-seven consciousnesses in total produce form; fifty-eight consciousnesses produce bodily movement.",
-    "pt": "Setenta e sete tipos de consciência produzem matéria de todas as formas; cinquenta e oito tipos de consciência direcionam as posturas corporais.",
+    "pt": "Setenta e sete tipos de citta produzem matéria de todas as formas; cinquenta e oito tipos de citta direcionam as posturas corporais.",
     "es": "En total, setenta y siete conciencias generan materia; cincuenta y ocho conciencias dirigen las posturas corporales."
   },
   {
@@ -5405,7 +5405,7 @@
     "paranum": null,
     "pali": "Asaññīnaṃ tu sabbāni, cittāneva na labbhare;</p><p rend=\"gathalast\">Rūpakkhandhova tesaṃ tu, attabhāvoti vuccati.",
     "en": "For the non-percipient beings, no consciousnesses are obtainable; only the aggregate of form is said to be their existence.",
-    "pt": "Para os seres inconscientes, nenhuma consciência é obtida; apenas o agregado da matéria é chamado, para eles, de existência.",
+    "pt": "Para os seres inconscientes, nenhum citta é obtido; apenas o agregado da matéria é chamado, para eles, de existência.",
     "es": "Para los seres no perceptivos, no se encuentran conciencias en absoluto; para ellos, solo el agregado de la materia se denomina su propia existencia."
   },
   {
@@ -5459,7 +5459,7 @@
     "paranum": null,
     "pali": "Dānasīlādibhedena, pavattaṃ kusalaṃ pana;</p><p rend=\"gathalast\">Kāme mānasamukkaṭṭhaṃ, catukkaṃ tu tihetukaṃ.",
     "en": "However, wholesome kamma arisen through giving, virtue, and so forth, in the sensual realm, is fourfold and triple-rooted, excelling in mental states.",
-    "pt": "O kamma benéfico realizado por meio da generosidade, moralidade, etc., na esfera sensorial, sendo de qualidade superior e com três raízes (tihetuka)...",
+    "pt": "O kamma kusala realizado por meio da generosidade, moralidade, etc., na esfera sensorial, sendo de qualidade superior e com três raízes (tihetuka)...",
     "es": "El mérito que ocurre por medio de la generosidad, la virtud, etc., en la esfera de los sentidos, si es de tipo superior y posee las tres raíces, de los cuatro tipos..."
   },
   {
@@ -5612,8 +5612,8 @@
     "paranum": null,
     "pali": "Iti cittavibhāge pakiṇṇakakathā niṭṭhitā.",
     "en": "Thus concludes the miscellaneous discussion in the analysis of consciousness.",
-    "pt": "Assim termina a discussão miscelânea na classificação da consciência.",
-    "es": "Así termina la exposición miscelánea en la sección del análisis de la conciencia."
+    "pt": "Assim termina a discussão miscelânea na classificação do citta.",
+    "es": "Así termina la exposición miscelánea en la sección del análisis del citta."
   },
   {
     "id": 7167,
@@ -5873,7 +5873,7 @@
     "paranum": null,
     "pali": "Āvajjasabbajavanatadārammaṇanāmakā;</p><p rend=\"gathalast\">Sattasaṭṭhi sarūpena, manodvārikamānasā.",
     "en": "Adverting, all impulsions, and registration—so are named the mind-door mental states, sixty-seven in their own nature.",
-    "pt": "Chamados de advertência, todas as javanas e registro, as consciências do processo da porta da mente são, por sua própria natureza, sessenta e sete.",
+    "pt": "Chamados de advertência, todas as javanas e registro, as consciências do processo da porta do manas são, por sua própria natureza, sessenta e sete.",
     "es": "Los estados mentales de la puerta de la mente, nombrados como advertencia, todas las impulsiones y el registro, son sesenta y siete según su propia naturaleza."
   },
   {
@@ -5999,7 +5999,7 @@
     "paranum": null,
     "pali": "Gocaretimahantamhi, tadārammaṇasambhavo;</p><p rend=\"gathalast\">Pañcadvāre manodvāre, vibhūte pana gocare.",
     "en": "The arising of registration occurs when the object is very great in the five-door process, and when the object is distinct in the mind-door process.",
-    "pt": "Ocorre o registro quando o objeto é extremamente grande nas cinco portas, e também na porta da mente quando o objeto é claro.",
+    "pt": "Ocorre o registro quando o objeto é extremamente grande nas cinco portas, e também na porta do manas quando o objeto é claro.",
     "es": "El surgimiento del registro ocurre ante un objeto muy grande en las cinco puertas, y ante un objeto claro en la puerta de la mente."
   },
   {
@@ -6089,8 +6089,8 @@
     "paranum": null,
     "pali": "Rajjanādivasenettha, javanākusalaṃ bhave;</p><p rend=\"gathalast\">Kusalaṃ pana sambhoti, saddhāpaññādisambhave.",
     "en": "Here, unwholesome impulsion arises by way of attachment and so on; but wholesome impulsion arises from the presence of faith, wisdom, and so on.",
-    "pt": "Aqui, por meio do apego e de outras impurezas, a javana torna-se prejudicial; o estado benéfico, porém, surge quando há a presença de fé, sabedoria, etc.",
-    "es": "Aquí, debido al apego y otros factores, ocurre la impulsión inhábil; pero surge la hábil cuando están presentes la fe, la sabiduría y otros factores positivos."
+    "pt": "Aqui, por meio do apego e de outras impurezas, a javana torna-se prejudicial; o estado kusala, porém, surge quando há a presença de fé, paññā, etc.",
+    "es": "Aquí, debido al apego y otros factores, ocurre la impulsión inhábil; pero surge la hábil cuando están presentes la fe, la paññā y otros factores positivos."
   },
   {
     "id": 7220,
@@ -6143,8 +6143,8 @@
     "paranum": null,
     "pali": "Parikammaṃ karontassa, kasiṇādikagocare;</p><p rend=\"gathalast\">Susamāhitacittassa, upacārasamādhinā.",
     "en": "For one who performs preliminary work on objects such as a kasiṇa, with a well-concentrated mind, through access concentration,",
-    "pt": "Para quem realiza a preparação preliminar em um objeto como um kasiṇa, com a mente bem concentrada por meio da concentração de acesso...",
-    "es": "Para quien realiza la preparación con objetos como los casinas y tiene la mente bien concentrada mediante la concentración de acceso."
+    "pt": "Para quem realiza a preparação preliminar em um objeto como um kasiṇa, com o citta bem concentrada por meio do samādhi de acesso...",
+    "es": "Para quien realiza la preparación con objetos como los casinas y tiene la mente bien concentrada mediante el samādhi de acceso."
   },
   {
     "id": 7226,
@@ -6251,8 +6251,8 @@
     "paranum": null,
     "pali": "Sakiṃ dve vā nirodhassa, samāpattikkhaṇe pana;</p><p rend=\"gathalast\">Catutthāruppajavanaṃ, tato cittaṃ nirujjhati.",
     "en": "At the moment of attaining cessation, the fourth immaterial impulsion occurs once or twice, then consciousness ceases.",
-    "pt": "No momento da realização da cessação, a quarta javana imaterial ocorre uma ou duas vezes, e logo em seguida a mente cessa.",
-    "es": "Una o dos veces en el momento del logro de la cesación; después de la impulsión del cuarto estado inmaterial, la conciencia cesa."
+    "pt": "No momento da realização da cessação, a quarta javana imaterial ocorre uma ou duas vezes, e logo em seguida o citta cessa.",
+    "es": "Una o dos veces en el momento del logro de la cesación; después de la impulsión del cuarto estado inmaterial, el citta cesa."
   },
   {
     "id": 7238,
@@ -6305,7 +6305,7 @@
     "paranum": null,
     "pali": "Pañcadvāre na labbhanti, lokuttaramahaggatā;</p><p rend=\"gathalast\">Vīthimuttamanodhātu, pañca cittāni antime.",
     "en": "In the five sense doors, the supramundane and the sublime are not obtained. Process-freed [consciousness], the mind-element, and the five [sense-]consciousnesses are final.",
-    "pt": "Nas cinco portas, as consciências supramundanas e sublimes não são obtidas; as consciências livres de processo, o elemento mente e, por fim, cinco tipos de consciência também não ocorrem ali.",
+    "pt": "Nas cinco portas, os cittas supramundanos e sublimes não são obtidas; os cittas livres de processo, o elemento citta e, por fim, cinco tipos de citta também não ocorrem ali.",
     "es": "En las cinco puertas de los sentidos no se obtienen los estados supramundanos ni los sublimes, ni el elemento mental libre del proceso; al final hay cinco tipos de conciencia."
   },
   {
@@ -6323,7 +6323,7 @@
     "paranum": null,
     "pali": "Parittāneva sabbāni, pañcadvāresu sambhavā;</p><p rend=\"gathalast\">Manodvāramhi voṭṭhabba-tadālambajavā siyuṃ.",
     "en": "All [consciousnesses] arising at the five sense-doors are of the sense-sphere only; at the mind-door, there may be determining, registration, and impulsion.",
-    "pt": "Apenas consciências limitadas surgem nas cinco portas; na porta da mente, podem ocorrer a determinação, as javanas e o registro.",
+    "pt": "Apenas consciências limitadas surgem nas cinco portas; na porta do manas, podem ocorrer a determinação, as javanas e o registro.",
     "es": "Todas las conciencias que surgen en las cinco puertas son solo de la esfera de los sentidos; en la puerta de la mente pueden ocurrir la determinación, el registro y las impulsiones."
   },
   {
@@ -6386,8 +6386,8 @@
     "paranum": null,
     "pali": "Iti cittavibhāge vīthisaṅgahakathā niṭṭhitā.",
     "en": "Thus ends the discourse on the compendium of processes in the division of consciousness.",
-    "pt": "Assim se conclui a exposição sobre a compilação dos processos cognitivos na classificação da consciência.",
-    "es": "Así concluye la explicación del compendio de los procesos en el análisis de la conciencia."
+    "pt": "Assim se conclui a exposição sobre a compilação dos processos cognitivos na classificação do citta.",
+    "es": "Así concluye la explicación del compendio de los procesos en el análisis del citta."
   },
   {
     "id": 7253,
@@ -6575,7 +6575,7 @@
     "paranum": null,
     "pali": "Pañcadvārāvajjanato, dasa cittāni dīpaye;</p><p rend=\"gathalast\">Sesāvajjanato pañcacattālīsanti bhāsitaṃ.",
     "en": "From the five-door adverting, ten consciousnesses should be shown; from the remaining adverting, it is said there are forty-five.",
-    "pt": "partindo da advertência pela porta dos cinco sentidos, deve-se ilustrar dez consciências; partindo da outra advertência, diz-se que surgem quarenta e cinco.",
+    "pt": "partindo da advertência pela porta dos cinco sentidos, deve-se ilustrar dez cittas; partindo da outra advertência, diz-se que surgem quarenta e cinco.",
     "es": "Se debería indicar que diez tipos de conciencia surgen después de la advertencia por la puerta de las cinco facultades; se dice que cuarenta y cinco surgen después de la otra advertencia."
   },
   {
@@ -6791,7 +6791,7 @@
     "paranum": null,
     "pali": "Kāmapākamanodhātu-hasituppādamānasā;</p><p rend=\"gathalast\">Dosamūlāni maggo ca, rūpajjhānāva sabbathā.",
     "en": "The sense-sphere resultant mind-element, the smile-producing consciousness, consciousnesses rooted in aversion, the path, and all the form jhānas.",
-    "pt": "Os resultados da esfera sensorial, o elemento mente, a mente que produz o riso, as consciências enraizadas na aversão, o caminho e as absorções da esfera da matéria sutil de todas as formas.",
+    "pt": "Os resultados da esfera sensorial, o elemento mente, a mente que produz o riso, as consciências enraizadas na aversão, o caminho e os jhānas da esfera da matéria sutil de todas as formas.",
     "es": "Las conciencias de base mental resultantes del mundo de los sentidos, la conciencia que produce la sonrisa, las raíces del odio, el sendero y los jhānas de la forma en todos sus aspectos."
   },
   {
@@ -6827,7 +6827,7 @@
     "paranum": null,
     "pali": "Dvecattālīsa cittāni, pañcavokārabhūmiyaṃ;</p><p rend=\"gathalast\">Nissāya hadayaṃ honti, arūpe nissayaṃ vinā.",
     "en": "Forty-two consciousnesses occur in the five-constituent plane; they depend on the heart-base, but in the formless-sphere, they are without dependence.",
-    "pt": "Quarenta e duas consciências, no plano dos cinco agregados, ocorrem dependendo da base do coração; no plano imaterial, ocorrem sem dependência de base física.",
+    "pt": "Quarenta e dois cittas, no plano dos cinco agregados, ocorrem dependendo da base do coração; no plano imaterial, ocorrem sem dependência de base física.",
     "es": "Cuarenta y dos conciencias en el plano de los cinco agregados existen apoyándose en el corazón; en el plano inmaterial, sin apoyo."
   },
   {
@@ -6953,7 +6953,7 @@
     "paranum": null,
     "pali": "Ekadvārikacittāni, pañcachadvārikā tathā;</p><p rend=\"gathalast\">Chadvārikavimuttā ca, vimuttāti ca sabbathā.",
     "en": "There are consciousnesses of a single door, likewise of five and six doors; and those freed from the six doors, and those entirely freed.",
-    "pt": "As consciências de uma única porta, da mesma forma as de cinco e de seis portas, as que ocorrem nas seis portas e as livres delas, e as totalmente livres de todas as formas.",
+    "pt": "Os cittas de uma única porta, da mesma forma as de cinco e de seis portas, as que ocorrem nas seis portas e as livres delas, e as totalmente livres de todas as formas.",
     "es": "Conciencias de una sola puerta, de cinco y de seis puertas igualmente; libres de las seis puertas y totalmente libres."
   },
   {
@@ -7007,7 +7007,7 @@
     "paranum": null,
     "pali": "Yathāsambhavato honti, rūpādekekagocarā;</p><p rend=\"gathalast\">Pañcagocaramīrenti, manodhātuttikaṃ pana.",
     "en": "According to their arising, they have a single object such as form; but the triad of mind-element traverses the five objects.",
-    "pt": "Ocorrem conforme a possibilidade, tendo como objeto individual a forma e assim por diante; diz-se, no entanto, que a tríade do elemento mente tem cinco objetos.",
+    "pt": "Ocorrem conforme a possibilidade, tendo como objeto individual a forma e assim por diante; diz-se, no entanto, que a tríade do elemento manas tem cinco objetos.",
     "es": "Según corresponda, tienen como objeto individual la forma, etc.; sin embargo, de la tríada de la base mental se dice que tiene cinco objetos."
   },
   {
@@ -7043,7 +7043,7 @@
     "paranum": null,
     "pali": "Chārammaṇesu hontīti, aṭṭhadhā tividhā puna;</p><p rend=\"gathalast\">Ekārammaṇacittāni, pañcachārammaṇāni ca.",
     "en": "They occur with six objects; again, the classification is eightfold and threefold. There are single-object consciousnesses, and those with five and six objects.",
-    "pt": "Ocorrem nos seis objetos; assim, novamente de oito formas e de três formas: as consciências de um único objeto, as de cinco e as de seis objetos.",
+    "pt": "Ocorrem nos seis objetos; assim, novamente de oito formas e de três formas: os cittas de um único objeto, as de cinco e as de seis objetos.",
     "es": "Se dice que existen en los seis objetos; de nuevo, de ocho tipos y de tres tipos son las conciencias de un solo objeto y de cinco y seis objetos."
   },
   {
@@ -7277,7 +7277,7 @@
     "paranum": null,
     "pali": "Pañcadvāresu pañcāpi, paccuppannāva gocarā;</p><p rend=\"gathalast\">Tekālikā navattabbā, manodvāre yathārahaṃ.",
     "en": "In the five doors, the five sense-consciousnesses have only the present as their object; in the mind-door, objects may be of the three times or timeless, as is appropriate.",
-    "pt": "Nas cinco portas, todos os cinco objetos são apenas presentes; pertencentes aos três tempos ou indescritíveis, ocorrem na porta da mente conforme apropriado.",
+    "pt": "Nas cinco portas, todos os cinco objetos são apenas presentes; pertencentes aos três tempos ou indescritíveis, ocorrem na porta do manas conforme apropriado.",
     "es": "En las cinco puertas, los cinco objetos son únicamente presentes; en la puerta de la mente, son de los tres tiempos o indefinibles, según corresponda."
   },
   {
@@ -7295,7 +7295,7 @@
     "paranum": null,
     "pali": "Ajjhattā ca bahiddhā ca, pañcadvāresu gocarā;</p><p rend=\"gathalast\">Manodvāre navattabbo, natthibhāvopi labbhati.",
     "en": "Objects in the five doors are both internal and external; in the mind-door, timeless concepts and also non-existence are found as objects.",
-    "pt": "Internos e externos são os objetos nas cinco portas; na porta da mente, obtém-se o indescritível e também a não-existência.",
+    "pt": "Internos e externos são os objetos nas cinco portas; na porta do manas, obtém-se o indescritível e também a não-existência.",
     "es": "En las cinco puertas, los objetos son internos y externos; en la puerta de la mente, el objeto es indefinible y también se encuentra el estado de no existencia."
   },
   {
@@ -7313,7 +7313,7 @@
     "paranum": null,
     "pali": "Pañcadvāresu pañcanna-mekameko ca gocaro;</p><p rend=\"gathalast\">Chāpi ārammaṇā honti, manodvāramhi sabbathā.",
     "en": "In the five doors, for each of the five, there is a single object; all six objects occur in the mind-door in every way.",
-    "pt": "Nas cinco portas, há um único objeto para cada uma das cinco; na porta da mente, todos os seis objetos ocorrem de todas as formas.",
+    "pt": "Nas cinco portas, há um único objeto para cada uma das cinco; na porta do manas, todos os seis objetos ocorrem de todas as formas.",
     "es": "En las cinco puertas, hay un solo objeto para cada una de las cinco; pero en la puerta de la mente, los seis objetos se presentan de todas las maneras."
   },
   {
@@ -7331,7 +7331,7 @@
     "paranum": null,
     "pali": "Pañcadvāresu gahitaṃ, tadaññampi ca gocaraṃ;</p><p rend=\"gathalast\">Manodvāre vavatthānaṃ, gacchatīti hi desitaṃ.",
     "en": "It is taught that in the mind-door, determination proceeds regarding an object grasped through the five doors, or regarding another object.",
-    "pt": "O objeto apreendido nas cinco portas, bem como qualquer outro objeto, chega à determinação na porta da mente; pois assim é ensinado.",
+    "pt": "O objeto apreendido nas cinco portas, bem como qualquer outro objeto, chega à determinação na porta do manas; pois assim é ensinado.",
     "es": "Se enseña que lo que es captado en las cinco puertas, y también otros objetos, llegan a ser determinados en la puerta de la mente."
   },
   {
@@ -7367,7 +7367,7 @@
     "paranum": null,
     "pali": "Kammanimittamevekaṃ, manodvāre upaṭṭhitaṃ;</p><p rend=\"gathalast\">Navattabbamatītañca, dhammārammaṇasaṅgahaṃ.",
     "en": "The kamma-sign alone, presented at the mind-door, being timeless or past, is included under the dhamma-object.",
-    "pt": "Apenas o sinal do kamma, apresentado na porta da mente, indescritível e passado, está incluído nos objetos mentais.",
+    "pt": "Apenas o sinal do kamma, apresentado na porta do manas, indescritível e passado, está incluído nos objetos mentais.",
     "es": "El signo del kamma solamente, presente en la puerta de la mente, es indefinible o pasado, y está incluido en los objetos mentales."
   },
   {
@@ -7394,8 +7394,8 @@
     "paranum": null,
     "pali": "Iti cittavibhāge vīthiparikammakathā niṭṭhitā.",
     "en": "Thus ends the discourse on the preliminary work of thought-processes in the analysis of consciousness.",
-    "pt": "Assim se conclui a exposição sobre o funcionamento do processo cognitivo na classificação da consciência.",
-    "es": "Así concluye la explicación sobre la preparación del proceso en el análisis de la conciencia."
+    "pt": "Assim se conclui a exposição sobre o funcionamento do processo cognitivo na classificação do citta.",
+    "es": "Así concluye la explicación sobre la preparación del proceso en el análisis del citta."
   },
   {
     "id": 7365,
@@ -7439,7 +7439,7 @@
     "paranum": null,
     "pali": "Ito paraṃ pavakkhāmi, bhūmipuggalabhedato;</p><p rend=\"gathalast\">Cittānaṃ pana sabbesaṃ, kamato saṅgahaṃ kathaṃ.",
     "en": "Hereafter I shall explain the classification of all consciousnesses, in due order, according to planes and individuals.",
-    "pt": "partindo daqui, exporei, de acordo com a classificação de planos e indivíduos, como se dá o compêndio de todas as mentes em sua devida ordem.",
+    "pt": "partindo daqui, exporei, de acordo com a classificação de planos e indivíduos, como se dá o compêndio de todos os cittas em sua devida ordem.",
     "es": "A continuación, expondré la clasificación de los planos y las personas, y cómo se compendian todas las conciencias en orden."
   },
   {
@@ -7727,7 +7727,7 @@
     "paranum": null,
     "pali": "Kāyavācāmanodvāre, kammaṃ pāṇavadhādikaṃ;</p><p rend=\"gathalast\">Katvā pāpakacittehi, jāyantāpāyabhūmiyaṃ.",
     "en": "Having committed deeds such as killing living beings through the doors of body, speech, and mind with unwholesome states of consciousness, one is reborn in the woeful planes.",
-    "pt": "Tendo realizado ações como a destruição da vida através das portas do corpo, da fala e da mente com mentes prejudiciais, os seres nascem nos planos de infortúnio.",
+    "pt": "Tendo realizado ações como a destruição da vida através das portas do corpo, da fala e do citta com cittas prejudiciais, os seres nascem nos planos de infortúnio.",
     "es": "Habiendo realizado kamma como matar a través de las puertas del cuerpo, el habla y la mente con conciencias malvadas, nacen en los planos de miseria."
   },
   {
@@ -7781,8 +7781,8 @@
     "paranum": null,
     "pali": "Vehapphalesu jāyanti, bhāvetvā pañcamaṃ tathā;</p><p rend=\"gathalast\">Saññāvirāgatañceva, bhāvetvāsaññibhūmiyaṃ.",
     "en": "By developing the fifth jhāna, they are reborn among the Great-Fruited devas; and by developing dispassion towards perception, they are reborn in the plane of non-percipient beings.",
-    "pt": "Tendo desenvolvido o quinto jhāna, eles nascem em Vehapphala; e tendo desenvolvido o desapego da percepção, nascem no plano dos seres inconscientes.",
-    "es": "Habiendo desarrollado del mismo modo el quinto [jhāna], renacen entre los Vehapphala; y habiendo desarrollado el desapego por la percepción, [renacen] en el plano de los seres no perceptivos."
+    "pt": "Tendo desenvolvido o quinto jhāna, eles nascem em Vehapphala; e tendo desenvolvido o desapego da saññā, nascem no plano dos seres inconscientes.",
+    "es": "Habiendo desarrollado del mismo modo el quinto [jhāna], renacen entre los Vehapphala; y habiendo desarrollado el desapego por la saññā, [renacen] en el plano de los seres no perceptivos."
   },
   {
     "id": 7408,
@@ -7907,7 +7907,7 @@
     "paranum": null,
     "pali": "Heṭṭhupapattibrahmānaṃ, ariyānaṃ na katthaci;</p><p rend=\"gathalast\">Asaññasattāpāyesu, natthevāriyapuggalā.",
     "en": "Noble ones are never reborn in a lower Brahmā world. Moreover, noble individuals do not exist in the plane of non-percipient beings or in the woeful planes.",
-    "pt": "Para os nobres que nasceram como Brahmas, não há de forma alguma renascimento em planos inferiores; e nos seres inconscientes e nos planos de infortúnio, não existem de modo algum indivíduos nobres.",
+    "pt": "Para os nobres que nasceram como Brahmas, não há de forma alguma renascimento em planos inferiores; e nos seres sem percepção e nos planos de infortúnio, não existem de modo algum indivíduos nobres.",
     "es": "No hay nacimiento inferior para los nobles entre los Brahmas en ningún lugar; en el reino de los seres no perceptivos y en los estados de miseria, no hay en absoluto individuos nobles."
   },
   {
@@ -7925,7 +7925,7 @@
     "paranum": null,
     "pali": "Vehapphale akaniṭṭhe, bhavagge ca patiṭṭhitā;</p><p rend=\"gathalast\">Na punāññattha jāyanti, sabbe ariyapuggalā.",
     "en": "Established in the Great-Fruited plane, the Akaniṭṭha plane, and at the peak of existence, all noble individuals are not reborn elsewhere.",
-    "pt": "Todos os indivíduos nobres estabelecidos em Vehapphala, em Akaniṭṭha e no topo da existência não nascem novamente em nenhoutro lugar.",
+    "pt": "Todos os indivíduos nobres estabelecidos em Vehapphala, em Akaniṭṭha e no topo da existência não nascem novamente em nenhum outro lugar.",
     "es": "Establecidos en Vehapphala, Akaniṭṭha y en la cima de la existencia, todos los individuos nobles no vuelven a nacer en otro lugar."
   },
   {
@@ -8285,7 +8285,7 @@
     "paranum": null,
     "pali": "Ahetukāva labbhanti, sattā duggatiyaṃ pana;</p><p rend=\"gathalast\">Tihetukāva labbhanti, rūpārūpe sacittakā.",
     "en": "However, in the woeful destination only rootless beings are found; in the form and formless realms with consciousness, only three-rooted beings are found.",
-    "pt": "Apenas seres sem causa são encontrados nos destinos infelizes; apenas seres com três causas dotados de mente são encontrados nos reinos da forma e imaterial.",
+    "pt": "Apenas seres sem causa são encontrados nos destinos infelizes; apenas seres com três causas dotados de citta são encontrados nos reinos da forma e imaterial.",
     "es": "Pero en los estados de miseria, se encuentran seres que son solo sin raíces; en los reinos de la forma e inmateriales, los que poseen conciencia se encuentran solo con tres raíces."
   },
   {
@@ -8357,7 +8357,7 @@
     "paranum": null,
     "pali": "Iti sabbappabhedena, bhūmipuggalasaṅgahaṃ;</p><p rend=\"gathalast\">Ñatvā viññū vibhāveyya, tattha cittāni sambhavāti.",
     "en": "Thus, having understood this summary of planes and individuals in all its varieties, the wise person should analyze the consciousnesses that can arise in them.",
-    "pt": "Assim, tendo compreendido o compêndio de planos e indivíduos em todas as suas divisões, o sábio deve discernir as mentes que ali surgem.",
+    "pt": "Assim, tendo compreendido o compêndio de planos e indivíduos em todas as suas divisões, o sábio deve discernir os cittas que ali surgem.",
     "es": "Así, habiendo conocido el compendio de planos y personas con todas sus clasificaciones, el sabio debe discernir las conciencias que allí surgen."
   },
   {
@@ -8366,8 +8366,8 @@
     "paranum": null,
     "pali": "Iti cittavibhāge bhūmipuggalakathā niṭṭhitā.",
     "en": "Thus ends the discourse on planes and individuals in the Division on Consciousness.",
-    "pt": "Assim termina a exposição sobre planos e indivíduos na classificação da mente.",
-    "es": "Aquí concluye la exposición sobre planos y personas en la clasificación de la conciencia."
+    "pt": "Assim termina a exposição sobre planos e indivíduos na classificação do citta.",
+    "es": "Aquí concluye la exposición sobre planos y personas en la clasificación del citta."
   },
   {
     "id": 7473,

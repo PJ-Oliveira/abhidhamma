@@ -1,6 +1,7 @@
-import { t } from "./i18n.js?v=36b7ca77";
-import { settings } from "./state.js?v=36b7ca77";
-import { DOSSIERS } from "./dossier.js?v=36b7ca77";
+import { t } from "./i18n.js?v=d08123af";
+import { settings } from "./state.js?v=d08123af";
+import { DOSSIERS } from "./dossier.js?v=d08123af";
+import { makeActivatable } from "./a11y.js?v=d08123af";
 const GROUP_ORDER = ["abhidhamma", "outros", "visuddhimagga", "comentarios"];
 export function renderTree(manifest, container, onSelect, onSelectDossier) {
     container.innerHTML = "";
@@ -32,6 +33,7 @@ export function renderTree(manifest, container, onSelect, onSelectDossier) {
             const li = document.createElement("li");
             const leaf = document.createElement("div");
             leaf.className = "node-label leaf dossier-leaf";
+            makeActivatable(leaf);
             leaf.dataset.dossierId = dossier.id;
             leaf.textContent = dossier.title;
             leaf.addEventListener("click", () => onSelectDossier(dossier.id));
@@ -47,6 +49,7 @@ function buildWorkNode(work, onSelect) {
     const li = document.createElement("li");
     const label = document.createElement("div");
     label.className = "node-label";
+    makeActivatable(label);
     const caret = document.createElement("span");
     caret.className = "caret";
     caret.textContent = "▸";
@@ -64,6 +67,7 @@ function buildWorkNode(work, onSelect) {
         const partLi = document.createElement("li");
         const partLabel = document.createElement("div");
         partLabel.className = "node-label leaf";
+        makeActivatable(partLabel);
         partLabel.dataset.workId = work.id;
         partLabel.dataset.partKey = partKey;
         partLabel.textContent = t(`part_${partKey}`, settings.uiLang) || part.label;

@@ -1,5 +1,5 @@
-import { AbhidhammaLogicEngine } from './sampayoganaya.js?v=36b7ca77';
-import { AllCittas } from './citta.js?v=36b7ca77';
+import { AbhidhammaLogicEngine } from './sampayoganaya.js?v=d08123af';
+import { AllCittas } from './citta.js?v=d08123af';
 export var Niggahatthana;
 (function (Niggahatthana) {
     Niggahatthana[Niggahatthana["NONE"] = 0] = "NONE";
@@ -28,9 +28,9 @@ export var Niggahatthana;
 })(Niggahatthana || (Niggahatthana = {}));
 export var MetaLogicPrinciple;
 (function (MetaLogicPrinciple) {
-    MetaLogicPrinciple["HETVABHASA"] = "Hetv\u0101bh\u0101s\u0101 (Fallacious Reason)";
+    MetaLogicPrinciple["HETVABHASA"] = "Hetv\u0101bh\u0101sa (Fallacious Reason)";
     MetaLogicPrinciple["EXCLUDED_MIDDLE"] = "Law of Excluded Middle (A or \u00ACA)";
-    MetaLogicPrinciple["DOUBLE_NEGATION"] = "Law of Double Negation (Anuloma/Pa\u1E6Diloma)";
+    MetaLogicPrinciple["DOUBLE_NEGATION"] = "Contrapositive Argument (Anuloma/Pa\u1E6Diloma method)";
     MetaLogicPrinciple["THAPANIYA_PANHA"] = "\u1E6Chapan\u012Byapa\u00F1ha (Unanswerable Question)";
 })(MetaLogicPrinciple || (MetaLogicPrinciple = {}));
 export class DebateStateMachine {
@@ -105,5 +105,5 @@ export class DebateStateMachine {
         }
     }
 }
-export * from './formal_logic.js?v=36b7ca77';
+export * from './formal_logic.js?v=d08123af';
 //# sourceMappingURL=kathavatthu.js.map

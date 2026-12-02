@@ -493,8 +493,8 @@ export function initGraphPanel(container: HTMLElement): void {
 
   const KHANDHA_LABELS: Record<string, { en: string; pt: string; es: string }> = {
     rupa: { en: "Materiality", pt: "Materialidade", es: "Materialidad" },
-    vedana: { en: "Feeling", pt: "Sensação", es: "Sensación" },
-    sanna: { en: "Perception", pt: "Percepção", es: "Percepción" },
+    vedana: { en: "Feeling", pt: "Vedanā", es: "Vedanā" },
+    sanna: { en: "Perception", pt: "Saññā", es: "Saññā" },
     sankhara: { en: "Formations", pt: "Formações", es: "Formaciones" },
     vinnana: { en: "Consciousness", pt: "Consciência", es: "Conciencia" },
   };

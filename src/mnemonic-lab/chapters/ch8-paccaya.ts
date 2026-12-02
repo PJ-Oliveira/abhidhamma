@@ -14,7 +14,7 @@ export const CHAPTER_8_PACCAYA_ITEMS: readonly NaryChallengeItem[] = [
   {
     id: "pac:ps:1", chapter: 8, submatrix: "paticcasamuppada", asRef: "AS VIII.4–12", code: "PS-01",
     pali: "1. Avijjā (Atīta · Kilesavaṭṭa)",
-    name: { pt: "Elo 1 · Ignorância (Avijjā — Passado · Roda das Impurezas)", en: "Link 1 · Ignorance (Avijjā — Past · Round of Defilements)", es: "Eslabón 1 · Ignorancia (Avijjā — Pasado · Rueda de Impurezas)" },
+    name: { pt: "Elo 1 · Ignorância (Avijjā — Passado · Roda dos Kilesas)", en: "Link 1 · Ignorance (Avijjā — Past · Round of Defilements)", es: "Eslabón 1 · Ignorancia (Avijjā — Pasado · Rueda de Kilesas)" },
     formulaNote: { pt: "Avijjāpaccayā saṅkhārā. 1.ª raiz do saṃsāra (AS VIII.12): pertence ao passado (Atīta) e ao Kilesavaṭṭa.", en: "Avijjāpaccayā saṅkhārā. 1st root of saṃsāra (AS VIII.12): Past period (Atīta), Round of Defilements (Kilesavaṭṭa).", es: "Avijjāpaccayā saṅkhārā. 1.ª raíz del saṃsāra (AS VIII.12): período pasado (Atīta) y Kilesavaṭṭa." },
     primaryGroup: "paticcasamuppada", secondaryGroup: "ps_links12",
     switches: { method: "paticcasamuppada", psMode: "links12", slot: 1, addha: "atita", vatta: "kilesavatta" },
@@ -62,7 +62,7 @@ export const CHAPTER_8_PACCAYA_ITEMS: readonly NaryChallengeItem[] = [
   {
     id: "pac:ps:7", chapter: 8, submatrix: "paticcasamuppada", asRef: "AS VIII.4–11", code: "PS-07",
     pali: "7. Vedanā (Paccuppanna · Vipākavaṭṭa)",
-    name: { pt: "Elo 7 · Sensação (Vedanā — Presente · Roda de Vipāka)", en: "Link 7 · Feeling (Vedanā — Present · Round of Results)", es: "Eslabón 7 · Sensación (Vedanā — Presente · Rueda de Vipāka)" },
+    name: { pt: "Elo 7 · Vedanā (Presente · Roda de Vipāka)", en: "Link 7 · Feeling (Vedanā — Present · Round of Results)", es: "Eslabón 7 · Vedanā (Presente · Rueda de Vipāka)" },
     formulaNote: { pt: "Vedanāpaccayā taṇhā. 5.º e último fruto presente: fecha o bloco 3–7 e abre Sandhi #2 (fruto presente → causa presente).", en: "Vedanāpaccayā taṇhā. 5th & last present fruit: closes block 3–7 and opens Sandhi #2 (present fruit → present cause).", es: "Vedanāpaccayā taṇhā. 5.º y último fruto presente: cierra el bloque 3–7 y abre Sandhi #2." },
     primaryGroup: "paticcasamuppada", secondaryGroup: "ps_links12",
     switches: { method: "paticcasamuppada", psMode: "links12", slot: 7, addha: "paccuppanna", vatta: "vipakavatta" },
@@ -70,7 +70,7 @@ export const CHAPTER_8_PACCAYA_ITEMS: readonly NaryChallengeItem[] = [
   {
     id: "pac:ps:8", chapter: 8, submatrix: "paticcasamuppada", asRef: "AS VIII.4–12", code: "PS-08",
     pali: "8. Taṇhā (Paccuppanna · Kilesavaṭṭa)",
-    name: { pt: "Elo 8 · Desejo / Sede (Taṇhā — Presente · Roda das Impurezas)", en: "Link 8 · Craving (Taṇhā — Present · Round of Defilements)", es: "Eslabón 8 · Deseo / Sed (Taṇhā — Presente · Rueda de Impurezas)" },
+    name: { pt: "Elo 8 · Taṇhā (Presente · Roda dos Kilesas)", en: "Link 8 · Craving (Taṇhā — Present · Round of Defilements)", es: "Eslabón 8 · Taṇhā (Presente · Rueda de Kilesas)" },
     formulaNote: { pt: "Taṇhāpaccayā upādānaṃ. 2.ª raiz do saṃsāra (AS VIII.12): inicia as 5 causas presentes (implica Avijjā+Saṅkhārā); Kilesavaṭṭa.", en: "Taṇhāpaccayā upādānaṃ. 2nd root of saṃsāra (AS VIII.12): starts 5 present causes (implies Avijjā+Saṅkhārā); Kilesavaṭṭa.", es: "Taṇhāpaccayā upādānaṃ. 2.ª raíz del saṃsāra (AS VIII.12): inicia las 5 causas presentes; Kilesavaṭṭa." },
     primaryGroup: "paticcasamuppada", secondaryGroup: "ps_links12",
     switches: { method: "paticcasamuppada", psMode: "links12", slot: 8, addha: "paccuppanna", vatta: "kilesavatta" },
@@ -78,7 +78,7 @@ export const CHAPTER_8_PACCAYA_ITEMS: readonly NaryChallengeItem[] = [
   {
     id: "pac:ps:9", chapter: 8, submatrix: "paticcasamuppada", asRef: "AS VIII.4–11", code: "PS-09",
     pali: "9. Upādāna (Paccuppanna · Kilesavaṭṭa)",
-    name: { pt: "Elo 9 · Apego / Aferramento (Upādāna — Presente · Impurezas)", en: "Link 9 · Clinging (Upādāna — Present · Defilements)", es: "Eslabón 9 · Aferramiento (Upādāna — Presente · Impurezas)" },
+    name: { pt: "Elo 9 · Upādāna (Presente · Kilesas)", en: "Link 9 · Clinging (Upādāna — Present · Defilements)", es: "Eslabón 9 · Upādāna (Presente · Kilesas)" },
     formulaNote: { pt: "Upādānapaccayā bhavo. Intensificação de Taṇhā + Diṭṭhi (4 Upādānas); pertence ao Kilesavaṭṭa (AS VIII.11).", en: "Upādānapaccayā bhavo. Intensified Craving + View (4 Clingings); belongs to Kilesavaṭṭa (AS VIII.11).", es: "Upādānapaccayā bhavo. Intensificación de Taṇhā + Diṭṭhi (4 Upādānas); pertenece al Kilesavaṭṭa." },
     primaryGroup: "paticcasamuppada", secondaryGroup: "ps_links12",
     switches: { method: "paticcasamuppada", psMode: "links12", slot: 9, addha: "paccuppanna", vatta: "kilesavatta" },
@@ -400,7 +400,7 @@ export const CHAPTER_8_PACCAYA_ITEMS: readonly NaryChallengeItem[] = [
   {
     id: "pac:pan:1", chapter: 8, submatrix: "pannatti_8", asRef: "AS VIII.39–40", code: "Pan-01",
     pali: "Atthapaññatti (Paññāpiyattā · 6)",
-    name: { pt: "1. Conceito Significado (Atthapaññatti — 6 Modos em AS VIII.40)", en: "1. Concept as Meaning (Atthapaññatti — 6 Modes in AS VIII.40)", es: "1. Concepto Significado (Atthapaññatti — 6 Modos en AS VIII.40)" },
+    name: { pt: "1. Conceito Significado (Atthapaññatti — 6 Modos em AS VIII.40)", en: "1. Concept as Meaning (Atthapaññatti — 6 Modes in AS VIII.40)", es: "1. Concepto como Significado (Atthapaññatti — 6 Modos en AS VIII.40)" },
     formulaNote: { pt: "6 exemplos do mūla (AS VIII.40): terra/montanha, casa/carro, pessoa, direção/tempo, poço/caverna, sinal de kasiṇa — sombra de realidade (atthacchāyā).", en: "6 mūla examples (AS VIII.40): land/mountain, house/chariot, person, direction/time, well/cave, kasiṇa-sign — shadow of reality (atthacchāyā).", es: "6 ejemplos del mūla (AS VIII.40): tierra/montaña, casa/carro, persona, dirección/tiempo, pozo/cueva, señal de kasiṇa." },
     primaryGroup: "pannatti_8", secondaryGroup: "pannatti_class",
     switches: { method: "pannatti_8", panType: "atthapannatti", arity: 6 },
@@ -417,7 +417,7 @@ export const CHAPTER_8_PACCAYA_ITEMS: readonly NaryChallengeItem[] = [
     id: "pac:pan:3", chapter: 8, submatrix: "pannatti_8", asRef: "AS VIII.41–42", code: "Pan-03",
     pali: "1. Vijjamānapaññatti (Rūpa, Vedanā)",
     name: { pt: "Nāma 1 · Conceito do Real (Vijjamāna — ex.: Rūpa, Vedanā)", en: "Nāma 1 · Concept of the Existent (Vijjamāna — e.g. Rūpa, Vedanā)", es: "Nāma 1 · Concepto de lo Existente (Vijjamāna — ej.: Rūpa, Vedanā)" },
-    formulaNote: { pt: "Unário (1): designa algo que existe em sentido último (paramatthato vijjamānaṃ), como matéria ou sensação (AS VIII.42).", en: "Unary (1): designates what exists in an ultimate sense (paramatthato vijjamānaṃ), such as form or feeling (AS VIII.42).", es: "Unario (1): designa lo que existe en sentido último, como materia o sensación (AS VIII.42)." },
+    formulaNote: { pt: "Unário (1): designa algo que existe em sentido último (paramatthato vijjamānaṃ), como matéria ou vedanā (AS VIII.42).", en: "Unary (1): designates what exists in an ultimate sense (paramatthato vijjamānaṃ), such as form or feeling (AS VIII.42).", es: "Unario (1): designa lo que existe en sentido último, como materia o vedanā (AS VIII.42)." },
     primaryGroup: "pannatti_8", secondaryGroup: "namapannatti_6",
     switches: { method: "pannatti_8", panType: "v_only", arity: 1 },
   },

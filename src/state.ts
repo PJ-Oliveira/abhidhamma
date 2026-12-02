@@ -36,7 +36,12 @@ const DEFAULT_SETTINGS: Settings = {
 function load<T>(key: string, fallback: T): T {
   try {
     const raw = localStorage.getItem(key);
-    return raw ? (JSON.parse(raw) as T) : fallback;
+    if (!raw) return fallback;
+    const parsed = JSON.parse(raw) as T | null;
+    // Valid JSON of the wrong shape ("null", "{}" where an array is expected) must not leak out and crash callers.
+    if (parsed === null || parsed === undefined) return fallback;
+    if (Array.isArray(fallback) && !Array.isArray(parsed)) return fallback;
+    return parsed;
   } catch (err) {
     log.warn(`falha ao ler "${key}" do localStorage, usando padrão`, err);
     return fallback;

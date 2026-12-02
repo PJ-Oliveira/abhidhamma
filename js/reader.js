@@ -1,6 +1,6 @@
-import { settings } from "./state.js?v=36b7ca77";
-import { createLogger } from "./logger.js?v=36b7ca77";
-import { t } from "./i18n.js?v=36b7ca77";
+import { settings } from "./state.js?v=d08123af";
+import { createLogger } from "./logger.js?v=d08123af";
+import { t } from "./i18n.js?v=d08123af";
 const log = createLogger("reader");
 const chunkCache = new Map();
 export async function loadChunk(workId, partKey, fileName) {
@@ -125,7 +125,7 @@ export function renderSegments(segments, container, options = {}) {
         if (!showPali)
             translationLine.appendChild(bookmarkBtn);
         div.appendChild(translationLine);
-        if (!translText)
+        if (!translText && showPali)
             translationLine.style.display = "none";
         container.appendChild(div);
         div.querySelectorAll(".var-note").forEach((sup) => {

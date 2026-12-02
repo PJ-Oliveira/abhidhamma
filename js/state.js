@@ -1,4 +1,4 @@
-import { createLogger } from "./logger.js?v=36b7ca77";
+import { createLogger } from "./logger.js?v=d08123af";
 const log = createLogger("state");
 const SETTINGS_KEY = "atp.settings.v1";
 const HISTORY_KEY = "atp.history.v1";
@@ -30,7 +30,14 @@ const DEFAULT_SETTINGS = {
 function load(key, fallback) {
     try {
         const raw = localStorage.getItem(key);
-        return raw ? JSON.parse(raw) : fallback;
+        if (!raw)
+            return fallback;
+        const parsed = JSON.parse(raw);
+        if (parsed === null || parsed === undefined)
+            return fallback;
+        if (Array.isArray(fallback) && !Array.isArray(parsed))
+            return fallback;
+        return parsed;
     }
     catch (err) {
         log.warn(`falha ao ler "${key}" do localStorage, usando padrão`, err);

@@ -2,6 +2,19 @@ import { t } from "./i18n.js";
 import { settings } from "./state.js";
 import { createLogger } from "./logger.js";
 
+/** Calendar day (YYYY-MM-DD) in the user's local timezone — streak/daily counters roll over at local midnight, not UTC. */
+function localDayString(ms: number): string {
+  const d = new Date(ms);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+/** Local calendar day preceding the one containing `ms` (calendar arithmetic, DST-safe). */
+function previousLocalDayString(ms: number): string {
+  const d = new Date(ms);
+  d.setDate(d.getDate() - 1);
+  return localDayString(d.getTime());
+}
+
 const log = createLogger("srs");
 
 // ── SM-2 Algorithm Types ─────────────────────────────────────────────────────
@@ -54,6 +67,7 @@ function loadSrsState(): Map<string, SrsCard> {
     const raw = localStorage.getItem(SRS_KEY);
     if (!raw) return new Map();
     const arr = JSON.parse(raw) as SrsCard[];
+    if (!Array.isArray(arr)) return new Map();
     return new Map(arr.map((c) => [c.id, c]));
   } catch {
     return new Map();
@@ -71,7 +85,19 @@ function saveSrsState(state: Map<string, SrsCard>): void {
 export function loadStats(): SrsStats {
   try {
     const raw = localStorage.getItem(SRS_STATS_KEY);
-    if (raw) return JSON.parse(raw) as SrsStats;
+    if (raw) {
+      const parsed = JSON.parse(raw) as Partial<SrsStats> | null;
+      if (parsed && typeof parsed === "object") {
+        const num = (v: unknown): number => (typeof v === "number" && Number.isFinite(v) ? v : 0);
+        return {
+          totalReviewed: num(parsed.totalReviewed),
+          streak: num(parsed.streak),
+          lastSessionDate: typeof parsed.lastSessionDate === "string" ? parsed.lastSessionDate : "",
+          correctToday: num(parsed.correctToday),
+          totalToday: num(parsed.totalToday),
+        };
+      }
+    }
   } catch { /* ignore */ }
   return { totalReviewed: 0, streak: 0, lastSessionDate: "", correctToday: 0, totalToday: 0 };
 }
@@ -164,7 +190,8 @@ function getDueCards(vocab: VocabCard[], srsState: Map<string, SrsCard>, limit: 
     }
   }
 
-  // Prioritize due cards, then add new cards (sorted by vibFreq rank)
+  // Prioritize due cards, then add new cards sorted by frequency rank (ascending)
+  newCards.sort((a, b) => a.rank - b.rank);
   const result = [...due];
   if (result.length < limit) {
     result.push(...newCards.slice(0, limit - result.length));
@@ -185,9 +212,9 @@ export function initSrsPanel(container: HTMLElement): void {
   let viewState: "loading" | "nodata" | "card" | "complete" = "loading";
 
   // Check streak
-  const today = new Date().toISOString().slice(0, 10);
+  const today = localDayString(Date.now());
   if (stats.lastSessionDate !== today) {
-    const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+    const yesterday = previousLocalDayString(Date.now());
     if (stats.lastSessionDate !== yesterday) stats.streak = 0;
     stats.correctToday = 0;
     stats.totalToday = 0;
@@ -253,7 +280,8 @@ export function initSrsPanel(container: HTMLElement): void {
 
   const progressText = document.createElement("div");
   progressText.className = "srs-progress-text";
-  progressWrap.appendChild(progressText);
+  // Sibling (not child) of the 6px-high, overflow:hidden bar — otherwise the counter was clipped/invisible.
+  container.appendChild(progressText);
 
   // Empty state
   const emptyEl = document.createElement("div");

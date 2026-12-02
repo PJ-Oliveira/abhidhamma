@@ -1,6 +1,6 @@
-import { buildEarlyReviewQueue, buildProgressiveCloze, buildStudyQueue, computeAllChapterProgress, computeDailyNewQuota, computePlan90Summary, computeProportionalExtraBatch, countLeeches, createInitialAnkiCardState, defaultClozeStage, ensurePaceTarget, getMaxIntervalForHorizon, getReserveDaysForHorizon, isLeech, isRecitationCard, loadAnkiCardStates, loadAnkiConfig, loadAnkiStats, loadMnemonicNotes, MAX_NEW_CARDS_PER_DAY, MAX_REVIEWS_PER_DAY, PACE_HORIZON_OPTIONS, previewAnkiIntervals, saveAnkiCardStates, saveAnkiConfig, saveAnkiStats, saveMnemonicNote, scheduleAnkiCard, setPaceHorizon, } from "./scheduler.js?v=36b7ca77";
-import { buildLocalStorageSnapshot, fetchDeckWithOfflineCache, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistOfflineProgress, resetOfflineVault, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "./offline-store.js?v=36b7ca77";
-import { settings } from "../state.js?v=36b7ca77";
+import { buildEarlyReviewQueue, buildProgressiveCloze, buildStudyQueue, computeAllChapterProgress, computeDailyNewQuota, computePlan90Summary, computeProportionalExtraBatch, countLeeches, createInitialAnkiCardState, defaultClozeStage, ensurePaceTarget, getMaxIntervalForHorizon, getReserveDaysForHorizon, isLeech, isRecitationCard, loadAnkiCardStates, loadAnkiConfig, loadAnkiStats, loadMnemonicNotes, localDayString, MAX_NEW_CARDS_PER_DAY, MAX_REVIEWS_PER_DAY, PACE_HORIZON_OPTIONS, previewAnkiIntervals, saveAnkiCardStates, saveAnkiConfig, saveAnkiStats, saveMnemonicNote, scheduleAnkiCard, setPaceHorizon, } from "./scheduler.js?v=d08123af";
+import { buildLocalStorageSnapshot, fetchDeckWithOfflineCache, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistOfflineProgress, resetOfflineVault, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "./offline-store.js?v=d08123af";
+import { settings } from "../state.js?v=d08123af";
 const UI_STRINGS = {
     pt: {
         moduleTitle: "Abhidhammatthasaṅgaha — Repetição Espaçada (Anki SRS)",
@@ -13,7 +13,7 @@ const UI_STRINGS = {
         studyChapter: "Estudar Capítulo",
         backToChapters: "← Voltar",
         memorized: "Memorizadas",
-        dueNow: "Devidas Agora",
+        dueNow: "Pendentes Agora",
         retentionToday: "Retenção Hoje",
         streak: "Sequência",
         daysUnit: "d",
@@ -481,6 +481,9 @@ export class AbhidhammaSrsUI {
                 fetchDeckWithOfflineCache("data/srs/abhidhamma_cards.json"),
                 hydrateOfflineVault(),
             ]);
+            if (!dataset || !Array.isArray(dataset.chapters) || !Array.isArray(dataset.cards)) {
+                throw new Error("Invalid Abhidhamma SRS dataset shape");
+            }
             this.dataset = dataset;
             this.states = { ...hydrated.snapshot.states };
             this.stats = hydrated.snapshot.stats;
@@ -649,7 +652,7 @@ export class AbhidhammaSrsUI {
         }
         const batch = computeProportionalExtraBatch(this.dataset.chapters, this.dataset.cards, this.states, chapter, now, this.stats);
         if (batch.extraNew > 0) {
-            const today = new Date(now).toISOString().slice(0, 10);
+            const today = localDayString(now);
             const sameDay = this.config.extraNewDate === today;
             this.config = {
                 ...this.config,
@@ -717,7 +720,7 @@ export class AbhidhammaSrsUI {
         if (!this.activeCard || !this.dataset)
             return;
         const now = Date.now();
-        const today = new Date(now).toISOString().slice(0, 10);
+        const today = localDayString(now);
         const prevState = this.states[this.activeCard.id] ?? createInitialAnkiCardState(this.activeCard.id, this.config);
         const wasNew = prevState.phase === "new";
         const nextState = scheduleAnkiCard(prevState, rating, now, this.config);
@@ -1171,7 +1174,7 @@ export class AbhidhammaSrsUI {
                 correctToday: 0,
                 newStudiedToday: 0,
                 streak: 0,
-                lastSessionDate: new Date().toISOString().slice(0, 10),
+                lastSessionDate: localDayString(Date.now()),
             };
             saveAnkiStats(this.stats);
             if (this.vaultStatus) {

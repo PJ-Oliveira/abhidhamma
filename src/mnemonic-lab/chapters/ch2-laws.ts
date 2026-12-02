@@ -25,7 +25,7 @@ export const CHAPTER_2_LAWS_ITEMS: readonly NaryChallengeItem[] = [
     formulaNote: {
       pt: "AS II.1 (Ekuppādanirodhā ca): Todo Cetasika nasce no exato submomento uppāda da Citta a que está associado.",
       en: "AS II.1 (Ekuppādanirodhā ca): Every Cetasika arises at the exact uppāda sub-moment of its associated Citta.",
-      es: "AS II.1 (Ekuppādanirodhā ca): Todo Cetasika nace en el exacto submomento uppāda de su Citta asociada.",
+      es: "AS II.1 (Ekuppādanirodhā ca): Todo Cetasika nace en el submomento uppāda exacto de su Citta asociado.",
     },
     primaryGroup: "cetasika_laws",
     secondaryGroup: "sampayoga_marks4",
@@ -44,9 +44,9 @@ export const CHAPTER_2_LAWS_ITEMS: readonly NaryChallengeItem[] = [
       es: "Marca 2 · Cesación Simultánea (Ekanirodha)",
     },
     formulaNote: {
-      pt: "AS II.1: Todo Cetasika cessa no exato submomento bhaṅga junto com sua Citta (nenhum fator sobrevive após a consciência).",
+      pt: "AS II.1: Todo Cetasika cessa no exato submomento bhaṅga junto com seu Citta (nenhum cetasika sobrevive após o citta).",
       en: "AS II.1: Every Cetasika ceases at the exact bhaṅga sub-moment together with its Citta.",
-      es: "AS II.1: Todo Cetasika cesa en el exacto submomento bhaṅga junto con su Citta.",
+      es: "AS II.1: Todo Cetasika cesa en el submomento bhaṅga exacto junto con su Citta.",
     },
     primaryGroup: "cetasika_laws",
     secondaryGroup: "sampayoga_marks4",
@@ -253,14 +253,14 @@ export const CHAPTER_2_LAWS_ITEMS: readonly NaryChallengeItem[] = [
     code: "Cet-L12",
     pali: "Sabbākusalayogino (14) & Lei Diferencial de Saṅgaha (AS II.42, 52)",
     name: {
-      pt: "Lei dos 14 Universais Insalubres & Fatores Diferenciais",
+      pt: "Lei dos 14 Cetasikas Akusala & Fatores Diferenciais",
       en: "14 All-Unwholesome Associates & Differential Factors Law",
-      es: "14 Asociados Inhábiles Universales y Ley Diferencial",
+      es: "14 Cetasikas Akusala Universales y Ley Diferencial",
     },
     formulaNote: {
       pt: "AS II.52: Em todas as 12 Akusalas surgem 14 comuns (10 Aññasamānā excl. Pīti/Chanda/Adhimokkha-em-#11 + 4 Mohacatukka; em #11+#12 = 15).",
       en: "AS II.52: 14 common factors span all 12 Akusalas (10 Aññasamānā + 4 Mohacatukka); AS II.42 defines Virati/Appamaññā/Paññā/Pīti as Kāma differentiators.",
-      es: "AS II.52: 14 factores comunes surgen en las 12 Akusalas; AS II.42 define los factores diferenciales de Kāmasobhana.",
+      es: "AS II.52: 14 factores comunes surgen en los 12 Cittas Akusala; AS II.42 define los factores diferenciales de Kāmasobhana.",
     },
     primaryGroup: "cetasika_laws",
     secondaryGroup: "regularity_laws",
