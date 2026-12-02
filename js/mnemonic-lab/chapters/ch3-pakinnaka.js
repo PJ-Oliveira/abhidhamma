@@ -27,7 +27,7 @@ export const CHAPTER_3_PAKINNAKA_ITEMS = [
         formulaNote: {
             pt: "Exclusivamente nas 2 Cittas enraizadas na Aversão (Paṭighasampayutta #9 e #10).",
             en: "Exclusively in the 2 Hatred-rooted Cittas (Paṭighasampayutta #9 & #10).",
-            es: "Exclusivamente en las 2 Cittas enraizadas en la Aversión (Paṭighasampayutta #9 y #10).",
+            es: "Exclusivamente en los 2 Cittas enraizados en la Aversión (Paṭighasampayutta #9 y #10).",
         },
         primaryGroup: "vedana",
         secondaryGroup: "vedana_5",
@@ -91,11 +91,11 @@ export const CHAPTER_3_PAKINNAKA_ITEMS = [
         asRef: "AS III.11, 17",
         code: "Pak-H1",
         pali: "Ahetuka-cittāni (0 Hetu)",
-        name: { pt: "Consciências Sem Raiz (Ahetuka · 18)", en: "Rootless Consciousnesses (Ahetuka · 18)", es: "Conciencias Sin Raíz (Ahetuka · 18)" },
+        name: { pt: "Cittas Sem Raiz (Ahetuka · 18)", en: "Rootless Consciousnesses (Ahetuka · 18)", es: "Cittas Sin Raíz (Ahetuka · 18)" },
         formulaNote: {
             pt: "18 Ahetuka (7 Akusala-vipāka + 8 Kusala-vipāka + 3 Kiriya). As demais 71 são Sahetuka (18 + 71 = 89).",
             en: "18 Ahetuka (7 Unwholesome-resultant + 8 Wholesome-resultant + 3 Functional). Remaining 71 are Sahetuka (18 + 71 = 89).",
-            es: "18 Ahetuka (7 Akusala-vipāka + 8 Kusala-vipāka + 3 Kiriya). Las 71 restantes son Sahetuka (18 + 71 = 89).",
+            es: "18 Ahetuka (7 Akusala-vipāka + 8 Kusala-vipāka + 3 Kiriya). Los 71 restantes son Sahetuka (18 + 71 = 89).",
         },
         primaryGroup: "hetu",
         secondaryGroup: "hetu_partition",
@@ -108,11 +108,11 @@ export const CHAPTER_3_PAKINNAKA_ITEMS = [
         asRef: "AS III.13, 17",
         code: "Pak-H2",
         pali: "Ekahetuka-cittāni (1 Hetu)",
-        name: { pt: "Consciências com 1 Raiz (Ekahetuka · 2)", en: "One-Root Consciousnesses (Ekahetuka · 2)", es: "Conciencias con 1 Raíz (Ekahetuka · 2)" },
+        name: { pt: "Cittas com 1 Raiz (Ekahetuka · 2)", en: "One-Root Consciousnesses (Ekahetuka · 2)", es: "Cittas con 1 Raíz (Ekahetuka · 2)" },
         formulaNote: {
             pt: "Apenas as 2 Cittas Mohamūla (#11 Vicikicchā e #12 Uddhacca), possuindo somente a raiz Moha.",
             en: "Only the 2 Delusion-rooted Cittas (#11 Vicikicchā & #12 Uddhacca), having Moha alone.",
-            es: "Solo las 2 Cittas Mohamūla (#11 Vicikicchā y #12 Uddhacca), que poseen únicamente la raíz Moha.",
+            es: "Solo los 2 Cittas Mohamūla (#11 Vicikicchā y #12 Uddhacca), que poseen únicamente la raíz Moha.",
         },
         primaryGroup: "hetu",
         secondaryGroup: "hetu_partition",
@@ -125,7 +125,7 @@ export const CHAPTER_3_PAKINNAKA_ITEMS = [
         asRef: "AS III.14, 17",
         code: "Pak-H3",
         pali: "Dvihetuka-cittāni (2 Hetu)",
-        name: { pt: "Consciências com 2 Raízes (Dvihetuka · 22)", en: "Two-Root Consciousnesses (Dvihetuka · 22)", es: "Conciencias con 2 Raíces (Dvihetuka · 22)" },
+        name: { pt: "Cittas com 2 Raízes (Dvihetuka · 22)", en: "Two-Root Consciousnesses (Dvihetuka · 22)", es: "Cittas con 2 Raíces (Dvihetuka · 22)" },
         formulaNote: {
             pt: "10 Akusala (8 Lobha + 2 Dosa, c/ Moha) + 12 Kāmasobhana Ñāṇavippayutta (Alobha + Adosa) = 22.",
             en: "10 Akusala (8 Lobha + 2 Dosa, with Moha) + 12 Kāmasobhana dissociated from knowledge (Alobha + Adosa) = 22.",
@@ -142,7 +142,7 @@ export const CHAPTER_3_PAKINNAKA_ITEMS = [
         asRef: "AS III.15, 17",
         code: "Pak-H4",
         pali: "Tihetuka-cittāni (3 Hetu)",
-        name: { pt: "Consciências com 3 Raízes (Tihetuka · 47 [79])", en: "Three-Root Consciousnesses (Tihetuka · 47 [79])", es: "Conciencias con 3 Raíces (Tihetuka · 47 [79])" },
+        name: { pt: "Cittas com 3 Raízes (Tihetuka · 47 [79])", en: "Three-Root Consciousnesses (Tihetuka · 47 [79])", es: "Cittas con 3 Raíces (Tihetuka · 47 [79])" },
         formulaNote: {
             pt: "12 Kāmasobhana Ñāṇasampayutta + 27 Mahaggata + 8 [40] Lokuttara = 47 [79] com Alobha + Adosa + Amoha.",
             en: "12 Knowledge-associated Kāmasobhana + 27 Sublime + 8 [40] Supramundane = 47 [79] with Alobha + Adosa + Amoha.",
@@ -163,7 +163,7 @@ export const CHAPTER_3_PAKINNAKA_ITEMS = [
         formulaNote: {
             pt: "1.ª das 3 raízes Akusala (AS III.16). Presente nas 8 Cittas Lobhamūla (#1–#8).",
             en: "1st of the 3 unwholesome roots (AS III.16). Present in the 8 Lobhamūla Cittas (#1–#8).",
-            es: "1.ª de las 3 raíces Akusala (AS III.16). Presente en las 8 Cittas Lobhamūla (#1–#8).",
+            es: "1.ª de las 3 raíces Akusala (AS III.16). Presente en los 8 Cittas Lobhamūla (#1–#8).",
         },
         primaryGroup: "hetu",
         secondaryGroup: "hetu_6",
@@ -180,7 +180,7 @@ export const CHAPTER_3_PAKINNAKA_ITEMS = [
         formulaNote: {
             pt: "2.ª das 3 raízes Akusala (AS III.16). Presente nas 2 Cittas Dosamūla (#9–#10).",
             en: "2nd of the 3 unwholesome roots (AS III.16). Present in the 2 Dosamūla Cittas (#9–#10).",
-            es: "2.ª de las 3 raíces Akusala (AS III.16). Presente en las 2 Cittas Dosamūla (#9–#10).",
+            es: "2.ª de las 3 raíces Akusala (AS III.16). Presente en los 2 Cittas Dosamūla (#9–#10).",
         },
         primaryGroup: "hetu",
         secondaryGroup: "hetu_6",
@@ -197,7 +197,7 @@ export const CHAPTER_3_PAKINNAKA_ITEMS = [
         formulaNote: {
             pt: "3.ª das 3 raízes Akusala (AS III.16). Presente em todas as 12 Cittas Akusala (#1–#12).",
             en: "3rd of the 3 unwholesome roots (AS III.16). Present in all 12 Akusala Cittas (#1–#12).",
-            es: "3.ª de las 3 raíces Akusala (AS III.16). Presente en todas las 12 Cittas Akusala (#1–#12).",
+            es: "3.ª de las 3 raíces Akusala (AS III.16). Presente en todos los 12 Cittas Akusala (#1–#12).",
         },
         primaryGroup: "hetu",
         secondaryGroup: "hetu_6",
@@ -212,9 +212,9 @@ export const CHAPTER_3_PAKINNAKA_ITEMS = [
         pali: "Alobha-hetu",
         name: { pt: "Raiz do Não-Apego (Alobha · 59 [91] Cittas)", en: "Non-Greed Root (Alobha · 59 [91] Cittas)", es: "Raíz del No-Apego (Alobha · 59 [91] Cittas)" },
         formulaNote: {
-            pt: "1.ª das 3 raízes Kusalābyākata (salubres ou indeterminadas). Presente em todas as 59 [91] Sobhana Cittas.",
+            pt: "1.ª das 3 raízes Kusalābyākata (kusala ou indeterminadas). Presente em todas as 59 [91] Sobhana Cittas.",
             en: "1st of the 3 wholesome/indeterminate roots (Kusalābyākata). Present in all 59 [91] Beautiful Cittas.",
-            es: "1.ª de las 3 raíces Kusalābyākata (saludables o indeterminadas). En todas las 59 [91] Sobhana Cittas.",
+            es: "1.ª de las 3 raíces Kusalābyākata (kusala o indeterminadas). En todos los 59 [91] Sobhana Cittas.",
         },
         primaryGroup: "hetu",
         secondaryGroup: "hetu_6",
@@ -231,7 +231,7 @@ export const CHAPTER_3_PAKINNAKA_ITEMS = [
         formulaNote: {
             pt: "2.ª das 3 raízes Kusalābyākata (AS III.16). Presente em todas as 59 [91] Sobhana Cittas.",
             en: "2nd of the 3 wholesome/indeterminate roots (AS III.16). Present in all 59 [91] Beautiful Cittas.",
-            es: "2.ª de las 3 raíces Kusalābyākata (AS III.16). Presente en todas las 59 [91] Sobhana Cittas.",
+            es: "2.ª de las 3 raíces Kusalābyākata (AS III.16). Presente en todos los 59 [91] Sobhana Cittas.",
         },
         primaryGroup: "hetu",
         secondaryGroup: "hetu_6",
@@ -244,11 +244,11 @@ export const CHAPTER_3_PAKINNAKA_ITEMS = [
         asRef: "AS III.10, 16",
         code: "Pak-H10",
         pali: "Amoha-hetu (Paññā)",
-        name: { pt: "Raiz da Sabedoria (Amoha · 47 [79] Cittas)", en: "Non-Delusion / Wisdom Root (Amoha · 47 [79] Cittas)", es: "Raíz de la Sabiduría (Amoha · 47 [79] Cittas)" },
+        name: { pt: "Raiz da Paññā (Amoha · 47 [79] Cittas)", en: "Non-Delusion / Wisdom Root (Amoha · 47 [79] Cittas)", es: "Raíz de la Paññā (Amoha · 47 [79] Cittas)" },
         formulaNote: {
             pt: "3.ª das 3 raízes Kusalābyākata (AS III.16). Presente exclusivamente nas 47 [79] Tihetuka Cittas.",
             en: "3rd of the 3 wholesome/indeterminate roots (AS III.16). Present exclusively in the 47 [79] Tihetuka Cittas.",
-            es: "3.ª de las 3 raíces Kusalābyākata (AS III.16). Presente exclusivamente en las 47 [79] Tihetuka Cittas.",
+            es: "3.ª de las 3 raíces Kusalābyākata (AS III.16). Presente exclusivamente en los 47 [79] Tihetuka Cittas.",
         },
         primaryGroup: "hetu",
         secondaryGroup: "hetu_6",
@@ -282,7 +282,7 @@ export const CHAPTER_3_PAKINNAKA_ITEMS = [
         formulaNote: {
             pt: "2.º ṭhāna: mesmas 19 Cittas de Paṭisandhi mantêm a corrente vital ininterrupta entre processos cognitivos.",
             en: "2nd ṭhāna: the same 19 Cittas as Paṭisandhi sustain the life-continuum between cognitive processes.",
-            es: "2.º ṭhāna: las mismas 19 Cittas de Paṭisandhi sostienen el continuo vital entre procesos cognitivos.",
+            es: "2.º ṭhāna: los mismos 19 Cittas de Paṭisandhi sostienen el continuo vital entre procesos cognitivos.",
         },
         primaryGroup: "kicca",
         secondaryGroup: "kicca_14",
@@ -486,7 +486,7 @@ export const CHAPTER_3_PAKINNAKA_ITEMS = [
         formulaNote: {
             pt: "10.º ṭhāna: mesmas 19 Cittas de Paṭisandhi e Bhavaṅga encerram a existência presente (um único instante).",
             en: "10th ṭhāna: the same 19 Cittas as Paṭisandhi and Bhavaṅga close the present existence (one moment).",
-            es: "10.º ṭhāna: las mismas 19 Cittas de Paṭisandhi y Bhavaṅga cierran la existencia presente (un instante).",
+            es: "10.º ṭhāna: los mismos 19 Cittas de Paṭisandhi y Bhavaṅga cierran la existencia presente (un instante).",
         },
         primaryGroup: "kicca",
         secondaryGroup: "kicca_14",
@@ -588,7 +588,7 @@ export const CHAPTER_3_PAKINNAKA_ITEMS = [
         formulaNote: {
             pt: "46 Cittas em cada porta sensorial (ex. Cakkhu); no total das 5 portas surgem todas as 54 Kāmāvacara Cittas.",
             en: "46 Cittas arise in each sense-door (e.g. eye); across all 5 doors arise all 54 Kāmāvacara Cittas.",
-            es: "46 Cittas en cada puerta sensorial; en el conjunto de las 5 puertas surgen todas las 54 Kāmāvacara Cittas.",
+            es: "46 Cittas en cada puerta sensorial; en el conjunto de las 5 puertas surgen todos los 54 Kāmāvacara Cittas.",
         },
         primaryGroup: "dvara",
         secondaryGroup: "dvara_totals",
@@ -656,7 +656,7 @@ export const CHAPTER_3_PAKINNAKA_ITEMS = [
         formulaNote: {
             pt: "Tríade Manodhātu (#18, #25 Sampaṭicchana e #28 Pañcadvārāvajjana) = 3 Cittas exclusivas das 5 portas.",
             en: "Mind-Element triad (#18, #25 Sampaṭicchana & #28 Pañcadvārāvajjana) = 3 Cittas exclusive to 5 doors.",
-            es: "Tríada Manodhātu (#18, #25 Sampaṭicchana y #28 Pañcadvārāvajjana) = 3 Cittas exclusivas de las 5 puertas.",
+            es: "Tríada Manodhātu (#18, #25 Sampaṭicchana y #28 Pañcadvārāvajjana) = 3 Cittas exclusivos de las 5 puertas.",
         },
         primaryGroup: "dvara",
         secondaryGroup: "dvara_partition",
@@ -775,7 +775,7 @@ export const CHAPTER_3_PAKINNAKA_ITEMS = [
         formulaNote: {
             pt: "Exclusivamente as 8 [40] Lokuttara Cittas (4 Magga + 4 Phala) tomam Nibbāna como objeto direto.",
             en: "Exclusively the 8 [40] Supramundane Cittas (4 Paths + 4 Fruits) take Nibbāna as their direct object.",
-            es: "Exclusivamente las 8 [40] Lokuttara Cittas (4 Magga + 4 Phala) toman Nibbāna como objeto directo.",
+            es: "Exclusivamente los 8 [40] Lokuttara Cittas (4 Magga + 4 Phala) toman Nibbāna como objeto directo.",
         },
         primaryGroup: "arammana",
         secondaryGroup: "arammana_7",

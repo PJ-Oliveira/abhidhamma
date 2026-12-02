@@ -17,10 +17,10 @@
   --bg-content: #f8f0e5;
   --border: #d9c3a6;
   --text: #33261a;
-  --text-muted: #6f5c48;
-  --accent: #b3663f;
+  --text-muted: #65533f;
+  --accent: #85431f;
   --accent-soft: #e6cead;
-  --translation-bar: #5a7a5f;
+  --translation-bar: #4d6b52;
 
   /* fluid dimensions: scale smoothly with the viewport without rigid fixed bands */
   --rail-w: clamp(64px, 7.5vw, 82px);
@@ -264,7 +264,7 @@ main#reader { display: flex; flex-direction: column; min-width: 0; position: rel
 #breadcrumb .sep { margin: 0 6px; opacity: .5; }
 
 #tabs-row { display: flex; align-items: center; gap: 8px;
-    flex-wrap: wrap; flex-wrap: wrap; }
+    flex-wrap: wrap; }
 
 .part-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
 .part-tabs button {
@@ -615,7 +615,7 @@ sup.var-note { color: var(--accent); cursor: help; font-size: .7em; }
 /* ── Fullscreen Reader Overlays ─────────────────────────────────────────────── */
 
 .reader-overlay {
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  display: flex; flex-direction: column; align-items: center;
   width: 100%; height: 100%; padding: 24px;
   overflow-y: auto; box-sizing: border-box;
   position: absolute; top: 0; left: 0; right: 0; bottom: 0;
@@ -623,6 +623,7 @@ sup.var-note { color: var(--accent); cursor: help; font-size: .7em; }
 }
 .reader-overlay > div {
   width: 100%; max-width: min(1100px, 95%);
+  margin: auto;
 }
 
 /* ── SRS Module ────────────────────────────────────────────────────────────── */
@@ -637,7 +638,9 @@ sup.var-note { color: var(--accent); cursor: help; font-size: .7em; }
 }
 
 .srs-card-wrap {
-  min-height: 340px; display: flex; align-items: center; justify-content: center;
+  /* flex-shrink:0 — in the column-flex #srs-full-body the wrap used to shrink below the card height,
+     so the rating buttons overlapped the back-of-card text on short screens. */
+  min-height: 340px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
 }
 .srs-card {
   width: 100%; padding: 48px 48px; text-align: center; cursor: pointer;
@@ -677,9 +680,9 @@ sup.var-note { color: var(--accent); cursor: help; font-size: .7em; }
   font-size: 15px; font-weight: 600; cursor: pointer; color: #fff;
 }
 .srs-btn-again { background: #c0392b; }
-.srs-btn-hard { background: #e67e22; }
-.srs-btn-good { background: #27ae60; }
-.srs-btn-easy { background: #2980b9; }
+.srs-btn-hard { background: #b45309; }
+.srs-btn-good { background: #1e8449; }
+.srs-btn-easy { background: #1f6fa5; }
 .srs-btn:hover { filter: brightness(1.1); }
 
 .srs-progress-wrap {
@@ -2535,8 +2538,8 @@ details[open] > summary::before { transform: rotate(90deg); }
 }
 
 .abhi-rate-btn.rate-1 { background: #c0392b; }
-.abhi-rate-btn.rate-2 { background: #d35400; }
-.abhi-rate-btn.rate-3 { background: #27ae60; }
+.abhi-rate-btn.rate-2 { background: #a04000; }
+.abhi-rate-btn.rate-3 { background: #1e8449; }
 .abhi-rate-btn.rate-4 { background: #2471a3; }
 
 .abhi-complete-card {
@@ -5583,4 +5586,29 @@ progress.mnem-progress-bar::-moz-progress-bar {
     break-inside: avoid;
     box-shadow: none;
   }
+}
+
+
+/* ── Accessibility: reduced motion & coarse-pointer touch targets (audit 2026-12) ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (pointer: coarse) {
+  #panel-collapse, #side-panel-close, .part-tab, .chapter-nav-btn,
+  #font-dec, #font-inc, .srs-tab-btn, .node-label, .side-item {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  .node-label, .side-item { display: flex; align-items: center; }
+}
+
+/* The debate pill must not cover the bottom navigation bar on narrow screens (audit 2026-12). */
+@media (max-width: 860px) {
+  #btn-toggle-interlocutor { bottom: 68px; }
 }

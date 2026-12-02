@@ -203,7 +203,7 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         formulaNote: {
             pt: "32 − 2 (Appamaññā: Karuṇā, Muditā) = 30 Cetasikas fixos nas 15 Cittas (3 Rūpa 5.º Jhāna + 12 Arūpa).",
             en: "32 − 2 (Appamaññā: Karuṇā, Muditā) = 30 fixed Cetasikas across 15 Cittas (3 Rūpa 5th Jhāna + 12 Arūpa).",
-            es: "32 − 2 (Appamaññā: Karuṇā, Muditā) = 30 Cetasikas fijos en las 15 Cittas (3 Rūpa 5.º Jhāna + 12 Arūpa).",
+            es: "32 − 2 (Appamaññā: Karuṇā, Muditā) = 30 Cetasikas fijos en los 15 Cittas (3 Rūpa 5.º Jhāna + 12 Arūpa).",
         },
         primaryGroup: "sangaha_mahaggata",
         secondaryGroup: "mahaggata_jhana",
@@ -217,9 +217,9 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         code: "San-11",
         pali: "Mahākusala Paṭhamadvaya (Somanassa · Ñāṇasampayutta)",
         name: {
-            pt: "Mahākusala 1.º Par (Somanassa · c/ Sabedoria · 38)",
+            pt: "Mahākusala 1.º Par (Somanassa · c/ Paññā · 38)",
             en: "Mahākusala 1st Pair (Somanassa · Knowledge · 38)",
-            es: "Mahākusala 1.er Par (Somanassa · con Sabiduría · 38)",
+            es: "Mahākusala 1.er Par (Somanassa · con Paññā · 38)",
         },
         formulaNote: {
             pt: "13 Aññasamānā + 25 Sobhana = 38 (máximo canônico). As 3 Viratis e 2 Appamaññās (5) surgem uma por vez.",
@@ -238,9 +238,9 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         code: "San-12",
         pali: "Mahākusala Dutiyadvaya (Somanassa · Ñāṇavippayutta)",
         name: {
-            pt: "Mahākusala 2.º Par (Somanassa · s/ Sabedoria · 37)",
+            pt: "Mahākusala 2.º Par (Somanassa · s/ Paññā · 37)",
             en: "Mahākusala 2nd Pair (Somanassa · No Knowledge · 37)",
-            es: "Mahākusala 2.º Par (Somanassa · sin Sabiduría · 37)",
+            es: "Mahākusala 2.º Par (Somanassa · sin Paññā · 37)",
         },
         formulaNote: {
             pt: "38 − 1 (Paññā) = 37 Cetasikas (ñāṇavajjitā).",
@@ -259,9 +259,9 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         code: "San-13",
         pali: "Mahākusala Tatiyadvaya (Upekkhā · Ñāṇasampayutta)",
         name: {
-            pt: "Mahākusala 3.º Par (Upekkhā · c/ Sabedoria · 37)",
+            pt: "Mahākusala 3.º Par (Upekkhā · c/ Paññā · 37)",
             en: "Mahākusala 3rd Pair (Upekkhā · Knowledge · 37)",
-            es: "Mahākusala 3.er Par (Upekkhā · con Sabiduría · 37)",
+            es: "Mahākusala 3.er Par (Upekkhā · con Paññā · 37)",
         },
         formulaNote: {
             pt: "38 − 1 (Pīti) = 37 Cetasikas (ñāṇasampayuttā pītivajjitā; forma o par de 37 em AS II.41).",
@@ -280,9 +280,9 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         code: "San-14",
         pali: "Mahākusala Catutthadvaya (Upekkhā · Ñāṇavippayutta)",
         name: {
-            pt: "Mahākusala 4.º Par (Upekkhā · s/ Sabedoria · 36)",
+            pt: "Mahākusala 4.º Par (Upekkhā · s/ Paññā · 36)",
             en: "Mahākusala 4th Pair (Upekkhā · No Knowledge · 36)",
-            es: "Mahākusala 4.º Par (Upekkhā · sin Sabiduría · 36)",
+            es: "Mahākusala 4.º Par (Upekkhā · sin Paññā · 36)",
         },
         formulaNote: {
             pt: "38 − 2 (Paññā, Pīti) = 36 Cetasikas (ñāṇapītivajjitā).",
@@ -301,9 +301,9 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         code: "San-15",
         pali: "Mahākiriya Paṭhamadvaya (Somanassa · Ñāṇasampayutta)",
         name: {
-            pt: "Mahākiriya 1.º Par (Somanassa · c/ Sabedoria · 35)",
+            pt: "Mahākiriya 1.º Par (Somanassa · c/ Paññā · 35)",
             en: "Mahākiriya 1st Pair (Somanassa · Knowledge · 35)",
-            es: "Mahākiriya 1.er Par (Somanassa · con Sabiduría · 35)",
+            es: "Mahākiriya 1.er Par (Somanassa · con Paññā · 35)",
         },
         formulaNote: {
             pt: "38 − 3 (Viratis ausentes em Kiriya) = 35 Cetasikas (admite 2 Appamaññās, uma por vez).",
@@ -322,9 +322,9 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         code: "San-16",
         pali: "Mahākiriya Dutiyadvaya (Somanassa · Ñāṇavippayutta)",
         name: {
-            pt: "Mahākiriya 2.º Par (Somanassa · s/ Sabedoria · 34)",
+            pt: "Mahākiriya 2.º Par (Somanassa · s/ Paññā · 34)",
             en: "Mahākiriya 2nd Pair (Somanassa · No Knowledge · 34)",
-            es: "Mahākiriya 2.º Par (Somanassa · sin Sabiduría · 34)",
+            es: "Mahākiriya 2.º Par (Somanassa · sin Paññā · 34)",
         },
         formulaNote: {
             pt: "35 − 1 (Paññā) = 34 Cetasikas (virati-ñāṇavajjitā).",
@@ -343,9 +343,9 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         code: "San-17",
         pali: "Mahākiriya Tatiyadvaya (Upekkhā · Ñāṇasampayutta)",
         name: {
-            pt: "Mahākiriya 3.º Par (Upekkhā · c/ Sabedoria · 34)",
+            pt: "Mahākiriya 3.º Par (Upekkhā · c/ Paññā · 34)",
             en: "Mahākiriya 3rd Pair (Upekkhā · Knowledge · 34)",
-            es: "Mahākiriya 3.er Par (Upekkhā · con Sabiduría · 34)",
+            es: "Mahākiriya 3.er Par (Upekkhā · con Paññā · 34)",
         },
         formulaNote: {
             pt: "35 − 1 (Pīti) = 34 Cetasikas (virati-pītivajjitā; forma o par de 34 em Kiriya).",
@@ -364,9 +364,9 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         code: "San-18",
         pali: "Mahākiriya Catutthadvaya (Upekkhā · Ñāṇavippayutta)",
         name: {
-            pt: "Mahākiriya 4.º Par (Upekkhā · s/ Sabedoria · 33)",
+            pt: "Mahākiriya 4.º Par (Upekkhā · s/ Paññā · 33)",
             en: "Mahākiriya 4th Pair (Upekkhā · No Knowledge · 33)",
-            es: "Mahākiriya 4.º Par (Upekkhā · sin Sabiduría · 33)",
+            es: "Mahākiriya 4.º Par (Upekkhā · sin Paññā · 33)",
         },
         formulaNote: {
             pt: "35 − 2 (Paññā, Pīti) = 33 Cetasikas (virati-ñāṇa-pītivajjitā).",
@@ -385,9 +385,9 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         code: "San-19",
         pali: "Mahāvipāka Paṭhamadvaya (Somanassa · Ñāṇasampayutta)",
         name: {
-            pt: "Mahāvipāka 1.º Par (Somanassa · c/ Sabedoria · 33)",
+            pt: "Mahāvipāka 1.º Par (Somanassa · c/ Paññā · 33)",
             en: "Mahāvipāka 1st Pair (Somanassa · Knowledge · 33)",
-            es: "Mahāvipāka 1.er Par (Somanassa · con Sabiduría · 33)",
+            es: "Mahāvipāka 1.er Par (Somanassa · con Paññā · 33)",
         },
         formulaNote: {
             pt: "38 − 5 (3 Viratis + 2 Appamaññās ausentes em Kāma-vipāka) = 33 Cetasikas fixos.",
@@ -406,9 +406,9 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         code: "San-20",
         pali: "Mahāvipāka Dutiyadvaya (Somanassa · Ñāṇavippayutta)",
         name: {
-            pt: "Mahāvipāka 2.º Par (Somanassa · s/ Sabedoria · 32)",
+            pt: "Mahāvipāka 2.º Par (Somanassa · s/ Paññā · 32)",
             en: "Mahāvipāka 2nd Pair (Somanassa · No Knowledge · 32)",
-            es: "Mahāvipāka 2.º Par (Somanassa · sin Sabiduría · 32)",
+            es: "Mahāvipāka 2.º Par (Somanassa · sin Paññā · 32)",
         },
         formulaNote: {
             pt: "33 − 1 (Paññā) = 32 Cetasikas fixos.",
@@ -427,9 +427,9 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         code: "San-21",
         pali: "Mahāvipāka Tatiyadvaya (Upekkhā · Ñāṇasampayutta)",
         name: {
-            pt: "Mahāvipāka 3.º Par (Upekkhā · c/ Sabedoria · 32)",
+            pt: "Mahāvipāka 3.º Par (Upekkhā · c/ Paññā · 32)",
             en: "Mahāvipāka 3rd Pair (Upekkhā · Knowledge · 32)",
-            es: "Mahāvipāka 3.er Par (Upekkhā · con Sabiduría · 32)",
+            es: "Mahāvipāka 3.er Par (Upekkhā · con Paññā · 32)",
         },
         formulaNote: {
             pt: "33 − 1 (Pīti) = 32 Cetasikas fixos (forma o par de 32 em Vipāka).",
@@ -448,14 +448,14 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         code: "San-22",
         pali: "Mahāvipāka Catutthadvaya (Upekkhā · Ñāṇavippayutta)",
         name: {
-            pt: "Mahāvipāka 4.º Par (Upekkhā · s/ Sabedoria · 31)",
+            pt: "Mahāvipāka 4.º Par (Upekkhā · s/ Paññā · 31)",
             en: "Mahāvipāka 4th Pair (Upekkhā · No Knowledge · 31)",
-            es: "Mahāvipāka 4.º Par (Upekkhā · sin Sabiduría · 31)",
+            es: "Mahāvipāka 4.º Par (Upekkhā · sin Paññā · 31)",
         },
         formulaNote: {
             pt: "33 − 2 (Paññā, Pīti) = 31 Cetasikas fixos (mínimo entre todas as Cittas Kāmasobhana).",
             en: "33 − 2 (Paññā, Pīti) = 31 fixed Cetasikas (lowest among all Kāmasobhana Cittas).",
-            es: "33 − 2 (Paññā, Pīti) = 31 Cetasikas fijos (mínimo entre todas las Cittas Kāmasobhana).",
+            es: "33 − 2 (Paññā, Pīti) = 31 Cetasikas fijos (mínimo entre todos los Cittas Kāmasobhana).",
         },
         primaryGroup: "sangaha_kamasobhana",
         secondaryGroup: "kamasobhana_vipaka",
@@ -471,7 +471,7 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         name: {
             pt: "Lobha Somanassa Não-Instigada (#1 e #3 · 19 Cetasikas)",
             en: "Greed-Rooted Somanassa Unprompted (#1 & #3 · 19 Cetasikas)",
-            es: "Lobha Somanassa No Instigada (#1 y #3 · 19 Cetasikas)",
+            es: "Lobha Somanassa No Instigado (#1 y #3 · 19 Cetasikas)",
         },
         formulaNote: {
             pt: "13 Aññasamānā + 4 Akusalasādhāraṇa + Lobha + Diṭṭhi (#1) ou Māna (#3) = 19.",
@@ -492,7 +492,7 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         name: {
             pt: "Lobha Upekkhā Não-Instigada (#5 e #7 · 18 Cetasikas)",
             en: "Greed-Rooted Upekkhā Unprompted (#5 & #7 · 18 Cetasikas)",
-            es: "Lobha Upekkhā No Instigada (#5 y #7 · 18 Cetasikas)",
+            es: "Lobha Upekkhā No Instigado (#5 y #7 · 18 Cetasikas)",
         },
         formulaNote: {
             pt: "19 − 1 (Pīti) = 18 Cetasikas (12 Aññasamānā + 4 Akusalasādhāraṇa + Lobha + Diṭṭhi/Māna).",
@@ -513,7 +513,7 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         name: {
             pt: "Dosa Não-Instigada (#9 · 20 Cetasikas)",
             en: "Hatred-Rooted Unprompted (#9 · 20 Cetasikas)",
-            es: "Dosa No Instigada (#9 · 20 Cetasikas)",
+            es: "Dosa No Instigado (#9 · 20 Cetasikas)",
         },
         formulaNote: {
             pt: "12 Aññasamānā (sem Pīti) + 4 Akusalasādhāraṇa + 4 Dosa-catukka (Dosa, Issā, Macchariya, Kukkucca) = 20.",
@@ -534,7 +534,7 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         name: {
             pt: "Lobha Somanassa Instigada (#2 e #4 · 21 Cetasikas)",
             en: "Greed-Rooted Somanassa Prompted (#2 & #4 · 21 Cetasikas)",
-            es: "Lobha Somanassa Instigada (#2 y #4 · 21 Cetasikas)",
+            es: "Lobha Somanassa Instigado (#2 y #4 · 21 Cetasikas)",
         },
         formulaNote: {
             pt: "19 + 2 (Thīna, Middha) = 21 Cetasikas.",
@@ -555,7 +555,7 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         name: {
             pt: "Lobha Upekkhā Instigada (#6 e #8 · 20 Cetasikas)",
             en: "Greed-Rooted Upekkhā Prompted (#6 & #8 · 20 Cetasikas)",
-            es: "Lobha Upekkhā Instigada (#6 y #8 · 20 Cetasikas)",
+            es: "Lobha Upekkhā Instigado (#6 y #8 · 20 Cetasikas)",
         },
         formulaNote: {
             pt: "18 + 2 (Thīna, Middha) = 20 Cetasikas.",
@@ -576,12 +576,12 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         name: {
             pt: "Dosa Instigada (#10 · 22 Cetasikas)",
             en: "Hatred-Rooted Prompted (#10 · 22 Cetasikas)",
-            es: "Dosa Instigada (#10 · 22 Cetasikas)",
+            es: "Dosa Instigado (#10 · 22 Cetasikas)",
         },
         formulaNote: {
             pt: "20 + 2 (Thīna, Middha) = 22 Cetasikas (máximo entre as 12 Akusala).",
             en: "20 + 2 (Thīna, Middha) = 22 Cetasikas (highest among the 12 Akusala).",
-            es: "20 + 2 (Thīna, Middha) = 22 Cetasikas (máximo entre las 12 Akusala).",
+            es: "20 + 2 (Thīna, Middha) = 22 Cetasikas (máximo entre los 12 Akusala).",
         },
         primaryGroup: "sangaha_akusala",
         secondaryGroup: "akusala_class",
@@ -616,9 +616,9 @@ export const CHAPTER_2_SANGAHA_33_ITEMS = [
         code: "San-30",
         pali: "Hasituppādacitta (#30)",
         name: {
-            pt: "Consciência do Sorriso do Arahant (#30 · 12 Cetasikas)",
+            pt: "Citta do Sorriso do Arahant (#30 · 12 Cetasikas)",
             en: "Smile-Producing Consciousness (#30 · 12 Cetasikas)",
-            es: "Conciencia de la Sonrisa del Arahant (#30 · 12 Cetasikas)",
+            es: "Citta de la Sonrisa del Arahant (#30 · 12 Cetasikas)",
         },
         formulaNote: {
             pt: "13 Aññasamānā − 1 (Chanda) = 12 Cetasikas (chandavajjitā).",

@@ -1,4 +1,4 @@
-import { t } from "./i18n.js?v=36b7ca77";
+import { t } from "./i18n.js?v=d08123af";
 export const DOSSIERS = [
     {
         id: "sukkhavipassaka",
@@ -90,7 +90,7 @@ function wireToolbarRovingTabindex(toolbar) {
         }
     });
 }
-export async function loadAndRenderDossier(dossierId, container, uiLang, initialPassageNum) {
+export async function loadAndRenderDossier(dossierId, container, uiLang, initialPassageNum, isStale) {
     const entry = findDossier(dossierId);
     if (!entry)
         return null;
@@ -103,6 +103,8 @@ export async function loadAndRenderDossier(dossierId, container, uiLang, initial
         html = await res.text();
         htmlCache.set(entry.id, html);
     }
+    if (isStale?.())
+        return null;
     container.innerHTML = html;
     const root = container.querySelector(".dossier-root") ?? container;
     let currentLang = uiLang;

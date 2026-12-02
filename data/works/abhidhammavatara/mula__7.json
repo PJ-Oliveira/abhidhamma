@@ -14,7 +14,7 @@
     "paranum": null,
     "pali": "6. Bhūmipuggalacittappavattikathā",
     "en": "6. The Discourse on the Occurrence of Consciousness in Relation to Planes and Individuals",
-    "pt": "6. Exposição sobre a ocorrência da mente de acordo com os planos e indivíduos.",
+    "pt": "6. Exposição sobre a ocorrência do citta de acordo com os planos e indivíduos.",
     "es": "6.  Exposición sobre el surgimiento de la conciencia según planos y personas."
   },
   {
@@ -68,7 +68,7 @@
     "paranum": null,
     "pali": "Santīraṇamanodhātu-cakkhusotamanā pana;</p><p rend=\"gathalast\">Dasa cittāni jāyanti, sabbatthārūpavajjite.",
     "en": "Investigating consciousnesses, the mind-element, eye-consciousness, and ear-consciousness; these ten consciousnesses, for their part, arise everywhere except in the formless realm.",
-    "pt": "Investigação, elemento mente, [consciência do] olho e do ouvido; estas dez mentes surgem em todos os lugares, exceto no reino sem forma.",
+    "pt": "Investigação, elemento citta, [citta do] olho e do ouvido; estes dez cittas surgem em todos os lugares, exceto no reino sem forma.",
     "es": "La investigación, el elemento de la mente y las conciencias de ojo y oído: estas diez conciencias surgen en todas partes, excepto en el reino inmaterial."
   },
   {
@@ -446,7 +446,7 @@
     "paranum": null,
     "pali": "Apāyāhetukānaṃ tu, mahāpākakriyājave;</p><p rend=\"gathalast\">Hitvā sesaparittāni, cittāni pana labbhare.",
     "en": "For rootless beings of the woeful planes, however, excluding the great resultants, functional consciousnesses, and javanas, the remaining sense-sphere consciousnesses are found.",
-    "pt": "Para os que estão nos dhammas de infortúnio e os sem raiz, excluindo os grandes resultantes e os impulsionamentos funcionais, as mentes limitadas restantes são obtidas.",
+    "pt": "Para os que estão nos dhammas de infortúnio e os sem raiz, excluindo os grandes resultantes e os impulsionamentos funcionais, os cittas limitados restantes são obtidas.",
     "es": "Sin embargo, para los seres de los estados de miseria y para los seres sin raíces, se obtienen las restantes conciencias de la esfera de los sentidos, excluyendo los grandes resultantes y los javanas funcionales."
   },
   {
@@ -590,7 +590,7 @@
     "paranum": null,
     "pali": "Tesaṭṭhi ceva cittāni, labbhantekūnasaṭṭhi ca;</p><p rend=\"gathalast\">Sattapaññāsa cittāni, tepaññāsa ca sabbathā.",
     "en": "Sixty-three consciousnesses indeed, and fifty-nine are obtained; fifty-seven consciousnesses, and fifty-three in all.",
-    "pt": "Sessenta e três mentes, cinquenta e nove, cinquenta e sete e cinquenta e três mentes são obtidas ao todo.",
+    "pt": "Sessenta e três cittas, cinquenta e nove, cinquenta e sete e cinquenta e três cittas são obtidos ao todo.",
     "es": "Se obtienen sesenta y tres conciencias, cincuenta y nueve, cincuenta y siete y cincuenta y tres, respectivamente."
   },
   {
@@ -680,8 +680,8 @@
     "paranum": null,
     "pali": "Chabbidhā cittakoṭṭhāsā, ekapuggalikā tathā;</p><p rend=\"gathalast\">Catupañcachasattaṭṭha-puggalaṭṭhāti cakkamā.",
     "en": "There are six kinds of groups of consciousnesses, as well as those belonging to a single individual, and respectively to four, five, six, seven, and eight individuals.",
-    "pt": "Há seis grupos de mentes: as pertencentes a um único indivíduo, e as pertencentes a quatro, cinco, seis, sete e oito indivíduos, respectivamente.",
-    "es": "Seis tipos de grupos de conciencias para un solo individuo, y así sucesivamente para cuatro, cinco, seis, siete y ocho individuos en orden."
+    "pt": "Há seis grupos de cittas: as pertencentes a um único indivíduo, e as pertencentes a quatro, cinco, seis, sete e oito indivíduos, respectivamente.",
+    "es": "Seis tipos de grupos de cittas para un solo individuo, y así sucesivamente para cuatro, cinco, seis, siete y ocho individuos en orden."
   },
   {
     "id": 7550,
@@ -707,8 +707,8 @@
     "paranum": null,
     "pali": "Iti cittavibhāge bhūmipuggalacittappavattikathā niṭṭhitā.",
     "en": "Here ends the discussion on the occurrence of consciousness according to plane and individual in the Analysis of Consciousness.",
-    "pt": "Assim termina a explicação sobre a ocorrência da consciência de acordo com os planos e indivíduos na Análise da Mente.",
-    "es": "Así concluye la explicación sobre el surgimiento de la conciencia según el plano y el individuo en el análisis de la conciencia."
+    "pt": "Assim termina a explicação sobre a ocorrência do citta de acordo com os planos e indivíduos na Análise do Citta.",
+    "es": "Así concluye la explicación sobre el surgimiento del citta según el plano y el individuo en el análisis del citta."
   },
   {
     "id": 7553,
@@ -842,7 +842,7 @@
     "paranum": null,
     "pali": "Tasmā tesaṃ na vattanti, tāni cittāni sabbathā;</p><p rend=\"gathalast\">Maggaṭṭhānaṃ tu maggova, nāññaṃ sambhoti kiñcipi.",
     "en": "Therefore, those consciousnesses do not occur for them at all. But for one attaining the path, only the path-consciousness arises; nothing else whatsoever arises.",
-    "pt": "Portanto, essas mentes não ocorrem para eles de modo algum; para quem está no caminho, apenas o caminho [ocorre], e absolutamente nada mais surge.",
+    "pt": "Portanto, esses cittas não ocorrem para eles de modo algum; para quem está no caminho, apenas o caminho [ocorre], e absolutamente nada mais surge.",
     "es": "Por lo tanto, para ellos esas conciencias no ocurren de ninguna manera; para quien está en el momento del sendero, solo surge el sendero y nada más."
   },
   {
@@ -914,7 +914,7 @@
     "paranum": null,
     "pali": "Brahmānaṃ paṭighaṃ natthi, jhānavikkhambhitaṃ tathā;</p><p rend=\"gathalast\">Heṭṭhājhānaṃ virattattā, na bhāventi arūpino.",
     "en": "For Brahmās there is no aversion, as it is suppressed by jhāna; being detached from the lower jhānas, immaterial-sphere beings do not develop them.",
-    "pt": "Para os Brahmas, não há aversão, pois esta é suprimida pelo jhāna; os do reino sem forma não desenvolvem os jhanas inferiores, por estarem desapegados deles.",
+    "pt": "Para os Brahmas, não há aversão, pois esta é suprimida pelo jhāna; os do reino sem forma não desenvolvem os jhānas inferiores, por estarem desapegados deles.",
     "es": "Para los Brahmas no existe la aversión, pues está suprimida por el jhāna; los seres inmateriales no cultivan los jhānas inferiores por estar desapegados de ellos."
   },
   {
@@ -968,7 +968,7 @@
     "paranum": null,
     "pali": "Pañcadvārikacittāni, dvārābhāve na vijjare;</p><p rend=\"gathalast\">Sahetukavipākā ca, yathābhūmivavatthitā.",
     "en": "Consciousnesses of the five doors do not exist in the absence of those doors; and rooted resultant consciousnesses are established according to their respective planes.",
-    "pt": "As mentes da porta quíntupla não existem devido à ausência de portas; e os resultantes com raiz são determinados de acordo com seus respectivos planos.",
+    "pt": "Os cittas da porta quíntupla não existem devido à ausência de portas; e os resultantes com raiz são determinados de acordo com seus respectivos planos.",
     "es": "Las conciencias de las cinco puertas no se encuentran en ausencia de las puertas; y las conciencias resultantes con raíz se establecen de acuerdo con el plano correspondiente."
   },
   {
@@ -986,8 +986,8 @@
     "paranum": null,
     "pali": "Sambhavāsambhavañcevaṃ, ñatvā puggalabhūmisu;</p><p rend=\"gathalast\">Labbhamānavasā tattha, cittasaṅgahamuddise.",
     "en": "Having thus known the possible and impossible arisings of consciousness in the classifications by individual and plane, one should explain the summary of consciousness there according to what is obtainable.",
-    "pt": "Tendo assim compreendido a ocorrência e a não-ocorrência nos indivíduos e planos, deve-se indicar o compêndio da mente de acordo com o que ali é obtido.",
-    "es": "Habiendo comprendido así la ocurrencia y la no ocurrencia entre los individuos y los planos, uno debe indicar el compendio de la conciencia según lo que se obtiene en ellos."
+    "pt": "Tendo assim compreendido a ocorrência e a não-ocorrência nos indivíduos e planos, deve-se indicar o compêndio do citta de acordo com o que ali é obtido.",
+    "es": "Habiendo comprendido así la ocurrencia y la no ocurrencia entre los individuos y los planos, uno debe indicar el compendio del citta según lo que se obtiene en ellos."
   },
   {
     "id": 7584,
@@ -1004,7 +1004,7 @@
     "paranum": null,
     "pali": "Kusalādippabhedā ca, tathā bhūmādibhedato;</p><p rend=\"gathalast\">Vatthudvārārammaṇato, bhūmipuggalatopi ca.",
     "en": "And the distinctions such as wholesome, and likewise the distinctions by plane and so on; by physical basis, door, and object; and also by plane and individual.",
-    "pt": "Por meio de divisões como benéfico, etc., e por meio de planos, etc., bases, portas, objetos, e também planos e indivíduos.",
+    "pt": "Por meio de divisões como kusala, etc., e por meio de planos, etc., bases, portas, objetos, e também planos e indivíduos.",
     "es": "Por las distinciones de lo benéfico y otros estados, así como por las distinciones de los planos y demás; por la base, la puerta, el objeto, y también por el plano y el individuo."
   },
   {
@@ -1022,7 +1022,7 @@
     "paranum": null,
     "pali": "Vibhāgo yo samuddiṭṭho,</p><p rend=\"gatha2\">Cittānañca tu sambhavā;</p><p rend=\"gatha3\">Ñeyyo cetasikānañca,</p><p rend=\"gathalast\">Sampayogānusāratoti.",
     "en": "The analysis that has been set forth concerning consciousnesses and their arising should be understood to apply also to the mental factors, in accordance with their association.",
-    "pt": "A divisão das mentes que foi explicada de acordo com sua ocorrência deve ser compreendida também para os fatores mentais, de acordo com sua associação.",
+    "pt": "A divisão dos cittas que foi explicada de acordo com sua ocorrência deve ser compreendida também para os cetasikas, de acordo com sua associação.",
     "es": "La clasificación que se ha expuesto sobre la ocurrencia de las conciencias debe entenderse también para los factores mentales, de acuerdo con su asociación."
   },
   {
@@ -1031,8 +1031,8 @@
     "paranum": null,
     "pali": "Iti cittavibhāge bhūmipuggalasambhavakathā niṭṭhitā.",
     "en": "Here ends the discussion on the arising according to plane and individual in the Analysis of Consciousness.",
-    "pt": "Assim termina a explicação sobre a ocorrência de acordo com os planos e indivíduos na Análise da Mente.",
-    "es": "Así concluye la explicación sobre la ocurrencia en relación con los planos e individuos en la Clasificación de la Conciencia."
+    "pt": "Assim termina a explicação sobre a ocorrência de acordo com os planos e indivíduos na Análise do Citta.",
+    "es": "Así concluye la explicación sobre la ocurrencia en relación con los planos e individuos en la Clasificación del Citta."
   },
   {
     "id": 7589,
@@ -1049,8 +1049,8 @@
     "paranum": null,
     "pali": "Niṭṭhito ca cittavibhāgo.",
     "en": "The Analysis of Consciousness is concluded.",
-    "pt": "E a Análise da Mente está concluída.",
-    "es": "Y concluye la Clasificación de la Conciencia."
+    "pt": "E a Análise do Citta está concluída.",
+    "es": "Y concluye la Clasificación del Citta."
   },
   {
     "id": 7591,
@@ -1067,8 +1067,8 @@
     "paranum": null,
     "pali": "2. Cetasikavibhāgo",
     "en": "2. The Analysis of Mental Factors",
-    "pt": "2. Classificação dos fatores mentais",
-    "es": "2.  Clasificación de los Factores Mentales"
+    "pt": "2. Classificação dos cetasikas",
+    "es": "2.  Clasificación de los Cetasikas"
   },
   {
     "id": 7593,
@@ -1076,8 +1076,8 @@
     "paranum": null,
     "pali": "8. Cetasikasampayogakathā",
     "en": "8. The Discussion on the Association of Mental Factors",
-    "pt": "8. Explanação sobre a associação dos fatores mentais",
-    "es": "8.  Explicación sobre la Asociación de los Factores Mentales"
+    "pt": "8. Explanação sobre a associação dos cetasikas",
+    "es": "8.  Explicación sobre la Asociación de los Cetasikas"
   },
   {
     "id": 7594,
@@ -1094,8 +1094,8 @@
     "paranum": null,
     "pali": "Iti cittavidhiṃ ñatvā, dvepaññāsa vibhāvinā;</p><p rend=\"gathalast\">Ñeyyā cetasi sambhūtā, dhammā cetasikā kathaṃ.",
     "en": "Having thus known the classification of consciousness, the wise should understand how the fifty-two phenomena that arise in consciousness, called mental factors, are to be known.",
-    "pt": "Assim, tendo compreendido o processo da mente, o sábio deve conhecer como ocorrem os cinquenta e dois fatores mentais que surgem na mente.",
-    "es": "Habiendo comprendido así el método de la conciencia, el que discierne debe conocer cómo los cincuenta y dos estados nacidos en la mente son los factores mentales."
+    "pt": "Assim, tendo compreendido o processo do citta, o sábio deve conhecer como ocorrem os cinquenta e dois cetasikas que surgem no citta.",
+    "es": "Habiendo comprendido así el método del citta, el que discierne debe conocer cómo los cincuenta y dos estados nacidos en la mente son los factores mentales."
   },
   {
     "id": 7596,
@@ -1112,8 +1112,8 @@
     "paranum": null,
     "pali": "Phasso ca vedanā saññā, cetanekaggatā tathā;</p><p rend=\"gathalast\">Jīvitaṃ manasikāro, satta sādhāraṇā ime.",
     "en": "Contact, feeling, perception, volition, one-pointedness, life-faculty, and attention—these seven are universals.",
-    "pt": "Contato, sensação, percepção, volição, bem como a unifocalização, a faculdade vital e a atenção: estes sete são comuns [a todas as mentes].",
-    "es": "El contacto, la sensación, la percepción, la voluntad, la unificación de la mente, la facultad vital y la atención; estos siete son los universales."
+    "pt": "Contato, vedanā, saññā, volição, bem como a unifocalização, a faculdade vital e a atenção: estes sete são comuns [a todas as mentes].",
+    "es": "El contacto, la vedanā, la saññā, la voluntad, la unificación de la mente, la facultad vital y la atención; estos siete son los universales."
   },
   {
     "id": 7598,
@@ -1131,7 +1131,7 @@
     "pali": "Vitakko ca vicāro ca, pīti ca vīriyaṃ tathā;</p><p rend=\"gathalast\">Chando ca adhimokkho ca, cha pakiṇṇakanāmakā.",
     "en": "Initial application, sustained application, rapture, energy, desire, and decision—these six are called the miscellaneous factors.",
     "pt": "Pensamento aplicado, pensamento sustentado, rapto, energia, bem como o desejo de agir e a decisão: estes seis são chamados de ocasionais.",
-    "es": "El pensamiento aplicado, el pensamiento sostenido, el regocijo, la energía, el deseo y la resolución; estos seis se denominan ocasionales."
+    "es": "El pensamiento aplicado, el pensamiento sostenido, la pīti, la energía, el deseo y la resolución; estos seis se denominan ocasionales."
   },
   {
     "id": 7600,
@@ -1166,8 +1166,8 @@
     "paranum": null,
     "pali": "Saddhā satindriyañceva, hirottappabaladvayaṃ;</p><p rend=\"gathalast\">Alobho ca adoso ca, paññā majjhattatāpi ca.",
     "en": "Faith, mindfulness, moral shame, moral dread, non-greed, non-hatred, wisdom, and neutrality of mind.",
-    "pt": "Fé, a faculdade da atenção plena, o par de poderes de vergonha moral e temor moral, a não cobiça, a não aversão, a sabedoria e também a neutralidade mental.",
-    "es": "La fe, la facultad de la atención, el par de poderes de la vergüenza y el temor moral, el desapego, la benevolencia, la sabiduría y también la ecuanimidad."
+    "pt": "Fé, a faculdade da sati, o par de poderes de vergonha moral e ottappa, a não cobiça, a não aversão, a paññā e também a neutralidade mental.",
+    "es": "La fe, la facultad de la atención, el par de poderes de la vergüenza y el ottappa, el desapego, la benevolencia, la paññā y también la ecuanimidad."
   },
   {
     "id": 7604,
@@ -1202,7 +1202,7 @@
     "paranum": null,
     "pali": "Passaddhi kāyacittānaṃ, lahutā mudutā tathā;</p><p rend=\"gathalast\">Kammaññatā ca pāguñña-tā ca ujukatāti ca.",
     "en": "Tranquility of mental factors and of consciousness, likewise lightness, malleability, wieldiness, proficiency, and rectitude.",
-    "pt": "A tranquilidade do corpo e da mente, a leveza, a maleabilidade, bem como a adaptabilidade, a proficiência e a retidão.",
+    "pt": "A tranquilidade do corpo e do citta, a leveza, a maleabilidade, bem como a adaptabilidade, a proficiência e a retidão.",
     "es": "La tranquilidad del cuerpo y de la mente, así como la ligereza, la maleabilidad, la adaptabilidad, la destreza y la rectitud."
   },
   {
@@ -1274,8 +1274,8 @@
     "paranum": null,
     "pali": "Ahirīkamanottappaṃ, issā macchariyanti ca;</p><p rend=\"gathalast\">Honti cuddasa sāvajjā, sāvajjesveva sambhavā.",
     "en": "Shamelessness and lack of moral dread, envy, and avarice; these fourteen are blameworthy, arising only in blameworthy consciousness.",
-    "pt": "Ausência de vergonha moral, ausência de temor moral, inveja e avareza: estes são os quatorze fatores repreensíveis, que surgem apenas nos dhammas de consciência repreensíveis.",
-    "es": "La falta de vergüenza moral y la falta de temor moral, la envidia y la tacañería; hay catorce estados censurables que surgen solo en las conciencias censurables."
+    "pt": "Ausência de hiri, ausência de ottappa, inveja e avareza: estes são os quatorze fatores repreensíveis, que surgem apenas nos dhammas de consciência repreensíveis.",
+    "es": "La falta de hiri y la falta de ottappa, la envidia y la tacañería; hay catorce estados censurables que surgen solo en las conciencias censurables."
   },
   {
     "id": 7616,
@@ -1292,7 +1292,7 @@
     "paranum": null,
     "pali": "Dvepaññāsa catuddhevaṃ, dhammā cetasikā ṭhitā;</p><p rend=\"gathalast\">Tesaṃ dāni pavakkhāmi, sampayogañca saṅgahaṃ.",
     "en": "Thus the fifty-two mental factors are established in four groups. Now I shall explain their association and combination.",
-    "pt": "Assim estão estabelecidos os cinquenta e dois fatores mentais em quatro grupos. Agora explicarei a associação e a combinação deles.",
+    "pt": "Assim estão estabelecidos os cinquenta e dois cetasikas em quatro grupos. Agora explicarei a associação e a combinação deles.",
     "es": "Así, los factores mentales se establecen como cincuenta y dos en cuatro grupos; ahora explicaré su asociación y su combinación."
   },
   {
@@ -1310,8 +1310,8 @@
     "paranum": null,
     "pali": "Satta sādhāraṇā sabba-cittasādhāraṇā tato;</p><p rend=\"gathalast\">Cittena saddhi aṭṭhannaṃ, vippayogo na katthaci.",
     "en": "The seven universals are common to all consciousness. Therefore, these eight—consciousness and its seven concomitants—are never dissociated from one another anywhere.",
-    "pt": "Os sete fatores comuns são universais a todas as mentes; portanto, não há em lugar algum dissociação entre estes oito, incluindo a mente.",
-    "es": "Los siete universales son comunes a todas las conciencias; por lo tanto, no hay disociación de estos ocho en ningún tipo de conciencia."
+    "pt": "Os sete fatores comuns são universais o todos os cittas; portanto, não há em lugar algum dissociação entre estes oito, incluindo o citta.",
+    "es": "Los siete universales son comunes a todas los cittas; por lo tanto, no hay disociación de estos ocho en ningún tipo de citta."
   },
   {
     "id": 7620,
@@ -1347,7 +1347,7 @@
     "pali": "Somanassayute pīti-catutthajjhānavajjite;</p><p rend=\"gathalast\">Vīriyaṃ paṭhamāvajja-vipākāhetuvajjite.",
     "en": "Rapture is associated with consciousness accompanied by joy, but is excluded from the fourth jhana. Energy is excluded from the five-door adverting consciousness, the ten sense-consciousnesses, the two receiving consciousnesses, and the three investigating consciousnesses.",
     "pt": "O rapto ocorre nos dhammas associados à alegria, excluindo o quarto jhāna; a energia ocorre excluindo a advertência de cinco portas e os resultantes sem causa.",
-    "es": "El regocijo se asocia con lo que posee placer mental, excepto con el cuarto jhana; la energía se excluye en la advertencia hacia las cinco puertas y en los resultantes sin raíz."
+    "es": "La pīti se asocia con lo que posee placer mental, excepto con el cuarto jhana; la energía se excluye en la advertencia hacia las cinco puertas y en los resultantes sin raíz."
   },
   {
     "id": 7624,
@@ -1436,8 +1436,8 @@
     "paranum": null,
     "pali": "Paññāppamaññāviratī, hitvā ekūnasaṭṭhisu;</p><p rend=\"gathalast\">Pāpāhetukamuttesu, saddhādekūnavīsati.",
     "en": "Excluding wisdom, the illimitables, and the abstinences, the nineteen factors beginning with faith arise in the fifty-nine types of beautiful consciousness.",
-    "pt": "Excluindo a sabedoria, os incomensuráveis e as abstenções, os dezenove fatores que começam com a fé surgem em cinquenta e nove dhammas de consciência livres de fatores prejudiciais e sem causa.",
-    "es": "Excluyendo la sabiduría, las ilimitables y las abstinencias, los diecinueve factores hermosos, comenzando con la fe, surgen en cincuenta y nueve tipos de conciencia, dejando de lado las inmorales y las que carecen de raíz."
+    "pt": "Excluindo a paññā, os incomensuráveis e as abstenções, os dezenove fatores que começam com a fé surgem em cinquenta e nove dhammas de consciência livres de fatores prejudiciais e sem causa.",
+    "es": "Excluyendo la paññā, las ilimitables y las abstinencias, los diecinueve factores hermosos, comenzando con la fe, surgen en cincuenta y nueve tipos de conciencia, dejando de lado las inmorales y las que carecen de raíz."
   },
   {
     "id": 7634,
@@ -1454,8 +1454,8 @@
     "paranum": null,
     "pali": "Dvihetukāhetupāpavajjitesu samāsato;</p><p rend=\"gathalast\">Paññā tu jāyate sattacattālīsesu sabbathā.",
     "en": "In brief, wisdom arises in the forty-seven types of consciousness that remain when the unwholesome, the rootless, and the two-rooted types are excluded.",
-    "pt": "Em resumo, excluindo os dhammas com duas causas, sem causa e repreensíveis, a sabedoria surge de todas as formas em quarenta e sete dhammas de consciência.",
-    "es": "En resumen, la sabiduría surge de todas las formas en cuarenta y siete estados de conciencia, excluyendo aquellos que tienen dos raíces, los que carecen de raíz y los inmorales."
+    "pt": "Em resumo, excluindo os dhammas com duas causas, sem causa e repreensíveis, a paññā surge de todas as formas em quarenta e sete dhammas de consciência.",
+    "es": "En resumen, la paññā surge de todas las formas en cuarenta y siete estados de conciencia, excluyendo aquellos que tienen dos raíces, los que carecen de raíz y los inmorales."
   },
   {
     "id": 7636,
@@ -1472,7 +1472,7 @@
     "paranum": null,
     "pali": "Mahākriyākāmapuñña-rūpajjhānesu jāyare;</p><p rend=\"gathalast\">Appamaññāṭṭhavīsesu, hitvā jhānaṃ tu pañcamaṃ.",
     "en": "The illimitables arise in twenty-eight types of consciousness—namely, in the sense-sphere wholesome and great functional consciousness, and in the fine-material jhanas—but they are excluded from the fifth jhana.",
-    "pt": "Os incomensuráveis surgem em vinte e oito dhammas de consciência — nos grandes funcionais, nos meritórios da esfera sensorial e nos jhanas da esfera da matéria sutil —, excluindo, porém, o quinto jhāna.",
+    "pt": "Os incomensuráveis surgem em vinte e oito dhammas de consciência — nos grandes funcionais, nos meritórios da esfera sensorial e nos jhānas da esfera da matéria sutil —, excluindo, porém, o quinto jhāna.",
     "es": "Las ilimitables surgen en veintiocho estados de conciencia: en las funcionales grandiosas, en el mérito del ámbito del deseo y en los jhanas de la materia sutil, exceptuando el quinto jhana."
   },
   {
@@ -1526,8 +1526,8 @@
     "paranum": null,
     "pali": "Ahirīkamanottappaṃ, mohauddhaccameva ca;</p><p rend=\"gathalast\">Pāpasādhāraṇā nāma, cattāro pāpasambhavā.",
     "en": "Shamelessness, lack of moral dread, delusion, and restlessness—these four are called the unwholesome universals, as they arise in all unwholesome consciousness.",
-    "pt": "Ausência de vergonha moral, ausência de temor moral, ilusão e inquietação: estes quatro são chamados de comuns aos repreensíveis, surgindo em todos os estados repreensíveis.",
-    "es": "La falta de vergüenza moral, la falta de temor al error, el engaño y la agitación: estos cuatro se llaman factores comunes a todo lo inmoral."
+    "pt": "Ausência de hiri, ausência de ottappa, ilusão e inquietação: estes quatro são chamados de comuns aos repreensíveis, surgindo em todos os estados repreensíveis.",
+    "es": "La falta de hiri, la falta de temor al error, el engaño y la agitación: estos cuatro se llaman factores comunes a todo lo inmoral."
   },
   {
     "id": 7644,
@@ -1607,8 +1607,8 @@
     "paranum": null,
     "pali": "Iti cetasikavibhāge cetasikasampayogakathā niṭṭhitā.",
     "en": "Thus ends the section on the association of mental factors in the analysis of mental factors.",
-    "pt": "Aqui termina a explanação sobre a associação dos fatores mentais na classificação dos fatores mentais.",
-    "es": "Así termina la explicación de la asociación de los factores mentales en la sección de los factores mentales."
+    "pt": "Aqui termina a explanação sobre a associação dos cetasikas na classificação dos cetasikas.",
+    "es": "Así termina la explicación de la asociación de los cetasikas en la sección de los cetasikas."
   },
   {
     "id": 7653,
@@ -1634,8 +1634,8 @@
     "paranum": null,
     "pali": "9. Cetasikasaṅgahakathā",
     "en": "9. The Discourse on the Combination of Mental Factors",
-    "pt": "9. Explanação sobre a combinação dos fatores mentais",
-    "es": "9.  Explicación de la combinación de los factores mentales"
+    "pt": "9. Explanação sobre a combinação dos cetasikas",
+    "es": "9.  Explicación de la combinación de los cetasikas"
   },
   {
     "id": 7656,
@@ -1670,8 +1670,8 @@
     "paranum": null,
     "pali": "Kāmāvacarapuññesu, labbhanti paṭhamadvaye;</p><p rend=\"gathalast\">Sattatiṃseva dutiye, paññāmattavivajjitā.",
     "en": "In the first pair of sense-sphere wholesome consciousnesses, thirty-eight factors are found. In the second pair, thirty-seven are found, with only wisdom being excluded.",
-    "pt": "Nos estados meritórios da esfera sensorial, trinta e oito são obtidos no primeiro par; no segundo par, obtêm-se apenas trinta e sete, excluindo apenas a sabedoria.",
-    "es": "En los méritos del ámbito del deseo, se encuentran los treinta y ocho en los dos primeros pares; treinta y siete en el segundo par, excluyendo solamente la sabiduría."
+    "pt": "Nos estados meritórios da esfera sensorial, trinta e oito são obtidos no primeiro par; no segundo par, obtêm-se apenas trinta e sete, excluindo apenas a paññā.",
+    "es": "En los méritos del ámbito del deseo, se encuentran los treinta y ocho en los dos primeros pares; treinta y siete en el segundo par, excluyendo solamente la paññā."
   },
   {
     "id": 7660,
@@ -1688,8 +1688,8 @@
     "paranum": null,
     "pali": "Tatiye ca yathāvuttā, pītimattavivajjitā;</p><p rend=\"gathalast\">Chattiṃseva catutthamhi, paññāpītidvayaṃ vinā.",
     "en": "In the third pair, there are thirty-seven factors, with only rapture being excluded. In the fourth pair, there are thirty-six, without the pair of wisdom and rapture.",
-    "pt": "No terceiro par, obtêm-se os mesmos como dito antes, excluindo apenas o rapto; no quarto par, obtêm-se apenas trinta e seis, sem o par de sabedoria e rapto.",
-    "es": "En el tercer par, como se ha dicho, se encuentran excluyendo el gozo; y treinta y seis en el cuarto par, sin el par de sabiduría y gozo."
+    "pt": "No terceiro par, obtêm-se os mesmos como dito antes, excluindo apenas o rapto; no quarto par, obtêm-se apenas trinta e seis, sem o par de paññā e rapto.",
+    "es": "En el tercer par, como se ha dicho, se encuentran excluyendo el gozo; y treinta y seis en el cuarto par, sin el par de paññā y gozo."
   },
   {
     "id": 7662,
@@ -1868,7 +1868,7 @@
     "paranum": null,
     "pali": "Evaṃ bāvīsadhā bhedo, anavajjesu saṅgaho;</p><p rend=\"gathalast\">Ekūnasaṭṭhicittesu, aṭṭhatiṃsānamīrito.",
     "en": "Thus the division is in twenty-two ways. The classification of the thirty-eight beautiful mental factors in the fifty-nine blameless types of consciousness has been stated.",
-    "pt": "Assim, a combinação dos trinta e oito fatores nos cinquenta e nove dhammas de consciência livres de culpa é declarada de vinte e duas maneiras.",
+    "pt": "Assim, a combinação dos trinta e oito fatores nos cinquenta e nove dhammas de citta livres de culpa é declarada de vinte e duas maneiras.",
     "es": "De esta forma, en las cincuenta y nueve conciencias irreprochables, se ha expuesto la combinación de los treinta y ocho factores en veintidós divisiones."
   },
   {
@@ -1904,7 +1904,7 @@
     "paranum": null,
     "pali": "Kāmesu sattadhā puññe, catudhā ca kriye tathā;</p><p rend=\"gathalast\">Rūpajjhānacatukke ca, kattabboyampi saṅgaho.",
     "en": "This classification should be made sevenfold in the sense-sphere wholesome consciousness, likewise fourfold in the functional, and also in the fourfold form-sphere jhānas.",
-    "pt": "Esta combinação também deve ser feita de sete maneiras nos estados meritórios da esfera sensorial, de quatro maneiras nos funcionais, e no quarteto de jhanas da esfera da matéria sutil.",
+    "pt": "Esta combinação também deve ser feita de sete maneiras nos estados meritórios da esfera sensorial, de quatro maneiras nos funcionais, e no quarteto de jhānas da esfera da matéria sutil.",
     "es": "En el mérito del ámbito del deseo hay siete tipos, y en la funcional hay cuatro; esta combinación también debe realizarse en el grupo de los cuatro jhanas de materia sutil."
   },
   {
@@ -1922,7 +1922,7 @@
     "paranum": null,
     "pali": "Iminā panupāyena, samasattati bhedato;</p><p rend=\"gathalast\">Anavajjesu viññeyyo, cittuppādesu saṅgaho.",
     "en": "By this method, the classification in the arisings of blameless consciousness should be understood as having seventy divisions.",
-    "pt": "Por este método, a combinação nos dhammas de consciência livres de culpa deve ser compreendida em exatamente setenta e duas divisões.",
+    "pt": "Por este método, a combinação nos dhammas de citta livres de culpa deve ser compreendida em exatamente setenta e duas divisões.",
     "es": "Por este método, la combinación en los estados de conciencia irreprochables debe entenderse según las setenta y una divisiones."
   },
   {
@@ -2066,7 +2066,7 @@
     "paranum": null,
     "pali": "Sattavīsatidhammānaṃ, iti dvādasa saṅgahā;</p><p rend=\"gathalast\">Dvādasāpuññacittesu, viññātabbā vibhāvinā.",
     "en": "Thus, the twelvefold classification of the twenty-seven factors in the twelve unwholesome types of consciousness should be understood by the discerning one.",
-    "pt": "Assim, as doze combinações desses vinte e sete dhammas nos doze dhammas de consciência repreensíveis devem ser compreendidas pelo sábio.",
+    "pt": "Assim, as doze combinações desses vinte e sete dhammas nos doze dhammas de citta repreensíveis devem ser compreendidas pelo sábio.",
     "es": "De esta manera, las doce combinaciones de los veintisiete factores deben ser comprendidas por el sabio en relación con las doce conciencias perjudiciales."
   },
   {
@@ -2102,7 +2102,7 @@
     "paranum": null,
     "pali": "Dvādasākusalesveva, ñatvā saṅgahamuttaraṃ;</p><p rend=\"gathalast\">Ñeyyāhetukacittesu, saṅgahaṃ kamato kathaṃ?",
     "en": "Having known the further classification in the twelve unwholesome types of consciousness, how is the classification in the rootless types of consciousness to be known in sequence?",
-    "pt": "Tendo conhecido a excelente combinação nos doze tipos de consciência prejudicial, como deve ser conhecida, em ordem, a combinação nas consciências sem causa (ahetuka)?",
+    "pt": "Tendo conhecido a excelente combinação nos doze tipos de citta prejudicial, como deve ser conhecida, em ordem, a combinação nos cittas sem causa (ahetuka)?",
     "es": "Habiendo comprendido la combinación superior en las doce conciencias perjudiciales, ¿cómo debe conocerse la combinación en las conciencias sin raíz en su orden?"
   },
   {
@@ -2120,7 +2120,7 @@
     "paranum": null,
     "pali": "Satta sādhāraṇā chandavajjitā ca pakiṇṇakā;</p><p rend=\"gathalast\">Hasituppādacittamhi, dvādaseva pakāsitā.",
     "en": "In the smile-producing consciousness, just twelve factors are declared: the seven universals and the occasionals excluding desire.",
-    "pt": "Os sete universais e os particulares excluindo o desejo (chanda) — doze no total — são declarados na consciência do riso (hasituppāda).",
+    "pt": "Os sete universais e os particulares excluindo o desejo (chanda) — doze no total — são declarados no citta do riso (hasituppāda).",
     "es": "En la conciencia que produce la risa, se declaran solo doce factores: los siete universales y los ocasionales, excluyendo el deseo."
   },
   {
@@ -2156,7 +2156,7 @@
     "paranum": null,
     "pali": "Manodhātuttike ceva, upekkhātīraṇadvaye;</p><p rend=\"gathalast\">Dasa honti yathāvuttā, hitvā vīriyapītiyo.",
     "en": "In the triad of mind-elements and in the two investigating consciousnesses accompanied by equanimity, there are ten factors as stated, excluding energy and joy.",
-    "pt": "Na tríade do elemento mente e no par de investigações neutras, dez dhammas mencionados ocorrem, deixando de lado a energia e o entusiasmo.",
+    "pt": "Na tríade do elemento manas e no par de investigações neutras, dez dhammas mencionados ocorrem, deixando de lado a energia e o entusiasmo.",
     "es": "En la tríada del elemento mental y en el par de investigaciones con ecuanimidad, hay diez factores, tal como se ha dicho, excluyendo el esfuerzo y el gozo."
   },
   {
@@ -2192,7 +2192,7 @@
     "paranum": null,
     "pali": "Iti cetasike dhamme, cittesu gaṇite puna;</p><p rend=\"gathalast\">Cittena saha saṅgayha, gaṇeyyāpi ca paṇḍito.",
     "en": "Thus, when the mental factors in the types of consciousness have been enumerated, the wise one should also count them by combining them together with the consciousness.",
-    "pt": "Assim, tendo calculado novamente os fatores mentais nas consciências, o sábio deve também calculá-los agrupando-os junto com a consciência.",
+    "pt": "Assim, tendo calculado novamente os cetasikas nos cittas, o sábio deve também calculá-los agrupando-os junto com o citta.",
     "es": "Habiendo contado así los factores mentales en las conciencias, el sabio debe contarlos de nuevo incluyéndolos junto con la conciencia misma."
   },
   {
@@ -2210,7 +2210,7 @@
     "paranum": null,
     "pali": "Aṭṭhatiṃsāti ye vuttā, cittena saha te puna;</p><p rend=\"gathalast\">Ekūnacattālīseti, sabbatthekādhikaṃ naye.",
     "en": "Those factors which were stated as thirty-eight become thirty-nine when taken together with consciousness. In every case, one should infer one more.",
-    "pt": "Aqueles que são descritos como trinta e oito tornam-se trinta e nove junto com a consciência; em todos os casos, deve-se aplicar o método de adicionar um.",
+    "pt": "Aqueles que são descritos como trinta e oito tornam-se trinta e nove junto com o citta; em todos os casos, deve-se aplicar o método de adicionar um.",
     "es": "Aquellos que se dijeron ser treinta y ocho, junto con la conciencia, son treinta y nueve; en todos los casos, se debe aplicar el método de añadir uno más."
   },
   {
@@ -2246,8 +2246,8 @@
     "paranum": null,
     "pali": "Vitakko ca vicāro ca, pīti paññā tathā pana;</p><p rend=\"gathalast\">Appamaññā viratīti, nava dhammā yathārahaṃ.",
     "en": "Initial application, sustained application, joy, wisdom, and also the immeasurables and the abstinences—these nine factors vary according to the case.",
-    "pt": "Pensamento aplicado, pensamento sustentado, entusiasmo, sabedoria, incomensuráveis e abstinências: estes são os nove dhammas, conforme apropriado,",
-    "es": "El pensamiento aplicado, el pensamiento sostenido, el gozo, la sabiduría, así como los ilimitados y las abstinencias: estos son los nueve factores según sea apropiado."
+    "pt": "Pensamento aplicado, pensamento sustentado, entusiasmo, paññā, incomensuráveis e abstinências: estes são os nove dhammas, conforme apropriado,",
+    "es": "El pensamiento aplicado, el pensamiento sostenido, el gozo, la paññā, así como los ilimitados y las abstinencias: estos son los nueve factores según sea apropiado."
   },
   {
     "id": 7724,
@@ -2264,8 +2264,8 @@
     "paranum": null,
     "pali": "Gahetabbāpanetabbā, bhavanti anavajjake;</p><p rend=\"gathalast\">Parivatteti sabbattha, vedanā tu yathārahaṃ.",
     "en": "In the blameless types of consciousness, they are to be included or excluded. Feeling, however, varies everywhere as is appropriate.",
-    "pt": "que devem ser incluídos ou excluídos nas consciências irrepreensíveis; mas a sensação muda em todos os casos, conforme apropriado.",
-    "es": "En los estados irreprochables, estos deben ser incluidos o excluidos; sin embargo, la sensación cambia en todos los casos según sea apropiado."
+    "pt": "que devem ser incluídos ou excluídos nas consciências irrepreensíveis; mas a vedanā muda em todos os casos, conforme apropriado.",
+    "es": "En los estados irreprochables, estos deben ser incluidos o excluidos; sin embargo, la vedanā cambia en todos los casos según sea apropiado."
   },
   {
     "id": 7726,
@@ -2309,8 +2309,8 @@
     "paranum": null,
     "pali": "Iti cetasikavibhāge cetasikasaṅgahakathā niṭṭhitā.",
     "en": "Thus ends the discussion on the compendium of mental factors in the Analysis of Mental Factors.",
-    "pt": "Assim termina a exposição sobre a combinação dos fatores mentais na classificação dos fatores mentais.",
-    "es": "Así concluye la explicación sobre la combinación de los factores mentales en el análisis de los factores mentales."
+    "pt": "Assim termina a exposição sobre a combinação dos cetasikas na classificação dos cetasikas.",
+    "es": "Así concluye la explicación sobre la combinación de los cetasikas en el análisis de los cetasikas."
   },
   {
     "id": 7731,
@@ -2372,8 +2372,8 @@
     "paranum": null,
     "pali": "Tepaññāsa paniccete, sampayuttā yathārahaṃ;</p><p rend=\"gathalast\">Cittacetasikā dhammā, aṭṭhārasavidhāpi ca.",
     "en": "These fifty-three factors—consciousness and mental factors—are associated as is appropriate, and are also of eighteen kinds.",
-    "pt": "Estes cinquenta e três dhammas de consciência e fatores mentais, associados conforme apropriado, são também de dezoito tipos.",
-    "es": "Estos cincuenta y tres factores mentales y la conciencia están asociados de manera apropiada; también son de dieciocho clases."
+    "pt": "Estes cinquenta e três dhammas de citta e cetasikas, associados conforme apropriado, são também de dezoito tipos.",
+    "es": "Estos cincuenta y tres factores mentales y el citta están asociados de manera apropiada; también son de dieciocho clases."
   },
   {
     "id": 7738,
@@ -2390,7 +2390,7 @@
     "paranum": null,
     "pali": "Ekadhā chabbidhā ceva, catudhā sattadhā ṭhitā;</p><p rend=\"gathalast\">Cittuppādapabhedena, bhinditabbā vibhāvinā.",
     "en": "Established as onefold, sixfold, fourfold, and sevenfold, they should be analyzed by the discerning one according to the divisions in the arising of consciousness.",
-    "pt": "Estabelecidos de uma maneira, de seis maneiras, de quatro maneiras e de sete maneiras, eles devem ser analisados pelo sábio de acordo com a divisão do surgimento da consciência.",
+    "pt": "Estabelecidos de uma maneira, de seis maneiras, de quatro maneiras e de sete maneiras, eles devem ser analisados pelo sábio de acordo com a divisão do surgimento do citta.",
     "es": "El sabio debe dividirlos según las distinciones del surgimiento de la conciencia, establecidos de una forma, de seis formas, de cuatro formas y de siete formas."
   },
   {
@@ -2445,7 +2445,7 @@
     "pali": "Paṭhamajjhānadhammā ca, lokuttaramahaggatā;</p><p rend=\"gathalast\">Pañcapaññāsa sabbepi, vitakkā honti bheditā.",
     "en": "The factors of the first jhāna, both supramundane and sublime—all fifty-five types of consciousness—are distinguished by the presence of initial application.",
     "pt": "E os dhammas do primeiro jhāna, supramundanos e sublimes; todos os cinquenta e cinco pensamentos aplicados (vitakka) são assim divididos.",
-    "es": "Los estados de la primera absorción, supramundanos y sublimes; todos los pensamientos aplicados, cuando se dividen, son cincuenta y cinco."
+    "es": "Los estados del primer jhāna, supramundanos y sublimes; todos los pensamientos aplicados, cuando se dividen, son cincuenta y cinco."
   },
   {
     "id": 7746,
@@ -2463,7 +2463,7 @@
     "pali": "Vicārāpi ca teyeva, dutiyajjhānanāmakā;</p><p rend=\"gathalast\">Ekādasāpare ceti, chasaṭṭhi paridīpitā.",
     "en": "Those same fifty-five types of consciousness are also associated with sustained application; with eleven others called second jhāna, sixty-six are thus explained.",
     "pt": "E esses mesmos pensamentos sustentados (vicāra), junto com os do segundo jhāna e outros onze, são explicados como sessenta e seis.",
-    "es": "Los pensamientos sostenidos son los mismos, junto con los de la llamada segunda absorción; otros once adicionales hacen un total de sesenta y seis, como se ha explicado."
+    "es": "Los pensamientos sostenidos son los mismos, junto con los del llamado segundo jhāna; otros once adicionales hacen un total de sesenta y seis, como se ha explicado."
   },
   {
     "id": 7748,
@@ -2498,8 +2498,8 @@
     "paranum": null,
     "pali": "Paṭhamāditikajjhānā, lokuttaramahaggatā;</p><p rend=\"gathalast\">Iccevamekapaññāsa, pītiyo honti sabbathā.",
     "en": "The first three absorptions, both supramundane and sublime; thus in all ways there are fifty-one kinds of joy.",
-    "pt": "Os jhanas da tríade que começa com o primeiro, supramundanos e sublimes; assim, há em todos os aspectos cinquenta e um entusiasmos (pīti).",
-    "es": "Las absorciones de la tríada que comienza con la primera, tanto supramundanas como sublimes; así, en total, los tipos de alborozo son cincuenta y uno."
+    "pt": "Os jhānas da tríade que começa com o primeiro, supramundanos e sublimes; assim, há em todos os aspectos cinquenta e um entusiasmos (pīti).",
+    "es": "Los jhānas de la tríada que comienza con la primera, tanto supramundanas como sublimes; así, en total, los tipos de alborozo son cincuenta y uno."
   },
   {
     "id": 7752,
@@ -2606,8 +2606,8 @@
     "paranum": null,
     "pali": "Ñāṇena sampayuttā ca, kāme dvādasadhāpare;</p><p rend=\"gathalast\">Pañcatiṃsāti paññāpi, sattatālīsadhā kathā.",
     "en": "Associated with knowledge, there are twelve in the sense sphere; wisdom is also in thirty-five others. Thus it is said to be forty-sevenfold.",
-    "pt": "Associada ao conhecimento, doze outras na esfera dos sentidos, e trinta e cinco sublimes e supramundanas; a sabedoria (paññā) também é explicada como sendo de quarenta e sete tipos.",
-    "es": "Asociados con el conocimiento hay otros doce en el reino del deseo; con los treinta y cinco sublimes y supramundanos, se dice que la sabiduría es de cuarenta y siete tipos."
+    "pt": "Associada ao conhecimento, doze outras na esfera dos sentidos, e trinta e cinco sublimes e supramundanas; a paññā também é explicada como sendo de quarenta e sete tipos.",
+    "es": "Asociados con el conocimiento hay otros doce en el reino del deseo; con los treinta y cinco sublimes y supramundanos, se dice que la paññā es de cuarenta y siete tipos."
   },
   {
     "id": 7764,
@@ -2624,8 +2624,8 @@
     "paranum": null,
     "pali": "Rūpajjhānacatukkā ca, kāmapuññā mahākriyā;</p><p rend=\"gathalast\">Aṭṭhavīsappamaññevaṃ, chappaññāsa bhavanti ca.",
     "en": "In the four form-sphere jhānas, in sense-sphere wholesome and great functional consciousness, thus the illimitables are twenty-eightfold, and come to be fifty-six.",
-    "pt": "Nos quatro jhanas da esfera da matéria sutil, no meritório da esfera dos sentidos e nos grandes funcionais; as incomensuráveis (appamaññā), sendo vinte e oito, tornam-se assim cinquenta e seis.",
-    "es": "En las cuatro absorciones de forma, en los meritorios del reino del deseo y en los grandes funcionales; los inconmensurables son así veintiocho, resultando en cincuenta y seis."
+    "pt": "Nos quatro jhānas da esfera da matéria sutil, no meritório da esfera dos sentidos e nos grandes funcionais; as incomensuráveis (appamaññā), sendo vinte e oito, tornam-se assim cinquenta e seis.",
+    "es": "En los cuatro jhānas de forma, en los meritorios del reino del deseo y en los grandes funcionales; los inconmensurables son así veintiocho, resultando en cincuenta y seis."
   },
   {
     "id": 7766,
@@ -2750,8 +2750,8 @@
     "paranum": null,
     "pali": "Vitakkavicārapītisukhopekkhāsu pañcasu;</p><p rend=\"gathalast\">Bhinditvā jhānabhedena, gahetabbā anuttarā.",
     "en": "Regarding the five—initial application, sustained application, rapture, happiness, and equanimity—the supramundane should be understood by analyzing them according to the divisions of jhāna.",
-    "pt": "Nos cinco — pensamento aplicado, pensamento sustentado, entusiasmo, felicidade e equanimidade —, tendo-os dividido pela divisão dos jhanas, o supramundano deve ser tomado.",
-    "es": "En cuanto a los cinco factores: pensamiento aplicado, sostenido, alborozo, felicidad y ecuanimidad; los estados supramundanos deben tomarse de acuerdo con las divisiones de las absorciones."
+    "pt": "Nos cinco — pensamento aplicado, pensamento sustentado, entusiasmo, felicidade e equanimidade —, tendo-os dividido pela divisão dos jhānas, o supramundano deve ser tomado.",
+    "es": "En cuanto a los cinco factores: pensamiento aplicado, sostenido, alborozo, felicidad y ecuanimidad; los estados supramundanos deben tomarse de acuerdo con las divisiones de los jhānas."
   },
   {
     "id": 7780,
@@ -2786,8 +2786,8 @@
     "paranum": null,
     "pali": "Paṭhamādicatujjhānā, lokuttaramahaggatā;</p><p rend=\"gathalast\">Iccekamekadasadhā, catutālīsa piṇḍitā.",
     "en": "The first four jhānas, the supramundane, and the sublime; thus each is elevenfold, totaling forty-four.",
-    "pt": "Os quatro jhanas que começam com o primeiro, supramundanos e sublimes; assim, cada um de onze maneiras, totalizando quarenta e quatro.",
-    "es": "Las cuatro absorciones, comenzando por la primera, tanto supramundanas como sublimes; cada una es de once tipos, sumando cuarenta y cuatro."
+    "pt": "Os quatro jhānas que começam com o primeiro, supramundanos e sublimes; assim, cada um de onze maneiras, totalizando quarenta e quatro.",
+    "es": "Los cuatro jhānas, comenzando por la primera, tanto supramundanas como sublimes; cada una es de once tipos, sumando cuarenta y cuatro."
   },
   {
     "id": 7784,
@@ -2804,7 +2804,7 @@
     "paranum": null,
     "pali": "Tevīsa pañcamā ceti, sattasaṭṭhi samissitā;</p><p rend=\"gathalast\">Appanā tattha sabbāpi, aṭṭhapaññāsa dīpitā.",
     "en": "Twenty-three of the fifth, making sixty-seven when combined. All the absorption concentration there is shown as fifty-eight.",
-    "pt": "E vinte e três quintos jhanas, totalizando sessenta e sete combinados; todas as absorções (appanā) ali são explicadas como cinquenta e oito.",
+    "pt": "E vinte e três quintos jhānas, totalizando sessenta e sete combinados; todas as absorções (appanā) ali são explicadas como cinquenta e oito.",
     "es": "Con veintitrés en la quinta absorción, suman sesenta y siete combinadas; allí, todas las absorciones completas se explican como cincuenta y ocho."
   },
   {
@@ -2858,7 +2858,7 @@
     "paranum": null,
     "pali": "Abhiññāñāṇamīrenti, rūpāvacarapañcamā;</p><p rend=\"gathalast\">Kusalañca kriyā ceti, bheditaṃ duvidhampi ca.",
     "en": "They declare this as the knowledge of direct knowing, based on the fifth form-sphere jhāna; it is divided into two kinds: wholesome and functional.",
-    "pt": "Eles chamam isso de conhecimento das sabedorias diretas (abhiññā), proveniente do quinto jhāna da esfera da matéria sutil, dividido em dois tipos: benéfico (kusala) e funcional (kriya).",
+    "pt": "Eles chamam isso de conhecimento das sabedorias diretas (abhiññā), proveniente do quinto jhāna da esfera da matéria sutil, dividido em dois tipos: kusala e funcional (kriya).",
     "es": "Al conocimiento de los poderes directos se le llama la quinta absorción del reino de la forma; se divide en dos tipos: meritorio y funcional."
   },
   {
@@ -2894,7 +2894,7 @@
     "paranum": null,
     "pali": "Lokiyā ca dasābhiññā, bhinditvā kusalakriyā;</p><p rend=\"gathalast\">Sattasattati jhānāni, aṭṭhasaṭṭhi panappanā.",
     "en": "The ten mundane higher knowledges are divided into wholesome and functional. There are seventy-seven jhānas, but sixty-eight absorptions.",
-    "pt": "E as dez sabedorias diretas mundanas, divididas em benéficos e funcionais; há setenta e sete jhanas, mas sessenta e oito absorções.",
+    "pt": "E as dez sabedorias diretas mundanas, divididas em kusala e funcionais; há setenta e sete jhānas, mas sessenta e oito absorções.",
     "es": "Y con los diez poderes mundanos, divididos en meritorios y funcionales, hay setenta y siete absorciones y sesenta y ocho absorciones completas."
   },
   {
@@ -2912,7 +2912,7 @@
     "paranum": null,
     "pali": "Sattasattati cittāni, catupaññāsa sabbathā;</p><p rend=\"gathalast\">Pacitāni ca cittāni, ekatiṃsasataṃ siyunti.",
     "en": "Seventy-seven cittas, and fifty-four in all; and the accumulated cittas would be one hundred and thirty-one.",
-    "pt": "Setenta e sete consciências, cinquenta e quatro em todos os aspectos; as consciências calculadas seriam cento e trinta e uma.",
+    "pt": "Setenta e sete cittas, cinquenta e quatro em todos os aspectos; os cittas calculados seriam cento e trinta e uma.",
     "es": "Setenta y siete tipos de conciencia, con cincuenta y cuatro en total; las conciencias calculadas serían ciento treinta y una."
   },
   {
@@ -2921,8 +2921,8 @@
     "paranum": null,
     "pali": "Iti cetasikavibhāge pabhedakathā niṭṭhitā.",
     "en": "Thus ends the discussion on the divisions in the analysis of mental factors.",
-    "pt": "Assim termina a exposição das divisões na classificação dos fatores mentais.",
-    "es": "Así concluye la exposición de las clasificaciones en la sección de los factores mentales."
+    "pt": "Assim termina a exposição das divisões na classificação dos cetasikas.",
+    "es": "Así concluye la exposición de las clasificaciones en la sección de los cetasikas."
   },
   {
     "id": 7799,
@@ -3020,8 +3020,8 @@
     "paranum": null,
     "pali": "Phasso ca vedanā saññā, cetanā cittameva ca;</p><p rend=\"gathalast\"><b>Phassapañcakarāsī</b>ti, pañca dhammā pakāsitā.",
     "en": "Contact, feeling, perception, volition, and consciousness: these five phenomena are declared as the 'group of five beginning with contact'.",
-    "pt": "Contato, sensação, percepção, volição e a própria consciência: estes cinco dhammas são declarados como o grupo dos cinco que começam com o contato.",
-    "es": "El contacto, la sensación, la percepción, la volición y la mente misma; estos cinco dhammas se declaran como el grupo de los cinco del contacto."
+    "pt": "Contato, vedanā, saññā, volição e o próprio citta: estes cinco dhammas são declarados como o grupo dos cinco que começam com o contato.",
+    "es": "El contacto, la vedanā, la saññā, la volición y la mente misma; estos cinco dhammas se declaran como el grupo de los cinco del contacto."
   },
   {
     "id": 7810,
@@ -3039,7 +3039,7 @@
     "pali": "Vitakko ca vicāro ca, pīti cekaggatā tathā;</p><p rend=\"gathalast\">Sukhaṃ dukkhamupekkhāti, satta <b>jhānaṅga</b>nāmakā.",
     "en": "Initial application, sustained application, rapture, and one-pointedness, likewise happiness, suffering, and equanimity—these seven are named the jhāna factors.",
     "pt": "Pensamento aplicado, pensamento sustentado, entusiasmo, unifocalidade, felicidade, dor e equanimidade: estes sete são chamados de fatores de jhāna.",
-    "es": "El pensamiento aplicado, el pensamiento sostenido, el regocijo, la unificación mental, el placer, el dolor y la ecuanimidad; estos siete son denominados factores del jhāna."
+    "es": "El pensamiento aplicado, el pensamiento sostenido, la pīti, la unificación mental, el placer, el dolor y la ecuanimidad; estos siete son denominados factores del jhāna."
   },
   {
     "id": 7812,
@@ -3056,8 +3056,8 @@
     "paranum": null,
     "pali": "Saddhindriyañca vīriyaṃ, sati ceva samādhi ca;</p><p rend=\"gathalast\">Paññā catubbidhā vuttā, mano pañcāpi vedanā.",
     "en": "The faculties of faith, energy, mindfulness, and concentration; wisdom is said to be fourfold, mind is a faculty, and feeling is fivefold.",
-    "pt": "A faculdade da fé, a energia, a atenção plena, a concentração, a sabedoria descrita de quatro maneiras, a mente e também as cinco sensações.",
-    "es": "La facultad de la fe, la energía, la atención y la concentración; la sabiduría descrita de cuatro maneras, la mente y también las cinco sensaciones."
+    "pt": "A faculdade da fé, a energia, a sati, o samādhi, a paññā descrita de quatro maneiras, o manas e também as cinco vedanās.",
+    "es": "La facultad de la fe, la energía, la atención y el samādhi; la paññā descrita de cuatro maneras, el manas y también las cinco vedanās."
   },
   {
     "id": 7814,
@@ -3110,8 +3110,8 @@
     "paranum": null,
     "pali": "Paññānuttaracittesu, honti tīṇindriyānipi;</p><p rend=\"gathalast\">Tihetukesu sesesu, ekaṃ paññindriyaṃ mataṃ.",
     "en": "In the supramundane consciousnesses, there are three faculties of wisdom; in the remaining three-rooted consciousnesses, the single faculty of wisdom is reckoned.",
-    "pt": "Nas mentes supramundanas dotadas de sabedoria, essas três faculdades também existem; nas mentes restantes com três causas, considera-se que há apenas uma faculdade, a da sabedoria.",
-    "es": "En los estados de conciencia supramundanos, la sabiduría constituye estas tres facultades; en los restantes estados de conciencia con tres raíces, se considera que hay una sola facultad de sabiduría."
+    "pt": "Nos cittas supramundanos dotados de paññā, essas três faculdades também existem; nos cittas restantes com três causas, considera-se que há apenas uma faculdade, a da paññā.",
+    "es": "En los estados de conciencia supramundanos, la paññā constituye estas tres facultades; en los restantes estados de conciencia con tres raíces, se considera que hay una sola facultad de paññā."
   },
   {
     "id": 7820,
@@ -3128,8 +3128,8 @@
     "paranum": null,
     "pali": "Sukhaṃ dukkhindriyañceva, somanassindriyaṃ tathā;</p><p rend=\"gathalast\">Domanassamupekkhāti, pañcadhā vedanā kathā.",
     "en": "The faculty of pleasure and the faculty of pain, likewise the faculty of joy, the faculty of displeasure, and the faculty of equanimity—thus feeling is explained in five ways.",
-    "pt": "Prazer, a faculdade da dor, assim como a faculdade da alegria, a tristeza e a equanimidade: assim é exposta a sensação de cinco formas.",
-    "es": "La facultad del placer, la del dolor, la de la alegría mental, la del pesar mental y la de la ecuanimidad; así se explican las sensaciones de cinco maneras."
+    "pt": "Prazer, a faculdade da dor, assim como a faculdade da alegria, a tristeza e a equanimidade: assim é exposta a vedanā de cinco formas.",
+    "es": "La facultad del placer, la del dolor, la de la alegría mental, la del pesar mental y la de la ecuanimidad; así se explican las vedanās de cinco maneras."
   },
   {
     "id": 7822,
@@ -3182,8 +3182,8 @@
     "paranum": null,
     "pali": "Sammādiṭṭhi ca saṅkappo, vāyāmo viratittayaṃ;</p><p rend=\"gathalast\">Sammāsati samādhi ca, micchādiṭṭhi ca dhammato.",
     "en": "Right view and right intention, effort, and the three abstinences; right mindfulness and concentration, and wrong view as a factor.",
-    "pt": "O correto entendimento, o correto pensamento, o esforço, a tríade de abstenções, a correta atenção, a correta concentração e a visão incorreta, de acordo com a sua natureza,",
-    "es": "El recto entendimiento, el recto pensamiento, el recto esfuerzo, las tres abstenciones, la recta atención, la recta concentración y, por su naturaleza, el falso entendimiento."
+    "pt": "O correto entendimento, o correto pensamento, o esforço, a tríade de abstenções, a correta atenção, o correto samādhi e a visão incorreta, de acordo com a sua natureza,",
+    "es": "El recto entendimiento, el recto pensamiento, el recto esfuerzo, las tres abstenciones, la recta atención, el recto samādhi y, por su naturaleza, el falso entendimiento."
   },
   {
     "id": 7828,
@@ -3200,8 +3200,8 @@
     "paranum": null,
     "pali": "<b>Maggaṅgāni</b> navetāni, dvādasāpi yato dvidhā;</p><p rend=\"gathalast\">Sammāmicchāti saṅkappo, vāyāmo ca samādhi ca.",
     "en": "These nine are path factors, and also twelve, since they are twofold: right and wrong intention, effort, and concentration.",
-    "pt": "são estes nove fatores do caminho, que se tornam doze visto que o pensamento, o esforço e a concentração dividem-se de duas formas: como corretos e incorretos.",
-    "es": "Estos nueve son factores del camino, que llegan a ser doce porque el pensamiento, el esfuerzo y la concentración son dobles, al ser rectos o falsos."
+    "pt": "são estes nove fatores do caminho, que se tornam doze visto que o pensamento, o esforço e o samādhi dividem-se de duas formas: como corretos e incorretos.",
+    "es": "Estos nueve son factores del camino, que llegan a ser doce porque el pensamiento, el esfuerzo y el samādhi son dobles, al ser rectos o falsos."
   },
   {
     "id": 7830,
@@ -3218,8 +3218,8 @@
     "paranum": null,
     "pali": "Lokapāladukañceva, hirottappamathāparaṃ;</p><p rend=\"gathalast\">Ahirīkamanottappaṃ, dukaṃ lokavināsakaṃ.",
     "en": "The pair of guardians of the world, namely, conscience and moral dread; and the other pair, shamelessness and lack of moral dread, are the destroyers of the world.",
-    "pt": "E a díade dos protetores do mundo, sabendo, a vergonha e o temor moral; e a díade da falta de vergonha e de temor moral, que destrói o mundo.",
-    "es": "La pareja de protectores del mundo, que son la vergüenza y el temor moral; y por otro lado, la falta de vergüenza y la falta de temor moral, la pareja que destruye al mundo."
+    "pt": "E a díade dos protetores do mundo, sabendo, a vergonha e o ottappa; e a díade da falta de vergonha e de ottappa, que destrói o mundo.",
+    "es": "La pareja de protectores del mundo, que son la vergüenza y el ottappa; y por otro lado, la falta de vergüenza y la falta de ottappa, la pareja que destruye al mundo."
   },
   {
     "id": 7832,
@@ -3344,7 +3344,7 @@
     "paranum": null,
     "pali": "Ye sarūpena niddiṭṭhā, cittuppādesu tādinā;</p><p rend=\"gathalast\">Te ṭhapetvāvasesā tu, <b>yevāpanaka</b>nāmakā.",
     "en": "Those that have been pointed out by their own nature in the arisings of consciousness by the Tathāgata—setting those aside, the remainder are named adventitious.",
-    "pt": "Excetuando aqueles que foram indicados especificamente em sua própria forma nos surgimentos da mente pelo Inabalável, os restantes são chamados de 'ou quaisquer outros'.",
+    "pt": "Excetuando aqueles que foram indicados especificamente em sua própria forma nos surgimentos do citta pelo Inabalável, os restantes são chamados de 'ou quaisquer outros'.",
     "es": "Aquellos que han sido señalados por su propia forma en el surgimiento de la mente por el Buda; exceptuando estos, los restantes se denominan yevāpanaka."
   },
   {
@@ -3434,7 +3434,7 @@
     "paranum": null,
     "pali": "Sattatiṃsāvasesā tu, tattha tattha yathārahaṃ;</p><p rend=\"gathalast\">Sarūpeneva niddiṭṭhā, cittuppādesu sabbathā.",
     "en": "The remaining thirty-seven, however, are pointed out by their own nature, as is appropriate here and there in all arisings of consciousness.",
-    "pt": "Mas os trinta e sete restantes são indicados em sua própria forma, aqui e ali, conforme apropriado, de todas as maneiras nos surgimentos da mente.",
+    "pt": "Mas os trinta e sete restantes são indicados em sua própria forma, aqui e ali, conforme apropriado, de todas as maneiras nos surgimentos do citta.",
     "es": "Los treinta y siete restantes, aquí y allá según corresponda, se señalan por su propia forma en todas las formas de surgimiento de la mente."
   },
   {
@@ -3452,7 +3452,7 @@
     "paranum": null,
     "pali": "Desitānuttaruddhacce, nāmato viratuddhavā;</p><p rend=\"gathalast\">Tathānuttaracittesu, niyataṃ viratittayaṃ.",
     "en": "Abstinence and restlessness are taught by name in the supramundane and restlessness contexts; likewise, in supramundane consciousnesses, the three abstinences are fixed.",
-    "pt": "As abstenções e a agitação são ensinadas por nome; assim, nas mentes supramundanas, a tríade de abstenções é sempre fixa.",
+    "pt": "As abstenções e a agitação são ensinadas por nome; assim, nos cittas supramundanos, a tríade de abstenções é sempre fixa.",
     "es": "Se enseñan en lo supramundano como surgidos de las abstenciones; así, en los estados de conciencia supramundanos, las tres abstenciones son constantes."
   },
   {
@@ -3470,8 +3470,8 @@
     "paranum": null,
     "pali": "Cittaṃ vitakko saddhā ca,</p><p rend=\"gatha2\">Hirottappabaladvayaṃ;</p><p rend=\"gatha3\">Alobho ca adoso ca,</p><p rend=\"gathalast\">Lobho doso ca diṭṭhi ca.",
     "en": "Consciousness, applied thought, and faith; the pair of powers, conscience and moral dread; non-greed and non-hatred; greed, hatred, and wrong view.",
-    "pt": "A mente, o pensamento aplicado, a fé, a díade de forças da vergonha e do temor moral, a não-cobiça, a não-aversão, a cobiça, a aversão e a visão incorreta,",
-    "es": "La mente, el pensamiento aplicado, la fe, la pareja de poderes de la vergüenza y el temor moral, la no codicia, el no odio, la codicia, el odio y el falso entendimiento."
+    "pt": "O citta, o pensamento aplicado, a fé, a díade de forças da vergonha e do ottappa, a não-cobiça, a não-aversão, a cobiça, a aversão e a visão incorreta,",
+    "es": "La mente, el pensamiento aplicado, la fe, la pareja de poderes de la vergüenza y el ottappa, la no codicia, el no odio, la codicia, el odio y el falso entendimiento."
   },
   {
     "id": 7860,
@@ -3488,8 +3488,8 @@
     "paranum": null,
     "pali": "Ahirīkamanottappaṃ,</p><p rend=\"gatha2\">Uddhaccaṃ viratittayaṃ;</p><p rend=\"gatha3\">Soḷasete yathāyogaṃ,</p><p rend=\"gathalast\">Dvīsu ṭhānesu desitā.",
     "en": "Shamelessness and lack of moral dread, restlessness, and the three abstinences; these sixteen, as appropriate, are taught in two places.",
-    "pt": "a falta de vergonha, a falta de temor moral, a agitação e a tríade de abstenções: estes dezesseis são ensinados, conforme a associação, em dois lugares.",
-    "es": "La falta de vergüenza moral, la falta de temor moral, la agitación y las tres abstinencias; estos dieciséis se enseñan en dos lugares según corresponda."
+    "pt": "a falta de vergonha, a falta de ottappa, a agitação e a tríade de abstenções: estes dezesseis são ensinados, conforme a associação, em dois lugares.",
+    "es": "La falta de hiri, la falta de ottappa, la agitación y las tres abstinencias; estos dieciséis se enseñan en dos lugares según corresponda."
   },
   {
     "id": 7862,
@@ -3506,8 +3506,8 @@
     "paranum": null,
     "pali": "Vedanā tīsu vīriyaṃ, sati ca caturāsikā;</p><p rend=\"gathalast\">Samādhi chasu paññā ca, sattaṭṭhānesu dīpitā.",
     "en": "Feeling is in three places; energy and mindfulness are in four groups; concentration is in six; and wisdom is explained in seven and eight places.",
-    "pt": "A sensação é explicada em três lugares, a energia e a atenção em quatro grupos, a concentração em seis, e a sabedoria em sete lugares.",
-    "es": "La sensación en tres, la energía y la atención en cuatro; la concentración en seis y la sabiduría se explican en siete lugares."
+    "pt": "A vedanā é explicada em três lugares, a energia e a atenção em quatro grupos, o samādhi em seis, e a paññā em sete lugares.",
+    "es": "La vedanā en tres, la energía y la atención en cuatro; el samādhi en seis y la paññā se explican en siete lugares."
   },
   {
     "id": 7864,
@@ -3533,8 +3533,8 @@
     "paranum": null,
     "pali": "Iti cetasikavibhāge rāsisarūpakathā niṭṭhitā.",
     "en": "Thus in the Analysis of Mental Factors, the discourse on the groups and their nature is concluded.",
-    "pt": "Assim termina a exposição sobre a natureza dos grupos na classificação dos fatores mentais.",
-    "es": "Así concluye la explicación de la naturaleza de los grupos en el análisis de los factores mentales."
+    "pt": "Assim termina a exposição sobre a natureza dos grupos na classificação dos cetasikas.",
+    "es": "Así concluye la explicación de la naturaleza de los grupos en el análisis de los cetasikas."
   },
   {
     "id": 7867,
@@ -3596,8 +3596,8 @@
     "paranum": null,
     "pali": "Cakkhusamphassajādīhi, bhedehi pana vedanā;</p><p rend=\"gathalast\">Saññā ca cetanā ceva, bhinnā chadhā ca sattadhā.",
     "en": "But by the divisions beginning with that born of eye-contact, feeling, perception, and volition are also divided sixfold and sevenfold.",
-    "pt": "Porém, pelas divisões decorrentes do contato visual, etc., a sensação, a percepção e também a volição são divididas de seis e de sete formas.",
-    "es": "Por las divisiones del contacto visual y los demás, la sensación, la percepción y la voluntad se dividen en seis y en siete clases."
+    "pt": "Porém, pelas divisões decorrentes do contato visual, etc., a vedanā, a saññā e também a volição são divididas de seis e de sete formas.",
+    "es": "Por las divisiones del contacto visual y los demás, la vedanā, la saññā y la voluntad se dividen en seis y en siete clases."
   },
   {
     "id": 7874,
@@ -3614,7 +3614,7 @@
     "paranum": null,
     "pali": "Cittuppādesu dhammā ca, khandhāyatanadhātuyo;</p><p rend=\"gathalast\">Āhārā ca yathāyogaṃ, phassapañcakarāsiyaṃ.",
     "en": "The dhammas in the arisings of consciousness—the aggregates, sense bases, elements, and nutriments, as is appropriate—are in the group of the five with contact.",
-    "pt": "Nos surgimentos da mente, os dhammas, os agregados, as bases, os elementos e os nutrientes, conforme a associação, estão contidos no grupo dos cinco que começam com o contato.",
+    "pt": "Nos surgimentos do citta, os dhammas, os agregados, as bases, os elementos e os nutrientes, conforme a associação, estão contidos no grupo dos cinco que começam com o contato.",
     "es": "Los estados en el surgimiento de la conciencia, los agregados, las bases, los elementos y los nutrientes, según corresponda, se encuentran en el grupo del quinteto del contacto."
   },
   {
@@ -3704,8 +3704,8 @@
     "paranum": null,
     "pali": "Paññā dasavidhā tattha, vedanā navadhā ṭhitā;</p><p rend=\"gathalast\">Samādhi sattadhā hoti, vīriyaṃ pana pañcadhā.",
     "en": "Therein, wisdom is tenfold, feeling is established as ninefold; concentration is sevenfold, and energy is fivefold.",
-    "pt": "Ali, a sabedoria estabelece-se de dez tipos, a sensação de nove formas, a concentração é de sete formas, e a energia é de cinco formas.",
-    "es": "Allí la sabiduría es de diez tipos, la sensación se establece en nueve tipos; la concentración es de siete tipos, mientras que la energía es de cinco tipos."
+    "pt": "Ali, a paññā estabelece-se de dez tipos, a vedanā de nove formas, o samādhi é de sete formas, e a energia é de cinco formas.",
+    "es": "Allí la paññā es de diez tipos, la vedanā se establece en nueve tipos; el samādhi es de siete tipos, mientras que la energía es de cinco tipos."
   },
   {
     "id": 7886,
@@ -3722,7 +3722,7 @@
     "paranum": null,
     "pali": "Sati bhinnā catudhāva, vitakko tividho mato;</p><p rend=\"gathalast\">Dvidhā cittādayo honti, dasapañceva sambhavā.",
     "en": "Mindfulness is divided fourfold, applied thought is considered threefold; consciousness and others are twofold, being fifteen in all.",
-    "pt": "A atenção é dividida em apenas quatro formas, o pensamento aplicado é considerado de três tipos, a mente e outros são de duas formas, ocorrendo em apenas quinze casos.",
+    "pt": "A atenção é dividida em apenas quatro formas, o pensamento aplicado é considerado de três tipos, o citta e outros são de duas formas, ocorrendo em apenas quinze casos.",
     "es": "La atención se divide en solo cuatro, el pensamiento inicial se considera de tres tipos; la conciencia y otros son de dos tipos, sumando quince en total."
   },
   {
@@ -3758,8 +3758,8 @@
     "paranum": null,
     "pali": "Phasso ca cetanā saññā, vicāro pīti jīvitaṃ;</p><p rend=\"gathalast\">Niravajjā cha yugaḷā, sāvajjamohakaṅkhitā.",
     "en": "Contact, volition, perception, sustained thought, joy, and the life-faculty; the six blameless pairs; and the faulty ones—delusion and doubt.",
-    "pt": "O contato, a volição, a percepção, o pensamento sustentado, a alegria, a faculdade da vida, os seis pares irrepreensíveis, e os repreensíveis: ilusão e dúvida,",
-    "es": "El contacto, la voluntad, la percepción, el pensamiento sostenido, el gozo y la facultad de la vida; los seis pares sin tacha, y el engaño y la duda con tacha."
+    "pt": "O contato, a volição, a saññā, o pensamento sustentado, a alegria, a faculdade da vida, os seis pares irrepreensíveis, e os repreensíveis: ilusão e dúvida,",
+    "es": "El contacto, la voluntad, la saññā, el pensamiento sostenido, el gozo y la facultad de la vida; los seis pares sin tacha, y el engaño y la duda con tacha."
   },
   {
     "id": 7892,
@@ -3795,7 +3795,7 @@
     "pali": "Cittaṃ manindriyaṃ cittaṃ, saddhā saddhindriyaṃ balaṃ;</p><p rend=\"gathalast\">Balesu lokiyā vuttā, lokiye ca dukadvaye.",
     "en": "Consciousness is the mind-faculty and consciousness; faith is the faith-faculty and a power. Among the powers, they are said to be mundane and are in the two worldly pairs.",
     "pt": "A mente como faculdade da mente e como mente; a fé como faculdade da fé e como poder; entre os poderes, os mundanos são ditos ocorrer nas duas díades mundanas.",
-    "es": "La conciencia es la facultad de la mente, la fe es la facultad de la fe y el poder; se dice que entre los poderes son mundanos, y en los dos pares mundanos."
+    "es": "El citta es la facultad de la mente, la fe es la facultad de la fe y el poder; se dice que entre los poderes son mundanos, y en los dos pares mundanos."
   },
   {
     "id": 7896,
@@ -3848,8 +3848,8 @@
     "paranum": null,
     "pali": "Vitakko jhānamaggesu, tividhā navadhā pana;</p><p rend=\"gathalast\">Vedanā mūlarāsimhi, tathā jhānindriyesu ca.",
     "en": "Applied thought, in the jhāna and path factors, is threefold. But feeling is ninefold, in the root-group and also in the jhāna factors and faculties.",
-    "pt": "O pensamento aplicado nos jhanas e caminhos é de três formas; porém, a sensação é de nove formas no grupo fundamental, bem como nos jhanas e faculdades.",
-    "es": "El pensamiento inicial en los jhānas y los caminos es de tres clases, pero de nueve clases; la sensación en el grupo raíz y también en los factores de jhāna y las facultades."
+    "pt": "O pensamento aplicado nos jhānas e caminhos é de três formas; porém, a vedanā é de nove formas no grupo fundamental, bem como nos jhānas e faculdades.",
+    "es": "El pensamiento inicial en los jhānas y los caminos es de tres clases, pero de nueve clases; la vedanā en el grupo raíz y también en los factores de jhāna y las facultades."
   },
   {
     "id": 7902,
@@ -3884,8 +3884,8 @@
     "paranum": null,
     "pali": "Samādhi sattadhā vutto, jhānaṅgesu ca tattha ca;</p><p rend=\"gathalast\">Tattheva dasadhā paññā, hetukammapathesu ca.",
     "en": "Concentration is said to be sevenfold, in the jhānic factors and in those aggregates; therein wisdom is tenfold, in the roots and in the paths of kamma.",
-    "pt": "A concentração é dita ser de sete formas nos fatores do jhāna e ali também; ali mesmo, a sabedoria é de dez formas, bem como nas causas e caminhos de ação.",
-    "es": "La concentración se dice que es de siete clases, en los factores de jhāna y allí mismo; allí mismo la sabiduría es de diez clases, en las causas y en los senderos de acción."
+    "pt": "O samādhi é dito ser de sete formas nos fatores do jhāna e ali também; ali mesmo, a paññā é de dez formas, bem como nas causas e caminhos de ação.",
+    "es": "El samādhi se dice que es de siete clases, en los factores de jhāna y allí mismo; allí mismo la paññā es de diez clases, en las causas y en los senderos de acción."
   },
   {
     "id": 7906,
@@ -3938,7 +3938,7 @@
     "paranum": null,
     "pali": "Iti dhammavavatthāne, <b>dhammasaṅgaṇiyaṃ</b> pana;</p><p rend=\"gathalast\">Cittuppādaparicchede, uddesanayasaṅgaho.",
     "en": "Thus, in the analysis of phenomena in the Dhammasaṅgaṇī, in the Chapter on the Arising of Consciousness, this is the summary of the expository method.",
-    "pt": "Assim, na definição dos dhammas no Dhammasaṅgaṇī, no capítulo sobre o surgimento da mente, este é o resumo do método de exposição.",
+    "pt": "Assim, na definição dos dhammas no Dhammasaṅgaṇī, no capítulo sobre o surgimento do citta, este é o resumo do método de exposição.",
     "es": "Así, en la definición de los estados del Dhammasaṅgaṇī, en el capítulo sobre el surgimiento de la conciencia, concluye el resumen del método de exposición."
   },
   {
@@ -3992,7 +3992,7 @@
     "paranum": null,
     "pali": "Asambhinnapadānettha, tepaññāseva sabbathā;</p><p rend=\"gathalast\">Cittacetasikānaṃ tu, vasena paridīpaye.",
     "en": "Here, the uncombined terms are fifty-three in all; one should explain them by way of mind and mental factors.",
-    "pt": "Os termos não misturados aqui são apenas cinquenta e três de todas as maneiras; deve-se explicá-los por meio da mente e dos fatores mentais.",
+    "pt": "Os termos não misturados aqui são apenas cinquenta e três de todas as maneiras; deve-se explicá-los por meio do citta e dos cetasikas.",
     "es": "Se deberían explicar de todas las maneras los cincuenta y tres términos distintos en relación con la mente y los factores mentales."
   },
   {
@@ -4010,7 +4010,7 @@
     "paranum": null,
     "pali": "Vibhāgapadadhammānaṃ, vasenevaṃ pakāsito;</p><p rend=\"gathalast\">Cittacetasikānaṃ tu, kamato rāsinicchayoti.",
     "en": "Thus is explained, by way of the divisions of terms and states, the determination of the aggregates of mind and mental factors in their order.",
-    "pt": "Assim, por meio dos dhammas e termos divididos, revela-se em ordem a determinação dos grupos da mente e dos fatores mentais.",
+    "pt": "Assim, por meio dos dhammas e termos divididos, revela-se em ordem a determinação dos grupos do citta e dos cetasikas.",
     "es": "Así se ha declarado la determinación de los grupos de acuerdo con los términos de distinción de los dhammas de la mente y los factores mentales."
   },
   {
@@ -4019,8 +4019,8 @@
     "paranum": null,
     "pali": "Iti cetasikavibhāge rāsivinicchayakathā niṭṭhitā.",
     "en": "Thus ends the discourse on the determination of aggregates in the Division of Mental Factors.",
-    "pt": "Assim termina a exposição sobre a determinação dos grupos na classificação dos fatores mentais.",
-    "es": "Así concluye la explicación sobre la determinación de los grupos en la clasificación de los factores mentales."
+    "pt": "Assim termina a exposição sobre a determinação dos grupos na classificação dos cetasikas.",
+    "es": "Así concluye la explicación sobre la determinación de los grupos en la clasificación de los cetasikas."
   },
   {
     "id": 7921,
@@ -4064,7 +4064,7 @@
     "paranum": null,
     "pali": "Iti rāsivīthiṃ ñatvā, labbhamānavasā budho;</p><p rend=\"gathalast\">Tesamevātha yogampi, cittuppādesu dīpaye.",
     "en": "Thus, having known the process of the aggregates, the wise one should then also explain their combination in the arisings of consciousness, in accordance with what is obtainable.",
-    "pt": "Tendo assim conhecido o caminho dos grupos, o sábio, por meio do que é obtido, deve explicar também a associação deles nos surgimentos da mente.",
+    "pt": "Tendo assim conhecido o caminho dos grupos, o sábio, por meio do que é obtido, deve explicar também a associação deles nos surgimentos do citta.",
     "es": "Habiendo conocido así el curso de los grupos, el sabio debe explicar también su combinación en los surgimientos de la mente, según lo que sea posible obtener."
   },
   {
@@ -4101,7 +4101,7 @@
     "pali": "Phassapañcakarāsī ca, jhānapañcakarāsi ca;</p><p rend=\"gathalast\">Indriyaṭṭhakarāsī ca, maggapañcakarāsi ca.",
     "en": "The aggregate of the contact-pentad, the aggregate of the jhāna-pentad, the aggregate of the faculty-octad, and the aggregate of the path-pentad.",
     "pt": "O grupo dos cinco do contato e o grupo dos cinco do jhāna; o grupo das oito faculdades e o grupo dos cinco do caminho.",
-    "es": "El grupo de los cinco del contacto, el grupo de los cinco de la absorción (jhāna), el grupo de las ocho facultades y el grupo de los cinco del camino."
+    "es": "El grupo de los cinco del contacto, el grupo de los cinco del jhāna, el grupo de las ocho facultades y el grupo de los cinco del camino."
   },
   {
     "id": 7930,
@@ -4334,8 +4334,8 @@
     "paranum": null,
     "pali": "Ñāṇaṃ ñāṇaviyuttamhi, hitvā pītiṃ upekkhite;</p><p rend=\"gathalast\">Vedanā parivattento, kāmapuññe ca sesake.",
     "en": "In consciousness dissociated from knowledge, one abandons knowledge; in that accompanied by equanimity, one abandons joy, thus changing the feeling in the remaining types of sense-sphere merit.",
-    "pt": "Abandonando o conhecimento naquilo que é desprovido de conhecimento, abandonando o entusiasmo naquilo que é acompanhado de equanimidade, alterando a sensação nos restantes méritos da esfera dos sentidos.",
-    "es": "En el estado desprovisto de conocimiento, se deja el conocimiento; en el estado de ecuanimidad, se deja el gozo; cambiando la sensación en el resto de los méritos del reino de los sentidos."
+    "pt": "Abandonando o conhecimento naquilo que é desprovido de conhecimento, abandonando o entusiasmo naquilo que é acompanhado de equanimidade, alterando a vedanā nos restantes méritos da esfera dos sentidos.",
+    "es": "En el estado desprovisto de conocimiento, se deja el conocimiento; en el estado de ecuanimidad, se deja el gozo; cambiando la vedanā en el resto de los méritos del reino de los sentidos."
   },
   {
     "id": 7956,
@@ -4389,7 +4389,7 @@
     "pali": "Hitvāppamaññā yojaye, yathājhānamanuttare;</p><p rend=\"gathalast\">Lokuttarindriyañceva, gahetvā viratittayaṃ.",
     "en": "Having abandoned the illimitables, one should apply this according to the jhānas in the supramundane; and having taken up the supramundane faculty and the three abstinences.",
     "pt": "Abandonando as imensuráveis, deve-se combinar de acordo com o jhāna no supramundano, tomando a faculdade supramundana e as três abstenções.",
-    "es": "Dejando las ilimitables, debería aplicarse a lo supramundano según la absorción, tomando la facultad supramundana y las tres abstenciones."
+    "es": "Dejando las ilimitables, debería aplicarse a lo supramundano según el jhāna, tomando la facultad supramundana y las tres abstenciones."
   },
   {
     "id": 7962,
@@ -4406,8 +4406,8 @@
     "paranum": null,
     "pali": "Jhānāni catutālīsa, sukhayuttāni vattare;</p><p rend=\"gathalast\">Upekkhitāni tevīsa, pañcamajjhāne ca sabbathā.",
     "en": "Forty-four jhānas are said to be associated with happiness; twenty-three are accompanied by equanimity, and always so in the fifth jhāna.",
-    "pt": "Diz-se que quarenta e quatro jhanas são associados à felicidade, e vinte e três são acompanhados de equanimidade, no quinto jhāna em todos os aspectos.",
-    "es": "Se dice que hay cuarenta y cuatro absorciones asociadas con la felicidad, y veintitrés asociadas con la ecuanimidad en la quinta absorción de todas las maneras."
+    "pt": "Diz-se que quarenta e quatro jhānas são associados à felicidade, e vinte e três são acompanhados de equanimidade, no quinto jhāna em todos os aspectos.",
+    "es": "Se dice que hay cuarenta y cuatro jhānas asociados con la felicidad, y veintitrés asociadas con la ecuanimidad en el quinto jhāna de todas las maneras."
   },
   {
     "id": 7964,
@@ -4424,8 +4424,8 @@
     "paranum": null,
     "pali": "Appamaññāviratiyo, kāmapuññesu labbhare;</p><p rend=\"gathalast\">Appamaññā rūpajjhāna-catukke ca mahākriye.",
     "en": "The illimitables and the abstinences are obtained in sense-sphere merit; the illimitables are also obtained in the tetrad of form-sphere jhānas and in the great functional consciousness.",
-    "pt": "As imensuráveis e as abstenções são obtidas nos méritos da esfera dos sentidos; as imensuráveis, na tétrade de jhanas da matéria sutil e nas grandes mentes funcionais.",
-    "es": "Las ilimitables y las abstenciones se obtienen en los méritos del reino de los sentidos; las ilimitables se obtienen en las cuatro absorciones del reino de la forma y en las mentes funcionales (mahākriya)."
+    "pt": "As imensuráveis e as abstenções são obtidas nos méritos da esfera dos sentidos; as imensuráveis, na tétrade de jhānas da matéria sutil e nas grandes mentes funcionais.",
+    "es": "Las ilimitables y las abstenciones se obtienen en los méritos del reino de los sentidos; las ilimitables se obtienen en los cuatro jhānas del reino de la forma y en las mentes funcionales (mahākriya)."
   },
   {
     "id": 7966,
@@ -4460,8 +4460,8 @@
     "paranum": null,
     "pali": "Vitakkādittayaṃ paññā, pañca cāniyatā calā;</p><p rend=\"gathalast\">Hānibuddhivasā sesā, na calanti kudācanaṃ.",
     "en": "The triad beginning with applied thought, wisdom, and the five indeterminate factors are unstable, being subject to decline and growth; the remaining ones never waver.",
-    "pt": "A tríade que começa com o pensamento aplicado, a sabedoria e os cinco não-fixos são instáveis; os restantes, devido ao declínio ou crescimento, nunca vacilam.",
-    "es": "La tríada que comienza con el pensamiento aplicado, la sabiduría y los cinco factores no fijos son variables; el resto, debido a la disminución o al entendimiento, nunca varían."
+    "pt": "A tríade que começa com o pensamento aplicado, a paññā e os cinco não-fixos são instáveis; os restantes, devido ao declínio ou crescimento, nunca vacilam.",
+    "es": "La tríada que comienza con el pensamiento aplicado, la paññā y los cinco factores no fijos son variables; el resto, debido a la disminución o al entendimiento, nunca varían."
   },
   {
     "id": 7970,
@@ -4478,8 +4478,8 @@
     "paranum": null,
     "pali": "Bāvīsatividho cettha, saṅgaho anavajjake;</p><p rend=\"gathalast\">Dvayadvayavasā ceva, jhānapañcakatopi ca.",
     "en": "Here in the blameless states, the summary is twenty-twofold: by way of pairs and also from the jhāna-pentad.",
-    "pt": "E aqui, o resumo nos estados irrepreensíveis é de vinte e duas maneiras, por meio de pares e também por meio do grupo de cinco jhanas.",
-    "es": "Aquí, en lo irreprochable, hay un compendio de veintidós tipos, tanto por pares como por el grupo de cinco absorciones."
+    "pt": "E aqui, o resumo nos estados irrepreensíveis é de vinte e duas maneiras, por meio de pares e também por meio do grupo de cinco jhānas.",
+    "es": "Aquí, en lo irreprochable, hay un compendio de veintidós tipos, tanto por pares como por el grupo de cinco jhānas."
   },
   {
     "id": 7972,
@@ -4515,7 +4515,7 @@
     "pali": "Lobhamūlesu paṭhame, phassapañcakarāsi ca;</p><p rend=\"gathalast\">Jhānapañcakarāsī ca, tathevindriyapañcakaṃ.",
     "en": "In the first of the consciousnesses rooted in greed, there are the aggregate of the contact-pentad, the aggregate of the jhāna-pentad, and likewise the faculty-pentad.",
     "pt": "No primeiro dos estados baseados na ganância, há o grupo dos cinco do contato, o grupo dos cinco do jhāna e, da mesma forma, o grupo das cinco faculdades.",
-    "es": "En el primero de los estados basados en la codicia, se encuentran el grupo de los cinco factores que comienzan con el contacto, el grupo de los cinco factores de absorción y asimismo el grupo de las cinco facultades."
+    "es": "En el primero de los estados basados en la codicia, se encuentran el grupo de los cinco factores que comienzan con el contacto, el grupo de los cinco factores de jhāna y asimismo el grupo de las cinco facultades."
   },
   {
     "id": 7976,
@@ -4748,8 +4748,8 @@
     "paranum": null,
     "pali": "Diṭṭhiṃ diṭṭhiviyuttamhi, hitvā pītimupekkhite;</p><p rend=\"gathalast\">Vedanaṃ parivattento, dosamūle ca paṇḍito.",
     "en": "The wise one, having excluded wrong view in the states dissociated from wrong view, and joy in the states accompanied by equanimity, and by substituting the feeling in the aversion-rooted states, should apply the analysis.",
-    "pt": "O sábio, abandonando a visão incorreta naquilo que é desprovido de visão incorreta, abandonando o entusiasmo naquilo que é acompanhado de equanimidade, e alterando a sensação nos baseados na aversão deve combinar.",
-    "es": "El sabio, excluyendo la visión errónea en lo disociado de la visión errónea, y el gozo en el estado de ecuanimidad, cambia la sensación también en los estados basados en el odio."
+    "pt": "O sábio, abandonando a visão incorreta naquilo que é desprovido de visão incorreta, abandonando o entusiasmo naquilo que é acompanhado de equanimidade, e alterando a vedanā nos baseados na aversão deve combinar.",
+    "es": "El sabio, excluyendo la visión errónea en lo disociado de la visión errónea, y el gozo en el estado de ecuanimidad, cambia la vedanā también en los estados basados en el odio."
   },
   {
     "id": 8002,
@@ -4784,7 +4784,7 @@
     "paranum": null,
     "pali": "Cittassa ṭhitiṃ pattāsu, cittassekaggatā pana;</p><p rend=\"gathalast\">Kaṅkhite parihīnāva, indriyādīsu pañcasu.",
     "en": "However, in the doubt-accompanied state, stability of mind and one-pointedness of mind are indeed deficient, as are the five groups beginning with the faculties.",
-    "pt": "Mas a unifocalidade da mente, entre aquelas que alcançaram a estabilidade da mente, é de fato diminuída naquele acompanhado de dúvida, entre as cinco faculdades, etc.",
+    "pt": "Mas a unifocalidade do citta, entre aquelas que alcançaram a estabilidade do citta, é de fato diminuída naquele acompanhado de dúvida, entre as cinco faculdades, etc.",
     "es": "Entre los factores que han alcanzado la estabilidad mental, la unificación de la mente está ausente en el estado de duda dentro de los cinco, como las facultades y otros."
   },
   {
@@ -4821,7 +4821,7 @@
     "pali": "Aṭṭhārasāhetukesu, pañcaviññāṇamānase;</p><p rend=\"gathalast\">Phassapañcakarāsī ca, jhānaṭṭhānadukaṃ tathā.",
     "en": "In the eighteen rootless states, in the five sense-consciousnesses and the mind-element, there are the aggregate of the contact-pentad and likewise the dyad of jhāna-foundations.",
     "pt": "Nos dezoito dhammas sem raiz, na mente das cinco consciências sensoriais, há o grupo dos cinco do contato e, da mesma forma, a díade dos fatores de jhāna.",
-    "es": "En las dieciocho clases de conciencia sin causa, en la conciencia de los cinco sentidos, están el grupo de los cinco factores que comienzan con el contacto y asimismo la pareja de factores de absorción."
+    "es": "En las dieciocho clases de conciencia sin causa, en la conciencia de los cinco sentidos, están el grupo de los cinco factores que comienzan con el contacto y asimismo la pareja de factores de jhāna."
   },
   {
     "id": 8010,
@@ -4874,8 +4874,8 @@
     "paranum": null,
     "pali": "Manodhātuttikāhetu-paṭisandhiyuge pana;</p><p rend=\"gathalast\">Vitakko ca vicāro ca, adhikā jhānarāsiyaṃ.",
     "en": "However, in the mind-element triad and the rootless rebirth-linking pair, initial application and sustained application are additional in the jhāna aggregate.",
-    "pt": "Mas na tríade do elemento mente e no par de renascimentos sem raiz, o pensamento aplicado e o pensamento sustentado são adicionais no grupo do jhāna.",
-    "es": "Sin embargo, en la tríada del elemento mente y en la pareja de renacimientos sin causa, el pensamiento aplicado y el pensamiento sostenido son adicionales en el grupo de absorción."
+    "pt": "Mas na tríade do elemento manas e no par de renascimentos sem raiz, o pensamento aplicado e o pensamento sustentado são adicionais no grupo do jhāna.",
+    "es": "Sin embargo, en la tríada del elemento mente y en la pareja de renacimientos sin causa, el pensamiento aplicado y el pensamiento sostenido son adicionales en el grupo de jhāna."
   },
   {
     "id": 8016,
@@ -4892,8 +4892,8 @@
     "paranum": null,
     "pali": "Sukhasantīraṇe pīti, dutiyāvajjane pana;</p><p rend=\"gathalast\">Vīriyañca samādhiñca, labbhatindriyarāsiyaṃ.",
     "en": "Joy is obtained in the pleasurable investigating consciousness; however, in the mind-door adverting consciousness, energy and concentration are obtained in the faculty aggregate.",
-    "pt": "O entusiasmo na investigação agradável; mas na advertência na porta da mente, a energia e a concentração são obtidas no grupo das faculdades.",
-    "es": "En la investigación acompañada de felicidad está el gozo; pero en la segunda advertencia, el esfuerzo y la concentración se obtienen en el grupo de las facultades."
+    "pt": "O entusiasmo na investigação agradável; mas na advertência na porta da mente, a energia e o samādhi são obtidos no grupo das faculdades.",
+    "es": "En la investigación acompañada de felicidad está el gozo; pero en la segunda advertencia, el esfuerzo y el samādhi se obtienen en el grupo de las facultades."
   },
   {
     "id": 8018,
@@ -4937,7 +4937,7 @@
     "paranum": null,
     "pali": "Iti cetasikavibhāge rāsiyogakathā niṭṭhitā.",
     "en": "Thus, in the Analysis of Mental Factors, the Discourse on the Application of Aggregates is concluded.",
-    "pt": "Assim, na classificação dos fatores mentais, a explicação sobre a combinação dos grupos está concluída.",
+    "pt": "Assim, na classificação dos cetasikas, a explicação sobre a combinação dos grupos está concluída.",
     "es": "Así termina la exposición sobre la asociación de los grupos en el análisis de los estados mentales."
   },
   {
@@ -5108,7 +5108,7 @@
     "paranum": null,
     "pali": "Anavajjā tu sāvajje, sāvajjakānavajjake;</p><p rend=\"gathalast\">Cittuppādamhi nattheva, natthobhayamahetuke.",
     "en": "The blameless are not found in a blameworthy consciousness, nor are the blameworthy in a blameless one. Indeed, in a rootless consciousness, neither is found.",
-    "pt": "Mas os fatores irrepreensíveis no repreensível, e os repreensíveis no irrepreensível, não existem de forma alguma no surgimento da mente; ambos não existem no sem raiz.",
+    "pt": "Mas os fatores irrepreensíveis no repreensível, e os repreensíveis no irrepreensível, não existem de forma alguma no surgimento do citta; ambos não existem no sem raiz.",
     "es": "Los factores irreprochables en lo reprochable, y los reprochables en lo irreprochable no existen en el surgimiento del pensamiento; ambos no existen en lo sin raíz."
   },
   {
@@ -5144,8 +5144,8 @@
     "paranum": null,
     "pali": "Jhānapañcakacittesu, sattasaṭṭhisu niddise;</p><p rend=\"gathalast\">Jhānaṅgayogabhedena, rāsibhedaṃ tahiṃ tahiṃ.",
     "en": "In the sixty-seven consciousnesses of the fivefold jhāna system, one should indicate the division of groups in each case by the distinction in the combination of jhāna factors.",
-    "pt": "Nas sessenta e sete consciências dos cinco jhanas, deve-se indicar, aqui e ali, a divisão dos grupos de acordo com a classificação de sua associação com os fatores do jhāna.",
-    "es": "En los sesenta y siete tipos de conciencia de los cinco jhānas, se debe señalar la división de grupos en cada caso mediante la división de la unión de los factores de absorción."
+    "pt": "Nos sessenta e sete cittas dos cinco jhānas, deve-se indicar, aqui e ali, a divisão dos grupos de acordo com a classificação de sua associação com os fatores do jhāna.",
+    "es": "En los sesenta y siete tipos de conciencia de los cinco jhānas, se debe señalar la división de grupos en cada caso mediante la división de la unión de los factores de jhāna."
   },
   {
     "id": 8046,
@@ -5216,8 +5216,8 @@
     "paranum": null,
     "pali": "Sotāpatitupekkhāsu, parikammādisambhave;</p><p rend=\"gathalast\">Jhānānaṃ tulyapākattā, tappākesu ca labbhare.",
     "en": "In the equanimity-accompanied consciousness of stream-entry, and in the arising of preliminary practice and so on, because of the corresponding result of the jhānas, they are obtained in their resultant consciousnesses as well.",
-    "pt": "Nas equanimidades do Caminho de Entrada na Corrente, etc., na ocorrência da preparação, etc.; por terem resultantes equivalentes aos jhanas, elas também são obtidas em seus resultantes.",
-    "es": "En la ecuanimidad y en el sendero de entrada en la corriente, al surgir los preliminares y demás; debido a que el resultado es igual al de las absorciones, se obtienen en sus resultados."
+    "pt": "Nas equanimidades do Caminho de Entrada na Corrente, etc., na ocorrência da preparação, etc.; por terem resultantes equivalentes aos jhānas, elas também são obtidas em seus resultantes.",
+    "es": "En la ecuanimidad y en el sendero de entrada en la corriente, al surgir los preliminares y demás; debido a que el resultado es igual al de los jhānas, se obtienen en sus resultados."
   },
   {
     "id": 8054,
@@ -5378,7 +5378,7 @@
     "paranum": null,
     "pali": "Cittuppādesu tenetaṃ, vibhattiavibhattikaṃ;</p><p rend=\"gathalast\">Iti sādhu sallakkheyya, sambhavāsambhavaṃ budhoti.",
     "en": "Therefore, in the arisings of consciousness, this is with and without distinction. Thus a wise person should well discern the possible and the impossible.",
-    "pt": "Portanto, essa classificação com e sem divisões nos surgimentos da mente; assim, o sábio deve observar bem a sua ocorrência e não ocorrência.",
+    "pt": "Portanto, essa classificação com e sem divisões nos surgimentos do citta; assim, o sábio deve observar bem a sua ocorrência e não ocorrência.",
     "es": "Por tanto, en los surgimientos de la conciencia, esto es clasificado y no clasificado; así el sabio debería notar bien la posibilidad y la imposibilidad."
   },
   {
@@ -5387,8 +5387,8 @@
     "paranum": null,
     "pali": "Iti cetasikavibhāge rāsisambhavakathā niṭṭhitā.",
     "en": "Thus ends the discussion on the occurrence of the groups in the Analysis of Mental Factors.",
-    "pt": "Assim termina a explicação sobre o surgimento dos grupos na divisão dos fatores mentais.",
-    "es": "Así termina la explicación sobre el surgimiento de los grupos en la clasificación de los factores mentales."
+    "pt": "Assim termina a explicação sobre o surgimento dos grupos na divisão dos cetasikas.",
+    "es": "Así termina la explicación sobre el surgimiento de los grupos en la clasificación de los cetasikas."
   },
   {
     "id": 8073,
@@ -5468,7 +5468,7 @@
     "paranum": null,
     "pali": "Itthaṃ cuddasadhā bhinnā, koṭṭhāsā tu sarūpato;</p><p rend=\"gathalast\">Vibhattā tehi yuttā ca, cittuppādā yathākkamaṃ.",
     "en": "Thus the portions are divided in fourteen ways according to their nature. The arisings of consciousness are classified accordingly and associated with them in sequence.",
-    "pt": "Assim, divididos de quatorze maneiras, os grupos de acordo com sua própria natureza são classificados; e os surgimentos da mente associados a eles, respectivamente.",
+    "pt": "Assim, divididos de quatorze maneiras, os grupos de acordo com sua própria natureza são classificados; e os surgimentos do citta associados a eles, respectivamente.",
     "es": "Así, divididos en catorce formas, las secciones según su propia naturaleza; clasificadas y unidas a ellas están las ocurrencias de la conciencia en orden."
   },
   {
@@ -5783,8 +5783,8 @@
     "paranum": null,
     "pali": "Iti cetasikavibhāge rāsisaṅgahakathā niṭṭhitā.",
     "en": "Thus ends the Discussion on the Summary of Groups in the Analysis of Mental Factors.",
-    "pt": "Assim termina a explicação sobre o compêndio de grupos na divisão dos fatores mentais.",
-    "es": "Así concluye la explicación del resumen de los grupos en el análisis de los factores mentales."
+    "pt": "Assim termina a explicação sobre o compêndio de grupos na divisão dos cetasikas.",
+    "es": "Así concluye la explicación del resumen de los grupos en el análisis de los cetasikas."
   },
   {
     "id": 8117,
@@ -5810,7 +5810,7 @@
     "paranum": null,
     "pali": "16. Cittuppādakathā",
     "en": "16. The Discussion on the Arising of Consciousness.",
-    "pt": "16. Explicação sobre o surgimento da mente.",
+    "pt": "16. Explicação sobre o surgimento do citta.",
     "es": "16.  Explicación del surgimiento de la conciencia (cittuppāda)"
   },
   {
@@ -5828,7 +5828,7 @@
     "paranum": null,
     "pali": "Cittuppādesu dhammānaṃ, iti ñatvā vinicchayaṃ;</p><p rend=\"gathalast\">Cittuppādānamevātha, ñātabbo bhedasaṅgaho.",
     "en": "Having thus known the determination of factors in the arisings of consciousness, one should then understand the summary of the divisions of the arisings of consciousness themselves.",
-    "pt": "Tendo assim conhecido a análise dos estados nos surgimentos da mente; deve-se, então, conhecer a classificação e o compêndio dos próprios surgimentos da mente.",
+    "pt": "Tendo assim conhecido a análise dos estados nos surgimentos do citta; deve-se, então, conhecer a classificação e o compêndio dos próprios surgimentos do citta.",
     "es": "Habiendo conocido así la determinación de los estados en los surgimientos de la conciencia, se debe conocer entonces el resumen de la clasificación de los surgimientos de la conciencia mismos."
   },
   {
@@ -5846,8 +5846,8 @@
     "paranum": null,
     "pali": "Vedanāhārato ceva, hetādhipatito tathā;</p><p rend=\"gathalast\">Jhānindriyamaggabalā, yevāpanapathādito.",
     "en": "From feeling and nutriment, and likewise from root and dominance; from jhāna, faculty, path, and power; and from the way of impulsion and so on.",
-    "pt": "Por meio da sensação e do nutriente, e da mesma forma pela causa e pelo predominante; pelo jhāna, faculdade, caminho, força, e pelas vias dos 'quaisquer outros', etc.",
-    "es": "Por medio de la sensación, el nutrimento, la causa y el predominio; por medio de los factores del jhāna, las facultades, el camino y los poderes; y por medio de los factores misceláneos y las sendas [de acción], etc."
+    "pt": "Por meio da vedanā e do nutriente, e da mesma forma pela causa e pelo predominante; pelo jhāna, faculdade, caminho, força, e pelas vias dos 'quaisquer outros', etc.",
+    "es": "Por medio de la vedanā, el nutrimento, la causa y el predominio; por medio de los factores del jhāna, las facultades, el camino y los poderes; y por medio de los factores misceláneos y las sendas [de acción], etc."
   },
   {
     "id": 8124,
@@ -5864,8 +5864,8 @@
     "paranum": null,
     "pali": "Tattha sukhā ca dukkhā ca, adukkhamasukhāti ca;</p><p rend=\"gathalast\">Tisso ca <b>vedanā</b> vuttā, sambhogatthavisesato.",
     "en": "Therein, pleasant, painful, and neither-painful-nor-pleasant—three feelings are spoken of, specifically with regard to the nature of experience.",
-    "pt": "Entre elas, a agradável, a desagradável e a nem desagradável nem agradável; três sensações são mencionadas devido à distinção no significado da experiência.",
-    "es": "Allí, se han expuesto tres sensaciones: placentera, dolorosa y ni-dolorosa-ni-placentera, según la distinción de la naturaleza de su experiencia."
+    "pt": "Entre elas, a agradável, a desagradável e a nem desagradável nem agradável; três vedanās são mencionadas devido à distinção no significado da experiência.",
+    "es": "Allí, se han expuesto tres vedanās: placentera, dolorosa y ni-dolorosa-ni-placentera, según la distinción de la naturaleza de su experiencia."
   },
   {
     "id": 8126,
@@ -5900,8 +5900,8 @@
     "paranum": null,
     "pali": "Kāyaviññāṇayugaḷe, sukhadukkhā hi vedanā;</p><p rend=\"gathalast\">Somanassaṃ domanassaṃ, iti nāmaṃ labhanti na.",
     "en": "In the pair of body-consciousness, feelings are indeed pleasure and pain; they do not obtain the names 'joy' and 'displeasure'.",
-    "pt": "Pois no par de consciências do corpo, as sensações são de prazer e dor; elas não recebem o nome de alegria e descontentamento.",
-    "es": "En el par de conciencias corporales, las sensaciones son de placer y dolor; estas no reciben el nombre de alegría mental o pesar mental."
+    "pt": "Pois no par de consciências do corpo, as vedanās são de prazer e dor; elas não recebem o nome de alegria e descontentamento.",
+    "es": "En el par de conciencias corporales, las vedanās son de placer y dolor; estas no reciben el nombre de alegría mental o pesar mental."
   },
   {
     "id": 8130,
@@ -5918,8 +5918,8 @@
     "paranum": null,
     "pali": "Aññattha pana sabbattha, sukhā dukkhā ca vedanā;</p><p rend=\"gathalast\">Somanassaṃ domanassaṃ, iti nāmaṃ labhanti ca.",
     "en": "However, in all other cases, pleasant and painful feelings also acquire the names 'joy' and 'displeasure'.",
-    "pt": "Mas em todos os outros casos, as sensações agradáveis e desagradáveis recebem o nome de alegria e descontentamento.",
-    "es": "Pero en todos los demás casos, las sensaciones de placer y dolor reciben los nombres de alegría mental y pesar mental."
+    "pt": "Mas em todos os outros casos, as vedanās agradáveis e desagradáveis recebem o nome de alegria e descontentamento.",
+    "es": "Pero en todos los demás casos, las vedanās de placer y dolor reciben los nombres de alegría mental y pesar mental."
   },
   {
     "id": 8132,
@@ -5936,8 +5936,8 @@
     "paranum": null,
     "pali": "Adukkhi asukhopekkhā, majjhattāti ca vedanā;</p><p rend=\"gathalast\">Pañcapaññāsacittesu, tadaññesu pakāsitā.",
     "en": "The feeling which is neither painful nor pleasant, that is, equanimity or neutrality, is declared in the other fifty-five types of consciousness.",
-    "pt": "A sensação nem desagradável nem agradável, a equanimidade e a sensação neutra são declaradas em cinquenta e cinco mentes, e naquelas diferentes delas.",
-    "es": "La sensación ni-dolorosa-ni-placentera, llamada ecuanimidad o neutralidad, se manifiesta en cincuenta y cinco tipos de conciencia además de las otras mencionadas."
+    "pt": "A vedanā nem desagradável nem agradável, a equanimidade e a vedanā neutra são declaradas em cinquenta e cinco cittas, e naquelas diferentes delas.",
+    "es": "La vedanā ni-dolorosa-ni-placentera, llamada ecuanimidad o neutralidad, se manifiesta en cincuenta y cinco tipos de conciencia además de las otras mencionadas."
   },
   {
     "id": 8134,
@@ -6009,7 +6009,7 @@
     "pali": "Sukhayuttā tu tesaṭṭhi, dukkhayuttā tayo tahiṃ;</p><p rend=\"gathalast\">Adukkhamasukhayuttā, pañcapaññāsupekkhakā.",
     "en": "Sixty-three are associated with pleasure, and three therein with pain; fifty-five are associated with neither-painful-nor-pleasant feeling, that is, with equanimity.",
     "pt": "Mas sessenta e três são associadas ao prazer, três são associadas à dor ali; cinquenta e cinco são associadas ao nem desagradável nem agradável, sendo equânimes.",
-    "es": "Sesenta y tres están asociados con la felicidad, tres allí con el sufrimiento; cincuenta y cinco son ni-sufrimiento-ni-felicidad, asociados con la ecuanimidad."
+    "es": "Sesenta y tres están asociados con la felicidad, tres allí con el dukkha; cincuenta y cinco son ni-sufrimiento-ni-felicidad, asociados con la ecuanimidad."
   },
   {
     "id": 8142,
@@ -6026,8 +6026,8 @@
     "paranum": null,
     "pali": "Ojaṭṭhamakarūpañca, vedanaṃ sandhimānasaṃ;</p><p rend=\"gathalast\">Nāmarūpañca kamato, āharantīti desitā.",
     "en": "Material form with nutritive essence as its eighth constituent, feeling, rebirth-linking consciousness, and name-and-form—these, in order, they nourish. Thus it has been taught.",
-    "pt": "A forma material que tem a essência nutritiva como oitava, a sensação, a mente de renascimento; e a mente-e-matéria, respectivamente, são ensinadas como 'nutrientes'.",
-    "es": "Se enseña que el grupo octavo del cual la esencia nutritiva es el octavo, la sensación, la mente de reconexión y el nombre-y-forma son traídos sucesivamente."
+    "pt": "A forma material que tem a essência nutritiva como oitava, a vedanā, a mente de renascimento; e a mente-e-matéria, respectivamente, são ensinadas como 'nutrientes'.",
+    "es": "Se enseña que el grupo octavo del cual la esencia nutritiva es el octavo, la vedanā, la mente de reconexión y el nombre-y-forma son traídos sucesivamente."
   },
   {
     "id": 8144,
@@ -6062,7 +6062,7 @@
     "paranum": null,
     "pali": "Cittuppādesu sabbattha,</p><p rend=\"gatha2\">Āhārārūpino tayo;</p><p rend=\"gatha3\">Kabaḷīkāro āhāro,</p><p rend=\"gathalast\">Kāme kāyānupālako.",
     "en": "In all occurrences of consciousness, three nutriments are immaterial. The nutriment of edible food is the preserver of the body in the sense-sphere.",
-    "pt": "Em toda parte nos surgimentos da mente, há três nutrientes imateriais; o nutriente do alimento comestível é o preservador do corpo na esfera dos sentidos.",
+    "pt": "Em toda parte nos surgimentos do citta, há três nutrientes imateriais; o nutriente do alimento comestível é o preservador do corpo na esfera dos sentidos.",
     "es": "En todos los surgimientos de la mente, hay tres nutriments inmateriales; el alimento material es el preservador del cuerpo en la esfera de los sentidos."
   },
   {
@@ -6098,7 +6098,7 @@
     "paranum": null,
     "pali": "Kusalākusalā hetū, tayo abyākatāti ca;</p><p rend=\"gathalast\">Navadvādasadhā tattha, vipākakriyabhedato.",
     "en": "The roots are wholesome and unwholesome; three are also indeterminate. Therein, by the distinction between resultant and functional, they are of nine and twelve kinds.",
-    "pt": "As raízes benéficas e não benéficas, e três indeterminadas; entre elas, há nove e doze tipos pela divisão de resultantes e funcionais.",
+    "pt": "As raízes kusala e akusala, e três indeterminadas; entre elas, há nove e doze tipos pela divisão de resultantes e funcionais.",
     "es": "Las raíces son benéficos, no benéficos e indeterminadas; se dividen en nueve y doce según la distinción de resultantes y funcionales."
   },
   {
@@ -6206,7 +6206,7 @@
     "paranum": null,
     "pali": "Chando cittañca vīriyaṃ, vīmaṃsāti catubbidhā;</p><p rend=\"gathalast\">Sahajātādhipā dhammā, vuttā<b>dhipatayo</b> siyuṃ.",
     "en": "Intention, consciousness, energy, and investigation—these four are conditions of conascent dominance; they are said to be the dominants.",
-    "pt": "Desejo, consciência, energia e investigação são os quatro tipos; estes estados predominantes conascentes são chamados de predominantes.",
+    "pt": "Desejo, citta, energia e investigação são os quatro tipos; estes estados predominantes conascentes são chamados de predominantes.",
     "es": "El deseo, la mente, la energía y la investigación son de cuatro clases; estos estados predominantes coexistentes se denominan factores de predominio."
   },
   {
@@ -6458,8 +6458,8 @@
     "paranum": null,
     "pali": "Vedanādivasenevaṃ, ñatvā bhedaṃ catubbidhaṃ;</p><p rend=\"gathalast\"><b>Jhānindriyamaggabala</b>-vasenāpi vibhāvaye.",
     "en": "Having thus known the fourfold distinction by way of feeling and so on, one should also analyze consciousness by way of the jhāna factors, faculties, path factors, and powers.",
-    "pt": "Tendo assim conhecido a divisão quádrupla por meio da sensação e demais, deve-se também explicá-la por meio do jhāna, das faculdades, dos fatores do caminho e dos poderes.",
-    "es": "Habiendo conocido así la división de cuatro clases por medio de la sensación y otros, uno también debe explicarla por medio del Jhana, las facultades, el camino y los poderes."
+    "pt": "Tendo assim conhecido a divisão quádrupla por meio da vedanā e demais, deve-se também explicá-la por meio do jhāna, das faculdades, dos fatores do caminho e dos poderes.",
+    "es": "Habiendo conocido así la división de cuatro clases por medio de la vedanā y otros, uno también debe explicarla por medio del Jhana, las facultades, el camino y los poderes."
   },
   {
     "id": 8192,
@@ -6476,7 +6476,7 @@
     "paranum": null,
     "pali": "Vitakkaheṭṭhimaṃ jhānaṃ, manoparaṃ manindriyaṃ;</p><p rend=\"gathalast\">Hetuparañca maggaṅgaṃ, balaṃ vīriyapacchimaṃ.",
     "en": "The analysis of jhāna factors begins with initial application; the faculties considered are those up to the mind-faculty; path factors are absent in rootless consciousnesses; and powers are absent in those without energy.",
-    "pt": "O jhāna tem o pensamento aplicado como limite inferior; a faculdade da mente tem a mente como limite superior; o fator do caminho tem a causa como superior; o poder tem a energia como o último.",
+    "pt": "O jhāna tem o pensamento aplicado como limite inferior; a faculdade do manas tem o manas como limite superior; o fator do caminho tem a causa como superior; o poder tem a energia como o último.",
     "es": "El pensamiento aplicado es el factor inferior del Jhana, la facultad de la mente es la principal de las facultades, la raíz es el factor del camino y la energía es el último de los poderes."
   },
   {
@@ -6513,7 +6513,7 @@
     "pali": "Aṭṭha rūpindriyānettha, agayhanteva sabbathā;</p><p rend=\"gathalast\">Maggindriyabalaṭṭhesu, samādhi ca na kaṅkhite.",
     "en": "Herein, the eight material faculties are not included at all. In the analysis of path factors, faculties, and powers, the inclusion of concentration is not in doubt.",
     "pt": "Aqui, as oito faculdades físicas não são de forma alguma consideradas; e entre os fatores do caminho, faculdades e poderes, a concentração não é posta em dúvida.",
-    "es": "Las ocho facultades materiales no se incluyen aquí de ninguna manera; en los factores del camino, las facultades y los poderes, no se duda de la concentración."
+    "es": "Las ocho facultades materiales no se incluyen aquí de ninguna manera; en los factores del camino, las facultades y los poderes, no se duda del samādhi."
   },
   {
     "id": 8198,
@@ -6530,8 +6530,8 @@
     "paranum": null,
     "pali": "Kāmapuññesvaniyatā, viratīpi anuddhatā;</p><p rend=\"gathalast\">Paññānuttaracittesu, indriyattayabhājitā.",
     "en": "The abstinences are unfixed in sense-sphere meritorious consciousness; in the supramundane consciousnesses, they are reckoned as a triad of faculties.",
-    "pt": "No mérito da esfera dos sentidos, as abstenções são indefinidas e não destacadas; nas mentes supramundanas, a sabedoria é dividida em três faculdades.",
-    "es": "En los méritos de la esfera de los sentidos, las abstinencias son indefinidas, al igual que la ausencia de agitación; la sabiduría en las conciencias insuperables se divide en tres facultades."
+    "pt": "No mérito da esfera dos sentidos, as abstenções são indefinidas e não destacadas; nos cittas supramundanos, a paññā é dividida em três faculdades.",
+    "es": "En los méritos de la esfera de los sentidos, las abstinencias son indefinidas, al igual que la ausencia de agitación; la paññā en las conciencias insuperables se divide en tres facultades."
   },
   {
     "id": 8200,
@@ -6548,7 +6548,7 @@
     "paranum": null,
     "pali": "Sesā vuttānusārena, labbhamānajjhānādikā;</p><p rend=\"gathalast\">Tehi yuttā ca viññeyyā, cittuppādā yathākkamaṃ.",
     "en": "The remaining obtainable factors, such as the jhāna factors, should be understood according to what has been said, and the occurrences of consciousness should be known as associated with them, respectively.",
-    "pt": "Os restantes, tais como jhāna e outros, que são obtidos de acordo com o que foi dito; os surgimentos de consciência associados a eles devem ser compreendidos respectivamente.",
+    "pt": "Os restantes, tais como jhāna e outros, que são obtidos de acordo com o que foi dito; os surgimentos de citta associados a eles devem ser compreendidos respectivamente.",
     "es": "Los restantes, siguiendo lo dicho, son aquellos en los que se obtienen los jhanas y demás; vinculados con ellos, deben conocerse los surgimientos de la mente en su orden respectivo."
   },
   {
@@ -6566,7 +6566,7 @@
     "paranum": null,
     "pali": "Somanassayuttā kāme, lokuttaramahaggate;</p><p rend=\"gathalast\">Paṭhamajjhānacittā ca, pañcajhānaṅgikā matā.",
     "en": "The sense-sphere consciousnesses associated with joy, and the sublime and supramundane consciousnesses of the first jhāna, are considered to have five jhāna factors.",
-    "pt": "Aqueles associados à alegria na esfera dos sentidos, no supramundano, no sublime, e as mentes do primeiro jhāna, são considerados como tendo cinco fatores do jhāna.",
+    "pt": "Aqueles associados à alegria na esfera dos sentidos, no supramundano, no sublime, e os cittas do primeiro jhāna, são considerados como tendo cinco fatores do jhāna.",
     "es": "Los estados mentales asociados con la alegría en la esfera sensorial, los supramundanos, los sublimes y las mentes del primer jhana se consideran poseedores de los cinco factores del jhana."
   },
   {
@@ -6602,7 +6602,7 @@
     "paranum": null,
     "pali": "Jhānaṅgattayasaṃyuttā, tatiyajjhānamānasā;</p><p rend=\"gathalast\">Catutthapañcamāruppā, jhānaṅgadvayayogino.",
     "en": "The minds of the third jhāna are associated with three jhāna factors; the consciousnesses of the fourth and fifth jhānas and the formless sphere are associated with two jhāna factors.",
-    "pt": "As mentes do terceiro jhāna são associadas a três fatores do jhāna; o quarto, o quinto e os jhanas imateriais são associados a dois fatores do jhāna.",
+    "pt": "As mentes do terceiro jhāna são associadas a três fatores do jhāna; o quarto, o quinto e os jhānas imateriais são associados a dois fatores do jhāna.",
     "es": "Las mentes del tercer jhana están dotadas de tres factores del jhana; las del cuarto y quinto jhana y las inmateriales poseen dos factores del jhana."
   },
   {
@@ -6620,7 +6620,7 @@
     "paranum": null,
     "pali": "Pañcaviññāṇayugaḷe, jhānaṅgaṃ natthi kiñcipi;</p><p rend=\"gathalast\">Itthaṃ jhānānaṃ bhedena, <b>pañcadhā</b> mānasā ṭhitā.",
     "en": "In the five pairs of sense-consciousness there is no jhāna factor at all. Thus, by the distinction of jhānas, minds are established in five ways.",
-    "pt": "No duplo conjunto da quíntupla consciência sensorial, não há nenhum fator do jhāna; assim, pela divisão dos jhanas, as mentes se estabelecem de cinco maneiras.",
+    "pt": "No duplo conjunto da quíntupla consciência sensorial, não há nenhum fator do jhāna; assim, pela divisão dos jhānas, as mentes se estabelecem de cinco maneiras.",
     "es": "En los cinco pares de consciencia sensorial no existe factor del jhana alguno; así, mediante la distinción de los jhanas, las mentes se clasifican en cinco tipos."
   },
   {
@@ -6728,7 +6728,7 @@
     "paranum": null,
     "pali": "Paṭhamānuttaraṃ jhānaṃ, aṭṭhamaggaṅgikaṃ mataṃ;</p><p rend=\"gathalast\">Sattamaggaṅgikaṃ nāma, sesaṃ jhānamanuttaraṃ.",
     "en": "The first supramundane jhāna is considered to have eight path factors; the remaining supramundane jhānas are said to have seven path factors.",
-    "pt": "O primeiro jhāna supramundano é considerado como tendo oito fatores do caminho; os restantes jhanas supramundanos são chamados de sete fatores do caminho.",
+    "pt": "O primeiro jhāna supramundano é considerado como tendo oito fatores do caminho; os restantes jhānas supramundanos são chamados de sete fatores do caminho.",
     "es": "El primer jhana insuperable se considera que tiene ocho factores del camino; los restantes jhanas insuperables se denominan de siete factores del camino."
   },
   {
@@ -6746,7 +6746,7 @@
     "paranum": null,
     "pali": "Lokiyaṃ paṭhamaṃ jhānaṃ, tathā kāme tihetukaṃ;</p><p rend=\"gathalast\">Pañcamaggaṅgikā nāma, cittuppādā pakāsitā.",
     "en": "The mundane first jhāna, and likewise the triple-rooted sense-sphere consciousnesses, are proclaimed as arisings of mind having five path factors.",
-    "pt": "O primeiro jhāna mundano, e da mesma forma o de três raízes na esfera dos sentidos; esses surgimentos de consciência são declarados como tendo cinco fatores do caminho.",
+    "pt": "O primeiro jhāna mundano, e da mesma forma o de três raízes na esfera dos sentidos; esses surgimentos de citta são declarados como tendo cinco fatores do caminho.",
     "es": "El primer jhana mundano, así como los de la esfera sensorial con tres raíces, se declaran como surgimientos de la mente con cinco factores del camino."
   },
   {
@@ -6764,7 +6764,7 @@
     "paranum": null,
     "pali": "Sesaṃ mahaggataṃ jhānaṃ, sampayuttā ca diṭṭhiyā;</p><p rend=\"gathalast\">Ñāṇena vippayuttā ca, catumaggaṅgikā matā.",
     "en": "The remaining sublime jhānas, consciousness associated with wrong view, and consciousness dissociated from knowledge are considered to have four path factors.",
-    "pt": "Os restantes jhanas sublimes, aqueles associados à visão incorreta, e aqueles dissociados do conhecimento, são considerados como tendo quatro fatores do caminho.",
+    "pt": "Os restantes jhānas sublimes, aqueles associados à visão incorreta, e aqueles dissociados do conhecimento, são considerados como tendo quatro fatores do caminho.",
     "es": "Los restantes jhanas sublimes, los asociados con la visión errónea y los disociados del conocimiento, se consideran de cuatro factores del camino."
   },
   {
@@ -6899,8 +6899,8 @@
     "paranum": null,
     "pali": "Iti cetasikavibhāge cittuppādakathā niṭṭhitā.",
     "en": "Thus ends the Discussion on the Arising of Consciousness in the Analysis of Mental Factors.",
-    "pt": "Assim termina a exposição sobre o surgimento da consciência na classificação dos fatores mentais.",
-    "es": "Así concluye la explicación de los surgimientos de la mente en la clasificación de los factores mentales."
+    "pt": "Assim termina a exposição sobre o surgimento do citta na classificação dos cetasikas.",
+    "es": "Así concluye la explicación de los surgimientos de la mente en la clasificación de los cetasikas."
   },
   {
     "id": 8241,
@@ -6980,8 +6980,8 @@
     "paranum": null,
     "pali": "Vedanā vedanākkhandho, cakkhusamphassajādikā;</p><p rend=\"gathalast\">Saññā ca saññākkhandhoti, chabbidhāpi pakāsitā.",
     "en": "Feeling born of eye-contact and so on is the feeling aggregate; and perception is the perception aggregate. Both are declared to be sixfold.",
-    "pt": "A sensação é o agregado da sensação, surgindo do contato visual e demais; e a percepção é o agregado da percepção; ambos são declarados como sendo de seis tipos.",
-    "es": "La sensación es el agregado de la sensación, que nace del contacto visual y otros; y la percepción es el agregado de la percepción: ambos se declaran de seis tipos."
+    "pt": "A vedanā é o agregado da vedanā, surgindo do contato visual e demais; e a saññā é o agregado da saññā; ambos são declarados como sendo de seis tipos.",
+    "es": "La vedanā es el agregado de la vedanā, que nace del contacto visual y otros; y la saññā es el agregado de la saññā: ambos se declaran de seis tipos."
   },
   {
     "id": 8250,
@@ -6998,7 +6998,7 @@
     "paranum": null,
     "pali": "Saṅkhārakkhandhanāmena, sesā cetasikā matā;</p><p rend=\"gathalast\">Vuttā viññāṇakāyā cha, viññāṇakkhandhanāmato.",
     "en": "The remaining mental factors are considered the formations aggregate; the six bodies of consciousness are called the consciousness aggregate.",
-    "pt": "Sob o nome de agregado das formações mentais, os restantes fatores mentais são conhecidos; os seis grupos de consciência são mencionados sob o nome de agregado da consciência.",
+    "pt": "Sob o nome de agregado das formações mentais, os restantes cetasikas são conhecidos; os seis grupos de consciência são mencionados sob o nome de agregado da consciência.",
     "es": "Los restantes factores mentales se consideran bajo el nombre de agregado de las formaciones; los seis grupos de consciencia se mencionan bajo el nombre de agregado de la consciencia."
   },
   {
@@ -7052,7 +7052,7 @@
     "paranum": null,
     "pali": "Sabbe cetasikā dhammā, dhammāyatanasaṅgahā;</p><p rend=\"gathalast\">Dhammadhātūti ca vuttā, dvipaññāsāpi sabbathā.",
     "en": "All fifty-two mental factors are included in the dhamma-base and are also called the dhamma-element.",
-    "pt": "Todos os fatores mentais estão incluídos na base dos objetos mentais; e eles são chamados de elemento dos objetos mentais, todos os cinquenta e dois inteiramente.",
+    "pt": "Todos os cetasikas estão incluídos na base dos objetos mentais; e eles são chamados de elemento dos objetos mentais, todos os cinquenta e dois inteiramente.",
     "es": "Todos los factores mentales se incluyen en la base de los dhammas y se denominan elemento de los dhammas; son cincuenta y dos en total de todas las maneras."
   },
   {
@@ -7394,8 +7394,8 @@
     "paranum": null,
     "pali": "Itthaṃ kilesavatthūni, <b>kilesā</b>ti pakāsitā;</p><p rend=\"gathalast\">Dasete tu samānāva, parato ca sarūpato.",
     "en": "Thus the bases of defilements are declared as defilements; these ten are similar both in their own nature and in relation to others.",
-    "pt": "Assim, as bases das impurezas são proclamadas como impurezas. Estas dez são iguais, tanto em relação às outras quanto por sua própria natureza.",
-    "es": "Así, las bases de las impurezas se exponen como impurezas; estas diez son iguales tanto en su clasificación posterior como en su propia naturaleza."
+    "pt": "Assim, as bases das kilesas são proclamadas como kilesas. Estas dez são iguais, tanto em relação às outras quanto por sua própria natureza.",
+    "es": "Así, las bases de las kilesas se exponen como kilesas; estas diez son iguales tanto en su clasificación posterior como en su propia naturaleza."
   },
   {
     "id": 8296,
@@ -7430,8 +7430,8 @@
     "paranum": null,
     "pali": "Taṇhā māno ca diṭṭhi ca, diṭṭhi taṇhā ca <b>nissayā</b>.",
     "en": "Craving, conceit, and view; and view and craving are supports.",
-    "pt": "O desejo, o orgulho e a visão incorreta; a visão incorreta e o desejo são os apoios.",
-    "es": "El deseo, el orgullo y el punto de vista; el punto de vista y el deseo son los apoyos."
+    "pt": "A taṇhā, o orgulho e a visão incorreta; a visão incorreta e a taṇhā são os apoios.",
+    "es": "La taṇhā, el orgullo y el punto de vista; el punto de vista y la taṇhā son los apoyos."
   },
   {
     "id": 8300,
@@ -7646,8 +7646,8 @@
     "paranum": null,
     "pali": "Yesu saññācittadiṭṭhi-vipallāsā yathākkamaṃ;</p><p rend=\"gathalast\">Subhaṃ sukhaṃ niccamattā, iti dvādasadhā ṭhitā.",
     "en": "Wherein the distortions of perception, thought, and view occur sequentially, regarding things as beautiful, pleasant, permanent, and self—thus they are established in twelve ways.",
-    "pt": "Nos quais as distorções da percepção, da mente e da visão incorreta, respectivamente, como o belo, o prazeroso, o permanente e o eu, permanecem de doze maneiras.",
-    "es": "En los cuales las perversiones de la percepción, de la mente y de la visión, respectivamente; como lo bello, lo placentero, lo permanente y el yo, se establecen de doce maneras."
+    "pt": "Nos quais as distorções da saññā, do citta e da visão incorreta, respectivamente, como o belo, o prazeroso, o permanente e o eu, permanecem de doze maneiras.",
+    "es": "En los cuales las perversiones de la saññā, de la mente y de la visión, respectivamente; como lo bello, lo placentero, lo permanente y el yo, se establecen de doce maneras."
   },
   {
     "id": 8324,
@@ -7664,8 +7664,8 @@
     "paranum": null,
     "pali": "Tattha kāye vedanāsu, citte dhammesu cakkamā;</p><p rend=\"gathalast\">Asubhaṃ dukkhamaniccamanattāti upaṭṭhitā.",
     "en": "Therein, regarding the body, feelings, mind, and phenomena respectively, mindfulness is established on them as foul, suffering, impermanent, and non-self.",
-    "pt": "Ali, no corpo, nas sensações, na mente e nos dhammas mentais, respectivamente, estabelece-se o não-belo, o sofrimento, o impermanente e o não-eu.",
-    "es": "Allí, en el cuerpo, en las sensaciones, en la mente y en los objetos mentales, en orden; lo impuro, el sufrimiento, lo impermanente y el no-yo, se hacen presentes."
+    "pt": "Ali, no corpo, nas vedanās, no citta e nos dhammas mentais, respectivamente, estabelece-se o não-belo, o dukkha, o impermanente e o não-eu.",
+    "es": "Allí, en el cuerpo, en las vedanās, en la mente y en los objetos mentales, en orden; lo impuro, el dukkha, lo impermanente y el no-yo, se hacen presentes."
   },
   {
     "id": 8326,
@@ -7700,8 +7700,8 @@
     "paranum": null,
     "pali": "Cattāro <b>satipaṭṭhānā,</b> kāyānupassanādayo;</p><p rend=\"gathalast\">Iti vuttā panekāva, sammāsati mahesinā.",
     "en": "The four foundations of mindfulness, beginning with contemplation of the body, are so called; but they are just one, spoken of by the Great Sage as Right Mindfulness.",
-    "pt": "Os quatro estabelecimentos da atenção plena, começando com a contemplação do corpo, são assim descritos; mas eles são apenas uma única atenção plena correta, conforme ensinado pelo Grande Sábio.",
-    "es": "Los cuatro fundamentos de la atención plena, comenzando con la contemplación del cuerpo; así han sido expuestos, pero la atención plena correcta es una sola según el Gran Sabio."
+    "pt": "Os quatro estabelecimentos da sati, começando com a contemplação do corpo, são assim descritos; mas eles são apenas uma única sati correta, conforme ensinado pelo Grande Sábio.",
+    "es": "Los cuatro fundamentos de la sati, comenzando con la contemplación del cuerpo; así han sido expuestos, pero la sati correcta es una sola según el Gran Sabio."
   },
   {
     "id": 8330,
@@ -7754,7 +7754,7 @@
     "paranum": null,
     "pali": "Chando ca vīriyaṃ cittaṃ, vīmaṃsāti ca tādinā;</p><p rend=\"gathalast\">Cattāro <b>iddhipādā</b>ti, vibhattā caturādhipā.",
     "en": "Desire, energy, mind, and investigation—these are distinguished by the Such One as the four bases of spiritual power, the four dominant factors.",
-    "pt": "O desejo, a energia, a mente e a investigação: estes são os quatro caminhos para o poder espiritual, divididos pelo Compassivo como os quatro fatores predominantes.",
+    "pt": "O desejo, a energia, o citta e a investigação: estes são os quatro caminhos para o poder espiritual, divididos pelo Compassivo como os quatro fatores predominantes.",
     "es": "El deseo, la energía, la mente y la investigación, según el Tal; son las cuatro bases del poder, clasificadas como cuatro predominantes."
   },
   {
@@ -7772,8 +7772,8 @@
     "paranum": null,
     "pali": "Saddhindriyañca vīriyaṃ, sati ceva samādhi ca;</p><p rend=\"gathalast\">Paññindriyañca pañceva, bodhipakkhiyasaṅgahe.",
     "en": "Faith, energy, mindfulness, concentration, and wisdom—these five are in the compendium of the qualities pertaining to enlightenment.",
-    "pt": "A faculdade da fé, a energia, a atenção plena, a concentração e a faculdade da sabedoria: estas são as cinco na compilação dos fatores que contribuem para a iluminação.",
-    "es": "La facultad de la fe, la energía, la atención plena y la concentración; y la facultad de la sabiduría, estas cinco están en el compendio de los factores de la iluminación."
+    "pt": "A faculdade da fé, a energia, a sati, o samādhi e a faculdade da paññā: estas são as cinco na compilação dos fatores que contribuem para a iluminação.",
+    "es": "La facultad de la fe, la energía, la sati y el samādhi; y la facultad de la paññā, estas cinco están en el compendio de los factores de la iluminación."
   },
   {
     "id": 8338,
@@ -7808,8 +7808,8 @@
     "paranum": null,
     "pali": "Satī ca dhammavicayo, tathā vīriyapītiyo;</p><p rend=\"gathalast\">Passaddhi ca samādhi ca, upekkhāti ca tādinā.",
     "en": "Mindfulness, investigation of phenomena, as well as energy and rapture; tranquility, concentration, and equanimity—thus taught by the Such One.",
-    "pt": "A atenção plena, a investigação dos dhammas, bem como a energia, o êxtase, a tranquilidade, a concentração e a equanimidade: assim, pelo Compassivo...",
-    "es": "La atención plena, la investigación de los dhammas, la energía y el arrobo; la tranquilidad, la concentración y la ecuanimidad, según el Tal."
+    "pt": "A atenção plena, a investigação dos dhammas, bem como a energia, o êxtase, a tranquilidade, o samādhi e a equanimidade: assim, pelo Compassivo...",
+    "es": "La atención plena, la investigación de los dhammas, la energía y el arrobo; la tranquilidad, el samādhi y la ecuanimidad, según el Tal."
   },
   {
     "id": 8342,
@@ -7844,8 +7844,8 @@
     "paranum": null,
     "pali": "Sammādiṭṭhi ca saṅkappo, vāyāmo viratittayaṃ;</p><p rend=\"gathalast\">Sammāsati samādhī ca, <b>maggo</b> aṭṭhaṅgiko mato.",
     "en": "Right view and intention, effort, the three abstinences, right mindfulness, and concentration—this is considered the Eightfold Path.",
-    "pt": "A visão correta, o pensamento correto, o esforço correto, as três abstenções, a atenção plena correta e a concentração correta: este é conhecido como o caminho óctuplo.",
-    "es": "La visión correcta, la intención, el esfuerzo y las tres abstinencias; la atención plena correcta y la concentración, se conoce como el óctuple sendero."
+    "pt": "A visão correta, o pensamento correto, o esforço correto, as três abstenções, a sati correta e o samādhi correto: este é conhecido como o caminho óctuplo.",
+    "es": "La visión correcta, la intención, el esfuerzo y las tres abstinencias; la sati correcta y el samādhi, se conoce como el óctuple sendero."
   },
   {
     "id": 8346,
@@ -7880,8 +7880,8 @@
     "paranum": null,
     "pali": "Navadhā vīriyaṃ vuttaṃ, chasu rāsīsu pañcasu;</p><p rend=\"gathalast\">Aṭṭhadhā sati sesā tu, samānapadarāsikā.",
     "en": "Energy is said to be ninefold, in five of the six groups. Mindfulness is eightfold. The remaining factors have similar bases in the groups.",
-    "pt": "A energia é dita ser de nove tipos em seis grupos; a atenção plena é de oito tipos em cinco grupos; os restantes pertencem a grupos de termos semelhantes.",
-    "es": "La energía se dice que es de nueve tipos en seis grupos; la atención plena de ocho tipos en cinco grupos; los restantes están en grupos de términos iguales."
+    "pt": "A energia é dita ser de nove tipos em seis grupos; a sati é de oito tipos em cinco grupos; os restantes pertencem a grupos de termos semelhantes.",
+    "es": "La energía se dice que es de nueve tipos en seis grupos; la sati de ocho tipos en cinco grupos; los restantes están en grupos de términos iguales."
   },
   {
     "id": 8350,
@@ -7898,8 +7898,8 @@
     "paranum": null,
     "pali": "Pañcasveva tu paññā ca, samādhi caturāsiko;</p><p rend=\"gathalast\">Saddhā dvīsu vibhattāti, pañcete <b>savibhattikā</b>.",
     "en": "Wisdom is in five groups, and concentration is in four. Faith is distinguished as being in two. These five are thus classified.",
-    "pt": "A sabedoria está em cinco grupos, a concentração em quatro grupos, e a fé está dividida em dois; estes cinco são classificados com suas divisões.",
-    "es": "La sabiduría en cinco, y la concentración en cuatro grupos; la fe se divide en dos; estos cinco son los que están divididos."
+    "pt": "A paññā está em cinco grupos, o samādhi em quatro grupos, e a fé está dividida em dois; estes cinco são classificados com suas divisões.",
+    "es": "La paññā en cinco, y el samādhi en cuatro grupos; la fe se divide en dos; estos cinco son los que están divididos."
   },
   {
     "id": 8352,
@@ -7916,7 +7916,7 @@
     "paranum": null,
     "pali": "Navā <b>vibhattikā</b> sesā, chando cittamathāparaṃ;</p><p rend=\"gathalast\">Pīti passaddhipekkhā ca, saṅkappo viratittayaṃ.",
     "en": "The remaining nine are classified: desire, mind, and then rapture, tranquility, equanimity, intention, and the three abstinences.",
-    "pt": "Os nove restantes não possuem divisões adicionais: o desejo, a mente, e também o êxtase, a tranquilidade, a equanimidade, o pensamento correto e as três abstenções.",
+    "pt": "Os nove restantes não possuem divisões adicionais: o desejo, o citta, e também a pīti, a tranquilidade, a equanimidade, o pensamento correto e as três abstenções.",
     "es": "Los nueve restantes no están divididos: el deseo, la mente, además del arrobo, la tranquilidad, la ecuanimidad, la intención y las tres abstinencias."
   },
   {
@@ -8015,8 +8015,8 @@
     "paranum": null,
     "pali": "Iti cetasikavibhāge diṭṭhisaṅgahakathā niṭṭhitā.",
     "en": "Thus ends the discourse on the summary of views in the Analysis of Mental Factors.",
-    "pt": "Assim termina a explicação sobre a compilação das visões na classificação dos fatores mentais.",
-    "es": "Así termina el discurso sobre el compendio de visiones en la clasificación de los factores mentales."
+    "pt": "Assim termina a explicação sobre a compilação das visões na classificação dos cetasikas.",
+    "es": "Así termina el discurso sobre el compendio de visiones en la clasificación de los cetasikas."
   },
   {
     "id": 8365,
@@ -8033,8 +8033,8 @@
     "paranum": null,
     "pali": "Niṭṭhito ca sabbathāpi cetasikavibhāgo.",
     "en": "And the Analysis of Mental Factors is now altogether complete.",
-    "pt": "E assim está totalmente concluída a classificação dos fatores mentais.",
-    "es": "Y se concluye de todas las formas la clasificación de los factores mentales."
+    "pt": "E assim está totalmente concluída a classificação dos cetasikas.",
+    "es": "Y se concluye de todas las formas la clasificación de los cetasikas."
   },
   {
     "id": 8367,
@@ -8564,8 +8564,8 @@
     "paranum": null,
     "pali": "Cittaṃ sahajarūpānaṃ, kāyassa gamanādisu;</p><p rend=\"gathalast\">Santhambhanasandhāraṇacalanassa tu paccayo.",
     "en": "Mind is a condition for its co-nascent material phenomena, and for the stiffening, supporting, and moving of the body in activities such as walking.",
-    "pt": "A mente é a condição para a rigidez, sustentação e movimento da matéria co-nascida no andar e em outras ações do corpo.",
-    "es": "La conciencia es la condición para la materia que surge con ella en el caminar y demás movimientos del cuerpo, para su fortalecimiento, soporte y movimiento."
+    "pt": "O citta é a condição para a rigidez, sustentação e movimento da matéria co-nascida no andar e em outras ações do corpo.",
+    "es": "El citta es la condición para la materia que surge con ella en el caminar y demás movimientos del cuerpo, para su fortalecimiento, soporte y movimiento."
   },
   {
     "id": 8426,
@@ -8600,7 +8600,7 @@
     "paranum": null,
     "pali": "Tathā cittasamuṭṭhino, vacīghosappavattiyaṃ;</p><p rend=\"gathalast\">Upādinnarūpakāyaghaṭṭanassa tu paccayo.",
     "en": "Likewise, that which has arisen from mind is a condition for the friction within the clung-to material body that occurs in the production of the sound of speech.",
-    "pt": "Da mesma forma, originada da mente, na produção do som vocal, ela é a condição para o impacto no corpo material apreendido.",
+    "pt": "Da mesma forma, originada do citta, na produção do som vocal, ela é a condição para o impacto no corpo material apreendido.",
     "es": "Asimismo, lo que se origina en la mente, en la manifestación del sonido vocal; es la condición para el impacto en el cuerpo físico apropiado (upādinna)."
   },
   {
@@ -8708,7 +8708,7 @@
     "paranum": null,
     "pali": "Sappāyamutumāhāraṃ, labhitvā cittasampadaṃ;</p><p rend=\"gathalast\">Lahū mudu ca kammaññaṃ, yadā rūpaṃ pavattati.",
     "en": "When material form occurs, having obtained suitable climate, food, and mental accomplishment, it is light, soft, and wieldy.",
-    "pt": "Tendo obtido clima e alimento adequados, bem como a excelência da mente, a matéria ocorre como leve, maleável e adaptável.",
+    "pt": "Tendo obtido clima e alimento adequados, bem como a excelência do citta, a matéria ocorre como leve, maleável e adaptável.",
     "es": "Cuando la forma material surge como ligera, flexible y maleable tras haber obtenido un clima y alimento adecuados, y la excelencia de la mente."
   },
   {
@@ -8906,7 +8906,7 @@
     "paranum": null,
     "pali": "Yena lakkhīyati rūpaṃ, bhinnākāraṃ khaṇe khaṇe;</p><p rend=\"gathalast\">Vipassanānayatthāya, tamiccāha tathāgato.",
     "en": "That by which material form is characterized as having a different aspect from moment to moment, the Tathāgata has declared for the purpose of the method of insight.",
-    "pt": "O Tathāgata ensinou isso para o propósito do método de vipassana, por meio do qual a matéria é caracterizada como tendo um modo fragmentado momento a momento.",
+    "pt": "O Tathāgata ensinou isso para o propósito do método de vipassanā, por meio do qual a matéria é caracterizada como tendo um modo fragmentado momento a momento.",
     "es": "El Tathāgata enseñó esto con el propósito del método de la visión cabal (vipassanā), mediante el cual la forma material se distingue en sus diferentes modos momento a momento."
   },
   {

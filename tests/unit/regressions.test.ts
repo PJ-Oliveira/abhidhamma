@@ -5,6 +5,8 @@ import { AllCittas } from "../../src/ontology/citta.js";
 import { AtthakathaOntology } from "../../src/ontology/commentary.js";
 import { evaluateCustomClaim, evaluateScenario } from "../../src/ontology/kathavatthu_logic.js";
 import { CanonicalScenarios } from "../../src/ai-feature/debate-scenarios.js";
+import { buildGlossaryHtml } from "../../src/export.js";
+import { scheduleAnkiCard, createInitialAnkiCardState, DAY_MS } from "../../src/abhidhamma-srs/scheduler.js";
 
 const ROOT = path.resolve(__dirname, "../..");
 
@@ -190,5 +192,53 @@ describe("Preventive Regression Guardrails — All 24 Audited Bugs", () => {
     const uiSrc = fs.readFileSync(path.join(ROOT, "src/abhidhamma-srs/ui.ts"), "utf8");
     expect(uiSrc).not.toContain("${meta.houseUnlockAtomPct}% ${s.houseLockedSuffix}");
     expect(uiSrc).toContain("${meta.houseUnlockAtomPct}${s.houseLockedSuffix}");
+  });
+
+  it("BUG_SCROLL: app.ts rerenderContent guards scroll-restore to prevent overriding scrollIntoView on deep-link", () => {
+    // Guards TS1 fix: when fresh content is loaded (scrollTop=0), the scroll-restore
+    // setTimeout must be guarded by `if (savedScroll > 0)` so it does not override
+    // scrollIntoView for ?seg=N deep-links.
+    const appSrc = fs.readFileSync(path.join(ROOT, "src/app.ts"), "utf8");
+    expect(appSrc).toContain("if (savedScroll > 0)");
+    // Verify that the setTimeout is inside the guard (not unconditional)
+    const savedScrollGuardIdx = appSrc.indexOf("if (savedScroll > 0)");
+    const setTimeoutIdx = appSrc.indexOf("content.scrollTop = savedScroll", savedScrollGuardIdx);
+    expect(savedScrollGuardIdx).toBeGreaterThan(-1);
+    expect(setTimeoutIdx).toBeGreaterThan(savedScrollGuardIdx);
+  });
+
+  it("BUG_EXPORT: buildGlossaryHtml never produces duplicate anchor IDs with repeated headwords", () => {
+    // Guards TS3 fix: glossary ID collision loop uses convergent counter; termsMap always updated.
+    const terms = [
+      { h: "dhamma", en: "reality", pt: "realidade", es: "realidad" },
+      { h: "dhamma", en: "reality", pt: "realidade", es: "realidad" },
+      { h: "citta", en: "mind", pt: "citta", es: "citta" },
+    ];
+    const termsMap = new Map<string, string>();
+    const html = buildGlossaryHtml(terms, "pali+en", termsMap);
+    const ids = [...html.matchAll(/id="dict_([^"]+)"/g)].map((m) => m[1]!);
+    expect(ids.length).toBe(terms.length);
+    expect(new Set(ids).size).toBe(terms.length);
+  });
+
+  it("BUG_SCHEDULER_EASY: Easy rating interval uses old ease factor (Anki SM-2 spec)", () => {
+    // Guards TS5 fix: interval = round(old_interval × old_ease × easyBonus), ease updated after.
+    // Graduate card to review phase with known interval and ease.
+    let st = createInitialAnkiCardState("test");
+    st = scheduleAnkiCard(st, 3, 0);           // learning → step 1
+    st = scheduleAnkiCard(st, 3, 10 * 60_000); // graduating → review (interval 1d, dueAt≈DAY_MS)
+    st = scheduleAnkiCard(st, 3, DAY_MS);       // review Good: interval = round(1 × 2.5) = 3d
+    // Confirm state before Easy
+    expect(st.phase).toBe("review");
+    expect(st.intervalDays).toBe(3);
+    expect(st.easeFactor).toBeCloseTo(2.5, 2);
+    // Apply Easy ON OR AFTER due date to bypass the early-review proportional path.
+    // dueAt = DAY_MS + 3*DAY_MS = 4*DAY_MS. Rate at exactly dueAt.
+    const oldEase = st.easeFactor;
+    st = scheduleAnkiCard(st, 4, st.dueAt);
+    // Should use OLD easeFactor (2.5), not nextEase (2.65): round(3 × 2.5 × 1.3) = round(9.75) = 10
+    const expectedDays = Math.round(3 * oldEase * 1.3);
+    expect(st.intervalDays).toBe(expectedDays);
+    expect(st.easeFactor).toBeCloseTo(2.65, 2);
   });
 });

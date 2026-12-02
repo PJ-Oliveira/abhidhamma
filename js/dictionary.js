@@ -1,6 +1,6 @@
-import { t } from "./i18n.js?v=36b7ca77";
-import { settings } from "./state.js?v=36b7ca77";
-import { createLogger } from "./logger.js?v=36b7ca77";
+import { t } from "./i18n.js?v=d08123af";
+import { settings } from "./state.js?v=d08123af";
+import { createLogger } from "./logger.js?v=d08123af";
 const log = createLogger("dictionary");
 let dictData = [];
 let coreData = [];
@@ -101,7 +101,7 @@ const SUPPLETIVE = {
 };
 export function normalizePali(token) {
     const forms = new Set([token]);
-    const supp = SUPPLETIVE[token];
+    const supp = Object.hasOwn(SUPPLETIVE, token) ? SUPPLETIVE[token] : undefined;
     if (supp)
         forms.add(supp);
     if (token.endsWith("o") && token.length > 2)
@@ -242,7 +242,7 @@ function lookupPaliSync(word) {
             return exact;
     }
     for (const q of candidates) {
-        const target = formsMap[q];
+        const target = Object.hasOwn(formsMap, q) ? formsMap[q] : undefined;
         if (target) {
             const resolved = resolveFormTarget(cleaned, target);
             if (resolved)

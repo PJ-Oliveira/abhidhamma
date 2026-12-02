@@ -33,6 +33,7 @@ import {
   saveMnemonicNote,
   scheduleAnkiCard,
   setPaceHorizon,
+  localDayString,
 } from "../../src/abhidhamma-srs/scheduler.js";
 import { AbhidhammaSrsUI } from "../../src/abhidhamma-srs/ui.js";
 import {
@@ -498,7 +499,7 @@ describe("Teto Estrito de 12 Novas/Dia e Revisão Máxima após concluir a dose 
     for (const c of first12) {
       states[c.id] = scheduleAnkiCard(createInitialAnkiCardState(c.id), 4, now);
     }
-    const today = new Date(now).toISOString().slice(0, 10);
+    const today = localDayString(now);
     const statsAtCap = {
       totalReviewed: 12,
       reviewedToday: 12,

@@ -10,6 +10,7 @@ import {
 } from "./state.js";
 import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js";
 import { loadChunk, renderSegments } from "./reader.js";
+import { makeActivatable } from "./a11y.js";
 import { findDossier, loadAndRenderDossier, type DossierController } from "./dossier.js";
 import { initDictionaryPanel } from "./dictionary.js";
 import { initSearchPanel } from "./search.js";
@@ -573,7 +574,13 @@ async function selectDossier(dossierId: string, passageNum?: number | null): Pro
   markActiveDossierLeaf(el("tree"), entry.id);
 
   try {
-    const ctrl = await loadAndRenderDossier(entry.id, contentEl, settings.uiLang, passageNum);
+    const ctrl = await loadAndRenderDossier(
+      entry.id,
+      contentEl,
+      settings.uiLang,
+      passageNum,
+      () => reqSeq !== selectWorkSeq
+    );
     if (reqSeq !== selectWorkSeq) return;
     state.dossierCtrl = ctrl;
   } catch (err) {
@@ -609,6 +616,7 @@ function renderHistory(): void {
   for (const entry of history) {
     const div = document.createElement("div");
     div.className = "side-item";
+    makeActivatable(div);
     div.textContent = entry.title;
     div.addEventListener("click", () => void selectWork(entry.workId, entry.partKey, entry.chunk));
     listEl.appendChild(div);
@@ -626,6 +634,7 @@ function renderBookmarks(): void {
   for (const entry of bookmarks) {
     const div = document.createElement("div");
     div.className = "side-item";
+    makeActivatable(div);
     div.textContent = entry.snippet || `${entry.workId} / ${entry.partKey}`;
     div.addEventListener("click", () => void selectWork(entry.workId, entry.partKey, entry.chunk, entry.segId));
     listEl.appendChild(div);
@@ -842,8 +851,12 @@ function rerenderContent(): void {
 
   applyStaticI18n();
 
-  // Restore scroll position after a tiny delay to let DOM settle
-  setTimeout(() => { content.scrollTop = savedScroll; }, 0);
+  // Restore scroll position only when non-zero (preserves position on settings re-render).
+  // When savedScroll=0 (fresh content load), skip restoration so that selectWork's
+  // scrollIntoView for ?seg=N deep-links is not overridden.
+  if (savedScroll > 0) {
+    setTimeout(() => { content.scrollTop = savedScroll; }, 0);
+  }
 }
 
 let deferredPrompt: any = (window as any).__deferredPwaPrompt ?? null;
@@ -981,6 +994,9 @@ function wireSettingsPanel(): void {
     (navigator as any).standalone === true;
   if (installContainer && isStandalone) {
     installContainer.style.display = 'none';
+  } else if (installContainer && 'caches' in window && !('onbeforeinstallprompt' in window)) {
+    // Safari/iOS and Firefox never fire beforeinstallprompt: still offer the manual "cache for offline" action.
+    installContainer.style.display = 'block';
   }
 
   const installBtn = document.getElementById('btn-install-pwa') as HTMLButtonElement | null;
@@ -1280,7 +1296,9 @@ function parseHash(): Route | null {
   if (workId && partKey && chunkIndexStr) {
     route.workId = workId;
     route.partKey = partKey;
-    route.chunkIndex = Number(chunkIndexStr);
+    const parsedChunk = Number(chunkIndexStr);
+    // A malformed hash segment (e.g. "#/…/abc") would otherwise yield NaN and leave the reader stuck on "Loading…".
+    route.chunkIndex = Number.isFinite(parsedChunk) ? parsedChunk : 0;
   }
   
   const queryPart = location.hash.split('?')[1];
@@ -1463,9 +1481,11 @@ if (toggleInterlocutorBtn && interlocutorContainer) {
         if (interlocutorContainer.style.display === 'none') {
             interlocutorContainer.style.display = 'block';
             toggleInterlocutorBtn.textContent = t('debate_btn_close', settings.uiLang);
+            toggleInterlocutorBtn.setAttribute('aria-expanded', 'true');
         } else {
             interlocutorContainer.style.display = 'none';
             toggleInterlocutorBtn.textContent = t('debate_btn_open', settings.uiLang);
+            toggleInterlocutorBtn.setAttribute('aria-expanded', 'false');
         }
     });
 }

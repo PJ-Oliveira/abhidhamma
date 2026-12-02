@@ -18,6 +18,7 @@ import {
   loadAnkiConfig,
   loadAnkiStats,
   loadMnemonicNotes,
+  localDayString,
   MAX_NEW_CARDS_PER_DAY,
   MAX_REVIEWS_PER_DAY,
   PACE_HORIZON_OPTIONS,
@@ -201,7 +202,7 @@ const UI_STRINGS: Record<Lang, AbhiSrsStrings> = {
     studyChapter: "Estudar Capítulo",
     backToChapters: "← Voltar",
     memorized: "Memorizadas",
-    dueNow: "Devidas Agora",
+    dueNow: "Pendentes Agora",
     retentionToday: "Retenção Hoje",
     streak: "Sequência",
     daysUnit: "d",
@@ -685,6 +686,11 @@ export class AbhidhammaSrsUI {
         fetchDeckWithOfflineCache<AbhidhammaDataset>("data/srs/abhidhamma_cards.json"),
         hydrateOfflineVault(),
       ]);
+      // Reject malformed payloads (corrupted cache / unexpected JSON shape) so they
+      // fall into the error UI below instead of throwing later inside render().
+      if (!dataset || !Array.isArray(dataset.chapters) || !Array.isArray(dataset.cards)) {
+        throw new Error("Invalid Abhidhamma SRS dataset shape");
+      }
       this.dataset = dataset;
       this.states = { ...hydrated.snapshot.states };
       this.stats = hydrated.snapshot.stats;
@@ -863,7 +869,7 @@ export class AbhidhammaSrsUI {
       this.stats
     );
     if (batch.extraNew > 0) {
-      const today = new Date(now).toISOString().slice(0, 10);
+      const today = localDayString(now);
       const sameDay = this.config.extraNewDate === today;
       this.config = {
         ...this.config,
@@ -954,7 +960,7 @@ export class AbhidhammaSrsUI {
   private rateCard(rating: AnkiRating): void {
     if (!this.activeCard || !this.dataset) return;
     const now = Date.now();
-    const today = new Date(now).toISOString().slice(0, 10);
+    const today = localDayString(now);
     const prevState = this.states[this.activeCard.id] ?? createInitialAnkiCardState(this.activeCard.id, this.config);
     const wasNew = prevState.phase === "new";
 
@@ -1479,7 +1485,7 @@ export class AbhidhammaSrsUI {
         correctToday: 0,
         newStudiedToday: 0,
         streak: 0,
-        lastSessionDate: new Date().toISOString().slice(0, 10),
+        lastSessionDate: localDayString(Date.now()),
       };
       saveAnkiStats(this.stats);
       if (this.vaultStatus) {

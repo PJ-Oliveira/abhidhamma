@@ -1,6 +1,7 @@
-import { t } from "./i18n.js?v=36b7ca77";
-import { settings } from "./state.js?v=36b7ca77";
-import { createLogger } from "./logger.js?v=36b7ca77";
+import { t } from "./i18n.js?v=d08123af";
+import { settings } from "./state.js?v=d08123af";
+import { createLogger } from "./logger.js?v=d08123af";
+import { makeActivatable } from "./a11y.js?v=d08123af";
 const log = createLogger("search");
 const MAX_RESULTS = 50;
 let shardManifest = null;
@@ -36,16 +37,22 @@ async function loadShard(key) {
         shardCache.set(key, null);
         return null;
     }
-    const res = await fetch(`data/search/${encodeURIComponent(fileName)}`);
-    const data = res.ok ? (await res.json()) : null;
-    shardCache.set(key, data);
-    return data;
+    try {
+        const res = await fetch(`data/search/${encodeURIComponent(fileName)}`);
+        const data = res.ok ? (await res.json()) : null;
+        shardCache.set(key, data);
+        return data;
+    }
+    catch {
+        shardCache.set(key, null);
+        return null;
+    }
 }
 async function searchSingleToken(token) {
     const shard = await loadShard(shardKeyFor(token));
     if (!shard)
         return [];
-    const matchedIndexes = new Set(shard.postings[token] ?? []);
+    const matchedIndexes = new Set(Object.hasOwn(shard.postings, token) ? (shard.postings[token] ?? []) : []);
     if (matchedIndexes.size < MAX_RESULTS) {
         for (const [candidate, postings] of Object.entries(shard.postings)) {
             if (candidate === token || !candidate.startsWith(token))
@@ -131,6 +138,7 @@ export function initSearchPanel(inputEl, resultsEl, onOpenResult) {
         for (const hit of hits) {
             const div = document.createElement("div");
             div.className = "side-item";
+            makeActivatable(div);
             div.textContent = hit.snippet;
             div.addEventListener("click", () => onOpenResult(hit));
             resultsEl.appendChild(div);

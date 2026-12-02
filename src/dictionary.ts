@@ -123,7 +123,8 @@ export function normalizePali(token: string): string[] {
   const forms = new Set<string>([token]);
 
   // Phase 0: suppletive / sandhi lookup
-  const supp = SUPPLETIVE[token];
+  // Own-property check: tokens like "constructor"/"toString" must not pull Object.prototype members into the candidate set.
+  const supp = Object.hasOwn(SUPPLETIVE, token) ? SUPPLETIVE[token] : undefined;
   if (supp) forms.add(supp);
 
   // Masc./nt. a-stem nom. sg.: paccayo → paccaya
@@ -289,7 +290,8 @@ function lookupPaliSync(word: string): CoreDictEntry | DictEntry | null {
 
   // Phase 2: O(1) inflected/compound form mapping from formsMap
   for (const q of candidates) {
-    const target = formsMap[q];
+    // Own-property check: a query such as "constructor" must not resolve to Object.prototype members.
+    const target = Object.hasOwn(formsMap, q) ? formsMap[q] : undefined;
     if (target) {
       const resolved = resolveFormTarget(cleaned, target);
       if (resolved) return resolved;

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'abhidhamma-cache-v34';
+const CACHE_NAME = 'abhidhamma-cache-v35';
 const VAULT_CACHE_NAME = 'abhidhamma-anki-vault-v1';
 const PROTECTED_CACHES = new Set([CACHE_NAME, VAULT_CACHE_NAME]);
 
@@ -31,6 +31,7 @@ const CORE_ASSETS = [
   './js/search.js',
   './js/selection.js',
   './js/srs.js',
+  './js/a11y.js',
   './js/state.js',
   './js/tree.js',
   './js/types.js',
@@ -112,7 +113,7 @@ self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(CORE_ASSETS).catch(() => {});
+      return cache.addAll(CORE_ASSETS).catch((err) => { console.error('[SW] Install cache failed:', err); });
     })
   );
   // Run background precache without blocking install completion

@@ -116,7 +116,9 @@ export async function loadAndRenderDossier(
   dossierId: string,
   container: HTMLElement,
   uiLang: UiLang,
-  initialPassageNum?: number | null
+  initialPassageNum?: number | null,
+  /** Optional guard: when it returns true after the async fetch, the caller has navigated away and the DOM must not be touched. */
+  isStale?: () => boolean
 ): Promise<DossierController | null> {
   const entry = findDossier(dossierId);
   if (!entry) return null;
@@ -131,6 +133,7 @@ export async function loadAndRenderDossier(
     htmlCache.set(entry.id, html);
   }
 
+  if (isStale?.()) return null;
   container.innerHTML = html;
   const root = container.querySelector<HTMLElement>(".dossier-root") ?? container;
   let currentLang: UiLang = uiLang;

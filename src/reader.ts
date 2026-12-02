@@ -138,7 +138,8 @@ export function renderSegments(segments: Segment[], container: HTMLElement, opti
     if (!showPali) translationLine.appendChild(bookmarkBtn);
     div.appendChild(translationLine);
 
-    if (!translText) translationLine.style.display = "none";
+    // When Pāli is hidden the bookmark button lives in this line, so keep it visible even without a translation.
+    if (!translText && showPali) translationLine.style.display = "none";
 
     container.appendChild(div);
 

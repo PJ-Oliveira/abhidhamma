@@ -81,7 +81,7 @@ export function evaluateCustomClaim(claimText: string): any {
     if ((text.includes('sabhava') || text.includes('nature') || text.includes('characteristic') || text.includes('lakkhana') || text.includes('own-nature')) && 
         (text.includes('specific') || text.includes('general') || text.includes('form') || text.includes('different') || text.includes('same'))) {
         return {
-            verdict: 'Paṭiññāntaraṃ (Shifting the Proposition) / Hetvābhāsā (Fallacious Reason)',
+            verdict: 'Paṭiññāntaraṃ (Shifting the Proposition) / Hetvābhāsa (Fallacious Reason)',
             history: 'The opponent conflates General Characteristics (Sāmañña-lakkhaṇa: anicca, dukkha, anatta) with Specific Characteristics (Sabhāva-lakkhaṇa / Visesa-lakkhaṇa). This argument is a hallmark of Abhidhammika sub-commentarial (Anuṭīkā) dialectics.',
             metaLogic: `Applying ${KathavatthuRule.NIGGAHA} via Dhammaniyāma (Ontological Law of Specificity).`,
             paradox: `<em>"If two phenomena share a general characteristic, are they the same entity? If yes, then Earth is Water because both are impermanent. If no, then why conflate them?"</em>`,
@@ -101,7 +101,7 @@ export function evaluateCustomClaim(claimText: string): any {
     if ((text.includes('cause') || text.includes('basis') || text.includes('self') || text.includes('atman')) && 
         (text.includes('simultaneous') || text.includes('arise') || text.includes('happiness') || text.includes('independent') || text.includes('origination'))) {
         return {
-            verdict: 'Asambandhatthaṃ (The Incoherent) / Hetvābhāsā (Fallacious Reason)',
+            verdict: 'Asambandhatthaṃ (The Incoherent) / Hetvābhāsa (Fallacious Reason)',
             history: 'The opponent posits a permanent entity (Self, Īśvara, Creator) as the basis or cause for temporary experiences (like happiness). This classic refutation appears in Theravāda and Buddhist Pramāṇa (epistemology) texts.',
             metaLogic: `Applying ${KathavatthuRule.UPANAYANA}. Refuting Asaṅkhata-Kāraṇa-Vāda (Unconditioned Cause Theory) via Kāraṇaniyāma.`,
             paradox: `<em>"If a cause is permanent and independent, it never changes. If it never changes, its effect must be produced continuously and simultaneously. But we observe sequential, temporary effects."</em>`,
@@ -121,7 +121,7 @@ export function evaluateCustomClaim(claimText: string): any {
     return {
         verdict: 'Aviññātatthaṃ (The Unintelligible)',
         history: 'Custom arguments are evaluated dynamically using Kathāvatthu principles.',
-        metaLogic: 'Evaluating Hetvābhāsā (Fallacious Reason) and Double Negation parameters...',
+        metaLogic: 'Evaluating Hetvābhāsa (Fallacious Reason) and Double Negation parameters...',
         paradox: '<em>Pending heuristic mapping to specific Abhidhamma categories...</em>',
         logic: 'Insufficient ontological keywords to construct formal syllogism (Anuloma/Paṭikamma). Try mentioning "self", "soul", or "time".',
         pedagogicalAnalogy: 'Waiting for more specific ontological assertions to compare against the Abhidhamma matrices.',
@@ -192,7 +192,7 @@ export function evaluateScenario(scenarioId: string, lang: 'en'|'pt'|'es' = 'en'
             logic = `
 1. <strong>Paṭiññā (Proposição):</strong> A Pessoa (Puggala) é conhecida num sentido último.
 2. <strong>Hetu (Razão):</strong> Porque o Buddha usou o termo "Pessoa".
-3. <strong>Udāharaṇa (Exemplo):</strong> Como o termo "Citta" (Consciência).
+3. <strong>Udāharaṇa (Exemplo):</strong> Como o termo "Citta".
 4. <strong>Upanaya (Aplicação):</strong> Mas a Pessoa não pode ser classificada dentro dos 5 Agregados (Khandhas).
 5. <strong>Niggamana (Conclusão):</strong> Portanto, a Proposição é falsa.
             `;
@@ -203,7 +203,7 @@ export function evaluateScenario(scenarioId: string, lang: 'en'|'pt'|'es' = 'en'
             logic = `
 1. <strong>Paṭiññā (Proposición):</strong> La Persona (Puggala) se conoce en un sentido último.
 2. <strong>Hetu (Razón):</strong> Porque el Buddha usó el término "Persona".
-3. <strong>Udāharaṇa (Ejemplo):</strong> Como el término "Citta" (Conciencia).
+3. <strong>Udāharaṇa (Ejemplo):</strong> Como el término "Citta".
 4. <strong>Upanaya (Aplicación):</strong> Pero la Persona no puede ser clasificada dentro de los 5 Agregados (Khandhas).
 5. <strong>Niggamana (Conclusión):</strong> Por lo tanto, la Proposición es falsa.
             `;
@@ -266,7 +266,7 @@ export function evaluateScenario(scenarioId: string, lang: 'en'|'pt'|'es' = 'en'
 2. <strong>Paṭikamma:</strong> Se não muda, não pode experienciar sofrimento ou libertação.
 3. <strong>Niggaha:</strong> Contradiz a lei da Originação Dependente (Paṭiccasamuppāda).
             `;
-            pedagogicalAnalogy = 'Analogia do Fogo: Um fogo depende do combustível. Sem combustível, ele não vai "para algum lugar eterno", ele cessa. O mesmo ocorre com a consciência.';
+            pedagogicalAnalogy = 'Analogia do Fogo: Um fogo depende do combustível. Sem combustível, ele não vai "para algum lugar eterno", ele cessa. O mesmo ocorre com o citta.';
             detailedSyllogismBreakdown = 'Se a Alma = Eterna, então ∆Alma = 0. Mas o Kamma exige ∆. Assim, Kamma = 0. Isso destrói a estrutura ética Budista.';
         } else if (lang === 'es') {
             paradox = `<em>"Si el alma es eterna y separada, las acciones del cuerpo no pueden afectarla, anulando el kamma."</em>`;
@@ -275,8 +275,8 @@ export function evaluateScenario(scenarioId: string, lang: 'en'|'pt'|'es' = 'en'
 2. <strong>Paṭikamma:</strong> Si no cambia, no puede experimentar sufrimiento o liberación.
 3. <strong>Niggaha:</strong> Contradice la ley de Origen Dependiente (Paṭiccasamuppāda).
             `;
-            pedagogicalAnalogy = 'Analogía del Fuego: Un fuego depende del combustible. Sin combustible, no va "a un lugar eterno", cesa. Lo mismo ocurre con la conciencia.';
-            detailedSyllogismBreakdown = 'Si Alma = Eterna, entonces ∆Alma = 0. Pero el Kamma requiere ∆. Así, Kamma = 0. Esto destruye el marco ético Budista.';
+            pedagogicalAnalogy = 'Analogía del Fuego: Un fuego depende del combustible. Sin combustible, no va "a un lugar eterno", cesa. Lo mismo ocurre con el citta.';
+            detailedSyllogismBreakdown = 'Si Alma = Eterna, entonces ∆Alma = 0. Pero el Kamma requiere ∆. Así, Kamma = 0. Esto destruye el marco ético budista.';
         } else {
             paradox = `<em>"If the soul is eternal and separate, the body's actions cannot affect it, making kamma null."</em>`;
             logic = `
@@ -291,22 +291,22 @@ export function evaluateScenario(scenarioId: string, lang: 'en'|'pt'|'es' = 'en'
     else if (scenarioId === 'ekacca_sassata_vada') {
         verdict = VERDICTS.apasiddhantaram![lang];
         if (lang === 'pt') {
-            paradox = '<em>"Se a Mente é eterna mas o Corpo impermanente, como um observador eterno interage com um objeto momentâneo sem se alterar?"</em>';
+            paradox = '<em>"Se o Citta é eterno mas o Corpo impermanente, como um observador eterno interage com um objeto momentâneo sem se alterar?"</em>';
             logic = `
-1. <strong>Anuloma:</strong> Se o Citta (Mente) é eterno, não surge nem cessa.
+1. <strong>Anuloma:</strong> Se o Citta é eterno, não surge nem cessa.
 2. <strong>Paṭikamma:</strong> Mas Citta é definido como cognição (ārammaṇacintana). Se o objeto surge e cessa, a cognição também deve.
 3. <strong>Niggaha:</strong> Um Citta eterno não pode cognizar objetos transitórios sem ser ele próprio transitório.
             `;
             pedagogicalAnalogy = 'O Espelho: Um espelho reflete imagens passageiras. Se o espelho "cogniza", ele muda de estado. No Abhidhamma, cada reflexo é um novo espelho (novo Citta).';
             detailedSyllogismBreakdown = 'Se X é incondicionado (Asaṅkhata) e eterno, não pode participar de processos condicionados (Saṅkhata). Cognição é um processo. Citta não pode ser eterno.';
         } else if (lang === 'es') {
-            paradox = '<em>"Si la Mente es eterna pero el Cuerpo impermanente, ¿cómo un observador eterno interactúa con un objeto momentáneo sin alterarse?"</em>';
+            paradox = '<em>"Si el Citta es eterno pero el Cuerpo impermanente, ¿cómo puede un observador eterno interactuar con un objeto momentáneo sin alterarse?"</em>';
             logic = `
-1. <strong>Anuloma:</strong> Si el Citta (Mente) es eterno, no surge ni cesa.
+1. <strong>Anuloma:</strong> Si el Citta es eterno, no surge ni cesa.
 2. <strong>Paṭikamma:</strong> Pero Citta se define como la cognición (ārammaṇacintana). Si el objeto surge y cesa, la cognición también debe.
-3. <strong>Niggaha:</strong> Un Citta eterno no puede cognizar objetos transitorios sin ser él mismo transitorio.
+3. <strong>Niggaha:</strong> Un Citta eterno no puede conocer objetos transitorios sin ser él mismo transitorio.
             `;
-            pedagogicalAnalogy = 'El Espejo: Un espejo refleja imágenes. Si el espejo "cogniza", cambia de estado. En Abhidhamma, cada reflejo es un nuevo espejo (nuevo Citta).';
+            pedagogicalAnalogy = 'El Espejo: Un espejo refleja imágenes. Si el espejo "conoce", cambia de estado. En el Abhidhamma, cada reflejo es un nuevo espejo (nuevo Citta).';
             detailedSyllogismBreakdown = 'Si X es incondicionado (Asaṅkhata) y eterno, no puede participar en procesos condicionados (Saṅkhata). La cognición es un proceso. Citta no puede ser eterno.';
         } else {
             paradox = '<em>"If the Mind is eternal but the Body is impermanent, how can an eternal observer interact with a momentary object without itself changing?"</em>';
@@ -373,7 +373,7 @@ export function evaluateScenario(scenarioId: string, lang: 'en'|'pt'|'es' = 'en'
 3. <strong>Niggaha:</strong> Observamos estricta condicionalidad (Paṭiccasamuppāda).
 4. <strong>Niggamana:</strong> Por lo tanto, el origen sin causa es empírica y lógicamente falso.
             `;
-            pedagogicalAnalogy = 'La Lotería: Incluso una lotería no es "sin causa". El verdadero azar absoluto significa magia sin mago, imposible en la matriz del Paṭṭhāna.';
+            pedagogicalAnalogy = 'La Lotería: Incluso una lotería no es "sin causa". La ausencia absoluta de causa significa magia sin mago, imposible en la matriz del Paṭṭhāna.';
             detailedSyllogismBreakdown = 'Si el Efecto E ocurre sin Causa C, la probabilidad de que E ocurra es uniforme. Empíricamente, E solo ocurre cuando C está presente (Kāraṇaniyāma).';
         } else {
             paradox = '<em>"If things arise without a cause, then anything could arise anywhere at any time. The order of the universe is destroyed."</em>';
@@ -408,7 +408,7 @@ export function evaluateScenario(scenarioId: string, lang: 'en'|'pt'|'es' = 'en'
 3. <strong>Niggaha:</strong> Se confunde el resultado pasivo con la generación activa.
             `;
             pedagogicalAnalogy = 'Analogía del Eco: Un eco (vipāka) no puede producir otro eco por sí mismo; requiere un sonido original (kamma).';
-            detailedSyllogismBreakdown = 'En Abhidhamma, las cittas Vipāka carecen de las raíces activas (Kusala/Akusala Hetu) durante la fase Javana.';
+            detailedSyllogismBreakdown = 'En el Abhidhamma, los cittas Vipāka carecen de las raíces activas (Kusala/Akusala Hetu) durante la fase Javana.';
         } else {
             paradox = '<em>"If a result (vipāka) produces a result, then one action causes infinite eternal results."</em>';
             logic = `

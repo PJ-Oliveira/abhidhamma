@@ -26,7 +26,7 @@ import {
   type MnemonicProgressState,
 } from "../mnemonic-lab/engine.js";
 
-export const APP_OFFLINE_CACHE_NAME = "abhidhamma-cache-v34";
+export const APP_OFFLINE_CACHE_NAME = "abhidhamma-cache-v35";
 /** Permanent user progress cache — never deleted by Service Worker updates. */
 export const VAULT_CACHE_NAME = "abhidhamma-anki-vault-v1";
 export const VAULT_SNAPSHOT_PATH = "/_offline_vault/abhidhamma-anki-progress.json";

@@ -30,11 +30,11 @@ describe('App Integration & User Journeys', () => {
         return {
           ok: true,
           json: async () => ({
-            shards: { 'ci': 'shard-1.json' }
+            shards: { 'c': 'shard_c.json' }
           })
         } as any;
       }
-      if (urlStr.includes('shard-1.json')) {
+      if (urlStr.includes('shard_c.json')) {
         return {
           ok: true,
           json: async () => ({
@@ -56,7 +56,7 @@ describe('App Integration & User Journeys', () => {
         return {
           ok: true,
           json: async () => ([
-            { id: 1, rend: 'p', pali: 'dhamma', en: 'phenomenon', pt: 'fenômeno', es: 'fenómeno' }
+            { id: 1, rend: 'p', pali: 'dhamma', en: 'reality', pt: 'realidade', es: 'realidad' }
           ])
         } as any;
       }
@@ -93,7 +93,7 @@ describe('App Integration & User Journeys', () => {
     searchInput.dispatchEvent(new Event('input'));
     await new Promise(r => setTimeout(r, 500)); // wait for debounce + fetch
     const searchResults = document.getElementById('search-results');
-    // expect(searchResults?.innerHTML).toContain('citta');
+    expect(searchResults?.innerHTML).toContain('citta');
     
     // 3. Dictionary
     const dictBtn = document.querySelector('[data-panel="dictionary"]') as HTMLElement;
@@ -131,7 +131,7 @@ describe('App Integration & User Journeys', () => {
     const settingsBtn = document.querySelector('[data-panel="settings"]') as HTMLElement;
     if (settingsBtn) settingsBtn.click();
     
-    const uiLangSel = document.getElementById('setting-ui-lang') as HTMLSelectElement;
+    const uiLangSel = document.getElementById('setting-lang') as HTMLSelectElement;
     if (uiLangSel) {
       // switch to pt
       uiLangSel.value = 'pt';

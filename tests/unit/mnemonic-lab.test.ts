@@ -633,7 +633,7 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
     expect(enText).toContain("Load into Switches");
 
     // English mode MUST NOT contain Portuguese terms
-    expect(enText).not.toContain("Insalubres");
+    expect(enText).not.toContain("Cetasikas Akusala");
     expect(enText).not.toContain("Neutros: 7+6");
     expect(enText).not.toContain("Subdivisão:");
     expect(enText).not.toContain("Fórmula Canônica / Âncora Mnêmica:");
@@ -661,7 +661,7 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
 
     const ptText = hostPt.textContent ?? "";
     // Portuguese + Pāḷi only
-    expect(ptText).toContain("Insalubres");
+    expect(ptText).toContain("Cetasikas Akusala");
     expect(ptText).toContain("Neutros: 7+6");
     expect(ptText).toContain("Subdivisão:");
     expect(ptText).toContain("Fórmula Canônica / Âncora Mnêmica:");
@@ -690,14 +690,15 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
 
     const esText = hostEs.textContent ?? "";
     // Spanish + Pāḷi only
-    expect(esText).toContain("Inhábiles");
+    expect(esText).toContain("Akusala Universales");
     expect(esText).toContain("Subdivisión:");
     expect(esText).toContain("Fórmula Canónica / Ancla Mnemónica:");
     expect(esText).toContain("Posición #1");
     expect(esText).toContain("Cargar en Interruptores");
 
     // Spanish mode MUST NOT contain Portuguese terms
-    expect(esText).not.toContain("Insalubres: 4+3");
+    // "Akusala (14: 4+3…" is now identical in PT and ES (Pāli term, no translated gloss); the PT-only marker is the "Universais" plural.
+    expect(esText).not.toContain("Akusala Universais");
     expect(esText).not.toContain("Subdivisão:");
     expect(esText).not.toContain("Fórmula Canônica / Âncora Mnêmica:");
     expect(esText).not.toContain("Posição #1");
@@ -830,7 +831,7 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
       en: [
         /\b(1º|2º|3º|4º|5º)\b/,
         /\b(1th|2th|3th)\b/,
-        /\b(Insalubres|Salubre|Subdivisão|Posição|Carregar nas Chaves|Fórmula Canônica|Âncora Mnêmica|Corte de Kamma|Supramundano|fruição|exclusivo|Descompactador)\b/,
+        /\b(Cetasikas Akusala|Akusala Universais|Subdivisão|Posição|Carregar nas Chaves|Fórmula Canônica|Âncora Mnêmica|Corte de Kamma|Supramundano|fruição|exclusivo|Descompactador)\b/,
         /\b(Subdivisión|Posición|Cargar en Interruptores|Ancla Mnemónica|Inhábiles|Descompresor|Tétrada)\b/,
       ],
       pt: [
@@ -843,7 +844,7 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
         /\b(1st|2nd|3rd|4th|5th)\b/,
         /\b(Tetrads|Adverting|Slot|Insight|Backup|Offline|Desejo)\b/,
         /\b(Unwholesome|Ethically Variable|Subdivision:|Load into Switches|Verify Encoding|Next Challenge)\b/,
-        /\b(Insalubres|Subdivisão|Posição|Carregar nas Chaves|Fórmula Canônica|Âncora Mnêmica|Descompactador)\b/,
+        /\b(Akusala Universais|Subdivisão|Posição|Carregar nas Chaves|Fórmula Canônica|Âncora Mnêmica|Descompactador)\b/,
       ],
     };
 

@@ -1,6 +1,15 @@
-import { t } from "./i18n.js?v=36b7ca77";
-import { settings } from "./state.js?v=36b7ca77";
-import { createLogger } from "./logger.js?v=36b7ca77";
+import { t } from "./i18n.js?v=d08123af";
+import { settings } from "./state.js?v=d08123af";
+import { createLogger } from "./logger.js?v=d08123af";
+function localDayString(ms) {
+    const d = new Date(ms);
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+function previousLocalDayString(ms) {
+    const d = new Date(ms);
+    d.setDate(d.getDate() - 1);
+    return localDayString(d.getTime());
+}
 const log = createLogger("srs");
 const SRS_KEY = "atp.srs.v1";
 const SRS_STATS_KEY = "atp.srs.stats.v1";
@@ -10,6 +19,8 @@ function loadSrsState() {
         if (!raw)
             return new Map();
         const arr = JSON.parse(raw);
+        if (!Array.isArray(arr))
+            return new Map();
         return new Map(arr.map((c) => [c.id, c]));
     }
     catch {
@@ -27,8 +38,19 @@ function saveSrsState(state) {
 export function loadStats() {
     try {
         const raw = localStorage.getItem(SRS_STATS_KEY);
-        if (raw)
-            return JSON.parse(raw);
+        if (raw) {
+            const parsed = JSON.parse(raw);
+            if (parsed && typeof parsed === "object") {
+                const num = (v) => (typeof v === "number" && Number.isFinite(v) ? v : 0);
+                return {
+                    totalReviewed: num(parsed.totalReviewed),
+                    streak: num(parsed.streak),
+                    lastSessionDate: typeof parsed.lastSessionDate === "string" ? parsed.lastSessionDate : "",
+                    correctToday: num(parsed.correctToday),
+                    totalToday: num(parsed.totalToday),
+                };
+            }
+        }
     }
     catch { }
     return { totalReviewed: 0, streak: 0, lastSessionDate: "", correctToday: 0, totalToday: 0 };
@@ -111,6 +133,7 @@ function getDueCards(vocab, srsState, limit) {
             due.push(card);
         }
     }
+    newCards.sort((a, b) => a.rank - b.rank);
     const result = [...due];
     if (result.length < limit) {
         result.push(...newCards.slice(0, limit - result.length));
@@ -125,9 +148,9 @@ export function initSrsPanel(container) {
     let currentIndex = 0;
     let isFlipped = false;
     let viewState = "loading";
-    const today = new Date().toISOString().slice(0, 10);
+    const today = localDayString(Date.now());
     if (stats.lastSessionDate !== today) {
-        const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+        const yesterday = previousLocalDayString(Date.now());
         if (stats.lastSessionDate !== yesterday)
             stats.streak = 0;
         stats.correctToday = 0;
@@ -177,7 +200,7 @@ export function initSrsPanel(container) {
     progressWrap.appendChild(progressBar);
     const progressText = document.createElement("div");
     progressText.className = "srs-progress-text";
-    progressWrap.appendChild(progressText);
+    container.appendChild(progressText);
     const emptyEl = document.createElement("div");
     emptyEl.className = "srs-empty";
     emptyEl.style.display = "none";

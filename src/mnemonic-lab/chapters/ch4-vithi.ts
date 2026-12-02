@@ -579,7 +579,7 @@ export const CHAPTER_4_VITHI_ITEMS: readonly NaryChallengeItem[] = [
     formulaNote: {
       pt: "Exatamente as 42 Cittas Nissāya vā Anissāya vā (AS III.71): 10 Akusala (sem Dosa) + Manodvārāvajjana + 16 Kāma Kus/Kir + 8 Arūpa Kus/Kir + 7 Lokuttara (sem 1.º Magga).",
       en: "Exactly the 42 Nissāya vā Anissāya vā Cittas (AS III.71): 10 Akusala (no Dosa) + Manodvārāvajjana + 16 Kāma Kus/Kir + 8 Arūpa Kus/Kir + 7 Lokuttara (no 1st Path).",
-      es: "Exactamente las 42 Cittas Nissāya vā Anissāya vā (AS III.71): 10 Akusala (sin Dosa) + Manodvārāvajjana + 16 Kāma Kus/Kir + 8 Arūpa Kus/Kir + 7 Lokuttara (sin 1.er Magga).",
+      es: "Exactamente los 42 Cittas Nissāya vā Anissāya vā (AS III.71): 10 Akusala (sin Dosa) + Manodvārāvajjana + 16 Kāma Kus/Kir + 8 Arūpa Kus/Kir + 7 Lokuttara (sin 1.er Magga).",
     },
     primaryGroup: "puggala_bhumi",
     secondaryGroup: "bhumivibhaga",
@@ -593,14 +593,14 @@ export const CHAPTER_4_VITHI_ITEMS: readonly NaryChallengeItem[] = [
     code: "Vit-PB7",
     pali: "Asaññasattabhūmi (0 Vīthicittas)",
     name: {
-      pt: "Plano dos Seres Sem Percepção · Asaññasatta (0 Cittas)",
+      pt: "Plano dos Seres Sem Saññā · Asaññasatta (0 Cittas)",
       en: "Non-Percipient Plane · Asaññasatta (0 Cittas)",
-      es: "Plano de Seres Sin Percepción · Asaññasatta (0 Cittas)",
+      es: "Plano de Seres Sin Saññā · Asaññasatta (0 Cittas)",
     },
     formulaNote: {
       pt: "Seres apenas materiais (Eka-vokāra-bhava): não há ocorrência de nenhuma Citta (0 Vīthicittas).",
       en: "Purely material beings (Eka-vokāra-bhava): no occurrence of consciousness whatsoever (0 Vīthicittas).",
-      es: "Seres únicamente materiales (Eka-vokāra-bhava): no hay ocurrencia alguna de conciencia (0 Vīthicittas).",
+      es: "Seres únicamente materiales (Eka-vokāra-bhava): no hay ocurrencia de ningún Citta (0 Vīthicittas).",
     },
     primaryGroup: "puggala_bhumi",
     secondaryGroup: "bhumivibhaga",

@@ -1,9 +1,9 @@
-import { settings } from "../state.js?v=36b7ca77";
-import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, PHALANX_MAPS, } from "./data.js?v=36b7ca77";
-import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=36b7ca77";
-import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=36b7ca77";
-import { buildReverseChoices, computeChapterScopeProgress, computeMnemonicProgressSummary, computePhalanxMapProgress, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getPhalanxMapById, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, pickNextBinaryChallenge, pickNextPeriodicChallenge, pickNextPhalanxSlot, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=36b7ca77";
-import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=36b7ca77";
+import { settings } from "../state.js?v=d08123af";
+import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, PHALANX_MAPS, } from "./data.js?v=d08123af";
+import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=d08123af";
+import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=d08123af";
+import { buildReverseChoices, computeChapterScopeProgress, computeMnemonicProgressSummary, computePhalanxMapProgress, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getPhalanxMapById, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, pickNextBinaryChallenge, pickNextPeriodicChallenge, pickNextPhalanxSlot, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=d08123af";
+import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=d08123af";
 const LAB_STRINGS = {
     pt: {
         title: "🧮 Laboratório Mnêmico do Abhidhammatthasaṅgaha",
@@ -27,7 +27,7 @@ const LAB_STRINGS = {
         binModeChallenge: "🎯 Desafio: Decodificador N-ário",
         binFamilyLabel: "Família Geradora (Matriz):",
         binJatiLabel: "Natureza (Jāti ×3):",
-        binBit1Label: "Bit 1 — Sensação (Vedanā):",
+        binBit1Label: "Bit 1 — Vedanā:",
         binBit2Label: "Bit 2 — Conexão Cognitiva:",
         binBit3Label: "Bit 3 — Instigação (Saṅkhāra):",
         binJhanaLabel: "Escada dos 5 Jhānas (Subtração de Fatores):",
@@ -49,7 +49,7 @@ const LAB_STRINGS = {
         binJhanaLokuttaraLabel: "Fatores dos 5 Jhānas em Lokuttara (Vitthāra):",
         binRelBhumi: "Plano (Bhūmi)",
         binRelJati: "Natureza (Jāti)",
-        binRelVedana: "Sensação (Vedanā)",
+        binRelVedana: "Vedanā",
         binRelHetu: "Raízes (Hetu)",
         binRelKicca: "Função (Kicca)",
         binRelDvara: "Porta (Dvāra)",
@@ -62,32 +62,32 @@ const LAB_STRINGS = {
         perFilterAll: "Todas as 82 (72 Sabhāva + 10 Anipphanna)",
         perFilterCitta: "1 Citta",
         perFilterNeutral: "13 Cetasikas Neutros (7+6)",
-        perFilterAkusala: "14 Cetasikas Insalubres (4+3+4+2+1)",
+        perFilterAkusala: "14 Cetasikas Akusala (4+3+4+2+1)",
         perFilterSobhana: "25 Cetasikas Belos (19+3+2+1)",
         perFilterRupa: "18 Nipphanna-Rūpas Concretos (Octeto ★)",
         perFilterAnipphanna: "10 Anipphanna-Rūpas Não-Concretos (1+2+3+4)",
         perFilterNibbana: "1 Nibbāna",
         perWhy72Title: "Por que 72 Realidades (Sabhāva-dhammas) e 82 Subdivisões Totais? (AS VI.2–5 / VII.41)",
         perWhy72Body: "1 Citta (#1) + 52 Cetasikas (#2–#53) + 18 Nipphanna-Rūpas concretos (#54–#71) + 1 Nibbāna (#72) = 72 realidades com natureza própria (sabhāva-dhammas / vatthu-dhammas). Somando os 10 Anipphanna-rūpas (#73–#82: 1 espaço delimitante [Pariccheda] + 2 intimações [Viññatti] + 3 mutabilidades [Vikāra] + 4 fases temporais [Lakkhaṇa]), completam-se todas as 82 subdivisões dos 4 Paramatthas (1 + 52 + 28 + 1 = 82)!",
-        perTargetTitle: "Sintetize os Cetasikas desta Citta (Saṅgaha-naya):",
+        perTargetTitle: "Sintetize os Cetasikas deste Citta (Saṅgaha-naya):",
         perMacroBlocks: "Atalhos de Blocos Químicos (Liga/Desliga família inteira):",
         perBlockUniv7: "+7 Universais (Sabbacitta)",
         perBlockPak6: "+6 Particulares (Pakiṇṇaka)",
-        perBlockAkuUniv4: "+4 Insalubres Universais (Moha-catukka)",
+        perBlockAkuUniv4: "+4 Akusala Universais (Moha-catukka)",
         perBlockSobUniv19: "+19 Belos Universais (Sobhana)",
         perBlockVirati3: "+3 Abstinências (Virati)",
         perClearMix: "🗑 Limpar Mistura",
         perFillFixedHint: "💡 Revelar Base Fixa",
         perVerifyMix: "⚗️ Validar Síntese (Saṅgaha-naya)",
-        perNextChallenge: "Próxima Citta →",
+        perNextChallenge: "Próximo Citta →",
         perActiveCount: "Cetasikas na mistura:",
         perCollisionsTitle: "⚠️ Detector de Curto-Circuito Ontológico (Leis de Exclusão do Cap. 2):",
-        perNoCollisions: "✓ Nenhuma colisão ontológica entre os fatores selecionados.",
-        perSuccessFixed: "✅ Síntese Perfeita (Núcleo Fixo / Niyata)! Todos os fatores obrigatórios estão presentes sem nenhuma colisão.",
-        perSuccessFull: "✅ Síntese Perfeita (Saṅgaha-naya Completo)! Todos os fatores fixos e ocasionais desta Citta foram reunidos.",
-        perMissingFixed: "Faltam fatores obrigatórios (fixos):",
-        perExtraForbidden: "Fatores incompatíveis com esta Citta:",
-        perOptionalNote: "Nota Canônica (Aniyata / Ekekavavasena): Esta Citta admite fatores ocasionais (como Issā/Macchariya/Kukkucca, Karuṇā/Muditā ou as 3 Viratis no plano sensual) que entram no total do Saṅgaha-naya, mas só surgem um de cada vez num único instante mental!",
+        perNoCollisions: "✓ Nenhuma colisão ontológica entre os cetasikas selecionados.",
+        perSuccessFixed: "✅ Síntese Perfeita (Núcleo Fixo / Niyata)! Todos os cetasikas obrigatórios estão presentes sem nenhuma colisão.",
+        perSuccessFull: "✅ Síntese Perfeita (Saṅgaha-naya Completo)! Todos os cetasikas fixos e ocasionais deste Citta foram reunidos.",
+        perMissingFixed: "Faltam cetasikas obrigatórios (fixos):",
+        perExtraForbidden: "Cetasikas incompatíveis com este Citta:",
+        perOptionalNote: "Nota Canônica (Aniyata / Ekekavavasena): Este Citta admite cetasikas ocasionais (como Issā/Macchariya/Kukkucca, Karuṇā/Muditā ou as 3 Viratis no plano sensual) que entram no total do Saṅgaha-naya, mas só surgem um de cada vez num único instante mental!",
         phaMapSelectLabel: "Mapa Canônico nas Falanges:",
         phaModeOpen: "👁 Mapa Aberto (Estudo Tátil)",
         phaModeBlind: "🎯 Mão Cega (Desafio Espacial)",
@@ -111,7 +111,7 @@ const LAB_STRINGS = {
         phaRestartSeq: "🔄 Reiniciar Percurso",
         targetLabel: "Alvo:",
         currentLabel: "Atual:",
-        jatiKusala: "1 · Kusala (Salubre)",
+        jatiKusala: "1 · Kusala",
         jatiVipaka: "2 · Vipāka (Resultante)",
         jatiKiriya: "3 · Kiriya (Funcional)",
         dosaFixedNote: "(Vedanā = Domanassa · Conexão = Paṭigha fixos)",
@@ -389,7 +389,7 @@ const LAB_STRINGS = {
         title: "🧮 Laboratorio Mnemónico del Abhidhammatthasaṅgaha",
         subtitle: "1. Descompresión N-aria (9 Capítulos · 89/121) · 2. Tabla Periódica (72 Sabhāva + 10 Anipphanna = 82) · 3. Ábaco Táctil en las Falanges",
         memoryAidNotice: "Esto no es el Abhidhamma en sí, sino solo una ayuda de memorización.",
-        binAidNotice: "Solo ayuda de memorización (no el Abhidhamma en sí): matrices combinatorias para reconstruir las 89/121 Cittas y los 9 Capítulos.",
+        binAidNotice: "Solo ayuda de memorización (no el Abhidhamma en sí): matrices combinatorias para reconstruir los 89/121 Cittas y los 9 Capítulos.",
         perAidNotice: "Solo ayuda de memorización (no el Abhidhamma en sí): atlas visual de las 82 realidades (72 Sabhāva + 10 Anipphanna) y síntesis del Saṅgaha-naya.",
         phaAidNotice: "Solo ayuda de memorización (no el Abhidhamma en sí): ábaco espacial en las falanges para recordar listas canónicas en orden.",
         streak: "Racha",
@@ -407,13 +407,13 @@ const LAB_STRINGS = {
         binModeChallenge: "🎯 Desafío: Decodificador N-ario",
         binFamilyLabel: "Familia Generadora (Matriz):",
         binJatiLabel: "Naturaleza (Jāti ×3):",
-        binBit1Label: "Bit 1 — Sensación (Vedanā):",
+        binBit1Label: "Bit 1 — Vedanā:",
         binBit2Label: "Bit 2 — Conexión Cognitiva:",
         binBit3Label: "Bit 3 — Instigación (Saṅkhāra):",
         binJhanaLabel: "Escalera de los 5 Jhānas (Sustracción de Factores):",
         binArupaLabel: "4 Bases Inmateriales (Arūpa — 5.º Jhāna):",
         binMaggaLabel: "4 Grados Supramundanos (Lokuttara):",
-        binSynthesizedTitle: "Citta Generada por los Interruptores Actuales:",
+        binSynthesizedTitle: "Citta Generado por los Interruptores Actuales:",
         binChallengeTitle: "Misión de Codificación Combinatoria:",
         binVerifyBtn: "⚡ Verificar Codificación",
         binNextBtn: "Siguiente Desafío →",
@@ -424,36 +424,36 @@ const LAB_STRINGS = {
         binEquationBoxTitle: "Ecuación de Descompresión Canónica (54 + 15 + 12 + 8 [40] = 89 [121]):",
         binMode121Label: "Modo: 121 Cittas (Vitthāra · 40 Lokuttara)",
         binMode89Label: "Modo: 89 Cittas (Saṅkhepa · 8 Lokuttara)",
-        binScopeAll121: "🌐 Todas 121 (Vitthāra)",
-        binScopeAll89: "🌐 Todas 89 (Saṅkhepa)",
+        binScopeAll121: "🌐 Todos los 121 (Vitthāra)",
+        binScopeAll89: "🌐 Todos los 89 (Saṅkhepa)",
         binJhanaLokuttaraLabel: "Factores de los 5 Jhānas en Lokuttara (Vitthāra):",
         binRelBhumi: "Plano (Bhūmi)",
         binRelJati: "Naturaleza (Jāti)",
-        binRelVedana: "Sensación (Vedanā)",
+        binRelVedana: "Vedanā",
         binRelHetu: "Raíces (Hetu)",
         binRelKicca: "Función (Kicca)",
         binRelDvara: "Puerta (Dvāra)",
         binRelArammana: "Objeto (Ālambaṇa)",
         binRelVatthu: "Base Física (Vatthu)",
         binRelEradication: "Erradicación Canónica (Samuccheda)",
-        binRelSangaha: "Factores Mentales (Saṅgaha)",
+        binRelSangaha: "Cetasikas (Saṅgaha)",
         perModeAtlas: "🗺 Atlas Interactivo de las 82 Realidades (72 Sabhāva + 10 Anipphanna)",
         perModeAlchemy: "⚗️ Juego: Alquimia del Saṅgaha-naya y Colisiones",
         perFilterAll: "Todas las 82 (72 Sabhāva + 10 Anipphanna)",
         perFilterCitta: "1 Citta",
         perFilterNeutral: "13 Cetasikas Neutros (7+6)",
-        perFilterAkusala: "14 Cetasikas Insaludables (4+3+4+2+1)",
+        perFilterAkusala: "14 Cetasikas Akusala (4+3+4+2+1)",
         perFilterSobhana: "25 Cetasikas Bellos (19+3+2+1)",
         perFilterRupa: "18 Nipphanna-Rūpas Concretos (Octeto ★)",
         perFilterAnipphanna: "10 Anipphanna-Rūpas No Concretos (1+2+3+4)",
         perFilterNibbana: "1 Nibbāna",
         perWhy72Title: "¿Por qué 72 Realidades (Sabhāva-dhammas) y 82 Subdivisiones Totales? (AS VI.2–5 / VII.41)",
         perWhy72Body: "1 Citta (#1) + 52 Cetasikas (#2–#53) + 18 Nipphanna-Rūpas concretos (#54–#71) + 1 Nibbāna (#72) = 72 realidades con naturaleza propia (sabhāva-dhammas / vatthu-dhammas). Sumando los 10 Anipphanna-rūpas (#73–#82: 1 espacio delimitante [Pariccheda] + 2 intimaciones [Viññatti] + 3 mutabilidades [Vikāra] + 4 fases temporales [Lakkhaṇa]), se completan todas las 82 subdivisiones de los 4 Paramatthas (1 + 52 + 28 + 1 = 82)!",
-        perTargetTitle: "Sintetiza los Cetasikas de esta Citta (Saṅgaha-naya):",
+        perTargetTitle: "Sintetiza los Cetasikas de este Citta (Saṅgaha-naya):",
         perMacroBlocks: "Atajos de Bloques Químicos (Activa/Desactiva familia entera):",
         perBlockUniv7: "+7 Universales (Sabbacitta)",
         perBlockPak6: "+6 Particulares (Pakiṇṇaka)",
-        perBlockAkuUniv4: "+4 Insaludables Universales (Moha-catukka)",
+        perBlockAkuUniv4: "+4 Akusala Universales (Moha-catukka)",
         perBlockSobUniv19: "+19 Bellos Universales (Sobhana)",
         perBlockVirati3: "+3 Abstinencias (Virati)",
         perClearMix: "🗑 Limpiar Mezcla",
@@ -464,10 +464,10 @@ const LAB_STRINGS = {
         perCollisionsTitle: "⚠️ Detector de Cortocircuito Ontológico (Leyes de Exclusión del Cap. 2):",
         perNoCollisions: "✓ Ninguna colisión ontológica entre los factores seleccionados.",
         perSuccessFixed: "✅ ¡Síntesis Perfecta (Núcleo Fijo / Niyata)! Todos los factores obligatorios están presentes sin colisiones.",
-        perSuccessFull: "✅ ¡Síntesis Perfecta (Saṅgaha-naya Completo)! Todos los factores fijos y ocasionales de esta Citta fueron reunidos.",
+        perSuccessFull: "✅ ¡Síntesis Perfecta (Saṅgaha-naya Completo)! Todos los factores fijos y ocasionales de este Citta fueron reunidos.",
         perMissingFixed: "Faltan factores obligatorios (fijos):",
-        perExtraForbidden: "Factores incompatibles con esta Citta:",
-        perOptionalNote: "Nota Canónica (Aniyata / Ekekavavasena): Esta Citta admite factores ocasionales (como Issā/Macchariya/Kukkucca, Karuṇā/Muditā o las 3 Viratis en el plano sensorial) que entran en el total del Saṅgaha-naya, ¡pero solo surgen uno a la vez en un único instante mental!",
+        perExtraForbidden: "Factores incompatibles con este Citta:",
+        perOptionalNote: "Nota Canónica (Aniyata / Ekekavavasena): Este Citta admite factores ocasionales (como Issā/Macchariya/Kukkucca, Karuṇā/Muditā o las 3 Viratis en el plano sensorial) que entran en el total del Saṅgaha-naya, ¡pero solo surgen uno a la vez en un único instante mental!",
         phaMapSelectLabel: "Mapa Canónico en las Falanges:",
         phaModeOpen: "👁 Mapa Abierto (Estudio Táctil)",
         phaModeBlind: "🎯 Mano Ciega (Desafío Espacial)",
@@ -491,7 +491,7 @@ const LAB_STRINGS = {
         phaRestartSeq: "🔄 Reiniciar Recorrido",
         targetLabel: "Objetivo:",
         currentLabel: "Actual:",
-        jatiKusala: "1 · Kusala (Saludable)",
+        jatiKusala: "1 · Kusala",
         jatiVipaka: "2 · Vipāka (Resultante)",
         jatiKiriya: "3 · Kiriya (Funcional)",
         dosaFixedNote: "(Vedanā = Domanassa · Conexión = Paṭigha fijos)",
@@ -512,10 +512,10 @@ const LAB_STRINGS = {
         vaultPillLabel: "Bóveda Local",
         vaultPillTitle: "Respuestas guardadas en 4 capas locales (localStorage, IndexedDB, Cache Storage y OPFS)",
         binScopeLabel: "Filtrar Familia del Desafío:",
-        binScopeAll: "🌐 Todas las 89",
+        binScopeAll: "🌐 Todos los 89",
         familyMismatchNotice: "Aviso: el objetivo pertenece a la matriz",
         alignFamilyBtn: "Alinear Controles con Objetivo",
-        autoAlignToggleLabel: "Auto-sincronizar matriz al avanzar",
+        autoAlignToggleLabel: "Autosincronizar matriz al avanzar",
         exportVaultBtn: "Exportar",
         exportVaultTitle: "Exportar copia completa en JSON (Bóveda Local de 4 capas)",
         importVaultBtn: "Restaurar",
@@ -567,7 +567,7 @@ const LAB_STRINGS = {
         reverseInstruction: "Dado este vector canónico de interruptores, identifica exactamente qué dhamma del Mūla codifica:",
         reverseCorrectMsg: "✅ ¡Decodificación Reversa Exacta! Reconociste el dhamma por su firma estructural.",
         reverseWrongMsg: "❌ Dhamma distinto. Revisa la correspondencia canónica abajo:",
-        synthesisTitle: "Prólogo (4 Paramatthas), Sumas del Cap. 1 y Análogos Inter-Capítulos:",
+        synthesisTitle: "Prólogo (4 Paramatthas), Sumas del Cap. 1 y Análogos Intercapítulos:",
         synthesisAllAxes: (count) => `🌐 Todos (${count})`,
         synthesisProgressLabel: "Avance en Prólogo y Síntesis",
         synthesisChaptersLinked: "Capítulos conectados:",
@@ -1378,7 +1378,7 @@ export class MnemonicLabUI {
             past_mind_only: ["Passado · Só Porta Mental", "Past · Mind-Door Only", "Pasado · Solo Puerta Mental"],
             six_doors_any: ["6 Portas · Qualquer Tempo", "6 Doors · Any Time", "6 Puertas · Cualquier Tiempo"],
             present_kama_only: ["Presente · Só Kāmaloka", "Present · Kāmaloka Only", "Presente · Solo Kāmaloka"],
-            dest_arupa_kama3: ["Arūpa Sup./Igual ou Kāma 3r", "Same/Higher Arūpa or 3-Root Kāma", "Arūpa Igual/Sup. o Kāma 3r"],
+            dest_arupa_kama3: ["Arūpa Sup./Igual ou Kāma 3r", "Same/Higher Arūpa or 3-Root Kāma", "Arūpa Igual/Sup. o Kāma de 3 Raíces"],
             dest_no_ahetuka: ["Qualquer exceto Ahetuka", "Any except Rootless", "Cualquiera excepto Ahetuka"],
             dest_all_4: ["Todos os 4 Planos", "All 4 Planes", "Los 4 Planos"],
             dest_kama_only: ["Somente Kāmaloka", "Kāmaloka Only", "Solo Kāmaloka"],
@@ -1476,7 +1476,7 @@ export class MnemonicLabUI {
             cut_ditthi_vicikiccha: ["Corta Diṭṭhi + Vicikicchā", "Cuts Diṭṭhi + Vicikicchā", "Corta Diṭṭhi + Vicikicchā"],
             attenuate_3: ["Atenua Rāga·Dosa·Moha", "Attenuates Rāga·Dosa·Moha", "Atenúa Rāga·Dosa·Moha"],
             cut_kamaraga_byapada: ["Corta Kāmarāga + Byāpāda", "Cuts Kāmarāga + Byāpāda", "Corta Kāmarāga + Byāpāda"],
-            cut_all_remaining: ["Corta Todas as Impurezas", "Cuts All Remaining Defilements", "Corta Todas las Impurezas"],
+            cut_all_remaining: ["Corta Todos os Kilesas", "Cuts All Remaining Defilements", "Corta Todas las Kilesas"],
             access_4_ariyas: ["Todos os 4 Ariyas", "All 4 Noble Ones", "Los 4 Ariyas"],
             access_anagami_arahant: ["Só Anāgāmī & Arahant (8 Jhānas)", "Anāgāmī & Arahant Only (8 Jhānas)", "Solo Anāgāmī y Arahant (8 Jhānas)"],
             all_40: ["Todos os 40 Objetos", "All 40 Subjects", "Los 40 Objetos"],
@@ -3139,12 +3139,12 @@ export class MnemonicLabUI {
                     }
                     else if (currentSphere === "akusala") {
                         slotOptions = [
-                            { val: 1, label: this.loc("1. Lobha Som. Asaṅkhārika (#1,#3)", "1. Lobha Som. Unprompted (#1,#3)", "1. Lobha Som. No Instigada (#1,#3)") },
-                            { val: 2, label: this.loc("2. Lobha Up. Asaṅkhārika (#5,#7)", "2. Lobha Up. Unprompted (#5,#7)", "2. Lobha Up. No Instigada (#5,#7)") },
-                            { val: 3, label: this.loc("3. Dosa Asaṅkhārika (#9)", "3. Dosa Unprompted (#9)", "3. Dosa No Instigada (#9)") },
-                            { val: 4, label: this.loc("4. Lobha Som. Sasaṅkhārika (#2,#4)", "4. Lobha Som. Prompted (#2,#4)", "4. Lobha Som. Instigada (#2,#4)") },
-                            { val: 5, label: this.loc("5. Lobha Up. Sasaṅkhārika (#6,#8)", "5. Lobha Up. Prompted (#6,#8)", "5. Lobha Up. Instigada (#6,#8)") },
-                            { val: 6, label: this.loc("6. Dosa Sasaṅkhārika (#10)", "6. Dosa Prompted (#10)", "6. Dosa Instigada (#10)") },
+                            { val: 1, label: this.loc("1. Lobha Som. Asaṅkhārika (#1,#3)", "1. Lobha Som. Unprompted (#1,#3)", "1. Lobha Som. No Instigado (#1,#3)") },
+                            { val: 2, label: this.loc("2. Lobha Up. Asaṅkhārika (#5,#7)", "2. Lobha Up. Unprompted (#5,#7)", "2. Lobha Up. No Instigado (#5,#7)") },
+                            { val: 3, label: this.loc("3. Dosa Asaṅkhārika (#9)", "3. Dosa Unprompted (#9)", "3. Dosa No Instigado (#9)") },
+                            { val: 4, label: this.loc("4. Lobha Som. Sasaṅkhārika (#2,#4)", "4. Lobha Som. Prompted (#2,#4)", "4. Lobha Som. Instigado (#2,#4)") },
+                            { val: 5, label: this.loc("5. Lobha Up. Sasaṅkhārika (#6,#8)", "5. Lobha Up. Prompted (#6,#8)", "5. Lobha Up. Instigado (#6,#8)") },
+                            { val: 6, label: this.loc("6. Dosa Sasaṅkhārika (#10)", "6. Dosa Prompted (#10)", "6. Dosa Instigado (#10)") },
                             { val: 7, label: this.loc("7. Mohamūla (#11,#12)", "7. Mohamūla (#11,#12)", "7. Mohamūla (#11,#12)") },
                         ];
                         cetCountVals = [19, 18, 20, 21, 22, 15];
@@ -3171,7 +3171,7 @@ export class MnemonicLabUI {
                 }
                 const groupOptions = [
                     { val: "aññasamana", label: clean ? "Aññasamāna" : this.loc("Aññasamāna (13 Neutros: 7+6)", "Aññasamāna (13 Ethically Variable: 7+6)", "Aññasamāna (13 Neutros: 7+6)") },
-                    { val: "akusala", label: clean ? "Akusala" : this.loc("Akusala (14 Insalubres: 4+3+4+2+1)", "Akusala (14 Unwholesome: 4+3+4+2+1)", "Akusala (14 Inhábiles: 4+3+4+2+1)") },
+                    { val: "akusala", label: clean ? "Akusala" : this.loc("Akusala (14: 4+3+4+2+1)", "Akusala (14 Unwholesome: 4+3+4+2+1)", "Akusala (14: 4+3+4+2+1)") },
                     { val: "sobhana", label: clean ? "Sobhana" : this.loc("Sobhana (25 Belos: 19+3+2+1)", "Sobhana (25 Beautiful: 19+3+2+1)", "Sobhana (25 Hermosos: 19+3+2+1)") },
                 ];
                 const currentGroup = String(sw.group ?? "aññasamana");
@@ -3184,7 +3184,7 @@ export class MnemonicLabUI {
                 }
                 else if (currentGroup === "akusala") {
                     subOptions = [
-                        { val: "moha", label: clean ? "Moha-catukka" : this.loc("Moha-catukka (4 Universais Insalubres)", "Moha-catukka (4 Unwholesome Universals)", "Moha-catukka (4 Universales Inhábiles)") },
+                        { val: "moha", label: clean ? "Moha-catukka" : this.loc("Moha-catukka (4 Universais Akusala)", "Moha-catukka (4 Unwholesome Universals)", "Moha-catukka (4 Universales Akusala)") },
                         { val: "lobha", label: clean ? "Lobha-tika" : this.loc("Lobha-tríade (3 Raiz Apego)", "Lobha-triad (3 Greed Root)", "Tríada de Lobha (3 Raíz Apego)") },
                         { val: "dosa", label: clean ? "Dosa-catukka" : this.loc("Dosa-catukka (4 Raiz Aversão)", "Dosa-catukka (4 Hatred Root)", "Dosa-catukka (4 Raíz Aversión)") },
                         { val: "thina", label: clean ? "Thīna-duka" : this.loc("Thīna-duka (2 Torpor/Lentidão)", "Thīna-duka (2 Sloth & Torpor)", "Thīna-duka (2 Pereza/Torpor)") },
@@ -3196,7 +3196,7 @@ export class MnemonicLabUI {
                         { val: "sadharana", label: clean ? "Sobhanasādhāraṇa" : this.loc("Sobhanasādhāraṇa (19 Universais Belos)", "Sobhanasādhāraṇa (19 Beautiful Universals)", "Sobhanasādhāraṇa (19 Universales Hermosos)") },
                         { val: "virati", label: clean ? "Virati" : this.loc("Virati (3 Abstenções Éticas)", "Virati (3 Ethical Abstinences)", "Virati (3 Abstenciones Éticas)") },
                         { val: "appamanna", label: clean ? "Appamaññā" : this.loc("Appamaññā (2 Ilimitados: Compaixão/Alegria)", "Appamaññā (2 Illimitables: Compassion/Joy)", "Appamaññā (2 Ilimitables: Compasión/Alegría)") },
-                        { val: "panna", label: clean ? "Paññindriya" : this.loc("Paññindriya (1 Faculdade da Sabedoria)", "Paññindriya (1 Wisdom Faculty)", "Paññindriya (1 Facultad de Sabiduría)") },
+                        { val: "panna", label: clean ? "Paññindriya" : this.loc("Paññindriya (1 Faculdade da Paññā)", "Paññindriya (1 Wisdom Faculty)", "Paññindriya (1 Facultad de Paññā)") },
                     ];
                 }
                 const currentSub = String(sw.sub ?? (subOptions[0]?.val ?? "sabbacitta"));
@@ -3262,7 +3262,7 @@ export class MnemonicLabUI {
             }
             case 3: {
                 const catOptions = [
-                    { val: "vedana", label: clean ? "1. Vedanā" : this.loc("1. Vedanā (5 Sensações + Tríade)", "1. Vedanā (5 Feelings + Triad)", "1. Vedanā (5 Sensaciones + Tríada)") },
+                    { val: "vedana", label: clean ? "1. Vedanā" : this.loc("1. Vedanā (5 Vedanās + Tríade)", "1. Vedanā (5 Feelings + Triad)", "1. Vedanā (5 Vedanās + Tríada)") },
                     { val: "hetu", label: clean ? "2. Hetu" : this.loc("2. Hetu (6 Raízes & Partição 89)", "2. Hetu (6 Roots & 89-Partition)", "2. Hetu (6 Raíces y Partición 89)") },
                     { val: "kicca", label: clean ? "3. Kicca" : this.loc("3. Kicca (14 Funções · 10 Ṭhānas)", "3. Kicca (14 Functions · 10 Ṭhānas)", "3. Kicca (14 Funciones · 10 Ṭhānas)") },
                     { val: "dvara", label: clean ? "4. Dvāra" : this.loc("4. Dvāra (6 Portas · 46/porta)", "4. Dvāra (6 Doors · 46/door)", "4. Dvāra (6 Puertas · 46/puerta)") },
@@ -3296,7 +3296,7 @@ export class MnemonicLabUI {
                         { val: "hetu_moha", label: this.loc("Raiz: Moha (Ilusão)", "Root: Moha (Delusion)", "Raíz: Moha (Ilusión)") },
                         { val: "hetu_alobha", label: this.loc("Raiz: Alobha (Não-Apego)", "Root: Alobha (Non-Greed)", "Raíz: Alobha (No-Apego)") },
                         { val: "hetu_adosa", label: this.loc("Raiz: Adosa (Não-Aversão)", "Root: Adosa (Non-Hatred)", "Raíz: Adosa (No-Aversión)") },
-                        { val: "hetu_amoha", label: this.loc("Raiz: Amoha (Sabedoria)", "Root: Amoha (Wisdom)", "Raíz: Amoha (Sabiduría)") },
+                        { val: "hetu_amoha", label: this.loc("Raiz: Amoha (Paññā)", "Root: Amoha (Wisdom)", "Raíz: Amoha (Paññā)") },
                     ];
                     countVals = [2, 8, 12, 18, 22, 47, 59];
                 }
@@ -3751,7 +3751,7 @@ export class MnemonicLabUI {
                             { val: "present_kama_only", label: this.loc("Presente · Só Kāmaloka", "Present · Kāmaloka Only", "Presente · Solo Kāmaloka") },
                         ]
                         : [
-                            { val: "dest_arupa_kama3", label: this.loc("→ Arūpa Igual/Sup. ou Kāma 3r", "→ Same/Higher Arūpa or 3-Root Kāma", "→ Arūpa Igual/Sup. o Kāma 3r") },
+                            { val: "dest_arupa_kama3", label: this.loc("→ Arūpa Igual/Sup. ou Kāma 3r", "→ Same/Higher Arūpa or 3-Root Kāma", "→ Arūpa Igual/Sup. o Kāma de 3 Raíces") },
                             { val: "dest_no_ahetuka", label: this.loc("→ Qualquer exceto Ahetuka", "→ Any except Rootless", "→ Cualquiera excepto Ahetuka") },
                             { val: "dest_all_4", label: this.loc("→ Todos os 4 Planos", "→ All 4 Planes", "→ Los 4 Planos") },
                             { val: "dest_kama_only", label: this.loc("→ Somente Kāmaloka", "→ Kāmaloka Only", "→ Solo Kāmaloka") },
@@ -3899,7 +3899,7 @@ export class MnemonicLabUI {
                     { val: "pav_absent4", label: this.loc("Ausentes em Paṭisandhi (AS VI.61)", "Absent at Rebirth (AS VI.61)", "Ausentes en Paṭisandhi (AS VI.61)") },
                     { val: "nib_one", label: this.loc("Nibbāna: Natureza Única (Asaṅkhata)", "Nibbāna: Single Nature (Unconditioned)", "Nibbāna: Naturaleza Única (Asaṅkhata)") },
                     { val: "nib_two", label: this.loc("Nibbāna: Modos (Sa/Anupādisesa)", "Nibbāna: Modes (Sa/Anupādisesa)", "Nibbāna: Modos (Sa/Anupādisesa)") },
-                    { val: "nib_three", label: this.loc("Nibbāna: Aspectos (Suññata/Animitta/Appaṇihita)", "Nibbāna: Aspects (Empty/Signless/Undirected)", "Nibbāna: Aspectos (Vacío/Sin-Signo/Sin-Deseo)") },
+                    { val: "nib_three", label: this.loc("Nibbāna: Aspectos (Suññata/Animitta/Appaṇihita)", "Nibbāna: Aspects (Empty/Signless/Undirected)", "Nibbāna: Aspectos (Vacío/Sin Signo/Sin Deseo)") },
                 ];
                 const valueOptions = [0, 1, 2, 3, 4, 17, 23, 28].map((n) => ({
                     val: n,
@@ -3959,7 +3959,7 @@ export class MnemonicLabUI {
                     ];
                     return `
             ${renderRow(this.loc("1. Compêndio (Samuccaya):", "1. Compendium (Samuccaya):", "1. Compendio (Samuccaya):"), "compendium", compOptions)}
-            ${renderRow(this.loc("2. Conjunto Insalubre:", "2. Unwholesome Set:", "2. Conjunto Akusala:"), "akSet", akSetOpts)}
+            ${renderRow(this.loc("2. Conjunto Akusala:", "2. Unwholesome Set:", "2. Conjunto Akusala:"), "akSet", akSetOpts)}
             ${renderRow(this.loc("3. Posição do Membro:", "3. Member Position:", "3. Posición del Miembro:"), "slot", slotOpts)}
             ${renderRow(this.loc("4. Dhamma Real (Vatthuto — AS VII.13–14):", "4. Real Dhamma (Vatthuto — AS VII.13–14):", "4. Dhamma Real (Vatthuto — AS VII.13–14):"), "realDhamma", realOpts)}
           `;
@@ -4127,12 +4127,12 @@ export class MnemonicLabUI {
                         { val: "ogha", label: this.loc("2. 4 Oghā (Inundações)", "2. 4 Oghā (Floods)", "2. 4 Oghā (Torrentes)") },
                         { val: "yoga", label: this.loc("3. 4 Yogā (Jugos)", "3. 4 Yogā (Yokes)", "3. 4 Yogā (Yugos)") },
                         { val: "gantha", label: this.loc("4. 4 Ganthā (Nós)", "4. 4 Ganthā (Knots)", "4. 4 Ganthā (Nudos)") },
-                        { val: "upadana", label: this.loc("5. 4 Upādānā (Apegos)", "5. 4 Upādānā (Clingings)", "5. 4 Upādānā (Aferramientos)") },
+                        { val: "upadana", label: this.loc("5. 4 Upādānā", "5. 4 Upādānā (Clingings)", "5. 4 Upādānā") },
                         { val: "nivarana", label: this.loc("6. 6 Nīvaraṇāni (Obstáculos)", "6. 6 Nīvaraṇāni (Hindrances)", "6. 6 Nīvaraṇāni (Obstáculos)") },
                         { val: "anusaya", label: this.loc("7. 7 Anusayā (Tendências)", "7. 7 Anusayā (Underlying Tendencies)", "7. 7 Anusayā (Tendencias)") },
                         { val: "samyojana_sutta", label: this.loc("8a. 10 Saṃyojanāni (Suttanta)", "8a. 10 Saṃyojanāni (Suttanta)", "8a. 10 Saṃyojanāni (Suttanta)") },
                         { val: "samyojana_abhi", label: this.loc("8b. 10 Saṃyojanāni (Abhidhamma · União)", "8b. 10 Saṃyojanāni (Abhidhamma · Union)", "8b. 10 Saṃyojanāni (Abhidhamma · Unión)") },
-                        { val: "kilesa", label: this.loc("9. 10 Kilesā (Impurezas)", "9. 10 Kilesā (Defilements)", "9. 10 Kilesā (Impurezas)") },
+                        { val: "kilesa", label: this.loc("9. 10 Kilesas", "9. 10 Kilesā (Defilements)", "9. 10 Kilesas") },
                     ];
                     const vatOpts = [2, 3, 6, 7, 8, 9, 10].map((n) => ({
                         val: n,
@@ -4140,7 +4140,7 @@ export class MnemonicLabUI {
                     }));
                     return `
             ${renderRow(this.loc("1. Compêndio (Samuccaya):", "1. Compendium (Samuccaya):", "1. Compendio (Samuccaya):"), "compendium", compOptions)}
-            ${renderRow(this.loc("2. Grupo Insalubre (9 Grupos):", "2. Unwholesome Group (9 Groups):", "2. Grupo Inhábil (9 Grupos):"), "group", groupOptions)}
+            ${renderRow(this.loc("2. Grupo Akusala (9 Grupos):", "2. Unwholesome Group (9 Groups):", "2. Grupo Akusala (9 Grupos):"), "group", groupOptions)}
             ${renderRow(this.loc("3. Redução Real (Vatthuto — AS VII.14):", "3. Real Reduction (Vatthuto — AS VII.14):", "3. Reducción Real (Vatthuto — AS VII.14):"), "vatthuto", vatOpts)}
           `;
                 }
@@ -4175,7 +4175,7 @@ export class MnemonicLabUI {
                     let cVals = [];
                     if (curMode === "groups") {
                         itemOpts = [
-                            { val: "satipatthana", label: clean ? "1. Satipaṭṭhāna" : this.loc("1. 4 Satipaṭṭhānā (Atenção Plena)", "1. 4 Satipaṭṭhānā (Mindfulness)", "1. 4 Satipaṭṭhānā (Atención Plena)") },
+                            { val: "satipatthana", label: clean ? "1. Satipaṭṭhāna" : this.loc("1. 4 Satipaṭṭhānā (Sati)", "1. 4 Satipaṭṭhānā (Mindfulness)", "1. 4 Satipaṭṭhānā (Sati)") },
                             { val: "sammappadhana", label: clean ? "2. Sammappadhāna" : this.loc("2. 4 Sammappadhānā (Esforços)", "2. 4 Sammappadhānā (Right Strivings)", "2. 4 Sammappadhānā (Esfuerzos)") },
                             { val: "iddhipada", label: clean ? "3. Iddhipāda" : this.loc("3. 4 Iddhipādā (Bases do Poder)", "3. 4 Iddhipādā (Bases of Power)", "3. 4 Iddhipādā (Bases del Poder)") },
                             { val: "indriya5", label: clean ? "4. Indriya" : this.loc("4. 5 Indriyāni (Faculdades)", "4. 5 Indriyāni (Faculties)", "4. 5 Indriyāni (Facultades)") },
@@ -4217,7 +4217,7 @@ export class MnemonicLabUI {
                 }
                 const sabbaOpts = [
                     { val: "khandha", label: clean ? "1. Khandhā" : this.loc("1. 5 Khandhā (Agregados)", "1. 5 Khandhā (Aggregates)", "1. 5 Khandhā (Agregados)") },
-                    { val: "upadanakkhandha", label: clean ? "2. Upādānakkhandhā" : this.loc("2. 5 Upādānakkhandhā (De Apego)", "2. 5 Upādānakkhandhā (Of Clinging)", "2. 5 Upādānakkhandhā (De Apego)") },
+                    { val: "upadanakkhandha", label: clean ? "2. Upādānakkhandhā" : this.loc("2. 5 Upādānakkhandhā (De Upādāna)", "2. 5 Upādānakkhandhā (Of Clinging)", "2. 5 Upādānakkhandhā (De Upādāna)") },
                     { val: "ayatana", label: clean ? "3. Āyatanāni" : this.loc("3. 12 Āyatanāni (Bases)", "3. 12 Āyatanāni (Sense Bases)", "3. 12 Āyatanāni (Bases)") },
                     { val: "dhatu", label: clean ? "4. Dhātuyo" : this.loc("4. 18 Dhātuyo (Elementos)", "4. 18 Dhātuyo (Elements)", "4. 18 Dhātuyo (Elementos)") },
                     { val: "ariyasacca", label: clean ? "5. Ariyasaccāni" : this.loc("5. 4 Ariyasaccāni (Nobres Verdades)", "5. 4 Ariyasaccāni (Noble Truths)", "5. 4 Ariyasaccāni (Nobles Verdades)") },
@@ -4298,7 +4298,7 @@ export class MnemonicLabUI {
                             { val: "anagata", label: this.loc("Anāgata (Futuro · 2)", "Anāgata (Future · 2)", "Anāgata (Futuro · 2)") },
                         ];
                         const vattaOpts = [
-                            { val: "kilesavatta", label: this.loc("Kilesavaṭṭa (Impurezas)", "Kilesavaṭṭa (Defilements)", "Kilesavaṭṭa (Impurezas)") },
+                            { val: "kilesavatta", label: this.loc("Kilesavaṭṭa (Roda dos Kilesas)", "Kilesavaṭṭa (Defilements)", "Kilesavaṭṭa (Rueda de Kilesas)") },
                             { val: "kammavatta", label: this.loc("Kammavaṭṭa (Ação)", "Kammavaṭṭa (Kamma)", "Kammavaṭṭa (Acción)") },
                             { val: "vipakavatta", label: this.loc("Vipākavaṭṭa (Resultados)", "Vipākavaṭṭa (Results)", "Vipākavaṭṭa (Resultados)") },
                             { val: "kamma_vipaka", label: this.loc("Kamma + Vipāka (Bhava duplo)", "Kamma + Vipāka (Dual Bhava)", "Kamma + Vipāka (Bhava doble)") },
@@ -4607,7 +4607,7 @@ export class MnemonicLabUI {
                         { val: "cut_ditthi_vicikiccha", label: this.loc("Corta Diṭṭhi + Vicikicchā", "Cuts Diṭṭhi + Vicikicchā", "Corta Diṭṭhi + Vicikicchā") },
                         { val: "attenuate_3", label: this.loc("Atenua Rāga·Dosa·Moha", "Attenuates Rāga·Dosa·Moha", "Atenúa Rāga·Dosa·Moha") },
                         { val: "cut_kamaraga_byapada", label: this.loc("Corta Kāmarāga + Byāpāda", "Cuts Kāmarāga + Byāpāda", "Corta Kāmarāga + Byāpāda") },
-                        { val: "cut_all_remaining", label: this.loc("Corta Todas as Impurezas", "Cuts All Remaining Defilements", "Corta Todas las Impurezas") },
+                        { val: "cut_all_remaining", label: this.loc("Corta Todos os Kilesas", "Cuts All Remaining Defilements", "Corta Todas las Kilesas") },
                     ]
                     : [
                         { val: "access_4_ariyas", label: this.loc("Todos os 4 Ariyas", "All 4 Noble Ones", "Los 4 Ariyas") },

@@ -1,6 +1,7 @@
 import { t } from "./i18n.js";
 import { settings } from "./state.js";
 import { createLogger } from "./logger.js";
+import { makeActivatable } from "./a11y.js";
 import type { SearchHit, SearchManifest, SearchShard } from "./types.js";
 
 const log = createLogger("search");
@@ -39,17 +40,22 @@ async function loadShard(key: string): Promise<SearchShard | null> {
     shardCache.set(key, null);
     return null;
   }
-  const res = await fetch(`data/search/${encodeURIComponent(fileName)}`);
-  const data = res.ok ? ((await res.json()) as SearchShard) : null;
-  shardCache.set(key, data);
-  return data;
+  try {
+    const res = await fetch(`data/search/${encodeURIComponent(fileName)}`);
+    const data = res.ok ? ((await res.json()) as SearchShard) : null;
+    shardCache.set(key, data);
+    return data;
+  } catch {
+    shardCache.set(key, null);
+    return null;
+  }
 }
 
 async function searchSingleToken(token: string): Promise<SearchHit[]> {
   const shard = await loadShard(shardKeyFor(token));
   if (!shard) return [];
 
-  const matchedIndexes = new Set<number>(shard.postings[token] ?? []);
+  const matchedIndexes = new Set<number>(Object.hasOwn(shard.postings, token) ? (shard.postings[token] ?? []) : []);
   if (matchedIndexes.size < MAX_RESULTS) {
     for (const [candidate, postings] of Object.entries(shard.postings)) {
       if (candidate === token || !candidate.startsWith(token)) continue;
@@ -141,6 +147,7 @@ export function initSearchPanel(
     for (const hit of hits) {
       const div = document.createElement("div");
       div.className = "side-item";
+      makeActivatable(div);
       div.textContent = hit.snippet;
       div.addEventListener("click", () => onOpenResult(hit));
       resultsEl.appendChild(div);

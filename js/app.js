@@ -1,17 +1,18 @@
-import { t } from "./i18n.js?v=36b7ca77";
-import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, } from "./state.js?v=36b7ca77";
-import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=36b7ca77";
-import { loadChunk, renderSegments } from "./reader.js?v=36b7ca77";
-import { findDossier, loadAndRenderDossier } from "./dossier.js?v=36b7ca77";
-import { initDictionaryPanel } from "./dictionary.js?v=36b7ca77";
-import { initSearchPanel } from "./search.js?v=36b7ca77";
-import { initExportPanel } from "./export.js?v=36b7ca77";
-import { initSrsPanel } from "./srs.js?v=36b7ca77";
-import { AbhidhammaSrsUI } from "./abhidhamma-srs/ui.js?v=36b7ca77";
-import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=36b7ca77";
-import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=36b7ca77";
-import { initSelectionHandler, clearSelection } from "./selection.js?v=36b7ca77";
-import { createLogger } from "./logger.js?v=36b7ca77";
+import { t } from "./i18n.js?v=d08123af";
+import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, } from "./state.js?v=d08123af";
+import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=d08123af";
+import { loadChunk, renderSegments } from "./reader.js?v=d08123af";
+import { makeActivatable } from "./a11y.js?v=d08123af";
+import { findDossier, loadAndRenderDossier } from "./dossier.js?v=d08123af";
+import { initDictionaryPanel } from "./dictionary.js?v=d08123af";
+import { initSearchPanel } from "./search.js?v=d08123af";
+import { initExportPanel } from "./export.js?v=d08123af";
+import { initSrsPanel } from "./srs.js?v=d08123af";
+import { AbhidhammaSrsUI } from "./abhidhamma-srs/ui.js?v=d08123af";
+import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=d08123af";
+import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=d08123af";
+import { initSelectionHandler, clearSelection } from "./selection.js?v=d08123af";
+import { createLogger } from "./logger.js?v=d08123af";
 const log = createLogger("app");
 function el(id) {
     const found = document.getElementById(id);
@@ -521,7 +522,7 @@ async function selectDossier(dossierId, passageNum) {
     renderChapterNav();
     markActiveDossierLeaf(el("tree"), entry.id);
     try {
-        const ctrl = await loadAndRenderDossier(entry.id, contentEl, settings.uiLang, passageNum);
+        const ctrl = await loadAndRenderDossier(entry.id, contentEl, settings.uiLang, passageNum, () => reqSeq !== selectWorkSeq);
         if (reqSeq !== selectWorkSeq)
             return;
         state.dossierCtrl = ctrl;
@@ -558,6 +559,7 @@ function renderHistory() {
     for (const entry of history) {
         const div = document.createElement("div");
         div.className = "side-item";
+        makeActivatable(div);
         div.textContent = entry.title;
         div.addEventListener("click", () => void selectWork(entry.workId, entry.partKey, entry.chunk));
         listEl.appendChild(div);
@@ -574,6 +576,7 @@ function renderBookmarks() {
     for (const entry of bookmarks) {
         const div = document.createElement("div");
         div.className = "side-item";
+        makeActivatable(div);
         div.textContent = entry.snippet || `${entry.workId} / ${entry.partKey}`;
         div.addEventListener("click", () => void selectWork(entry.workId, entry.partKey, entry.chunk, entry.segId));
         listEl.appendChild(div);
@@ -779,7 +782,9 @@ function rerenderContent() {
         },
     });
     applyStaticI18n();
-    setTimeout(() => { content.scrollTop = savedScroll; }, 0);
+    if (savedScroll > 0) {
+        setTimeout(() => { content.scrollTop = savedScroll; }, 0);
+    }
 }
 let deferredPrompt = window.__deferredPwaPrompt ?? null;
 window.addEventListener('beforeinstallprompt', (e) => {
@@ -915,6 +920,9 @@ function wireSettingsPanel() {
         navigator.standalone === true;
     if (installContainer && isStandalone) {
         installContainer.style.display = 'none';
+    }
+    else if (installContainer && 'caches' in window && !('onbeforeinstallprompt' in window)) {
+        installContainer.style.display = 'block';
     }
     const installBtn = document.getElementById('btn-install-pwa');
     if (installBtn) {
@@ -1208,7 +1216,8 @@ function parseHash() {
     if (workId && partKey && chunkIndexStr) {
         route.workId = workId;
         route.partKey = partKey;
-        route.chunkIndex = Number(chunkIndexStr);
+        const parsedChunk = Number(chunkIndexStr);
+        route.chunkIndex = Number.isFinite(parsedChunk) ? parsedChunk : 0;
     }
     const queryPart = location.hash.split('?')[1];
     const urlParams = new URLSearchParams(queryPart || "");
@@ -1360,7 +1369,7 @@ if (toggleInterlocutorBtn && interlocutorContainer) {
         if (!isInterlocutorLoaded) {
             toggleInterlocutorBtn.textContent = t('debate_btn_loading', settings.uiLang);
             try {
-                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=36b7ca77');
+                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=d08123af');
                 initInterlocutorPanel(interlocutorContainer);
                 isInterlocutorLoaded = true;
                 interlocutorContainer.addEventListener('interlocutor-submit', (e) => {
@@ -1376,10 +1385,12 @@ if (toggleInterlocutorBtn && interlocutorContainer) {
         if (interlocutorContainer.style.display === 'none') {
             interlocutorContainer.style.display = 'block';
             toggleInterlocutorBtn.textContent = t('debate_btn_close', settings.uiLang);
+            toggleInterlocutorBtn.setAttribute('aria-expanded', 'true');
         }
         else {
             interlocutorContainer.style.display = 'none';
             toggleInterlocutorBtn.textContent = t('debate_btn_open', settings.uiLang);
+            toggleInterlocutorBtn.setAttribute('aria-expanded', 'false');
         }
     });
 }
