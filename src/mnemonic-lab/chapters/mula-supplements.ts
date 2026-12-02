@@ -592,7 +592,7 @@ export const CHAPTER_9_SUPPLEMENT_ITEMS: readonly NaryChallengeItem[] = [
   // 3 Bhāvanās (AS IX.4)
   {
     id: "kam:det:b1", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.4, 19", code: "Bha-01",
-    pali: "1. Parikamma-bhāvanā (40 Objetos)",
+    pali: "1. Parikamma-bhāvanā (40)",
     name: { pt: "Bhāvanā 1 · Desenvolvimento Preliminar (Todos os 40)", en: "Bhāvanā 1 · Preliminary Development (All 40)", es: "Bhāvanā 1 · Desarrollo Preliminar (Los 40)" },
     formulaNote: { pt: "AS IX.4, 19: Ocorre em todos os 40 objetos de Samatha (estágio inicial preparatório).", en: "AS IX.4, 19: Occurs across all 40 Samatha subjects (initial preparatory stage).", es: "AS IX.4, 19: Ocurre en los 40 objetos de Samatha." },
     primaryGroup: "kammatthana_details", secondaryGroup: "bhavana_3",
@@ -600,7 +600,7 @@ export const CHAPTER_9_SUPPLEMENT_ITEMS: readonly NaryChallengeItem[] = [
   },
   {
     id: "kam:det:b2", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.4, 19–20", code: "Bha-02",
-    pali: "2. Upacāra-bhāvanā (Acesso · 10 Só Acesso)",
+    pali: "2. Upacāra-bhāvanā (10)",
     name: { pt: "Bhāvanā 2 · Samādhi de Acesso (Upacāra)", en: "Bhāvanā 2 · Access Concentration (Upacāra)", es: "Bhāvanā 2 · Samādhi de Acceso (Upacāra)" },
     formulaNote: { pt: "AS IX.4, 19: Suprime os 5 Nīvaraṇas sem entrar em Appanā; 10 objetos atingem no máximo Upacāra (8 Anussatis + 1 Saññā + 1 Vavatthāna).", en: "AS IX.4, 19: Suppresses the 5 Hindrances without absorption; 10 subjects peak at Upacāra.", es: "AS IX.4, 19: Suprime los 5 obstáculos; 10 objetos llegan como máximo a Upacāra." },
     primaryGroup: "kammatthana_details", secondaryGroup: "bhavana_3",
@@ -608,7 +608,7 @@ export const CHAPTER_9_SUPPLEMENT_ITEMS: readonly NaryChallengeItem[] = [
   },
   {
     id: "kam:det:b3", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.4, 20–25", code: "Bha-03",
-    pali: "3. Appanā-bhāvanā (Absorção · 30 Objetos)",
+    pali: "3. Appanā-bhāvanā (30)",
     name: { pt: "Bhāvanā 3 · Samādhi de Absorção (30 Objetos)", en: "Bhāvanā 3 · Absorption Concentration (30 Subjects)", es: "Bhāvanā 3 · Samādhi de Absorción (30 Objetos)" },
     formulaNote: { pt: "AS IX.4, 20–25: 30 objetos alcançam Appanā (11 cinco-jhānas + 11 1.º-jhāna + 3 quatro-jhānas + 1 só-5.º + 4 Āruppas = 30).", en: "AS IX.4, 20–25: 30 subjects attain Absorption (11 + 11 + 3 + 1 + 4 = 30).", es: "AS IX.4, 20–25: 30 objetos alcanzan Appanā (11+11+3+1+4 = 30)." },
     primaryGroup: "kammatthana_details", secondaryGroup: "bhavana_3",
@@ -617,7 +617,7 @@ export const CHAPTER_9_SUPPLEMENT_ITEMS: readonly NaryChallengeItem[] = [
   // 3 Nimittas (AS IX.5, 26–34)
   {
     id: "kam:det:n1", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.5, 26", code: "Nim-K1",
-    pali: "1. Parikamma-nimitta (Sinal Preliminar · 40)",
+    pali: "1. Parikamma-nimitta (40)",
     name: { pt: "Nimitta 1 · Sinal Preliminar (Todos os 40 Objetos)", en: "Nimitta 1 · Preliminary Sign (All 40 Subjects)", es: "Nimitta 1 · Signo Preliminar (Los 40 Objetos)" },
     formulaNote: { pt: "AS IX.5, 26: O objeto inicial apreendido no começo da prática; existe em todos os 40 objetos.", en: "AS IX.5, 26: The initial object grasped at the start of practice; present in all 40 subjects.", es: "AS IX.5, 26: Objeto inicial de la práctica; presente en los 40 objetos." },
     primaryGroup: "kammatthana_details", secondaryGroup: "nimitta_3",
@@ -625,7 +625,7 @@ export const CHAPTER_9_SUPPLEMENT_ITEMS: readonly NaryChallengeItem[] = [
   },
   {
     id: "kam:det:n2", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.5, 26", code: "Nim-K2",
-    pali: "2. Uggaha-nimitta (Sinal Aprendido · 40)",
+    pali: "2. Uggaha-nimitta (40)",
     name: { pt: "Nimitta 2 · Sinal Aprendido / Mental (Todos os 40)", en: "Nimitta 2 · Learning Sign (All 40 Subjects)", es: "Nimitta 2 · Signo Aprendido (Los 40 Objetos)" },
     formulaNote: { pt: "AS IX.5, 26: Imagem mental firme do objeto (ainda com traços físicos); ocorre nos 40 (18 param aqui).", en: "AS IX.5, 26: Steady mental replica of the object; occurs in all 40 (18 subjects stop here).", es: "AS IX.5, 26: Imagen mental firme del objeto; 18 objetos se detienen aquí." },
     primaryGroup: "kammatthana_details", secondaryGroup: "nimitta_3",
@@ -633,7 +633,7 @@ export const CHAPTER_9_SUPPLEMENT_ITEMS: readonly NaryChallengeItem[] = [
   },
   {
     id: "kam:det:n3", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.5, 27, 34", code: "Nim-K3",
-    pali: "3. Paṭibhāga-nimitta (Contraparte · Exatamente 22)",
+    pali: "3. Paṭibhāga-nimitta (22)",
     name: { pt: "Nimitta 3 · Sinal de Contraparte (22 Objetos: 10+10+2)", en: "Nimitta 3 · Counterpart Sign (22 Subjects: 10+10+2)", es: "Nimitta 3 · Signo de Contraparte (22 Objetos: 10+10+2)" },
     formulaNote: { pt: "AS IX.27, 34 (Dvāvīsati): Surge apenas em 22 objetos: 10 Kasiṇas + 10 Asubhas + Kāyagatāsati + Ānāpānassati.", en: "AS IX.27, 34 (Dvāvīsati): Arises only in 22 subjects: 10 Kasiṇas + 10 Asubhas + Kāyagatāsati + Ānāpānassati.", es: "AS IX.27, 34: Surge solo en 22 objetos (10 Kasiṇas + 10 Asubhas + Kāyagatāsati + Ānāpāna)." },
     primaryGroup: "kammatthana_details", secondaryGroup: "nimitta_3",
@@ -675,70 +675,70 @@ export const CHAPTER_9_SUPPLEMENT_ITEMS: readonly NaryChallengeItem[] = [
   // 10 Individual Vipassanupakkilesas (AS IX.53)
   {
     id: "kam:det:u1", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.53", code: "Upk-01",
-    pali: "1. Obhāsa (Iluminação / Aura)", name: { pt: "Upakkilesa 1 · Luz / Iluminação (Obhāsa)", en: "Upakkilesa 1 · Illumination / Aura (Obhāsa)", es: "Upakkilesa 1 · Iluminación (Obhāsa)" },
+    pali: "1. Obhāsa", name: { pt: "Upakkilesa 1 · Luz / Iluminação (Obhāsa)", en: "Upakkilesa 1 · Illumination / Aura (Obhāsa)", es: "Upakkilesa 1 · Iluminación (Obhāsa)" },
     formulaNote: { pt: "AS IX.53: 1.º dos 10 Upakkilesas no Udayabbaya inicial (Visuddhi #5): brilho intenso que pode enganar como se fosse iluminação.", en: "AS IX.53: 1st of 10 Insight Corruptions in tender Udayabbaya (Visuddhi #5): intense light mistaken for awakening.", es: "AS IX.53: 1.º de los 10 Upakkilesas en Udayabbaya inicial (Visuddhi #5)." },
     primaryGroup: "kammatthana_details", secondaryGroup: "upakkilesa_10",
     switches: { wing: "kammatthana_details", detGroup: "upakkilesa_10", slot: 1, role: "upakkilesa_v5" },
   },
   {
     id: "kam:det:u2", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.53", code: "Upk-02",
-    pali: "2. Pīti (Êxtase Intenso)", name: { pt: "Upakkilesa 2 · Êxtase / Júbilo (Pīti)", en: "Upakkilesa 2 · Rapture (Pīti)", es: "Upakkilesa 2 · Éxtasis (Pīti)" },
+    pali: "2. Pīti", name: { pt: "Upakkilesa 2 · Êxtase / Júbilo (Pīti)", en: "Upakkilesa 2 · Rapture (Pīti)", es: "Upakkilesa 2 · Éxtasis (Pīti)" },
     formulaNote: { pt: "AS IX.53: 2.º Upakkilesa (Visuddhi #5): êxtase arrebatador tomado erroneamente como realização final.", en: "AS IX.53: 2nd Corruption (Visuddhi #5): overwhelming rapture mistaken for the Path.", es: "AS IX.53: 2.º Upakkilesa (Visuddhi #5)." },
     primaryGroup: "kammatthana_details", secondaryGroup: "upakkilesa_10",
     switches: { wing: "kammatthana_details", detGroup: "upakkilesa_10", slot: 2, role: "upakkilesa_v5" },
   },
   {
     id: "kam:det:u3", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.53", code: "Upk-03",
-    pali: "3. Passaddhi (Tranquilidade)", name: { pt: "Upakkilesa 3 · Tranquilidade (Passaddhi)", en: "Upakkilesa 3 · Tranquility (Passaddhi)", es: "Upakkilesa 3 · Tranquilidad (Passaddhi)" },
+    pali: "3. Passaddhi", name: { pt: "Upakkilesa 3 · Tranquilidade (Passaddhi)", en: "Upakkilesa 3 · Tranquility (Passaddhi)", es: "Upakkilesa 3 · Tranquilidad (Passaddhi)" },
     formulaNote: { pt: "AS IX.53: 3.º Upakkilesa (Visuddhi #5): quietude corporal e mental extraordinária.", en: "AS IX.53: 3rd Corruption (Visuddhi #5): extraordinary bodily and mental tranquility.", es: "AS IX.53: 3.er Upakkilesa (Visuddhi #5)." },
     primaryGroup: "kammatthana_details", secondaryGroup: "upakkilesa_10",
     switches: { wing: "kammatthana_details", detGroup: "upakkilesa_10", slot: 3, role: "upakkilesa_v5" },
   },
   {
     id: "kam:det:u4", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.53", code: "Upk-04",
-    pali: "4. Adhimokkha (Resolução / Fé Exaltada)", name: { pt: "Upakkilesa 4 · Convicção / Resolução (Adhimokkha)", en: "Upakkilesa 4 · Resolution / Faith (Adhimokkha)", es: "Upakkilesa 4 · Resolución / Convicción (Adhimokkha)" },
+    pali: "4. Adhimokkha", name: { pt: "Upakkilesa 4 · Convicção / Resolução (Adhimokkha)", en: "Upakkilesa 4 · Resolution / Faith (Adhimokkha)", es: "Upakkilesa 4 · Resolución / Convicción (Adhimokkha)" },
     formulaNote: { pt: "AS IX.53: 4.º Upakkilesa (Visuddhi #5): convicção arrebatada que se apega à experiência.", en: "AS IX.53: 4th Corruption (Visuddhi #5): overwhelming faith/resolution clinging to the state.", es: "AS IX.53: 4.º Upakkilesa (Visuddhi #5)." },
     primaryGroup: "kammatthana_details", secondaryGroup: "upakkilesa_10",
     switches: { wing: "kammatthana_details", detGroup: "upakkilesa_10", slot: 4, role: "upakkilesa_v5" },
   },
   {
     id: "kam:det:u5", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.53", code: "Upk-05",
-    pali: "5. Paggaha (Esforço / Energia)", name: { pt: "Upakkilesa 5 · Esforço Equilibrado (Paggaha)", en: "Upakkilesa 5 · Exertion / Energy (Paggaha)", es: "Upakkilesa 5 · Esfuerzo (Paggaha)" },
+    pali: "5. Paggaha", name: { pt: "Upakkilesa 5 · Esforço Equilibrado (Paggaha)", en: "Upakkilesa 5 · Exertion / Energy (Paggaha)", es: "Upakkilesa 5 · Esfuerzo (Paggaha)" },
     formulaNote: { pt: "AS IX.53: 5.º Upakkilesa (Visuddhi #5): energia vigorosa sem tensão nem frouxidão.", en: "AS IX.53: 5th Corruption (Visuddhi #5): well-balanced energy taken as final attainment.", es: "AS IX.53: 5.º Upakkilesa (Visuddhi #5)." },
     primaryGroup: "kammatthana_details", secondaryGroup: "upakkilesa_10",
     switches: { wing: "kammatthana_details", detGroup: "upakkilesa_10", slot: 5, role: "upakkilesa_v5" },
   },
   {
     id: "kam:det:u6", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.53", code: "Upk-06",
-    pali: "6. Sukha (Bem-Estar Sutil)", name: { pt: "Upakkilesa 6 · Felicidade / Bem-Estar (Sukha)", en: "Upakkilesa 6 · Happiness / Bliss (Sukha)", es: "Upakkilesa 6 · Felicidad (Sukha)" },
+    pali: "6. Sukha", name: { pt: "Upakkilesa 6 · Felicidade / Bem-Estar (Sukha)", en: "Upakkilesa 6 · Happiness / Bliss (Sukha)", es: "Upakkilesa 6 · Felicidad (Sukha)" },
     formulaNote: { pt: "AS IX.53: 6.º Upakkilesa (Visuddhi #5): felicidade sutil que permeia todo o corpo.", en: "AS IX.53: 6th Corruption (Visuddhi #5): sublime bliss pervading the whole body.", es: "AS IX.53: 6.º Upakkilesa (Visuddhi #5)." },
     primaryGroup: "kammatthana_details", secondaryGroup: "upakkilesa_10",
     switches: { wing: "kammatthana_details", detGroup: "upakkilesa_10", slot: 6, role: "upakkilesa_v5" },
   },
   {
     id: "kam:det:u7", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.53", code: "Upk-07",
-    pali: "7. Ñāṇa (Conhecimento Penetrante)", name: { pt: "Upakkilesa 7 · Conhecimento Agudo (Ñāṇa)", en: "Upakkilesa 7 · Keen Knowledge (Ñāṇa)", es: "Upakkilesa 7 · Conocimiento Agudo (Ñāṇa)" },
+    pali: "7. Ñāṇa", name: { pt: "Upakkilesa 7 · Conhecimento Agudo (Ñāṇa)", en: "Upakkilesa 7 · Keen Knowledge (Ñāṇa)", es: "Upakkilesa 7 · Conocimiento Agudo (Ñāṇa)" },
     formulaNote: { pt: "AS IX.53: 7.º Upakkilesa (Visuddhi #5): lucidez analítica afiada sobre mente e matéria.", en: "AS IX.53: 7th Corruption (Visuddhi #5): razor-sharp analytical clarity mistaken for Path-knowledge.", es: "AS IX.53: 7.º Upakkilesa (Visuddhi #5)." },
     primaryGroup: "kammatthana_details", secondaryGroup: "upakkilesa_10",
     switches: { wing: "kammatthana_details", detGroup: "upakkilesa_10", slot: 7, role: "upakkilesa_v5" },
   },
   {
     id: "kam:det:u8", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.53", code: "Upk-08",
-    pali: "8. Upaṭṭhāna (Atenção Estabelecida)", name: { pt: "Upakkilesa 8 · Sati Firme (Upaṭṭhāna)", en: "Upakkilesa 8 · Established Mindfulness (Upaṭṭhāna)", es: "Upakkilesa 8 · Sati Establecida (Upaṭṭhāna)" },
+    pali: "8. Upaṭṭhāna", name: { pt: "Upakkilesa 8 · Sati Firme (Upaṭṭhāna)", en: "Upakkilesa 8 · Established Mindfulness (Upaṭṭhāna)", es: "Upakkilesa 8 · Sati Establecida (Upaṭṭhāna)" },
     formulaNote: { pt: "AS IX.53: 8.º Upakkilesa (Visuddhi #5): presença contínua e firme de Sati.", en: "AS IX.53: 8th Corruption (Visuddhi #5): rock-steady mindfulness taken as awakening.", es: "AS IX.53: 8.º Upakkilesa (Visuddhi #5)." },
     primaryGroup: "kammatthana_details", secondaryGroup: "upakkilesa_10",
     switches: { wing: "kammatthana_details", detGroup: "upakkilesa_10", slot: 8, role: "upakkilesa_v5" },
   },
   {
     id: "kam:det:u9", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.53", code: "Upk-09",
-    pali: "9. Upekkhā (Equanimidade)", name: { pt: "Upakkilesa 9 · Equanimidade (Upekkhā)", en: "Upakkilesa 9 · Equanimity (Upekkhā)", es: "Upakkilesa 9 · Ecuanimidad (Upekkhā)" },
+    pali: "9. Upekkhā", name: { pt: "Upakkilesa 9 · Equanimidade (Upekkhā)", en: "Upakkilesa 9 · Equanimity (Upekkhā)", es: "Upakkilesa 9 · Ecuanimidad (Upekkhā)" },
     formulaNote: { pt: "AS IX.53: 9.º Upakkilesa (Visuddhi #5): neutralidade forte em Vipassanā inicial.", en: "AS IX.53: 9th Corruption (Visuddhi #5): strong neutrality in tender Vipassanā.", es: "AS IX.53: 9.º Upakkilesa (Visuddhi #5)." },
     primaryGroup: "kammatthana_details", secondaryGroup: "upakkilesa_10",
     switches: { wing: "kammatthana_details", detGroup: "upakkilesa_10", slot: 9, role: "upakkilesa_v5" },
   },
   {
     id: "kam:det:u10", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.53", code: "Upk-10",
-    pali: "10. Nikanti (Apego Sutil · Único Akusala)", name: { pt: "Upakkilesa 10 · Deleite / Apego Sutil (Nikanti)", en: "Upakkilesa 10 · Subtle Attachment (Nikanti)", es: "Upakkilesa 10 · Apego Sutil (Nikanti)" },
+    pali: "10. Nikanti (Akusala)", name: { pt: "Upakkilesa 10 · Deleite / Apego Sutil (Nikanti)", en: "Upakkilesa 10 · Subtle Attachment (Nikanti)", es: "Upakkilesa 10 · Apego Sutil (Nikanti)" },
     formulaNote: { pt: "AS IX.53: 10.º e único Upakkilesa intrinsecamente akusala (Lobha sutil pelos 9 estados anteriores!).", en: "AS IX.53: 10th & sole inherently unwholesome corruption (subtle Lobha delighting in the first 9!).", es: "AS IX.53: 10.º y único Upakkilesa intrínsecamente akusala (Lobha sutil)." },
     primaryGroup: "kammatthana_details", secondaryGroup: "upakkilesa_10",
     switches: { wing: "kammatthana_details", detGroup: "upakkilesa_10", slot: 10, role: "upakkilesa_akusala" },
@@ -746,7 +746,7 @@ export const CHAPTER_9_SUPPLEMENT_ITEMS: readonly NaryChallengeItem[] = [
   // Paccavekkhaṇā (2 laws) & 9 Kasiṇas → 4 Āruppas (AS IX.36–39, 60)
   {
     id: "kam:det:p1", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.60", code: "Pac-01",
-    pali: "3 Paccavekkhaṇā Obrigatórias (Magga · Phala · Nibbāna)",
+    pali: "3 Niyata-paccavekkhaṇā (Magga · Phala · Nibbāna)",
     name: { pt: "Revisão 1 · 3 Revisões Obrigatórias (Magga, Phala, Nibbāna)", en: "Reviewing 1 · 3 Mandatory Reviews (Path, Fruit, Nibbāna)", es: "Revisión 1 · 3 Revisiones Obligatorias (Magga, Phala, Nibbāna)" },
     formulaNote: { pt: "AS IX.60: Todo Ariya revisa necessariamente o Caminho, o Fruto e Nibbāna logo após o processo do Magga.", en: "AS IX.60: Every Noble One necessarily reviews the Path, the Fruit, and Nibbāna right after Path attainment.", es: "AS IX.60: Todo Ariya revisa necesariamente Magga, Phala y Nibbāna." },
     primaryGroup: "kammatthana_details", secondaryGroup: "paccavekkhana_aruppa",
@@ -754,7 +754,7 @@ export const CHAPTER_9_SUPPLEMENT_ITEMS: readonly NaryChallengeItem[] = [
   },
   {
     id: "kam:det:p2", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.60", code: "Pac-02",
-    pali: "2 Paccavekkhaṇā Opcionais (Pahīna · Avasesa-kilesa → 19 Total)",
+    pali: "2 Aniyata-paccavekkhaṇā (Pahīna · Avasesa-kilesa · 19)",
     name: { pt: "Revisão 2 · 2 Revisões Opcionais (19 Total nos 4 Maggas)", en: "Reviewing 2 · 2 Optional Reviews (19 Total across 4 Paths)", es: "Revisión 2 · 2 Revisiones Opcionales (19 Total en 4 Maggas)" },
     formulaNote: { pt: "AS IX.60: Revisar kilesas erradicados e remanescentes é opcional (vā na vā); no Arahant inexiste Avasesa → 5+5+5+4 = 19!", en: "AS IX.60: Reviewing abandoned and remaining defilements is optional; absent for Arahants → 5+5+5+4 = 19!", es: "AS IX.60: Revisar kilesas abandonadas y restantes es opcional; 5+5+5+4 = 19." },
     primaryGroup: "kammatthana_details", secondaryGroup: "paccavekkhana_aruppa",
@@ -762,7 +762,7 @@ export const CHAPTER_9_SUPPLEMENT_ITEMS: readonly NaryChallengeItem[] = [
   },
   {
     id: "kam:det:p3", chapter: 9, submatrix: "kammatthana_details", asRef: "AS IX.36–39", code: "Aru-09K",
-    pali: "9 Kasiṇas (Sem Ākāsa-kasiṇa) → 4 Āruppas",
+    pali: "9 Kasiṇā (Ākāsa-vajjita) → 4 Āruppā",
     name: { pt: "Lei dos Āruppas · Surgem dos 9 Kasiṇas (Excl. Ākāsa-kasiṇa)", en: "Āruppa Law · Arise from 9 Kasiṇas (Excl. Space-Kasiṇa)", es: "Ley de Āruppas · Surgen de 9 Kasiṇas (Sin Ākāsa-kasiṇa)" },
     formulaNote: { pt: "AS IX.36–39: Remove-se o Paṭibhāga de qualquer um dos 9 Kasiṇas (exceto Espaço!) para o 1.º Āruppa; os 3 seguintes superam o objeto anterior em cascata.", en: "AS IX.36–39: Removing any of the 9 non-space Kasiṇas yields Infinite Space; the next 3 Āruppas transcend each preceding object in cascade.", es: "AS IX.36–39: Al retirar cualquiera de los 9 Kasiṇas (sin Ākāsa) surge el 1.er Āruppa." },
     primaryGroup: "kammatthana_details", secondaryGroup: "paccavekkhana_aruppa",
