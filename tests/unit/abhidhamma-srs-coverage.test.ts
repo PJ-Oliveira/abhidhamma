@@ -391,7 +391,6 @@ describe('abhidhamma-srs offline-store.ts (all 4 layers & edge cases)', () => {
       totalAttempts: 12,
       masteredBinary: { 'citta:1': 2 },
       masteredPeriodic: {},
-      masteredPhalanx: {},
     });
     expect(ok).toBe(true);
 

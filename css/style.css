@@ -3185,7 +3185,7 @@ details[open] > summary::before { transform: rotate(90deg); }
 }
 
 /* ============================================================================
-   MNEMONIC LABORATORY (Binary Decompressor · Periodic Table 72 · Phalanx Abacus)
+   MNEMONIC LABORATORY (Binary Decompressor · Periodic Table 72/82)
    ============================================================================ */
 
 #srs-mnemonic-main {
@@ -3301,8 +3301,7 @@ details[open] > summary::before { transform: rotate(90deg); }
   font-size: 0.82rem;
 }
 
-.mnem-level-select,
-.mnem-map-select {
+.mnem-level-select {
   background: var(--bg-content);
   color: var(--text);
   border: 1px solid var(--border);
@@ -3311,11 +3310,6 @@ details[open] > summary::before { transform: rotate(90deg); }
   font-size: 0.85rem;
   min-block-size: 32px;
   max-width: 100%;
-}
-
-.mnem-map-select-wrap {
-  max-width: 100%;
-  min-width: 0;
 }
 
 /* Pillar Tabs (WAI-ARIA Tablist Pattern) */
@@ -3458,7 +3452,6 @@ details[open] > summary::before { transform: rotate(90deg); }
 
 /* Equation Banner */
 .mnem-equation-banner,
-.mnem-map-summary-banner,
 .mnem-why72-box {
   background: var(--bg-panel);
   border: 1px solid var(--border);
@@ -3928,8 +3921,7 @@ details[open] > summary::before { transform: rotate(90deg); }
   font-weight: 700;
 }
 
-.mnem-atom-inspector,
-.mnem-slot-inspector {
+.mnem-atom-inspector {
   background: var(--bg-panel);
   border: 1px solid var(--border);
   border-radius: 10px;
@@ -4124,192 +4116,6 @@ details[open] > summary::before { transform: rotate(90deg); }
   font-size: 0.83rem;
   color: var(--translation-bar);
   font-weight: 600;
-}
-
-/* Pillar 3: Phalanx Abacus (Hands & Joints) */
-.mnem-phalanx-controls {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 12px;
-}
-
-.mnem-hands-stage {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
-  gap: 16px;
-}
-
-.mnem-hand-card {
-  background: var(--bg-panel);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 14px;
-  min-width: 0;
-}
-
-.mnem-hand-title {
-  text-align: center;
-  font-weight: 700;
-  font-size: 0.95rem;
-  color: var(--accent);
-  margin-bottom: 10px;
-}
-
-.mnem-fingers-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 8px;
-  align-items: end;
-}
-
-.mnem-finger-col {
-  background: var(--bg-content);
-  border: 1px solid var(--border);
-  border-radius: 26px 26px 8px 8px;
-  padding: 8px 6px 6px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
-  min-width: 0;
-}
-
-.mnem-fingernail {
-  width: 28px;
-  height: 14px;
-  border-radius: 12px 12px 4px 4px;
-  border: 1px solid var(--border);
-  background: var(--bg-panel);
-}
-
-.mnem-finger-name {
-  font-size: 0.76rem;
-  font-weight: 700;
-  color: var(--text-muted);
-  text-transform: uppercase;
-  max-width: 100%;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.mnem-joints-stack {
-  width: 100%;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.mnem-joint-empty {
-  min-height: 62px;
-  border-radius: 6px;
-  border: 1px dashed var(--border);
-  opacity: 0.35;
-}
-
-.mnem-phalanx-btn {
-  width: 100%;
-  min-width: 0;
-  min-height: 68px;
-  background: var(--bg-panel);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 6px;
-  cursor: pointer;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 2px;
-  text-align: center;
-  overflow: hidden;
-}
-
-.mnem-phalanx-btn:hover {
-  border-color: var(--accent);
-}
-
-.mnem-phalanx-btn.selected {
-  border: 2px solid var(--accent);
-  background: var(--accent-soft);
-}
-
-.mnem-phalanx-btn.mastered {
-  border-bottom: 3px solid #34a853;
-}
-
-.mnem-phalanx-btn.gold-target {
-  border: 2px solid #d97706;
-  background: #fef3c7;
-}
-
-.mnem-phalanx-top {
-  width: 100%;
-  display: flex;
-  justify-content: space-between;
-  font-size: 0.68rem;
-  color: var(--text-muted);
-}
-
-.mnem-phalanx-num {
-  font-weight: 700;
-  color: var(--accent);
-}
-
-.mnem-phalanx-code {
-  font-size: 0.8rem;
-  color: var(--text);
-}
-
-.mnem-phalanx-pali {
-  font-family: "Gentium Book Plus", Georgia, serif;
-  font-size: 0.76rem;
-  color: var(--accent);
-  max-width: 100%;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.mnem-phalanx-hidden {
-  font-size: 1.1rem;
-  color: var(--text-muted);
-}
-
-.mnem-sandhi-dot {
-  font-size: 0.65rem;
-  background: #fef3c7;
-  color: #b45309;
-  border: 1px solid #f59e0b;
-  border-radius: 10px;
-  padding: 1px 5px;
-  font-weight: 700;
-}
-
-.mnem-slot-badge {
-  background: var(--accent);
-  color: #fff;
-  border-radius: 8px;
-  padding: 8px 12px;
-  font-weight: 700;
-  font-size: 0.9rem;
-}
-
-.mnem-slot-body {
-  flex: 1;
-  min-width: 240px;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  font-size: 0.88rem;
-}
-
-.mnem-slot-sandhi {
-  color: #b45309;
-  font-weight: 700;
 }
 
 /* ── Mnemonic Lab Global & Challenge Progress Bars (Native <progress>) ── */
@@ -4802,67 +4608,16 @@ progress.mnem-progress-bar::-moz-progress-bar {
   .mnem-scope-bar {
     padding: 10px;
   }
-  .mnem-hands-stage {
-    grid-template-columns: 1fr;
-  }
-  .mnem-hand-card {
-    padding: 10px 6px;
-    min-width: 0;
-  }
-  .mnem-finger-col,
-  .mnem-slot-body,
   .mnem-atom-details {
     min-width: 0;
-  }
-  .mnem-finger-col {
-    padding: 6px 3px 4px;
-    border-radius: 16px 16px 6px 6px;
-  }
-  .mnem-finger-name {
-    font-size: 0.64rem;
-    letter-spacing: 0;
-    max-width: 100%;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
-  .mnem-fingers-grid {
-    gap: 4px;
-  }
-  .mnem-phalanx-btn {
-    padding: 4px 2px;
-    min-height: 60px;
-    overflow: hidden;
-  }
-  .mnem-phalanx-top {
-    font-size: 0.6rem;
-    gap: 2px;
-  }
-  .mnem-phalanx-jname {
-    min-width: 0;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
-  .mnem-phalanx-code {
-    font-size: 0.72rem;
-  }
-  .mnem-phalanx-pali {
-    max-width: 100%;
-    font-size: 0.68rem;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
   }
   .mnem-periodic-grid {
     grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
   }
-  .mnem-level-ctrl,
-  .mnem-map-select-wrap {
+  .mnem-level-ctrl {
     width: 100%;
   }
-  .mnem-level-select,
-  .mnem-map-select {
+  .mnem-level-select {
     width: 100%;
     max-width: 100%;
   }

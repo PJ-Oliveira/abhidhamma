@@ -7,8 +7,6 @@ import {
   computeChapterScopeProgress,
   computeMnemonicProgressSummary,
   computePeriodicProgress,
-  computePhalanxGlobalProgress,
-  computePhalanxMapProgress,
   computeProgressMetric,
   createInitialProgress,
   defaultNarySwitchesForChapter,
@@ -19,7 +17,6 @@ import {
   evaluateNaryChallenge,
   getMasteryScoreForLevel,
   getNaryItemsForChapter,
-  getPhalanxMapById,
   getSynthesizableCittas,
   hasMnemonicProgressData,
   loadMnemonicProgress,
@@ -29,12 +26,11 @@ import {
   pickNextBinaryChallenge,
   pickNextNaryChapterChallenge,
   pickNextPeriodicChallenge,
-  pickNextPhalanxSlot,
   recordMnemonicAttempt,
   resolveCittaFromSwitches,
   saveMnemonicProgress,
 } from '../../src/mnemonic-lab/engine.js';
-import { CANONICAL_CITTAS_89, PHALANX_MAPS, type CittaFamilyId } from '../../src/mnemonic-lab/data.js';
+import { CANONICAL_CITTAS_89, type CittaFamilyId } from '../../src/mnemonic-lab/data.js';
 import { getSubmatricesForChapter, type CanonicalChapterNum } from '../../src/mnemonic-lab/nary-chapters-data.js';
 import { MnemonicLabUI } from '../../src/mnemonic-lab/ui.js';
 import { VAULT_BROADCAST_CHANNEL } from '../../src/abhidhamma-srs/offline-store.js';
@@ -62,7 +58,7 @@ describe('src/mnemonic-lab/engine.ts & nary-chapters-data.ts (~100% coverage)', 
     expect(getMasteryScoreForLevel({ ...createInitialProgress(), masteredByLevel: undefined, masteredBinary: { 'citta:1': 3 } }, 'citta:1', 1)).toBe(3);
     expect(getMasteryScoreForLevel(legacy, 'missing', 3)).toBe(0);
 
-    // Record attempts across levels 1/2/3 and all 3 pillars (correct & wrong)
+    // Record attempts across levels 1/2/3 and both pillars (correct & wrong)
     let p = createInitialProgress();
     p = recordMnemonicAttempt(p, 'binary', 'citta:1', false, 1);
     expect(p.missedQueue).toContain('citta:1');
@@ -72,7 +68,6 @@ describe('src/mnemonic-lab/engine.ts & nary-chapters-data.ts (~100% coverage)', 
     p = recordMnemonicAttempt(p, 'binary', 'citta:1', true, 2);
     p = recordMnemonicAttempt(p, 'binary', 'citta:1', true, 3);
     p = recordMnemonicAttempt(p, 'periodic', 'chem:1', true);
-    p = recordMnemonicAttempt(p, 'phalanx', 'akusala12:1', true);
 
     // Nary missedQueue resurfacing
     let pNary = recordMnemonicAttempt(createInitialProgress(), 'binary', 'nary:cet:2', false);
@@ -100,8 +95,6 @@ describe('src/mnemonic-lab/engine.ts & nary-chapters-data.ts (~100% coverage)', 
     expect(computeChapterScopeProgress(p, 1, 'lobha', 89).mastered).toBe(1);
     expect(computeChapterScopeProgress(p, 2, 'sampayoga_52').total).toBeGreaterThan(0);
     expect(computePeriodicProgress(p).mastered).toBe(1);
-    expect(computePhalanxMapProgress(p, 'akusala12').mastered).toBe(1);
-    expect(computePhalanxGlobalProgress(p).mastered).toBe(1);
 
     // Full chapter mastered increments naryChaptersCompleted
     const ch4Items = getNaryItemsForChapter(4);
@@ -151,8 +144,6 @@ describe('src/mnemonic-lab/engine.ts & nary-chapters-data.ts (~100% coverage)', 
     expect(pickNextBinaryChallenge(p, 'all', 9999, 121).id).toBeTruthy();
     expect(pickNextPeriodicChallenge(p, CHEMICAL_CHALLENGE_CITTA_IDS[0]).id).toBeTruthy();
     expect(pickNextPeriodicChallenge(p, 9999).id).toBeTruthy();
-    expect(pickNextPhalanxSlot(p, getPhalanxMapById(PHALANX_MAPS[0]!.id), 1).index).toBe(2);
-    expect(pickNextPhalanxSlot(p, getPhalanxMapById(PHALANX_MAPS[0]!.id), 999).index).toBeTruthy();
     expect(pickNextNaryChapterChallenge(2, p, 'nonexistent_id').id).toBeTruthy();
     expect(defaultNarySwitchesForSubmatrix(2, 'all')).toEqual(defaultNarySwitchesForChapter(2));
     const rev = buildReverseChoices(
@@ -183,7 +174,7 @@ describe('src/mnemonic-lab/engine.ts & nary-chapters-data.ts (~100% coverage)', 
   });
 });
 
-describe('src/mnemonic-lab/ui.ts comprehensive fast UI coverage (all 3 pillars, 9 chapters, 3 languages)', () => {
+describe('src/mnemonic-lab/ui.ts comprehensive fast UI coverage (both pillars, 9 chapters, 3 languages)', () => {
   const origCreateUrl = URL.createObjectURL;
   const origRevokeUrl = URL.revokeObjectURL;
 
@@ -199,7 +190,7 @@ describe('src/mnemonic-lab/ui.ts comprehensive fast UI coverage (all 3 pillars, 
     URL.revokeObjectURL = origRevokeUrl;
   });
 
-  it('exercises Pillar 1 (Ch 1-9, encode/reverse/synthesis, 89/121, levels 1-3), Pillar 2 (atlas & alchemy), Pillar 3 (5 phalanx maps & 3 modes), and vault backup', async () => {
+  it('exercises Pillar 1 (Ch 1-9, encode/reverse/synthesis, 89/121, levels 1-3), Pillar 2 (atlas & alchemy), and vault backup', async () => {
     const origAlert = window.alert;
     window.alert = vi.fn();
     try {
@@ -397,33 +388,6 @@ describe('src/mnemonic-lab/ui.ts comprehensive fast UI coverage (all 3 pillars, 
     host.querySelector<HTMLButtonElement>('#mnem-chem-hint')?.click();
     host.querySelector<HTMLButtonElement>('#mnem-chem-verify')?.click(); // valid
     host.querySelector<HTMLButtonElement>('#mnem-chem-next')?.click();
-
-    // ── PILLAR 3: Phalanx Abacus (open, blind, sequence, all maps) ──
-    host.querySelector<HTMLButtonElement>('.mnem-pillar-tab[data-pillar="phalanx"]')?.click();
-    host.querySelector<HTMLButtonElement>('[data-phalanx-idx="2"]')?.click();
-
-    const mapSel = host.querySelector<HTMLSelectElement>('#mnem-pha-map-sel');
-    if (mapSel) {
-      for (const m of PHALANX_MAPS) {
-        mapSel.value = m.id;
-        mapSel.dispatchEvent(new Event('change'));
-      }
-      mapSel.value = 'akusala12';
-      mapSel.dispatchEvent(new Event('change'));
-    }
-
-    // Blind mode: tap wrong & right
-    host.querySelector<HTMLButtonElement>('[data-pha-mode="blind"]')?.click();
-    host.querySelector<HTMLButtonElement>('[data-phalanx-idx="1"]')?.click();
-    host.querySelector<HTMLButtonElement>('[data-phalanx-idx="2"]')?.click();
-
-    // Sequence mode: tap wrong (2), then 1..12, then restart
-    host.querySelector<HTMLButtonElement>('[data-pha-mode="sequence"]')?.click();
-    host.querySelector<HTMLButtonElement>('[data-phalanx-idx="2"]')?.click(); // wrong
-    for (let i = 1; i <= 12; i++) {
-      host.querySelector<HTMLButtonElement>(`[data-phalanx-idx="${i}"]`)?.click();
-    }
-    host.querySelector<HTMLButtonElement>('#mnem-pha-restart-seq')?.click();
 
     // Close BroadcastChannel cleanly if present
     (ui as any).vaultChannel?.close?.();

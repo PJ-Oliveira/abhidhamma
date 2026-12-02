@@ -161,8 +161,8 @@ describe("ES quality: gender and number of untranslated Pāli terms", () => {
     expect(sang).toContain("Lobha Somanassa No Instigado (#1 y #3 · 19 Cetasikas)");
     expect(sang).toContain("Dosa Instigado (#10 · 22 Cetasikas)");
     const data = read("src/mnemonic-lab/data.ts");
-    expect(data).toContain("Lobha #1: Placer + Visión Errónea + No instigado");
-    expect(data).toContain("2.º Dosamūla instigado");
+    expect(data).toContain('"no instigado" : "instigado"');
+    expect(data).toContain('con aversión (paṭigha), ${s ? "no instigado" : "instigado"}');
   });
 });
 
@@ -209,7 +209,6 @@ describe("ES quality: calques, spelling and truncated text", () => {
     const nary = read("src/mnemonic-lab/nary-chapters-data.ts");
     expect(nary).toContain("Sahajāta/Aññamañña/Nissaya 3 · Atthi 5");
     expect(nary).toContain("47 (89c) o 79 (121c)");
-    expect(read("src/mnemonic-lab/data.ts")).toContain("Avaricia que esconde sus bienes (2 cittas)");
   });
 
   it("scheduler: Spanish month interval is singular/plural (1 mes / 2 meses)", () => {
@@ -287,9 +286,9 @@ describe("ES quality: tuteo is consistent across the UI (Selecciona / Toca / Esc
     expect(t("exportSelectPart", "pt")).toMatch(/^Selecione/);
   });
 
-  it("lab and SRS ES keep tú in the converted strings (Reconstruiste, Toca, Haz clic, tu secuencia)", () => {
-    expect(LAB_UI).toContain("Toca la falange exacta donde reside:");
+  it("lab and SRS ES keep tú in the converted strings (Reconstruiste, Reconociste, Haz clic, tu secuencia)", () => {
     expect(LAB_UI).toContain("Reconstruiste la realidad canónica");
+    expect(LAB_UI).toContain("Reconociste el dhamma por su firma estructural");
     expect(SRS_UI).toContain("Haz clic en los elementos abajo en orden canónico exacto");
     expect(SRS_UI).toContain('sequenceYourOrder: "Tu secuencia"');
   });
