@@ -162,9 +162,6 @@ describe("Pāli terms policy, tier 1 (vedanā, saññā, sati, paññā, dukkha,
     expect(data).toContain('pt: "Sati", en: "Mindfulness", es: "Sati"');
     expect(data).toContain('name: { pt: "Vedanā", en: "Feeling", es: "Vedanā" }');
     expect(data).toContain('name: { pt: "Saññā", en: "Perception", es: "Saññā" }');
-    expect(data).toContain("7. Vedanā (Fim do Resultado Presente)");
-    expect(data).toContain('en: "8. Taṇhā (Craving — Present Cause)"');
-    expect(data).toContain("8. Taṇhā (Causa Presente)");
 
     const graph = read("src/graph.ts");
     expect(graph).toContain('vedana: { en: "Feeling", pt: "Vedanā", es: "Vedanā" }');
@@ -233,7 +230,6 @@ describe("Pāli terms policy, tier 1 (vedanā, saññā, sati, paññā, dukkha,
     expect(data).toContain('es: "Rūpāvacara Kusala"');
     expect(data).toContain('es: "Tranquilidad del Citta"');
     expect(data).toContain("5 cittas akusala instigados");
-    expect(data).toContain("1 clan exacto de cetasikas akusala");
 
     const nary = read("src/mnemonic-lab/nary-chapters-data.ts");
     expect(nary).toContain('es: "Tranquilidad del Citta (Cittapassaddhi)"');

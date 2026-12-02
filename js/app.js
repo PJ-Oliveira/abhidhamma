@@ -1,18 +1,18 @@
-import { t } from "./i18n.js?v=d08123af";
-import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, } from "./state.js?v=d08123af";
-import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=d08123af";
-import { loadChunk, renderSegments } from "./reader.js?v=d08123af";
-import { makeActivatable } from "./a11y.js?v=d08123af";
-import { findDossier, loadAndRenderDossier } from "./dossier.js?v=d08123af";
-import { initDictionaryPanel } from "./dictionary.js?v=d08123af";
-import { initSearchPanel } from "./search.js?v=d08123af";
-import { initExportPanel } from "./export.js?v=d08123af";
-import { initSrsPanel } from "./srs.js?v=d08123af";
-import { AbhidhammaSrsUI } from "./abhidhamma-srs/ui.js?v=d08123af";
-import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=d08123af";
-import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=d08123af";
-import { initSelectionHandler, clearSelection } from "./selection.js?v=d08123af";
-import { createLogger } from "./logger.js?v=d08123af";
+import { t } from "./i18n.js?v=f51ff915";
+import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, } from "./state.js?v=f51ff915";
+import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=f51ff915";
+import { loadChunk, renderSegments } from "./reader.js?v=f51ff915";
+import { makeActivatable } from "./a11y.js?v=f51ff915";
+import { findDossier, loadAndRenderDossier } from "./dossier.js?v=f51ff915";
+import { initDictionaryPanel } from "./dictionary.js?v=f51ff915";
+import { initSearchPanel } from "./search.js?v=f51ff915";
+import { initExportPanel } from "./export.js?v=f51ff915";
+import { initSrsPanel } from "./srs.js?v=f51ff915";
+import { AbhidhammaSrsUI } from "./abhidhamma-srs/ui.js?v=f51ff915";
+import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=f51ff915";
+import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=f51ff915";
+import { initSelectionHandler, clearSelection } from "./selection.js?v=f51ff915";
+import { createLogger } from "./logger.js?v=f51ff915";
 const log = createLogger("app");
 function el(id) {
     const found = document.getElementById(id);
@@ -1369,7 +1369,7 @@ if (toggleInterlocutorBtn && interlocutorContainer) {
         if (!isInterlocutorLoaded) {
             toggleInterlocutorBtn.textContent = t('debate_btn_loading', settings.uiLang);
             try {
-                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=d08123af');
+                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=f51ff915');
                 initInterlocutorPanel(interlocutorContainer);
                 isInterlocutorLoaded = true;
                 interlocutorContainer.addEventListener('interlocutor-submit', (e) => {

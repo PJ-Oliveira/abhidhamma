@@ -1,5 +1,5 @@
-import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, ONTOLOGICAL_COLLISION_RULES, PERIODIC_ELEMENTS_72, PHALANX_MAPS, } from "./data.js?v=d08123af";
-import { CHAPTER_2_ITEMS, CHAPTER_3_ITEMS, CHAPTER_4_ITEMS, CHAPTER_5_ITEMS, CHAPTER_6_ITEMS, CHAPTER_7_ITEMS, CHAPTER_8_ITEMS, CHAPTER_9_ITEMS, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=d08123af";
+import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, ONTOLOGICAL_COLLISION_RULES, PERIODIC_ELEMENTS_72, } from "./data.js?v=f51ff915";
+import { CHAPTER_2_ITEMS, CHAPTER_3_ITEMS, CHAPTER_4_ITEMS, CHAPTER_5_ITEMS, CHAPTER_6_ITEMS, CHAPTER_7_ITEMS, CHAPTER_8_ITEMS, CHAPTER_9_ITEMS, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=f51ff915";
 export const MNEMONIC_STORAGE_KEY = "abhidhamma_mnemonic_lab_v1";
 function createEmptyLevelMastery() {
     return { 1: {}, 2: {}, 3: {} };
@@ -23,7 +23,6 @@ export function createInitialProgress() {
         totalAttempts: 0,
         masteredBinary: {},
         masteredPeriodic: {},
-        masteredPhalanx: {},
         masteredByLevel: createEmptyLevelMastery(),
         missedQueue: [],
     };
@@ -62,7 +61,6 @@ export function normalizeMnemonicProgress(parsed) {
         totalAttempts: typeof parsed.totalAttempts === "number" ? parsed.totalAttempts : 0,
         masteredBinary,
         masteredPeriodic: parsed.masteredPeriodic && typeof parsed.masteredPeriodic === "object" ? parsed.masteredPeriodic : {},
-        masteredPhalanx: parsed.masteredPhalanx && typeof parsed.masteredPhalanx === "object" ? parsed.masteredPhalanx : {},
         masteredByLevel: { 1: l1, 2: l2Raw, 3: l3Raw },
         missedQueue,
     };
@@ -73,7 +71,6 @@ export function hasMnemonicProgressData(state) {
     return (state.totalAttempts > 0 ||
         Object.keys(state.masteredBinary).length > 0 ||
         Object.keys(state.masteredPeriodic).length > 0 ||
-        Object.keys(state.masteredPhalanx).length > 0 ||
         Object.keys(state.masteredByLevel?.[1] ?? {}).length > 0 ||
         Object.keys(state.masteredByLevel?.[2] ?? {}).length > 0 ||
         Object.keys(state.masteredByLevel?.[3] ?? {}).length > 0);
@@ -104,7 +101,6 @@ export function mergeMnemonicProgress(a, b) {
         totalAttempts,
         masteredBinary: mergeMasteredMap(sa.masteredBinary, sb.masteredBinary),
         masteredPeriodic: mergeMasteredMap(sa.masteredPeriodic, sb.masteredPeriodic),
-        masteredPhalanx: mergeMasteredMap(sa.masteredPhalanx, sb.masteredPhalanx),
         masteredByLevel: {
             1: mergeMasteredMap(sa.masteredByLevel?.[1] ?? {}, sb.masteredByLevel?.[1] ?? {}),
             2: mergeMasteredMap(sa.masteredByLevel?.[2] ?? {}, sb.masteredByLevel?.[2] ?? {}),
@@ -167,7 +163,6 @@ export function recordMnemonicAttempt(state, pillar, itemKey, isCorrect, levelOv
         totalAttempts: nextAttempts,
         masteredBinary: pillar === "binary" ? updateMap(state.masteredBinary) : state.masteredBinary,
         masteredPeriodic: pillar === "periodic" ? updateMap(state.masteredPeriodic) : state.masteredPeriodic,
-        masteredPhalanx: pillar === "phalanx" ? updateMap(state.masteredPhalanx) : state.masteredPhalanx,
         masteredByLevel: nextByLevel,
         missedQueue: nextMissed,
     };
@@ -409,31 +404,6 @@ export function pickNextPeriodicChallenge(progress, currentCittaId) {
     const idx = progress.totalAttempts % filtered.length;
     return filtered[idx] ?? pool[0];
 }
-export function getPhalanxMapById(id) {
-    return PHALANX_MAPS.find((m) => m.id === id) ?? PHALANX_MAPS[0];
-}
-export function pickNextPhalanxSlot(progress, mapSpec, currentSlotIndex) {
-    const slots = mapSpec.slots;
-    const sorted = [...slots].sort((a, b) => {
-        const scoreA = progress.masteredPhalanx[`${mapSpec.id}:${a.index}`] ?? 0;
-        const scoreB = progress.masteredPhalanx[`${mapSpec.id}:${b.index}`] ?? 0;
-        if (scoreA !== scoreB)
-            return scoreA - scoreB;
-        return a.index - b.index;
-    });
-    const minScore = progress.masteredPhalanx[`${mapSpec.id}:${sorted[0].index}`] ?? 0;
-    const lowestPool = sorted.filter((s) => (progress.masteredPhalanx[`${mapSpec.id}:${s.index}`] ?? 0) === minScore);
-    const activePool = lowestPool.length > 1 ? lowestPool : sorted;
-    if (currentSlotIndex != null) {
-        const curIdx = activePool.findIndex((s) => s.index === currentSlotIndex);
-        if (curIdx >= 0) {
-            return activePool[(curIdx + 1) % activePool.length];
-        }
-    }
-    const filtered = activePool.length > 1 && currentSlotIndex != null ? activePool.filter((s) => s.index !== currentSlotIndex) : activePool;
-    const idx = progress.totalAttempts % filtered.length;
-    return filtered[idx] ?? slots[0];
-}
 export function getNaryItemsForChapter(chapterNum, submatrixId) {
     let all;
     switch (chapterNum) {
@@ -623,24 +593,6 @@ export function computePeriodicProgress(progress) {
     const mastered = CHEMICAL_CHALLENGE_CITTA_IDS.filter((id) => (progress.masteredPeriodic[`chem:${id}`] ?? 0) >= 1).length;
     return computeProgressMetric(mastered, CHEMICAL_CHALLENGE_CITTA_IDS.length);
 }
-export function computePhalanxMapProgress(progress, mapId) {
-    const mapSpec = getPhalanxMapById(mapId);
-    const mastered = mapSpec.slots.filter((sl) => (progress.masteredPhalanx[`${mapSpec.id}:${sl.index}`] ?? 0) >= 1).length;
-    return computeProgressMetric(mastered, mapSpec.slots.length);
-}
-export function computePhalanxGlobalProgress(progress) {
-    let mastered = 0;
-    let total = 0;
-    for (const mapSpec of PHALANX_MAPS) {
-        total += mapSpec.slots.length;
-        for (const sl of mapSpec.slots) {
-            if ((progress.masteredPhalanx[`${mapSpec.id}:${sl.index}`] ?? 0) >= 1) {
-                mastered += 1;
-            }
-        }
-    }
-    return computeProgressMetric(mastered, total);
-}
 export function computeMnemonicProgressSummary(progress, enumMode = 121) {
     const chapters = {
         1: computeChapterProgress(progress, 1, enumMode),
@@ -681,8 +633,7 @@ export function computeMnemonicProgressSummary(progress, enumMode = 121) {
         3: computeLevelGlobal(3),
     };
     const periodic = computePeriodicProgress(progress);
-    const phalanx = computePhalanxGlobalProgress(progress);
-    const overall = computeProgressMetric(naryGlobal.mastered + periodic.mastered + phalanx.mastered, naryGlobal.total + periodic.total + phalanx.total);
+    const overall = computeProgressMetric(naryGlobal.mastered + periodic.mastered, naryGlobal.total + periodic.total);
     return {
         overall,
         naryGlobal,
@@ -690,7 +641,6 @@ export function computeMnemonicProgressSummary(progress, enumMode = 121) {
         naryChaptersCompleted,
         chapters,
         periodic,
-        phalanx,
     };
 }
 //# sourceMappingURL=engine.js.map

@@ -3,7 +3,6 @@ import {
   CANONICAL_CITTAS_89,
   CANONICAL_CITTAS_121,
   PERIODIC_ELEMENTS_72,
-  PHALANX_MAPS,
 } from "../../src/mnemonic-lab/data.js";
 import {
   computeChapterScopeProgress,
@@ -13,11 +12,9 @@ import {
   defaultSwitchStateForFamily,
   detectOntologicalCollisions,
   evaluateChemicalSynthesis,
-  getPhalanxMapById,
   getSynthesizableCittas,
   pickNextBinaryChallenge,
   pickNextPeriodicChallenge,
-  pickNextPhalanxSlot,
   recordMnemonicAttempt,
   resolveCittaFromSwitches,
   getNaryItemsForChapter,
@@ -198,17 +195,6 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
     expect([getCet(52).cittaCount89, getCet(52).cittaCount121]).toEqual([47, 79]);  // Paññindriya
   });
 
-  it("validates all 5 Phalanx Abacus maps (12 Akusala, 14 Cetasikas, 12 Paṭiccasamuppāda + 3 Sandhis, 14 Kicca, 24 Paṭṭhāna)", () => {
-    expect(PHALANX_MAPS.length).toBe(5);
-    expect(getPhalanxMapById("akusala12").slots.length).toBe(12);
-    expect(getPhalanxMapById("cetasika14").slots.length).toBe(14);
-    const paticca = getPhalanxMapById("paticca12");
-    expect(paticca.slots.length).toBe(12);
-    expect(paticca.slots.filter((s) => s.sandhiAfter != null).length).toBe(3);
-    expect(getPhalanxMapById("kicca14").slots.length).toBe(14);
-    expect(getPhalanxMapById("patthana24").slots.length).toBe(24);
-  });
-
   it("resolves binary switches and evaluates chemical synthesis accurately", () => {
     const sw = {
       ...defaultSwitchStateForFamily("lobha"),
@@ -236,10 +222,9 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
 
     expect(pickNextBinaryChallenge(prog1, "lobha", 6).id).not.toBe(6);
     expect(pickNextPeriodicChallenge(prog1, 1).id).not.toBe(1);
-    expect(pickNextPhalanxSlot(prog1, getPhalanxMapById("akusala12"), 1).index).not.toBe(1);
   });
 
-  it("renders MnemonicLabUI across all 3 pillars and updates live across PT, EN, and ES", () => {
+  it("renders MnemonicLabUI across both pillars and updates live across PT, EN, and ES", () => {
     const host = document.createElement("div");
     document.body.appendChild(host);
 
@@ -322,17 +307,7 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
     const verifyChemBtn = host.querySelector<HTMLButtonElement>("#mnem-chem-verify")!;
     verifyChemBtn.click();
     expect(host.querySelector(".mnem-feedback-ok")).not.toBeNull();
-
-    // Pillar 3: Switch to Phalanx Abacus tab & test Blind and Sequence modes
-    const tabPhalanx = host.querySelector<HTMLButtonElement>('#mnem-tab-phalanx')!;
-    tabPhalanx.click();
-    expect(host.querySelectorAll(".mnem-phalanx-btn").length).toBe(12);
-
-    const seqBtn = host.querySelector<HTMLButtonElement>('[data-pha-mode="sequence"]')!;
-    seqBtn.click();
-    const firstJoint = host.querySelector<HTMLButtonElement>('[data-phalanx-idx="1"]')!;
-    firstJoint.click();
-    expect(host.textContent).toContain("(2 / 12)");
+    expect(host.querySelector("#mnem-tab-phalanx")).toBeNull();
   });
 
   it("integrates Mnemonic Lab into the 4-layer Offline Vault, serializes JSON backups, and auto-heals after wipe", async () => {
@@ -363,7 +338,6 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
       prog = recordMnemonicAttempt(prog, "binary", "citta:1", true);
       prog = recordMnemonicAttempt(prog, "binary", "citta:9", true);
       prog = recordMnemonicAttempt(prog, "periodic", "chem:1", true);
-      prog = recordMnemonicAttempt(prog, "phalanx", "akusala12:1", true);
 
       // Persist across the 4 offline layers
       const saved = await persistMnemonicOfflineVault(prog);
@@ -379,7 +353,7 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
       // Verify JSON backup export
       const backupJson = serializeProgressBackup(snap);
       expect(backupJson).toContain("citta:9");
-      expect(backupJson).toContain("akusala12:1");
+      expect(backupJson).toContain("chem:1");
 
       // Verify JSON backup import / parse
       const parsed = parseProgressBackup(backupJson);
@@ -895,14 +869,6 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
       host.querySelector<HTMLButtonElement>('[data-per-mode="alchemy"]')!.click();
       assertPure("P2 alchemy");
 
-      // Pillar 3 — Phalanx Abacus (all 5 maps & 3 modes)
-      host.querySelector<HTMLButtonElement>("#mnem-tab-phalanx")!.click();
-      assertPure("P3 open");
-      host.querySelector<HTMLButtonElement>('[data-pha-mode="blind"]')!.click();
-      assertPure("P3 blind");
-      host.querySelector<HTMLButtonElement>('[data-pha-mode="sequence"]')!.click();
-      assertPure("P3 sequence");
-
       host.remove();
     }
   }, 30000);
@@ -929,7 +895,7 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
       }
     }
 
-    // Chapter 1 Binary, Pillar 2 Periodic, Pillar 3 Phalanx
+    // Chapter 1 Binary & Pillar 2 Periodic
     let curCitta: number | undefined;
     const seenCitta = new Set<number>();
     for (let i = 0; i < 8; i++) {
@@ -947,16 +913,6 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
       curChem = next.id;
     }
     expect(seenChem.size).toBe(8);
-
-    const mapSpec = getPhalanxMapById("akusala12");
-    let curSlot: number | undefined;
-    const seenSlot = new Set<number>();
-    for (let i = 0; i < 8; i++) {
-      const next = pickNextPhalanxSlot(prog, mapSpec, curSlot);
-      seenSlot.add(next.index);
-      curSlot = next.index;
-    }
-    expect(seenSlot.size).toBe(8);
   });
 
   it("formats all 767 N-ary group names and switch values with zero raw underscores or cross-chapter collisions", () => {
@@ -989,7 +945,7 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
     host.remove();
   });
 
-  it("handles Alchemy collision-only feedback without empty error boxes and protects completed Phalanx sequence", () => {
+  it("handles Alchemy collision-only feedback without empty error boxes", () => {
     const host = document.createElement("div");
     document.body.appendChild(host);
     const ui = new MnemonicLabUI(host, "pt");
@@ -1007,22 +963,10 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
     }
     expect(host.querySelector(".mnem-collision-alert")).not.toBeNull();
 
-    // Pillar 3 Phalanx Sequence: complete full 12-slot akusala12 sequence, then click again -> must NOT break streak
-    host.querySelector<HTMLButtonElement>("#mnem-tab-phalanx")!.click();
-    host.querySelector<HTMLButtonElement>('[data-pha-mode="sequence"]')!.click();
-    for (let i = 1; i <= 12; i++) {
-      host.querySelector<HTMLButtonElement>(`[data-phalanx-idx="${i}"]`)!.click();
-    }
-    expect(host.querySelector("#mnem-pha-restart-seq")).not.toBeNull();
-    const attemptsBefore = Number(host.querySelectorAll(".mnem-stat-val")[3]?.textContent ?? "0");
-    host.querySelector<HTMLButtonElement>('[data-phalanx-idx="1"]')!.click();
-    const attemptsAfter = Number(host.querySelectorAll(".mnem-stat-val")[3]?.textContent ?? "0");
-    expect(attemptsAfter).toBe(attemptsBefore);
-
     host.remove();
   });
 
-  it("computes accurate global, N-ary 9-chapter, chapter, scope, alchemy, and phalanx progress metrics", () => {
+  it("computes accurate global, N-ary 9-chapter, chapter, scope, and alchemy progress metrics", () => {
     expect(computeProgressMetric(0, 888)).toEqual({ mastered: 0, total: 888, percent: 0 });
     expect(computeProgressMetric(1, 888)).toEqual({ mastered: 1, total: 888, percent: 0.1 });
     expect(computeProgressMetric(887, 888)).toEqual({ mastered: 887, total: 888, percent: 99.9 });
@@ -1033,21 +977,19 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
     const empty121 = computeMnemonicProgressSummary(prog, 121);
     expect(empty121.naryGlobal).toEqual({ mastered: 0, total: 888, percent: 0 });
     expect(empty121.periodic).toEqual({ mastered: 0, total: 27, percent: 0 });
-    expect(empty121.phalanx).toEqual({ mastered: 0, total: 76, percent: 0 });
-    expect(empty121.overall).toEqual({ mastered: 0, total: 991, percent: 0 });
+    expect(empty121.overall).toEqual({ mastered: 0, total: 915, percent: 0 });
     expect(empty121.naryChaptersCompleted).toBe(0);
 
     const empty89 = computeMnemonicProgressSummary(prog, 89);
     expect(empty89.naryGlobal).toEqual({ mastered: 0, total: 856, percent: 0 });
-    expect(empty89.overall).toEqual({ mastered: 0, total: 959, percent: 0 });
+    expect(empty89.overall).toEqual({ mastered: 0, total: 883, percent: 0 });
 
-    // Master 1 Lobha citta (#1), 1 Vitthāra-only citta (#105), 1 Ch.2 item, 1 Alchemy citta, and 1 Phalanx slot
+    // Master 1 Lobha citta (#1), 1 Vitthāra-only citta (#105), 1 Ch.2 item, and 1 Alchemy citta
     prog = recordMnemonicAttempt(prog, "binary", "citta:1", true);
     prog = recordMnemonicAttempt(prog, "binary", "citta:105", true);
     const ch2First = getNaryItemsForChapter(2)[0]!;
     prog = recordMnemonicAttempt(prog, "binary", `nary:${ch2First.id}`, true);
     prog = recordMnemonicAttempt(prog, "periodic", "chem:1", true);
-    prog = recordMnemonicAttempt(prog, "phalanx", "akusala12:1", true);
 
     const s121 = computeMnemonicProgressSummary(prog, 121);
     expect(s121.chapters[1].mastered).toBe(2);
@@ -1057,8 +999,7 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
     expect(s121.naryByLevel[2]).toEqual({ mastered: 0, total: 888, percent: 0 });
     expect(s121.naryByLevel[3]).toEqual({ mastered: 0, total: 888, percent: 0 });
     expect(s121.periodic).toEqual({ mastered: 1, total: 27, percent: 3.7 });
-    expect(s121.phalanx).toEqual({ mastered: 1, total: 76, percent: 1.3 });
-    expect(s121.overall).toEqual({ mastered: 5, total: 991, percent: 0.5 });
+    expect(s121.overall).toEqual({ mastered: 4, total: 915, percent: 0.4 });
 
     // In 89-mode, citta:105 is excluded so Ch.1 mastered is 1/89 (never exceeds pool)
     const s89 = computeMnemonicProgressSummary(prog, 89);
@@ -1082,7 +1023,7 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
     const naryGlobalEn = host.querySelector('[data-progress-role="nary-global"]')!;
     expect(globalMeterEn.textContent).toContain("Global Lab Progress");
     expect(globalMeterEn.textContent).toContain("0%");
-    expect(globalMeterEn.textContent).toContain("(0/991)");
+    expect(globalMeterEn.textContent).toContain("(0/915)");
     expect(naryGlobalEn.textContent).toContain("Global Progress — N-ary Decoder (9 Chapters)");
     expect(naryGlobalEn.textContent).toContain("(0/888)");
     expect(naryGlobalEn.querySelector("progress")?.getAttribute("value")).toBe("0");
@@ -1098,21 +1039,21 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
     host.querySelector<HTMLButtonElement>("#mnem-bin-verify")!.click();
     expect(host.querySelector(".mnem-feedback-ok")).not.toBeNull();
 
-    // After mastering 1 challenge: N-ary global advances to 0.1% (1/888) and Lab global to 0.1% (1/991)
+    // After mastering 1 challenge: N-ary global advances to 0.1% (1/888) and Lab global to 0.1% (1/915)
     expect(host.querySelector('[data-progress-role="nary-global"]')?.textContent).toContain("0.1%");
     expect(host.querySelector('[data-progress-role="nary-global"]')?.textContent).toContain("(1/888)");
     expect(host.querySelector('[data-progress-role="nary-global"] progress')?.getAttribute("value")).toBe("1");
     expect(host.querySelector('[data-progress-role="global-lab"]')?.textContent).toContain("0.1%");
-    expect(host.querySelector('[data-progress-role="global-lab"]')?.textContent).toContain("(1/991)");
+    expect(host.querySelector('[data-progress-role="global-lab"]')?.textContent).toContain("(1/915)");
     expect(host.querySelector('[data-bin-chapter="1"] .mnem-chapter-btn-lbl')?.textContent).toBe("1. Cittas (121)");
     expect(host.querySelector('[data-bin-chapter="1"] .mnem-chapter-btn-prog')?.textContent).toContain("1/121 · 0.8%");
 
-    // Toggle to 89-mode: Ch. 1 button label & denominators update cleanly (89 / 856 / 959)
+    // Toggle to 89-mode: Ch. 1 button label & denominators update cleanly (89 / 856 / 883)
     host.querySelector<HTMLButtonElement>("#mnem-bin-mode-toggle")!.click();
     expect(host.querySelector('[data-bin-chapter="1"] .mnem-chapter-btn-lbl')?.textContent).toBe("1. Cittas (89)");
     expect(host.querySelector('[data-bin-chapter="1"] .mnem-chapter-btn-prog')?.textContent).toContain("1/89 · 1.1%");
     expect(host.querySelector('[data-progress-role="nary-global"]')?.textContent).toContain("(1/856)");
-    expect(host.querySelector('[data-progress-role="global-lab"]')?.textContent).toContain("(1/959)");
+    expect(host.querySelector('[data-progress-role="global-lab"]')?.textContent).toContain("(1/883)");
     host.querySelector<HTMLButtonElement>("#mnem-bin-mode-toggle")!.click();
 
     // Advance to Chapter 2 N-ary Decoder and load the active target item into switches, then verify
@@ -1147,7 +1088,7 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
     expect(host.querySelector('[data-progress-role="nary-chapter"]')?.textContent).toContain("Avance del Cap. 2");
     expect(host.querySelector('[data-progress-role="nary-chapter"]')?.textContent).toContain("1%");
 
-    // Verify Pillar 2 Alchemy & Pillar 3 Phalanx progress bars render and advance
+    // Verify Pillar 2 Alchemy progress bar renders and advances
     ui.setLang("en");
     host.querySelector<HTMLButtonElement>("#mnem-tab-periodic")!.click();
     host.querySelector<HTMLButtonElement>('[data-per-mode="alchemy"]')!.click();
@@ -1157,17 +1098,7 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
     host.querySelector<HTMLButtonElement>("#mnem-chem-verify")!.click();
     expect(host.querySelector('[data-progress-role="alchemy"]')?.textContent).toContain("3.7%");
     expect(host.querySelector('[data-progress-role="alchemy"]')?.textContent).toContain("(1/27)");
-
-    host.querySelector<HTMLButtonElement>("#mnem-tab-phalanx")!.click();
-    expect(host.querySelector('[data-progress-role="phalanx-map"]')?.textContent).toContain("Current Map Progress");
-    expect(host.querySelector('[data-progress-role="phalanx-global"]')?.textContent).toContain("All 5 Maps Global");
-    host.querySelector<HTMLButtonElement>('[data-pha-mode="sequence"]')!.click();
-    host.querySelector<HTMLButtonElement>('[data-phalanx-idx="1"]')!.click();
-    expect(host.querySelector('[data-progress-role="phalanx-map"]')?.textContent).toContain("8.3%");
-    expect(host.querySelector('[data-progress-role="phalanx-map"]')?.textContent).toContain("(1/12)");
-    expect(host.querySelector('[data-progress-role="phalanx-global"]')?.textContent).toContain("1.3%");
-    expect(host.querySelector('[data-progress-role="phalanx-global"]')?.textContent).toContain("(1/76)");
-    expect(host.querySelector('[data-progress-role="global-lab"]')?.textContent).toContain("(4/991)");
+    expect(host.querySelector('[data-progress-role="global-lab"]')?.textContent).toContain("(3/915)");
 
     host.remove();
   });

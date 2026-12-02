@@ -1,17 +1,16 @@
-import { settings } from "../state.js?v=d08123af";
-import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, PHALANX_MAPS, } from "./data.js?v=d08123af";
-import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=d08123af";
-import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=d08123af";
-import { buildReverseChoices, computeChapterScopeProgress, computeMnemonicProgressSummary, computePhalanxMapProgress, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getPhalanxMapById, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, pickNextBinaryChallenge, pickNextPeriodicChallenge, pickNextPhalanxSlot, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=d08123af";
-import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=d08123af";
+import { settings } from "../state.js?v=f51ff915";
+import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, } from "./data.js?v=f51ff915";
+import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=f51ff915";
+import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=f51ff915";
+import { buildReverseChoices, computeChapterScopeProgress, computeMnemonicProgressSummary, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, pickNextBinaryChallenge, pickNextPeriodicChallenge, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=f51ff915";
+import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=f51ff915";
 const LAB_STRINGS = {
     pt: {
         title: "🧮 Laboratório Mnêmico do Abhidhammatthasaṅgaha",
-        subtitle: "1. Descompactação N-ária (9 Capítulos · 89/121) · 2. Tabela Periódica (72 Sabhāva + 10 Anipphanna = 82) · 3. Ábaco Tátil nas Falanges",
+        subtitle: "1. Descompactação N-ária (9 Capítulos · 89/121) · 2. Tabela Periódica (72 Sabhāva + 10 Anipphanna = 82)",
         memoryAidNotice: "Isto não é o Abhidhamma em si, mas apenas um auxílio de memorização.",
         binAidNotice: "Auxílio de memorização (não o Abhidhamma em si): matrizes combinatórias para reconstruir as 89/121 Cittas e os 9 Capítulos.",
         perAidNotice: "Auxílio de memorização (não o Abhidhamma em si): atlas visual das 82 realidades (72 Sabhāva + 10 Anipphanna) e síntese do Saṅgaha-naya.",
-        phaAidNotice: "Auxílio de memorização (não o Abhidhamma em si): ábaco espacial nas falanges para recordar listas canônicas em ordem.",
         streak: "Sequência",
         bestStreak: "Recorde",
         mastered: "Dominados",
@@ -19,10 +18,9 @@ const LAB_STRINGS = {
         rigorLevel: "Nível de Rigor:",
         lvl1: "1 · Guiado (Fórmulas & Pistas)",
         lvl2: "2 · Canônico (Tradução ↔ Estrutura)",
-        lvl3: "3 · Rigor Pāli (Sem Dicas / Mão Cega)",
+        lvl3: "3 · Rigor Pāli (Sem Dicas)",
         tabBinary: "⚡ 1. Descompactador N-ário (Nava Paricchedā · 89/121)",
         tabPeriodic: "🧪 2. Tabela Periódica (72 / 82 Realidades)",
-        tabPhalanx: "🖐 3. Ábaco das Falanges (5 Mapas)",
         binModeExplore: "🔬 Explorador de Matrizes & Gerador",
         binModeChallenge: "🎯 Desafio: Decodificador N-ário",
         binFamilyLabel: "Família Geradora (Matriz):",
@@ -88,27 +86,6 @@ const LAB_STRINGS = {
         perMissingFixed: "Faltam cetasikas obrigatórios (fixos):",
         perExtraForbidden: "Cetasikas incompatíveis com este Citta:",
         perOptionalNote: "Nota Canônica (Aniyata / Ekekavavasena): Este Citta admite cetasikas ocasionais (como Issā/Macchariya/Kukkucca, Karuṇā/Muditā ou as 3 Viratis no plano sensual) que entram no total do Saṅgaha-naya, mas só surgem um de cada vez num único instante mental!",
-        phaMapSelectLabel: "Mapa Canônico nas Falanges:",
-        phaModeOpen: "👁 Mapa Aberto (Estudo Tátil)",
-        phaModeBlind: "🎯 Mão Cega (Desafio Espacial)",
-        phaModeSequence: "🔢 Percurso Sequencial (1 → N)",
-        phaLeftHand: "🤚 Mão Esquerda",
-        phaRightHand: "✋ Mão Direita",
-        phaFingerIndex: "Indicador",
-        phaFingerMiddle: "Médio",
-        phaFingerRing: "Anelar",
-        phaFingerLittle: "Mindinho",
-        phaJointCrease: "Dobra",
-        phaJointBase: "1ª (Base)",
-        phaJointMiddle: "2ª (Meio)",
-        phaJointTip: "3ª (Ponta)",
-        phaPromptFind: "Toque na falange exata onde mora:",
-        phaPromptSeq: "Toque na próxima falange da sequência canônica:",
-        phaTapHint: "Toque em qualquer falange (ou use os números/setas) para ver sua âncora mnêmica.",
-        phaCorrectTap: "✅ Memória Espacial Exata!",
-        phaWrongTap: "❌ Posição incorreta. Veja a falange destacada em dourado:",
-        phaSeqComplete: "🎉 Percurso completo! Você percorreu todas as falanges na ordem canônica exata.",
-        phaRestartSeq: "🔄 Reiniciar Percurso",
         targetLabel: "Alvo:",
         currentLabel: "Atual:",
         jatiKusala: "1 · Kusala",
@@ -128,7 +105,6 @@ const LAB_STRINGS = {
         valenceLabel: "Sampayoga / Valência:",
         fixedCoreLabel: "Base Fixa:",
         totalSangahaLabel: "Total Saṅgaha:",
-        anchorLabel: "Âncora Mnêmica:",
         vaultPillLabel: "Cofre Local",
         vaultPillTitle: "Respostas salvas em 4 camadas locais (localStorage, IndexedDB, Cache Storage e OPFS)",
         binScopeLabel: "Filtrar Família do Desafio:",
@@ -163,7 +139,6 @@ const LAB_STRINGS = {
         globalProgressLabel: "Progresso Global do Laboratório",
         pillarShortNary: "Decodificador N-ário",
         pillarShortAlchemy: "Alquimia",
-        pillarShortPhalanx: "Falanges",
         naryGlobalProgressLabel: "Avanço Global — Decodificador N-ário (9 Capítulos)",
         naryChaptersCompleted: (done, total) => `${done}/${total} capítulos concluídos`,
         naryChapterProgressLabel: (ch) => `Avanço do Cap. ${ch}`,
@@ -171,8 +146,6 @@ const LAB_STRINGS = {
         naryGlobalShortLabel: "Global (9 Cap.)",
         naryChallengesMastered: (mastered, total) => `${mastered} de ${total} desafios dominados`,
         perAlchemyProgressLabel: "Avanço da Alquimia (Saṅgaha-naya)",
-        phaMapProgressLabel: "Avanço deste Mapa",
-        phaAllMapsProgressLabel: "Global dos 5 Mapas",
         sealEasy: "Fácil",
         sealMedium: "Médio",
         sealHard: "Difícil",
@@ -197,11 +170,10 @@ const LAB_STRINGS = {
     },
     en: {
         title: "🧮 Abhidhammatthasaṅgaha Mnemonic Lab",
-        subtitle: "1. N-ary Decompression (9 Chapters · 89/121) · 2. Periodic Table (72 Sabhāva + 10 Anipphanna = 82) · 3. Phalanx Tactile Abacus",
+        subtitle: "1. N-ary Decompression (9 Chapters · 89/121) · 2. Periodic Table (72 Sabhāva + 10 Anipphanna = 82)",
         memoryAidNotice: "This is not the Abhidhamma itself, but memory aids only.",
         binAidNotice: "Memory aid only (not the Abhidhamma itself): combinatorial matrices to reconstruct all 89/121 Cittas and all 9 Chapters.",
         perAidNotice: "Memory aid only (not the Abhidhamma itself): visual atlas of the 82 realities (72 Sabhāva + 10 Anipphanna) and Saṅgaha-naya synthesis.",
-        phaAidNotice: "Memory aid only (not the Abhidhamma itself): finger-phalanx spatial abacus for recalling canonical lists in order.",
         streak: "Streak",
         bestStreak: "Best",
         mastered: "Mastered",
@@ -209,10 +181,9 @@ const LAB_STRINGS = {
         rigorLevel: "Rigor Level:",
         lvl1: "1 · Guided (Formulas & Cues)",
         lvl2: "2 · Canonical (Translation ↔ Structure)",
-        lvl3: "3 · Pāli Rigor (No Hints / Blind Hand)",
+        lvl3: "3 · Pāli Rigor (No Hints)",
         tabBinary: "⚡ 1. N-ary Decompressor (Nava Paricchedā · 89/121)",
         tabPeriodic: "🧪 2. Periodic Table (72 / 82 Realities)",
-        tabPhalanx: "🖐 3. Phalanx Abacus (5 Maps)",
         binModeExplore: "🔬 Matrix Explorer & Live Generator",
         binModeChallenge: "🎯 Challenge: N-ary Decoder",
         binFamilyLabel: "Generator Family (Matrix):",
@@ -278,27 +249,6 @@ const LAB_STRINGS = {
         perMissingFixed: "Missing mandatory (fixed) factors:",
         perExtraForbidden: "Factors incompatible with this Citta:",
         perOptionalNote: "Canonical Note (Aniyata / Ekekavavasena): This Citta admits occasional factors (such as Issā/Macchariya/Kukkucca, Karuṇā/Muditā, or the 3 Viratis in the sense sphere) counted in the Saṅgaha-naya total, though they arise only one at a time in any single mental moment!",
-        phaMapSelectLabel: "Canonical Phalanx Map:",
-        phaModeOpen: "👁 Open Map (Tactile Study)",
-        phaModeBlind: "🎯 Blind Hand (Spatial Recall)",
-        phaModeSequence: "🔢 Sequential Path (1 → N)",
-        phaLeftHand: "🤚 Left Hand",
-        phaRightHand: "✋ Right Hand",
-        phaFingerIndex: "Index",
-        phaFingerMiddle: "Middle",
-        phaFingerRing: "Ring",
-        phaFingerLittle: "Little",
-        phaJointCrease: "Crease",
-        phaJointBase: "1st (Base)",
-        phaJointMiddle: "2nd (Mid)",
-        phaJointTip: "3rd (Tip)",
-        phaPromptFind: "Tap the exact phalanx where this resides:",
-        phaPromptSeq: "Tap the next phalanx in the canonical sequence:",
-        phaTapHint: "Tap any phalanx to inspect its mnemonic anchor and canonical formula.",
-        phaCorrectTap: "✅ Exact Spatial Memory!",
-        phaWrongTap: "❌ Incorrect joint. See the phalanx highlighted in gold:",
-        phaSeqComplete: "🎉 Full path completed! You traversed all phalanges in exact canonical order.",
-        phaRestartSeq: "🔄 Restart Path",
         targetLabel: "Target:",
         currentLabel: "Current:",
         jatiKusala: "1 · Kusala (Wholesome)",
@@ -318,7 +268,6 @@ const LAB_STRINGS = {
         valenceLabel: "Sampayoga / Valence:",
         fixedCoreLabel: "Fixed Core:",
         totalSangahaLabel: "Total Saṅgaha:",
-        anchorLabel: "Mnemonic Anchor:",
         vaultPillLabel: "Offline Vault",
         vaultPillTitle: "Answers cached across 4 layers (localStorage, IndexedDB, Cache Storage & OPFS)",
         binScopeLabel: "Filter Challenge Family:",
@@ -353,7 +302,6 @@ const LAB_STRINGS = {
         globalProgressLabel: "Global Lab Progress",
         pillarShortNary: "N-ary Decoder",
         pillarShortAlchemy: "Alchemy",
-        pillarShortPhalanx: "Phalanges",
         naryGlobalProgressLabel: "Global Progress — N-ary Decoder (9 Chapters)",
         naryChaptersCompleted: (done, total) => `${done}/${total} chapters completed`,
         naryChapterProgressLabel: (ch) => `Ch. ${ch} Progress`,
@@ -361,8 +309,6 @@ const LAB_STRINGS = {
         naryGlobalShortLabel: "Global (9 Ch.)",
         naryChallengesMastered: (mastered, total) => `${mastered} of ${total} challenges mastered`,
         perAlchemyProgressLabel: "Alchemy Progress (Saṅgaha-naya)",
-        phaMapProgressLabel: "Current Map Progress",
-        phaAllMapsProgressLabel: "All 5 Maps Global",
         sealEasy: "Easy",
         sealMedium: "Medium",
         sealHard: "Hard",
@@ -387,11 +333,10 @@ const LAB_STRINGS = {
     },
     es: {
         title: "🧮 Laboratorio Mnemónico del Abhidhammatthasaṅgaha",
-        subtitle: "1. Descompresión N-aria (9 Capítulos · 89/121) · 2. Tabla Periódica (72 Sabhāva + 10 Anipphanna = 82) · 3. Ábaco Táctil en las Falanges",
+        subtitle: "1. Descompresión N-aria (9 Capítulos · 89/121) · 2. Tabla Periódica (72 Sabhāva + 10 Anipphanna = 82)",
         memoryAidNotice: "Esto no es el Abhidhamma en sí, sino solo una ayuda de memorización.",
         binAidNotice: "Solo ayuda de memorización (no el Abhidhamma en sí): matrices combinatorias para reconstruir los 89/121 Cittas y los 9 Capítulos.",
         perAidNotice: "Solo ayuda de memorización (no el Abhidhamma en sí): atlas visual de las 82 realidades (72 Sabhāva + 10 Anipphanna) y síntesis del Saṅgaha-naya.",
-        phaAidNotice: "Solo ayuda de memorización (no el Abhidhamma en sí): ábaco espacial en las falanges para recordar listas canónicas en orden.",
         streak: "Racha",
         bestStreak: "Récord",
         mastered: "Dominados",
@@ -399,10 +344,9 @@ const LAB_STRINGS = {
         rigorLevel: "Nivel de Rigor:",
         lvl1: "1 · Guiado (Fórmulas y Pistas)",
         lvl2: "2 · Canónico (Traducción ↔ Estructura)",
-        lvl3: "3 · Rigor Pāli (Sin Pistas / Mano Ciega)",
+        lvl3: "3 · Rigor Pāli (Sin Pistas)",
         tabBinary: "⚡ 1. Descompresor N-ario (Nava Paricchedā · 89/121)",
         tabPeriodic: "🧪 2. Tabla Periódica (72 / 82 Realidades)",
-        tabPhalanx: "🖐 3. Ábaco de Falanges (5 Mapas)",
         binModeExplore: "🔬 Explorador de Matrices y Generador",
         binModeChallenge: "🎯 Desafío: Decodificador N-ario",
         binFamilyLabel: "Familia Generadora (Matriz):",
@@ -468,27 +412,6 @@ const LAB_STRINGS = {
         perMissingFixed: "Faltan factores obligatorios (fijos):",
         perExtraForbidden: "Factores incompatibles con este Citta:",
         perOptionalNote: "Nota Canónica (Aniyata / Ekekavavasena): Este Citta admite factores ocasionales (como Issā/Macchariya/Kukkucca, Karuṇā/Muditā o las 3 Viratis en el plano sensorial) que entran en el total del Saṅgaha-naya, ¡pero solo surgen uno a la vez en un único instante mental!",
-        phaMapSelectLabel: "Mapa Canónico en las Falanges:",
-        phaModeOpen: "👁 Mapa Abierto (Estudio Táctil)",
-        phaModeBlind: "🎯 Mano Ciega (Desafío Espacial)",
-        phaModeSequence: "🔢 Recorrido Secuencial (1 → N)",
-        phaLeftHand: "🤚 Mano Izquierda",
-        phaRightHand: "✋ Mano Derecha",
-        phaFingerIndex: "Índice",
-        phaFingerMiddle: "Medio",
-        phaFingerRing: "Anular",
-        phaFingerLittle: "Meñique",
-        phaJointCrease: "Pliegue",
-        phaJointBase: "1.ª (Base)",
-        phaJointMiddle: "2.ª (Medio)",
-        phaJointTip: "3.ª (Punta)",
-        phaPromptFind: "Toca la falange exacta donde reside:",
-        phaPromptSeq: "Toca la siguiente falange en la secuencia canónica:",
-        phaTapHint: "Toca cualquier falange para inspeccionar su ancla mnemónica y fórmula canónica.",
-        phaCorrectTap: "✅ ¡Memoria Espacial Exacta!",
-        phaWrongTap: "❌ Posición incorrecta. Observa la falange destacada en dorado:",
-        phaSeqComplete: "🎉 ¡Recorrido completo! Recorriste todas las falanges en el orden canónico exacto.",
-        phaRestartSeq: "🔄 Reiniciar Recorrido",
         targetLabel: "Objetivo:",
         currentLabel: "Actual:",
         jatiKusala: "1 · Kusala",
@@ -508,7 +431,6 @@ const LAB_STRINGS = {
         valenceLabel: "Sampayoga / Valencia:",
         fixedCoreLabel: "Base Fija:",
         totalSangahaLabel: "Total Saṅgaha:",
-        anchorLabel: "Ancla Mnemónica:",
         vaultPillLabel: "Bóveda Local",
         vaultPillTitle: "Respuestas guardadas en 4 capas locales (localStorage, IndexedDB, Cache Storage y OPFS)",
         binScopeLabel: "Filtrar Familia del Desafío:",
@@ -543,7 +465,6 @@ const LAB_STRINGS = {
         globalProgressLabel: "Progreso Global del Laboratorio",
         pillarShortNary: "Decodificador N-ario",
         pillarShortAlchemy: "Alquimia",
-        pillarShortPhalanx: "Falanges",
         naryGlobalProgressLabel: "Avance Global — Decodificador N-ario (9 Capítulos)",
         naryChaptersCompleted: (done, total) => `${done}/${total} capítulos completados`,
         naryChapterProgressLabel: (ch) => `Avance del Cap. ${ch}`,
@@ -551,8 +472,6 @@ const LAB_STRINGS = {
         naryGlobalShortLabel: "Global (9 Cap.)",
         naryChallengesMastered: (mastered, total) => `${mastered} de ${total} desafíos dominados`,
         perAlchemyProgressLabel: "Avance de la Alquimia (Saṅgaha-naya)",
-        phaMapProgressLabel: "Avance de este Mapa",
-        phaAllMapsProgressLabel: "Global de los 5 Mapas",
         sealEasy: "Fácil",
         sealMedium: "Medio",
         sealHard: "Difícil",
@@ -609,12 +528,6 @@ export class MnemonicLabUI {
     chemTargetCitta;
     activeChemSet = new Set([1, 2, 3, 4, 5, 6, 7]);
     chemVerified = false;
-    phaMapId = "akusala12";
-    phaMode = "open";
-    selectedSlotIndex = 1;
-    blindTargetSlot;
-    blindFeedback = null;
-    sequenceStep = 1;
     static activeVaultChannel = null;
     vaultChannel = null;
     constructor(container, lang = settings.uiLang) {
@@ -624,7 +537,6 @@ export class MnemonicLabUI {
         this.binTargetCitta = pickNextBinaryChallenge(this.progress, this.binFamilyScope, undefined, this.binEnumMode);
         this.switches = defaultSwitchStateForFamily(this.binTargetCitta.family);
         this.chemTargetCitta = pickNextPeriodicChallenge(this.progress);
-        this.blindTargetSlot = pickNextPhalanxSlot(this.progress, getPhalanxMapById(this.phaMapId));
         this.binTargetNaryItem = pickNextNaryChapterChallenge(2, this.progress);
         this.narySwitches = defaultNarySwitchesForChapter(2);
     }
@@ -1978,9 +1890,6 @@ export class MnemonicLabUI {
               <span class="mnem-pillar-prog-chip ${summary.periodic.percent >= 100 ? "is-complete" : ""}">
                 🧪 ${esc(s.pillarShortAlchemy)}: <strong>${esc(this.formatPercent(summary.periodic.percent))}</strong> (${summary.periodic.mastered}/${summary.periodic.total})
               </span>
-              <span class="mnem-pillar-prog-chip ${summary.phalanx.percent >= 100 ? "is-complete" : ""}">
-                🖐 ${esc(s.pillarShortPhalanx)}: <strong>${esc(this.formatPercent(summary.phalanx.percent))}</strong> (${summary.phalanx.mastered}/${summary.phalanx.total})
-              </span>
             </div>
           </div>
         </header>
@@ -1992,9 +1901,6 @@ export class MnemonicLabUI {
           <button type="button" role="tab" id="mnem-tab-periodic" class="mnem-pillar-tab" data-pillar="periodic" aria-selected="${this.activePillar === "periodic"}">
             ${esc(s.tabPeriodic)}
           </button>
-          <button type="button" role="tab" id="mnem-tab-phalanx" class="mnem-pillar-tab" data-pillar="phalanx" aria-selected="${this.activePillar === "phalanx"}">
-            ${esc(s.tabPhalanx)}
-          </button>
         </div>
 
         <div class="mnem-panel-host">
@@ -2003,9 +1909,6 @@ export class MnemonicLabUI {
           </div>
           <div role="tabpanel" aria-labelledby="mnem-tab-periodic" class="mnem-tabpanel" ${this.activePillar === "periodic" ? "" : "hidden"}>
             <div class="mnem-tabpanel-inner">${this.activePillar === "periodic" ? this.renderPeriodicPillar(s, summary) : ""}</div>
-          </div>
-          <div role="tabpanel" aria-labelledby="mnem-tab-phalanx" class="mnem-tabpanel" ${this.activePillar === "phalanx" ? "" : "hidden"}>
-            <div class="mnem-tabpanel-inner">${this.activePillar === "phalanx" ? this.renderPhalanxPillar(s, summary) : ""}</div>
           </div>
         </div>
       </div>
@@ -4827,188 +4730,6 @@ export class MnemonicLabUI {
       </div>
     `;
     }
-    renderPhalanxPillar(s, summary) {
-        const mapSpec = getPhalanxMapById(this.phaMapId);
-        const mapProg = computePhalanxMapProgress(this.progress, this.phaMapId);
-        const activeSlot = mapSpec.slots.find((sl) => sl.index === this.selectedSlotIndex) ?? mapSpec.slots[0];
-        let challengeBannerHtml = "";
-        if (this.phaMode === "blind") {
-            const target = this.blindTargetSlot;
-            const lvl = this.progress.level;
-            const promptText = lvl === 3
-                ? `<strong lang="pi">${esc(target.pali)}</strong>`
-                : `<strong>${esc(target.label[this.lang])}</strong> (<span lang="pi">${esc(target.pali)}</span>)`;
-            let fbHtml = "";
-            if (this.blindFeedback) {
-                const hitSlot = mapSpec.slots.find((sl) => sl.index === this.blindFeedback.targetIndex);
-                fbHtml = this.blindFeedback.isCorrect
-                    ? `<div class="mnem-feedback mnem-feedback-ok" aria-live="polite">
-              <strong>${esc(s.phaCorrectTap)}</strong>
-              ${hitSlot ? `<div>⚓ ${esc(hitSlot.mnemonicAnchor[this.lang])}</div>` : ""}
-            </div>`
-                    : `<div class="mnem-feedback mnem-feedback-err" aria-live="polite">
-              <strong>${esc(s.phaWrongTap)} #${this.blindFeedback.targetIndex}</strong>
-              ${hitSlot ? `<div>⚓ ${esc(hitSlot.mnemonicAnchor[this.lang])}</div>` : ""}
-            </div>`;
-            }
-            challengeBannerHtml = `
-        <div class="mnem-challenge-box">
-          <div class="mnem-challenge-head">
-            <span class="mnem-challenge-kicker">🎯 ${esc(s.phaPromptFind)}</span>
-            <div class="mnem-challenge-prompt">${promptText}</div>
-          </div>
-          ${fbHtml}
-        </div>
-      `;
-        }
-        else if (this.phaMode === "sequence") {
-            const total = mapSpec.slots.length;
-            const isDone = this.sequenceStep > total;
-            const nextSlot = mapSpec.slots.find((sl) => sl.index === this.sequenceStep);
-            challengeBannerHtml = `
-        <div class="mnem-challenge-box">
-          ${isDone
-                ? `<div class="mnem-feedback mnem-feedback-ok" aria-live="polite">
-                  <strong>${esc(s.phaSeqComplete)}</strong>
-                  <button type="button" class="mnem-btn mnem-btn-primary" id="mnem-pha-restart-seq" style="margin-left:12px;">${esc(s.phaRestartSeq)}</button>
-                </div>`
-                : `<div class="mnem-challenge-head">
-                  <span class="mnem-challenge-kicker">🔢 ${esc(s.phaPromptSeq)} (${this.sequenceStep} / ${total})</span>
-                  <div class="mnem-challenge-prompt">
-                    <strong>#${nextSlot?.index}</strong> — <span lang="pi">${esc(nextSlot?.pali ?? "")}</span>
-                    ${this.progress.level < 3 ? ` · <span>${esc(nextSlot?.label[this.lang] ?? "")}</span>` : ""}
-                  </div>
-                </div>`}
-        </div>
-      `;
-        }
-        return `
-      <div class="mnem-phalanx-controls">
-        <div class="mnem-map-select-wrap">
-          <label for="mnem-pha-map-sel" class="mnem-switch-label">${esc(s.phaMapSelectLabel)}</label>
-          <select id="mnem-pha-map-sel" class="mnem-map-select">
-            ${PHALANX_MAPS.map((m) => `<option value="${m.id}" ${m.id === this.phaMapId ? "selected" : ""}>${esc(m.title[this.lang])}</option>`).join("")}
-          </select>
-        </div>
-
-        <div class="mnem-submode-bar">
-          <button type="button" class="mnem-submode-btn ${this.phaMode === "open" ? "active" : ""}" data-pha-mode="open" aria-pressed="${this.phaMode === "open"}">
-            ${esc(s.phaModeOpen)}
-          </button>
-          <button type="button" class="mnem-submode-btn ${this.phaMode === "blind" ? "active" : ""}" data-pha-mode="blind" aria-pressed="${this.phaMode === "blind"}">
-            ${esc(s.phaModeBlind)}
-          </button>
-          <button type="button" class="mnem-submode-btn ${this.phaMode === "sequence" ? "active" : ""}" data-pha-mode="sequence" aria-pressed="${this.phaMode === "sequence"}">
-            ${esc(s.phaModeSequence)}
-          </button>
-        </div>
-      </div>
-
-      <div class="mnem-aid-note"><strong>ℹ️ ${esc(s.phaAidNotice)}</strong></div>
-
-      <div class="mnem-map-summary-banner">
-        <strong>${esc(mapSpec.title[this.lang])} (${esc(mapSpec.asRef)}):</strong>
-        <span>${esc(mapSpec.formulaSummary[this.lang])}</span>
-        <div class="mnem-challenge-progress-strip" style="margin-top:10px;">
-          ${this.renderProgressMeter("phalanx-map", "phalanx-map", s.phaMapProgressLabel, mapProg, undefined, true)}
-          ${this.renderProgressMeter("phalanx-global", "phalanx-global", s.phaAllMapsProgressLabel, summary.phalanx, undefined, true)}
-        </div>
-      </div>
-
-      ${challengeBannerHtml}
-
-      <div class="mnem-hands-stage">
-        ${this.renderHandAnatomy(mapSpec, "left", s)}
-        ${mapSpec.handsUsed === 2 ? this.renderHandAnatomy(mapSpec, "right", s) : ""}
-      </div>
-
-      <div class="mnem-slot-inspector" aria-live="polite">
-        <div class="mnem-slot-badge">#${activeSlot.index} · ${esc(activeSlot.code)}</div>
-        <div class="mnem-slot-body">
-          <div class="mnem-slot-title">
-            <strong lang="pi">${esc(activeSlot.pali)}</strong> — <span>${esc(activeSlot.label[this.lang])}</span>
-          </div>
-          <div class="mnem-slot-anchor">⚓ <strong>${esc(s.anchorLabel)}</strong> ${esc(activeSlot.mnemonicAnchor[this.lang])}</div>
-          ${activeSlot.sandhiAfter
-            ? `<div class="mnem-slot-sandhi">${esc(activeSlot.sandhiAfter[this.lang])}</div>`
-            : ""}
-        </div>
-      </div>
-    `;
-    }
-    renderHandAnatomy(mapSpec, hand, s) {
-        const fingers = [
-            { id: "index", label: s.phaFingerIndex },
-            { id: "middle", label: s.phaFingerMiddle },
-            { id: "ring", label: s.phaFingerRing },
-            { id: "little", label: s.phaFingerLittle },
-        ];
-        const jointsOrder = [
-            { id: "tip", label: s.phaJointTip },
-            { id: "middle", label: s.phaJointMiddle },
-            { id: "base", label: s.phaJointBase },
-            ...(mapSpec.usesPalmCrease ? [{ id: "crease", label: s.phaJointCrease }] : []),
-        ];
-        const handSlots = mapSpec.slots.filter((sl) => sl.hand === hand);
-        return `
-      <div class="mnem-hand-card" data-hand="${hand}">
-        <div class="mnem-hand-title">${esc(hand === "left" ? s.phaLeftHand : s.phaRightHand)}</div>
-        <div class="mnem-fingers-grid">
-          ${fingers
-            .map((fg) => {
-            const fSlots = handSlots.filter((sl) => sl.finger === fg.id);
-            return `
-                <div class="mnem-finger-col mnem-finger-${fg.id}">
-                  <div class="mnem-fingernail" aria-hidden="true"></div>
-                  <div class="mnem-finger-name">${esc(fg.label)}</div>
-                  <div class="mnem-joints-stack">
-                    ${jointsOrder
-                .map((jt) => {
-                const slot = fSlots.find((sl) => sl.joint === jt.id);
-                if (!slot) {
-                    return `<div class="mnem-joint-empty" aria-hidden="true"></div>`;
-                }
-                const isSelected = this.selectedSlotIndex === slot.index;
-                const isMastered = (this.progress.masteredPhalanx[`${mapSpec.id}:${slot.index}`] ?? 0) >= 1;
-                const isBlindRevealed = this.phaMode === "open" ||
-                    (this.phaMode === "sequence" && slot.index < this.sequenceStep) ||
-                    (this.phaMode === "blind" &&
-                        this.blindFeedback != null &&
-                        this.blindFeedback.targetIndex === slot.index);
-                const isGoldHighlight = this.phaMode === "blind" &&
-                    this.blindFeedback != null &&
-                    !this.blindFeedback.isCorrect &&
-                    this.blindFeedback.targetIndex === slot.index;
-                return `
-                          <button
-                            type="button"
-                            class="mnem-phalanx-btn ${isSelected ? "selected" : ""} ${isMastered ? "mastered" : ""} ${isGoldHighlight ? "gold-target" : ""}"
-                            data-phalanx-idx="${slot.index}"
-                            aria-pressed="${isSelected}"
-                            aria-label="${esc(fg.label)} ${esc(jt.label)} (#${slot.index})"
-                          >
-                            <span class="mnem-phalanx-top">
-                              <span class="mnem-phalanx-num">#${slot.index}</span>
-                              <span class="mnem-phalanx-jname">${esc(jt.label)}</span>
-                            </span>
-                            ${isBlindRevealed
-                    ? `<strong class="mnem-phalanx-code">${esc(slot.code)}</strong>
-                                   <span class="mnem-phalanx-pali" lang="pi">${esc(slot.pali.split(" ")[0])}</span>`
-                    : `<strong class="mnem-phalanx-hidden">?</strong>`}
-                            ${slot.sandhiAfter ? `<span class="mnem-sandhi-dot" title="${esc(slot.sandhiAfter[this.lang])}">⚡ Sandhi</span>` : ""}
-                          </button>
-                        `;
-            })
-                .join("")}
-                  </div>
-                </div>
-              `;
-        })
-            .join("")}
-        </div>
-      </div>
-    `;
-    }
     wireEvents() {
         const rigorSel = this.container.querySelector("#mnem-rigor-select");
         rigorSel?.addEventListener("change", () => {
@@ -5509,62 +5230,6 @@ export class MnemonicLabUI {
             this.chemTargetCitta = pickNextPeriodicChallenge(this.progress, this.chemTargetCitta.id);
             this.activeChemSet = new Set([1, 2, 3, 4, 5, 6, 7]);
             this.chemVerified = false;
-            this.render();
-        });
-        const mapSel = this.container.querySelector("#mnem-pha-map-sel");
-        mapSel?.addEventListener("change", () => {
-            const nextId = mapSel.value;
-            this.phaMapId = nextId;
-            this.selectedSlotIndex = 1;
-            this.sequenceStep = 1;
-            this.blindFeedback = null;
-            this.blindTargetSlot = pickNextPhalanxSlot(this.progress, getPhalanxMapById(nextId));
-            this.render();
-        });
-        this.container.querySelectorAll("[data-pha-mode]").forEach((btn) => {
-            btn.addEventListener("click", () => {
-                const m = btn.dataset.phaMode;
-                if (m) {
-                    this.phaMode = m;
-                    this.sequenceStep = 1;
-                    this.blindFeedback = null;
-                    this.blindTargetSlot = pickNextPhalanxSlot(this.progress, getPhalanxMapById(this.phaMapId));
-                    this.render();
-                }
-            });
-        });
-        this.container.querySelectorAll("[data-phalanx-idx]").forEach((btn) => {
-            btn.addEventListener("click", () => {
-                const idx = Number(btn.dataset.phalanxIdx);
-                this.selectedSlotIndex = idx;
-                const mapSpec = getPhalanxMapById(this.phaMapId);
-                if (this.phaMode === "blind") {
-                    const targetIdx = this.blindTargetSlot.index;
-                    const isCorrect = idx === targetIdx;
-                    this.blindFeedback = { isCorrect, tappedIndex: idx, targetIndex: targetIdx };
-                    this.progress = recordMnemonicAttempt(this.progress, "phalanx", `${mapSpec.id}:${targetIdx}`, isCorrect);
-                    if (isCorrect) {
-                        this.blindTargetSlot = pickNextPhalanxSlot(this.progress, mapSpec, targetIdx);
-                    }
-                    this.syncVault();
-                }
-                else if (this.phaMode === "sequence") {
-                    if (this.sequenceStep <= mapSpec.slots.length) {
-                        if (idx === this.sequenceStep) {
-                            this.progress = recordMnemonicAttempt(this.progress, "phalanx", `${mapSpec.id}:${idx}`, true);
-                            this.sequenceStep += 1;
-                        }
-                        else {
-                            this.progress = recordMnemonicAttempt(this.progress, "phalanx", `${mapSpec.id}:${this.sequenceStep}`, false);
-                        }
-                        this.syncVault();
-                    }
-                }
-                this.render();
-            });
-        });
-        this.container.querySelector("#mnem-pha-restart-seq")?.addEventListener("click", () => {
-            this.sequenceStep = 1;
             this.render();
         });
     }

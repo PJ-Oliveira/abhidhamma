@@ -8,7 +8,8 @@
     "deploy": "python3 scripts/preparar_deploy.py",
     "watch": "tsc --watch",
     "integrate-books": "python3 scripts/integrate_books.py",
-    "rebuild-search": "python3 scripts/build_search_index.py"
+    "rebuild-search": "python3 scripts/build_search_index.py",
+    "test:e2e": "vitest run --config vitest.e2e.config.ts"
   },
   "devDependencies": {
     "@types/node": "^26.4.0",
