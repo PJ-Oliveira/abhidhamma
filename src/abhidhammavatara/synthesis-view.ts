@@ -11,6 +11,8 @@ import {
   computeActiveBonds,
   detectSynthesisMilestones,
   evaluateEdgeCompatibility,
+  clampToBoard,
+  findFreeSpawnSlot,
   findMagneticSnapCandidate,
   getClusterSpecsForInstance,
   TILE_HEIGHT,
@@ -65,6 +67,9 @@ interface SynthesisUiCopy {
   readonly addToBoardBtn: string;
   readonly removeTileAria: string;
   readonly milestoneBanner: string;
+  readonly edgePanelTitle: string;
+  readonly edgePanelHide: string;
+  readonly edgePanelShow: string;
 }
 
 const COPY: Readonly<Record<AvataraLang, SynthesisUiCopy>> = {
@@ -100,6 +105,9 @@ const COPY: Readonly<Record<AvataraLang, SynthesisUiCopy>> = {
     addToBoardBtn: "+ Tabuleiro",
     removeTileAria: "Remover bloco do tabuleiro",
     milestoneBanner: "Marcos Doutrinários Descobertos",
+    edgePanelTitle: "Quatro bordas do bloco no tabuleiro",
+    edgePanelHide: "Ocultar",
+    edgePanelShow: "Mostrar quatro bordas",
   },
   en: {
     title: "Combinatorics — Abhidhammic Synthesis (170 Ultimate Realities)",
@@ -133,6 +141,9 @@ const COPY: Readonly<Record<AvataraLang, SynthesisUiCopy>> = {
     addToBoardBtn: "+ Canvas",
     removeTileAria: "Remove block from canvas",
     milestoneBanner: "Discovered Doctrinal Milestones",
+    edgePanelTitle: "Four borders of the block on the canvas",
+    edgePanelHide: "Hide",
+    edgePanelShow: "Show four borders",
   },
   es: {
     title: "Combinatoria — Síntesis Abhidhámmica (170 Realidades Últimas)",
@@ -166,6 +177,9 @@ const COPY: Readonly<Record<AvataraLang, SynthesisUiCopy>> = {
     addToBoardBtn: "+ Tablero",
     removeTileAria: "Quitar bloque del tablero",
     milestoneBanner: "Hitos Doctrinales Descubiertos",
+    edgePanelTitle: "Cuatro bordes del bloque en el tablero",
+    edgePanelHide: "Ocultar",
+    edgePanelShow: "Mostrar cuatro bordes",
   },
 };
 
@@ -198,6 +212,7 @@ export class AvataraSynthesisView {
   private selectedTileId: string = "ct_01";
   private lastVerdict: EdgeCompatibilityVerdict | null = null;
   private rejectedFlash: { aId: string; aSide: TileEdgeSide; bId: string; bSide: TileEdgeSide } | null = null;
+  private edgePanelOpen: boolean = true;
   private zoom: number = 1;
   private panX: number = 24;
   private panY: number = 24;
@@ -267,6 +282,7 @@ export class AvataraSynthesisView {
 
     const inspectorHtml = `
       <div class="av-synth-inspector" data-cat="${inspected.hierarchy.category}">
+        <div class="av-synth-insp-title">${esc(c.inspectorTitle)}</div>
         <div class="av-synth-insp-head">
           <span class="av-tile-code">${esc(inspected.code)}</span>
           <strong>${esc(inspected.paliName)}</strong>
@@ -280,6 +296,9 @@ export class AvataraSynthesisView {
         </div>
       </div>
     `;
+
+    const selectedOnBoard = progress.placedTiles.some((p) => p.tileId === inspected.id);
+    const edgePanelHtml = selectedOnBoard ? this.renderEdgePanelHtml(inspected, lang, c) : "";
 
     const placedHtml = progress.placedTiles
       .map((pt) => this.renderPlacedTileHtml(pt, activeBonds, lang, c.removeTileAria))
@@ -327,6 +346,7 @@ export class AvataraSynthesisView {
               <div class="av-synth-board" data-synth-board style="transform: translate(${this.panX}px, ${this.panY}px) scale(${this.zoom});">
                 ${placedHtml}
               </div>
+              ${edgePanelHtml}
             </div>
 
             ${inspectorHtml}
@@ -372,6 +392,30 @@ export class AvataraSynthesisView {
     this.wireControls(container, progress, lang, callbacks, activeBonds);
   }
 
+  private renderEdgePanelHtml(spec: ParamatthaTileSpec, lang: AvataraLang, c: SynthesisUiCopy): string {
+    if (!this.edgePanelOpen) {
+      return `<button type="button" class="av-synth-edge-panel-toggle is-collapsed" data-synth-action="toggle-edge-panel" aria-expanded="false">${esc(c.edgePanelShow)} · ${esc(spec.code)}</button>`;
+    }
+    const row = (label: string, side: TileEdgeSide): string => `
+        <div class="av-edge-row av-edge-row-${side}" data-edge-row="${side}">
+          <dt>${esc(label)}</dt>
+          <dd><em>${esc(spec.edges[side].paliLabel)}</em> — ${esc(spec.edges[side].attribute[lang])}</dd>
+        </div>`;
+    return `
+      <aside class="av-synth-edge-panel" data-synth-edge-panel data-cat="${spec.hierarchy.category}" aria-label="${esc(c.edgePanelTitle)}">
+        <div class="av-synth-edge-panel-head">
+          <span class="av-tile-code">${esc(spec.code)}</span>
+          <strong>${esc(spec.paliName)}</strong>
+          <button type="button" class="av-synth-edge-panel-toggle" data-synth-action="toggle-edge-panel" aria-expanded="true">${esc(c.edgePanelHide)}</button>
+        </div>
+        <dl class="av-synth-edge-panel-grid">
+          ${row(c.edgeTop, "top")}${row(c.edgeRight, "right")}${row(c.edgeBottom, "bottom")}${row(c.edgeLeft, "left")}
+        </dl>
+        <p class="av-synth-edge-panel-sabhava">${esc(spec.gloss[lang])} · ${esc(spec.sabhavaLakkhana[lang])}</p>
+      </aside>
+    `;
+  }
+
   private renderPlacedTileHtml(
     placed: PlacedCanvasTile,
     bonds: readonly ActiveEdgeBond[],
@@ -414,14 +458,13 @@ export class AvataraSynthesisView {
         <div class="${edgeCls("left")}" title="${esc(spec.edges.left.attribute[lang])}">
           <span>◀ ${esc(spec.edges.left.paliLabel)}</span>
         </div>
-        <div class="av-tile-core">
+        <div class="av-tile-core" title="${esc(spec.sabhavaLakkhana[lang])}">
           <div class="av-tile-core-top">
             <span class="av-tile-code">${esc(spec.code)}</span>
             <button type="button" class="av-tile-remove" data-remove-instance="${esc(placed.instanceId)}" aria-label="${esc(removeAria)}" title="${esc(removeAria)}">×</button>
           </div>
           <div class="av-tile-pali">${esc(spec.paliName)}</div>
           <div class="av-tile-gloss">${esc(spec.gloss[lang])}</div>
-          <div class="av-tile-lakkhana">${esc(spec.sabhavaLakkhana[lang])}</div>
         </div>
         <div class="${edgeCls("right")}" title="${esc(spec.edges.right.attribute[lang])}">
           <span>▶ ${esc(spec.edges.right.paliLabel)}</span>
@@ -490,8 +533,9 @@ export class AvataraSynthesisView {
     const withoutMoving = progress.placedTiles.filter((t) => t.instanceId !== instanceId);
     const snap = findMagneticSnapCandidate(rawX, rawY, instanceId, withoutMoving);
 
-    let finalX = Math.round(rawX);
-    let finalY = Math.round(rawY);
+    const clamped = clampToBoard(rawX, rawY);
+    let finalX = clamped.x;
+    let finalY = clamped.y;
     let nextRules = [...progress.discoveredRuleCodes];
     let nextValidCount = progress.validBondsFormed;
     let nextInvalidCount = progress.invalidAttempts;
@@ -501,9 +545,10 @@ export class AvataraSynthesisView {
     };
 
     if (snap) {
-      const anchorPlaced = withoutMoving.find((p) => p.instanceId === snap.anchorInstanceId);
-      const anchorSpec = anchorPlaced ? PARAMATTHA_TILE_MAP.get(anchorPlaced.tileId) : undefined;
-      if (anchorPlaced && anchorSpec) {
+      // A snap candidate always comes from `withoutMoving`, and placed tiles always have a spec.
+      const anchorPlaced = withoutMoving.find((p) => p.instanceId === snap.anchorInstanceId)!;
+      const anchorSpec = PARAMATTHA_TILE_MAP.get(anchorPlaced.tileId);
+      if (anchorSpec) {
         const anchorCluster = getClusterSpecsForInstance(
           anchorPlaced.instanceId,
           withoutMoving,
@@ -557,7 +602,7 @@ export class AvataraSynthesisView {
 
     const nextPlaced: PlacedCanvasTile[] = [
       ...withoutMoving,
-      { instanceId, tileId, x: finalX, y: finalY },
+      { instanceId, tileId, ...clampToBoard(finalX, finalY) },
     ];
     const recomputedBonds = computeActiveBonds(nextPlaced);
     const detectedMilestones = detectSynthesisMilestones(nextPlaced, recomputedBonds, nextRules);
@@ -588,11 +633,9 @@ export class AvataraSynthesisView {
       const caret = searchInput.selectionStart ?? searchInput.value.length;
       this.filter = { ...this.filter, query: searchInput.value };
       this.render(container, progress, lang, callbacks);
-      const nextInput = container.querySelector<HTMLInputElement>("[data-synth-search]");
-      if (nextInput) {
-        nextInput.focus();
-        nextInput.setSelectionRange(caret, caret);
-      }
+      const nextInput = container.querySelector<HTMLInputElement>("[data-synth-search]")!;
+      nextInput.focus();
+      nextInput.setSelectionRange(caret, caret);
     });
 
     container.querySelector<HTMLSelectElement>("[data-synth-cat]")?.addEventListener("change", (e) => {
@@ -628,6 +671,13 @@ export class AvataraSynthesisView {
       this.panY = 24;
       this.render(container, progress, lang, callbacks);
     });
+    container.querySelectorAll('[data-synth-action="toggle-edge-panel"]').forEach((btn) => {
+      btn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        this.edgePanelOpen = !this.edgePanelOpen;
+        this.render(container, progress, lang, callbacks);
+      });
+    });
     container.querySelector('[data-synth-action="clear-board"]')?.addEventListener("click", () => {
       this.lastVerdict = null;
       this.rejectedFlash = null;
@@ -636,8 +686,7 @@ export class AvataraSynthesisView {
 
     // Inventory click-to-inspect, '+ Tabuleiro' button, and HTML5 DragStart
     container.querySelectorAll<HTMLElement>("[data-inv-tile-id]").forEach((cardEl) => {
-      const tid = cardEl.dataset.invTileId;
-      if (!tid) return;
+      const tid = cardEl.dataset.invTileId!;
 
       cardEl.addEventListener("click", (ev) => {
         if ((ev.target as HTMLElement).closest("[data-add-tile]")) return;
@@ -656,12 +705,12 @@ export class AvataraSynthesisView {
       btn.addEventListener("click", () => {
         const tid = btn.dataset.addTile;
         if (!tid) return;
-        const count = progress.placedTiles.length;
-        const col = count % 3;
-        const row = Math.floor(count / 3);
-        const spawnX = 30 + col * (TILE_WIDTH + 38);
-        const spawnY = 30 + row * (TILE_HEIGHT + 38);
-        this.commitPlacement(tid, spawnX, spawnY, null, progress, activeBonds, callbacks);
+        const slot = findFreeSpawnSlot(
+          progress.placedTiles,
+          -this.panX / this.zoom + 24,
+          -this.panY / this.zoom + 24
+        );
+        this.commitPlacement(tid, slot.x, slot.y, null, progress, activeBonds, callbacks);
       });
     });
 
@@ -680,9 +729,8 @@ export class AvataraSynthesisView {
     });
 
     // Viewport Drop Zone (HTML5 Drag & Drop from right inventory) + Pointer Dragging on Canvas
-    const viewport = container.querySelector<HTMLElement>("[data-synth-viewport]");
-    const board = container.querySelector<HTMLElement>("[data-synth-board]");
-    if (!viewport || !board) return;
+    const viewport = container.querySelector<HTMLElement>("[data-synth-viewport]")!;
+    const board = container.querySelector<HTMLElement>("[data-synth-board]")!;
 
     viewport.addEventListener("dragover", (ev) => {
       ev.preventDefault();
@@ -765,7 +813,7 @@ export class AvataraSynthesisView {
 
     // Background Pan on empty viewport area
     viewport.addEventListener("pointerdown", (ev) => {
-      if ((ev.target as HTMLElement).closest(".av-tile")) return;
+      if ((ev.target as HTMLElement).closest(".av-tile, [data-synth-edge-panel], .av-synth-edge-panel-toggle")) return;
       const startX = ev.clientX;
       const startY = ev.clientY;
       const origPanX = this.panX;
