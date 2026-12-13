@@ -1,5 +1,5 @@
-import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=ef96dacb";
-import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=ef96dacb";
+import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=8d7df726";
+import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=8d7df726";
 export const AVATARA_IDB_NAME = "abhidhammavatara-study-vault-v1";
 export const AVATARA_IDB_VERSION = 1;
 const AVATARA_IDB_STORE = "snapshots";

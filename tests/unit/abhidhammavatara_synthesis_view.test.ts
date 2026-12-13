@@ -77,7 +77,8 @@ describe("Synthesis view — four-border panel on canvas (feature request)", () 
     h.add("nb_01");
     const panel = h.q("[data-synth-edge-panel]");
     expect(panel.dataset.cat).toBe("nibbana");
-    expect(panel.closest("[data-synth-viewport]")).not.toBeNull();
+    expect(panel.closest("[data-synth-viewport]")).toBeNull(); // never overlays the blocks
+    expect(panel.previousElementSibling?.matches("[data-synth-viewport]")).toBe(true);
     for (const side of ["top", "right", "bottom", "left"]) {
       expect(panel.querySelector(`[data-edge-row="${side}"]`)).not.toBeNull();
     }
@@ -171,6 +172,10 @@ describe("Synthesis CSS contract (responsiveness + wider canvas)", () => {
     expect(gloss).not.toContain("white-space: nowrap");
     expect(gloss).toContain("-webkit-line-clamp");
     expect(css).toMatch(/\.av-tile-core > \*\s*\{[^}]*flex:\s*0 0 auto/);
+  });
+  it("edge panel is in normal flow (never covers the blocks) and the phone inventory list cannot spill out of its card", () => {
+    expect(css).toMatch(/\.av-synth-edge-panel\s*\{[^}]*position:\s*static/);
+    expect(css).toMatch(/@media \(max-width: 980px\)[\s\S]*\.av-synth-catalog-list\s*\{[^}]*min-height:\s*0[^}]*max-height:\s*460px/);
   });
   it("collapses the edge panel to one column on narrow screens", () => {
     expect(css).toMatch(/@media \(max-width: 700px\)[\s\S]*\.av-synth-edge-panel-grid[\s\S]*minmax\(0, 1fr\)/);

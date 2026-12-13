@@ -1,5 +1,5 @@
-import { CATEGORY_LABELS, filterCatalogTiles, getCascadeFilterOptions, L, PARAMATTHA_TILE_MAP, PARAMATTHA_TILES_170, } from "./synthesis-catalog.js?v=ef96dacb";
-import { computeActiveBonds, detectSynthesisMilestones, evaluateEdgeCompatibility, clampToBoard, findFreeSpawnSlot, findMagneticSnapCandidate, getClusterSpecsForInstance, TILE_HEIGHT, TILE_WIDTH, } from "./synthesis-engine.js?v=ef96dacb";
+import { CATEGORY_LABELS, filterCatalogTiles, getCascadeFilterOptions, L, PARAMATTHA_TILE_MAP, PARAMATTHA_TILES_170, } from "./synthesis-catalog.js?v=8d7df726";
+import { computeActiveBonds, detectSynthesisMilestones, evaluateEdgeCompatibility, clampToBoard, findFreeSpawnSlot, findMagneticSnapCandidate, getClusterSpecsForInstance, TILE_HEIGHT, TILE_WIDTH, } from "./synthesis-engine.js?v=8d7df726";
 const COPY = {
     pt: {
         title: "Combinatória — Síntese Abhidhámmica (170 Realidades Últimas)",
@@ -245,8 +245,9 @@ export class AvataraSynthesisView {
               <div class="av-synth-board" data-synth-board style="transform: translate(${this.panX}px, ${this.panY}px) scale(${this.zoom});">
                 ${placedHtml}
               </div>
-              ${edgePanelHtml}
             </div>
+
+            ${edgePanelHtml}
 
             ${inspectorHtml}
           </section>

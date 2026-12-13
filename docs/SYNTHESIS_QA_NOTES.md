@@ -7,7 +7,7 @@ Scope: `src/abhidhammavatara/synthesis-{view,engine,catalog,catalog-dhammas,type
 
 | Request | Change |
 |---|---|
-| See Lakkhaṇa / Rasa / Paccupaṭṭhāna / Padaṭṭhāna of a block while it is on the canvas | New **four-border panel** docked inside the canvas viewport (`[data-synth-edge-panel]`). Appears when the selected block is on the board, shows the four borders with full, untruncated text in pt/en/es, plus gloss + sabhāva-lakkhaṇa. Collapsible (`Hide` / `Show four borders`). Click a block to switch the panel to it. |
+| See Lakkhaṇa / Rasa / Paccupaṭṭhāna / Padaṭṭhāna of a block while it is on the canvas | New **four-border panel** placed directly under the canvas, in normal flow so it never covers a block (`[data-synth-edge-panel]`). Appears when the selected block is on the board, shows the four borders with full, untruncated text in pt/en/es, plus gloss + sabhāva-lakkhaṇa. Collapsible (`Hide` / `Show four borders`). Click a block to switch the panel to it. |
 | Words cut off inside the Nibbāna block | Tile core no longer flex-shrinks (children were squeezed so lines were clipped half-way). Gloss wraps up to 4 lines instead of a one-line ellipsis; the low-priority sabhāva line moved to the panel/tooltip. Edge strips 22→26 px / 22→24 px. Full edge text stays in `title` + panel. |
 | Canvas bigger to the left | `.av-workspace.is-wide` was capped at 1400 px and centred (dead gutters on wide screens) → `max-width: none`, 10 px left padding. Inventory column is fluid (`clamp(300px, 24vw, 380px)`), viewport height fluid (`clamp(540px, 72vh, 760px)`). |
 
@@ -34,3 +34,12 @@ Scope: `src/abhidhammavatara/synthesis-{view,engine,catalog,catalog-dhammas,type
 
 Coverage of the five `synthesis-*.ts` files: **100 % statements / lines / functions** and 100 % branches.
 Run: `npx vitest run tests/unit/abhidhammavatara_synthesis*.test.ts --coverage --coverage.include='src/abhidhammavatara/synthesis-*.ts'`
+
+## Real-app responsive run (Playwright against the served app, Abhi-Avatāra → Synthesis)
+
+4 blocks placed (Nibbāna, Mahākusala 1, Phassa, Pathavīdhātu) at: Galaxy A06 5G 360×800, phone landscape 800×360, iPad 820×1180, notebook 1366×768, MacBook 1440×900, desktop 1920×1080.
+Checks per size: no horizontal page overflow, all 4 edge strips of every block rendered, no block core clipped, panel lists Top/Right/Bottom/Left with Lakkhaṇa/Rasa/Paccupaṭṭhāna/Padaṭṭhāna, panel not overlapping the canvas → all passed.
+
+Found in that run and fixed:
+* On phones the overlay panel covered the blocks' bottom borders → panel moved out of the canvas (normal flow).
+* On ≤980 px the inventory list spilled out of its card (min-height 240 inside a capped pane) → list gets its own `max-height: 460px`, pane uncapped.
