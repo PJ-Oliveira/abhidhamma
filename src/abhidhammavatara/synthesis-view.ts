@@ -346,8 +346,9 @@ export class AvataraSynthesisView {
               <div class="av-synth-board" data-synth-board style="transform: translate(${this.panX}px, ${this.panY}px) scale(${this.zoom});">
                 ${placedHtml}
               </div>
-              ${edgePanelHtml}
             </div>
+
+            ${edgePanelHtml}
 
             ${inspectorHtml}
           </section>
