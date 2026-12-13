@@ -1,5 +1,5 @@
-import { CATEGORY_LABELS, filterCatalogTiles, getCascadeFilterOptions, L, PARAMATTHA_TILE_MAP, PARAMATTHA_TILES_170, } from "./synthesis-catalog.js?v=435ec510";
-import { computeActiveBonds, detectSynthesisMilestones, evaluateEdgeCompatibility, findMagneticSnapCandidate, getClusterSpecsForInstance, TILE_HEIGHT, TILE_WIDTH, } from "./synthesis-engine.js?v=435ec510";
+import { CATEGORY_LABELS, filterCatalogTiles, getCascadeFilterOptions, L, PARAMATTHA_TILE_MAP, PARAMATTHA_TILES_170, } from "./synthesis-catalog.js?v=ef96dacb";
+import { computeActiveBonds, detectSynthesisMilestones, evaluateEdgeCompatibility, clampToBoard, findFreeSpawnSlot, findMagneticSnapCandidate, getClusterSpecsForInstance, TILE_HEIGHT, TILE_WIDTH, } from "./synthesis-engine.js?v=ef96dacb";
 const COPY = {
     pt: {
         title: "Combinatória — Síntese Abhidhámmica (170 Realidades Últimas)",
@@ -33,6 +33,9 @@ const COPY = {
         addToBoardBtn: "+ Tabuleiro",
         removeTileAria: "Remover bloco do tabuleiro",
         milestoneBanner: "Marcos Doutrinários Descobertos",
+        edgePanelTitle: "Quatro bordas do bloco no tabuleiro",
+        edgePanelHide: "Ocultar",
+        edgePanelShow: "Mostrar quatro bordas",
     },
     en: {
         title: "Combinatorics — Abhidhammic Synthesis (170 Ultimate Realities)",
@@ -66,6 +69,9 @@ const COPY = {
         addToBoardBtn: "+ Canvas",
         removeTileAria: "Remove block from canvas",
         milestoneBanner: "Discovered Doctrinal Milestones",
+        edgePanelTitle: "Four borders of the block on the canvas",
+        edgePanelHide: "Hide",
+        edgePanelShow: "Show four borders",
     },
     es: {
         title: "Combinatoria — Síntesis Abhidhámmica (170 Realidades Últimas)",
@@ -99,6 +105,9 @@ const COPY = {
         addToBoardBtn: "+ Tablero",
         removeTileAria: "Quitar bloque del tablero",
         milestoneBanner: "Hitos Doctrinales Descubiertos",
+        edgePanelTitle: "Cuatro bordes del bloque en el tablero",
+        edgePanelHide: "Ocultar",
+        edgePanelShow: "Mostrar cuatro bordes",
     },
 };
 const MILESTONE_LABELS = {
@@ -128,6 +137,7 @@ export class AvataraSynthesisView {
     selectedTileId = "ct_01";
     lastVerdict = null;
     rejectedFlash = null;
+    edgePanelOpen = true;
     zoom = 1;
     panX = 24;
     panY = 24;
@@ -175,6 +185,7 @@ export class AvataraSynthesisView {
             : "";
         const inspectorHtml = `
       <div class="av-synth-inspector" data-cat="${inspected.hierarchy.category}">
+        <div class="av-synth-insp-title">${esc(c.inspectorTitle)}</div>
         <div class="av-synth-insp-head">
           <span class="av-tile-code">${esc(inspected.code)}</span>
           <strong>${esc(inspected.paliName)}</strong>
@@ -188,6 +199,8 @@ export class AvataraSynthesisView {
         </div>
       </div>
     `;
+        const selectedOnBoard = progress.placedTiles.some((p) => p.tileId === inspected.id);
+        const edgePanelHtml = selectedOnBoard ? this.renderEdgePanelHtml(inspected, lang, c) : "";
         const placedHtml = progress.placedTiles
             .map((pt) => this.renderPlacedTileHtml(pt, activeBonds, lang, c.removeTileAria))
             .join("");
@@ -232,6 +245,7 @@ export class AvataraSynthesisView {
               <div class="av-synth-board" data-synth-board style="transform: translate(${this.panX}px, ${this.panY}px) scale(${this.zoom});">
                 ${placedHtml}
               </div>
+              ${edgePanelHtml}
             </div>
 
             ${inspectorHtml}
@@ -275,6 +289,29 @@ export class AvataraSynthesisView {
     `;
         this.wireControls(container, progress, lang, callbacks, activeBonds);
     }
+    renderEdgePanelHtml(spec, lang, c) {
+        if (!this.edgePanelOpen) {
+            return `<button type="button" class="av-synth-edge-panel-toggle is-collapsed" data-synth-action="toggle-edge-panel" aria-expanded="false">${esc(c.edgePanelShow)} · ${esc(spec.code)}</button>`;
+        }
+        const row = (label, side) => `
+        <div class="av-edge-row av-edge-row-${side}" data-edge-row="${side}">
+          <dt>${esc(label)}</dt>
+          <dd><em>${esc(spec.edges[side].paliLabel)}</em> — ${esc(spec.edges[side].attribute[lang])}</dd>
+        </div>`;
+        return `
+      <aside class="av-synth-edge-panel" data-synth-edge-panel data-cat="${spec.hierarchy.category}" aria-label="${esc(c.edgePanelTitle)}">
+        <div class="av-synth-edge-panel-head">
+          <span class="av-tile-code">${esc(spec.code)}</span>
+          <strong>${esc(spec.paliName)}</strong>
+          <button type="button" class="av-synth-edge-panel-toggle" data-synth-action="toggle-edge-panel" aria-expanded="true">${esc(c.edgePanelHide)}</button>
+        </div>
+        <dl class="av-synth-edge-panel-grid">
+          ${row(c.edgeTop, "top")}${row(c.edgeRight, "right")}${row(c.edgeBottom, "bottom")}${row(c.edgeLeft, "left")}
+        </dl>
+        <p class="av-synth-edge-panel-sabhava">${esc(spec.gloss[lang])} · ${esc(spec.sabhavaLakkhana[lang])}</p>
+      </aside>
+    `;
+    }
     renderPlacedTileHtml(placed, bonds, lang, removeAria) {
         const spec = PARAMATTHA_TILE_MAP.get(placed.tileId);
         if (!spec)
@@ -300,14 +337,13 @@ export class AvataraSynthesisView {
         <div class="${edgeCls("left")}" title="${esc(spec.edges.left.attribute[lang])}">
           <span>◀ ${esc(spec.edges.left.paliLabel)}</span>
         </div>
-        <div class="av-tile-core">
+        <div class="av-tile-core" title="${esc(spec.sabhavaLakkhana[lang])}">
           <div class="av-tile-core-top">
             <span class="av-tile-code">${esc(spec.code)}</span>
             <button type="button" class="av-tile-remove" data-remove-instance="${esc(placed.instanceId)}" aria-label="${esc(removeAria)}" title="${esc(removeAria)}">×</button>
           </div>
           <div class="av-tile-pali">${esc(spec.paliName)}</div>
           <div class="av-tile-gloss">${esc(spec.gloss[lang])}</div>
-          <div class="av-tile-lakkhana">${esc(spec.sabhavaLakkhana[lang])}</div>
         </div>
         <div class="${edgeCls("right")}" title="${esc(spec.edges.right.attribute[lang])}">
           <span>▶ ${esc(spec.edges.right.paliLabel)}</span>
@@ -360,8 +396,9 @@ export class AvataraSynthesisView {
         const instanceId = existingInstanceId ?? this.nextInstanceId(progress);
         const withoutMoving = progress.placedTiles.filter((t) => t.instanceId !== instanceId);
         const snap = findMagneticSnapCandidate(rawX, rawY, instanceId, withoutMoving);
-        let finalX = Math.round(rawX);
-        let finalY = Math.round(rawY);
+        const clamped = clampToBoard(rawX, rawY);
+        let finalX = clamped.x;
+        let finalY = clamped.y;
         let nextRules = [...progress.discoveredRuleCodes];
         let nextValidCount = progress.validBondsFormed;
         let nextInvalidCount = progress.invalidAttempts;
@@ -371,8 +408,8 @@ export class AvataraSynthesisView {
         };
         if (snap) {
             const anchorPlaced = withoutMoving.find((p) => p.instanceId === snap.anchorInstanceId);
-            const anchorSpec = anchorPlaced ? PARAMATTHA_TILE_MAP.get(anchorPlaced.tileId) : undefined;
-            if (anchorPlaced && anchorSpec) {
+            const anchorSpec = PARAMATTHA_TILE_MAP.get(anchorPlaced.tileId);
+            if (anchorSpec) {
                 const anchorCluster = getClusterSpecsForInstance(anchorPlaced.instanceId, withoutMoving, activeBonds.filter((b) => b.fromInstanceId !== instanceId && b.toInstanceId !== instanceId)).filter((s) => s.id !== anchorSpec.id);
                 const verdict = evaluateEdgeCompatibility(movingSpec, snap.movingSide, anchorSpec, snap.anchorSide, anchorCluster);
                 this.lastVerdict = verdict;
@@ -412,7 +449,7 @@ export class AvataraSynthesisView {
         }
         const nextPlaced = [
             ...withoutMoving,
-            { instanceId, tileId, x: finalX, y: finalY },
+            { instanceId, tileId, ...clampToBoard(finalX, finalY) },
         ];
         const recomputedBonds = computeActiveBonds(nextPlaced);
         const detectedMilestones = detectSynthesisMilestones(nextPlaced, recomputedBonds, nextRules);
@@ -435,10 +472,8 @@ export class AvataraSynthesisView {
             this.filter = { ...this.filter, query: searchInput.value };
             this.render(container, progress, lang, callbacks);
             const nextInput = container.querySelector("[data-synth-search]");
-            if (nextInput) {
-                nextInput.focus();
-                nextInput.setSelectionRange(caret, caret);
-            }
+            nextInput.focus();
+            nextInput.setSelectionRange(caret, caret);
         });
         container.querySelector("[data-synth-cat]")?.addEventListener("change", (e) => {
             const val = e.target.value;
@@ -469,6 +504,13 @@ export class AvataraSynthesisView {
             this.panY = 24;
             this.render(container, progress, lang, callbacks);
         });
+        container.querySelectorAll('[data-synth-action="toggle-edge-panel"]').forEach((btn) => {
+            btn.addEventListener("click", (ev) => {
+                ev.stopPropagation();
+                this.edgePanelOpen = !this.edgePanelOpen;
+                this.render(container, progress, lang, callbacks);
+            });
+        });
         container.querySelector('[data-synth-action="clear-board"]')?.addEventListener("click", () => {
             this.lastVerdict = null;
             this.rejectedFlash = null;
@@ -476,8 +518,6 @@ export class AvataraSynthesisView {
         });
         container.querySelectorAll("[data-inv-tile-id]").forEach((cardEl) => {
             const tid = cardEl.dataset.invTileId;
-            if (!tid)
-                return;
             cardEl.addEventListener("click", (ev) => {
                 if (ev.target.closest("[data-add-tile]"))
                     return;
@@ -496,12 +536,8 @@ export class AvataraSynthesisView {
                 const tid = btn.dataset.addTile;
                 if (!tid)
                     return;
-                const count = progress.placedTiles.length;
-                const col = count % 3;
-                const row = Math.floor(count / 3);
-                const spawnX = 30 + col * (TILE_WIDTH + 38);
-                const spawnY = 30 + row * (TILE_HEIGHT + 38);
-                this.commitPlacement(tid, spawnX, spawnY, null, progress, activeBonds, callbacks);
+                const slot = findFreeSpawnSlot(progress.placedTiles, -this.panX / this.zoom + 24, -this.panY / this.zoom + 24);
+                this.commitPlacement(tid, slot.x, slot.y, null, progress, activeBonds, callbacks);
             });
         });
         container.querySelectorAll("[data-remove-instance]").forEach((btn) => {
@@ -519,8 +555,6 @@ export class AvataraSynthesisView {
         });
         const viewport = container.querySelector("[data-synth-viewport]");
         const board = container.querySelector("[data-synth-board]");
-        if (!viewport || !board)
-            return;
         viewport.addEventListener("dragover", (ev) => {
             ev.preventDefault();
             if (ev.dataTransfer)
@@ -593,7 +627,7 @@ export class AvataraSynthesisView {
             });
         });
         viewport.addEventListener("pointerdown", (ev) => {
-            if (ev.target.closest(".av-tile"))
+            if (ev.target.closest(".av-tile, [data-synth-edge-panel], .av-synth-edge-panel-toggle"))
                 return;
             const startX = ev.clientX;
             const startY = ev.clientY;
