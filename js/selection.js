@@ -1,6 +1,6 @@
-import { lookupPali } from "./dictionary.js?v=8d7df726";
-import { settings } from "./state.js?v=8d7df726";
-import { t } from "./i18n.js?v=8d7df726";
+import { lookupPali } from "./dictionary.js?v=48aafd09";
+import { settings } from "./state.js?v=48aafd09";
+import { t } from "./i18n.js?v=48aafd09";
 let selectedWordSpans = [];
 let popoverEl = null;
 let contentEl = null;

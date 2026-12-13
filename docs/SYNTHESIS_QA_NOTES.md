@@ -43,3 +43,22 @@ Checks per size: no horizontal page overflow, all 4 edge strips of every block r
 Found in that run and fixed:
 * On phones the overlay panel covered the blocks' bottom borders → panel moved out of the canvas (normal flow).
 * On ≤980 px the inventory list spilled out of its card (min-height 240 inside a capped pane) → list gets its own `max-height: 460px`, pane uncapped.
+
+## Phase 2 — real-browser suite, accessibility, touch (`tests/browser/synthesis.spec.ts`)
+
+Run: `npm run test:browser` (Chromium) · `BROWSERS=all npm run test:browser` (adds Firefox + WebKit, needs
+`npx playwright install firefox webkit` — the download hosts are blocked in the cloud sandbox, so those two
+projects are configured but **not yet executed**). Visual baselines: `tests/browser/__screenshots__/<platform>/`
+(Linux/Chromium generated here; regenerate on macOS with `npm run test:browser -- --update-snapshots`).
+
+Matrix: 8 viewports (320, Galaxy A06 360, 412, 768, 1024, 1366, MacBook 1440, 1920) × 3 languages — no page overflow,
+4 non-empty edge strips per block, first block fully inside the canvas, no clipped block text, panel in flow under the
+canvas, translated labels, no panel overflow; WCAG 2.5.8 target size; axe (WCAG 2.1 A/AA) per language; real mouse
+drag-and-drop, bond, repulsion, pan, zoom clamp, centre; keyboard-only flows; reload persistence; CDP touch swipe.
+
+Found and fixed in this phase
+* **Blocks were not operable by keyboard / invisible to assistive tech** → blocks, inventory cards and the canvas are focusable with labels; Arrow = move 24 px, Shift+Arrow = one block (can complete a bond), Enter/Space = show borders, Delete/Backspace = remove; arrows on the canvas pan; visible focus ring; hint line in pt/en/es.
+* **Touch swipes over the canvas could not scroll the page** (`touch-action: none`) → `pan-y` on coarse pointers; blocks stay draggable.
+* **First block did not fit a 320 px phone canvas** → `+ Canvas` auto-fits zoom (min 65 %).
+* **Tap targets under 24 px** (remove ×, Hide, + Canvas) → 24 px minimum.
+* Clipped text in dense blocks after the larger × → tuned gloss/pali clamps.

@@ -1,5 +1,5 @@
-import { CATEGORY_LABELS, filterCatalogTiles, getCascadeFilterOptions, L, PARAMATTHA_TILE_MAP, PARAMATTHA_TILES_170, } from "./synthesis-catalog.js?v=8d7df726";
-import { computeActiveBonds, detectSynthesisMilestones, evaluateEdgeCompatibility, clampToBoard, findFreeSpawnSlot, findMagneticSnapCandidate, getClusterSpecsForInstance, TILE_HEIGHT, TILE_WIDTH, } from "./synthesis-engine.js?v=8d7df726";
+import { CATEGORY_LABELS, filterCatalogTiles, getCascadeFilterOptions, L, PARAMATTHA_TILE_MAP, PARAMATTHA_TILES_170, } from "./synthesis-catalog.js?v=48aafd09";
+import { computeActiveBonds, detectSynthesisMilestones, evaluateEdgeCompatibility, clampToBoard, findFreeSpawnSlot, findMagneticSnapCandidate, getClusterSpecsForInstance, TILE_HEIGHT, TILE_WIDTH, } from "./synthesis-engine.js?v=48aafd09";
 const COPY = {
     pt: {
         title: "Combinatória — Síntese Abhidhámmica (170 Realidades Últimas)",
@@ -36,6 +36,8 @@ const COPY = {
         edgePanelTitle: "Quatro bordas do bloco no tabuleiro",
         edgePanelHide: "Ocultar",
         edgePanelShow: "Mostrar quatro bordas",
+        kbdHint: "Teclado: Tab seleciona um bloco · setas movem (Shift = um bloco inteiro) · Enter mostra as bordas · Delete remove. Com o tabuleiro focado, as setas deslocam a vista.",
+        tileAria: (c, p, g) => `Bloco ${c} ${p} — ${g}`,
     },
     en: {
         title: "Combinatorics — Abhidhammic Synthesis (170 Ultimate Realities)",
@@ -72,6 +74,8 @@ const COPY = {
         edgePanelTitle: "Four borders of the block on the canvas",
         edgePanelHide: "Hide",
         edgePanelShow: "Show four borders",
+        kbdHint: "Keyboard: Tab to a block · arrows move it (Shift = one full block) · Enter shows its borders · Delete removes it. With the canvas focused, arrows pan the view.",
+        tileAria: (c, p, g) => `Block ${c} ${p} — ${g}`,
     },
     es: {
         title: "Combinatoria — Síntesis Abhidhámmica (170 Realidades Últimas)",
@@ -108,6 +112,8 @@ const COPY = {
         edgePanelTitle: "Cuatro bordes del bloque en el tablero",
         edgePanelHide: "Ocultar",
         edgePanelShow: "Mostrar cuatro bordes",
+        kbdHint: "Teclado: Tab selecciona un bloque · flechas lo mueven (Shift = un bloque entero) · Enter muestra sus bordes · Supr lo elimina. Con el tablero enfocado, las flechas desplazan la vista.",
+        tileAria: (c, p, g) => `Bloque ${c} ${p} — ${g}`,
     },
 };
 const MILESTONE_LABELS = {
@@ -117,6 +123,15 @@ const MILESTONE_LABELS = {
     milestone_avinibbhoga_octad: L("Octeto Inseparável (8 Avinibbhoga-rūpa)", "Inseparable Octad (8 Avinibbhoga-rūpa)", "Octeto Inseparable (8 Avinibbhoga-rūpa)"),
     milestone_dasaka_kalapa: L("Década Cármica Completa (Dasaka-kalāpa)", "Complete Karmic Decade (Dasaka-kalāpa)", "Década Kármica Completa (Dasaka-kalāpa)"),
     milestone_complete_cittuppada: L("Unidade Cognitiva (Cittuppāda)", "Cognitive Unit (Cittuppāda)", "Unidad Cognitiva (Cittuppāda)"),
+};
+const MIN_ZOOM = 0.65;
+const KEYBOARD_STEP_PX = 24;
+const KEYBOARD_PAN_PX = 60;
+const ARROW_DIRECTIONS = {
+    ArrowLeft: [-1, 0],
+    ArrowRight: [1, 0],
+    ArrowUp: [0, -1],
+    ArrowDown: [0, 1],
 };
 function esc(s) {
     if (!s)
@@ -138,6 +153,7 @@ export class AvataraSynthesisView {
     lastVerdict = null;
     rejectedFlash = null;
     edgePanelOpen = true;
+    pendingFocusInstance = null;
     zoom = 1;
     panX = 24;
     panY = 24;
@@ -202,7 +218,7 @@ export class AvataraSynthesisView {
         const selectedOnBoard = progress.placedTiles.some((p) => p.tileId === inspected.id);
         const edgePanelHtml = selectedOnBoard ? this.renderEdgePanelHtml(inspected, lang, c) : "";
         const placedHtml = progress.placedTiles
-            .map((pt) => this.renderPlacedTileHtml(pt, activeBonds, lang, c.removeTileAria))
+            .map((pt) => this.renderPlacedTileHtml(pt, activeBonds, lang, c.removeTileAria, c.tileAria))
             .join("");
         const inventoryCardsHtml = filteredCatalog
             .map((tile) => this.renderInventoryCardHtml(tile, lang, c.addToBoardBtn))
@@ -238,9 +254,11 @@ export class AvataraSynthesisView {
               </button>
             </div>
 
+            <p class="av-synth-kbd-hint">${esc(c.kbdHint)}</p>
+
             ${feedbackBoxHtml}
 
-            <div class="av-synth-viewport" data-synth-viewport>
+            <div class="av-synth-viewport" data-synth-viewport tabindex="0" role="region" aria-label="${esc(c.canvasBoardLabel)}">
               ${progress.placedTiles.length === 0 ? `<div class="av-synth-empty-hint">${esc(c.hintEmptyCanvas)}</div>` : ""}
               <div class="av-synth-board" data-synth-board style="transform: translate(${this.panX}px, ${this.panY}px) scale(${this.zoom});">
                 ${placedHtml}
@@ -289,6 +307,13 @@ export class AvataraSynthesisView {
       </div>
     `;
         this.wireControls(container, progress, lang, callbacks, activeBonds);
+        if (this.pendingFocusInstance) {
+            const wanted = this.pendingFocusInstance;
+            [...container.querySelectorAll(".av-tile")]
+                .find((el) => el.dataset.instanceId === wanted)
+                ?.focus();
+            this.pendingFocusInstance = null;
+        }
     }
     renderEdgePanelHtml(spec, lang, c) {
         if (!this.edgePanelOpen) {
@@ -313,7 +338,7 @@ export class AvataraSynthesisView {
       </aside>
     `;
     }
-    renderPlacedTileHtml(placed, bonds, lang, removeAria) {
+    renderPlacedTileHtml(placed, bonds, lang, removeAria, tileAria) {
         const spec = PARAMATTHA_TILE_MAP.get(placed.tileId);
         if (!spec)
             return "";
@@ -330,6 +355,9 @@ export class AvataraSynthesisView {
         data-cat="${spec.hierarchy.category}"
         data-instance-id="${esc(placed.instanceId)}"
         data-tile-id="${esc(spec.id)}"
+        tabindex="0"
+        role="group"
+        aria-label="${esc(tileAria(spec.code, spec.paliName, spec.gloss[lang]))}"
         style="left:${Math.round(placed.x)}px; top:${Math.round(placed.y)}px; width:${TILE_WIDTH}px; height:${TILE_HEIGHT}px;"
       >
         <div class="${edgeCls("top")}" title="${esc(spec.edges.top.attribute[lang])}">
@@ -363,6 +391,8 @@ export class AvataraSynthesisView {
         data-cat="${spec.hierarchy.category}"
         data-inv-tile-id="${esc(spec.id)}"
         draggable="true"
+        tabindex="0"
+        aria-label="${esc(spec.code + " " + spec.paliName)}"
       >
         <div class="av-inv-mini-edge av-inv-mini-top">▲ ${esc(spec.edges.top.paliLabel)}</div>
         <div class="av-inv-tile-mid">
@@ -492,7 +522,7 @@ export class AvataraSynthesisView {
             this.render(container, progress, lang, callbacks);
         });
         container.querySelector('[data-synth-action="zoom-out"]')?.addEventListener("click", () => {
-            this.zoom = Math.max(0.65, Number((this.zoom - 0.1).toFixed(2)));
+            this.zoom = Math.max(MIN_ZOOM, Number((this.zoom - 0.1).toFixed(2)));
             this.render(container, progress, lang, callbacks);
         });
         container.querySelector('[data-synth-action="zoom-in"]')?.addEventListener("click", () => {
@@ -525,6 +555,16 @@ export class AvataraSynthesisView {
                 this.selectedTileId = tid;
                 this.render(container, progress, lang, callbacks);
             });
+            cardEl.addEventListener("keydown", (ev) => {
+                if (ev.target !== cardEl || (ev.key !== "Enter" && ev.key !== " "))
+                    return;
+                ev.preventDefault();
+                this.selectedTileId = tid;
+                this.render(container, progress, lang, callbacks);
+                [...container.querySelectorAll("[data-inv-tile-id]")]
+                    .find((el) => el.dataset.invTileId === tid)
+                    ?.focus();
+            });
             cardEl.addEventListener("dragstart", (ev) => {
                 this.selectedTileId = tid;
                 ev.dataTransfer?.setData("text/plain", tid);
@@ -537,6 +577,12 @@ export class AvataraSynthesisView {
                 const tid = btn.dataset.addTile;
                 if (!tid)
                     return;
+                const canvasW = container.querySelector("[data-synth-viewport]").clientWidth;
+                if (canvasW > 0) {
+                    const fit = Math.floor(((canvasW - 8) / (TILE_WIDTH + 24)) * 100) / 100;
+                    if (fit < this.zoom)
+                        this.zoom = Math.max(MIN_ZOOM, fit);
+                }
                 const slot = findFreeSpawnSlot(progress.placedTiles, -this.panX / this.zoom + 24, -this.panY / this.zoom + 24);
                 this.commitPlacement(tid, slot.x, slot.y, null, progress, activeBonds, callbacks);
             });
@@ -626,6 +672,50 @@ export class AvataraSynthesisView {
                 tileEl.addEventListener("pointerup", onUp);
                 tileEl.addEventListener("pointercancel", onUp);
             });
+        });
+        container.querySelectorAll(".av-tile").forEach((tileEl) => {
+            tileEl.addEventListener("keydown", (ev) => {
+                if (ev.target !== tileEl)
+                    return;
+                const instId = tileEl.dataset.instanceId;
+                const tid = tileEl.dataset.tileId;
+                const record = progress.placedTiles.find((p) => p.instanceId === instId);
+                if (!record)
+                    return;
+                if (ev.key === "Enter" || ev.key === " ") {
+                    ev.preventDefault();
+                    this.selectedTileId = tid;
+                    this.pendingFocusInstance = instId;
+                    this.render(container, progress, lang, callbacks);
+                    return;
+                }
+                if (ev.key === "Delete" || ev.key === "Backspace") {
+                    ev.preventDefault();
+                    this.rejectedFlash = null;
+                    callbacks.onUpdateSynthesis({
+                        ...progress,
+                        placedTiles: progress.placedTiles.filter((p) => p.instanceId !== instId),
+                    });
+                    return;
+                }
+                const dir = ARROW_DIRECTIONS[ev.key];
+                if (!dir)
+                    return;
+                ev.preventDefault();
+                const stepX = ev.shiftKey ? TILE_WIDTH : KEYBOARD_STEP_PX;
+                const stepY = ev.shiftKey ? TILE_HEIGHT : KEYBOARD_STEP_PX;
+                this.pendingFocusInstance = instId;
+                this.commitPlacement(tid, record.x + dir[0] * stepX, record.y + dir[1] * stepY, instId, progress, activeBonds, callbacks);
+            });
+        });
+        viewport.addEventListener("keydown", (ev) => {
+            const dir = ARROW_DIRECTIONS[ev.key];
+            if (ev.target !== viewport || !dir)
+                return;
+            ev.preventDefault();
+            this.panX -= dir[0] * KEYBOARD_PAN_PX;
+            this.panY -= dir[1] * KEYBOARD_PAN_PX;
+            board.style.transform = `translate(${this.panX}px, ${this.panY}px) scale(${this.zoom})`;
         });
         viewport.addEventListener("pointerdown", (ev) => {
             if (ev.target.closest(".av-tile, [data-synth-edge-panel], .av-synth-edge-panel-toggle"))
