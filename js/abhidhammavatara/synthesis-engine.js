@@ -1,7 +1,29 @@
-import { CITTA_TILES_89, L, PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=435ec510";
+import { CITTA_TILES_89, L, PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=ef96dacb";
 export const TILE_WIDTH = 220;
 export const TILE_HEIGHT = 160;
 export const SNAP_THRESHOLD_PX = 34;
+export const BOARD_WIDTH = 2400;
+export const BOARD_HEIGHT = 1800;
+export const SPAWN_GAP_PX = 48;
+export function clampToBoard(x, y) {
+    return {
+        x: Math.min(Math.max(Math.round(x), 0), BOARD_WIDTH - TILE_WIDTH),
+        y: Math.min(Math.max(Math.round(y), 0), BOARD_HEIGHT - TILE_HEIGHT),
+    };
+}
+function rectsIntersect(ax, ay, b) {
+    return ax < b.x + TILE_WIDTH && ax + TILE_WIDTH > b.x && ay < b.y + TILE_HEIGHT && ay + TILE_HEIGHT > b.y;
+}
+export function findFreeSpawnSlot(placed, originX, originY, columns = 3) {
+    const guard = SNAP_THRESHOLD_PX + 1;
+    for (let i = 0; i < 200; i++) {
+        const cand = clampToBoard(originX + (i % columns) * (TILE_WIDTH + SPAWN_GAP_PX), originY + Math.floor(i / columns) * (TILE_HEIGHT + SPAWN_GAP_PX));
+        const blocked = placed.some((t) => rectsIntersect(cand.x - guard, cand.y - guard, t) || rectsIntersect(cand.x + guard, cand.y + guard, t));
+        if (!blocked)
+            return cand;
+    }
+    return clampToBoard(originX, originY);
+}
 const OPPOSITE_SIDE = {
     top: "bottom",
     bottom: "top",
@@ -336,10 +358,10 @@ export function computeActiveBonds(placedTiles) {
             const rootA = findRoot(a.instanceId);
             const rootB = findRoot(b.instanceId);
             const existingSpecs = rootA === rootB
-                ? (clusterSpecs.get(rootA) ?? []).filter((s) => s.id !== specA.id && s.id !== specB.id)
+                ? clusterSpecs.get(rootA).filter((s) => s.id !== specA.id && s.id !== specB.id)
                 : [
-                    ...(clusterSpecs.get(rootA) ?? []).filter((s) => s.id !== specA.id),
-                    ...(clusterSpecs.get(rootB) ?? []).filter((s) => s.id !== specB.id),
+                    ...clusterSpecs.get(rootA).filter((s) => s.id !== specA.id),
+                    ...clusterSpecs.get(rootB).filter((s) => s.id !== specB.id),
                 ];
             const verdict = evaluateEdgeCompatibility(specA, touch.fromSide, specB, touch.toSide, existingSpecs);
             if (verdict.compatible) {
@@ -353,7 +375,7 @@ export function computeActiveBonds(placedTiles) {
                 });
                 if (rootA !== rootB) {
                     parent.set(rootB, rootA);
-                    const merged = [...(clusterSpecs.get(rootA) ?? []), ...(clusterSpecs.get(rootB) ?? [])];
+                    const merged = [...clusterSpecs.get(rootA), ...clusterSpecs.get(rootB)];
                     clusterSpecs.set(rootA, merged);
                 }
             }
@@ -400,13 +422,10 @@ export function detectSynthesisMilestones(placedTiles, bonds, discoveredRuleCode
     if (discoveredRuleCodes.includes("invalid_nama_rupa_mixing")) {
         found.add("milestone_nama_rupa_demarcation");
     }
-    const seenRoots = new Set();
     const universal7 = ["ct_01", "ct_02", "ct_03", "ct_04", "ct_05", "ct_06", "ct_07"];
     const avinibbhoga8 = ["rp_01", "rp_02", "rp_03", "rp_04", "rp_10", "rp_12", "rp_13", "rp_18"];
     const decadeHeads = ["rp_05", "rp_06", "rp_07", "rp_08", "rp_09", "rp_14", "rp_15", "rp_16"];
     for (const p of placedTiles) {
-        if (seenRoots.has(p.instanceId))
-            continue;
         const cluster = getClusterSpecsForInstance(p.instanceId, placedTiles, bonds);
         if (cluster.length <= 1)
             continue;
