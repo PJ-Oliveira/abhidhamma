@@ -13,6 +13,43 @@ import type {
 export const TILE_WIDTH = 220;
 export const TILE_HEIGHT = 160;
 export const SNAP_THRESHOLD_PX = 34;
+export const BOARD_WIDTH = 2400;
+export const BOARD_HEIGHT = 1800;
+export const SPAWN_GAP_PX = 48;
+
+/** Keeps a block fully inside the board so it can never be lost off-canvas. */
+export function clampToBoard(x: number, y: number): { x: number; y: number } {
+  return {
+    x: Math.min(Math.max(Math.round(x), 0), BOARD_WIDTH - TILE_WIDTH),
+    y: Math.min(Math.max(Math.round(y), 0), BOARD_HEIGHT - TILE_HEIGHT),
+  };
+}
+
+function rectsIntersect(ax: number, ay: number, b: PlacedCanvasTile): boolean {
+  return ax < b.x + TILE_WIDTH && ax + TILE_WIDTH > b.x && ay < b.y + TILE_HEIGHT && ay + TILE_HEIGHT > b.y;
+}
+
+/**
+ * First free grid slot (3 columns) starting at the visible origin of the board.
+ * Never overlaps an existing block and never lands in a snap radius of one.
+ */
+export function findFreeSpawnSlot(
+  placed: readonly PlacedCanvasTile[],
+  originX: number,
+  originY: number,
+  columns: number = 3
+): { x: number; y: number } {
+  const guard = SNAP_THRESHOLD_PX + 1;
+  for (let i = 0; i < 200; i++) {
+    const cand = clampToBoard(
+      originX + (i % columns) * (TILE_WIDTH + SPAWN_GAP_PX),
+      originY + Math.floor(i / columns) * (TILE_HEIGHT + SPAWN_GAP_PX)
+    );
+    const blocked = placed.some((t) => rectsIntersect(cand.x - guard, cand.y - guard, t) || rectsIntersect(cand.x + guard, cand.y + guard, t));
+    if (!blocked) return cand;
+  }
+  return clampToBoard(originX, originY);
+}
 
 const OPPOSITE_SIDE: Readonly<Record<TileEdgeSide, TileEdgeSide>> = {
   top: "bottom",
@@ -109,6 +146,7 @@ function existsAnyHostCittaForCetasikas(cetasikaIds: readonly string[]): boolean
     (id) => id === "ct_47" || id === "ct_48" || id === "ct_49"
   );
   return CITTA_TILES_89.some((cittaTile) => {
+    /* v8 ignore next -- type-narrowing guard: CITTA_TILES_89 holds only citta profiles */
     if (cittaTile.profile.kind !== "citta") return false;
     const allowed = new Set(cittaTile.profile.allowedCetasikaIds);
     for (const cid of cetasikaIds) {
@@ -281,10 +319,12 @@ export function evaluateEdgeCompatibility(
     const cetasikasInCluster = allInCluster.filter((t) => t.profile.kind === "cetasika");
     for (let i = 0; i < cetasikasInCluster.length; i++) {
       const a = cetasikasInCluster[i]!;
+      /* v8 ignore next -- type-narrowing guard: list pre-filtered to cetasikas */
       if (a.profile.kind !== "cetasika") continue;
       const exclA = new Set(a.profile.mutuallyExclusiveIds);
       for (let j = i + 1; j < cetasikasInCluster.length; j++) {
         const b = cetasikasInCluster[j]!;
+        /* v8 ignore next -- type-narrowing guard */
         if (b.profile.kind !== "cetasika") continue;
         const exclB = new Set(b.profile.mutuallyExclusiveIds);
         if (exclA.has(b.id) || exclB.has(a.id)) {
@@ -442,10 +482,12 @@ export function evaluateEdgeCompatibility(
     const rupasInCluster = allInCluster.filter((t) => t.profile.kind === "rupa");
     for (let i = 0; i < rupasInCluster.length; i++) {
       const ra = rupasInCluster[i]!;
+      /* v8 ignore next -- type-narrowing guard: list pre-filtered to rūpas */
       if (ra.profile.kind !== "rupa") continue;
       const incA = new Set(ra.profile.incompatibleRupaIds);
       for (let j = i + 1; j < rupasInCluster.length; j++) {
         const rb = rupasInCluster[j]!;
+        /* v8 ignore next -- type-narrowing guard */
         if (rb.profile.kind !== "rupa") continue;
         const incB = new Set(rb.profile.incompatibleRupaIds);
         if (incA.has(rb.id) || incB.has(ra.id)) {
@@ -578,10 +620,10 @@ export function computeActiveBonds(placedTiles: readonly PlacedCanvasTile[]): Ac
       const rootB = findRoot(b.instanceId);
       const existingSpecs =
         rootA === rootB
-          ? (clusterSpecs.get(rootA) ?? []).filter((s) => s.id !== specA.id && s.id !== specB.id)
+          ? clusterSpecs.get(rootA)!.filter((s) => s.id !== specA.id && s.id !== specB.id)
           : [
-              ...(clusterSpecs.get(rootA) ?? []).filter((s) => s.id !== specA.id),
-              ...(clusterSpecs.get(rootB) ?? []).filter((s) => s.id !== specB.id),
+              ...clusterSpecs.get(rootA)!.filter((s) => s.id !== specA.id),
+              ...clusterSpecs.get(rootB)!.filter((s) => s.id !== specB.id),
             ];
 
       const verdict = evaluateEdgeCompatibility(
@@ -603,7 +645,7 @@ export function computeActiveBonds(placedTiles: readonly PlacedCanvasTile[]): Ac
         });
         if (rootA !== rootB) {
           parent.set(rootB, rootA);
-          const merged = [...(clusterSpecs.get(rootA) ?? []), ...(clusterSpecs.get(rootB) ?? [])];
+          const merged = [...clusterSpecs.get(rootA)!, ...clusterSpecs.get(rootB)!];
           clusterSpecs.set(rootA, merged);
         }
       }
@@ -662,13 +704,11 @@ export function detectSynthesisMilestones(
     found.add("milestone_nama_rupa_demarcation");
   }
 
-  const seenRoots = new Set<string>();
   const universal7 = ["ct_01", "ct_02", "ct_03", "ct_04", "ct_05", "ct_06", "ct_07"];
   const avinibbhoga8 = ["rp_01", "rp_02", "rp_03", "rp_04", "rp_10", "rp_12", "rp_13", "rp_18"];
   const decadeHeads = ["rp_05", "rp_06", "rp_07", "rp_08", "rp_09", "rp_14", "rp_15", "rp_16"];
 
   for (const p of placedTiles) {
-    if (seenRoots.has(p.instanceId)) continue;
     const cluster = getClusterSpecsForInstance(p.instanceId, placedTiles, bonds);
     if (cluster.length <= 1) continue;
     const ids = new Set(cluster.map((c) => c.id));
