@@ -6220,7 +6220,7 @@ progress.mnem-progress-bar::-moz-progress-bar {
 .av-tile-core {
   grid-column: 2;
   grid-row: 2;
-  padding: 4px 6px;
+  padding: 3px 6px;
   display: flex;
   flex-direction: column;
   gap: 1px;
@@ -6249,8 +6249,8 @@ progress.mnem-progress-bar::-moz-progress-bar {
   letter-spacing: 0.03em;
 }
 .av-tile-remove {
-  width: 18px;
-  height: 18px;
+  width: 24px;
+  height: 24px;
   border: none;
   border-radius: 4px;
   background: transparent;
@@ -6266,7 +6266,7 @@ progress.mnem-progress-bar::-moz-progress-bar {
 }
 .av-tile-pali {
   font-family: "Gentium Book Plus", Georgia, serif;
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   font-weight: 700;
   color: #3a1610;
   line-height: 1.16;
@@ -6277,12 +6277,12 @@ progress.mnem-progress-bar::-moz-progress-bar {
   overflow-wrap: anywhere;
 }
 .av-tile-gloss {
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   font-weight: 600;
   color: #4f3d2f;
-  line-height: 1.16;
+  line-height: 1.12;
   display: -webkit-box;
-  -webkit-line-clamp: 4;
+  -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
   overflow-wrap: anywhere;
@@ -6315,6 +6315,7 @@ progress.mnem-progress-bar::-moz-progress-bar {
   margin-bottom: 6px;
 }
 .av-synth-edge-panel-toggle {
+  min-height: 24px;
   margin-left: auto;
   border: 1px solid #c9b79d;
   background: #f5efe4;
@@ -6348,6 +6349,19 @@ progress.mnem-progress-bar::-moz-progress-bar {
 .av-edge-row dd {
   margin: 0;
   color: #3d2f23;
+}
+.av-synth-kbd-hint {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: #6b5848;
+  overflow-wrap: anywhere;
+}
+.av-tile:focus-visible,
+.av-inv-tile:focus-visible,
+.av-synth-viewport:focus-visible {
+  outline: 3px solid #1a56c4;
+  outline-offset: 2px;
 }
 .av-synth-insp-title {
   font-size: 0.74rem;
@@ -6494,6 +6508,7 @@ progress.mnem-progress-bar::-moz-progress-bar {
   gap: 6px;
 }
 .av-inv-add-btn {
+  min-height: 24px;
   padding: 3px 8px;
   border-radius: 6px;
   border: 1px solid #cbb69a;
@@ -6541,6 +6556,13 @@ progress.mnem-progress-bar::-moz-progress-bar {
     flex: 0 0 auto;
     min-height: 0;
     max-height: 460px;
+  }
+}
+
+/* Touch: let a vertical swipe over empty canvas scroll the page (blocks keep touch-action:none to be draggable). */
+@media (pointer: coarse) {
+  .av-synth-viewport {
+    touch-action: pan-y;
   }
 }
 

@@ -10,9 +10,12 @@
     "integrate-books": "python3 scripts/integrate_books.py",
     "rebuild-search": "python3 scripts/build_search_index.py",
     "build:avatara-data": "python3 scripts/build_abhidhammavatara_dataset.py",
-    "test:e2e": "vitest run --config vitest.e2e.config.ts"
+    "test:e2e": "vitest run --config vitest.e2e.config.ts",
+    "test:browser": "playwright test"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.63.0",
     "@types/node": "^26.4.0",
     "@vitest/coverage-v8": "^4.1.11",
     "jsdom": "^29.1.1",
