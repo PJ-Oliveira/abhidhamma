@@ -42,13 +42,13 @@ describe("i18n Parity, PT/ES Purity, and Pāli Terminology Preservation", () => 
     expect(t("exportLangEn", "pt")).toBe("Só Inglês");
     expect(t("exportLangEs", "pt")).toBe("Só Espanhol");
     expect(t("exportLangPaliEnPt", "pt")).toBe("Pāli + Inglês + Português");
-    expect(t("srsMenuMnemonicTitle", "pt")).toBe("Laboratório Mnêmico");
+    expect(t("srsMenuMnemonicTitle", "pt")).toBe("Abhi-Saṅgaha Mnemonic Lab");
     expect(t("debate_btn_close", "pt")).toBe("❌ Fechar Debate");
 
     expect(t("exportLangEn", "es")).toBe("Solo inglés");
     expect(t("exportLangPaliEnEs", "es")).toBe("Pāli + Inglés + Español");
     expect(t("exportLangPaliPt", "es")).toBe("Pāli + Portugués");
-    expect(t("srsMenuMnemonicTitle", "es")).toBe("Laboratorio Mnemónico");
+    expect(t("srsMenuMnemonicTitle", "es")).toBe("Abhi-Saṅgaha Mnemonic Lab");
     expect(t("debate_btn_close", "es")).toBe("❌ Cerrar Debate");
     expect(t("debate_verdict", "es")).toContain("Niggahaṭṭhāna");
     expect(t("debate_meta_logic", "es")).toContain("Anuṭīkā");
@@ -62,7 +62,9 @@ describe("i18n Parity, PT/ES Purity, and Pāli Terminology Preservation", () => 
       expect(t("part_tika", lang)).toBe("Ṭīkā");
       expect(t("part_anutika", lang)).toBe("Anuṭīkā");
       expect(t("navTipitaka", lang)).toBe("Tipiṭaka");
-      expect(t("srsMenuAbhiTitle", lang)).toBe("Abhidhamma SRS");
+      expect(t("navSrs", lang)).toBe("Abhi-Saṅgaha");
+      expect(t("navAvatara", lang)).toBe("Abhi-Avatāra");
+      expect(t("srsMenuMnemonicTitle", lang)).toBe("Abhi-Saṅgaha Mnemonic Lab");
       expect(t("graphPanelTitle", lang)).toContain("Dhammas");
     }
   });

@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="img/icon-192.png" />
 <link rel="manifest" href="manifest.json" />
 <meta name="theme-color" content="#8b0000" />
-<link rel="stylesheet" href="css/style.css?v=6bc402e9" />
+<link rel="stylesheet" href="css/style.css?v=435ec510" />
 <script>
   window.__deferredPwaPrompt = null;
   window.addEventListener('beforeinstallprompt', function(e) {
@@ -40,8 +40,11 @@
     <button class="rail-btn" data-panel="export" data-i18n-title="navExport" title="Export" data-i18n-aria-label="navExport" aria-label="Export">
       <span class="icon" aria-hidden="true">⬇</span><span class="lbl" data-i18n="navExport">Export</span>
     </button>
-    <button class="rail-btn" data-panel="srs" data-i18n-title="navSrs" title="Pāli Memorization" data-i18n-aria-label="navSrs" aria-label="Pāli Memorization">
-      <span class="icon" aria-hidden="true">🧠</span><span class="lbl" data-i18n="navSrs">SRS</span>
+    <button class="rail-btn" data-panel="srs" data-i18n-title="navSrs" title="Abhi-Saṅgaha" data-i18n-aria-label="navSrs" aria-label="Abhi-Saṅgaha">
+      <span class="icon" aria-hidden="true">🧠</span><span class="lbl" data-i18n="navSrs">Abhi-Saṅgaha</span>
+    </button>
+    <button id="rail-btn-avatara" class="rail-btn" data-panel="study-abhidhammavatara" data-i18n-title="navAvataraTitle" title="Abhi-Avatāra" data-i18n-aria-label="navAvataraTitle" aria-label="Abhi-Avatāra">
+      <span class="icon" aria-hidden="true">📜</span><span class="lbl" data-i18n="navAvatara">Abhi-Avatāra</span>
     </button>
   </nav>
 
@@ -111,26 +114,12 @@
     </div>
 
     <div id="panel-srs" class="panel">
-      <h2 data-i18n="srsPanelTitle">Pāli Memorization</h2>
+      <h2 data-i18n="srsPanelTitle">Abhi-Saṅgaha Mnemonic Lab</h2>
       <div class="srs-nav-menu">
-        <button class="srs-menu-item active" data-srs-mode="vocab">
-          <span class="srs-item-icon">📖</span>
-          <div class="srs-item-info">
-            <strong class="srs-item-title" data-i18n="srsMenuVocabTitle">Pāli Memorization</strong>
-            <span class="srs-item-desc" data-i18n="srsMenuVocabDesc">Vocabulary flashcards & canonical terms (SM-2)</span>
-          </div>
-        </button>
-        <button class="srs-menu-item" data-srs-mode="abhidhamma">
-          <span class="srs-item-icon">🏛</span>
-          <div class="srs-item-info">
-            <strong class="srs-item-title" data-i18n="srsMenuAbhiTitle">Abhidhamma SRS</strong>
-            <span class="srs-item-desc" data-i18n="srsMenuAbhiDesc">Anki flashcards of Abhidhammatthasaṅgaha (Bricks → House)</span>
-          </div>
-        </button>
-        <button class="srs-menu-item" data-srs-mode="mnemonic">
+        <button class="srs-menu-item active" data-srs-mode="mnemonic">
           <span class="srs-item-icon">🧮</span>
           <div class="srs-item-info">
-            <strong class="srs-item-title" data-i18n="srsMenuMnemonicTitle">Mnemonic Lab</strong>
+            <strong class="srs-item-title" data-i18n="srsMenuMnemonicTitle">Abhi-Saṅgaha Mnemonic Lab</strong>
             <span class="srs-item-desc" data-i18n="srsMenuMnemonicDesc">N-ary decompression (9 Chapters · 89/121) &amp; Periodic Table (72/82)</span>
           </div>
         </button>
@@ -161,33 +150,19 @@
     </div>
 
     <div id="reader-srs" class="reader-overlay" style="display: none;">
-      <div class="srs-top-bar" role="tablist" data-i18n-aria-label="srsModeSelectionAria" aria-label="SRS Mode Selection">
-        <button class="srs-tab-btn active" data-srs-mode="vocab" type="button" role="tab" aria-selected="true">
-          <span class="srs-tab-icon">📖</span>
-          <span class="srs-tab-label">
-            <span class="label-full" data-i18n="srsMenuVocabTitle">Pāli Memorization</span>
-            <span class="label-short" data-i18n="srsMenuVocabShort">Pāli</span>
-          </span>
-        </button>
-        <button class="srs-tab-btn" data-srs-mode="abhidhamma" type="button" role="tab" aria-selected="false">
-          <span class="srs-tab-icon">🏛</span>
-          <span class="srs-tab-label">
-            <span class="label-full" data-i18n="srsMenuAbhiTitle">Abhidhamma SRS</span>
-            <span class="label-short" data-i18n="srsMenuAbhiShort">Abhidhamma</span>
-          </span>
-        </button>
-        <button class="srs-tab-btn" data-srs-mode="mnemonic" type="button" role="tab" aria-selected="false">
+      <div class="srs-top-bar" role="tablist" data-i18n-aria-label="srsModeSelectionAria" aria-label="Abhi-Saṅgaha Mnemonic Lab">
+        <button class="srs-tab-btn active" data-srs-mode="mnemonic" type="button" role="tab" aria-selected="true">
           <span class="srs-tab-icon">🧮</span>
           <span class="srs-tab-label">
-            <span class="label-full" data-i18n="srsMenuMnemonicTitle">Mnemonic Lab</span>
-            <span class="label-short" data-i18n="srsMenuMnemonicShort">Mnemonic Lab</span>
+            <span class="label-full" data-i18n="srsMenuMnemonicTitle">Abhi-Saṅgaha Mnemonic Lab</span>
+            <span class="label-short" data-i18n="srsMenuMnemonicShort">Abhi-Saṅgaha Mnemonic Lab</span>
           </span>
         </button>
       </div>
-      <div id="srs-full-body" class="srs-view-panel"></div>
-      <div id="srs-abhidhamma-main" class="srs-view-panel" style="display:none"></div>
-      <div id="srs-mnemonic-main" class="srs-view-panel" style="display:none"></div>
+      <div id="srs-mnemonic-main" class="srs-view-panel" style="display:flex"></div>
     </div>
+
+    <div id="reader-avatara" class="reader-overlay" style="display: none;"></div>
 
   </main>
 </div>
@@ -199,6 +174,6 @@
 <div id="interlocutor-container" class="interlocutor-container" style="display: none;"></div>
 <button id="btn-toggle-interlocutor" class="btn-toggle-interlocutor" type="button" data-i18n-aria-label="debateToggleAria" aria-label="Toggle Canonical Debate" aria-expanded="false">💬 Debate</button>
 
-<script type="module" src="js/app.js?v=6bc402e9"></script>
+<script type="module" src="js/app.js?v=435ec510"></script>
 </body>
 </html>

@@ -231,15 +231,15 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
     const ui = new MnemonicLabUI(host, "pt");
     ui.init();
 
-    expect(host.textContent).toContain("Laboratório Mnêmico do Abhidhammatthasaṅgaha");
+    expect(host.textContent).toContain("Abhi-Saṅgaha Mnemonic Lab");
     expect(host.textContent).toContain("Isto não é o Abhidhamma em si, mas apenas um auxílio de memorização.");
 
     // Switch language to English and Spanish
     ui.setLang("en");
-    expect(host.textContent).toContain("Abhidhammatthasaṅgaha Mnemonic Lab");
+    expect(host.textContent).toContain("Abhi-Saṅgaha Mnemonic Lab");
     expect(host.textContent).toContain("This is not the Abhidhamma itself, but memory aids only.");
     ui.setLang("es");
-    expect(host.textContent).toContain("Laboratorio Mnemónico del Abhidhammatthasaṅgaha");
+    expect(host.textContent).toContain("Abhi-Saṅgaha Mnemonic Lab");
     expect(host.textContent).toContain("Esto no es el Abhidhamma en sí, sino solo una ayuda de memorización.");
     ui.setLang("pt");
 

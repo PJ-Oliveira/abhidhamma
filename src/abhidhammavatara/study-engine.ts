@@ -1,0 +1,289 @@
+import type {
+  AvataraDataset,
+  AvataraProgressSnapshot,
+  AvataraRating,
+  AvataraSrsCard,
+  AvataraSrsCardState,
+  MacroActId,
+  StudyDimension,
+  StudyStats,
+} from "./types.js";
+
+const DAY_MS = 86_400_000;
+const LEARNING_STEP_MS = 10 * 60_000;
+const MASTERED_INTERVAL_DAYS = 6;
+const MAX_INTERVAL_DAYS = 180;
+
+export interface StudyFilter {
+  readonly act?: MacroActId | null;
+  readonly chapter?: number | null;
+  readonly dimension?: StudyDimension | null;
+}
+
+export interface ChapterStudySummary {
+  readonly chapter: number;
+  readonly totalUnits: number;
+  readonly readUnits: number;
+  readonly totalCards: number;
+  readonly masteredCards: number;
+  readonly dueCards: number;
+  readonly noteCount: number;
+  readonly progressPct: number;
+}
+
+export interface GlobalStudySummary {
+  readonly totalUnits: number;
+  readonly readUnits: number;
+  readonly totalCards: number;
+  readonly masteredCards: number;
+  readonly dueCards: number;
+  readonly streakDays: number;
+  readonly totalReviews: number;
+}
+
+export function localDayString(ms: number): string {
+  const d = new Date(ms);
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, "0");
+  const day = String(d.getDate()).padStart(2, "0");
+  return `${y}-${m}-${day}`;
+}
+
+function previousLocalDayString(ms: number): string {
+  const d = new Date(ms);
+  d.setDate(d.getDate() - 1);
+  return localDayString(d.getTime());
+}
+
+export function isCardMastered(state: AvataraSrsCardState | undefined): boolean {
+  if (!state) return false;
+  return state.phase === "review" && state.intervalDays >= MASTERED_INTERVAL_DAYS;
+}
+
+export function isCardDue(state: AvataraSrsCardState | undefined, now: number = Date.now()): boolean {
+  if (!state) return true;
+  return state.dueAt <= now;
+}
+
+export function scheduleAvataraCard(
+  prev: AvataraSrsCardState | undefined,
+  cardId: string,
+  rating: AvataraRating,
+  now: number = Date.now()
+): AvataraSrsCardState {
+  const ease0 = prev ? prev.easeFactor : 2.5;
+  const interval0 = prev ? prev.intervalDays : 0;
+  const reps0 = prev ? prev.reps : 0;
+  const lapses0 = prev ? prev.lapses : 0;
+
+  if (rating === 1) {
+    return {
+      cardId,
+      phase: prev && prev.phase === "review" ? "relearning" : "learning",
+      intervalDays: 0,
+      easeFactor: Math.max(1.3, Number((ease0 - 0.2).toFixed(2))),
+      reps: 0,
+      lapses: lapses0 + 1,
+      dueAt: now + LEARNING_STEP_MS,
+      lastReviewAt: now,
+    };
+  }
+
+  let nextEase = ease0;
+  let nextIntervalDays: number;
+
+  if (rating === 2) {
+    nextEase = Math.max(1.3, Number((ease0 - 0.15).toFixed(2)));
+    nextIntervalDays = interval0 <= 0 ? 1 : Math.max(1, Math.round(interval0 * 1.2));
+  } else if (rating === 3) {
+    if (reps0 === 0 || interval0 <= 0) {
+      nextIntervalDays = 1;
+    } else if (reps0 === 1) {
+      nextIntervalDays = 6;
+    } else {
+      nextIntervalDays = Math.max(interval0 + 1, Math.round(interval0 * ease0));
+    }
+  } else {
+    nextEase = Math.min(3.0, Number((ease0 + 0.15).toFixed(2)));
+    if (reps0 === 0 || interval0 <= 0) {
+      nextIntervalDays = 4;
+    } else {
+      nextIntervalDays = Math.max(interval0 + 2, Math.round(interval0 * nextEase * 1.3));
+    }
+  }
+
+  nextIntervalDays = Math.min(MAX_INTERVAL_DAYS, nextIntervalDays);
+
+  return {
+    cardId,
+    phase: "review",
+    intervalDays: nextIntervalDays,
+    easeFactor: nextEase,
+    reps: reps0 + 1,
+    lapses: lapses0,
+    dueAt: now + nextIntervalDays * DAY_MS,
+    lastReviewAt: now,
+  };
+}
+
+function updateStudyStats(prev: StudyStats, rating: AvataraRating, now: number): StudyStats {
+  const today = localDayString(now);
+  const yesterday = previousLocalDayString(now);
+  const isSameDay = prev.lastStudyDate === today;
+
+  let nextStreak = prev.streakDays;
+  if (!isSameDay) {
+    nextStreak = prev.lastStudyDate === yesterday ? prev.streakDays + 1 : 1;
+  } else if (nextStreak === 0) {
+    nextStreak = 1;
+  }
+
+  return {
+    totalReviews: prev.totalReviews + 1,
+    reviewedToday: isSameDay ? prev.reviewedToday + 1 : 1,
+    correctToday: (isSameDay ? prev.correctToday : 0) + (rating >= 3 ? 1 : 0),
+    streakDays: nextStreak,
+    lastStudyDate: today,
+  };
+}
+
+export function applyCardReview(
+  progress: AvataraProgressSnapshot,
+  cardId: string,
+  rating: AvataraRating,
+  now: number = Date.now()
+): AvataraProgressSnapshot {
+  const nextCard = scheduleAvataraCard(progress.cardStates[cardId], cardId, rating, now);
+  return {
+    ...progress,
+    updatedAt: now,
+    cardStates: {
+      ...progress.cardStates,
+      [cardId]: nextCard,
+    },
+    studyStats: updateStudyStats(progress.studyStats, rating, now),
+  };
+}
+
+export function toggleUnitRead(
+  progress: AvataraProgressSnapshot,
+  unitId: string,
+  now: number = Date.now()
+): AvataraProgressSnapshot {
+  const exists = progress.readUnitIds.includes(unitId);
+  const readUnitIds = exists
+    ? progress.readUnitIds.filter((id) => id !== unitId)
+    : [...progress.readUnitIds, unitId];
+  return {
+    ...progress,
+    updatedAt: now,
+    readUnitIds,
+  };
+}
+
+export function upsertExegeticalNote(
+  progress: AvataraProgressSnapshot,
+  unitId: string,
+  text: string,
+  now: number = Date.now()
+): AvataraProgressSnapshot {
+  const trimmed = text.trim();
+  const nextNotes = { ...progress.notes };
+  if (!trimmed) {
+    delete nextNotes[unitId];
+  } else {
+    nextNotes[unitId] = { unitId, text: trimmed, updatedAt: now };
+  }
+  return {
+    ...progress,
+    updatedAt: now,
+    notes: nextNotes,
+  };
+}
+
+export function getDueAvataraCards(
+  dataset: AvataraDataset,
+  progress: AvataraProgressSnapshot,
+  filter: StudyFilter = {},
+  now: number = Date.now()
+): AvataraSrsCard[] {
+  const chapterActMap = new Map<number, MacroActId>(
+    dataset.chapters.map((c) => [c.chapter, c.act])
+  );
+
+  const filtered = dataset.cards.filter((card) => {
+    if (filter.chapter != null && card.chapter !== filter.chapter) return false;
+    if (filter.act && chapterActMap.get(card.chapter) !== filter.act) return false;
+    if (filter.dimension && card.dimension !== filter.dimension) return false;
+    return isCardDue(progress.cardStates[card.id], now);
+  });
+
+  // Priority: relearning/learning due -> review due -> new cards
+  return [...filtered].sort((a, b) => {
+    const sa = progress.cardStates[a.id];
+    const sb = progress.cardStates[b.id];
+    const rank = (s: AvataraSrsCardState | undefined): number => {
+      if (!s) return 2;
+      if (s.phase === "relearning" || s.phase === "learning") return 0;
+      return 1;
+    };
+    const ra = rank(sa);
+    const rb = rank(sb);
+    if (ra !== rb) return ra - rb;
+    const dueDiff = (sa?.dueAt ?? 0) - (sb?.dueAt ?? 0);
+    if (dueDiff !== 0) return dueDiff;
+    return a.chapter - b.chapter;
+  });
+}
+
+export function computeChapterStudySummary(
+  dataset: AvataraDataset,
+  progress: AvataraProgressSnapshot,
+  chapter: number,
+  now: number = Date.now()
+): ChapterStudySummary {
+  const readSet = new Set(progress.readUnitIds);
+  const units = dataset.units.filter((u) => u.chapter === chapter);
+  const cards = dataset.cards.filter((c) => c.chapter === chapter);
+
+  const readUnits = units.filter((u) => readSet.has(u.id)).length;
+  const masteredCards = cards.filter((c) => isCardMastered(progress.cardStates[c.id])).length;
+  const dueCards = cards.filter((c) => isCardDue(progress.cardStates[c.id], now)).length;
+  const noteCount = units.filter((u) => Boolean(progress.notes[u.id]?.text)).length;
+
+  const totalItems = units.length + cards.length;
+  const completedItems = readUnits + masteredCards;
+  const progressPct = totalItems > 0 ? Math.round((completedItems / totalItems) * 100) : 0;
+
+  return {
+    chapter,
+    totalUnits: units.length,
+    readUnits,
+    totalCards: cards.length,
+    masteredCards,
+    dueCards,
+    noteCount,
+    progressPct,
+  };
+}
+
+export function computeGlobalStudySummary(
+  dataset: AvataraDataset,
+  progress: AvataraProgressSnapshot,
+  now: number = Date.now()
+): GlobalStudySummary {
+  const readSet = new Set(progress.readUnitIds);
+  const readUnits = dataset.units.filter((u) => readSet.has(u.id)).length;
+  const masteredCards = dataset.cards.filter((c) => isCardMastered(progress.cardStates[c.id])).length;
+  const dueCards = dataset.cards.filter((c) => isCardDue(progress.cardStates[c.id], now)).length;
+
+  return {
+    totalUnits: dataset.units.length,
+    readUnits,
+    totalCards: dataset.cards.length,
+    masteredCards,
+    dueCards,
+    streakDays: progress.studyStats.streakDays,
+    totalReviews: progress.studyStats.totalReviews,
+  };
+}
