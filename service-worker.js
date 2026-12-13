@@ -19,6 +19,7 @@ const CORE_ASSETS = [
   './data/dictionary/common_pali.json',
   './data/srs/abhidhamma_cards.json',
   './data/srs/vocabulary.json',
+  './data/srs/abhidhammavatara_dataset.json',
   './data/dossiers/sukkhavipassaka.html',
   './js/app.js',
   './js/dictionary.js',
@@ -64,6 +65,20 @@ const CORE_ASSETS = [
   './js/mnemonic-lab/chapters/mula-supplements.js',
   './js/mnemonic-lab/engine.js',
   './js/mnemonic-lab/ui.js',
+  './js/abhidhammavatara/types.js',
+  './js/abhidhammavatara/i18n.js',
+  './js/abhidhammavatara/loader.js',
+  './js/abhidhammavatara/storage.js',
+  './js/abhidhammavatara/study-engine.js',
+  './js/abhidhammavatara/game-engine.js',
+  './js/abhidhammavatara/study-view.js',
+  './js/abhidhammavatara/game-view.js',
+  './js/abhidhammavatara/synthesis-types.js',
+  './js/abhidhammavatara/synthesis-catalog-dhammas.js',
+  './js/abhidhammavatara/synthesis-catalog.js',
+  './js/abhidhammavatara/synthesis-engine.js',
+  './js/abhidhammavatara/synthesis-view.js',
+  './js/abhidhammavatara/ui.js',
 ];
 
 async function precacheAllData() {

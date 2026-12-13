@@ -11,3 +11,5 @@ scripts/extracted/
 scripts/.en_pt_es_cache.json
 *.pdf
 coverage/
+.codegraph/
+

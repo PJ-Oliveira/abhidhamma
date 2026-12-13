@@ -1,12 +1,12 @@
-import { settings } from "../state.js?v=6bc402e9";
-import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, } from "./data.js?v=6bc402e9";
-import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=6bc402e9";
-import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=6bc402e9";
-import { buildReverseChoices, computeChapterScopeProgress, computeMnemonicProgressSummary, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, pickNextBinaryChallenge, pickNextPeriodicChallenge, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=6bc402e9";
-import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=6bc402e9";
+import { settings } from "../state.js?v=435ec510";
+import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, } from "./data.js?v=435ec510";
+import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=435ec510";
+import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=435ec510";
+import { buildReverseChoices, computeChapterScopeProgress, computeMnemonicProgressSummary, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, pickNextBinaryChallenge, pickNextPeriodicChallenge, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=435ec510";
+import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=435ec510";
 const LAB_STRINGS = {
     pt: {
-        title: "🧮 Laboratório Mnêmico do Abhidhammatthasaṅgaha",
+        title: "🧮 Abhi-Saṅgaha Mnemonic Lab",
         subtitle: "1. Descompactação N-ária (9 Capítulos · 89/121) · 2. Tabela Periódica (72 Sabhāva + 10 Anipphanna = 82)",
         memoryAidNotice: "Isto não é o Abhidhamma em si, mas apenas um auxílio de memorização.",
         binAidNotice: "Auxílio de memorização (não o Abhidhamma em si): matrizes combinatórias para reconstruir as 89/121 Cittas e os 9 Capítulos.",
@@ -169,7 +169,7 @@ const LAB_STRINGS = {
         srsReviewBadge: "🔁 Revisão Adaptativa",
     },
     en: {
-        title: "🧮 Abhidhammatthasaṅgaha Mnemonic Lab",
+        title: "🧮 Abhi-Saṅgaha Mnemonic Lab",
         subtitle: "1. N-ary Decompression (9 Chapters · 89/121) · 2. Periodic Table (72 Sabhāva + 10 Anipphanna = 82)",
         memoryAidNotice: "This is not the Abhidhamma itself, but memory aids only.",
         binAidNotice: "Memory aid only (not the Abhidhamma itself): combinatorial matrices to reconstruct all 89/121 Cittas and all 9 Chapters.",
@@ -332,7 +332,7 @@ const LAB_STRINGS = {
         srsReviewBadge: "🔁 Adaptive Review",
     },
     es: {
-        title: "🧮 Laboratorio Mnemónico del Abhidhammatthasaṅgaha",
+        title: "🧮 Abhi-Saṅgaha Mnemonic Lab",
         subtitle: "1. Descompresión N-aria (9 Capítulos · 89/121) · 2. Tabla Periódica (72 Sabhāva + 10 Anipphanna = 82)",
         memoryAidNotice: "Esto no es el Abhidhamma en sí, sino solo una ayuda de memorización.",
         binAidNotice: "Solo ayuda de memorización (no el Abhidhamma en sí): matrices combinatorias para reconstruir los 89/121 Cittas y los 9 Capítulos.",

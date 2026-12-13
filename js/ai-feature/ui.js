@@ -1,7 +1,7 @@
-import { t } from '../i18n.js?v=6bc402e9';
-import { settings } from '../state.js?v=6bc402e9';
-import { CanonicalScenarios } from './debate-scenarios.js?v=6bc402e9';
-import { evaluateScenario } from '../ontology/kathavatthu_logic.js?v=6bc402e9';
+import { t } from '../i18n.js?v=435ec510';
+import { settings } from '../state.js?v=435ec510';
+import { CanonicalScenarios } from './debate-scenarios.js?v=435ec510';
+import { evaluateScenario } from '../ontology/kathavatthu_logic.js?v=435ec510';
 let isListenerAdded = false;
 let activeContainer = null;
 let pendingTimer = null;

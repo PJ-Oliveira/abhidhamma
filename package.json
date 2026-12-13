@@ -9,6 +9,7 @@
     "watch": "tsc --watch",
     "integrate-books": "python3 scripts/integrate_books.py",
     "rebuild-search": "python3 scripts/build_search_index.py",
+    "build:avatara-data": "python3 scripts/build_abhidhammavatara_dataset.py",
     "test:e2e": "vitest run --config vitest.e2e.config.ts"
   },
   "devDependencies": {

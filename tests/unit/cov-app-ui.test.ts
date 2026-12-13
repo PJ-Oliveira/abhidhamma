@@ -443,7 +443,7 @@ describe('app.ts icon rail, side panel and resizer', () => {
     expect($('#reader-srs').style.display).toBe('flex');
     expect($('#panel-srs').classList.contains('active')).toBe(true);
     await waitUntil(() => expect(location.hash).toBe('#/srs'));
-    expect($('#srs-full-body').style.display).toBe('flex');
+    expect($('#srs-mnemonic-main').style.display).toBe('flex');
     // switching to srs again while already collapsed does not store a width twice
     $('.rail-btn[data-panel="history"]').click();
     expect($('#side-panel').classList.contains('collapsed')).toBe(false);
@@ -611,124 +611,90 @@ describe('app.ts icon rail, side panel and resizer', () => {
 });
 
 describe('app.ts SRS navigation', () => {
-  const srsHtml = (active: 'vocab' | 'abhidhamma' | 'mnemonic') =>
-    indexHtml
-      .replace('class="srs-menu-item active" data-srs-mode="vocab"', 'class="srs-menu-item" data-srs-mode="vocab"')
-      .replace('class="srs-tab-btn active" data-srs-mode="vocab"', 'class="srs-tab-btn" data-srs-mode="vocab"')
-      .replace(`class="srs-menu-item" data-srs-mode="${active}"`, `class="srs-menu-item active" data-srs-mode="${active}"`);
   const disp = (id: string) => $(`#${id}`).style.display;
 
-  it('tab clicks switch panels, active/aria-selected state, hash and collapse the side panel', async () => {
+  it('tab clicks activate Abhi-Saṅgaha Mnemonic Lab, set aria-selected, update hash and collapse the side panel', async () => {
     await bootApp();
     $('.rail-btn[data-panel="srs"]').click();
     $('#panel-collapse').click();
-    $<HTMLButtonElement>('.srs-tab-btn[data-srs-mode="abhidhamma"]').click();
-    expect([disp('srs-full-body'), disp('srs-mnemonic-main'), disp('srs-abhidhamma-main')]).toEqual(['none', 'none', 'flex']);
+    $<HTMLButtonElement>('.srs-tab-btn[data-srs-mode="mnemonic"]').click();
+    expect(disp('srs-mnemonic-main')).toBe('flex');
     expect($$('.srs-tab-btn').map((b) => [b.dataset.srsMode, b.classList.contains('active'), b.getAttribute('aria-selected')])).toEqual([
-      ['vocab', false, 'false'],
-      ['abhidhamma', true, 'true'],
-      ['mnemonic', false, 'false'],
+      ['mnemonic', true, 'true'],
     ]);
-    expect($$('.srs-menu-item').map((b) => b.classList.contains('active'))).toEqual([false, true, false]);
+    expect($$('.srs-menu-item').map((b) => b.classList.contains('active'))).toEqual([true]);
     expect($$('.srs-menu-item').every((b) => !b.hasAttribute('aria-selected'))).toBe(true);
-    expect(location.hash).toBe('#/srs/abhidhamma');
-    expect($('#side-panel').classList.contains('collapsed')).toBe(true);
-    $<HTMLButtonElement>('.srs-tab-btn[data-srs-mode="mnemonic"]').click();
-    expect([disp('srs-full-body'), disp('srs-mnemonic-main'), disp('srs-abhidhamma-main')]).toEqual(['none', 'flex', 'none']);
     expect(location.hash).toBe('#/srs/mnemonic');
-    $<HTMLButtonElement>('.srs-menu-item[data-srs-mode="vocab"]').click();
-    expect([disp('srs-full-body'), disp('srs-mnemonic-main'), disp('srs-abhidhamma-main')]).toEqual(['flex', 'none', 'none']);
-    expect(location.hash).toBe('#/srs');
+    expect($('#side-panel').classList.contains('collapsed')).toBe(true);
+    $<HTMLButtonElement>('.srs-menu-item[data-srs-mode="mnemonic"]').click();
+    expect(disp('srs-mnemonic-main')).toBe('flex');
+    expect(location.hash).toBe('#/srs/mnemonic');
   });
 
-  it('a button without data-srs-mode behaves as vocab', async () => {
-    await bootApp({ html: indexHtml.replace('<button class="srs-menu-item active" data-srs-mode="vocab">', '<button class="srs-menu-item" id="nomode"></button><button class="srs-menu-item active" data-srs-mode="vocab">') });
-    $<HTMLButtonElement>('.srs-tab-btn[data-srs-mode="mnemonic"]').click();
+  it('a button without data-srs-mode still routes to Abhi-Saṅgaha Mnemonic Lab', async () => {
+    await bootApp({
+      html: indexHtml.replace(
+        '<button class="srs-menu-item active" data-srs-mode="mnemonic">',
+        '<button class="srs-menu-item" id="nomode" aria-selected="true"></button><button class="srs-menu-item active" data-srs-mode="mnemonic">'
+      ),
+    });
     $('#nomode').click();
-    expect(disp('srs-full-body')).toBe('flex');
-    expect(disp('srs-mnemonic-main')).toBe('none');
-    expect(location.hash).toBe('#/srs');
+    expect(disp('srs-mnemonic-main')).toBe('flex');
+    expect($('#nomode').getAttribute('aria-selected')).toBe('false');
+    expect(location.hash).toBe('#/srs/mnemonic');
   });
 
-  it('boots straight into the abhidhamma / mnemonic view when that tab is marked active', async () => {
-    await bootApp({ html: srsHtml('abhidhamma') });
-    expect([disp('srs-full-body'), disp('srs-mnemonic-main'), disp('srs-abhidhamma-main')]).toEqual(['none', 'none', 'flex']);
-    await bootApp({ html: srsHtml('mnemonic') });
-    expect([disp('srs-full-body'), disp('srs-mnemonic-main'), disp('srs-abhidhamma-main')]).toEqual(['none', 'flex', 'none']);
+  it('boots straight into the mnemonic view at start-up', async () => {
+    await bootApp();
+    expect(disp('srs-mnemonic-main')).toBe('flex');
+    expect(document.querySelector('#srs-full-body')).toBeNull();
+    expect(document.querySelector('#srs-abhidhamma-main')).toBeNull();
   });
 
-  it('routes: #/srs/abhidhamma, #/tools/mnemonic and #/srs open the full-screen SRS with the right mode (hash untouched)', async () => {
+  it('routes: #/srs/abhidhamma, #/tools/mnemonic, #/srs/mnemonic and #/srs open the full-screen Abhi-Saṅgaha Lab (hash untouched)', async () => {
     await bootApp({ hash: '#/srs/abhidhamma' });
     expect($('#panel-srs').classList.contains('active')).toBe(true);
     expect($('#reader-srs').style.display).toBe('flex');
-    expect(disp('srs-abhidhamma-main')).toBe('flex');
+    expect(disp('srs-mnemonic-main')).toBe('flex');
     expect($('.rail-btn.active').dataset.panel).toBe('srs');
     expect(location.hash).toBe('#/srs/abhidhamma');
     await bootApp({ hash: '#/tools/mnemonic' });
     expect(disp('srs-mnemonic-main')).toBe('flex');
-    expect(disp('srs-abhidhamma-main')).toBe('none');
     expect(location.hash).toBe('#/tools/mnemonic');
     await bootApp({ hash: '#/srs/mnemonic' });
     expect(disp('srs-mnemonic-main')).toBe('flex');
     await bootApp({ hash: '#/srs' });
-    expect(disp('srs-full-body')).toBe('flex');
+    expect(disp('srs-mnemonic-main')).toBe('flex');
   });
 
-  it('SRS hash changes always re-apply the mode even if the SRS rail is already active', async () => {
+  it('SRS hash changes always re-apply the mnemonic view even if the SRS rail is already active', async () => {
     await bootApp({ hash: '#/srs' });
     history.replaceState(null, '', '#/srs/abhidhamma');
     window.dispatchEvent(new HashChangeEvent('hashchange'));
-    expect(disp('srs-abhidhamma-main')).toBe('flex');
+    expect(disp('srs-mnemonic-main')).toBe('flex');
     history.replaceState(null, '', '#/srs/mnemonic');
     window.dispatchEvent(new HashChangeEvent('hashchange'));
     expect(disp('srs-mnemonic-main')).toBe('flex');
     history.replaceState(null, '', '#/srs');
     window.dispatchEvent(new HashChangeEvent('hashchange'));
-    expect(disp('srs-full-body')).toBe('flex');
+    expect(disp('srs-mnemonic-main')).toBe('flex');
   });
 
-  it('works when the abhidhamma/mnemonic mount points are absent', async () => {
+  it('works when the mnemonic mount point is absent', async () => {
     await bootApp({
-      html: indexHtml.replace('id="srs-abhidhamma-main"', 'id="gone-a"').replace('id="srs-mnemonic-main"', 'id="gone-m"'),
+      html: indexHtml.replace('id="srs-mnemonic-main"', 'id="gone-m"'),
     });
-    $<HTMLButtonElement>('.srs-tab-btn[data-srs-mode="abhidhamma"]').click();
-    expect(disp('srs-full-body')).toBe('none');
-    expect(location.hash).toBe('#/srs/abhidhamma');
     $<HTMLButtonElement>('.srs-tab-btn[data-srs-mode="mnemonic"]').click();
     expect(location.hash).toBe('#/srs/mnemonic');
-    $<HTMLButtonElement>('.srs-tab-btn[data-srs-mode="vocab"]').click();
-    expect(disp('srs-full-body')).toBe('flex');
   });
 
-  it('SRS navigation tolerates a vocabulary panel that cannot be found when wiring', async () => {
-    const real = document.getElementById.bind(document);
-    let n = 0;
-    await bootApp({
-      beforeImport: () => {
-        vi.spyOn(document, 'getElementById').mockImplementation((id: string) => {
-          if (id === 'srs-full-body' && ++n === 2) return null; // 1st: initSrsPanel, 2nd: wireSrsNavigation
-          return real(id);
-        });
-      },
-    });
-    $<HTMLButtonElement>('.srs-tab-btn[data-srs-mode="mnemonic"]').click();
-    expect([disp('srs-mnemonic-main'), disp('srs-abhidhamma-main')]).toEqual(['flex', 'none']);
-    expect(disp('srs-full-body')).not.toBe('none');
-    $<HTMLButtonElement>('.srs-tab-btn[data-srs-mode="abhidhamma"]').click();
-    expect([disp('srs-mnemonic-main'), disp('srs-abhidhamma-main')]).toEqual(['none', 'flex']);
-    expect(disp('srs-full-body')).not.toBe('none');
-    $<HTMLButtonElement>('.srs-tab-btn[data-srs-mode="vocab"]').click();
-    expect([disp('srs-mnemonic-main'), disp('srs-abhidhamma-main')]).toEqual(['none', 'none']);
-    expect(location.hash).toBe('#/srs');
-  });
-
-  it('lazily creates the abhidhamma / mnemonic views when they were not created at start-up', async () => {
+  it('lazily creates the mnemonic view when it was not created at start-up', async () => {
     const real = document.getElementById.bind(document);
     const seen = new Set<string>();
     await bootApp({
       beforeImport: () => {
         vi.spyOn(document, 'getElementById').mockImplementation((id: string) => {
-          if ((id === 'srs-abhidhamma-main' || id === 'srs-mnemonic-main') && !seen.has(id)) {
+          if (id === 'srs-mnemonic-main' && !seen.has(id)) {
             seen.add(id);
             return null;
           }
@@ -736,29 +702,23 @@ describe('app.ts SRS navigation', () => {
         });
       },
     });
-    expect($('#srs-abhidhamma-main').children.length).toBe(0);
-    expect($('#srs-mnemonic-main').children.length).toBe(0);
-    $<HTMLButtonElement>('.srs-tab-btn[data-srs-mode="abhidhamma"]').click();
-    await waitUntil(() => expect($('#srs-abhidhamma-main').children.length).toBeGreaterThan(0));
+    expect($('#srs-mnemonic-main').children.length).toBeGreaterThan(0);
     $<HTMLButtonElement>('.srs-tab-btn[data-srs-mode="mnemonic"]').click();
     await waitUntil(() => expect($('#srs-mnemonic-main').children.length).toBeGreaterThan(0));
   });
 
-  it('with the mounts present at start-up, the views exist before any tab is clicked', async () => {
+  it('with the mount present at start-up, the view exists before any tab is clicked', async () => {
     await bootApp();
     await waitUntil(() => expect($('#srs-mnemonic-main').children.length).toBeGreaterThan(0));
   });
 
-  it('language change propagates to the SRS views', async () => {
+  it('language change propagates to the Mnemonic Lab view', async () => {
     await bootApp();
-    const { AbhidhammaSrsUI } = await import('../../src/abhidhamma-srs/ui.js');
     const { MnemonicLabUI } = await import('../../src/mnemonic-lab/ui.js');
-    const a = vi.spyOn(AbhidhammaSrsUI.prototype, 'setLang');
     const m = vi.spyOn(MnemonicLabUI.prototype, 'setLang');
     const sel = $<HTMLSelectElement>('#setting-lang');
     sel.value = 'es';
     sel.dispatchEvent(new Event('change'));
-    expect(a).toHaveBeenCalledWith('es');
     expect(m).toHaveBeenCalledWith('es');
   });
 });
@@ -1032,8 +992,8 @@ describe('app.ts search panel and routing', () => {
   });
 
   it('hashchange to the open text with ?seg flashes that segment (collapsing the panel on phones); missing segment is ignored; no seg does nothing', async () => {
-    vi.useFakeTimers();
     await bootApp({ hash: '#/tipitaka/dhammasangani/mula/0', waitFor: () => expect($$('#content .seg')).toHaveLength(2) });
+    vi.useFakeTimers();
     hashTo('#/tipitaka/dhammasangani/mula/0?seg=2');
     expect($('.seg[data-seg-id="2"]').classList.contains('seg-flash')).toBe(true);
     expect($('#side-panel').classList.contains('collapsed')).toBe(false);
@@ -1358,12 +1318,12 @@ describe('app.ts remaining defensive paths', () => {
   });
 
   it('language refresh without SRS views (mount points absent at start-up) still localizes the rest', async () => {
-    await bootApp({ html: indexHtml.replace('id="srs-abhidhamma-main"', 'id="gone-a"').replace('id="srs-mnemonic-main"', 'id="gone-m"') });
+    await bootApp({ html: indexHtml.replace('id="srs-mnemonic-main"', 'id="gone-m"') });
     const sel = $<HTMLSelectElement>('#setting-lang');
     sel.value = 'es';
     sel.dispatchEvent(new Event('change'));
     expect($('#tree .group-title').textContent).toBe(t('groupTitle_abhidhamma', 'es'));
-    expect($('#gone-a').children.length).toBe(0);
+    expect($('#gone-m').children.length).toBe(0);
   });
 
   it('the tree rebuilt after a language change still opens works and dossiers', async () => {

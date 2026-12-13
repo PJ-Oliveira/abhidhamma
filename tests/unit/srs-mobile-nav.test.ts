@@ -35,18 +35,23 @@ describe("SRS, Abhidhamma SRS & Mnemonic Lab Mobile & Desktop Navigation", () =>
     await new Promise((r) => setTimeout(r, 350));
   });
 
-  it("includes in-panel SRS top bar for Vocab, Abhidhamma SRS, and Mnemonic Lab (and no Tetris)", () => {
+  it("includes only Abhi-Saṅgaha Mnemonic Lab in SRS top bar (without Vocab, Abhidhamma SRS, or Tetris) and canonical rail labels", () => {
     const topBar = document.querySelector("#reader-srs .srs-top-bar");
     expect(topBar).not.toBeNull();
 
-    expect(document.querySelector('.srs-tab-btn[data-srs-mode="vocab"]')).not.toBeNull();
-    expect(document.querySelector('.srs-tab-btn[data-srs-mode="abhidhamma"]')).not.toBeNull();
+    expect(document.querySelector('.srs-tab-btn[data-srs-mode="vocab"]')).toBeNull();
+    expect(document.querySelector('.srs-tab-btn[data-srs-mode="abhidhamma"]')).toBeNull();
+    expect(document.querySelector("#srs-full-body")).toBeNull();
+    expect(document.querySelector("#srs-abhidhamma-main")).toBeNull();
     expect(document.querySelector('.srs-tab-btn[data-srs-mode="mnemonic"]')).not.toBeNull();
     expect(document.querySelector('.srs-tab-btn[data-srs-mode="tetris"]')).toBeNull();
     expect(document.querySelector('.rail-btn[data-panel="tetris"]')).toBeNull();
+
+    expect(document.querySelector('.rail-btn[data-panel="srs"] .lbl')?.textContent?.trim()).toBe("Abhi-Saṅgaha");
+    expect(document.querySelector('.rail-btn[data-panel="study-abhidhammavatara"] .lbl')?.textContent?.trim()).toBe("Abhi-Avatāra");
   });
 
-  it("switches to Abhidhamma SRS and Mnemonic Lab via top tab buttons and back to Vocab", async () => {
+  it("opens Abhi-Saṅgaha Mnemonic Lab directly when clicking the Abhi-Saṅgaha rail button", async () => {
     const railSrsBtn = document.querySelector<HTMLButtonElement>('.rail-btn[data-panel="srs"]')!;
     railSrsBtn.click();
     await new Promise((r) => setTimeout(r, 50));
@@ -54,31 +59,15 @@ describe("SRS, Abhidhamma SRS & Mnemonic Lab Mobile & Desktop Navigation", () =>
     const readerSrs = document.getElementById("reader-srs")!;
     expect(readerSrs.style.display).toBe("flex");
 
-    const abhiTab = document.querySelector<HTMLButtonElement>('.srs-tab-btn[data-srs-mode="abhidhamma"]')!;
-    abhiTab.click();
-    await new Promise((r) => setTimeout(r, 80));
-
-    const abhiMain = document.getElementById("srs-abhidhamma-main")!;
     const mnemonicMain = document.getElementById("srs-mnemonic-main")!;
-    const vocabBody = document.getElementById("srs-full-body")!;
-    expect(abhiMain.style.display).toBe("flex");
-    expect(mnemonicMain.style.display).toBe("none");
-    expect(vocabBody.style.display).toBe("none");
-    expect(abhiMain.querySelectorAll(".abhi-chapter-card").length).toBe(10);
+    expect(mnemonicMain.style.display).toBe("flex");
+    expect(mnemonicMain.querySelector(".mnem-lab-root")).not.toBeNull();
 
     const mnemonicTab = document.querySelector<HTMLButtonElement>('.srs-tab-btn[data-srs-mode="mnemonic"]')!;
     mnemonicTab.click();
-    await new Promise((r) => setTimeout(r, 80));
-    expect(mnemonicMain.style.display).toBe("flex");
-    expect(abhiMain.style.display).toBe("none");
-    expect(vocabBody.style.display).toBe("none");
-    expect(mnemonicMain.querySelector(".mnem-lab-root")).not.toBeNull();
-
-    const vocabTab = document.querySelector<HTMLButtonElement>('.srs-tab-btn[data-srs-mode="vocab"]')!;
-    vocabTab.click();
     await new Promise((r) => setTimeout(r, 50));
-    expect(vocabBody.style.display).toBe("flex");
-    expect(mnemonicMain.style.display).toBe("none");
+    expect(mnemonicMain.style.display).toBe("flex");
+    expect(window.location.hash).toBe("#/srs/mnemonic");
   });
 
   it("closes the side-panel drawer via #side-panel-close", async () => {
@@ -111,45 +100,35 @@ describe("SRS, Abhidhamma SRS & Mnemonic Lab Mobile & Desktop Navigation", () =>
     }
   });
 
-  it("synchronizes Abhidhamma SRS and Mnemonic Lab language across EN, PT, and ES from #setting-lang", async () => {
+  it("synchronizes Abhi-Saṅgaha Mnemonic Lab language across EN, PT, and ES from #setting-lang", async () => {
     const langSelect = document.getElementById("setting-lang") as HTMLSelectElement;
-    const abhiMain = document.getElementById("srs-abhidhamma-main")!;
     const mnemonicMain = document.getElementById("srs-mnemonic-main")!;
 
-    for (const [lang, expectedAbhi, expectedMnem] of [
-      ["en", "Foundations: The Four Ultimate Realities", "Abhidhammatthasaṅgaha Mnemonic Lab"],
-      ["es", "Fundamentos: Las Cuatro Realidades Últimas", "Laboratorio Mnemónico del Abhidhammatthasaṅgaha"],
-      ["pt", "Fundamentos: As Quatro Realidades Últimas", "Laboratório Mnêmico do Abhidhammatthasaṅgaha"],
+    for (const [lang, expectedNotice] of [
+      ["en", "This is not the Abhidhamma itself, but memory aids only."],
+      ["es", "Esto no es el Abhidhamma en sí, sino solo una ayuda de memorización."],
+      ["pt", "Isto não é o Abhidhamma em si, mas apenas um auxílio de memorização."],
     ] as const) {
       langSelect.value = lang;
       langSelect.dispatchEvent(new Event("change"));
       await new Promise((r) => setTimeout(r, 50));
-      expect(abhiMain.textContent).toContain(expectedAbhi);
-      expect(mnemonicMain.textContent).toContain(expectedMnem);
+      expect(mnemonicMain.textContent).toContain("Abhi-Saṅgaha Mnemonic Lab");
+      expect(mnemonicMain.textContent).toContain(expectedNotice);
+      expect(document.querySelector('.rail-btn[data-panel="srs"] .lbl')?.textContent?.trim()).toBe("Abhi-Saṅgaha");
+      expect(document.querySelector('.rail-btn[data-panel="study-abhidhammavatara"] .lbl')?.textContent?.trim()).toBe("Abhi-Avatāra");
     }
   });
 
-  it("navigates via hashchange between #/srs/abhidhamma, #/srs/mnemonic, and back to #/srs", async () => {
-    const abhiMain = document.getElementById("srs-abhidhamma-main")!;
+  it("navigates via hashchange between #/srs/mnemonic, #/tools/mnemonic, and #/srs directly to Abhi-Saṅgaha Mnemonic Lab", async () => {
     const mnemonicMain = document.getElementById("srs-mnemonic-main")!;
-    const vocabBody = document.getElementById("srs-full-body")!;
+    const readerSrs = document.getElementById("reader-srs")!;
 
-    window.location.hash = "#/srs/abhidhamma";
-    window.dispatchEvent(new HashChangeEvent("hashchange"));
-    await new Promise((r) => setTimeout(r, 30));
-    expect(abhiMain.style.display).toBe("flex");
-    expect(vocabBody.style.display).toBe("none");
-
-    window.location.hash = "#/srs/mnemonic";
-    window.dispatchEvent(new HashChangeEvent("hashchange"));
-    await new Promise((r) => setTimeout(r, 30));
-    expect(mnemonicMain.style.display).toBe("flex");
-    expect(abhiMain.style.display).toBe("none");
-
-    window.location.hash = "#/srs";
-    window.dispatchEvent(new HashChangeEvent("hashchange"));
-    await new Promise((r) => setTimeout(r, 30));
-    expect(vocabBody.style.display).toBe("flex");
-    expect(mnemonicMain.style.display).toBe("none");
+    for (const hash of ["#/srs/mnemonic", "#/tools/mnemonic", "#/srs"]) {
+      window.location.hash = hash;
+      window.dispatchEvent(new HashChangeEvent("hashchange"));
+      await new Promise((r) => setTimeout(r, 30));
+      expect(readerSrs.style.display).toBe("flex");
+      expect(mnemonicMain.style.display).toBe("flex");
+    }
   });
 });
