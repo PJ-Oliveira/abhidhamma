@@ -1,4 +1,5 @@
 import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js";
+import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js";
 import { createEmptySynthesisProgress } from "./synthesis-engine.js";
 import type {
   AvataraSynthesisProgress,
@@ -128,6 +129,7 @@ function sanitizeSynthesisProgress(raw: unknown): AvataraSynthesisProgress {
     discoveredMilestones,
     validBondsFormed: Math.max(0, Math.floor(finiteNum(obj.validBondsFormed))),
     invalidAttempts: Math.max(0, Math.floor(finiteNum(obj.invalidAttempts))),
+    ...(obj.challenge !== undefined ? { challenge: sanitizeChallengeStats(obj.challenge) } : {}),
   };
 }
 
@@ -403,6 +405,16 @@ export function mergeAvataraProgress(
     discoveredMilestones: [...new Set([...synthA.discoveredMilestones, ...synthB.discoveredMilestones])],
     validBondsFormed: Math.max(synthA.validBondsFormed, synthB.validBondsFormed),
     invalidAttempts: Math.max(synthA.invalidAttempts, synthB.invalidAttempts),
+    ...(synthA.challenge || synthB.challenge
+      ? {
+          challenge:
+            synthA.challenge && synthB.challenge
+              ? a.updatedAt >= b.updatedAt
+                ? mergeChallengeStats(synthA.challenge, synthB.challenge)
+                : mergeChallengeStats(synthB.challenge, synthA.challenge)
+              : (synthA.challenge ?? synthB.challenge)!,
+        }
+      : {}),
   };
 
   return {

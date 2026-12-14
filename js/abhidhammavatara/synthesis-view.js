@@ -1,6 +1,7 @@
-import { CATEGORY_LABELS, filterCatalogTiles, getCascadeFilterOptions, L, PARAMATTHA_TILE_MAP, PARAMATTHA_TILES_170, } from "./synthesis-catalog.js?v=10e040af";
-import { computeActiveBonds, detectSynthesisMilestones, evaluateEdgeCompatibility, clampToBoard, findFreeSpawnSlot, findMagneticSnapCandidate, getClusterSpecsForInstance, TILE_HEIGHT, TILE_WIDTH, } from "./synthesis-engine.js?v=10e040af";
-import { AvataraSynthesisChallengeView } from "./synthesis-challenge-view.js?v=10e040af";
+import { CATEGORY_LABELS, filterCatalogTiles, getCascadeFilterOptions, L, PARAMATTHA_TILE_MAP, PARAMATTHA_TILES_170, } from "./synthesis-catalog.js?v=41fa79dd";
+import { computeActiveBonds, detectSynthesisMilestones, evaluateEdgeCompatibility, clampToBoard, findFreeSpawnSlot, findMagneticSnapCandidate, getClusterSpecsForInstance, TILE_HEIGHT, TILE_WIDTH, } from "./synthesis-engine.js?v=41fa79dd";
+import { AvataraSynthesisChallengeView } from "./synthesis-challenge-view.js?v=41fa79dd";
+import { createEmptyChallengeStats } from "./synthesis-challenge.js?v=41fa79dd";
 const COPY = {
     pt: {
         title: "Combinatória — Síntese Abhidhámmica (170 Realidades Últimas)",
@@ -358,7 +359,7 @@ export class AvataraSynthesisView {
         <div data-synth-challenge-host></div>
       </div>
     `;
-        this.challengeView.mount(container.querySelector("[data-synth-challenge-host]"), lang);
+        this.challengeView.mount(container.querySelector("[data-synth-challenge-host]"), lang, progress.challenge ?? createEmptyChallengeStats(), (next) => callbacks.onUpdateSynthesis({ ...progress, challenge: next }));
         this.wireModeSwitch(container, progress, lang, callbacks);
     }
     renderEdgePanelHtml(spec, lang, c) {
@@ -535,6 +536,7 @@ export class AvataraSynthesisView {
         ];
         this.selectedTileId = tileId;
         callbacks.onUpdateSynthesis({
+            ...progress,
             placedTiles: nextPlaced,
             discoveredRuleCodes: nextRules,
             discoveredMilestones: mergedMilestones,

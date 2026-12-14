@@ -30,6 +30,7 @@ import type {
   TileEdgeSide,
 } from "./synthesis-types.js";
 import { AvataraSynthesisChallengeView } from "./synthesis-challenge-view.js";
+import { createEmptyChallengeStats } from "./synthesis-challenge.js";
 import type { AvataraLang, LocalizedText } from "./types.js";
 
 export interface SynthesisViewCallbacks {
@@ -481,7 +482,12 @@ export class AvataraSynthesisView {
         <div data-synth-challenge-host></div>
       </div>
     `;
-    this.challengeView.mount(container.querySelector<HTMLElement>("[data-synth-challenge-host]")!, lang);
+    this.challengeView.mount(
+      container.querySelector<HTMLElement>("[data-synth-challenge-host]")!,
+      lang,
+      progress.challenge ?? createEmptyChallengeStats(),
+      (next) => callbacks.onUpdateSynthesis({ ...progress, challenge: next })
+    );
     this.wireModeSwitch(container, progress, lang, callbacks);
   }
 
@@ -711,6 +717,7 @@ export class AvataraSynthesisView {
 
     this.selectedTileId = tileId;
     callbacks.onUpdateSynthesis({
+      ...progress,
       placedTiles: nextPlaced,
       discoveredRuleCodes: nextRules,
       discoveredMilestones: mergedMilestones,
