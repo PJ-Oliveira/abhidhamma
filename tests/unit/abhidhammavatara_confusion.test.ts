@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import {
   isConfused,
@@ -17,6 +18,11 @@ import {
   tetradKeyForText,
 } from "../../src/abhidhammavatara/tetrad-engine.js";
 import {
+  clozeConfusionTarget,
+  typedConfusionTarget,
+  buildBossSession,
+  buildCheckpointSession,
+  CHECKPOINTS,
   buildDailySession,
   createEmptyVerseQuest,
   evaluateMeaning,
@@ -29,6 +35,7 @@ import type { ExerciseResult } from "../../src/abhidhammavatara/verse-quest-engi
 import type { VerseQuestProgress } from "../../src/abhidhammavatara/verse-quest-types.js";
 
 const T0 = new Date(2026, 0, 10, 12, 0, 0).getTime();
+const DAY = 86_400_000;
 const line = "Ekaṃ pādā, dve pādā.";
 const bank = parseVerseBank({
   schemaVersion: 1,
@@ -171,5 +178,90 @@ describe("four-criteria confusions", () => {
     for (let i = 1; i < s.length; i++) {
       expect(isConfused(progress.confusions, s[i - 1]!.key, s[i]!.key)).toBe(false);
     }
+  });
+});
+
+describe("confusable items in boss and checkpoint sessions", () => {
+  const realBank = parseVerseBank(JSON.parse(readFileSync("data/srs/abhidhammavatara_verses.json", "utf-8")))!;
+  const levelThree = (n: number) => ({ level: 3, intervalDays: 3, dueAt: T0 + DAY, lapses: 0, attempts: 3, correct: 3, lastAt: T0 });
+
+  it("does not put a confusable pair side by side in a boss session", () => {
+    const boss = bank.map((v) => v.n);
+    const progress = Object.fromEntries(boss.map((n) => [String(n), { ...levelThree(n), level: 1 }]));
+    const base = { ...createEmptyVerseQuest(T0), verses: progress };
+    const plain = buildBossSession(bank, base, 1, mulberry32(3));
+    const pair = [plain[0]!.verseN, plain[1]!.verseN];
+    const withLog = { ...base, confusions: { [pairKey(`verse:${pair[0]}`, `verse:${pair[1]}`)]: 1 } };
+    const s = buildBossSession(bank, withLog, 1, mulberry32(3));
+    expect(s).toHaveLength(plain.length);
+    for (let i = 1; i < s.length; i++) {
+      expect(new Set([s[i - 1]!.verseN, s[i]!.verseN])).not.toEqual(new Set(pair));
+    }
+  });
+
+  it("alternates levels 4 and 5 across the checkpoint session and keeps confusables apart", () => {
+    const cp = CHECKPOINTS[0]!;
+    const progress: VerseQuestProgress = {
+      ...createEmptyVerseQuest(T0),
+      verses: Object.fromEntries(realBank.map((v) => [String(v.n), levelThree(v.n)])),
+    };
+    const plain = buildCheckpointSession(realBank, progress, cp, mulberry32(11));
+    expect(plain.map((x) => x.level)).toEqual(plain.map((_, i) => (i % 2 === 0 ? 4 : 5)));
+    const pair = [plain[0]!.verseN, plain[1]!.verseN];
+    const withLog: VerseQuestProgress = { ...progress, confusions: { [pairKey(`verse:${pair[0]}`, `verse:${pair[1]}`)]: 1 } };
+    const s = buildCheckpointSession(realBank, withLog, cp, mulberry32(11));
+    expect(s).toHaveLength(plain.length);
+    expect(s.map((x) => x.level)).toEqual(s.map((_, i) => (i % 2 === 0 ? 4 : 5)));
+    for (let i = 1; i < s.length; i++) {
+      expect(new Set([s[i - 1]!.verseN, s[i]!.verseN])).not.toEqual(new Set(pair));
+    }
+  });
+});
+
+describe("confusions from cloze and typed answers", () => {
+  const verseWith = (n: number, chapter: number, text: string) => ({
+    n,
+    chapter,
+    lines: [text, "Dve tatiyā pādā."],
+    tr: { pt: "p", en: "e", es: "x" },
+  });
+  const small = [
+    verseWith(1, 1, "Ekaṃ dve tīṇi cattāri pañca"),
+    verseWith(2, 1, "Cha satta aṭṭha nava dasa"),
+    verseWith(3, 2, "Ekaṃ dve tīṇi cattāri pañca"),
+  ];
+  const cloze = (verseN: number, hidden: number[]) => ({ level: 2 as const, verseN, hidden, optionWords: [] });
+
+  it("finds the chapter verse that owns a wrong cloze word", () => {
+    // verse 1 hides word 0 ("Ekaṃ"); the learner picks "Cha", which belongs to verse 2 in the same chapter
+    expect(clozeConfusionTarget(small, cloze(1, [0]), ["Cha"])).toBe(2);
+  });
+
+  it("ignores right picks, words of the verse itself, and words from other chapters", () => {
+    expect(clozeConfusionTarget(small, cloze(1, [0]), ["Ekaṃ"])).toBeUndefined();
+    expect(clozeConfusionTarget(small, cloze(1, [0]), ["dve"])).toBeUndefined();
+    // "Cha" exists only in verse 2 (chapter 1); verse 3 is chapter 2, so no chapter-mate owns it
+    expect(clozeConfusionTarget(small, cloze(3, [0]), ["Cha"])).toBeUndefined();
+    expect(clozeConfusionTarget(small, cloze(1, [0]), ["zzz"])).toBeUndefined();
+    expect(clozeConfusionTarget(small, cloze(1, [0]), [])).toBeUndefined();
+    expect(clozeConfusionTarget(small, cloze(99, [0]), ["Cha"])).toBeUndefined();
+  });
+
+  it("finds the verse a typed answer really belongs to, needing three contiguous words", () => {
+    expect(typedConfusionTarget(small, 1, "Cha satta aṭṭha")).toBe(2);
+    expect(typedConfusionTarget(small, 1, "Ekaṃ dve tīṇi")).toBeUndefined();
+    expect(typedConfusionTarget(small, 1, "Cha satta")).toBeUndefined();
+    expect(typedConfusionTarget(small, 1, "tudo errado aqui")).toBeUndefined();
+    expect(typedConfusionTarget(small, 99, "Cha satta aṭṭha")).toBe(2);
+  });
+
+  it("records the confusion when a typed or cloze answer is wrong", () => {
+    const wrong: ExerciseResult = { passed: false, accuracy: 0.2, exact: false };
+    const out = recordVerseAnswer(small, createEmptyVerseQuest(T0), 1, 3, wrong, 0, T0, {
+      confidence: "guess",
+      ms: 900,
+      confusedWith: typedConfusionTarget(small, 1, "Cha satta aṭṭha")!,
+    });
+    expect(out.progress.confusions).toEqual({ "verse:1|verse:2": 1 });
   });
 });
