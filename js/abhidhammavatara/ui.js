@@ -1,12 +1,14 @@
-import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=10e040af";
-import { AvataraGameView } from "./game-view.js?v=10e040af";
-import { getAvataraStrings } from "./i18n.js?v=10e040af";
-import { avataraDatasetLoader } from "./loader.js?v=10e040af";
-import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=10e040af";
-import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=10e040af";
-import { AvataraStudyView } from "./study-view.js?v=10e040af";
-import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=10e040af";
-import { AvataraSynthesisView } from "./synthesis-view.js?v=10e040af";
+import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=2a347aa6";
+import { AvataraGameView } from "./game-view.js?v=2a347aa6";
+import { getAvataraStrings } from "./i18n.js?v=2a347aa6";
+import { avataraDatasetLoader } from "./loader.js?v=2a347aa6";
+import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=2a347aa6";
+import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=2a347aa6";
+import { AvataraStudyView } from "./study-view.js?v=2a347aa6";
+import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=2a347aa6";
+import { AvataraSynthesisView } from "./synthesis-view.js?v=2a347aa6";
+import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js?v=2a347aa6";
+import { AvataraVerseQuestView } from "./verse-quest-view.js?v=2a347aa6";
 function esc(s) {
     if (!s)
         return "";
@@ -23,6 +25,9 @@ export class AbhidhammavataraUI {
     studyView = new AvataraStudyView();
     gameView = new AvataraGameView();
     synthesisView = new AvataraSynthesisView();
+    verseQuestView = new AvataraVerseQuestView();
+    verseBank = null;
+    verseBankState = "idle";
     onRouteTabChange;
     lang;
     activeTab = "study";
@@ -57,6 +62,8 @@ export class AbhidhammavataraUI {
     }
     setTab(tab, notifyRoute = false) {
         this.activeTab = tab;
+        if (tab === "quest" && this.verseBankState === "failed")
+            this.verseBankState = "idle";
         if (notifyRoute) {
             this.onRouteTabChange?.(tab);
         }
@@ -89,6 +96,31 @@ export class AbhidhammavataraUI {
         this.progress = next;
         void this.store.save(next);
         this.render();
+    }
+    persistQuiet(next) {
+        this.progress = next;
+        void this.store.save(next);
+    }
+    ensureVerseBank() {
+        if (this.verseBank || this.verseBankState !== "idle")
+            return;
+        this.verseBankState = "loading";
+        void fetch("./data/srs/abhidhammavatara_verses.json")
+            .then((r) => (r.ok ? r.json() : Promise.reject(new Error("http"))))
+            .then((raw) => {
+            const bank = parseVerseBank(raw);
+            if (!bank)
+                throw new Error("schema");
+            this.verseBank = bank;
+            this.verseBankState = "idle";
+        })
+            .catch(() => {
+            this.verseBankState = "failed";
+        })
+            .finally(() => {
+            if (this.activeTab === "quest")
+                this.render();
+        });
     }
     render() {
         const s = getAvataraStrings(this.lang);
@@ -151,6 +183,9 @@ export class AbhidhammavataraUI {
           <button type="button" role="tab" class="av-tab-btn${this.activeTab === "game" ? " active" : ""}" aria-selected="${this.activeTab === "game" ? "true" : "false"}" data-av-tab="game">
             🎮 ${esc(s.tabGame)}
           </button>
+          <button type="button" role="tab" class="av-tab-btn${this.activeTab === "quest" ? " active" : ""}" aria-selected="${this.activeTab === "quest" ? "true" : "false"}" data-av-tab="quest">
+            🏆 ${esc(s.tabQuest)}
+          </button>
           <button type="button" role="tab" class="av-tab-btn${this.activeTab === "synthesis" ? " active" : ""}" aria-selected="${this.activeTab === "synthesis" ? "true" : "false"}" data-av-tab="synthesis">
             🧩 ${esc(s.tabSynthesis)}
           </button>
@@ -164,7 +199,7 @@ export class AbhidhammavataraUI {
         this.container.querySelectorAll("[data-av-tab]").forEach((btn) => {
             btn.addEventListener("click", () => {
                 const raw = btn.dataset.avTab;
-                const nextTab = raw === "game" ? "game" : raw === "synthesis" ? "synthesis" : "study";
+                const nextTab = raw === "game" ? "game" : raw === "synthesis" ? "synthesis" : raw === "quest" ? "quest" : "study";
                 this.statusToast = null;
                 this.setTab(nextTab, true);
             });
@@ -213,6 +248,13 @@ export class AbhidhammavataraUI {
                     void this.store.save(next);
                 },
             });
+        }
+        else if (this.activeTab === "quest") {
+            this.ensureVerseBank();
+            const labels = {};
+            for (const ch of dataset.chapters)
+                labels[ch.chapter] = `${ch.chapter}. ${ch.paliSubhead}`;
+            this.verseQuestView.render(bodyMount, this.progress.verseQuest ?? createEmptyVerseQuest(), this.lang, { onUpdate: (next) => this.persistQuiet({ ...this.progress, verseQuest: next }) }, { bank: this.verseBank, loadFailed: this.verseBankState === "failed", chapterLabels: labels });
         }
         else {
             const synthState = this.progress.synthesis ?? createEmptySynthesisProgress();

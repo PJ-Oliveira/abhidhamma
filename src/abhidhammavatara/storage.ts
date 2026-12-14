@@ -1,5 +1,7 @@
 import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js";
+import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js";
 import { createEmptySynthesisProgress } from "./synthesis-engine.js";
+import { mergeVerseQuest, sanitizeVerseQuest } from "./verse-quest-engine.js";
 import type {
   AvataraSynthesisProgress,
   CompatibilityRuleCode,
@@ -128,6 +130,7 @@ function sanitizeSynthesisProgress(raw: unknown): AvataraSynthesisProgress {
     discoveredMilestones,
     validBondsFormed: Math.max(0, Math.floor(finiteNum(obj.validBondsFormed))),
     invalidAttempts: Math.max(0, Math.floor(finiteNum(obj.invalidAttempts))),
+    ...(obj.challenge !== undefined ? { challenge: sanitizeChallengeStats(obj.challenge) } : {}),
   };
 }
 
@@ -282,6 +285,7 @@ export function normalizeAvataraProgress(raw: unknown): AvataraProgressSnapshot 
       recentSessions: recentSessions.slice(0, MAX_RECENT_SESSIONS),
     },
     synthesis: sanitizeSynthesisProgress(obj.synthesis),
+    ...(obj.verseQuest !== undefined ? { verseQuest: sanitizeVerseQuest(obj.verseQuest) } : {}),
   };
 }
 
@@ -403,6 +407,16 @@ export function mergeAvataraProgress(
     discoveredMilestones: [...new Set([...synthA.discoveredMilestones, ...synthB.discoveredMilestones])],
     validBondsFormed: Math.max(synthA.validBondsFormed, synthB.validBondsFormed),
     invalidAttempts: Math.max(synthA.invalidAttempts, synthB.invalidAttempts),
+    ...(synthA.challenge || synthB.challenge
+      ? {
+          challenge:
+            synthA.challenge && synthB.challenge
+              ? a.updatedAt >= b.updatedAt
+                ? mergeChallengeStats(synthA.challenge, synthB.challenge)
+                : mergeChallengeStats(synthB.challenge, synthA.challenge)
+              : (synthA.challenge ?? synthB.challenge)!,
+        }
+      : {}),
   };
 
   return {
@@ -420,6 +434,16 @@ export function mergeAvataraProgress(
       recentSessions,
     },
     synthesis: mergedSynthesis,
+    ...(a.verseQuest || b.verseQuest
+      ? {
+          verseQuest:
+            a.verseQuest && b.verseQuest
+              ? a.updatedAt >= b.updatedAt
+                ? mergeVerseQuest(a.verseQuest, b.verseQuest)
+                : mergeVerseQuest(b.verseQuest, a.verseQuest)
+              : (a.verseQuest ?? b.verseQuest)!,
+        }
+      : {}),
   };
 }
 

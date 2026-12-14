@@ -169,10 +169,27 @@ export type DiscoveryMilestoneId =
   | "milestone_dasaka_kalapa"
   | "milestone_complete_cittuppada";
 
+export type ChallengeKindId = "concomitance" | "pair" | "classify";
+export const CHALLENGE_KINDS: readonly ChallengeKindId[] = ["concomitance", "pair", "classify"];
+
+export interface ChallengeKindStats {
+  readonly answered: number;
+  readonly correct: number;
+  readonly score: number;
+}
+
+/** Persisted scoreboard of the Challenge mode (survives reloads, backups and merges). */
+export interface ChallengeStats {
+  readonly streak: number;
+  readonly bestStreak: number;
+  readonly kinds: Readonly<Record<ChallengeKindId, ChallengeKindStats>>;
+}
+
 export interface AvataraSynthesisProgress {
   readonly placedTiles: readonly PlacedCanvasTile[];
   readonly discoveredRuleCodes: readonly CompatibilityRuleCode[];
   readonly discoveredMilestones: readonly DiscoveryMilestoneId[];
   readonly validBondsFormed: number;
   readonly invalidAttempts: number;
+  readonly challenge?: ChallengeStats;
 }
