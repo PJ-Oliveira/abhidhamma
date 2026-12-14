@@ -62,3 +62,14 @@ Found and fixed in this phase
 * **First block did not fit a 320 px phone canvas** → `+ Canvas` auto-fits zoom (min 65 %).
 * **Tap targets under 24 px** (remove ×, Hide, + Canvas) → 24 px minimum.
 * Clipped text in dense blocks after the larger × → tuned gloss/pali clamps.
+
+## Phase 3 — Challenge mode (learning games, step 2 of the study plan)
+
+New `Study mode` switch on the Synthesis tab: **Free canvas | Challenge mode**.
+* `synthesis-challenge.ts` (engine) + `synthesis-challenge-view.ts` (UI). All answer keys are computed by the same
+  `evaluateEdgeCompatibility` that judges the canvas, so quiz and doctrine can never disagree.
+* **Concomitance (sampayoga, Ch. 2–3):** a random citta of the 89; tick which of 8 cetasikas can co-arise. Per-option explanation from the engine; score 100 = perfect, wrong picks cancel right ones.
+* **Border match (Ch. 3, 10, 11):** two touching borders (Pāli label shown) → compatible or not; verdict + rule explained. Balanced ≈50/50, covers ≥7 of the 13 rule codes incl. Nibbāna and nāma × rūpa.
+* Session score / streak / best streak / answered. **Not persisted yet** (kept in memory) — persisting would need a storage-schema change.
+* Tests: `abhidhammavatara_synthesis_challenge.test.ts` (400/500-seed invariants, scoring, degenerate RNG, view flows in pt/en/es) and 3 languages × 8 sizes + axe + keyboard in the Playwright suite. All 5+2 `synthesis-*.ts` files at 100 %.
+* Found while building: mode-switch buttons measured mid-transition by axe (contrast) → `transition: none`, explicit `.is-active:hover`.
