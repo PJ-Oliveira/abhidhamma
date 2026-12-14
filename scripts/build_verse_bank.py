@@ -44,14 +44,22 @@ def main() -> int:
             if n < last:
                 break  # appended treatises restart the numbering
             pending, last = n, n
+            verses.append({"n": n, "c": chapter_of(n), "_src": [], "_t": {k: [] for k in ("pt", "en", "es")}})
         elif r["rend"] == "gatha" and pending is not None:
-            verses.append({
-                "n": pending,
-                "c": chapter_of(pending),
-                "p": lines(r["pali"]),
-                "t": {k: clean(r.get(k, "")) for k in ("pt", "en", "es")},
-            })
-            pending = None
+            # a verse can span several source segments (e.g. v. 1033): keep them all, in order
+            cur = verses[-1]
+            cur["_src"].append(r["pali"])
+            for k in ("pt", "en", "es"):
+                cur["_t"][k].append(clean(r.get(k, "")))
+    verses = [
+        {
+            "n": v["n"],
+            "c": v["c"],
+            "p": lines(" </p><p> ".join(v["_src"])),
+            "t": {k: " ".join(x for x in v["_t"][k] if x) for k in ("pt", "en", "es")},
+        }
+        for v in verses
+    ]
     out = {"schemaVersion": 1, "work": "abhidhammavatara", "count": len(verses), "verses": verses}
     dest = ROOT / "data/srs/abhidhammavatara_verses.json"
     dest.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
