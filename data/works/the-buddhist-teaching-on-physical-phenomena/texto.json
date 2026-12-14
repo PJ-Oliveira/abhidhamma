@@ -2505,10 +2505,16 @@
     "id": 300,
     "rend": "bodytext",
     "paranum": null,
-    "pali": "When we notice decay of our teeth, wrinkles of the skin and grey-ing of our hairs, decay is obvious. However, we should remember that each rūpa that arises is susceptible to decay, that it will fall away completely. As to impermanence, aniccatā, the “Visuddhimagga” (Ch XIV, 69) states about it as follows2 :",
+    "pali": "When we notice decay of our teeth, wrinkles of the skin and grey-ing of our hairs, decay is obvious. However, we should remember that each rūpa that arises is susceptible to decay, that it will fall away completely. As to impermanence, aniccatā, the “Visuddhimagga” (Ch XIV, 69) states about it as follows<sup class=\"var-note\" data-note=\"0\">1</sup> :",
     "pt": "Quando notamos a decadência dos nossos dentes, rugas na pele e o aspecto grisalho dos nossos cabelos, a decadência é óbvia. No entanto, devemos lembrar-nos de que cada rūpa que surge é suscetível à decadência, que perecerá completamente. Quanto à impermanência, aniccatā, o \"Visuddhimagga\" (Cap. XIV, 69) afirma sobre isso o seguinte2:",
     "en": "",
-    "es": "Cuando notamos la decadencia de nuestros dientes, arrugas en la piel y el aspecto grisáceo de nuestros cabellos, la decadencia es obvia. Sin embargo, debemos recordar que cada rūpa que surge es susceptible a la decadencia, que perecerá completamente. En cuanto a la impermanencia, aniccatā, el \"Visuddhimagga\" (Cap. XIV, 69) afirma sobre eso lo siguiente2:"
+    "es": "Cuando notamos la decadencia de nuestros dientes, arrugas en la piel y el aspecto grisáceo de nuestros cabellos, la decadencia es obvia. Sin embargo, debemos recordar que cada rūpa que surge es susceptible a la decadencia, que perecerá completamente. En cuanto a la impermanencia, aniccatā, el \"Visuddhimagga\" (Cap. XIV, 69) afirma sobre eso lo siguiente2:",
+    "notes": [
+      "Ver Dhammasaṅgaṇī §645 e Atthasālinī, II, Livro II, Parte I, Cap. II, 328."
+    ],
+    "notes_es": [
+      "Ver Dhammasaṅgaṇī §645 y Atthasālinī, II, Libro II, Parte I, Cap. II, 328."
+    ]
   },
   {
     "id": 301,
@@ -2532,19 +2538,19 @@
     "id": 303,
     "rend": "bodytext",
     "paranum": null,
-    "pali": "“ It is said that its function is to make (material instances) subside, since this (impermanence) causes the 2 See Dhammasangani §645 and Atthasālinī, II, Book II, Part I, Ch II, 328 .",
-    "pt": "\"Diz-se que a sua função é fazer diminuir (instâncias materiais), uma vez que isto (impermanência) causa o 2 Ver Dhammasaṅgaṇī §645 e Atthasālinī, II, Livro II, Parte I, Cap. II, 328.",
+    "pali": "“ It is said that its function is to make (material instances) subside, since this (impermanence) causes the materiality that has reached (the moments of) presence as it were to",
+    "pt": "\"Diz-se que a sua função é fazer diminuir (instâncias materiais), uma vez que isto (impermanência) causa a materialidade que atingiu (os momentos da) presença, como que para",
     "en": "",
-    "es": "\"Se dice que su función es hacer disminuir (instancias materiales), una vez que esto (impermanencia) causa el 2 Ver Dhammasaṅgaṇī §645 y Atthasālinī, II, Libro II, Parte I, Cap. II, 328."
+    "es": "\"Se dice que su función es hacer disminuir (instancias materiales), una vez que esto (impermanencia) causa la materialidad que alcanzó (los momentos de la) presencia, como para"
   },
   {
     "id": 304,
     "rend": "bodytext",
     "paranum": null,
     "pali": "materiality that has reached (the moments of) presence as it were to subside. And since this (impermanence), because of the state of dissolution of material phenomena, should be regarded as destruction and fall, it is said that it is manifested as destruction and fall.”",
-    "pt": "que a materialidade que atingiu (os momentos da) presença diminuísse, por assim dizer. E uma vez que esta (impermanência), devido ao estado de dissolução das realidades materiais, deve ser considerada como destruição e perecimento, diz-se que se manifesta como destruição e perecimento.\"",
+    "pt": "diminuir, por assim dizer. E uma vez que esta (impermanência), devido ao estado de dissolução das realidades materiais, deve ser considerada como destruição e perecimento, diz-se que se manifesta como destruição e perecimento.\"",
     "en": "",
-    "es": "que la materialidad que alcanzó (los momentos de la) presencia disminuya, por así decirlo. Y una vez que esta (impermanencia), debido al estado de disolución de las realidades materiales, debe ser considerada como destrucción y perecimiento, se dice que se manifiesta como destrucción y perecimiento.\""
+    "es": "disminuya, por así decirlo. Y una vez que esta (impermanencia), debido al estado de disolución de las realidades materiales, debe ser considerada como destrucción y perecimiento, se dice que se manifiesta como destrucción y perecimiento.\""
   },
   {
     "id": 305,
