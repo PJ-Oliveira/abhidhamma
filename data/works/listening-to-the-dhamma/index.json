@@ -1,0 +1,72 @@
+{
+  "id": "listening-to-the-dhamma",
+  "title": "Listening to the Dhamma",
+  "parts": {
+    "texto": {
+      "label": "Text",
+      "files": [
+        "texto__0.json",
+        "texto__1.json",
+        "texto__2.json"
+      ],
+      "toc": [
+        {
+          "id": 2,
+          "rend": "subhead",
+          "text": "Nina van Gorkom"
+        },
+        {
+          "id": 4,
+          "rend": "subhead",
+          "text": "There is no Self"
+        },
+        {
+          "id": 8,
+          "rend": "chapter",
+          "text": "Introduction"
+        },
+        {
+          "id": 13,
+          "rend": "chapter",
+          "text": "Chapter 1 — The Value of Listening"
+        },
+        {
+          "id": 39,
+          "rend": "chapter",
+          "text": "Chapter 2 — The Meaning of Dhamma"
+        },
+        {
+          "id": 75,
+          "rend": "chapter",
+          "text": "Chapter 3 — The Development of Satipaṭṭhāna"
+        },
+        {
+          "id": 95,
+          "rend": "chapter",
+          "text": "Chapter 4 — The Stages of Insight"
+        },
+        {
+          "id": 129,
+          "rend": "chapter",
+          "text": "Chapter 5 — The Objects of Insight"
+        },
+        {
+          "id": 166,
+          "rend": "chapter",
+          "text": "Chapter 6 — The Eradication of Defilements"
+        },
+        {
+          "id": 211,
+          "rend": "chapter",
+          "text": "Chapter 7 — The Perfections"
+        }
+      ],
+      "count": 241,
+      "chunkStarts": [
+        1,
+        101,
+        201
+      ]
+    }
+  }
+}

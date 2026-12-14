@@ -1,0 +1,50 @@
+{
+  "id": "alone-with-dhamma",
+  "title": "Alone with Dhamma",
+  "parts": {
+    "texto": {
+      "label": "Text",
+      "files": [
+        "texto__0.json",
+        "texto__1.json"
+      ],
+      "toc": [
+        {
+          "id": 2,
+          "rend": "subhead",
+          "text": "Nina van Gorkom"
+        },
+        {
+          "id": 4,
+          "rend": "subhead",
+          "text": "Pilgrimage in India, October 2005"
+        },
+        {
+          "id": 5,
+          "rend": "chapter",
+          "text": "Chapter 1 — Alone with Dhamma"
+        },
+        {
+          "id": 47,
+          "rend": "chapter",
+          "text": "Chapter 2 — Remembrance of the Dhamma"
+        },
+        {
+          "id": 99,
+          "rend": "chapter",
+          "text": "Chapter 3 — Samatha and Vipassanā"
+        },
+        {
+          "id": 151,
+          "rend": "chapter",
+          "text": "Chapter 4 — The Present Moment"
+        }
+      ],
+      "count": 198,
+      "chunkStarts": [
+        1,
+        101
+      ]
+    }
+  }
+}

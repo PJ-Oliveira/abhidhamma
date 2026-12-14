@@ -1,0 +1,902 @@
+[
+ {
+  "id": 1,
+  "rend": "book",
+  "paranum": null,
+  "pali": "Listening to the Dhamma",
+  "pt": "Ouvindo o Dhamma",
+  "en": "",
+  "es": "Escuchando el Dhamma"
+ },
+ {
+  "id": 2,
+  "rend": "subhead",
+  "paranum": null,
+  "pali": "Nina van Gorkom",
+  "pt": "Nina van Gorkom",
+  "en": "",
+  "es": "Nina van Gorkom"
+ },
+ {
+  "id": 3,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Listening to the Dhamma",
+  "pt": "Ouvindo o Dhamma",
+  "en": "",
+  "es": "Escuchando el Dhamma"
+ },
+ {
+  "id": 4,
+  "rend": "subhead",
+  "paranum": null,
+  "pali": "There is no Self",
+  "pt": "Não há eu",
+  "en": "",
+  "es": "No hay yo"
+ },
+ {
+  "id": 5,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "This file is a compilation of the English text published online by Wisdom Library at wisdomlib.org (article “Listening to the Dhamma”). The wording is Nina van Gorkom’s. Layout, headings, and this source note were added for easier reading and offline study.",
+  "pt": "Este arquivo é uma compilação do texto em inglês publicado online pela Wisdom Library, em wisdomlib.org (artigo “Listening to the Dhamma”). O texto é de Nina van Gorkom. O layout, os títulos e esta nota sobre a fonte foram acrescentados para facilitar a leitura e o estudo offline.",
+  "en": "",
+  "es": "Este archivo es una compilación del texto en inglés publicado en línea por Wisdom Library, en wisdomlib.org (artículo “Listening to the Dhamma”). El texto es de Nina van Gorkom. El diseño, los títulos y esta nota sobre la fuente se añadieron para facilitar la lectura y el estudio sin conexión."
+ },
+ {
+  "id": 6,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "The book is a report of five days of Dhamma discussions in northern Thailand, organised by the Dhamma Study and Propagation Foundation, with Acharn Sujin Boriharnwanaket as principal teacher. Nina van Gorkom elaborated the discussions and added passages from the Pāli scriptures and from Acharn Sujin’s talks.",
+  "pt": "O livro é um relato de cinco dias de discussões sobre o Dhamma no norte da Tailândia, organizadas pela Dhamma Study and Propagation Foundation, tendo Acharn Sujin Boriharnwanaket como professora principal. Nina van Gorkom elaborou as discussões e acrescentou passagens das escrituras em pāli e das palestras de Acharn Sujin.",
+  "en": "",
+  "es": "El libro es un relato de cinco días de debates sobre el Dhamma en el norte de Tailandia, organizados por la Dhamma Study and Propagation Foundation, con Acharn Sujin Boriharnwanaket como maestra principal. Nina van Gorkom elaboró los debates y añadió pasajes de las escrituras en pāli y de las charlas de Acharn Sujin."
+ },
+ {
+  "id": 7,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Source pages used: Introduction and Chapters 1–7 on wisdomlib.org. Copyright remains with the author. This compilation is for personal study.",
+  "pt": "Páginas-fonte utilizadas: Introdução e Capítulos 1 a 7, em wisdomlib.org. Os direitos autorais permanecem com a autora. Esta compilação destina-se ao estudo pessoal.",
+  "en": "",
+  "es": "Páginas fuente utilizadas: Introducción y Capítulos 1 a 7, en wisdomlib.org. Los derechos de autor permanecen con la autora. Esta compilación es para estudio personal."
+ },
+ {
+  "id": 8,
+  "rend": "chapter",
+  "paranum": null,
+  "pali": "Introduction",
+  "pt": "Introdução",
+  "en": "",
+  "es": "Introducción"
+ },
+ {
+  "id": 9,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "December 1998",
+  "pt": "Dezembro de 1998",
+  "en": "",
+  "es": "Diciembre de 1998"
+ },
+ {
+  "id": 10,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "This is a report of the discussions on Buddhism which took place for five days in the North of Thailand. These sessions were organised by the Dhamma Study and Propagation Foundation, an association formed by lay people in Thailand, with the aim of encouraging the study of Buddhism according to the Pali Scriptures. They have radio programs daily throughout Thailand, and they publish and distribute books and tapes. Acharn Sujin Boriharnwanaket is the principal teacher of the Foundation and she discusses with endless patience questions from monks and laypeople alike. Acharn Sujin inspires everybody with her deep knowledge and Understanding; she exhorts people to develop understanding of all that is real and that appears at the present moment.",
+  "pt": "Este é um relato das discussões sobre o budismo que ocorreram durante cinco dias no norte da Tailândia. As sessões foram organizadas pela Dhamma Study and Propagation Foundation, uma associação formada por leigos na Tailândia, com o objetivo de incentivar o estudo do budismo segundo as escrituras em pāli. A Fundação mantém programas de rádio diários em toda a Tailândia e publica e distribui livros e fitas. Acharn Sujin Boriharnwanaket é a principal professora da Fundação e responde, com paciência inesgotável, às perguntas de monges e leigos. Acharn Sujin inspira a todos com seu profundo conhecimento e compreensão; ela exorta as pessoas a desenvolver a compreensão de tudo o que é real e aparece no momento presente.",
+  "en": "",
+  "es": "Este es un relato de las discusiones sobre el budismo que tuvieron lugar durante cinco días en el norte de Tailandia. Las sesiones fueron organizadas por la Dhamma Study and Propagation Foundation, una asociación formada por laicos en Tailandia, con el objetivo de fomentar el estudio del budismo según las escrituras en pāli. La Fundación mantiene programas de radio diarios en toda Tailandia y publica y distribuye libros y cintas. Acharn Sujin Boriharnwanaket es la principal maestra de la Fundación y responde con una paciencia inagotable a las preguntas de monjes y laicos por igual. Acharn Sujin inspira a todos con su profundo conocimiento y comprensión; exhorta a las personas a desarrollar la comprensión de todo lo que es real y aparece en el momento presente."
+ },
+ {
+  "id": 11,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "The Foundation holds now and then sessions with discussions outside Bangkok so that people who live in the provinces can take part in them. Khun Sukol Kalyanamit had organized this trip to the North of Thailand and he greatly contributed to it that our stay in the different places was very agreeable. Acharn Somphon Srivarathit and Acharn Santi Phantha Keong-Amon who are both experts in Pali assisted Acharn Sujin in explaining the Dhamma and answering questions. Acharn Somphon translates commentaries from Pali into Thai.",
+  "pt": "A Fundação realiza, de tempos em tempos, sessões de discussão fora de Bangkok, para que as pessoas que vivem nas províncias possam delas participar. Khun Sukol Kalyanamit organizou esta viagem ao norte da Tailândia e contribuiu muito para que nossa estadia nos diferentes lugares fosse agradável. Acharn Somphon Srivarathit e Acharn Santi Phantha Keong-Amon, ambos especialistas em pāli, auxiliaram Acharn Sujin na explicação do Dhamma e na resposta às perguntas. Acharn Somphon traduz comentários do pāli para o tailandês.",
+  "en": "",
+  "es": "La Fundación organiza de vez en cuando sesiones de debate fuera de Bangkok, para que las personas que viven en las provincias puedan participar. Khun Sukol Kalyanamit organizó este viaje al norte de Tailandia y contribuyó mucho a que nuestra estancia en los distintos lugares fuera agradable. Acharn Somphon Srivarathit y Acharn Santi Phantha Keong-Amon, ambos expertos en pāli, asistieron a Acharn Sujin en la explicación del Dhamma y en la respuesta a las preguntas. Acharn Somphon traduce del pāli al tailandés los comentarios."
+ },
+ {
+  "id": 12,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "For the writing of this report I elaborated on the topics of the discussions, and I also used Acharn Sujin's radio programs and tapes. I added suitable texts from the Scriptures.",
+  "pt": "Para escrever este relato, elaborei os temas das discussões e também utilizei os programas de rádio e as fitas de Acharn Sujin. Acrescentei textos adequados das escrituras.",
+  "en": "",
+  "es": "Para escribir este relato, desarrollé los temas de los debates y también utilicé los programas de radio y las cintas de Acharn Sujin. Añadí textos adecuados de las escrituras."
+ },
+ {
+  "id": 13,
+  "rend": "chapter",
+  "paranum": null,
+  "pali": "Chapter 1 — The Value of Listening",
+  "pt": "Capítulo 1 — O valor de ouvir",
+  "en": "",
+  "es": "Capítulo 1 — El valor de escuchar"
+ },
+ {
+  "id": 14,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "The value of listening to the Dhamma was one of the main themes of our Dhamma sessions in the North of Thailand. We had heard before about the benefit of listening, but this time we gained more confidence in its value.",
+  "pt": "O valor de ouvir o Dhamma foi um dos temas principais de nossas sessões de Dhamma no norte da Tailândia. Já tínhamos ouvido falar do benefício de ouvir, mas desta vez ganhamos mais confiança em seu valor.",
+  "en": "",
+  "es": "El valor de escuchar el Dhamma fue uno de los temas principales de nuestras sesiones de Dhamma en el norte de Tailandia. Ya habíamos oído hablar del beneficio de escuchar, pero esta vez ganamos más confianza en su valor."
+ },
+ {
+  "id": 15,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "The Buddha, during his past lives as Bodhisattas, listened to former Buddhas and considered what they taught. In his last life he penetrated the true nature of all that is real and attained Buddhahood. He taught the truth to his disciples who listened to him, who developed understanding of what is real and attained enlightenment. Today we can still listen to the Dhamma. The Dhamma is subtle, difficult to grasp, and therefore we have to listen again and again, we have to consider carefully each word of the teachings. By listening we learn what we did not know before, we learn what is true in the ultimate sense and what is true merely in conventional sense. Before we listened to the Buddha's teachings we took it for granted that there are people, that there is \"my body\", \"my mind\", but what we take for a person or self are only mental phenomena, nama, and physical phenomena, rupa, which are impermanent and not self. A person is real in the conventional sense, but nama and rupa are real in the ultimate sense. It is difficult to accept that there is no self, but the truth can be verified by developing understanding of nama and rupa, the realities in and around ourselves. We have to listen a great deal, investigate what we hear, and ponder over it, so that ignorance of nama and rupa can be eliminated. The goal of listening to the Dhamma is detachment from the idea of self.",
+  "pt": "O Buda, em suas vidas passadas como Bodhisatta, ouviu os Budas anteriores e considerou o que eles ensinaram. Em sua última vida, ele penetrou a verdadeira natureza de tudo o que é real e alcançou a Budeidade. Ensinou a verdade a seus discípulos, que o ouviram, desenvolveram a compreensão do que é real e alcançaram a iluminação. Hoje ainda podemos ouvir o Dhamma. O Dhamma é sutil, difícil de apreender, e por isso temos de ouvir uma e outra vez, temos de considerar cuidadosamente cada palavra dos ensinamentos. Ao ouvir, aprendemos o que não sabíamos antes: aprendemos o que é verdadeiro no sentido último e o que é verdadeiro apenas no sentido convencional. Antes de ouvir os ensinamentos do Buda, tomávamos como certo que há pessoas, que há “meu corpo”, “minha mente”; mas o que tomamos por uma pessoa ou por um eu são apenas realidades mentais, nāma, e realidades físicas, rūpa, que são impermanentes e não são eu. Uma pessoa é real no sentido convencional, mas nāma e rūpa são reais no sentido último. É difícil aceitar que não há eu, mas a verdade pode ser comprovada desenvolvendo a compreensão de nāma e rūpa, as realidades dentro e ao redor de nós. Temos de ouvir muito, investigar o que ouvimos e refletir sobre isso, para que a ignorância de nāma e rūpa possa ser eliminada. A meta de ouvir o Dhamma é o desapego da ideia de eu.",
+  "en": "",
+  "es": "El Buda, en sus vidas pasadas como Bodhisatta, escuchó a los Budas anteriores y consideró lo que enseñaron. En su última vida penetró la verdadera naturaleza de todo lo que es real y alcanzó la Budeidad. Enseñó la verdad a sus discípulos, que lo escucharon, desarrollaron la comprensión de lo que es real y alcanzaron la iluminación. Hoy todavía podemos escuchar el Dhamma. El Dhamma es sutil, difícil de captar, y por eso tenemos que escuchar una y otra vez, tenemos que considerar cuidadosamente cada palabra de las enseñanzas. Al escuchar aprendemos lo que no sabíamos antes: aprendemos qué es verdadero en sentido último y qué es verdadero solo en sentido convencional. Antes de escuchar las enseñanzas del Buda, dábamos por sentado que hay personas, que existe “mi cuerpo”, “mi mente”; pero lo que tomamos por una persona o por un yo son solo realidades mentales, nāma, y realidades físicas, rūpa, que son impermanentes y no son yo. Una persona es real en sentido convencional, pero nāma y rūpa son reales en sentido último. Es difícil aceptar que no hay yo, pero la verdad puede comprobarse desarrollando la comprensión de nāma y rūpa, las realidades dentro y alrededor de nosotros. Tenemos que escuchar mucho, investigar lo que oímos y reflexionar sobre ello, para que se pueda eliminar la ignorancia de nāma y rūpa. La meta de escuchar el Dhamma es el desapego de la idea de yo."
+ },
+ {
+  "id": 16,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "We read in the \"Kindred Sayings\" (IV, Salayatana Vagga, Kindred Saying on Sense, Second Fifty, Ch 2, 69, Upasena):",
+  "pt": "Lemos nas “Palavras Conexas” (Salāyatana Vagga, Sobre os Sentidos, Segunda Cinquentena, Cap. II, 69, Upasena):",
+  "en": "",
+  "es": "Leemos en las “Palabras Conexas” (Salāyatana Vagga, Sobre los Sentidos, Segunda Cincuentena, Cap. II, 69, Upasena):"
+ },
+ {
+  "id": 17,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Once the venerable Sariputta and the venerable Upasena were staying near Rajagaha in Cool Grove, at Snakeshood Grotto.",
+  "pt": "Certa vez, o venerável Sāriputta e o venerável Upasena estavam hospedados perto de Rājagaha, no Bosque Fresco, na Gruta da Cabeça de Serpente.",
+  "en": "",
+  "es": "En una ocasión, el venerable Sāriputta y el venerable Upasena se alojaban cerca de Rājagaha, en el Bosque Fresco, en la Gruta de la Cabeza de Serpiente."
+ },
+ {
+  "id": 18,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Now at that time a snake had fallen on the venerable Upasena's body. Then the venerable Upasena called to the monks, saying: \"Come here, friends, lift this body of mine on to a couch and take it outside before it be scattered here and now, just like a handful of chaff.\"",
+  "pt": "Naquela época, uma serpente havia caído sobre o corpo do venerável Upasena. Então o venerável Upasena chamou os monges, dizendo: “Venham aqui, amigos, levantem este meu corpo, coloquem-no numa maca e levem-no para fora, antes que ele se desfaça aqui e agora, como um punhado de palha.”",
+  "en": "",
+  "es": "En aquel momento, una serpiente había caído sobre el cuerpo del venerable Upasena. Entonces el venerable Upasena llamó a los monjes, diciendo: “Vengan aquí, amigos, levanten este cuerpo mío, pónganlo en una camilla y llévenlo afuera, antes de que se deshaga aquí y ahora, como un puñado de paja.”"
+ },
+ {
+  "id": 19,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "At these words the venerable Sariputta said to the venerable Upasena: \"But we see no change in the venerable Upasena body, no change for the worse in his faculties.\"",
+  "pt": "Diante dessas palavras, o venerável Sāriputta disse ao venerável Upasena: “Mas não vemos mudança no corpo do venerável Upasena, nenhuma mudança para pior em suas faculdades.”",
+  "en": "",
+  "es": "Ante estas palabras, el venerable Sāriputta dijo al venerable Upasena: “Pero no vemos ningún cambio en el cuerpo del venerable Upasena, ningún cambio para peor en sus facultades.”"
+ },
+ {
+  "id": 20,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Then the venerable Upasena repeated what he had said, adding: \"Friend Sariputta, he who should think, I am the eye, the eye is mine, or I am the tongue, the tongue is mine, or I am the mind, the mind is mine,- in him there would be a change in his body, there would be a change for the worse in his faculties. But I, friend, have no such ideas. How then could there be any change in my body, any change for the worse in my faculties?\"",
+  "pt": "Então o venerável Upasena repetiu o que havia dito, acrescentando: “Amigo Sāriputta, quem pensasse: ‘Eu sou o olho, o olho é meu’, ou ‘Eu sou a língua, a língua é minha’, ou ‘Eu sou a mente, a mente é minha’ — nele haveria mudança em seu corpo, haveria mudança para pior em suas faculdades. Mas eu, amigo, não tenho essas ideias. Como poderia haver, então, qualquer mudança em meu corpo, qualquer mudança para pior em minhas faculdades?”",
+  "en": "",
+  "es": "Entonces el venerable Upasena repitió lo que había dicho, añadiendo: “Amigo Sāriputta, quien pensara: ‘Soy el ojo, el ojo es mío’, o ‘Soy la lengua, la lengua es mía’, o ‘Soy la mente, la mente es mía’, en él habría un cambio en su cuerpo, habría un cambio para peor en sus facultades. Pero yo, amigo, no tengo esas ideas. ¿Cómo podría haber, entonces, algún cambio en mi cuerpo, algún cambio para peor en mis facultades?”"
+ },
+ {
+  "id": 21,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Now the venerable Upasena had long since quelled the lurking tendencies that make for \"I\" and \"mine\". Therefore the venerable Upasena had no such ideas as, \"I am the eye, the eye is mine,\" or \"I am the tongue, the tongue is mine,\" or \"I am the mind, the mind is mine.\"",
+  "pt": "Ora, o venerável Upasena havia muito tempo tinha dissipado as tendências latentes que dão origem ao “eu” e ao “meu”. Por isso o venerável Upasena não tinha ideias como: “Eu sou o olho, o olho é meu”, ou “Eu sou a língua, a língua é minha”, ou “Eu sou a mente, a mente é minha”.",
+  "en": "",
+  "es": "Ahora bien, el venerable Upasena había superado hacía mucho tiempo las tendencias latentes que dan origen al “yo” y lo “mío”. Por eso el venerable Upasena no tenía ideas como: “Soy el ojo, el ojo es mío”, o “Soy la lengua, la lengua es mía”, o “Soy la mente, la mente es mía”."
+ },
+ {
+  "id": 22,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "So those monks put the venerable Upasena body on a couch and bore it outside. And the venerable Upasena body there and then was scattered just like a handful of chaff.",
+  "pt": "Então aqueles monges colocaram o corpo do venerável Upasena numa maca e o levaram para fora. E o corpo do venerável Upasena, ali mesmo, desfez-se como um punhado de palha.",
+  "en": "",
+  "es": "Entonces aquellos monjes pusieron el cuerpo del venerable Upasena en una camilla y lo llevaron afuera. Y el cuerpo del venerable Upasena, allí mismo, se deshizo como un puñado de paja."
+ },
+ {
+  "id": 23,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Upasena had listened to the Buddha's teaching and developed right understanding of nama and rupa so that attachment to the \"self\" could be completely eradicated. What we call dying occurs at each moment: the body consists of rupas which arise and then fall away very rapidly. Rupas which have fallen away are replaced by new ones and therefore we do not notice that rupas are impermanent. Even so what we call mind are namas which arise and fall away. We may think of the fact that everything in life is impermanent, but this is not the direct realisation of the truth of impermanence. The Buddha taught the way to develop the understanding which can penetrate the truth of impermanence, the arising and falling away of nama and rupa. The development of this understanding will take a long time, it may take many lives. However, the development of understanding begins with listening to the Buddhas teachings.",
+  "pt": "Upasena havia escutado o ensinamento do Buda e desenvolvido a compreensão correta de nāma e rūpa, de modo que o apego ao “eu” pudesse ser completamente erradicado. O que chamamos de morrer ocorre a cada momento: o corpo é formado por rūpas que surgem e depois se desfazem, muito rapidamente. As rūpas que se desfizeram são substituídas por novas e, por isso, não percebemos que as rūpas são impermanentes. Do mesmo modo, o que chamamos de mente são os nāmas que surgem e se desfazem. Podemos pensar que tudo na vida é impermanente, mas isso não é a realização direta da verdade da impermanência. O Buda ensinou o caminho para desenvolver a compreensão que pode penetrar a verdade da impermanência, o surgir e o desfazer-se de nāma e rūpa. O desenvolvimento dessa compreensão levará muito tempo, talvez muitas vidas. No entanto, o desenvolvimento da compreensão começa com ouvir os ensinamentos do Buda.",
+  "en": "",
+  "es": "Upasena había escuchado la enseñanza del Buda y desarrollado la comprensión correcta de nāma y rūpa, de modo que el apego al “yo” pudiera erradicarse por completo. Lo que llamamos morir ocurre en cada momento: el cuerpo está formado por rūpas que surgen y se desvanecen muy rápidamente. Las rūpas que se han desvanecido son reemplazadas por otras nuevas, y por eso no notamos que las rūpas son impermanentes. Del mismo modo, lo que llamamos mente son nāmas que surgen y se desvanecen. Podemos pensar que todo en la vida es impermanente, pero eso no es la realización directa de la verdad de la impermanencia. El Buda enseñó el camino para desarrollar la comprensión que puede penetrar la verdad de la impermanencia, el surgir y el desvanecerse de nāma y rūpa. El desarrollo de esta comprensión tomará mucho tiempo, quizás muchas vidas. Sin embargo, el desarrollo de la comprensión comienza con escuchar las enseñanzas del Buda."
+ },
+ {
+  "id": 24,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "During our journey in Thailand we listened to the Dhamma in different locations, under different circumstances. We experienced a great deal of hospitality and thoughtfulness from our friends in Thailand. When we were in Bangkok Khun Banyong Jongjitrnant and Khun Sukol invited us to lunch together with Acharn Sujin, so that we could meet old friends and new friends. Acharn Sujin is our true friend in Dhamma and our teacher who explains the Dhamma with tireless efforts. We met Jack Tippayachan and his wife Oy who had come from Los Angeles together with other friends, and later on Pinna Indorf from Singapore whom we knew already for a long time joined us. We spoke with Acharn Sujin about the practice of Dhamma when problems arise concerning the behaviour of those who are close to us. It is difficult to be patient under all circumstances. We were reminded to be an \"understanding person\". The troubles in the world arise through lack of understanding. When we understand that our experiences at this moment arise because of appropriate conditions we will be less inclined to correct other people. When they say unpleasant things or act in a disagreeable way they do so because of inclinations which have been accumulated from the past and therefore, how could we change them? We continued our conversation in the house of Ell and Ivan Walsh for several hours. Acharn Sujin reminded us that no matter what kind of problems arise, we can only solve them by remembering that in the ultimate sense there is no person, only citta, consciousness, cetasika, mental factors which accompany citta, and rupa. Citta and cetasika are nama. Each citta is accompanied by several cetasikas which arise together with the citta and fall away immediately together with the citta. The citta which falls away is succeeded by the next citta, and each citta conditions the next citta. Good and bad qualities are different cetasikas, they fall away together with the citta, but these qualities are accumulated from one moment of citta to the next moment of citta, from life to life. When we have more understanding that life is actually citta, cetasika and rupa, we will be less inclined to think of a \"self\", of this or that person who speaks or acts in a particular way towards \"us\". We make our life complicated when we think with worry about situations, about problems concerning people, about the way we should act in this or that situation. Instead of thinking of problems we should remember that there are only citta, cetasika and rupa. Thinking and worry are only namas which arise because of conditions and which are beyond control. By right understanding of citta, cetasika and rupa problems can be solved in a more direct, effective way.",
+  "pt": "Durante nossa viagem pela Tailândia, ouvimos o Dhamma em diferentes lugares e em diferentes circunstâncias. Recebemos muita hospitalidade e gentileza de nossos amigos tailandeses. Quando estávamos em Bangkok, Khun Banyong Jongjitrnant e Khun Sukol nos convidaram para almoçar com Acharn Sujin, para que pudéssemos encontrar velhos amigos e novos amigos. Acharn Sujin é nossa verdadeira amiga no Dhamma e nossa professora, que explica o Dhamma com esforços incansáveis. Encontramos Jack Tippayachan e sua esposa Oy, que tinham vindo de Los Angeles com outros amigos, e mais tarde Pinna Indorf, de Singapura, a quem já conhecíamos havia muito tempo, juntou-se a nós. Conversamos com Acharn Sujin sobre a prática do Dhamma quando surgem problemas relacionados ao comportamento daqueles que nos são próximos. É difícil ter paciência em todas as circunstâncias. Fomos lembrados de ser uma “pessoa compreensiva”. Os problemas do mundo surgem da falta de compreensão. Quando compreendemos que nossas experiências neste momento surgem por causa de condições apropriadas, sentimos menos inclinação a corrigir os outros. Quando eles dizem coisas desagradáveis ou agem de modo desagradável, fazem-no por causa de inclinações acumuladas no passado; então, como poderíamos mudá-las? Continuamos a conversa na casa de Ell e Ivan Walsh por várias horas. Acharn Sujin lembrou que, não importa que tipo de problema surja, só podemos resolvê-lo lembrando que, no sentido último, não há pessoa, há apenas citta, consciência, cetasika, fatores mentais que acompanham o citta, e rūpa. Citta e cetasika são nāma. Cada citta é acompanhado por vários cetasikas, que surgem junto com o citta e se desfazem imediatamente junto com ele. O citta que se desfaz é sucedido pelo citta seguinte, e cada citta condiciona o citta seguinte. Qualidades boas e más são cetasikas diferentes; elas se desfazem junto com o citta, mas essas qualidades são acumuladas de um momento de citta para o momento seguinte de citta, de vida em vida. Quando tivermos mais compreensão de que a vida é, na verdade, citta, cetasika e rūpa, teremos menos inclinação a pensar em um “eu”, nesta ou naquela pessoa que fala ou age de determinada maneira em relação a “nós”. Complicamos nossa vida quando pensamos com preocupação nas situações, nos problemas com as pessoas, no modo como deveríamos agir nesta ou naquela situação. Em vez de pensar nos problemas, devemos lembrar que há apenas citta, cetasika e rūpa. Pensar e preocupar-se são apenas nāmas que surgem por causa de condições e que estão além do controle. Pela compreensão correta de citta, cetasika e rūpa, os problemas podem ser resolvidos de forma mais direta e eficaz.",
+  "en": "",
+  "es": "Durante nuestro viaje por Tailandia escuchamos el Dhamma en distintos lugares y bajo distintas circunstancias. Recibimos mucha hospitalidad y amabilidad de nuestros amigos tailandeses. Cuando estábamos en Bangkok, Khun Banyong Jongjitrnant y Khun Sukol nos invitaron a almorzar junto con Acharn Sujin, para que pudiéramos reencontrarnos con viejos amigos y conocer a nuevos. Acharn Sujin es nuestra verdadera amiga en el Dhamma y nuestra maestra, que explica el Dhamma con esfuerzos incansables. Conocimos a Jack Tippayachan y a su esposa Oy, que habían venido de Los Ángeles junto con otros amigos, y más tarde se unió a nosotros Pinna Indorf, de Singapur, a quien ya conocíamos desde hacía mucho tiempo. Hablamos con Acharn Sujin sobre la práctica del Dhamma cuando surgen problemas relacionados con la conducta de quienes nos son cercanos. Es difícil ser paciente en todas las circunstancias. Se nos recordó que debemos ser una “persona comprensiva”. Los problemas del mundo surgen por falta de comprensión. Cuando comprendemos que nuestras experiencias en este momento surgen por condiciones apropiadas, tenderemos menos a corregir a los demás. Cuando dicen cosas desagradables o actúan de manera desagradable, lo hacen por inclinaciones acumuladas desde el pasado; entonces, ¿cómo podríamos cambiarlas? Continuamos la conversación en la casa de Ell e Ivan Walsh durante varias horas. Acharn Sujin recordó que, sin importar qué problemas surjan, solo podemos resolverlos recordando que, en sentido último, no hay persona, solo hay citta, consciencia, cetasika, factores mentales que acompañan al citta, y rūpa. Citta y cetasika son nāma. Cada citta está acompañado de varios cetasikas que surgen junto con el citta y se desvanecen inmediatamente con él. El citta que se desvanece es sucedido por el siguiente citta, y cada citta condiciona al siguiente. Las cualidades buenas y malas son distintos cetasikas; se desvanecen junto con el citta, pero estas cualidades se acumulan de un momento de citta al siguiente, de vida en vida. Cuando tengamos más comprensión de que la vida es en realidad citta, cetasika y rūpa, tendremos menos inclinación a pensar en un “yo”, en esta o aquella persona que habla o actúa de cierta manera hacia “nosotros”. Complicamos nuestra vida cuando pensamos con preocupación en las situaciones, en los problemas con las personas, en cómo deberíamos actuar en esta o aquella situación. En lugar de pensar en los problemas, debemos recordar que solo hay citta, cetasika y rūpa. Pensar y preocuparse son solo nāmas que surgen por condiciones y que están más allá del control. Con la comprensión correcta de citta, cetasika y rūpa, los problemas pueden resolverse de manera más directa y eficaz."
+ },
+ {
+  "id": 25,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Acharn Santi who was also present reminded us that listening to the Dhamma is not merely hearing, or listening passively. We should listen with attention and respect, and carefully consider what we hear. We read in the \"Gradual Sayings\" (III, Book of the Fives, Ch XVI, IV, The confounding of Saddhamma):",
+  "pt": "O venerável Santi, que também estava presente, lembrou que escutar o Dhamma não é apenas ouvir, nem escutar passivamente. Devemos ouvir com atenção e respeito, e considerar cuidadosamente o que ouvimos. Lemos nas “Palavras Graduais” (Livro dos Cinco, Cap. XVI, IV, O declínio do Saddhamma):",
+  "en": "",
+  "es": "El venerable Santi, que también estaba presente, recordó que escuchar el Dhamma no es solo oír, ni escuchar pasivamente. Debemos escuchar con atención y respeto, y considerar cuidadosamente lo que oímos. Leemos en las “Palabras Graduales” (Libro de los Cinco, Cap. XVI, IV, El declive del Saddhamma):"
+ },
+ {
+  "id": 26,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Monks, these five things lead to the confounding, the disappearance of Saddhamma. What five?",
+  "pt": "Monges, estas cinco coisas levam ao declínio, ao desaparecimento do Saddhamma. Quais cinco?",
+  "en": "",
+  "es": "Monjes, estas cinco cosas conducen al declive, a la desaparición del Saddhamma. ¿Cuáles cinco?"
+ },
+ {
+  "id": 27,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Herein, monks, carelessly the monks hear Dhamma; carelessly they master it; carelessly they bear it in mind; carelessly they test the meaning of the things borne in mind; knowing the meaning and knowing Dhamma, carelessly they practise Dhamma by Dhamma.",
+  "pt": "Aqui, monges, os monges ouvem o Dhamma sem cuidado; dominam-no sem cuidado; retêm-no na mente sem cuidado; examinam sem cuidado o significado das coisas retidas na mente; e, conhecendo o significado e conhecendo o Dhamma, praticam o Dhamma pelo Dhamma sem cuidado.",
+  "en": "",
+  "es": "Aquí, monjes, los monjes escuchan el Dhamma sin cuidado; lo dominan sin cuidado; lo retienen en la mente sin cuidado; examinan sin cuidado el significado de las cosas retenidas en la mente; y, conociendo el significado y conociendo el Dhamma, practican el Dhamma por medio del Dhamma sin cuidado."
+ },
+ {
+  "id": 28,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "(But acting with care in respect to these five leads to its stability, to its being unconfounded, to its non-disappearance.)",
+  "pt": "(Mas agindo com cuidado em relação a esses cinco, leva-se à sua estabilidade, à sua não-declinação, à sua não-desaparição.)",
+  "en": "",
+  "es": "(Pero actuando con cuidado respecto a estos cinco, se alcanza su estabilidad, su no declive y su no desaparición.)"
+ },
+ {
+  "id": 29,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "It depends on someone's accumulated understanding to what degree he can benefit from listening. We should carefully investigate all the details of the teachings and ponder over them, we should verify in our daily life the truth of the Dhamma. In that way understanding can develop. Understanding is a cetasika arising because of its own conditions. If we expect understanding to develop rapidly there is clinging to the concept of self, whereas the goal is detachment from the self.",
+  "pt": "Depende do acúmulo de compreensão de cada pessoa o quanto ela pode se beneficiar de ouvir. Devemos investigar cuidadosamente todos os detalhes dos ensinamentos e refletir sobre eles; devemos verificar na vida diária a verdade do Dhamma. Desse modo, a compreensão pode se desenvolver. A compreensão é um cetasika que surge por suas próprias condições. Se esperamos que a compreensão se desenvolva rapidamente, há apego à ideia de eu, quando a meta é o desapego do eu.",
+  "en": "",
+  "es": "Depende de la comprensión acumulada de cada uno hasta qué punto puede beneficiarse de escuchar. Debemos investigar cuidadosamente todos los detalles de las enseñanzas y reflexionar sobre ellos; debemos verificar en la vida diaria la verdad del Dhamma. De ese modo puede desarrollarse la comprensión. La comprensión es un cetasika que surge por sus propias condiciones. Si esperamos que la comprensión se desarrolle rápidamente, hay apego a la idea de yo, cuando la meta es el desapego del yo."
+ },
+ {
+  "id": 30,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "The next day, in the house of Kunying Nopphrath Snidwong, we discussed the nature of different types of citta. Kunying Nopphrath gives once a month in her house the opportunity for a day of Dhamma discussions with Khun Sujin, and here Acharn Somporn and Acharn Santi assist with the explanation of ultimate realities and of the Pali terms which designate them. This time the subject of discussion was \"rootless cittas\", ahetuka cittas, cittas which are neither wholesome, kusala, nor unwholesome, akusala. There is one citta at a time and each citta experiences an object. Cittas experience objects through six doors. Seeing-consciousness experiences through the eyes what is visible, visible object or colour; hearing-consciousness experiences through the ears sound; smelling-consciousness experiences through the nose odour; tasting-consciousness experiences through the tongue flavour; body-consciousness experiences through the bodysense tangible object, namely: hardness or softness, heat or cold, motion or pressure. The sixth door is the mind-door and through this door citta can experience all realities, namas and rupas and also concepts which are not real in the ultimate sense.",
+  "pt": "No dia seguinte, na casa de Kunying Nopphrath Snidwong, discutimos a natureza dos diferentes tipos de citta. Kunying Nopphrath oferece uma vez por mês, em sua casa, a oportunidade de um dia de discussões sobre o Dhamma com Khun Sujin; aqui Acharn Somporn e Acharn Santi auxiliam na explicação das realidades últimas e dos termos em pāli que as designam. Desta vez, o tema foi os “cittas sem raiz”, ahetuka cittas, cittas que não são nem benéficos, kusala, nem não-benéficos, akusala. Há um citta de cada vez, e cada citta experimenta um objeto. Os cittas experimentam objetos através de seis portas. O consciente-visual experimenta pelos olhos o que é visível, objeto visível ou cor; o consciente-auditivo experimenta pelos ouvidos o som; o consciente-olfativo experimenta pelo nariz o odor; o consciente-gustativo experimenta pela língua o sabor; o consciente-corporal experimenta pelo sentido corporal o objeto tátil, a saber: dureza ou maciez, calor ou frio, movimento ou pressão. A sexta porta é a porta da mente, e por ela o citta pode experimentar todas as realidades, nāmas e rūpas, e também conceitos que não são reais no sentido último.",
+  "en": "",
+  "es": "Al día siguiente, en la casa de Kunying Nopphrath Snidwong, discutimos la naturaleza de los distintos tipos de citta. Kunying Nopphrath ofrece una vez al mes, en su casa, la oportunidad de un día de debates sobre el Dhamma con Khun Sujin; aquí Acharn Somporn y Acharn Santi ayudan a explicar las realidades últimas y los términos pāli que las designan. Esta vez el tema fue los “cittas sin raíz”, ahetuka cittas, cittas que no son ni sanos, kusala, ni insanos, akusala. Hay un citta a la vez y cada citta experimenta un objeto. Los cittas experimentan objetos a través de seis puertas. La consciencia visual experimenta por medio de los ojos lo visible, el objeto visible o color; la consciencia auditiva experimenta por medio de los oídos el sonido; la consciencia olfativa experimenta por medio de la nariz el olor; la consciencia gustativa experimenta por medio de la lengua el sabor; la consciencia corporal experimenta por medio del sentido corporal el objeto táctil, a saber: dureza o blandura, calor o frío, movimiento o presión. La sexta puerta es la puerta de la mente, y por ella el citta puede experimentar todas las realidades, nāmas y rūpas, y también conceptos que no son reales en sentido último."
+ },
+ {
+  "id": 31,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "A citta which experiences an object through one of the six doors arises in a process or series of cittas all of which experience that object. Seeing, for example arises in a process of cittas succeeding one another. Seeing is neither kusala nor akusala, it is vipakacitta, a citta which is the result of kamma, of a deed done in the past. We receive pleasant or unpleasant objects through the senses, and nobody can control which kind of objects are experienced. When a pleasant object is experienced through the senses, it is the result of kusala kamma, and when an unpleasant object is experienced it is the result of akusala kamma. After the vipakacittas have fallen away kusala cittas or akusala cittas experience the object in a wholesome or unwholesome way. When the object which is experienced is pleasant, cittas with attachment may arise, and when it is unpleasant cittas with aversion may arise.",
+  "pt": "Um citta que experimenta um objeto através de uma das seis portas surge em um processo, ou série de cittas, todos os quais experimentam esse objeto. Ver, por exemplo, surge em um processo de cittas que se sucedem. Ver não é nem kusala nem akusala; é vipākacitta, um citta que é resultado de kamma, de um ato feito no passado. Recebemos objetos agradáveis ou desagradáveis pelos sentidos, e ninguém pode controlar que tipo de objeto será experimentado. Quando um objeto agradável é experimentado pelos sentidos, é resultado de kusala kamma; e quando um objeto desagradável é experimentado, é resultado de akusala kamma. Depois que os vipākacittas se desfazem, os kusala cittas ou os akusala cittas experimentam o objeto de modo benéfico ou não-benéfico. Quando o objeto experimentado é agradável, podem surgir cittas com apego; e quando é desagradável, podem surgir cittas com aversão.",
+  "en": "",
+  "es": "Un citta que experimenta un objeto a través de una de las seis puertas surge en un proceso, o serie de cittas, todos los cuales experimentan ese mismo objeto. Ver, por ejemplo, surge en un proceso de cittas que se suceden unos a otros. Ver no es ni kusala ni akusala; es vipākacitta, un citta que es resultado de kamma, de una acción realizada en el pasado. Recibimos objetos agradables o desagradables a través de los sentidos, y nadie puede controlar qué clase de objetos se experimentan. Cuando se experimenta un objeto agradable a través de los sentidos, es resultado de kusala kamma; y cuando se experimenta un objeto desagradable, es resultado de akusala kamma. Después de que los vipākacittas se han desvanecido, los kusala cittas o los akusala cittas experimentan el objeto de manera sana o insana. Cuando el objeto experimentado es agradable, pueden surgir cittas con apego, y cuando es desagradable, pueden surgir cittas con aversión."
+ },
+ {
+  "id": 32,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Some cetasikas are \"roots\", hetus, three of which are akusala hetus, unwholesome roots: lobha or attachment, dosa or aversion and moha or ignorance. Three hetus are sobhana hetus, beautiful roots: alobha or non-attachment, adosa or non-aversion and panna or wisdom. Akusala citta is accompanied by several akusala cetasikas, and it can be rooted in moha and lobha, in moha and dosa, or it may have moha as its only root. Kusala citta is accompanied by several sobhana cetasikas, and it can be rooted in alobha and adosa, or in alobha, adosa and panna. The cetasikas which are hetus are so called because they are the foundation of the citta just as the roots of a tree are its foundation. Thus, in a process of cittas which experience an object through the five senses and the mind-door, some cittas are accompanied by roots, namely akusala cittas and kusala cittas, and some are ahetuka, not accompanied by roots, and these are neither kusala nor akusala.",
+  "pt": "Alguns cetasikas são “raízes”, hetus; três delas são os hetus akusala, raízes não-benéficas: lobha ou apego, dosa ou aversão e moha ou ignorância. Três hetus são os hetus sobhana, raízes belas: alobha ou não-apego, adosa ou não-aversão e paññā ou sabedoria. O akusala citta é acompanhado por vários akusala cetasikas, e pode ter raiz em moha e lobha, em moha e dosa, ou pode ter moha como sua única raiz. O kusala citta é acompanhado por vários sobhana cetasikas, e pode ter raiz em alobha e adosa, ou em alobha, adosa e paññā. Os cetasikas que são hetus recebem esse nome porque são o fundamento do citta, assim como as raízes de uma árvore são o seu fundamento. Assim, em um processo de cittas que experimentam um objeto pelos cinco sentidos e pela porta da mente, alguns cittas são acompanhados de raízes, a saber, os akusala cittas e os kusala cittas, e alguns são ahetuka, sem raízes, e estes não são nem kusala nem akusala.",
+  "en": "",
+  "es": "Algunos cetasikas son “raíces”, hetus; tres de ellos son los hetus akusala, raíces insanas: lobha o apego, dosa o aversión y moha o ignorancia. Tres hetus son los hetus sobhana, raíces bellas: alobha o no apego, adosa o no aversión y paññā o sabiduría. El akusala citta está acompañado de varios akusala cetasikas, y puede tener raíz en moha y lobha, en moha y dosa, o puede tener solo moha como raíz. El kusala citta está acompañado de varios sobhana cetasikas, y puede tener raíz en alobha y adosa, o en alobha, adosa y paññā. Los cetasikas que son hetus reciben ese nombre porque son el fundamento del citta, así como las raíces de un árbol son su fundamento. Así, en un proceso de cittas que experimentan un objeto a través de los cinco sentidos y de la puerta de la mente, algunos cittas están acompañados de raíces, a saber, los akusala cittas y los kusala cittas, y algunos son ahetuka, sin raíces, y estos no son ni kusala ni akusala."
+ },
+ {
+  "id": 33,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Cittas can be of four jatis (nature or class): kusala, akusala, vipaka and kiriya. Kiriyacittas or \"inoperative cittas\" [functional cittas that are themselves results and therefore do not cause further reactions], also arise in a process, such as the five-sense-door adverting-consciousness, panca-dvaravajjana-citta, which adverts to the object before the sense-cognition (seeing, hearing etc.) which is vipakacitta arises in a sense-door process. The kiriyacittas which arise in a process of cittas in the case of non-arahats, are ahetuka cittas.",
+  "pt": "Os cittas podem ser de quatro jātis (natureza ou classe): kusala, akusala, vipāka e kiriya. Os kiriyacittas, ou “cittas inoperantes” [cittas funcionais que são eles mesmos resultados e, portanto, não causam novas reações], também surgem em um processo, como o consciência de advertência (āvajjana) da porta dos cinco sentidos, pañca-dvārāvajjana-citta, que se volta para o objeto antes da cognição sensorial (ver, ouvir etc.), que é o vipākacitta que surge em um processo da porta dos sentidos. Os kiriyacittas que surgem em um processo de cittas, no caso dos não-arahants, são cittas ahetuka.",
+  "en": "",
+  "es": "Los cittas pueden ser de cuatro jātis (naturaleza o clase): kusala, akusala, vipāka y kiriya. Los kiriyacittas, o “cittas inoperantes” [cittas funcionales que son en sí mismos resultados y, por tanto, no causan nuevas reacciones], también surgen en un proceso, como el consciencia de advertencia (āvajjana) de la puerta de los cinco sentidos, pañca-dvārāvajjana-citta, que se dirige al objeto antes de la cognición sensorial (ver, oír, etc.), que es el vipākacitta que surge en un proceso de la puerta de los sentidos. Los kiriyacittas que surgen en un proceso de cittas, en el caso de los no-arahants, son cittas ahetuka."
+ },
+ {
+  "id": 34,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "One may find the subject of ahetuka cittas not interesting, but ahetuka cittas arise time and again in daily life. Seeing is an ahetuka citta, but we do not know that seeing is a citta so long as we take it for self. Seeing is real in the ultimate sense, it is dhamma. Everything which is real is dhamma. Visible object or colour is real, it is dhamma. Dhammas have each their own inalterable characteristic which cannot be changed. Attachment is real, it has its own characteristic. We can call it by another name, but its characteristic cannot be changed. Aversion has its own characteristic; we can call it by another name but its characteristic cannot be changed. The name seeing can be changed, but its characteristic cannot be changed: it experiences what is visible through the eyes. Colour is appearing because there is a citta which sees. Seeing is dependent on conditions: eyesense and colour are conditions for seeing. Seeing is result of kamma, vipakacitta, and eyesense is also result of kamma, it is the physical result of kamma. If kamma would not produce eyesense we could not see. Kamma produces the senses throughout our life so that sense objects can be experienced.",
+  "pt": "Pode-se achar o tema dos cittas ahetuka pouco interessante, mas os cittas ahetuka surgem repetidamente na vida diária. Ver é um citta ahetuka, mas não sabemos que ver é um citta enquanto o tomamos como eu. Ver é real no sentido último, é dhamma. Tudo o que é real é dhamma. O objeto visível, ou cor, é real, é dhamma. Os dhammas têm cada um sua própria característica inalterável, que não pode ser mudada. O apego é real, tem sua própria característica. Podemos chamá-lo por outro nome, mas sua característica não pode ser mudada. A aversão tem sua própria característica; podemos chamá-la por outro nome, mas sua característica não pode ser mudada. O nome ver pode ser mudado, mas sua característica não pode ser mudada: ela experimenta o que é visível através dos olhos. A cor aparece porque há um citta que vê. Ver depende de condições: o sentido do olho e a cor são condições para ver. Ver é resultado de kamma, vipākacitta, e o sentido do olho também é resultado de kamma, é o resultado físico do kamma. Se o kamma não produzisse o sentido do olho, não poderíamos ver. O kamma produz os sentidos ao longo de toda a nossa vida, para que os objetos dos sentidos possam ser experimentados.",
+  "en": "",
+  "es": "Puede parecer poco interesante el tema de los cittas ahetuka, pero los cittas ahetuka surgen una y otra vez en la vida diaria. Ver es un citta ahetuka, pero no sabemos que ver es un citta mientras lo tomemos como yo. Ver es real en sentido último, es dhamma. Todo lo que es real es dhamma. El objeto visible, o color, es real, es dhamma. Los dhammas tienen cada uno su propia característica inalterable, que no puede cambiarse. El apego es real, tiene su propia característica. Podemos llamarlo con otro nombre, pero su característica no puede cambiarse. La aversión tiene su propia característica; podemos llamarla con otro nombre, pero su característica no puede cambiarse. El nombre ver puede cambiarse, pero su característica no puede cambiarse: experimenta lo que es visible a través de los ojos. El color aparece porque hay un citta que ve. Ver depende de condiciones: el sentido del ojo y el color son condiciones para ver. Ver es resultado de kamma, vipākacitta, y el sentido del ojo también es resultado de kamma, es el resultado físico del kamma. Si el kamma no produjera el sentido del ojo, no podríamos ver. El kamma produce los sentidos a lo largo de toda nuestra vida, para que los objetos de los sentidos puedan experimentarse."
+ },
+ {
+  "id": 35,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "The dhammas which arise in our daily life are beyond control, we cannot own them. Seeing and hearing do not belong to us, they are non-self. We cannot choose what we see and hear, this depends on the appropriate conditions.",
+  "pt": "Os dhammas que surgem em nossa vida diária estão além do controle; não podemos possuí-los. Ver e ouvir não nos pertencem, são não-eu. Não podemos escolher o que vemos e ouvimos; isso depende das condições apropriadas.",
+  "en": "",
+  "es": "Los dhammas que surgen en nuestra vida diaria están más allá del control; no podemos poseerlos. Ver y oír no nos pertenecen, son no-yo. No podemos elegir lo que vemos y oímos; eso depende de las condiciones apropiadas."
+ },
+ {
+  "id": 36,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "After our discussions in Bangkok we went to the North of Thailand, to Chiangmai, Chiang Dao and Thaton where we continued our discussions. We had many opportunities for anumodana dana, the appreciation of other peoples kusala, which is a way of generosity. In Chiangmai we stayed in the \"Holiday Resort\" of Khun Walee and Khun Kanok Devahastin. Khun Walee and her husband have adopted children of poor families and in this way they give them opportunities to learn a profession and find a job. When these children are grown up they adopt again other small children and thus far they have adopted twenty-six children. Khun Walee and her husband who greatly support the printing of books by the \"Dhamma Study and Propagation Foundation\" in Thailand gave our group much hospitality. Friends from Chiangmai took great trouble to cook three times daily the most delicious food for us.",
+  "pt": "Após nossas discussões em Bangkok, fomos ao norte da Tailândia, a Chiang Mai, Chiang Dao e Thaton, onde continuamos nossas discussões. Tivemos muitas oportunidades de praticar anumodanā dāna, a apreciação do kusala dos outros, que é uma forma de generosidade. Em Chiang Mai, ficamos no “Holiday Resort” de Khun Walee e Khun Kanok Devahastin. Khun Walee e seu marido adotaram crianças de famílias pobres e, dessa forma, lhes dão a oportunidade de aprender uma profissão e encontrar um emprego. Quando essas crianças crescem, adotam outras crianças pequenas; assim, já adotaram vinte e seis crianças. Khun Walee e seu marido, que apoiam muito a impressão de livros da “Dhamma Study and Propagation Foundation” na Tailândia, deram ao nosso grupo grande hospitalidade. Amigos de Chiang Mai se esforçaram muito para preparar, três vezes ao dia, a comida mais deliciosa para nós.",
+  "en": "",
+  "es": "Después de nuestros debates en Bangkok, fuimos al norte de Tailandia, a Chiang Mai, Chiang Dao y Thaton, donde continuamos nuestros debates. Tuvimos muchas oportunidades de practicar anumodanā dāna, la apreciación del kusala de los demás, que es una forma de generosidad. En Chiang Mai nos alojamos en el “Holiday Resort” de Khun Walee y Khun Kanok Devahastin. Khun Walee y su esposo han adoptado niños de familias pobres y, de esta manera, les dan la oportunidad de aprender una profesión y encontrar un trabajo. Cuando estos niños crecen, adoptan a otros niños pequeños; hasta ahora han adoptado a veintiséis niños. Khun Walee y su esposo, que apoyan mucho la impresión de libros de la “Dhamma Study and Propagation Foundation” en Tailandia, dieron a nuestro grupo gran hospitalidad. Amigos de Chiang Mai se tomaron muchas molestias para cocinar tres veces al día la comida más deliciosa para nosotros."
+ },
+ {
+  "id": 37,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Listening to the Dhamma can have a great impact on one's life. We were impressed when we heard about someone with severe alcohol problems who could start to change his life after he listened to Acharn Sujin. He moved away from where he used to live in order to avoid the company of bad friends and now he is openminded for the Dhamma and he can gradually change his behaviour towards his wife and children.",
+  "pt": "Ouvir o Dhamma pode ter um grande impacto na vida de alguém. Ficamos impressionados quando soubemos de alguém com sérios problemas com álcool que conseguiu começar a mudar sua vida depois de ouvir Acharn Sujin. Ele se mudou do lugar onde costumava viver para evitar a companhia de maus amigos; agora está aberto ao Dhamma e pode, gradualmente, mudar seu comportamento em relação à esposa e aos filhos.",
+  "en": "",
+  "es": "Escuchar el Dhamma puede tener un gran impacto en la vida de una persona. Nos impresionó saber de alguien con problemas graves de alcohol que pudo empezar a cambiar su vida después de escuchar a Acharn Sujin. Se mudó del lugar donde solía vivir para evitar la compañía de malas amistades; ahora está abierto al Dhamma y puede cambiar gradualmente su conducta hacia su esposa y sus hijos."
+ },
+ {
+  "id": 38,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "After our stay in Chiangmai we traveled to Chiang Dao, but on the way we visited the Dong Devi Temple, where Khun Sukol's brother is the Abbot. Here we had a very beneficial discussion on the development of understanding. People who lived in the surroundings of the temple cooked lunch and dinner for us with great care and kindness. After a night in Chiang Dao we went on to Thaton near the Burmese border. We stayed in a resort near the river which belongs to a relative of Khun Sukol. Here we had Dhamma discussions morning, afternoon and evening in the most pleasant surroundings.",
+  "pt": "Após nossa estadia em Chiang Mai, viajamos para Chiang Dao, mas no caminho visitamos o Templo Dong Devi, cujo abade é o irmão de Khun Sukol. Aqui tivemos uma discussão muito proveitosa sobre o desenvolvimento da compreensão. As pessoas que viviam nos arredores do templo prepararam o almoço e o jantar para nós com grande cuidado e gentileza. Depois de uma noite em Chiang Dao, seguimos para Thaton, perto da fronteira com a Birmânia. Ficamos em uma hospedaria à beira do rio, que pertence a um parente de Khun Sukol. Ali tivemos discussões sobre o Dhamma pela manhã, à tarde e à noite, em meio a um ambiente muito agradável.",
+  "en": "",
+  "es": "Después de nuestra estancia en Chiang Mai viajamos a Chiang Dao, pero en el camino visitamos el Templo Dong Devi, cuyo abad es el hermano de Khun Sukol. Aquí tuvimos un debate muy provechoso sobre el desarrollo de la comprensión. Las personas que vivían en los alrededores del templo prepararon el almuerzo y la cena para nosotros con gran esmero y amabilidad. Después de una noche en Chiang Dao, seguimos hacia Thaton, cerca de la frontera con Birmania. Nos alojamos en un complejo junto al río que pertenece a un pariente de Khun Sukol. Allí tuvimos debates sobre el Dhamma por la mañana, por la tarde y por la noche, en un entorno muy agradable."
+ },
+ {
+  "id": 39,
+  "rend": "chapter",
+  "paranum": null,
+  "pali": "Chapter 2 — The Meaning of Dhamma",
+  "pt": "Capítulo 2 — O significado do Dhamma",
+  "en": "",
+  "es": "Capítulo 2 — El significado del Dhamma"
+ },
+ {
+  "id": 40,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "In the Dong Devi Temple the Abbot reminded us of our ignorance of dhamma. We do not know the meaning of dhamma, that which is real in the ultimate sense. We should not merely say, \"everything is dhamma\", without deeply considering the meaning of what dhamma is. We should come to know the characteristic of the dhamma appearing at this moment. But for the development of understanding we need patience and perseverance. It is not difficult to learn the terms of citta, cetasika and rupa, but this is not enough. They are realities, each with their own characteristic which can be directly known when they appear at the present moment.",
+  "pt": "No Templo Dong Devi, o abade nos lembrou de nossa ignorância sobre o dhamma. Não sabemos o significado de dhamma, aquilo que é real no sentido último. Não devemos apenas dizer “tudo é dhamma”, sem considerar profundamente o significado do que é dhamma. Devemos chegar a conhecer a característica do dhamma que aparece neste momento. Mas, para o desenvolvimento da compreensão, precisamos de paciência e perseverança. Não é difícil aprender os termos citta, cetasika e rūpa, mas isso não basta. São realidades, cada uma com sua própria característica, que pode ser conhecida diretamente quando aparece no momento presente.",
+  "en": "",
+  "es": "En el Templo Dong Devi, el abad nos recordó nuestra ignorancia sobre el dhamma. No sabemos el significado de dhamma, aquello que es real en sentido último. No debemos decir simplemente “todo es dhamma”, sin considerar profundamente el significado de lo que es el dhamma. Debemos llegar a conocer la característica del dhamma que aparece en este momento. Pero para el desarrollo de la comprensión necesitamos paciencia y perseverancia. No es difícil aprender los términos citta, cetasika y rūpa, pero eso no basta. Son realidades, cada una con su propia característica, que puede conocerse directamente cuando aparece en el momento presente."
+ },
+ {
+  "id": 41,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "The Abbot stressed that seeing is dhamma, that there is no \"I\" who sees. Hearing is dhamma, there is no \"I\" who hears. Seeing and hearing are nama-elements, realities which experience something, they experience an object. Seeing experiences colour, which is rupa, a reality which does not know anything. Sound is rupa, a reality which does not know anything. When people hear about seeing, colour, hearing and sound, they may find this subject too ordinary. However, we are ignorant about these realities when they actually appear. We are confused with regard to ultimate truth, nama and rupa, and conventional truth, concepts and ideas. Seeing is a citta experiencing colour which is a kind of rupa. However, we still think that we see people or trees. People and trees are concepts we think of but which do not appear through eyesense.",
+  "pt": "O abade enfatizou que ver é dhamma, que não há um “eu” que vê. Ouvir é dhamma; não há um “eu” que ouve. Ver e ouvir são elementos nāma, realidades que experimentam algo; experimentam um objeto. Ver experimenta a cor, que é rūpa, uma realidade que não sabe nada. O som é rūpa, uma realidade que não sabe nada. Quando as pessoas ouvem falar de ver, cor, ouvir e som, podem achar o assunto muito comum. No entanto, somos ignorantes sobre essas realidades quando elas realmente aparecem. Estamos confusos quanto à verdade última, nāma e rūpa, e à verdade convencional, conceitos e ideias. Ver é um citta que experimenta a cor, um tipo de rūpa. Mesmo assim, ainda pensamos que vemos pessoas ou árvores. Pessoas e árvores são conceitos em que pensamos, mas que não aparecem pelo sentido do olho.",
+  "en": "",
+  "es": "El abad subrayó que ver es dhamma, que no hay un “yo” que ve. Oír es dhamma; no hay un “yo” que oye. Ver y oír son elementos nāma, realidades que experimentan algo; experimentan un objeto. Ver experimenta el color, que es rūpa, una realidad que no sabe nada. El sonido es rūpa, una realidad que no sabe nada. Cuando la gente oye hablar de ver, color, oír y sonido, puede considerar el tema demasiado corriente. Sin embargo, somos ignorantes de estas realidades cuando realmente aparecen. Estamos confundidos respecto a la verdad última, nāma y rūpa, y a la verdad convencional, conceptos e ideas. Ver es un citta que experimenta el color, un tipo de rūpa. Aun así, seguimos pensando que vemos personas o árboles. Las personas y los árboles son conceptos en los que pensamos, pero que no aparecen a través del sentido del ojo."
+ },
+ {
+  "id": 42,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "On account of what is seen we can think of concepts, the thinking is conditioned by seeing. We believe that we can hear words, but hearing only hears sound, that which appears through the ears, and on account of what is heard we can think of words and their meaning. What we hear is interpreted immediately, it seems that hearing and knowing the meaning of words occur all at the same time, but in reality there is only one citta at a time which experiences one object. There are many different cittas which arise and fall away extremely rapidly, succeeding one another, but it is difficult to distinguish between them. It is the same in the case of the other sense-cognitions, we interpret immediately what kind of odour is smelt, what kind of flavour is tasted, what thing we are touching. We think of concepts for a long time, we are forgetful of ultimate realities which are non-self. We can gradually learn the difference between ultimate realities, paramattha dhammas, and concepts. When we are not thinking but seeing, paramattha dhammas are the object of citta. When we are not thinking but hearing, paramattha dhammas are the object of citta. They appear in between the moments of thinking about the meaning of what we experience. When we listen to the Dhamma we can begin to understand the meaning of anatta, non-self. Paramattha dhammas are anatta.",
+  "pt": "A partir do que é visto, podemos pensar em conceitos; o pensamento é condicionado pelo ver. Acreditamos que podemos ouvir palavras, mas o ouvir apenas ouve o som, o que aparece através dos ouvidos, e a partir do que é ouvido podemos pensar em palavras e em seu significado. O que ouvimos é interpretado imediatamente; parece que ouvir e compreender o significado das palavras ocorrem ao mesmo tempo, mas, na realidade, há apenas um citta de cada vez, que experimenta um objeto. Há muitos cittas diferentes que surgem e se desfazem extremamente depressa, sucedendo-se uns aos outros, mas é difícil distingui-los. O mesmo ocorre com as outras cognições sensoriais: interpretamos imediatamente que odor está sendo sentido, que sabor está sendo provado, que coisa estamos tocando. Pensamos em conceitos por muito tempo, e esquecemos das realidades últimas, que são não-eu. Podemos aprender gradualmente a diferença entre as realidades últimas, paramattha dhammas, e os conceitos. Quando não estamos pensando, mas vendo, os paramattha dhammas são o objeto do citta. Quando não estamos pensando, mas ouvindo, os paramattha dhammas são o objeto do citta. Eles aparecem entre os momentos de pensar sobre o significado do que experimentamos. Quando ouvimos o Dhamma, podemos começar a compreender o significado de anattā, não-eu. Os paramattha dhammas são anattā.",
+  "en": "",
+  "es": "A partir de lo que se ve podemos pensar en conceptos; el pensamiento está condicionado por el ver. Creemos que podemos oír palabras, pero el oír solo oye el sonido, lo que aparece a través de los oídos, y a partir de lo que se oye podemos pensar en palabras y en su significado. Lo que oímos se interpreta de inmediato; parece que oír y comprender el significado de las palabras ocurren al mismo tiempo, pero en realidad hay solo un citta a la vez, que experimenta un objeto. Hay muchos cittas diferentes que surgen y se desvanecen extremadamente rápido, sucediéndose unos a otros, pero es difícil distinguirlos. Lo mismo ocurre con las otras cogniciones sensoriales: interpretamos de inmediato qué olor se percibe, qué sabor se prueba, qué cosa estamos tocando. Pensamos en conceptos durante mucho tiempo y olvidamos las realidades últimas, que son no-yo. Podemos aprender gradualmente la diferencia entre las realidades últimas, paramattha dhammas, y los conceptos. Cuando no estamos pensando, sino viendo, los paramattha dhammas son el objeto del citta. Cuando no estamos pensando, sino oyendo, los paramattha dhammas son el objeto del citta. Aparecen entre los momentos en que pensamos sobre el significado de lo que experimentamos. Cuando escuchamos el Dhamma, podemos empezar a comprender el significado de anattā, no-yo. Los paramattha dhammas son anattā."
+ },
+ {
+  "id": 43,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "We are used to thinking of \"my body\", \"I see\", \"I hear\", \"I think\". We have to consider carefully what the Buddha taught about nama and rupa so that understanding of the truth can develop. Our life consists of nama and rupa which are impermanent and non-self. We are attached to the idea of \"my body\", \"my hand\", \"my feet\", but the body consists of different kinds of rupas which arise and then fall away. The rupas which have fallen away are replaced by new rupas so long as there are conditions. It seems that the body lasts for some time, but in reality there are only different rupas which are impermanent. There are four factors which produce rupas of the body: kamma, citta, temperature (or heat) and nutrition. These factors keep on producing rupas throughout our life. The body as a whole is a concept we can think of, it is not real in the ultimate sense. One characteristic of rupa at a time such as hardness or heat can be experienced and these are ultimate realities. Gradually the difference between ultimate realities and concepts can be understood. Also understanding is impermanent and non-self, it is a cetasika which arises for a moment and then falls away, but it can be accumulated so that understanding can arise again.",
+  "pt": "Estamos acostumados a pensar “meu corpo”, “eu vejo”, “eu ouço”, “eu penso”. Temos de considerar cuidadosamente o que o Buda ensinou sobre nāma e rūpa, para que a compreensão da verdade possa se desenvolver. Nossa vida é formada por nāma e rūpa, que são impermanentes e não-eu. Estamos apegados à ideia de “meu corpo”, “minha mão”, “meus pés”; mas o corpo é formado por diferentes tipos de rūpas que surgem e depois se desfazem. As rūpas que se desfizeram são substituídas por novas rūpas enquanto houver condições. Parece que o corpo dura algum tempo, mas, na realidade, há apenas diferentes rūpas impermanentes. Há quatro fatores que produzem as rūpas do corpo: kamma, citta, temperatura (ou calor) e nutrição. Esses fatores continuam a produzir rūpas ao longo de toda a nossa vida. O corpo como um todo é um conceito em que podemos pensar; não é real no sentido último. Uma característica de rūpa de cada vez, como a dureza ou o calor, pode ser experimentada, e estas são realidades últimas. Gradualmente, pode-se compreender a diferença entre as realidades últimas e os conceitos. Além disso, a compreensão também é impermanente e não-eu; é um cetasika que surge por um momento e depois se desfaz, mas pode ser acumulada, de modo que a compreensão pode surgir de novo.",
+  "en": "",
+  "es": "Estamos acostumbrados a pensar “mi cuerpo”, “yo veo”, “yo oigo”, “yo pienso”. Debemos considerar cuidadosamente lo que el Buda enseñó sobre nāma y rūpa, para que pueda desarrollarse la comprensión de la verdad. Nuestra vida está formada por nāma y rūpa, que son impermanentes y no-yo. Estamos apegados a la idea de “mi cuerpo”, “mi mano”, “mis pies”; pero el cuerpo está formado por distintos tipos de rūpas que surgen y luego se desvanecen. Las rūpas que se han desvanecido son reemplazadas por nuevas rūpas mientras haya condiciones. Parece que el cuerpo dura algún tiempo, pero en realidad solo hay distintas rūpas impermanentes. Hay cuatro factores que producen las rūpas del cuerpo: kamma, citta, temperatura (o calor) y nutrición. Estos factores siguen produciendo rūpas a lo largo de toda nuestra vida. El cuerpo como un todo es un concepto en el que podemos pensar; no es real en sentido último. Una característica de rūpa a la vez, como la dureza o el calor, puede experimentarse, y estas son realidades últimas. Gradualmente puede comprenderse la diferencia entre las realidades últimas y los conceptos. Además, la comprensión también es impermanente y no-yo; es un cetasika que surge por un momento y luego se desvanece, pero puede acumularse, de modo que la comprensión puede surgir de nuevo."
+ },
+ {
+  "id": 44,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "The Buddha classified realities in different ways in order to help people to develop understanding of them. He classified realities as four paramattha dhammas, ultimate realities, namely as citta, cetasika, rupa and the unconditioned reality which is nibbana. Another way of classification is by way of ayatanas, sometimes translated as bases or sources. They are:",
+  "pt": "O Buda classificou as realidades de diferentes maneiras, para ajudar as pessoas a desenvolver a compreensão delas. Classificou as realidades como quatro paramattha dhammas, realidades últimas: citta, cetasika, rūpa e a realidade não condicionada, que é nibbāna. Outra forma de classificação é por meio dos āyatanas, às vezes traduzidos como bases ou fontes. São eles:",
+  "en": "",
+  "es": "El Buda clasificó las realidades de distintas maneras para ayudar a las personas a desarrollar la comprensión de ellas. Clasificó las realidades como cuatro paramattha dhammas, realidades últimas: citta, cetasika, rūpa y la realidad incondicionada, que es nibbāna. Otra forma de clasificación es por medio de los āyatanas, a veces traducidos como bases o fuentes. Son los siguientes:"
+ },
+ {
+  "id": 45,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "• eye: visible object",
+  "pt": "• olho: objeto visível",
+  "en": "",
+  "es": "• ojo: objeto visible"
+ },
+ {
+  "id": 46,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "• ear: sound",
+  "pt": "• ouvido: som",
+  "en": "",
+  "es": "• oído: sonido"
+ },
+ {
+  "id": 47,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "• nose: odour",
+  "pt": "• nariz: odor",
+  "en": "",
+  "es": "• nariz: olor"
+ },
+ {
+  "id": 48,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "• tongue: flavour",
+  "pt": "• língua: sabor",
+  "en": "",
+  "es": "• lengua: sabor"
+ },
+ {
+  "id": 49,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "• bodysense: tangible object",
+  "pt": "• sentido corporal: objeto tátil",
+  "en": "",
+  "es": "• sentido corporal: objeto táctil"
+ },
+ {
+  "id": 50,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "• mind-base (manayatana): mind-object (dhammayatana)",
+  "pt": "• base mental (manāyatana): objeto mental (dhammāyatana)",
+  "en": "",
+  "es": "• base mental (manāyatana): objeto mental (dhammāyatana)"
+ },
+ {
+  "id": 51,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Manayatana includes all cittas, and dhammayatana includes objects which can be experienced only through the mind-door, namely: subtle rupas, cetasikas and nibbana.",
+  "pt": "O manāyatana inclui todos os cittas, e o dhammāyatana inclui objetos que só podem ser experimentados pela porta da mente, a saber: rūpas sutis, cetasikas e nibbāna.",
+  "en": "",
+  "es": "El manāyatana incluye todos los cittas, y el dhammāyatana incluye objetos que solo pueden experimentarse por la puerta de la mente, a saber: rūpas sutiles, cetasikas y nibbāna."
+ },
+ {
+  "id": 52,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Visible object \"meets\" the eyebase so that there can be seeing, the experience of visible object. It is the same with sound and the other sense-objects, they \"meet\" the respective sensebases so that the sense-cognitions arise. The association of objects with the different bases occurs at this moment, we can verify the truth of the Buddha's teachings. If visible object would not meet the eyebase, seeing could not arise. Visible object and the eyebase are rupas. The eyesense is a rupa in the eye which is capable to receive visible object or colour, so that seeing can experience it. Rupa arises and falls away, but it does not fall away as rapidly as citta. Visible object is experienced by seeing and by several other cittas arising in a process of cittas, the eye-door process. When a pleasant visible object is experienced attachment is likely to arise and when an unpleasant object is experienced aversion is likely to arise and this happens already during the eye-door process, before we think of the meaning of what we experience. It all occurs because of conditions, it is beyond control what type of citta arises within the processes of cittas. The cittas arising in the different processes do so according to a specific order and nobody can change this order. After the sense-door process of cittas is over, the same object is experienced through the mind-door, and after that mind-door processes of cittas may arise which think about the object. One rupa lasts as long as it takes seventeen cittas to arise and fall away in succession. Visible object and the eyebase have not fallen away yet when the cittas of the eye-door process arise and experience visible object. Thus we see that the conditions for the different cittas which arise are very intricate. Visible object does not meet the ear-base, it can only meet the eyebase. When there is seeing, there cannot be at the same time the meeting of sound and the ear-base.",
+  "pt": "O objeto visível “encontra” a base do olho, para que possa haver ver, a experiência do objeto visível. É o mesmo com o som e os outros objetos dos sentidos: eles “encontram” as respectivas bases sensoriais, para que as cognições sensoriais surjam. A associação dos objetos com as diferentes bases ocorre neste momento; podemos verificar a verdade dos ensinamentos do Buda. Se o objeto visível não encontrasse a base do olho, o ver não poderia surgir. O objeto visível e a base do olho são rūpas. O sentido do olho é uma rūpa no olho, capaz de receber o objeto visível ou cor, para que o ver possa experimentá-lo. A rūpa surge e se desfaz, mas não se desfaz tão rapidamente quanto o citta. O objeto visível é experimentado pelo ver e por vários outros cittas que surgem em um processo de cittas, o processo da porta do olho. Quando um objeto visível agradável é experimentado, é provável que surja apego; e quando um objeto desagradável é experimentado, é provável que surja aversão; e isso acontece já durante o processo da porta do olho, antes de pensarmos no significado do que experimentamos. Tudo ocorre por causa de condições; está além do controle o tipo de citta que surge dentro dos processos de cittas. Os cittas que surgem nos diferentes processos o fazem segundo uma ordem específica, e ninguém pode mudar essa ordem. Depois que o processo de cittas da porta dos sentidos termina, o mesmo objeto é experimentado pela porta da mente, e depois disso podem surgir processos de cittas da porta da mente que pensam sobre o objeto. Uma rūpa dura o tempo que levam dezessete cittas para surgir e desaparecer, um após o outro. O objeto visível e a base do olho ainda não se desfizeram quando os cittas do processo da porta do olho surgem e experimentam o objeto visível. Assim, vemos que as condições dos diferentes cittas que surgem são muito intrincadas. O objeto visível não encontra a base do ouvido; ele só pode encontrar a base do olho. Quando há ver, não pode haver ao mesmo tempo o encontro do som com a base do ouvido.",
+  "en": "",
+  "es": "El objeto visible “encuentra” la base del ojo, para que pueda haber ver, la experiencia del objeto visible. Lo mismo ocurre con el sonido y los demás objetos de los sentidos: “encuentran” las respectivas bases sensoriales, para que surjan las cogniciones sensoriales. La asociación de los objetos con las distintas bases ocurre en este momento; podemos verificar la verdad de las enseñanzas del Buda. Si el objeto visible no encontrara la base del ojo, el ver no podría surgir. El objeto visible y la base del ojo son rūpas. El sentido del ojo es una rūpa en el ojo, capaz de recibir el objeto visible o color, para que el ver pueda experimentarlo. La rūpa surge y se desvanece, pero no se desvanece tan rápidamente como el citta. El objeto visible es experimentado por el ver y por varios otros cittas que surgen en un proceso de cittas, el proceso de la puerta del ojo. Cuando se experimenta un objeto visible agradable, es probable que surja apego; y cuando se experimenta un objeto desagradable, es probable que surja aversión; y esto ocurre ya durante el proceso de la puerta del ojo, antes de que pensemos en el significado de lo que experimentamos. Todo ocurre por condiciones; está más allá del control qué tipo de citta surge dentro de los procesos de cittas. Los cittas que surgen en los distintos procesos lo hacen según un orden específico, y nadie puede cambiar ese orden. Después de que termina el proceso de cittas de la puerta de los sentidos, el mismo objeto se experimenta por la puerta de la mente, y después de eso pueden surgir procesos de cittas de la puerta de la mente que piensan sobre el objeto. Una rūpa dura lo que tardan diecisiete cittas en surgir y desvanecerse, uno tras otro. El objeto visible y la base del ojo todavía no se han desvanecido cuando surgen los cittas del proceso de la puerta del ojo y experimentan el objeto visible. Así vemos que las condiciones de los distintos cittas que surgen son muy intrincadas. El objeto visible no encuentra la base del oído; solo puede encontrar la base del ojo. Cuando hay ver, no puede haber al mismo tiempo el encuentro del sonido con la base del oído."
+ },
+ {
+  "id": 53,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "This is a difficult subject we discussed for many hours while we were in Thaton. However, we did not only sit, we were also walking in between the sessions on the terrace above the river. Acharn Sujin thinks of the welfare of everybody, she arranges for agreeable places to stay. She also thought of my husband Lodewijk who does not understand Thai and could not follow the sessions. One should not torture oneself by sitting all day, that is not the \"Middle Way\". She herself took a short boat trip on the river. Lodewijk was reading my \"Abhidhamma in Daily Life\" on a terrace above the river, while we were having our sessions in the garden under an awning. Here we were somewhat protected from the cold wind which was blowing in the early morning and in the evening.",
+  "pt": "Este é um tema difícil, sobre o qual discutimos durante muitas horas em Thaton. No entanto, não ficamos apenas sentados: entre as sessões também caminhávamos pelo terraço sobre o rio. Acharn Sujin pensa no bem-estar de todos; ela providencia lugares agradáveis para ficarmos. Ela também pensou em meu marido, Lodewijk, que não entende tailandês e não conseguia acompanhar as sessões. Não se deve torturar a si mesmo ficando sentado o dia inteiro; isso não é o “Caminho do Meio”. Ela mesma fez um breve passeio de barco pelo rio. Lodewijk lia meu “Abhidhamma na Vida Diária” em um terraço sobre o rio, enquanto nós tínhamos as sessões no jardim, sob um toldo. Ali estávamos um pouco protegidos do vento frio que soprava de manhã cedo e à noite.",
+  "en": "",
+  "es": "Este es un tema difícil, sobre el que discutimos durante muchas horas en Thaton. Sin embargo, no nos quedamos solo sentados: entre las sesiones también caminábamos por la terraza sobre el río. Acharn Sujin piensa en el bienestar de todos; se ocupa de que haya lugares agradables para alojarnos. También pensó en mi esposo, Lodewijk, que no entiende tailandés y no podía seguir las sesiones. No se debe torturar uno mismo sentándose todo el día; eso no es el “Camino del Medio”. Ella misma hizo un breve paseo en barco por el río. Lodewijk leía mi “Abhidhamma en la vida diaria” en una terraza junto al río, mientras nosotros teníamos las sesiones en el jardín, bajo un toldo. Allí estábamos algo protegidos del viento frío que soplaba por la mañana temprano y por la noche."
+ },
+ {
+  "id": 54,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "No matter we are walking or sitting, discussing Dhamma, there are conditions for all the ayatanas of daily life, for the sense-bases and the sense objects, for the mind-base, mental objects, and for the cittas which experience these objects.",
+  "pt": "Quer estejamos caminando, quer sentados, discutindo o Dhamma, há condições para todos os āyatanas da vida diária: para as bases dos sentidos e os objetos dos sentidos, para a base mental, os objetos mentais e os cittas que experimentam esses objetos.",
+  "en": "",
+  "es": "Ya sea que estemos caminando o sentados, discutiendo el Dhamma, hay condiciones para todos los āyatanas de la vida diaria: para las bases de los sentidos y los objetos de los sentidos, para la base mental, los objetos mentales y los cittas que experimentan esos objetos."
+ },
+ {
+  "id": 55,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "We read in the \"Visuddhimagga\" (XV, 5, 6) about the ayatanas:",
+  "pt": "Lemos no “Visuddhimagga” (XV, 5, 6) sobre os āyatanas:",
+  "en": "",
+  "es": "Leemos en el “Visuddhimagga” (XV, 5, 6) sobre los āyatanas:"
+ },
+ {
+  "id": 56,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Furthermore, base (ayatana) should be understood in the sense of place of abode, store (mine), meeting place, locality of birth and cause...",
+  "pt": "Além disso, a base (āyatana) deve ser compreendida no sentido de lugar de morada, depósito (mina), local de encontro, lugar de nascimento e causa…",
+  "en": "",
+  "es": "Además, la base (āyatana) debe entenderse en el sentido de lugar de morada, depósito (mina), lugar de encuentro, lugar de nacimiento y causa…"
+ },
+ {
+  "id": 57,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "And these various states of consciousness and its concomitants (cetasikas) dwell in the eye, etc., because they exist in dependence on them, so the eye, etc., are their place of abode. And they frequent the eye, etc., because they have them (respectively) as their (material) support and as their object, so the eye, etc., are their store. And the eye, etc., are their meeting place because they meet together in one or other of them, (using them) as physical basis, door, and object. And the eye, etc., are the locality of their birth because they arise just there, having them as their respective supports and objects. And the eye, etc., are their reason (hetu or cause) because they are absent when the eye, etc., are absent.",
+  "pt": "E esses diversos estados de consciência e seus concomitantes (cetasikas) habitam no olho, etc., porque existem na dependência deles; assim, o olho, etc., são seu lugar de morada. E eles frequentam o olho, etc., porque os têm (respectivamente) como seu suporte (material) e como seu objeto; assim, o olho, etc., são seu depósito. E o olho, etc., são seu local de encontro porque eles se encontram juntos em um ou outro deles, (usando-os) como base física, porta e objeto. E o olho, etc., são o lugar de seu nascimento porque surgem exatamente ali, tendo-os como seus respectivos suportes e objetos. E o olho, etc., são sua razão (hetu ou causa) porque estão ausentes quando o olho, etc., estão ausentes.",
+  "en": "",
+  "es": "Y estos diversos estados de consciencia y sus concomitantes (cetasikas) moran en el ojo, etc., porque existen en dependencia de ellos; así, el ojo, etc., son su lugar de morada. Y frecuentan el ojo, etc., porque los tienen (respectivamente) como su soporte (material) y como su objeto; así, el ojo, etc., son su depósito. Y el ojo, etc., son su lugar de encuentro porque se encuentran juntos en uno u otro de ellos, (usándolos) como base física, puerta y objeto. Y el ojo, etc., son el lugar de su nacimiento porque surgen justo allí, teniéndolos como sus respectivos soportes y objetos. Y el ojo, etc., son su razón (hetu o causa) porque están ausentes cuando el ojo, etc., están ausentes."
+ },
+ {
+  "id": 58,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Seeing-consciousness and its accompanying cetasikas \"dwell in the eye\", the eye is their place of dependence and the place where they originate: seeing-consciousness arises at the eyebase; hearing-consciousness arises at the ear-base and the other sense-cognitions arise at their respective bases.",
+  "pt": "A consciência do ver e seus cetasikas concomitantes “moram no olho”: o olho é o lugar de sua dependência e o lugar onde se originam. A consciência do ver surge na base do olho; a consciência do ouvir surge na base do ouvido, e as outras cognições sensoriais surgem em suas respectivas bases.",
+  "en": "",
+  "es": "La consciencia del ver y sus cetasikas concomitantes “moran en el ojo”: el ojo es el lugar de su dependencia y el lugar donde se originan. La consciencia del ver surge en la base del ojo; la consciencia del oír surge en la base del oído, y las demás cogniciones sensoriales surgen en sus respectivas bases."
+ },
+ {
+  "id": 59,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "The \"Atthasalini \" (I, Part IV, Ch II, Discourse on the Section of Exposition, 141) explains that in the case of manayatana, mind-base, which includes all cittas, the three terms of birth-place, meeting-place and reason (or cause) are suitable:",
+  "pt": "O “Atthasālinī” (I, Parte IV, Cap. II, Discurso sobre a Seção de Exposição, 141) explica que, no caso do manāyatana, a base mental, que inclui todos os cittas, os três termos de lugar de nascimento, local de encontro e razão (ou causa) são adequados:",
+  "en": "",
+  "es": "El “Atthasālinī” (I, Parte IV, Cap. II, Discurso sobre la Sección de Exposición, 141) explica que, en el caso del manāyatana, la base mental, que incluye todos los cittas, los tres términos de lugar de nacimiento, lugar de encuentro y razón (o causa) son apropiados:"
+ },
+ {
+  "id": 60,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "...For mind is ayatana in the sense of birth-place as in the passage:- \"dhammas such as contact (phassa), are born in the mind.\" And mind is ayatana in the sense of a meeting-place, as in the passage:- \"External objects, visible, audible, olfactory, gustatory and tangible assemble there as objects in the mind.\" And mind is ayatana in the sense of reason (or ground), because of its being the cause-in-relation of the co-existence, etc., of contact and so on.",
+  "pt": "…Pois a mente é āyatana no sentido de lugar de nascimento, como na passagem: “dhammas como o contato (phassa) nascem na mente”. E a mente é āyatana no sentido de local de encontro, como na passagem: “Objetos externos, visíveis, audíveis, olfativos, gustativos e táteis reúnem-se ali como objetos na mente”. E a mente é āyatana no sentido de razão (ou fundamento), por ser a causa-relacionada da coexistência, etc., do contato e dos demais.",
+  "en": "",
+  "es": "…Pues la mente es āyatana en el sentido de lugar de nacimiento, como en el pasaje: “los dhammas como el contacto (phassa) nacen en la mente”. Y la mente es āyatana en el sentido de lugar de encuentro, como en el pasaje: “Los objetos externos, visibles, audibles, olfativos, gustativos y táctiles se reúnen allí como objetos en la mente”. Y la mente es āyatana en el sentido de razón (o fundamento), por ser la causa-relacionada de la coexistencia, etc., del contacto y de los demás."
+ },
+ {
+  "id": 61,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Citta is the leader in experiencing an object, and the cetasikas (contact and the other accompanying cetasikas) perform each their own function while they experience the same object. The cetasikas could not arise without citta, citta is their reason or cause.",
+  "pt": "O citta é o líder na experiência de um objeto, e os cetasikas (contato e os demais cetasikas que o acompanham) desempenham cada um sua própria função enquanto experimentam o mesmo objeto. Os cetasikas não poderiam surgir sem o citta; o citta é sua razão ou causa.",
+  "en": "",
+  "es": "El citta es el líder en la experiencia de un objeto, y los cetasikas (contacto y los demás cetasikas que lo acompañan) desempeñan cada uno su propia función mientras experimentan el mismo objeto. Los cetasikas no podrían surgir sin el citta; el citta es su razón o causa."
+ },
+ {
+  "id": 62,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "There are six pairs of ayatanas, each pair comprising an inner ayatana and an outer ayatana. The five sensebases and the manayatana are the inner ayatanas, the sense objects and dhammayatana (mental objects) are the outer ayatanas. Cetasikas arise together with the citta, but they are included in dhammayatana which is an outer ayatana. Dhammayatana are the objects which can be experienced only through the mind-door. Cetasikas such as contact or feeling can be experienced only through the mind-door.",
+  "pt": "Há seis pares de āyatanas, cada par compreendendo um āyatana interno e um āyatana externo. Os cinco sentidos corporais e o manāyatana são os āyatanas internos; os objetos dos sentidos e o dhammāyatana (objetos mentais) são os āyatanas externos. Os cetasikas surgem junto com o citta, mas são incluídos no dhammāyatana, que é um āyatana externo. Os dhammāyatanas são os objetos que só podem ser experimentados pela porta da mente. Cetasikas como o contato ou o sentimento só podem ser experimentados pela porta da mente.",
+  "en": "",
+  "es": "Hay seis pares de āyatanas, cada par compuesto por un āyatana interno y un āyatana externo. Los cinco sentidos corporales y el manāyatana son los āyatanas internos; los objetos de los sentidos y el dhammāyatana (objetos mentales) son los āyatanas externos. Los cetasikas surgen junto con el citta, pero se incluyen en el dhammāyatana, que es un āyatana externo. Los dhammāyatanas son los objetos que solo pueden experimentarse por la puerta de la mente. Cetasikas como el contacto o el sentimiento solo pueden experimentarse por la puerta de la mente."
+ },
+ {
+  "id": 63,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "The \"Visuddhimagga\" (XV, 15) states about the ayatanas which are conditioned realities:",
+  "pt": "O “Visuddhimagga” (XV, 15) afirma sobre os āyatanas, que são realidades condicionadas:",
+  "en": "",
+  "es": "El “Visuddhimagga” (XV, 15) afirma sobre los āyatanas, que son realidades condicionadas:"
+ },
+ {
+  "id": 64,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "As to how to be seen: here, however, all formed (conditioned) bases should be regarded as having no provenance and no destination. For they do not come from anywhere previous to their rise, nor do they go anywhere after their fall. On the contrary, before their rise they had no individual essence, and after their fall their individual essences are completely dissolved. And they occur without mastery (being exercisable over them) since they exist in dependence on conditions and in between the past and the future. Consequently they should be regarded as having no provenance and no destination.",
+  "pt": "Quanto a como devem ser vistos: aqui, contudo, todas as bases formadas (condicionadas) devem ser consideradas como não tendo proveniência nem destino. Pois não vêm de nenhum lugar antes de surgir, nem vão para lugar nenhum depois de se desfazer. Ao contrário, antes de surgir não tinham essência individual, e depois de se desfazer suas essências individuais se dissolvem por completo. E ocorrem sem domínio (não podendo ser exercido sobre elas), pois existem na dependência de condições e entre o passado e o futuro. Consequentemente, devem ser consideradas como não tendo proveniência nem destino.",
+  "en": "",
+  "es": "En cuanto a cómo deben verse: aquí, sin embargo, todas las bases formadas (condicionadas) deben considerarse como si no tuvieran procedencia ni destino. Pues no vienen de ningún lugar antes de surgir, ni van a ningún lugar después de desvanecerse. Por el contrario, antes de surgir no tenían esencia individual, y después de desvanecerse sus esencias individuales se disuelven por completo. Y ocurren sin dominio (no pudiendo ejercerse control sobre ellas), pues existen en dependencia de condiciones y entre el pasado y el futuro. En consecuencia, deben considerarse como si no tuvieran procedencia ni destino."
+ },
+ {
+  "id": 65,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Likewise they should be regarded as incurious and uninterested. For it does not occur to the eye and the visible object, etc., \"Ah, that consciousness might arise from our concurrence.\" And as door, physical basis, and object, they have no curiosity about, or interest in, arousing consciousness. On the contrary, it is the absolute rule that eye-consciousness, etc., come into being with the union of eye with visible object, and so on. So they should be regarded as incurious and uninterested.",
+  "pt": "Do mesmo modo, devem ser consideradas como sem curiosidade e sem interesse. Pois não ocorre ao olho e ao objeto visível, etc., pensar: “Ah, que essa consciência possa surgir de nossa concorrência.” E, como porta, base física e objeto, não têm curiosidade nem interesse em despertar a consciência. Ao contrário, é regra absoluta que a consciência do olho, etc., surja com a união do olho com o objeto visível, e assim por diante. Assim, devem ser consideradas como sem curiosidade e sem interesse.",
+  "en": "",
+  "es": "Del mismo modo, deben considerarse como carentes de curiosidad y de interés. Pues no se le ocurre al ojo y al objeto visible, etc., pensar: “Ojalá pueda surgir de nuestra concurrencia esa consciencia.” Y, como puerta, base física y objeto, no tienen curiosidad ni interés por despertar la consciencia. Por el contrario, es regla absoluta que la consciencia del ojo, etc., surja con la unión del ojo con el objeto visible, y así sucesivamente. Así pues, deben considerarse como carentes de curiosidad y de interés."
+ },
+ {
+  "id": 66,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Furthermore, the internal ayatanas should be regarded as an empty village because they are devoid of lastingness, pleasure and self; and the external ones as village-raiding robbers because they raid the internal ones. And this is said: \"Bhikkhus, the eye is harassed by agreeable and disagreeable objects\" (Kindred Sayings, IV, 175).",
+  "pt": "Além disso, os āyatanas internos devem ser considerados como uma aldeia vazia, porque carecem de permanência, prazer e eu; e os externos, como ladrões que saqueiam a aldeia, porque saqueiam os internos. E isto é dito: “Bhikkhus, o olho é molestado por objetos agradáveis e desagradáveis” (Palavras Conexas, IV, 175).",
+  "en": "",
+  "es": "Además, los āyatanas internos deben considerarse como una aldea vacía, porque carecen de permanencia, placer y yo; y los externos, como ladrones que saquean la aldea, porque saquean a los internos. Y así se dice: “Bhikkhus, el ojo es hostigado por objetos agradables y desagradables” (Palabras Conexas, IV, 175)."
+ },
+ {
+  "id": 67,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "We read in the text to which the \"Visuddhimagga\" refers, in the \"Kindred Sayings\" (IV, Salayatana Vagga, Kindred Sayings on Sense, The fourth Fifty, Ch 5, The Chapter on the Snake, 197, The Snake) that the Buddha explained by way of similes the disadvantages and danger of conditioned dhammas. He compared the inner ayatanas to an empty village and the outer ayatanas to robbers who plunder the village:",
+  "pt": "Lemos no texto ao qual o “Visuddhimagga” se refere, nas “Palavras Conexas” (IV, Salāyatana Vagga, Palavras Conexas sobre os Sentidos, A Quarta Cinquentena, Cap. 5, O Capítulo da Serpente, 197, A Serpente), que o Buda explicou, por meio de símiles, os inconvenientes e o perigo dos dhammas condicionados. Ele comparou os āyatanas internos a uma aldeia vazia e os āyatanas externos a ladrões que pilhavam a aldeia:",
+  "en": "",
+  "es": "Leemos en el texto al que se refiere el “Visuddhimagga”, en las “Palabras Conexas” (IV, Salāyatana Vagga, Palabras Conexas sobre los Sentidos, La Cuarta Cincuentena, Cap. 5, El Capítulo de la Serpiente, 197, La Serpiente), que el Buda explicó, mediante símiles, los inconvenientes y el peligro de los dhammas condicionados. Comparó los āyatanas internos con una aldea vacía y los āyatanas externos con ladrones que saquean la aldea:"
+ },
+ {
+  "id": 68,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "\"The empty village\", monks,- that is a name for the personal sixfold sense-sphere (inner ayatanas). For if a man, however wise, clever, intelligent he be, searches it through by way of the eye, he finds it empty, finds it void, unoccupied. If he searches it through by way of the tongue... by way of the mind, he finds it empty, finds it void, unoccupied.",
+  "pt": "“A aldeia vazia”, monges, é o nome da esfera sensorial sêxtupla pessoal (āyatanas internos). Pois se um homem, por mais sábio, hábil e inteligente que seja, a examinar pela porta do olho, a encontrará vazia, encontrá-la-á vazia e desocupada. Se a examinar pela língua… pela mente, encontrá-la-á vazia, encontrá-la-á vazia e desocupada.",
+  "en": "",
+  "es": "“La aldea vacía”, monjes, es el nombre de la esfera sensorial séxtuple personal (āyatanas internos). Pues si un hombre, por sabio, hábil e inteligente que sea, la examina por la puerta del ojo, la encontrará vacía, la encontrará vacía y desocupada. Si la examina por la lengua… por la mente, la encontrará vacía, la encontrará vacía y desocupada."
+ },
+ {
+  "id": 69,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "\"The village-plunderers\", monks, - that is a name for the external sixfold sense-sphere (outer ayatanas). For the eye, monks, destroys with entrancing shapes, the ear destroys with entrancing sounds, the nose... the tongue with entrancing savours... the body... the mind destroys with entrancing mind-states....",
+  "pt": "“Os saqueadores da aldeia”, monges, é o nome da esfera sensorial sêxtupla externa (āyatanas externos). Pois o olho, monges, destrói com formas sedutoras; o ouvido destrói com sons sedutores; o nariz… a língua com sabores sedutores… o corpo… a mente destrói com estados mentais sedutores…",
+  "en": "",
+  "es": "“Los saqueadores de la aldea”, monjes, es el nombre de la esfera sensorial séxtuple externa (āyatanas externos). Pues el ojo, monjes, destruye con formas seductoras; el oído destruye con sonidos seductores; la nariz… la lengua con sabores seductores… el cuerpo… la mente destruye con estados mentales seductores…"
+ },
+ {
+  "id": 70,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Acharn Somphon reminded us time and again that we think of \"our eyes, our ears\", but in reality they are empty, devoid of \"self\". The teaching of the ayatanas pertains to daily life. We attach great importance to our eyes, ears and all the sense-organs, we are attached to seeing, hearing and the other sense-impressions. We are attached to the objects we experience. However, they arise because of their appropriate conditions and they are beyond control. The teaching of the ayatanas makes clear that the experiences through the senses and the mind-door are conditioned. As we read in the \"Visuddhimagga\", \"it is the absolute rule that eye-consciousness, etc., come into being with the union of eye with visible object.\" It is the absolute rule that hearing comes into being with the union of ear and sound, it is the absolute rule that smelling comes into being with the union of nose and odour, and so it is with the other sense-cognitions. It is beneficial to be reminded that we are attached to our eyes and ears, because most of the time we do not realize this. There are ayatanas at this moment: seeing and hearing do not last, they fall away immediately. They are vipakacittas, results of kamma, but we forget that they are results of kamma which have to arise when it is the right time.",
+  "pt": "Acharn Somphon nos lembrou repetidas vezes que pensamos em “nossos olhos, nossos ouvidos”, mas, na realidade, eles são vazios, desprovidos de “eu”. O ensinamento dos āyatanas diz respeito à vida diária. Damos grande importância aos nossos olhos, ouvidos e a todos os órgãos dos sentidos; estamos apegados a ver, ouvir e às outras impressões sensoriais. Estamos apegados aos objetos que experimentamos. No entanto, eles surgem por causa de suas condições apropriadas e estão além do controle. O ensinamento dos āyatanas deixa claro que as experiências pelos sentidos e pela porta da mente são condicionadas. Como lemos no “Visuddhimagga”: “é regra absoluta que a consciência do olho, etc., surja com a união do olho com o objeto visível.” É regra absoluta que o ouvir surja com a união do ouvido com o som; é regra absoluta que o cheirar surja com a união do nariz com o odor, e assim também com as outras cognições sensoriais. É benéfico ser lembrado de que estamos apegados aos nossos olhos e ouvidos, porque na maior parte do tempo não percebemos isso. Há āyatanas neste momento: ver e ouvir não duram, desfazem-se imediatamente. São vipākacittas, resultados de kamma; mas esquecemos que são resultados de kamma que têm de surgir quando chega o momento certo.",
+  "en": "",
+  "es": "Acharn Somphon nos recordó una y otra vez que pensamos en “nuestros ojos, nuestros oídos”, pero en realidad están vacíos, desprovistos de “yo”. La enseñanza de los āyatanas se refiere a la vida diaria. Damos gran importancia a nuestros ojos, oídos y a todos los órganos de los sentidos; estamos apegados a ver, oír y a las demás impresiones sensoriales. Estamos apegados a los objetos que experimentamos. Sin embargo, surgen por sus condiciones apropiadas y están más allá del control. La enseñanza de los āyatanas deja claro que las experiencias a través de los sentidos y de la puerta de la mente son condicionadas. Como leemos en el “Visuddhimagga”: “es regla absoluta que la consciencia del ojo, etc., surja con la unión del ojo con el objeto visible.” Es regla absoluta que el oír surja con la unión del oído con el sonido; es regla absoluta que el oler surja con la unión de la nariz con el olor, y así con las demás cogniciones sensoriales. Es beneficioso que se nos recuerde que estamos apegados a nuestros ojos y oídos, porque la mayor parte del tiempo no nos damos cuenta. Hay āyatanas en este momento: ver y oír no duran, se desvanecen de inmediato. Son vipākacittas, resultados de kamma; pero olvidamos que son resultados de kamma que tienen que surgir cuando es el momento adecuado."
+ },
+ {
+  "id": 71,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "As we read in the above quoted sutta text of the \"Kindred Sayings\", \"the eye, monks, is harassed by entrancing shapes\" and the same is true with regard to the other doorways. When a pleasant sense object is experienced there is likely to be clinging. So long as there is clinging there will be rebirth and the cycle of birth and death will continue. Birth is followed by old age, sickness and death and this is dukkha, suffering. Actually, each moment of life is dukkha, because what arises has to fall away, it is impermanent and thus it is dukkha, unsatisfactory. Being infatuated by the sense objects, is destructive, it is dangerous. We read in the same sutta that the man who is in terror and flees from danger sees a great broad [body of] water, of which this side is full of dangers, and the other side free from danger. He makes a raft to cross over to the other shore. The other shore is nibbana and the raft is the ariyan eightfold Path. He has crossed over and stands on dry land, this means: he has reached arahatship.",
+  "pt": "Como lemos no texto do sutta citado acima, nas “Palavras Conexas”, “o olho, monges, é molestado por formas sedutoras”, e o mesmo ocorre com as outras portas. Quando um objeto sensorial agradável é experimentado, é provável que surja apego. Enquanto houver apego, haverá renascimento, e o ciclo de nascimento e morte continuará. Ao nascimento segue-se a velhice, a doença e a morte, e isto é dukkha, sofrimento. Na verdade, cada momento da vida é dukkha, porque o que surge tem de se desfazer; é impermanente e, portanto, é dukkha, insatisfatório. Ser fascinado pelos objetos dos sentidos é destrutivo; é perigoso. Lemos no mesmo sutta que o homem que está aterrorizado e foge do perigo vê um grande corpo de água, extenso, cujo lado de cá está cheio de perigos e cujo outro lado está livre de perigo. Ele faz uma jangada para atravessar até a outra margem. A outra margem é nibbāna, e a jangada é o Caminho Óctuplo nobre. Ele atravessou e está em terra firme; isso significa que alcançou o estado de arahant.",
+  "en": "",
+  "es": "Como leemos en el texto sutta citado arriba, en las “Palabras Conexas”, “el ojo, monjes, es hostigado por formas seductoras”, y lo mismo ocurre con las demás puertas. Cuando se experimenta un objeto sensorial agradable, es probable que surja el apego. Mientras haya apego, habrá renacimiento, y el ciclo de nacimiento y muerte continuará. Al nacimiento le siguen la vejez, la enfermedad y la muerte, y esto es dukkha, sufrimiento. En realidad, cada momento de la vida es dukkha, porque lo que surge tiene que desvanecerse; es impermanente y por eso es dukkha, insatisfactorio. Estar fascinado por los objetos de los sentidos es destructivo; es peligroso. Leemos en el mismo sutta que el hombre que está aterrorizado y huye del peligro ve una gran extensión de agua, cuyo lado de aquí está lleno de peligros y cuyo otro lado está libre de peligro. Hace una balsa para cruzar a la otra orilla. La otra orilla es nibbāna, y la balsa es el Noble Camino Óctuple. Ha cruzado y está en tierra firme; esto significa que ha alcanzado el estado de arahant."
+ },
+ {
+  "id": 72,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "We read in the \"Samyutta Nikaya\" (I, Part I, Ch I, The Devas, 7, 10 The world) that the world is in trouble because of the ayatanas. We read:",
+  "pt": "Lemos no “Saṃyutta Nikāya” (I, Parte I, Cap. I, Os Devas, 7, 10, O mundo) que o mundo está em apuros por causa dos āyatanas. Lemos:",
+  "en": "",
+  "es": "Leemos en el “Saṃyutta Nikāya” (I, Parte I, Cap. I, Los Devas, 7, 10, El mundo) que el mundo está en apuros a causa de los āyatanas. Leemos:"
+ },
+ {
+  "id": 73,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "What being given, comes the world to pass? What being given holds its intercourse? On what depending does it hold its way? Because of what is it so sore oppressed? \"Six\" being given, comes the world to pass. \"Six\" being given, holds its intercourse. On \"Six\" depending does it hold its way. Because of \"Six\" it is so sore oppressed.",
+  "pt": "Dado o que, surge o mundo? Dado o que, mantém seu intercurso? Apoiando-se em que, mantém seu curso? Por causa de que é tão duramente oprimido? “Seis” dado, surge o mundo. “Seis” dado, mantém seu intercurso. Apoiando-se nos “seis”, mantém seu curso. Por causa dos “seis”, é tão duramente oprimido.",
+  "en": "",
+  "es": "¿Dado qué surge el mundo? ¿Dado qué mantiene su trato? ¿Apoyándose en qué mantiene su curso? ¿Por qué está tan duramente oprimido? “Seis” dado, surge el mundo. “Seis” dado, mantiene su trato. Apoyándose en los “seis”, mantiene su curso. Por los “seis” está tan duramente oprimido."
+ },
+ {
+  "id": 74,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "In the planes where there are nama and rupa the six bases arise. The meeting of the bases and the objects causes one to be agitated: after the sense-cognitions defilements such as like or dislike are bound to arise. So long as defilements arise one is not freed from birth, old age, sickness and death, not freed from dukkha. The Buddha taught the development of right understanding of paramattha dhammas so that defilements can finally be eradicated.",
+  "pt": "Nos planos onde há nāma e rūpa surgem as seis bases. O encontro das bases com os objetos faz com que a pessoa se agite: após as cognições sensoriais, as impurezas, como gostar ou não gostar, são inevitavelmente despertadas. Enquanto as impurezas surgirem, não se está livre do nascimento, da velhice, da doença e da morte, não se está livre do dukkha. O Buda ensinou o desenvolvimento da compreensão correta dos paramattha dhammas, para que as impurezas possam finalmente ser erradicadas.",
+  "en": "",
+  "es": "En los planos donde hay nāma y rūpa surgen las seis bases. El encuentro de las bases con los objetos hace que uno se agite: tras las cogniciones sensoriales, las impurezas, como el gusto o el disgusto, surgen inevitablemente. Mientras las impurezas surjan, no se está libre del nacimiento, la vejez, la enfermedad y la muerte, no se está libre del dukkha. El Buda enseñó el desarrollo de la comprensión correcta de los paramattha dhammas, para que las impurezas puedan finalmente erradicarse."
+ },
+ {
+  "id": 75,
+  "rend": "chapter",
+  "paranum": null,
+  "pali": "Chapter 3 — The Development of Satipaṭṭhāna",
+  "pt": "Capítulo 3 — O desenvolvimento do satipaṭṭhāna",
+  "en": "",
+  "es": "Capítulo 3 — El desarrollo del satipaṭṭhāna"
+ },
+ {
+  "id": 76,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "In all the different places where we were we discussed satipatthana, because satipatthana is the essence of the Buddhas teaching. The term satipatthana has three meanings: it can mean the object of sati, of mindfulness, classified as the four Applications of Mindfulness; it can mean the way the Buddha and his disciples went to realize the four noble Truths: the Truth of dukkha, the Truth of the cause of dukkha, which is craving, the Truth of the ceasing of dukkha which is nibbana and the Truth of the Way leading to the ceasing of dukkha; finally it can mean sati, mindfulness, which is aware of nama and rupa.",
+  "pt": "Em todos os lugares diferentes onde estivemos, discutimos o satipaṭṭhāna, porque o satipaṭṭhāna é a essência do ensinamento do Buda. O termo satipaṭṭhāna tem três significados: pode significar o objeto da sati, da atenção plena, classificado como as quatro Estabelecimentos da Atenção Plena; pode significar o caminho pelo qual o Buda e seus discípulos foram para realizar as quatro Nobres Verdades: a Verdade do dukkha, a Verdade da causa do dukkha, que é o anseio, a Verdade da cessação do dukkha, que é o nibbāna, e a Verdade do Caminho que conduz à cessação do dukkha; por fim, pode significar a sati, a atenção plena, que está ciente de nāma e rūpa.",
+  "en": "",
+  "es": "En todos los lugares distintos en los que estuvimos discutimos el satipaṭṭhāna, porque el satipaṭṭhāna es la esencia de la enseñanza del Buda. El término satipaṭṭhāna tiene tres significados: puede significar el objeto de la sati, de la atención plena, clasificado como los cuatro Fundamentos de la Atención Plena; puede significar el camino por el que el Buda y sus discípulos fueron para realizar las cuatro Nobles Verdades: la Verdad del dukkha, la Verdad de la causa del dukkha, que es el anhelo, la Verdad de la cesación del dukkha, que es nibbāna, y la Verdad del Camino que conduce a la cesación del dukkha; finalmente, puede significar la sati, la atención plena, que es consciente de nāma y rūpa."
+ },
+ {
+  "id": 77,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Sati is a cetasika, a mental factor which accompanies sobhana citta, beautiful citta. Each kusala citta is accompanied by sati which is non-forgetful of what is wholesome. There are many levels of sati: there is sati when we perform deeds of generosity; there is sati of the level of sila, which is non-forgetful to abstain from unwholesomeness; there is sati with mental development which includes the development of calm, the study or teaching of the Dhamma and the development of insight, vipassana. Sati of satipatthana is sati of vipassana which is mindful of paramattha dhammas.",
+  "pt": "Sati é um cetasika, um fator mental que acompanha o sobhana citta, o citta belo. Cada kusala citta é acompanhado de sati, que não se esquece do que é benéfico. Há muitos níveis de sati: há sati quando praticamos atos de generosidade; há sati do nível da sīla, que não se esquece de abster-se do não-benéfico; há sati com o desenvolvimento mental, que inclui o desenvolvimento da calma, o estudo ou ensino do Dhamma e o desenvolvimento da percepção, vipassanā. A sati do satipaṭṭhāna é a sati da vipassanā, que está atenta aos paramattha dhammas.",
+  "en": "",
+  "es": "La sati es un cetasika, un factor mental que acompaña al sobhana citta, el citta bello. Cada kusala citta está acompañado de sati, que no olvida lo que es sano. Hay muchos niveles de sati: hay sati cuando practicamos actos de generosidad; hay sati del nivel de la sīla, que no olvida abstenerse de lo insano; hay sati con el desarrollo mental, que incluye el desarrollo de la calma, el estudio o la enseñanza del Dhamma y el desarrollo de la percepción, vipassanā. La sati del satipaṭṭhāna es la sati de la vipassanā, que está atenta a los paramattha dhammas."
+ },
+ {
+  "id": 78,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "The object of satipatthana is not a concept or a name but a characteristic of nama or rupa as it appears one at a time through the sense-doors or the mind-door. By being directly aware of the reality which appears understanding can gradually develop so that eventually nama and rupa can be seen as they are, as impermanent and non-self. The object of satipatthana is not a concept, because a concept is not real in the ultimate sense, it is merely an object of thinking. Concepts do not arise and fall away, they do not have the characteristics of impermanence and non-self which are the objects of understanding.",
+  "pt": "O objeto do satipaṭṭhāna não é um conceito nem um nome, mas uma característica de nāma ou rūpa, tal como aparece, uma de cada vez, pelas portas dos sentidos ou pela porta da mente. Ao estar diretamente consciente da realidade que aparece, a compreensão pode se desenvolver gradualmente, de modo que, por fim, nāma e rūpa possam ser vistos como são, como impermanentes e não-eu. O objeto do satipaṭṭhāna não é um conceito, porque um conceito não é real no sentido último; é apenas um objeto do pensamento. Os conceitos não surgem e não se desfazem; não têm as características de impermanência e não-eu, que são os objetos da compreensão.",
+  "en": "",
+  "es": "El objeto del satipaṭṭhāna no es un concepto ni un nombre, sino una característica de nāma o rūpa, tal como aparece, una a una, por las puertas de los sentidos o por la puerta de la mente. Al estar directamente consciente de la realidad que aparece, la comprensión puede desarrollarse gradualmente, de modo que, finalmente, nāma y rūpa puedan verse tal como son, como impermanentes y no-yo. El objeto del satipaṭṭhāna no es un concepto, porque un concepto no es real en sentido último; es solo un objeto del pensamiento. Los conceptos no surgen ni se desvanecen; no tienen las características de impermanencia y no-yo, que son los objetos de la comprensión."
+ },
+ {
+  "id": 79,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "When we listen to the Dhamma and investigate nama and rupa which appear we can think in the right way of realities and this way of thinking is accompanied by sati. Then we begin to have right understanding of realities. Sati which is directly aware of the characteristic of a reality which appears is still another level of sati and this is different from thinking of realities. When there is awareness of a reality, understanding of that reality can gradually develop at that moment. Understanding, panna, is a sobhana cetasika, a beautiful cetasika. Panna does not accompany each kusala citta: some kusala cittas are accompanied by panna, some are not.",
+  "pt": "Quando escutamos o Dhamma e investigamos nāma e rūpa que aparecem, podemos pensar de maneira correta sobre as realidades, e esse modo de pensar é acompanhado de sati. Então começamos a ter compreensão correta das realidades. A sati que está diretamente consciente da característica de uma realidade que aparece é ainda outro nível de sati, e é diferente de pensar sobre as realidades. Quando há consciência de uma realidade, a compreensão dessa realidade pode se desenvolver gradualmente naquele momento. A compreensão, paññā, é um cetasika sobhana, um cetasika belo. A paññā não acompanha cada kusala citta: alguns kusala cittas são acompanhados de paññā, outros não.",
+  "en": "",
+  "es": "Cuando escuchamos el Dhamma e investigamos nāma y rūpa que aparecen, podemos pensar de manera correcta sobre las realidades, y este modo de pensar está acompañado de sati. Entonces empezamos a tener comprensión correcta de las realidades. La sati que está directamente consciente de la característica de una realidad que aparece es otro nivel más de sati, y es distinto de pensar sobre las realidades. Cuando hay consciencia de una realidad, la comprensión de esa realidad puede desarrollarse gradualmente en ese momento. La comprensión, paññā, es un cetasika sobhana, un cetasika bello. La paññā no acompaña a cada kusala citta: algunos kusala cittas están acompañados de paññā, otros no."
+ },
+ {
+  "id": 80,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "When we develop satipatthana we come to understand the difference between realities, paramattha dhammas, and concepts. A chair, for example, is a concept. When we touch a chair, the chair is not experienced through touch, but the reality of hardness can be experienced through the bodysense. Through the bodysense the following rupas can be experienced: the Element of Earth or solidity, appearing as hardness or softness, the Element of Fire, appearing as heat or cold, and the Element of Wind, appearing as motion or pressure.",
+  "pt": "Quando desenvolvemos o satipaṭṭhāna, chegamos a compreender a diferença entre as realidades, paramattha dhammas, e os conceitos. Uma cadeira, por exemplo, é um conceito. Quando tocamos uma cadeira, a cadeira não é experimentada pelo tato, mas a realidade da dureza pode ser experimentada pelo sentido corporal. Pelo sentido corporal podem ser experimentadas as seguintes rūpas: o Elemento Terra, ou solidez, que aparece como dureza ou maciez; o Elemento Fogo, que aparece como calor ou frio; e o Elemento Vento, que aparece como movimento ou pressão.",
+  "en": "",
+  "es": "Cuando desarrollamos el satipaṭṭhāna, llegamos a comprender la diferencia entre las realidades, paramattha dhammas, y los conceptos. Una silla, por ejemplo, es un concepto. Cuando tocamos una silla, la silla no se experimenta por el tacto, pero la realidad de la dureza puede experimentarse por el sentido corporal. Por el sentido corporal pueden experimentarse las siguientes rūpas: el Elemento Tierra, o solidez, que aparece como dureza o blandura; el Elemento Fuego, que aparece como calor o frío; y el Elemento Viento, que aparece como movimiento o presión."
+ },
+ {
+  "id": 81,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "When we see a chair, the chair does not impinge on the eyesense, it is colour or visible object which impinges on the eyesense and can be experienced through the eyes. Someone asked what seeing-consciousness sees, whether particular colours like red or blue are experienced by seeing-consciousness. Seeing-consciousness sees whatever is visible, all that appears through the eyesense, but it does not pay attention to a particular colour like red or blue. When we notice that something is red or blue, it is not seeing, but there are cittas arising in a mind-door process which think of visible object or define it. When there is no sati we confuse paramattha dhammas and concepts. When I was watching someone who was talking on T.V., Acharn Sujin reminded me, asking, \"Can visible object talk?\" When we see the outlines of things, when we notice the shape and form of things it is not seeing but there are cittas arising in a mind-door process which define what was seen. Because of remembrance of former experiences we know the meaning of things. Remembrance, sanna, is a cetasika which accompanies each citta and which remembers or marks the object so that it can be recognized later on.",
+  "pt": "Quando vemos uma cadeira, a cadeira não atinge o sentido do olho; é a cor, ou objeto visível, que atinge o sentido do olho e pode ser experimentado pelos olhos. Alguém perguntou o que a consciência do ver vê, se cores particulares, como vermelho ou azul, são experimentadas pela consciência do ver. A consciência do ver vê tudo o que é visível, tudo o que aparece pelo sentido do olho, mas não presta atenção a uma cor particular, como vermelho ou azul. Quando notamos que algo é vermelho ou azul, não é ver; há cittas que surgem em um processo da porta da mente, que pensam sobre o objeto visível ou o definem. Quando não há sati, confundimos paramattha dhammas e conceitos. Quando eu observava alguém que falava na televisão, Acharn Sujin me lembrou, perguntando: “O objeto visível pode falar?” Quando vemos os contornos das coisas, quando notamos a forma e a figura das coisas, não é ver; há cittas que surgem em um processo da porta da mente e definem o que foi visto. Graças à lembrança de experiências anteriores, conhecemos o significado das coisas. A lembrança, saññā, é um cetasika que acompanha cada citta e que lembra ou marca o objeto, para que possa ser reconhecido mais tarde.",
+  "en": "",
+  "es": "Cuando vemos una silla, la silla no toca el sentido del ojo; es el color, u objeto visible, el que toca el sentido del ojo y puede experimentarse por los ojos. Alguien preguntó qué ve la consciencia del ver, si colores particulares, como el rojo o el azul, son experimentados por la consciencia del ver. La consciencia del ver ve todo lo que es visible, todo lo que aparece por el sentido del ojo, pero no presta atención a un color particular, como el rojo o el azul. Cuando notamos que algo es rojo o azul, eso no es ver; hay cittas que surgen en un proceso de la puerta de la mente, que piensan sobre el objeto visible o lo definen. Cuando no hay sati, confundimos paramattha dhammas y conceptos. Cuando yo observaba a alguien que hablaba en la televisión, Acharn Sujin me lo recordó preguntando: “¿Puede hablar el objeto visible?” Cuando vemos los contornos de las cosas, cuando notamos la forma y la figura de las cosas, eso no es ver; hay cittas que surgen en un proceso de la puerta de la mente y definen lo que se ha visto. Gracias al recuerdo de experiencias anteriores, conocemos el significado de las cosas. El recuerdo, saññā, es un cetasika que acompaña a cada citta y que recuerda o marca el objeto, para que pueda reconocerse más tarde."
+ },
+ {
+  "id": 82,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Through ears hearing-consciousness hears sound. It seems that we hear words spoken by someone, but at such moments there are cittas arising in a mind-door process which think of concepts. Cittas arise and fall away very rapidly and only when satipatthana is developed the difference between such moments can be discerned. Through the nose odour appears, through the tongue flavour appears, there is only one reality at a time appearing through one of the six doors. Because of our accumulated ignorance we join different realities together into a \"whole\" of a person or a thing, instead of being aware of realities as they appear one at a time. The remembrance of a \"whole\" hides the characteristic of anatta. We do not see that what we take for a person consists of different elements which arise and fall away and are not self.",
+  "pt": "Pelos ouvidos, a consciência do ouvir ouve o som. Parece que ouvimos as palavras pronunciadas por alguém, mas, nesses momentos, há cittas surgindo em um processo da porta da mente que pensam em conceitos. Os cittas surgem e se desfazem muito rapidamente, e só quando o satipaṭṭhāna é desenvolvido é que se pode discernir a diferença entre esses momentos. Pelo nariz surge o odor; pela língua surge o sabor; há apenas uma realidade de cada vez aparecendo por uma das seis portas. Por causa de nossa ignorância acumulada, unimos diferentes realidades em um “todo” de uma pessoa ou de uma coisa, em vez de estar cientes das realidades à medida que aparecem, uma de cada vez. A lembrança de um “todo” oculta a característica do anattā. Não percebemos que o que tomamos por uma pessoa consiste em diferentes elementos que surgem e se desfazem e não são eu.",
+  "en": "",
+  "es": "Por los oídos, la consciencia del oír oye el sonido. Parece que oímos las palabras que dice alguien, pero en esos momentos hay cittas que surgen en un proceso de la puerta de la mente y piensan en conceptos. Los cittas surgen y se desvanecen muy rápidamente, y solo cuando se desarrolla el satipaṭṭhāna puede discernirse la diferencia entre esos momentos. Por la nariz aparece el olor; por la lengua aparece el sabor; solo hay una realidad a la vez apareciendo por una de las seis puertas. Por nuestra ignorancia acumulada unimos distintas realidades en un “todo” de una persona o de una cosa, en lugar de estar conscientes de las realidades a medida que aparecen, una a una. El recuerdo de un “todo” oculta la característica del anattā. No vemos que lo que tomamos por una persona consiste en distintos elementos que surgen y se desvanecen y que no son yo."
+ },
+ {
+  "id": 83,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "When a rupa such as colour appears there is also nama which experiences colour, otherwise colour could not appear. It is the same in the case of the other sense objects. If there were no cittas arising in the different processes nothing could appear. The characteristics of nama and rupa are different: rupa does not know anything and nama experiences an object. Visible object appears, but the nama which experiences it seems to be hidden. It is difficult to distinguish between the characteristics of nama and rupa, they seem to be together. When visible object appears there is also the nama which experiences it, but when sati arises it is aware of only one characteristic at a time. It depends on conditions of which object sati is aware, be it nama or rupa, nobody can direct sati. So long as nama and rupa are not clearly distinguished from each other there is still \"personality belief\", sakkaya ditthi [wrong view arising with the body].",
+  "pt": "Quando uma rūpa, como a cor, aparece, há também um nāma que experimenta a cor; de outro modo, a cor não poderia aparecer. É o mesmo no caso dos outros objetos dos sentidos. Se não houvesse cittas surgindo nos diferentes processos, nada poderia aparecer. As características de nāma e rūpa são diferentes: a rūpa não sabe nada, e o nāma experimenta um objeto. O objeto visível aparece, mas o nāma que o experimenta parece estar oculto. É difícil distinguir as características de nāma e rūpa; parecem estar juntos. Quando o objeto visível aparece, há também o nāma que o experimenta, mas quando a sati surge, ela está ciente de apenas uma característica de cada vez. Depende das condições de qual objeto a sati está ciente, seja nāma ou rūpa; ninguém pode dirigir a sati. Enquanto nāma e rūpa não forem claramente distinguidos um do outro, ainda há a “crença na personalidade”, sakkāya diṭṭhi [visão errada que surge com o corpo].",
+  "en": "",
+  "es": "Cuando aparece una rūpa, como el color, también hay un nāma que experimenta el color; de otro modo, el color no podría aparecer. Lo mismo ocurre con los demás objetos de los sentidos. Si no hubiera cittas surgiendo en los distintos procesos, nada podría aparecer. Las características de nāma y rūpa son distintas: la rūpa no sabe nada, y el nāma experimenta un objeto. El objeto visible aparece, pero el nāma que lo experimenta parece estar oculto. Es difícil distinguir las características de nāma y rūpa; parecen estar juntas. Cuando aparece el objeto visible, también está el nāma que lo experimenta, pero cuando surge la sati, es consciente de solo una característica a la vez. Depende de las condiciones qué objeto es consciente la sati, sea nāma o rūpa; nadie puede dirigir la sati. Mientras nāma y rūpa no se distingan claramente uno del otro, todavía hay “creencia en la personalidad”, sakkāya diṭṭhi [visión errónea que surge con el cuerpo]."
+ },
+ {
+  "id": 84,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "There are paramattha dhammas all the time, but we do not know that they are paramattha dhammas, Acharn Somphon reminded us several times. He stressed that our clinging to a self is deeply rooted: we cling to \"our eyes, our ears, our body\". We heard these words before, but when we have investigated realities more thoroughly, the same words become more meaningful. They can be the condition for the development of more understanding of realities. That is why listening to the Dhamma was stressed so often. Listening is most valuable for those who have not heard the Dhamma before, as well as for those who have already studied the teachings. Listening is a true treasure. In the \"Gradual Sayings\" (IV, Book of the Sevens, Ch I, 6) we read about the seven treasures of faith, virtue, conscientiousness, fear of blame, listening, bounty and wisdom. We read about the treasure of listening:",
+  "pt": "Há paramattha dhammas o tempo todo, mas não sabemos que são paramattha dhammas, lembrou-nos Acharn Somphon várias vezes. Ele enfatizou que nosso apego a um eu está profundamente enraizado: nos apegamos a “nossos olhos, nossos ouvidos, nosso corpo”. Ouvimos essas palavras antes, mas, quando investigamos as realidades com mais profundidade, as mesmas palavras ganham mais significado. Elas podem ser a condição para o desenvolvimento de mais compreensão das realidades. Por isso a escuta do Dhamma foi enfatizada tantas vezes. Ouvir é mais valioso para quem nunca ouviu o Dhamma, assim como para quem já estudou os ensinamentos. Ouvir é um verdadeiro tesouro. Nas “Palavras Graduais” (IV, Livro dos Sete, Cap. I, 6) lemos sobre os sete tesouros: fé, virtude, consciência moral, temor de ser censurado, ouvir, generosidade e sabedoria. Lemos sobre o tesouro de ouvir:",
+  "en": "",
+  "es": "Hay paramattha dhammas en todo momento, pero no sabemos que son paramattha dhammas, nos recordó Acharn Somphon varias veces. Subrayó que nuestro apego a un yo está profundamente arraigado: nos apegamos a “nuestros ojos, nuestros oídos, nuestro cuerpo”. Escuchamos estas palabras antes, pero cuando investigamos las realidades más a fondo, las mismas palabras cobran más significado. Pueden ser la condición para desarrollar más comprensión de las realidades. Por eso se insistió tantas veces en escuchar el Dhamma. Escuchar es lo más valioso para quienes no han oído antes el Dhamma, así como para quienes ya han estudiado las enseñanzas. Escuchar es un verdadero tesoro. En las “Palabras Graduales” (IV, Libro de los Siete, Cap. I, 6) leemos sobre los siete tesoros: la fe, la virtud, la conciencia moral, el temor a ser censurado, el escuchar, la generosidad y la sabiduría. Leemos sobre el tesoro de escuchar:"
+ },
+ {
+  "id": 85,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "...Consider the ariyan disciple who listens much; there is a retaining, a storing of things heard; and those things, lovely in the beginning, lovely in the middle, lovely in the end, which set forth in meaning and in detail the divine life, wholly fulfilled, perfectly pure; all those are heard much by him, retained in mind, familiarized by talk, pored over, well penetrated by right view. This is called the treasure of listening...",
+  "pt": "…Considerem o discípulo nobre que escuta muito; há uma retenção, um armazenamento das coisas ouvidas; e essas coisas, belas no início, belas no meio, belas no fim, que expõem em significado e em detalhe a vida divina, completamente cumprida, perfeitamente pura; todas essas coisas ele ouve muito, retém na mente, familiariza-se por meio da fala, medita sobre elas, penetra-as bem com a visão correta. Isto é chamado de o tesouro de ouvir…",
+  "en": "",
+  "es": "…Considérese al discípulo noble que escucha mucho; hay una retención, un almacenamiento de las cosas oídas; y esas cosas, bellas al principio, bellas en el medio, bellas al final, que exponen en significado y en detalle la vida divina, completamente cumplida, perfectamente pura; todas esas cosas él las oye mucho, las retiene en la mente, se familiariza con ellas mediante la conversación, las medita, y las penetra bien con la visión correcta. Esto se llama el tesoro de escuchar…"
+ },
+ {
+  "id": 86,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "When we see the benefit of listening we gain more confidence in the Dhamma. We can never listen enough. Ariyans, those who have attained enlightenment, are called \"those who have heard much\"; listening was for them the condition to develop understanding and even attain enlightenment. When we listen and consider the Dhamma samma sati, right mindfulness of the eightfold Path, will arise when there are the right conditions for its arising. Acharn Sujin repeated time and again that we cannot do anything to have more sati because there is no self who \"has\" sati. Moreover, the goal should not be to have many moments of sati, but the elimination of ignorance by the development of understanding, panna. By listening we gain more understanding of realities. Sanna, remembrance, is the proximate cause of sati. We remember what we heard and we ponder over it. The object of theoretical understanding is the same as the object of panna which is developed by direct awareness of realities. The objects, nama and rupa, are the same, but, as understanding develops, their characteristics are more clearly understood. Acharn Sujin reminded us that when we try very hard to have sati life becomes a heavy burden. The development of satipatthana should not make our life heavy but light. If there is clinging to sati it hinders its development.",
+  "pt": "Quando vemos o benefício de ouvir, ganhamos mais confiança no Dhamma. Nunca podemos ouvir o suficiente. Os ariyas, aqueles que alcançaram a iluminação, são chamados de “os que ouviram muito”; para eles, ouvir foi a condição para desenvolver a compreensão e até mesmo alcançar a iluminação. Quando escutamos e consideramos o Dhamma, a sammā sati, a atenção plena correta do Caminho Óctuplo, surgirá quando houver as condições corretas para seu surgimento. Acharn Sujin repetiu inúmeras vezes que não podemos fazer nada para ter mais sati, porque não há um eu que “tenha” sati. Além disso, a meta não deve ser ter muitos momentos de sati, mas a eliminação da ignorância pelo desenvolvimento da compreensão, paññā. Ao ouvir, ganhamos mais compreensão das realidades. Saññā, a lembrança, é a causa imediata da sati. Lembramos do que ouvimos e refletimos sobre isso. O objeto da compreensão teórica é o mesmo objeto da paññā, que se desenvolve pela consciência direta das realidades. Os objetos, nāma e rūpa, são os mesmos, mas, à medida que a compreensão se desenvolve, suas características são compreendidas com mais clareza. Acharn Sujin nos lembrou que, quando nos esforçamos muito para ter sati, a vida se torna um peso pesado. O desenvolvimento do satipaṭṭhāna não deve tornar nossa vida pesada, mas leve. Se há apego à sati, isso impede seu desenvolvimento.",
+  "en": "",
+  "es": "Cuando vemos el beneficio de escuchar, ganamos más confianza en el Dhamma. Nunca podemos escuchar lo suficiente. Los ariyas, aquellos que han alcanzado la iluminación, se llaman “los que han oído mucho”; para ellos, escuchar fue la condición para desarrollar la comprensión e incluso alcanzar la iluminación. Cuando escuchamos y consideramos el Dhamma, la sammā sati, la atención plena correcta del Óctuple Sendero, surgirá cuando existan las condiciones correctas para su aparición. Acharn Sujin repitió una y otra vez que no podemos hacer nada para tener más sati, porque no hay un yo que “tenga” sati. Además, la meta no debe ser tener muchos momentos de sati, sino la eliminación de la ignorancia mediante el desarrollo de la comprensión, paññā. Al escuchar, ganamos más comprensión de las realidades. Saññā, el recuerdo, es la causa próxima de la sati. Recordamos lo que oímos y reflexionamos sobre ello. El objeto de la comprensión teórica es el mismo que el objeto de la paññā que se desarrolla mediante la consciencia directa de las realidades. Los objetos, nāma y rūpa, son los mismos, pero, a medida que la comprensión se desarrolla, sus características se comprenden con más claridad. Acharn Sujin nos recordó que, cuando nos esforzamos mucho por tener sati, la vida se vuelve una carga pesada. El desarrollo del satipaṭṭhāna no debe hacer nuestra vida pesada, sino ligera. Si hay apego a la sati, esto impide su desarrollo."
+ },
+ {
+  "id": 87,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "When we were in the Dong Devi Temple people asked the Abbot how one can know the value of sati. The Abbot did not want to answer this question because when samma-sati, right mindfulness of the eightfold Path, arises one can see for oneself its value. The goal of satipatthana is not to obtain something for oneself but detachment. The Abbot warned us not to be impatient, we should learn the meaning of endurance, patience and perseverance. There may be one moment of sati and then it may not arise for a long time. He repeated: \"It does not matter, it does not matter.\" He said: it is easy to know the terms of the teachings, but that is not enough. Sati should be aware of the characteristics which appear. The development of satipatthana should be the most natural matter, he stressed. It is not natural when we have desire for sati. We know in theory that sati is anatta, non-self, but we may still cling to sati and take it for self.",
+  "pt": "Quando estávamos no Templo Dong Devi, as pessoas perguntaram ao abade como se pode saber o valor da sati. O abade não quis responder a essa pergunta, porque, quando surge a samma-sati, a atenção plena correta do Caminho Óctuplo, pode-se ver por si mesmo o seu valor. A meta do satipaṭṭhāna não é obter algo para si, mas o desapego. O abade nos advertiu para não sermos impacientes; devemos aprender o significado de resistência, paciência e perseverança. Pode haver um momento de sati, e depois ela pode não surgir por muito tempo. Ele repetiu: “Não importa, não importa.” Disse que é fácil conhecer os termos dos ensinamentos, mas isso não basta. A sati deve estar ciente das características que aparecem. O desenvolvimento do satipaṭṭhāna deve ser a coisa mais natural, ele enfatizou. Não é natural quando temos desejo pela sati. Sabemos em teoria que a sati é anattā, não-eu, mas ainda podemos nos apegar à sati e tomá-la como eu.",
+  "en": "",
+  "es": "Cuando estábamos en el Templo Dong Devi, la gente preguntó al abad cómo se puede conocer el valor de la sati. El abad no quiso responder a esa pregunta, porque cuando surge la samma-sati, la atención plena correcta del Óctuple Sendero, uno mismo puede ver su valor. La meta del satipaṭṭhāna no es obtener algo para uno mismo, sino el desapego. El abad nos advirtió que no fuéramos impacientes; debemos aprender el significado de la resistencia, la paciencia y la perseverancia. Puede haber un momento de sati y luego puede que no surja durante mucho tiempo. Repitió: “No importa, no importa.” Dijo que es fácil conocer los términos de las enseñanzas, pero eso no basta. La sati debe ser consciente de las características que aparecen. El desarrollo del satipaṭṭhāna debe ser lo más natural, subrayó. No es natural cuando tenemos deseo de sati. Sabemos en teoría que la sati es anattā, no-yo, pero aún podemos apegarnos a la sati y tomarla como yo."
+ },
+ {
+  "id": 88,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "We may not notice that the belief in a self motivates our deeds, speech, feelings and thoughts. Before we realize it there may be an idea of self who notices characteristics of realities. We may for example try to find out what seeing is, but we forget that seeing falls away immediately. It arises, appears just for an extremely short moment and then disappears, it cannot be found again. When we try to be aware of seeing we may be only thinking of an idea we conceive of seeing. Attachment lures us all the time, but also attachment should be the object of understanding, otherwise it can never be eradicated.",
+  "pt": "Talvez não percebamos que a crença em um eu motiva nossos atos, nossa fala, nossos sentimentos e pensamentos. Antes que percebamos, pode haver uma ideia de eu que nota as características das realidades. Podemos, por exemplo, tentar descobrir o que é o ver, mas esquecemos que o ver se desfaz imediatamente. Ele surge e aparece apenas por um instante extremamente curto e depois desaparece; não pode ser encontrado novamente. Quando tentamos estar conscientes do ver, talvez estejamos apenas pensando em uma ideia que formamos sobre o ver. O apego nos seduz o tempo todo; mas o apego também deve ser objeto de compreensão, senão jamais poderá ser erradicado.",
+  "en": "",
+  "es": "Quizás no notemos que la creencia en un yo motiva nuestros actos, nuestro habla, nuestros sentimientos y pensamientos. Antes de darnos cuenta, puede haber una idea de yo que observa las características de las realidades. Podemos, por ejemplo, intentar averiguar qué es el ver, pero olvidamos que el ver se desvanece de inmediato. Surge y aparece solo por un instante extremadamente breve y luego desaparece; no puede volver a encontrarse. Cuando tratamos de ser conscientes del ver, quizás solo estemos pensando en una idea que nos hemos formado del ver. El apego nos seduce todo el tiempo; pero el apego también debe ser objeto de comprensión, de lo contrario nunca podrá erradicarse."
+ },
+ {
+  "id": 89,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "The whole day we touch things such as a plate, a cup, a table. Body-consciousness experiences hardness. Usually we are absorbed in the objects we handle and we do not pay attention to the characteristic of hardness. But sometimes there are conditions for considering the characteristic of hardness. This is conditioned by listening to the Dhamma. When sati arises one may begin to see the difference between the moments we are absorbed in concepts and the moments that there is awareness and a beginning of understanding of a reality which appears. However, we should not expect to have clear understanding of realities immediately. One may have doubt whether there was sati or only thinking of realities. When thinking arises it does so because of conditions and it should be known as a type of nama, not self. This is the way to continue developing satipatthana. There should be no worry, because whatever happens is conditioned.",
+  "pt": "Durante todo o dia tocamos coisas como um prato, uma xícara, uma mesa. A consciência corporal experimenta a dureza. Geralmente estamos absorvidos nos objetos que manuseamos e não prestamos atenção à característica da dureza. Mas às vezes há condições para considerar a característica da dureza. Isso é condicionado por escutar o Dhamma. Quando a sati surge, pode-se começar a ver a diferença entre os momentos em que estamos absorvidos em conceitos e os momentos em que há consciência e um começo de compreensão de uma realidade que aparece. No entanto, não devemos esperar ter uma compreensão clara das realidades imediatamente. Pode-se ter dúvida se houve sati ou apenas pensamento sobre as realidades. Quando surge o pensamento, ele surge por causa de condições, e deve ser conhecido como um tipo de nāma, não como eu. Este é o caminho para continuar desenvolvendo o satipaṭṭhāna. Não deve haver preocupação, porque tudo o que acontece é condicionado.",
+  "en": "",
+  "es": "Durante todo el día tocamos cosas como un plato, una taza, una mesa. La consciencia corporal experimenta la dureza. Por lo general, estamos absortos en los objetos que manejamos y no prestamos atención a la característica de la dureza. Pero a veces hay condiciones para considerar la característica de la dureza. Esto está condicionado por escuchar el Dhamma. Cuando surge la sati, uno puede empezar a ver la diferencia entre los momentos en que está absorto en conceptos y los momentos en que hay consciencia y un comienzo de comprensión de una realidad que aparece. Sin embargo, no debemos esperar tener una comprensión clara de las realidades de inmediato. Uno puede tener dudas sobre si hubo sati o solo pensamiento sobre las realidades. Cuando surge el pensamiento, surge por condiciones y debe conocerse como un tipo de nāma, no como yo. Este es el camino para seguir desarrollando el satipaṭṭhāna. No debe haber preocupación, porque todo lo que sucede está condicionado."
+ },
+ {
+  "id": 90,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "When panna has been developed to the degree that the first stage of insight is reached, the characteristic of nama is clearly distinguished from the characteristic of rupa. However, sati can arise even when this stage is not realized yet. There has to be a beginning, sati has to be aware over and over again of whatever reality appears, this is the only way that panna can develop. When sati is attentive, aware of a characteristic, panna can investigate that reality.",
+  "pt": "Quando a paññā se desenvolveu até o ponto em que se alcança o primeiro estágio da percepção, a característica de nāma é claramente distinguida da característica de rūpa. No entanto, a sati pode surgir mesmo antes que esse estágio seja alcançado. Deve haver um começo; a sati tem de estar consciente, repetidas vezes, de qualquer realidade que apareça; esse é o único modo pelo qual a paññā pode se desenvolver. Quando a sati é atenta, consciente de uma característica, a paññā pode investigar essa realidade.",
+  "en": "",
+  "es": "Cuando la paññā se ha desarrollado hasta el punto de alcanzar la primera etapa de la percepción, la característica de nāma se distingue claramente de la característica de rūpa. Sin embargo, la sati puede surgir incluso antes de alcanzar esta etapa. Debe haber un comienzo; la sati tiene que estar consciente, una y otra vez, de cualquier realidad que aparezca; esta es la única manera en que la paññā puede desarrollarse. Cuando la sati está atenta, consciente de una característica, la paññā puede investigar esa realidad."
+ },
+ {
+  "id": 91,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Before we listened to the Dhamma there was complete ignorance of realities, we did not know the difference between concepts and paramattha dhammas. Through satipatthana we can verify that what the Buddha taught is true. The theory of the teachings is in agreement with what is realized through the practice, the development of panna.",
+  "pt": "Antes de ouvirmos o Dhamma, havia ignorância completa das realidades; não sabíamos a diferença entre conceitos e paramattha dhammas. Por meio do satipaṭṭhāna podemos verificar que o que o Buda ensinou é verdadeiro. A teoria dos ensinamentos está de acordo com o que se realiza pela prática, o desenvolvimento da paññā.",
+  "en": "",
+  "es": "Antes de escuchar el Dhamma, había una ignorancia completa de las realidades; no sabíamos la diferencia entre conceptos y paramattha dhammas. Mediante el satipaṭṭhāna podemos verificar que lo que enseñó el Buda es verdadero. La teoría de las enseñanzas concuerda con lo que se realiza mediante la práctica, el desarrollo de la paññā."
+ },
+ {
+  "id": 92,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "As understanding develops confidence in the teachings will grow. The ariyan, the person who has attained enlightenment, has strong confidence, saddha, he has confidence to the degree of \"power\". We read in the \"Gradual Sayings\" (III, Book of the Fives, Ch I, 2, The Powers in detail) about the power of faith:",
+  "pt": "À medida que a compreensão se desenvolve, a confiança nos ensinamentos cresce. O ariya, a pessoa que alcançou a iluminação, tem forte confiança, saddhā; ele tem confiança no grau de “força”. Lemos nas “Palavras Graduais” (III, Livro dos Cinco, Cap. I, 2, As Forças em detalhe) sobre a força da fé:",
+  "en": "",
+  "es": "A medida que se desarrolla la comprensión, crece la confianza en las enseñanzas. El ariya, la persona que ha alcanzado la iluminación, tiene una confianza firme, saddhā; tiene confianza en el grado de “fuerza”. Leemos en las “Palabras Graduales” (III, Libro de los Cinco, Cap. I, 2, Las Fuerzas en detalle) sobre la fuerza de la fe:"
+ },
+ {
+  "id": 93,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "And what monks, is the power of faith?",
+  "pt": "E o que é, monges, a força da fé?",
+  "en": "",
+  "es": "¿Y qué es, monjes, la fuerza de la fe?"
+ },
+ {
+  "id": 94,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Herein, monks, the ariyan disciple has faith and believes in the enlightenment of the Tathagata: Of a truth he is the Exalted One, arahat, fully enlightened, abounding in wisdom and right, the well-gone, the world-knower, the incomparable tamer of tamable men, the teacher of devas and men, the Buddha, the Exalted One. This, monks, is called the power of faith....",
+  "pt": "Aqui, monges, o discípulo ariya tem fé e acredita na iluminação do Tathāgata: “Em verdade, ele é o Bem-Aventurado, arahant, plenamente iluminado, repleto de sabedoria e de conduta correta, o bem-ido, o conhecedor do mundo, o incomparável domador de homens domáveis, o mestre dos devas e dos homens, o Buda, o Bem-Aventurado.” Isto, monges, é chamado de a força da fé…",
+  "en": "",
+  "es": "Aquí, monjes, el discípulo ariya tiene fe y cree en la iluminación del Tathāgata: “En verdad, él es el Bienaventurado, arahant, plenamente iluminado, colmado de sabiduría y de conducta correcta, el bien ido, el conocedor del mundo, el incomparable domador de hombres domables, el maestro de devas y de hombres, el Buda, el Bienaventurado.” Esto, monjes, se llama la fuerza de la fe…"
+ },
+ {
+  "id": 95,
+  "rend": "chapter",
+  "paranum": null,
+  "pali": "Chapter 4 — The Stages of Insight",
+  "pt": "Capítulo 4 — As etapas da percepção",
+  "en": "",
+  "es": "Capítulo 4 — Las etapas de la percepción"
+ },
+ {
+  "id": 96,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Vipassana or insight is panna which sees the characteristics of realities as they are. Vipassana nana is panna which has become accomplished in the development of the understanding of realities. There are several stages of vipassana nana, beginning with clearly distinguishing the difference between the characteristics of nama and rupa, and continuing on with higher stages until the attainment of enlightenment.",
+  "pt": "Vipassanā, ou percepção, é paññā que vê as características das realidades tal como são. Vipassanā ñāṇa é a paññā que se aperfeiçoou no desenvolvimento da compreensão das realidades. Há várias etapas do vipassanā ñāṇa, começando por distinguir claramente a diferença entre as características de nāma e rūpa, e prosseguindo por etapas mais elevadas até a realização da iluminação.",
+  "en": "",
+  "es": "La vipassanā, o percepción, es paññā que ve las características de las realidades tal como son. El vipassanā ñāṇa es la paññā que se ha perfeccionado en el desarrollo de la comprensión de las realidades. Hay varias etapas del vipassanā ñāṇa, que comienzan por distinguir claramente la diferencia entre las características de nāma y rūpa, y continúan con etapas superiores hasta la realización de la iluminación."
+ },
+ {
+  "id": 97,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "We should know what the realities are which panna should penetrate. They are not different from visible object, sound and the other objects as they appear at this moment through the six doors. They have been classified as the four \"Applications of Mindfulness\": Mindfulness of the body, including rupas, of feelings, of cittas and of dhammas which includes all objects not classified under the first three Applications of Mindfulness. There is no rule of which object sati is aware, it depends on conditions. Sati is not self, nobody can direct sati. At one moment sati may be aware of rupa, at another moment of feeling, of citta or of dhamma. Panna which arises together with samma-sati, right mindfulness, gradually begins to notice and to investigate the characteristics of nama and rupa which appear. Panna has to consider these very often, over and over again, until it clearly distinguishes between the characteristics of nama and rupa, and that is the first stage of vipassana nana, which is only a beginning stage.",
+  "pt": "Devemos saber quais são as realidades que a paññā deve penetrar. Elas não são diferentes do objeto visível, do som e dos outros objetos, tal como aparecem neste momento pelas seis portas. Elas foram classificadas como os quatro Estabelecimentos da Atenção Plena: atenção ao corpo, que inclui as rūpas; aos sentimentos; aos cittas; e aos dhammas, que incluem todos os objetos não classificados nos três primeiros Estabelecimentos da Atenção Plena. Não há regra sobre qual objeto a sati está ciente; depende das condições. A sati não é um eu; ninguém pode dirigir a sati. Em um momento a sati pode estar ciente de uma rūpa, em outro, de um sentimento, de um citta ou de um dhamma. A paññā que surge junto com a sammā sati, a atenção plena correta, começa gradualmente a notar e a investigar as características de nāma e rūpa que aparecem. A paññā tem de considerá-las muitas vezes, repetidamente, até distinguir claramente as características de nāma e rūpa; e essa é a primeira etapa do vipassanā ñāṇa, que é apenas uma etapa inicial.",
+  "en": "",
+  "es": "Debemos saber cuáles son las realidades que la paññā debe penetrar. No son diferentes del objeto visible, del sonido y de los demás objetos tal como aparecen en este momento por las seis puertas. Se han clasificado como los cuatro Fundamentos de la Atención Plena: la atención al cuerpo, que incluye las rūpas; a los sentimientos; a los cittas; y a los dhammas, que incluyen todos los objetos no clasificados en los tres primeros Fundamentos de la Atención Plena. No hay regla sobre qué objeto es consciente la sati; depende de las condiciones. La sati no es un yo; nadie puede dirigir la sati. En un momento la sati puede ser consciente de una rūpa, en otro de un sentimiento, de un citta o de un dhamma. La paññā que surge junto con la sammā sati, la atención plena correcta, empieza gradualmente a notar e investigar las características de nāma y rūpa que aparecen. La paññā tiene que considerarlas muchas veces, una y otra vez, hasta distinguir claramente las características de nāma y rūpa; y esa es la primera etapa del vipassanā ñāṇa, que es solo una etapa inicial."
+ },
+ {
+  "id": 98,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "When we were in the Dong Devi Temple we discussed the stages of insight in general. The Abbot warned us not to wait for the arising of the stages of insight. That is attachment, lobha, and if we do not realize this panna cannot develop. We should not be impatient because the development of panna takes a long time, even many lives. When we consider the amount of ignorance we have accumulated during countless lives we understand that panna cannot develop rapidly. We have to scrutinize ourselves in order to find out whether there is an idea of self who develops understanding. Acharn Sujin said that even when we think that we do not have expectations there may still be an idea of \"self who does not expect anything\". We were very grateful for all the reminders concerning impatience or clinging to the self, because these are helpful for the continuation of the development of understanding. When we listen and consider the Dhamma, when we read and study, there are conditions for awareness, but we cannot predict when it will arise. When we think in the right way of nama and rupa, there is sati of the level of thinking, and when there is direct awareness of one reality at a time right understanding of the eightfold Path can begin to develop. It is difficult to know the difference between nama and rupa. Knowing this in theory is not enough. Visible object which is rupa appears through the eyes. Seeing does not appear through the eyes. Sound which is rupa appears through the ears. Hearing does not appear through the ears. Nama appears only through the mind-door, but we are ignorant of the mind-door. Visible object which is rupa appears through the eyes. Seeing does not appear through the eyes. Sound which is rupa appears through the ears. Hearing does not appear through the ears.",
+  "pt": "Quando estávamos no Templo Dong Devi, discutimos em termos gerais as etapas da percepção. O abade nos advertiu para não esperar o surgimento das etapas da percepção. Isso é apego, lobha, e, se não o percebermos, a paññā não poderá se desenvolver. Não devemos ser impacientes, porque o desenvolvimento da paññā leva muito tempo, talvez muitas vidas. Quando consideramos a quantidade de ignorância que acumulamos ao longo de inúmeras vidas, entendemos que a paññā não pode se desenvolver rapidamente. Temos de examinar a nós mesmos para descobrir se há uma ideia de um eu que desenvolve a compreensão. Acharn Sujin disse que, mesmo quando pensamos não ter expectativas, pode ainda haver uma ideia de “um eu que não espera nada”. Ficamos muito gratos por todos os lembretes sobre a impaciência ou o apego ao eu, porque eles ajudam a continuar o desenvolvimento da compreensão. Quando escutamos e consideramos o Dhamma, quando lemos e estudamos, há condições para a consciência, mas não podemos prever quando ela surgirá. Quando pensamos de modo correto sobre nāma e rūpa, há sati no nível do pensamento; e quando há consciência direta de uma realidade de cada vez, a compreensão correta do Caminho Óctuplo pode começar a se desenvolver. É difícil saber a diferença entre nāma e rūpa. Saber isso em teoria não basta. O objeto visível, que é rūpa, aparece pelos olhos. O ver não aparece pelos olhos. O som, que é rūpa, aparece pelos ouvidos. O ouvir não aparece pelos ouvidos. Nāma aparece somente pela porta da mente, mas somos ignorantes da porta da mente. O objeto visível, que é rūpa, aparece pelos olhos. O ver não aparece pelos olhos. O som, que é rūpa, aparece pelos ouvidos. O ouvir não aparece pelos ouvidos.",
+  "en": "",
+  "es": "Cuando estábamos en el Templo Dong Devi, discutimos en general las etapas de la percepción. El abad nos advirtió que no esperáramos a que surgieran las etapas de la percepción. Eso es apego, lobha, y si no lo reconocemos, la paññā no puede desarrollarse. No debemos impacientarnos, porque el desarrollo de la paññā lleva mucho tiempo, quizás muchas vidas. Cuando consideramos la cantidad de ignorancia que hemos acumulado a lo largo de innumerables vidas, comprendemos que la paññā no puede desarrollarse rápidamente. Tenemos que examinarnos para averiguar si hay una idea de un yo que desarrolla la comprensión. Acharn Sujin dijo que, incluso cuando creemos que no tenemos expectativas, puede seguir habiendo una idea de “un yo que no espera nada”. Estuvimos muy agradecidos por todos los recordatorios sobre la impaciencia o el apego al yo, porque son útiles para continuar el desarrollo de la comprensión. Cuando escuchamos y consideramos el Dhamma, cuando leemos y estudiamos, hay condiciones para la consciencia, pero no podemos predecir cuándo surgirá. Cuando pensamos de manera correcta sobre nāma y rūpa, hay sati en el nivel del pensamiento; y cuando hay consciencia directa de una realidad a la vez, puede empezar a desarrollarse la comprensión correcta del Óctuple Sendero. Es difícil saber la diferencia entre nāma y rūpa. Saberlo en teoría no basta. El objeto visible, que es rūpa, aparece por los ojos. El ver no aparece por los ojos. El sonido, que es rūpa, aparece por los oídos. El oír no aparece por los oídos. Nāma aparece solo por la puerta de la mente, pero somos ignorantes de la puerta de la mente. El objeto visible, que es rūpa, aparece por los ojos. El ver no aparece por los ojos. El sonido, que es rūpa, aparece por los oídos. El oír no aparece por los oídos."
+ },
+ {
+  "id": 99,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Nama appears only through the mind-door, but we are ignorant of the mind-door. At the first stage of insight panna realizes the difference between the characteristics of nama and rupa through the mind-door and then there is no doubt about what the mind-door is. When that stage has not yet been reached there are moments of doubt about realities, but in spite of this, the development of understanding can continue little by little. When sati can be aware of rupa but not of nama, we should not worry about this. Later on there can be conditions for awareness of more kinds of objects, also of nama. We should not expect clear understanding in the beginning.",
+  "pt": "Nāma aparece somente pela porta da mente, mas somos ignorantes da porta da mente. Na primeira etapa da percepção, a paññā percebe a diferença entre as características de nāma e rūpa pela porta da mente, e então não há dúvida sobre o que é a porta da mente. Quando essa etapa ainda não foi alcançada, há momentos de dúvida sobre as realidades; mas, apesar disso, o desenvolvimento da compreensão pode continuar pouco a pouco. Quando a sati pode estar ciente de rūpa, mas não de nāma, não devemos nos preocupar com isso. Mais tarde podem surgir condições para a consciência de mais tipos de objetos, também de nāma. Não devemos esperar uma compreensão clara no início.",
+  "en": "",
+  "es": "Nāma aparece solo por la puerta de la mente, pero somos ignorantes de la puerta de la mente. En la primera etapa de la percepción, la paññā percibe la diferencia entre las características de nāma y rūpa por la puerta de la mente, y entonces no hay duda sobre lo que es la puerta de la mente. Cuando todavía no se ha alcanzado esa etapa, hay momentos de duda sobre las realidades; pero, a pesar de ello, el desarrollo de la comprensión puede continuar poco a poco. Cuando la sati puede ser consciente de la rūpa, pero no del nāma, no debemos preocuparnos por ello. Más adelante pueden surgir condiciones para la consciencia de más tipos de objetos, también del nāma. No debemos esperar una comprensión clara al principio."
+ },
+ {
+  "id": 100,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "The first stage of insight is nama-rupa-pariccheda-nana, \"defining\" [complete separation] of nama and rupa. It is the direct realization of the different characteristics of nama and rupa through the mind-door. The objects which usually appear as the world, appear as devoid of self, as anatta. The insight knowledge, vipassana nana, arising at that moment is not taken for self either. In this way the wrong view of self can eventually be eradicated. When someone believes that he knows the difference between nama and rupa he may know this with an idea of self who understands and that means that he has not attained any stage of insight. Or someone may believe that when the first stage of insight arises, the difference between seeing and visible object, hearing and sound should be known. However, there cannot be any selection of objects of sati, it entirely depends on the sati of which object there is awareness and understanding. The objects may be hardness and feeling for example, but there is no rule. There is no rule that realities must be known in pairs, such as seeing and visible object, hearing and sound. Vipassana nana distinguishes the characteristics of the different objects from each other and it realizes one object at a time as devoid of self. The moments of vipassana nana occur in mind-door processes of cittas, and when they have fallen away the world appears as it used to appear, as a whole, as different persons and things. Panna has to continue developing understanding of all realities which appear so that there can be conditions for the following stage of insight, the second stage.",
+  "pt": "A primeira etapa da percepção é o nāma-rūpa-pariccheda-ñāṇa, a “definição” [separação completa] de nāma e rūpa. É a realização direta das diferentes características de nāma e rūpa pela porta da mente. Os objetos que habitualmente aparecem como mundo aparecem como desprovidos de eu, como anattā. O conhecimento da percepção, vipassanā ñāṇa, que surge naquele momento, também não é tomado como eu. Desse modo, a visão errada do eu pode, por fim, ser erradicada. Quando alguém acredita que sabe a diferença entre nāma e rūpa, pode saber isso com uma ideia de um eu que compreende; e isso significa que ainda não alcançou nenhuma etapa da percepção. Ou alguém pode acreditar que, quando surge a primeira etapa da percepção, deve-se conhecer a diferença entre o ver e o objeto visível, entre o ouvir e o som. No entanto, não pode haver seleção dos objetos da sati; ela depende inteiramente de qual objeto a sati está ciente e compreendendo. Os objetos podem ser, por exemplo, a dureza e o sentimento, mas não há regra. Não há regra de que as realidades devam ser conhecidas em pares, como o ver e o objeto visível, o ouvir e o som. O vipassanā ñāṇa distingue as características dos diferentes objetos uns dos outros e percebe um objeto de cada vez como desprovido de eu. Os momentos do vipassanā ñāṇa ocorrem em processos de cittas pela porta da mente; e, quando se desfazem, o mundo volta a aparecer como costumava aparecer: como um todo, como diferentes pessoas e coisas. A paññā precisa continuar desenvolvendo a compreensão de todas as realidades que aparecem, para que haja condições para a etapa seguinte, a segunda etapa.",
+  "en": "",
+  "es": "La primera etapa de la percepción es el nāma-rūpa-pariccheda-ñāṇa, la “definición” [separación completa] de nāma y rūpa. Es la realización directa de las distintas características de nāma y rūpa por la puerta de la mente. Los objetos que habitualmente aparecen como mundo aparecen como desprovistos de yo, como anattā. El conocimiento de la percepción, vipassanā ñāṇa, que surge en ese momento, tampoco se toma como yo. De este modo, la visión errónea del yo puede, finalmente, erradicarse. Cuando alguien cree que sabe la diferencia entre nāma y rūpa, puede saberlo con la idea de un yo que comprende; y eso significa que todavía no ha alcanzado ninguna etapa de la percepción. O alguien puede creer que, cuando surge la primera etapa de la percepción, deben conocerse la diferencia entre el ver y el objeto visible, entre el oír y el sonido. Sin embargo, no puede haber selección de los objetos de la sati; depende por completo de con qué objeto está consciente y comprendiendo la sati. Los objetos pueden ser, por ejemplo, la dureza y el sentimiento, pero no hay regla. No hay regla de que las realidades deban conocerse en pares, como el ver y el objeto visible, el oír y el sonido. El vipassanā ñāṇa distingue las características de los distintos objetos entre sí y percibe un objeto a la vez como desprovisto de yo. Los momentos del vipassanā ñāṇa ocurren en procesos de cittas de la puerta de la mente; y cuando se han desvanecido, el mundo vuelve a aparecer como solía aparecer: como un todo, como distintas personas y cosas. La paññā tiene que seguir desarrollando la comprensión de todas las realidades que aparecen, para que haya condiciones para la etapa siguiente, la segunda etapa."
+ }
+]

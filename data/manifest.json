@@ -53802,7 +53802,7 @@
             "count": 629
           }
         },
-        "author": "Rob Kirkpatrick",
+        "author": "Robert Kirkpatrick",
         "emphasis": "vipassana"
       },
       {
@@ -55813,6 +55813,226 @@
         },
         "author": "Nina van Gorkom",
         "emphasis": "vipassana"
+      },
+      {
+        "id": "listening-to-the-dhamma",
+        "title": "Listening to the Dhamma",
+        "author": "Nina van Gorkom",
+        "emphasis": "vipassana",
+        "parts": {
+          "texto": {
+            "label": "Text",
+            "files": [
+              "texto__0.json",
+              "texto__1.json",
+              "texto__2.json"
+            ],
+            "toc": [
+              {
+                "id": 8,
+                "rend": "chapter",
+                "text": "Introduction",
+                "chunk": 0,
+                "pt": "Introdução",
+                "es": "Introducción"
+              },
+              {
+                "id": 13,
+                "rend": "chapter",
+                "text": "Chapter 1 — The Value of Listening",
+                "chunk": 0,
+                "pt": "Capítulo 1 — O valor de ouvir",
+                "es": "Capítulo 1 — El valor de escuchar"
+              },
+              {
+                "id": 39,
+                "rend": "chapter",
+                "text": "Chapter 2 — The Meaning of Dhamma",
+                "chunk": 0,
+                "pt": "Capítulo 2 — O significado do Dhamma",
+                "es": "Capítulo 2 — El significado del Dhamma"
+              },
+              {
+                "id": 75,
+                "rend": "chapter",
+                "text": "Chapter 3 — The Development of Satipaṭṭhāna",
+                "chunk": 0,
+                "pt": "Capítulo 3 — O desenvolvimento do satipaṭṭhāna",
+                "es": "Capítulo 3 — El desarrollo del satipaṭṭhāna"
+              },
+              {
+                "id": 95,
+                "rend": "chapter",
+                "text": "Chapter 4 — The Stages of Insight",
+                "chunk": 0,
+                "pt": "Capítulo 4 — As etapas da percepção",
+                "es": "Capítulo 4 — Las etapas de la percepción"
+              },
+              {
+                "id": 129,
+                "rend": "chapter",
+                "text": "Chapter 5 — The Objects of Insight",
+                "chunk": 1,
+                "pt": "Capítulo 5 — Os objetos da percepção",
+                "es": "Capítulo 5 — Los objetos de la percepción"
+              },
+              {
+                "id": 166,
+                "rend": "chapter",
+                "text": "Chapter 6 — The Eradication of Defilements",
+                "chunk": 1,
+                "pt": "Capítulo 6 — A erradicação das impurezas",
+                "es": "Capítulo 6 — La erradicación de las impurezas"
+              },
+              {
+                "id": 211,
+                "rend": "chapter",
+                "text": "Chapter 7 — The Perfections",
+                "chunk": 2,
+                "pt": "Capítulo 7 — As Perfeições",
+                "es": "Capítulo 7 — Las Perfecciones"
+              }
+            ],
+            "chunkStarts": [
+              1,
+              101,
+              201
+            ],
+            "count": 241
+          }
+        }
+      },
+      {
+        "id": "alone-with-dhamma",
+        "title": "Alone with Dhamma",
+        "author": "Nina van Gorkom",
+        "emphasis": "vipassana",
+        "parts": {
+          "texto": {
+            "label": "Text",
+            "files": [
+              "texto__0.json",
+              "texto__1.json"
+            ],
+            "toc": [
+              {
+                "id": 5,
+                "rend": "chapter",
+                "text": "Chapter 1 — Alone with Dhamma",
+                "chunk": 0,
+                "pt": "Capítulo 1 — Sozinho com o Dhamma",
+                "es": "Capítulo 1 — Solo con el Dhamma"
+              },
+              {
+                "id": 47,
+                "rend": "chapter",
+                "text": "Chapter 2 — Remembrance of the Dhamma",
+                "chunk": 0,
+                "pt": "Capítulo 2 — A recordação do Dhamma",
+                "es": "Capítulo 2 — El recuerdo del Dhamma"
+              },
+              {
+                "id": 99,
+                "rend": "chapter",
+                "text": "Chapter 3 — Samatha and Vipassanā",
+                "chunk": 0,
+                "pt": "Capítulo 3 — Samatha e Vipassanā",
+                "es": "Capítulo 3 — Samatha y Vipassanā"
+              },
+              {
+                "id": 151,
+                "rend": "chapter",
+                "text": "Chapter 4 — The Present Moment",
+                "chunk": 1,
+                "pt": "Capítulo 4 — O momento presente",
+                "es": "Capítulo 4 — El momento presente"
+              }
+            ],
+            "chunkStarts": [
+              1,
+              101
+            ],
+            "count": 198
+          }
+        }
+      },
+      {
+        "id": "buddhism-learning-to-understand-life",
+        "title": "Buddhism: Learning to Understand Life",
+        "author": "Nina van Gorkom",
+        "emphasis": "vipassana",
+        "parts": {
+          "texto": {
+            "label": "Text",
+            "files": [
+              "texto__0.json",
+              "texto__1.json"
+            ],
+            "toc": [
+              {
+                "id": 20,
+                "rend": "chapter",
+                "text": "Chapter 1 — Preface",
+                "chunk": 0,
+                "pt": "Capítulo 1 — Prefácio",
+                "es": "Capítulo 1 — Prefacio"
+              },
+              {
+                "id": 26,
+                "rend": "chapter",
+                "text": "Chapter 2 — What is life?",
+                "chunk": 0,
+                "pt": "Capítulo 2 — O que é a vida?",
+                "es": "Capítulo 2 — ¿Qué es la vida?"
+              },
+              {
+                "id": 54,
+                "rend": "chapter",
+                "text": "Chapter 3 — What is suffering?",
+                "chunk": 0,
+                "pt": "Capítulo 3 — O que é o sofrimento?",
+                "es": "Capítulo 3 — ¿Qué es el sufrimiento?"
+              },
+              {
+                "id": 85,
+                "rend": "chapter",
+                "text": "Chapter 4 — Processes of citta",
+                "chunk": 0,
+                "pt": "Capítulo 4 — Processos de citta",
+                "es": "Capítulo 4 — Procesos de citta"
+              },
+              {
+                "id": 111,
+                "rend": "chapter",
+                "text": "Chapter 5 — Life is citta, cetasika and rūpa",
+                "chunk": 1,
+                "pt": "Capítulo 5 — A vida é citta, cetasika e rūpa",
+                "es": "Capítulo 5 — La vida es citta, cetasika y rūpa"
+              },
+              {
+                "id": 146,
+                "rend": "chapter",
+                "text": "Interview about Abhidhamma",
+                "chunk": 1,
+                "pt": "Entrevista sobre o Abhidhamma",
+                "es": "Entrevista sobre el Abhidhamma"
+              },
+              {
+                "id": 178,
+                "rend": "chapter",
+                "text": "Books by Nina van Gorkom",
+                "chunk": 1,
+                "pt": "Livros de Nina van Gorkom",
+                "es": "Libros de Nina van Gorkom"
+              }
+            ],
+            "chunkStarts": [
+              1,
+              101
+            ],
+            "count": 189
+          }
+        }
       }
     ]
   }
