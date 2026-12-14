@@ -1,7 +1,7 @@
-import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=2a347aa6";
-import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js?v=2a347aa6";
-import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=2a347aa6";
-import { mergeVerseQuest, sanitizeVerseQuest } from "./verse-quest-engine.js?v=2a347aa6";
+import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=c1136b3e";
+import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js?v=c1136b3e";
+import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=c1136b3e";
+import { mergeVerseQuest, sanitizeVerseQuest } from "./verse-quest-engine.js?v=c1136b3e";
 export const AVATARA_IDB_NAME = "abhidhammavatara-study-vault-v1";
 export const AVATARA_IDB_VERSION = 1;
 const AVATARA_IDB_STORE = "snapshots";
@@ -113,6 +113,7 @@ function sanitizeCardState(id, raw) {
     return {
         cardId: typeof r.cardId === "string" && r.cardId ? r.cardId : id,
         phase,
+        level: Math.min(5, Math.max(0, Math.floor(finiteNum(r.level, 0)))),
         intervalDays: Math.max(0, finiteNum(r.intervalDays, 0)),
         easeFactor: Math.max(1.3, finiteNum(r.easeFactor, 2.5)),
         reps: Math.max(0, Math.floor(finiteNum(r.reps, 0))),

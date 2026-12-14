@@ -1,4 +1,5 @@
 import { localDayString } from "./study-engine.js";
+import { mergeConfusionLogs, recordConfusion, sanitizeConfusionLog, spreadConfusables } from "./confusion-engine.js";
 import type {
   CheckpointResult,
   ConfidenceLevel,
@@ -277,6 +278,7 @@ export function createEmptyVerseQuest(now: number = Date.now()): VerseQuestProgr
     goal: DEFAULT_DAILY_GOAL,
     daily: { day: localDayString(now), practiced: 0, newStarted: 0, xp: 0, goalMet: false },
     verses: {},
+    confusions: {},
     badges: [],
     bossWins: [],
     bestCombo: 0,
@@ -387,6 +389,8 @@ export interface AnswerOutcome {
 export interface AnswerMeta {
   readonly confidence: ConfidenceLevel;
   readonly ms: number;
+  /** Verse the learner picked instead, for a wrong meaning choice. */
+  readonly confusedWith?: number;
 }
 
 export function recordVerseAnswer(
@@ -436,6 +440,9 @@ export function recordVerseAnswer(
     totalCorrect: progress.totalCorrect + (result.passed ? 1 : 0),
   };
   if (meta) next = recordMetrics(next, String(level), meta, result.passed);
+  if (meta?.confusedWith !== undefined && !result.passed) {
+    next = { ...next, confusions: recordConfusion(next.confusions, `verse:${verseN}`, `verse:${meta.confusedWith}`) };
+  }
   const earned = newlyEarnedBadges(bank, next);
   if (earned.length > 0) next = { ...next, badges: [...next.badges, ...earned] };
   return {
@@ -553,7 +560,7 @@ export function buildDailySession(
   const allowance = Math.max(0, (options.newLimit ?? progress.goal) - progress.daily.newStarted);
   const fresh = pool.filter((v) => progress.verses[String(v.n)] === undefined).slice(0, Math.min(room, allowance));
   for (const v of fresh) items.push({ verseN: v.n, level: 1 });
-  return items;
+  return spreadConfusables(items, (it) => `verse:${it.verseN}`, progress.confusions);
 }
 
 export function isBossUnlocked(bank: readonly VerseItem[], progress: VerseQuestProgress, chapter: number): boolean {
@@ -733,6 +740,7 @@ export function sanitizeVerseQuest(raw: unknown, now: number = Date.now()): Vers
     timing: sanitizeTiming(o.timing),
     tetrads: sanitizeStates(o.tetrads, /^[A-Za-z0-9_]{1,24}:(top|right|bottom|left)$/),
     checkpoints: sanitizeCheckpoints(o.checkpoints),
+    confusions: sanitizeConfusionLog(o.confusions),
   };
 }
 
@@ -815,6 +823,7 @@ export function mergeVerseQuest(newer: VerseQuestProgress, older: VerseQuestProg
     timing: mergeTiming(newer.timing, older.timing),
     tetrads: mergeStates(newer.tetrads, older.tetrads),
     checkpoints: { ...older.checkpoints, ...newer.checkpoints },
+    confusions: mergeConfusionLogs(older.confusions, newer.confusions),
   };
 }
 

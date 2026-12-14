@@ -1,6 +1,6 @@
-import { CATEGORY_LABELS, PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=2a347aa6";
-import { CHALLENGE_KINDS } from "./synthesis-types.js?v=2a347aa6";
-import { CLASSIFY_CATEGORIES, createEmptyChallengeStats, evaluateClassify, evaluateConcomitance, evaluatePair, generateClassifyChallenge, generateConcomitanceChallenge, generatePairChallenge, getClassifyDivisionOptions, recordChallengeResult, summarizeChallengeStats, } from "./synthesis-challenge.js?v=2a347aa6";
+import { CATEGORY_LABELS, PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=c1136b3e";
+import { CHALLENGE_KINDS } from "./synthesis-types.js?v=c1136b3e";
+import { CLASSIFY_CATEGORIES, createEmptyChallengeStats, evaluateClassify, evaluateConcomitance, evaluatePair, generateClassifyChallenge, generateConcomitanceChallenge, generatePairChallenge, getClassifyDivisionOptions, recordChallengeResult, summarizeChallengeStats, } from "./synthesis-challenge.js?v=c1136b3e";
 const COPY = {
     pt: {
         kindConcomitance: "Concomitância (sampayoga)",

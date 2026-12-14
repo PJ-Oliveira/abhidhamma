@@ -1,4 +1,5 @@
-import { localDayString } from "./study-engine.js?v=2a347aa6";
+import { localDayString } from "./study-engine.js?v=c1136b3e";
+import { mergeConfusionLogs, recordConfusion, sanitizeConfusionLog, spreadConfusables } from "./confusion-engine.js?v=c1136b3e";
 const DAY_MS = 86_400_000;
 const RETRY_MS = 10 * 60_000;
 export const PASS_ACCURACY = 0.9;
@@ -187,6 +188,7 @@ export function createEmptyVerseQuest(now = Date.now()) {
         goal: DEFAULT_DAILY_GOAL,
         daily: { day: localDayString(now), practiced: 0, newStarted: 0, xp: 0, goalMet: false },
         verses: {},
+        confusions: {},
         badges: [],
         bossWins: [],
         bestCombo: 0,
@@ -302,6 +304,9 @@ export function recordVerseAnswer(bank, progress0, verseN, level, result, combo,
     };
     if (meta)
         next = recordMetrics(next, String(level), meta, result.passed);
+    if (meta?.confusedWith !== undefined && !result.passed) {
+        next = { ...next, confusions: recordConfusion(next.confusions, `verse:${verseN}`, `verse:${meta.confusedWith}`) };
+    }
     const earned = newlyEarnedBadges(bank, next);
     if (earned.length > 0)
         next = { ...next, badges: [...next.badges, ...earned] };
@@ -389,7 +394,7 @@ export function buildDailySession(bank, progress0, now = Date.now(), options = {
     const fresh = pool.filter((v) => progress.verses[String(v.n)] === undefined).slice(0, Math.min(room, allowance));
     for (const v of fresh)
         items.push({ verseN: v.n, level: 1 });
-    return items;
+    return spreadConfusables(items, (it) => `verse:${it.verseN}`, progress.confusions);
 }
 export function isBossUnlocked(bank, progress, chapter) {
     return chapterStatus(bank, progress, chapter).stars >= 1;
@@ -511,6 +516,7 @@ export function sanitizeVerseQuest(raw, now = Date.now()) {
         timing: sanitizeTiming(o.timing),
         tetrads: sanitizeStates(o.tetrads, /^[A-Za-z0-9_]{1,24}:(top|right|bottom|left)$/),
         checkpoints: sanitizeCheckpoints(o.checkpoints),
+        confusions: sanitizeConfusionLog(o.confusions),
     };
 }
 function sanitizeCalibration(raw) {
@@ -594,6 +600,7 @@ export function mergeVerseQuest(newer, older) {
         timing: mergeTiming(newer.timing, older.timing),
         tetrads: mergeStates(newer.tetrads, older.tetrads),
         checkpoints: { ...older.checkpoints, ...newer.checkpoints },
+        confusions: mergeConfusionLogs(older.confusions, newer.confusions),
     };
 }
 function maxStat(a, b) {

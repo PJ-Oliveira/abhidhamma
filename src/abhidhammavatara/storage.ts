@@ -143,6 +143,7 @@ function sanitizeCardState(id: string, raw: unknown): AvataraSrsCardState | null
   return {
     cardId: typeof r.cardId === "string" && r.cardId ? r.cardId : id,
     phase,
+    level: Math.min(5, Math.max(0, Math.floor(finiteNum(r.level, 0)))),
     intervalDays: Math.max(0, finiteNum(r.intervalDays, 0)),
     easeFactor: Math.max(1.3, finiteNum(r.easeFactor, 2.5)),
     reps: Math.max(0, Math.floor(finiteNum(r.reps, 0))),
