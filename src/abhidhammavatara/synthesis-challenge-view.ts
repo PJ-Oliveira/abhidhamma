@@ -107,7 +107,7 @@ const COPY: Readonly<Record<AvataraLang, ChallengeCopy>> = {
     statStreak: "Racha",
     statBest: "Mejor racha",
     statAnswered: "Respondidos",
-    concomitanceTitle: (c) => `¿Qué factores mentales pueden co-surgir con la conciencia ${c}?`,
+    concomitanceTitle: (c) => `¿Qué cetasikas pueden co-surgir con el citta ${c}?`,
     concomitanceHelp: "Marca todos los cetasikas que se asocian con este citta (Cap. 2–3). Los demás son imposibles.",
     check: "Comprobar respuesta",
     next: "Siguiente desafío",

@@ -1,5 +1,5 @@
-import { AllCittas } from './citta.js?v=878a53ea';
-import { AllCetasikas } from './cetasika.js?v=878a53ea';
+import { AllCittas } from './citta.js?v=10e040af';
+import { AllCetasikas } from './cetasika.js?v=10e040af';
 export class AbhidhammaLogicEngine {
     static getAssociatedCetasikas(citta) {
         return citta.associatedCetasikas.map(cetasikaId => AllCetasikas[cetasikaId]).filter(Boolean);

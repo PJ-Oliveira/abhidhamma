@@ -1,5 +1,5 @@
-import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=878a53ea";
-import { evaluateConcomitance, evaluatePair, generateConcomitanceChallenge, generatePairChallenge, } from "./synthesis-challenge.js?v=878a53ea";
+import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=10e040af";
+import { evaluateConcomitance, evaluatePair, generateConcomitanceChallenge, generatePairChallenge, } from "./synthesis-challenge.js?v=10e040af";
 const COPY = {
     pt: {
         kindConcomitance: "Concomitância (sampayoga)",
@@ -64,7 +64,7 @@ const COPY = {
         statStreak: "Racha",
         statBest: "Mejor racha",
         statAnswered: "Respondidos",
-        concomitanceTitle: (c) => `¿Qué factores mentales pueden co-surgir con la conciencia ${c}?`,
+        concomitanceTitle: (c) => `¿Qué cetasikas pueden co-surgir con el citta ${c}?`,
         concomitanceHelp: "Marca todos los cetasikas que se asocian con este citta (Cap. 2–3). Los demás son imposibles.",
         check: "Comprobar respuesta",
         next: "Siguiente desafío",
