@@ -1,6 +1,6 @@
-import { t } from "./i18n.js?v=e12f15bb";
-import { settings } from "./state.js?v=e12f15bb";
-import { createLogger } from "./logger.js?v=e12f15bb";
+import { t } from "./i18n.js?v=83881182";
+import { settings } from "./state.js?v=83881182";
+import { createLogger } from "./logger.js?v=83881182";
 const log = createLogger("graph");
 const GROUP_COLORS = {
     citta: "#c96b32",

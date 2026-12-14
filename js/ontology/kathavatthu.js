@@ -1,5 +1,5 @@
-import { AbhidhammaLogicEngine } from './sampayoganaya.js?v=e12f15bb';
-import { AllCittas } from './citta.js?v=e12f15bb';
+import { AbhidhammaLogicEngine } from './sampayoganaya.js?v=83881182';
+import { AllCittas } from './citta.js?v=83881182';
 export var Niggahatthana;
 (function (Niggahatthana) {
     Niggahatthana[Niggahatthana["NONE"] = 0] = "NONE";
@@ -105,5 +105,5 @@ export class DebateStateMachine {
         }
     }
 }
-export * from './formal_logic.js?v=e12f15bb';
+export * from './formal_logic.js?v=83881182';
 //# sourceMappingURL=kathavatthu.js.map

@@ -266,8 +266,8 @@
     "paranum": null,
     "pali": "Cheke kusalasaddoyaṃ, ārogye anavajjake;</p><p rend=\"gathalast\">Diṭṭho iṭṭhavipākepi, anavajjādike idha.",
     "en": "This word ‘kusala’ is seen used in the senses of skillful, healthy, and blameless. It is also seen in the sense of having a desirable result. Here, in the Abhidhamma context, it has the meaning of blameless and so forth.",
-    "pt": "Esta palavra 'kusala' é vista nos sentidos de hábil, benéfico, irrepreensível e também de resultado desejável; aqui, ela é usada no sentido de irrepreensível, etc.",
-    "es": "El término 'kusala' se emplea para lo diestro, lo benéfico, lo intachable y aquello que produce frutos deseables; aquí se refiere a lo intachable y demás conceptos similares."
+    "pt": "Esta palavra 'kusala' é vista nos sentidos de hábil, kusala, irrepreensível e também de resultado desejável; aqui, ela é usada no sentido de irrepreensível, etc.",
+    "es": "El término 'kusala' se emplea para lo diestro, lo kusala, lo intachable y aquello que produce frutos deseables; aquí se refiere a lo intachable y demás conceptos similares."
   },
   {
     "id": "31.1",
@@ -293,7 +293,7 @@
     "paranum": null,
     "pali": "Sāvajjāniṭṭhavipākalakkhaṇamakusalaṃ.",
     "en": "The unwholesome has the characteristic of being faulty and having an undesirable result.",
-    "pt": "O não benéfico (akusala) tem como característica ser repreensível e ter um resultado indesejável.",
+    "pt": "O não kusala (akusala) tem como característica ser repreensível e ter um resultado indesejável.",
     "es": "Lo inhábil tiene la característica de ser culpable y de tener una maduración indeseable."
   },
   {
@@ -320,7 +320,7 @@
     "paranum": null,
     "pali": "Tattha <b>kāmāvacarakusalacittaṃ</b> bhūmito ekavidhaṃ, savatthukāvatthukabhedato duvidhaṃ, hīnamajjhimapaṇītabhedato tividhaṃ, somanassupekkhāñāṇappayogabhedato aṭṭhavidhaṃ hoti. Seyyathidaṃ – somanassasahagataṃ ñāṇasampayuttaṃ asaṅkhārikamekaṃ, sasaṅkhārikamekaṃ, somanassasahagataṃ ñāṇavippayuttaṃ asaṅkhārikamekaṃ, sasaṅkhārikamekaṃ, upekkhāsahagataṃ ñāṇasampayuttaṃ asaṅkhārikamekaṃ, sasaṅkhārikamekaṃ, upekkhāsahagataṃ ñāṇavippayuttaṃ asaṅkhārikamekaṃ, sasaṅkhārikamekanti idaṃ aṭṭhavidhampi kāmāvacarakusalacittaṃ nāma.",
     "en": "Therein, sense-sphere wholesome consciousness is of one kind by plane; of two kinds by the distinction of being with or without a physical basis; of three kinds by the distinction of being inferior, middling, or superior; and of eight kinds by the distinctions of feeling, association with knowledge, and prompting. These are as follows: (1) one consciousness, unprompted, accompanied by joy, associated with knowledge; (2) one consciousness, prompted, accompanied by joy, associated with knowledge; (3) one consciousness, unprompted, accompanied by joy, dissociated from knowledge; (4) one consciousness, prompted, accompanied by joy, dissociated from knowledge; (5) one consciousness, unprompted, accompanied by equanimity, associated with knowledge; (6) one consciousness, prompted, accompanied by equanimity, associated with knowledge; (7) one consciousness, unprompted, accompanied by equanimity, dissociated from knowledge; (8) one consciousness, prompted, accompanied by equanimity, dissociated from knowledge. This is what is called the eightfold sense-sphere wholesome consciousness.",
-    "pt": "Ali, o citta benéfico do plano sensorial é de um único tipo por plano; de dois tipos pela divisão entre com base física e sem base física; de três tipos pela divisão entre inferior, média e superior; e de oito tipos pela divisão de alegria, equanimidade, associação com o conhecimento e estimulação. sabendo: uma acompanhada de alegria, associada ao conhecimento, não estimulada; uma estimulada; uma acompanhada de alegria, dissociada do conhecimento, não estimulada; uma estimulada; uma acompanhada de equanimidade, associada ao conhecimento, não estimulada; uma estimulada; uma acompanhada de equanimidade, dissociada do conhecimento, não estimulada; uma estimulada. Esses oito tipos são chamados de citta benéfico do plano sensorial.",
+    "pt": "Ali, o citta kusala do plano sensorial é de um único tipo por plano; de dois tipos pela divisão entre com base física e sem base física; de três tipos pela divisão entre inferior, média e superior; e de oito tipos pela divisão de alegria, equanimidade, associação com o conhecimento e estimulação. sabendo: uma acompanhada de alegria, associada ao conhecimento, não estimulada; uma estimulada; uma acompanhada de alegria, dissociada do conhecimento, não estimulada; uma estimulada; uma acompanhada de equanimidade, associada ao conhecimento, não estimulada; uma estimulada; uma acompanhada de equanimidade, dissociada do conhecimento, não estimulada; uma estimulada. Esses oito tipos são chamados de citta kusala do plano sensorial.",
     "es": "Allí, la conciencia hábil del ámbito de los sentidos es de una sola clase según el plano, de dos clases según tenga o no base física, de tres tipos según sea inferior, media o superior, y de ocho tipos según la distinción de alegría, ecuanimidad, conocimiento e instigación. A saber: una acompañada de alegría asociada con el conocimiento y no instigada; una instigada; una acompañada de alegría disociada del conocimiento y no instigada; una instigada; una acompañada de ecuanimidad asociada con el conocimiento y no instigada; una instigada; una acompañada de ecuanimidad disociada del conocimiento y no instigada; una instigada. Estos son los ocho tipos de conciencia hábil del ámbito de los sentidos."
   },
   {
@@ -582,7 +582,7 @@
     "pali": "Idāni assa panaṭṭhavidhassāpi kāmāvacarakusalacittassa ayamuppattikkamo veditabbo. Yadā hi yo deyyadhammappaṭiggāhakādisampattiṃ, aññaṃ vā somanassahetuṃ āgamma haṭṭhapahaṭṭho ‘‘atthi dinna’’nti ādinayappavattaṃ sammādiṭṭhiṃ purakkhatvā parehi anussāhito dānādīni puññāni karoti, tadāssa somanassasahagataṃ ñāṇasampayuttaṃ asaṅkhārikaṃ paṭhamaṃ mahākusalacittaṃ uppajjati. Yadā pana vuttanayeneva haṭṭhapahaṭṭho sammādiṭṭhiṃ purakkhatvā parehi ussāhito karoti, tadāssa tameva cittaṃ sasaṅkhārikaṃ hoti. Imasmiṃ panatthe <b>saṅkhāro</b>ti attano vā parassa vā pavattassa pubbappayogassādhivacanaṃ. Yadā pana ñātijanassa paṭipattidassanena jātaparicayā bālakā bhikkhū disvā somanassajātā sahasā yaṃ kiñci hatthagataṃ dadanti vā vandanti vā, tadā tesaṃ tatiyacittamuppajjati. Yadā pana te ‘‘detha vandatha, ayye’’ti vadanti, evaṃ ñātijanena ussāhitā hutvā hatthagataṃ dadanti vā vandanti vā, tadā tesaṃ catutthacittamuppajjati. Yadā pana deyyadhammappaṭiggāhakādīnaṃ asampattiṃ vā aññesaṃ vā somanassahetūnaṃ abhāvaṃ āgamma catūsupi vikappesu somanassarahitā honti, tadā sesāni cattāri upekkhāsahagatāni uppajjanti. Evaṃ somanassupekkhāñāṇappayogabhedato aṭṭhavidhaṃ kāmāvacarakusalacittaṃ veditabbaṃ.",
     "en": "Now the order of arising of these eight types of sense-sphere wholesome consciousness should be understood. When a person, delighted and overjoyed on account of suitable conditions such as the gift and the recipient, or some other cause for joy, performs meritorious deeds such as giving, preceded by right view such as the conviction ‘There is fruit in giving,’ and does so without being prompted by others, then the first great wholesome consciousness arises in him: unprompted, accompanied by joy, and associated with knowledge. But when, in the same way, being delighted and overjoyed and preceded by right view, he performs the deed having been prompted by others, then that same consciousness becomes prompted. In this context, ‘prompting’ (saṅkhāra) is a term for the prior instigation undertaken by oneself or by another. When, however, children who have become familiar with such acts by seeing their relatives do them, feel joy on seeing bhikkhus and spontaneously give whatever they have in hand or pay homage, then the third consciousness arises in them (unprompted, with joy, without knowledge). But when, having been prompted by their relatives saying, ‘Give, dear ones, pay homage,’ they give what is in their hands or pay homage, then the fourth consciousness arises in them (prompted, with joy, without knowledge). When, on account of the unsuitability of the gift or recipient, or the absence of other causes for joy, they are devoid of joy in all four of these cases, then the remaining four types of consciousness, which are accompanied by equanimity, arise. Thus the eight types of sense-sphere wholesome consciousness should be understood as distinguished by feeling (joy or equanimity), association with knowledge, and prompting.",
     "pt": "Agora, deve-se compreender a ordem de surgimento deste citta kusala do plano sensorial de oito tipos. Pois quando alguém, tendo encontrado um presente adequado, um receptor adequado, etc., ou devido a alguma outra causa de alegria, fica extremamente contente e, colocando a visão correta em primeiro lugar — como 'há frutos na generosidade' —, realiza atos meritórios como a generosidade sem ser estimulado por outros, então surge sua primeira grande citta kusala: acompanhada de alegria, associada ao conhecimento, não estimulada. Mas quando, da mesma maneira, estando contente e colocando a visão correta em primeiro lugar, realiza o ato estimulado por outros, então esse mesmo citta é estimulado. Neste contexto, 'estimulação' (saṅkhāra) é um termo para o esforço prévio feito por si mesmo ou por outrem. Mas quando as crianças, devido à familiaridade nascida de ver a prática de seus parentes, ficam alegres ao ver os monges e rapidamente dão qualquer coisa que esteja em suas mãos ou prestam homenagem, então surge seu terceiro citta. Mas quando lhes dizem 'deem, prestem homenagem, crianças!' e, assim estimuladas por seus parentes, dão o que está em suas mãos ou prestam homenagem, então surge seu quarto citta. Mas quando, devido à falta de um presente adequado, de um receptor adequado, etc., ou pela ausência de outras causas de alegria, estão desprovidas de alegria em todos os quatro casos, então surgem as quatro restantes acompanhadas de equanimidade. Assim, o citta kusala do plano sensorial de oito tipos deve ser compreendida por meio da divisão de alegria, equanimidade, associação com o conhecimento e estimulação.",
-    "es": "Ahora, debe conocerse el orden de surgimiento de este óctuple tipo de citta benéfica del ámbito de los sentidos. Pues cuando alguien, habiendo obtenido la perfección del objeto a ser donado, del receptor, etc., o debido a otra causa de alegría, sintiéndose sumamente regocijado y manteniendo la visión correcta que procede de la manera: «existe lo dado», etc., realiza actos meritorios como la generosidad sin ser instigado por otros, entonces surge en él la primera gran citta benéfica, acompañada de alegría, asociada con el conocimiento y no instigada. Pero cuando, regocijado de la misma manera y manteniendo la visión correcta, actúa instigado por otros, entonces esa mismo citta es instigada. En este contexto, «instigación» (saṅkhāra) es una designación para el esfuerzo previo realizado por uno mismo o por otro. Sin embargo, cuando los niños, al ver la práctica de sus parientes y por estar familiarizados con ella, se alegran al ver a los monjes y espontáneamente dan cualquier cosa que tengan en sus manos o les rinden homenaje, entonces surge en ellos la tercera citta. Pero cuando se les dice: «dad, rendid homenaje, honorables», y así, siendo instigados por sus parientes, dan lo que tienen en sus manos o rinden homenaje, entonces surge en ellos la cuarta citta. Pero cuando, debido a la falta de perfección del objeto a ser dado, del receptor, etc., o a la ausencia de otras causas de alegría, carecen de alegría en las cuatro variantes, entonces surgen las otras cuatro acompañadas de ecuanimidad. Así debe conocerse el citta benéfica del ámbito de los sentidos en sus ocho tipos, mediante la distinción de alegría, ecuanimidad, conocimiento e instigación."
+    "es": "Ahora, debe conocerse el orden de surgimiento de este óctuple tipo de citta kusala del ámbito de los sentidos. Pues cuando alguien, habiendo obtenido la perfección del objeto a ser donado, del receptor, etc., o debido a otra causa de alegría, sintiéndose sumamente regocijado y manteniendo la visión correcta que procede de la manera: «existe lo dado», etc., realiza actos meritorios como la generosidad sin ser instigado por otros, entonces surge en él la primera gran citta kusala, acompañada de alegría, asociada con el conocimiento y no instigada. Pero cuando, regocijado de la misma manera y manteniendo la visión correcta, actúa instigado por otros, entonces esa mismo citta es instigada. En este contexto, «instigación» (saṅkhāra) es una designación para el esfuerzo previo realizado por uno mismo o por otro. Sin embargo, cuando los niños, al ver la práctica de sus parientes y por estar familiarizados con ella, se alegran al ver a los monjes y espontáneamente dan cualquier cosa que tengan en sus manos o les rinden homenaje, entonces surge en ellos la tercera citta. Pero cuando se les dice: «dad, rendid homenaje, honorables», y así, siendo instigados por sus parientes, dan lo que tienen en sus manos o rinden homenaje, entonces surge en ellos la cuarta citta. Pero cuando, debido a la falta de perfección del objeto a ser dado, del receptor, etc., o a la ausencia de otras causas de alegría, carecen de alegría en las cuatro variantes, entonces surgen las otras cuatro acompañadas de ecuanimidad. Así debe conocerse el citta kusala del ámbito de los sentidos en sus ocho tipos, mediante la distinción de alegría, ecuanimidad, conocimiento e instigación."
   },
   {
     "id": 63,
@@ -617,7 +617,7 @@
     "paranum": null,
     "pali": "Sattarasa sahassāni, dve satāni asīti ca;</p><p rend=\"gathalast\">Kāmāvacarapuññāni, bhavantīti viniddise.",
     "en": "It should be pointed out that there are seventeen thousand, two hundred and eighty types of sense-sphere wholesome consciousness.",
-    "pt": "Dezesseis mil duzentas e oitenta consciências benéficas do plano sensorial ocorrem; assim deve ser especificado.",
+    "pt": "Dezesseis mil duzentas e oitenta consciências kusala do plano sensorial ocorrem; assim deve ser especificado.",
     "es": "Diecisiete mil doscientos ochenta; así debe especificarse el número de méritos del ámbito de los sentidos."
   },
   {
@@ -635,8 +635,8 @@
     "paranum": null,
     "pali": "Itaresu pana <b>rūpāvacarakusalacittaṃ</b> savatthukato ekavidhaṃ, dvīsu bhavesu uppajjanato duvidhaṃ, hīnamajjhimapaṇītabhedato tividhaṃ, paṭipadādibhedato catubbidhaṃ, jhānaṅgayogabhedato pañcavidhaṃ.",
     "en": "As to the others, the wholesome consciousness of the fine-material sphere is of one kind in that it has a physical basis; of two kinds in that it arises in two planes of existence; of three kinds by the distinction of inferior, middling, and superior; of four kinds by the distinction of the modes of practice; and of five kinds by the distinction of the combination of jhāna factors.",
-    "pt": "Entre as demais, o citta benéfico do plano da matéria sutil é de um único tipo quanto à base física; de dois tipos por surgir em duas existências; de três tipos pela divisão entre inferior, média e superior; de quatro tipos pela divisão de prática, etc.; e de cinco tipos pela divisão de associação com os fatores de jhāna.",
-    "es": "De los otros, la conciencia benéfica del ámbito de la forma material es de un solo tipo según su base; de dos tipos por surgir en dos existencias; de tres tipos por la distinción de inferior, media y superior; de cuatro tipos por la distinción de la práctica, etc.; y de cinco tipos por la distinción de la asociación con los factores de los jhanas."
+    "pt": "Entre as demais, o citta kusala do plano da matéria sutil é de um único tipo quanto à base física; de dois tipos por surgir em duas existências; de três tipos pela divisão entre inferior, média e superior; de quatro tipos pela divisão de prática, etc.; e de cinco tipos pela divisão de associação com os fatores de jhāna.",
+    "es": "De los otros, la conciencia kusala del ámbito de la forma material es de un solo tipo según su base; de dos tipos por surgir en dos existencias; de tres tipos por la distinción de inferior, media y superior; de cuatro tipos por la distinción de la práctica, etc.; y de cinco tipos por la distinción de la asociación con los factores de los jhanas."
   },
   {
     "id": "68.2",
@@ -644,8 +644,8 @@
     "paranum": null,
     "pali": "Seyyathidaṃ – kāmacchandabyāpādathinamiddhauddhaccakukkuccavicikicchāvippahīnaṃ vitakkavicārapītisukhacittekaggatāsampayuttaṃ paṭhamaṃ, vitakkavippahīnaṃ vicārapītisukhacittekaggatāsampayuttaṃ dutiyaṃ, vitakkavicāravippahīnaṃ pītisukhacittekaggatāsampayuttaṃ tatiyaṃ, vitakkavicārapītivippahīnaṃ sukhacittekaggatāsampayuttaṃ catutthaṃ, vitakkavicārapītisukhavippahīnaṃ upekkhācittekaggatāsampayuttaṃ pañcamanti idaṃ pañcavidhaṃ rūpāvacarakusalacittaṃ nāma.",
     "en": "These are as follows: (1) The first, associated with initial application, sustained application, zest, happiness, and one-pointedness of mind, having abandoned sensual desire, ill will, sloth and torpor, restlessness and remorse, and doubt. (2) The second, associated with sustained application, zest, happiness, and one-pointedness of mind, having abandoned initial application. (3) The third, associated with zest, happiness, and one-pointedness of mind, having abandoned initial and sustained application. (4) The fourth, associated with happiness and one-pointedness of mind, having abandoned initial application, sustained application, and zest. (5) The fifth, associated with equanimity and one-pointedness of mind, having abandoned initial application, sustained application, zest, and happiness. This is what is called the fivefold wholesome consciousness of the fine-material sphere.",
-    "pt": "sabendo: a primeira, livre de desejo sensorial, má-vontade, preguiça e torpor, agitação e remorso, e dúvida, associada a pensamento aplicado, pensamento sustentado, êxtase, felicidade e unifocalização do citta; a segunda, livre de pensamento aplicado, associada a pensamento sustentado, êxtase, felicidade e unifocalização do citta; a terceira, livre de pensamento aplicado e pensamento sustentado, associada a êxtase, felicidade e unifocalização do citta; a quarta, livre de pensamento aplicado, pensamento sustentado e êxtase, associada a felicidade e unifocalização do citta; a quinta, livre de pensamento aplicado, pensamento sustentado, êxtase e felicidade, associada a equanimidade e unifocalização do citta. Esta é o citta benéfico do plano da matéria sutil de cinco tipos.",
-    "es": "A saber: la primera, acompañada de aplicación inicial, aplicación sostenida, arrobamiento, felicidad y unificación de la mente, tras haber abandonado el deseo sensorial, la mala voluntad, la pereza y el letargo, la agitación y la preocupación, y la duda; la segunda, acompañada de aplicación sostenida, arrobamiento, felicidad y unificación de la mente, tras haber abandonado la aplicación inicial; la tercera, acompañada de arrobamiento, felicidad y unificación de la mente, tras haber abandonado la aplicación inicial y la sostenida; la cuarta, acompañada de felicidad y unificación de la mente, tras haber abandonado la aplicación inicial, la sostenida y el arrobamiento; la quinta, acompañada de ecuanimidad y unificación de la mente, tras haber abandonado la aplicación inicial, la sostenida, el arrobamiento y la felicidad: esto se denomina la quíntuple conciencia benéfica del ámbito de la forma material."
+    "pt": "sabendo: a primeira, livre de desejo sensorial, má-vontade, preguiça e torpor, agitação e remorso, e dúvida, associada a pensamento aplicado, pensamento sustentado, êxtase, felicidade e unifocalização do citta; a segunda, livre de pensamento aplicado, associada a pensamento sustentado, êxtase, felicidade e unifocalização do citta; a terceira, livre de pensamento aplicado e pensamento sustentado, associada a êxtase, felicidade e unifocalização do citta; a quarta, livre de pensamento aplicado, pensamento sustentado e êxtase, associada a felicidade e unifocalização do citta; a quinta, livre de pensamento aplicado, pensamento sustentado, êxtase e felicidade, associada a equanimidade e unifocalização do citta. Esta é o citta kusala do plano da matéria sutil de cinco tipos.",
+    "es": "A saber: la primera, acompañada de aplicación inicial, aplicación sostenida, arrobamiento, felicidad y unificación de la mente, tras haber abandonado el deseo sensorial, la mala voluntad, la pereza y el letargo, la agitación y la preocupación, y la duda; la segunda, acompañada de aplicación sostenida, arrobamiento, felicidad y unificación de la mente, tras haber abandonado la aplicación inicial; la tercera, acompañada de arrobamiento, felicidad y unificación de la mente, tras haber abandonado la aplicación inicial y la sostenida; la cuarta, acompañada de felicidad y unificación de la mente, tras haber abandonado la aplicación inicial, la sostenida y el arrobamiento; la quinta, acompañada de ecuanimidad y unificación de la mente, tras haber abandonado la aplicación inicial, la sostenida, el arrobamiento y la felicidad: esto se denomina la quíntuple conciencia kusala del ámbito de la forma material."
   },
   {
     "id": "69.1",
@@ -671,8 +671,8 @@
     "paranum": null,
     "pali": "Evaṃ tāva rūpāvacarakusalaṃ veditabbaṃ.",
     "en": "Thus, for now, the fine-material sphere wholesome consciousness should be understood.",
-    "pt": "Assim deve ser compreendida a consciência benéfica do plano da matéria sutil.",
-    "es": "Así, primeramente, debe conocerse lo benéfico del ámbito de la forma material."
+    "pt": "Assim deve ser compreendida a consciência kusala do plano da matéria sutil.",
+    "es": "Así, primeramente, debe conocerse lo kusala del ámbito de la forma material."
   },
   {
     "id": "70.1",
@@ -680,8 +680,8 @@
     "paranum": null,
     "pali": "Sesesu pana dvīsu <b>arūpāvacarakusalacittaṃ</b> tāva upekkhāvedanāyogabhedato ekavidhaṃ, savatthukāvatthukabhedato duvidhaṃ, hīnamajjhimapaṇītabhedato tividhaṃ, ārammaṇabhedato catubbidhaṃ.",
     "en": "Moreover, among the remaining two, the wholesome consciousness pertaining to the formless sphere is, firstly, of one kind by its association with the feeling of equanimity. It is of two kinds by the distinction of having a physical basis and being without one. It is of three kinds by the distinction of being inferior, middling, and superior. It is of four kinds by the distinction of its objects.",
-    "pt": "Entre os dois planos restantes, o citta benéfico do plano imaterial é de um único tipo quanto à associação com a vedanā de equanimidade; de dois tipos pela divisão entre com base física e sem base física; de três tipos pela divisão entre inferior, média e superior; e de quatro tipos pela divisão de objeto.",
-    "es": "De los dos restantes, la conciencia benéfica del ámbito inmaterial es de un solo tipo por la distinción de su asociación con la vedanā de ecuanimidad; de dos tipos por la distinción de tener base o no tenerla; de tres tipos por la distinción de inferior, media y superior; y de cuatro tipos por la distinción de su objeto."
+    "pt": "Entre os dois planos restantes, o citta kusala do plano imaterial é de um único tipo quanto à associação com a vedanā de equanimidade; de dois tipos pela divisão entre com base física e sem base física; de três tipos pela divisão entre inferior, média e superior; e de quatro tipos pela divisão de objeto.",
+    "es": "De los dos restantes, la conciencia kusala del ámbito inmaterial es de un solo tipo por la distinción de su asociación con la vedanā de ecuanimidad; de dos tipos por la distinción de tener base o no tenerla; de tres tipos por la distinción de inferior, media y superior; y de cuatro tipos por la distinción de su objeto."
   },
   {
     "id": "70.2",
@@ -698,8 +698,8 @@
     "paranum": null,
     "pali": "Yathāpaṭipāṭiyā etassārammaṇassa bhedato catubbidhaṃ hoti. Seyyathidaṃ – sabbaso rūpasaññānaṃ samatikkamā paṭighasaññānaṃ atthaṅgamā nānattasaññānaṃ amanasikārā ākāsānañcāyatanasaññāsahagataṃ, viññāṇañcāyatanasaññāsahagataṃ, ākiñcaññāyatanasaññāsahagataṃ, nevasaññānāsaññāyatanasaññāsahagatanti idaṃ catubbidhaṃ arūpāvacarakusalacittaṃ nāma.",
     "en": "According to their order, it is fourfold by the distinction of these objects: consciousness accompanied by the perception of the base of infinite space; consciousness accompanied by the perception of the base of infinite consciousness; consciousness accompanied by the perception of the base of nothingness; and consciousness accompanied by the perception of the base of neither-perception-nor-non-perception. This is called the fourfold wholesome consciousness pertaining to the formless sphere.",
-    "pt": "Ela é de quatro tipos pela divisão desses objetos em devida ordem. sabendo: com a completa superação das percepções de forma, com o desaparecimento das percepções de reação sensorial, com a não atenção às percepções de diversidade, acompanhada pela percepção da esfera do espaço infinito; acompanhada pela percepção da esfera da consciência infinita; acompanhada pela percepção da esfera do nada; acompanhada pela percepção da esfera da nem percepção, nem não percepção. Esta é a consciência benéfica do plano imaterial de quatro tipos.",
-    "es": "Según el orden de estos objetos, es de cuatro tipos. A saber: acompañada de la percepción de la esfera del espacio infinito tras haber superado completamente las percepciones de la forma material, tras la desaparición de las percepciones de resistencia y sin prestar atención a las percepciones de la diversidad; acompañada de la percepción de la esfera de la conciencia infinita; acompañada de la percepción de la esfera de la nada; y acompañada de la percepción de la esfera de ni percepción ni no percepción: esto se denomina la cuádruple conciencia benéfica del ámbito inmaterial."
+    "pt": "Ela é de quatro tipos pela divisão desses objetos em devida ordem. sabendo: com a completa superação das percepções de forma, com o desaparecimento das percepções de reação sensorial, com a não atenção às percepções de diversidade, acompanhada pela percepção da esfera do espaço infinito; acompanhada pela percepção da esfera da consciência infinita; acompanhada pela percepção da esfera do nada; acompanhada pela percepção da esfera da nem percepção, nem não percepção. Esta é a consciência kusala do plano imaterial de quatro tipos.",
+    "es": "Según el orden de estos objetos, es de cuatro tipos. A saber: acompañada de la percepción de la esfera del espacio infinito tras haber superado completamente las percepciones de la forma material, tras la desaparición de las percepciones de resistencia y sin prestar atención a las percepciones de la diversidad; acompañada de la percepción de la esfera de la conciencia infinita; acompañada de la percepción de la esfera de la nada; y acompañada de la percepción de la esfera de ni percepción ni no percepción: esto se denomina la cuádruple conciencia kusala del ámbito inmaterial."
   },
   {
     "id": "70.4",
@@ -716,8 +716,8 @@
     "paranum": null,
     "pali": "Evaṃ arūpāvacarakusalacittaṃ veditabbaṃ.",
     "en": "Thus the wholesome consciousness pertaining to the formless sphere should be understood.",
-    "pt": "Assim deve ser compreendida o citta benéfico do plano imaterial.",
-    "es": "Así debe conocerse la conciencia benéfica del ámbito inmaterial."
+    "pt": "Assim deve ser compreendida o citta kusala do plano imaterial.",
+    "es": "Así debe conocerse la conciencia kusala del ámbito inmaterial."
   },
   {
     "id": 71,
@@ -725,8 +725,8 @@
     "paranum": null,
     "pali": "Itaraṃ pana <b>lokuttarakusalacittaṃ</b> nibbānārammaṇato ekavidhaṃ, niyatāniyatavatthukabhedato duvidhaṃ, tīhi vimokkhamukhehi pattabbato tividhaṃ, catumaggayogabhedato catubbidhaṃ. Seyyathidaṃ – sakkāyadiṭṭhivicikicchāsīlabbataparāmāsasaññojanappahānakaraṃ sotāpattimaggacittaṃ, rāgadosamohānaṃ tanuttakaraṃ sakadāgāmimaggacittaṃ, kāmarāgabyāpādānaṃ niravasesappahānakaraṃ anāgāmimaggacittaṃ, rūparāgaarūparāgamānauddhaccaavijjāpahānakaraṃ arahattamaggacittanti idaṃ catubbidhaṃ lokuttarakusalacittaṃ nāma. Ekekaṃ panettha jhānaṅgayogabhedato pañcavidhaṃ hoti, tasmā vīsatividhaṃ hoti. Sabbaṃ panetaṃ lokuttarabhāvanāpuññavasappavattaṃ maggānurūpaphalappavattiyā cattāro ariyapuggale abhinipphādeti. Evaṃ lokuttarakusalaṃ veditabbaṃ.",
     "en": "The other, the supramundane wholesome consciousness, is of one kind by taking Nibbāna as its object; of two kinds by the distinction between having a determinate and an indeterminate basis; of three kinds by being attainable through the three doors to liberation; and of four kinds by the division into the four paths. Namely: the path consciousness of stream-entry, which abandons the fetters of identity view, doubt, and clinging to rules and observances; the path consciousness of once-returning, which attenuates greed, hatred, and delusion; the path consciousness of non-returning, which completely abandons sensual desire and ill will; the path consciousness of arahantship, which abandons attachment to form, attachment to the formless, conceit, restlessness, and ignorance—this is called the fourfold supramundane wholesome consciousness. Each of these, moreover, becomes fivefold by the distinction of jhānic factors, thus making twenty kinds in total. All of this arises from the power of merit of supramundane development and brings about the four noble individuals through the occurrence of the fruition that corresponds to the path. Thus the supramundane wholesome should be understood.",
-    "pt": "A outra, o citta benéfico supramundano, é de um único tipo quanto tendo Nibbāna como objeto; de dois tipos pela divisão entre base física fixa e não fixa; de três tipos por ser alcançável através das três portas de libertação; e de quatro tipos pela divisão de associação com os quatro caminhos. sabendo: o citta do caminho da entrada na corrente, que abandona os grilhões da visão de identidade pessoal, da dúvida e do apego a regras e rituais; o citta do caminho do retorno único, que atenua a cobiça, a aversão e a ilusão; o citta do caminho do não retorno, que abandona a cobiça sensorial e a má-vontade sem deixar vestígios; o citta do caminho do estado de arahant, que abandona o desejo pela matéria sutil, o desejo pelo imaterial, o orgulho, a agitação e a ignorância. Esta é o citta benéfico supramundano de quatro tipos. Cada uma destas, ademais, é de os cinco tipos pela divisão de associação com os fatores de jhāna; portanto, é de vinte tipos. Toda ela, ocorrendo por meio do mérito da meditação supramundana, produz as quatro pessoas nobres através da ocorrência do fruto correspondente ao caminho. Assim deve ser compreendida o citta benéfico supramundano.",
-    "es": "Por otra parte, la conciencia benéfica supramundana es de un solo tipo por tener el Nibbana como objeto; de dos tipos por la distinción de tener una base fija o no fija; de tres tipos por ser alcanzable a través de las tres puertas de la liberación; y de cuatro tipos por la distinción de su asociación con los cuatro senderos. A saber: la conciencia del sendero de la entrada en la corriente, que realiza el abandono de los grilletes de la visión de la identidad personal, la duda y el apego a ritos y rituales; la conciencia del sendero del que regresa una sola vez, que debilita la pasión, el odio y el engaño; la conciencia del sendero del que no regresa, que realiza el abandono total de la pasión sensorial y la mala voluntad; la conciencia del sendero de la santidad, que realiza el abandono de la pasión por la forma material, la pasión por lo inmaterial, el orgullo, la agitación y la ignorancia: esto se denomina la cuádruple conciencia benéfica supramundana. Cada una de ellas es de cinco tipos según la distinción de su asociación con los factores de los jhanas, por lo tanto, hay veinte tipos. Todo esto, operando por el poder del mérito de la meditación supramundana, produce a los cuatro individuos nobles mediante el surgimiento del fruto correspondiente al sendero. Así debe conocerse lo benéfico supramundano."
+    "pt": "A outra, o citta kusala supramundano, é de um único tipo quanto tendo Nibbāna como objeto; de dois tipos pela divisão entre base física fixa e não fixa; de três tipos por ser alcançável através das três portas de libertação; e de quatro tipos pela divisão de associação com os quatro caminhos. sabendo: o citta do caminho da entrada na corrente, que abandona os grilhões da visão de identidade pessoal, da dúvida e do apego a regras e rituais; o citta do caminho do retorno único, que atenua a cobiça, a aversão e a ilusão; o citta do caminho do não retorno, que abandona a cobiça sensorial e a má-vontade sem deixar vestígios; o citta do caminho do estado de arahant, que abandona o desejo pela matéria sutil, o desejo pelo imaterial, o orgulho, a agitação e a ignorância. Esta é o citta kusala supramundano de quatro tipos. Cada uma destas, ademais, é de os cinco tipos pela divisão de associação com os fatores de jhāna; portanto, é de vinte tipos. Toda ela, ocorrendo por meio do mérito da meditação supramundana, produz as quatro pessoas nobres através da ocorrência do fruto correspondente ao caminho. Assim deve ser compreendida o citta kusala supramundano.",
+    "es": "Por otra parte, la conciencia kusala supramundana es de un solo tipo por tener el Nibbana como objeto; de dos tipos por la distinción de tener una base fija o no fija; de tres tipos por ser alcanzable a través de las tres puertas de la liberación; y de cuatro tipos por la distinción de su asociación con los cuatro senderos. A saber: la conciencia del sendero de la entrada en la corriente, que realiza el abandono de los grilletes de la visión de la identidad personal, la duda y el apego a ritos y rituales; la conciencia del sendero del que regresa una sola vez, que debilita la pasión, el odio y el engaño; la conciencia del sendero del que no regresa, que realiza el abandono total de la pasión sensorial y la mala voluntad; la conciencia del sendero de la santidad, que realiza el abandono de la pasión por la forma material, la pasión por lo inmaterial, el orgullo, la agitación y la ignorancia: esto se denomina la cuádruple conciencia kusala supramundana. Cada una de ellas es de cinco tipos según la distinción de su asociación con los factores de los jhanas, por lo tanto, hay veinte tipos. Todo esto, operando por el poder del mérito de la meditación supramundana, produce a los cuatro individuos nobles mediante el surgimiento del fruto correspondiente al sendero. Así debe conocerse lo kusala supramundano."
   },
   {
     "id": 72,
@@ -744,7 +744,7 @@
     "pali": "Kāme aṭṭheva rūpe ca, pañca cattārirūpisu;</p><p rend=\"gathalast\">Cattārānuttarānevaṃ, kusalānekavīsati.",
     "en": "In the sense sphere, eight; in the form sphere, five; in the formless sphere, four; four are supramundane—thus the wholesome are twenty-one.",
     "pt": "Oito no plano sensorial, cinco no plano da matéria sutil, quatro no plano imaterial e quatro insuperáveis; assim, as consciências kusala são vinte e uma.",
-    "es": "Ocho en el ámbito de los sentidos, cinco en el de la forma material, cuatro en los inmateriales y cuatro supremas; así, lo benéfico es de veintiún tipos."
+    "es": "Ocho en el ámbito de los sentidos, cinco en el de la forma material, cuatro en los inmateriales y cuatro supremas; así, lo kusala es de veintiún tipos."
   },
   {
     "id": 74,
@@ -762,7 +762,7 @@
     "pali": "Kusalākusalāpagatena satā,</p><p rend=\"gatha2\">Kusale kusalena ca yaṃ kusalaṃ;</p><p rend=\"gatha3\">Catubhūmigataṃ muninā vasinā,</p><p rend=\"gathalast\">Lapitaṃ lapitaṃ sakalampi mayā.",
     "en": "Whatever wholesome teaching pertaining to the four planes was spoken by the Sage, the Master—who is mindful, who has gone beyond wholesome and unwholesome, and who is skillful in what is wholesome—all that was spoken has now been uttered by me.",
     "pt": "Pelo sábio que está livre do kusala e do akusala, tudo o que é kusala no kusala pertencente aos quatro planos, proclamado pelo Sábio, o Mestre, tudo isso foi por mim aqui exposto.",
-    "es": "Todo lo que el Sabio, el que posee dominio y ha trascendido tanto lo benéfico como lo no benéfico, ha hablado sobre lo benéfico a través de lo benéfico en los cuatro planos de existencia, ha sido relatado en su totalidad por mí."
+    "es": "Todo lo que el Sabio, el que posee dominio y ha trascendido tanto lo kusala como lo no kusala, ha hablado sobre lo kusala a través de lo kusala en los cuatro planos de existencia, ha sido relatado en su totalidad por mí."
   },
   {
     "id": 76,
@@ -771,7 +771,7 @@
     "pali": "<b>Akusalaṃ</b> pana bhūmito ekavidhaṃ kāmāvacarameva, niyatāniyatavatthuvasena ca ekahetukaduhetukavasena ca paṭisandhijanakājanakavasena ca duvidhaṃ, tīhi vedanāhi yogato ca lobhamūlaṃ dosamūlaṃ mohamūlanti mūlato ca tividhaṃ hoti. Tattha <b>lobhamūlaṃ</b> pana somanassupekkhādiṭṭhippayogabhedato aṭṭhavidhaṃ hoti. Seyyathidaṃ – somanassasahagataṃ diṭṭhigatasampayuttaṃ asaṅkhārikamekaṃ, sasaṅkhārikamekaṃ, somanassasahagataṃ diṭṭhigatavippayuttaṃ asaṅkhārikamekaṃ, sasaṅkhārikamekaṃ, upekkhāsahagataṃ diṭṭhigatasampayuttaṃ asaṅkhārikamekaṃ, sasaṅkhārikamekaṃ, upekkhāsahagataṃ diṭṭhigatavippayuttaṃ asaṅkhārikamekaṃ, sasaṅkhārikamekanti.",
     "en": "The unwholesome, however, is of one kind by plane, being only of the sense sphere. It is twofold by way of having a determinate or indeterminate basis, by way of being rooted in one or two roots, and by way of being rebirth-producing or non-rebirth-producing. It is threefold by its connection with the three feelings, and also threefold by its root, namely, rooted in greed, rooted in hatred, and rooted in delusion. Herein, that which is rooted in greed is eightfold by the distinctions of being associated with joy or equanimity, connected with or disconnected from wrong view, and unprompted or prompted. That is to say: one accompanied by joy, connected with wrong view, unprompted; one accompanied by joy, connected with wrong view, prompted; one accompanied by joy, disconnected from wrong view, unprompted; one accompanied by joy, disconnected from wrong view, prompted; one accompanied by equanimity, connected with wrong view, unprompted; one accompanied by equanimity, connected with wrong view, prompted; one accompanied by equanimity, disconnected from wrong view, unprompted; and one accompanied by equanimity, disconnected from wrong view, prompted.",
     "pt": "O akusala, por outro lado, quanto ao plano, é de um único tipo, pertencente apenas à esfera dos sentidos. É de dois tipos de acordo com a base determinada ou indeterminada, de acordo com ter uma raiz ou duas raízes, e de acordo com gerar ou não gerar o renascimento. É de três tipos de acordo com a associação com as três vedanās, e de acordo com as raízes, sabendo: enraizado na ganância, enraizado na aversão e enraizado na ilusão. Entre estes, o enraizado na ganância é de oito tipos, divididos de acordo com a alegria, a equanimidade, a visão incorreta e a preparação. sabendo: acompanhado de alegria, associado com visão incorreta, não induzido; acompanhado de alegria, associado com visão incorreta, induzido; acompanhado de alegria, dissociado de visão incorreta, não induzido; acompanhado de alegria, dissociado de visão incorreta, induzido; acompanhado de equanimidade, associado com visão incorreta, não induzido; acompanhado de equanimidade, associado com visão incorreta, induzido; acompanhado de equanimidade, dissociado de visão incorreta, não induzido; acompanhado de equanimidade, dissociado de visão incorreta, induzido.",
-    "es": "Lo no benéfico, según su plano, es de un solo tipo: perteneciente exclusivamente a la esfera de los sentidos. Es de dos tipos según se trate de un objeto determinado o indeterminado, según posea una o dos raíces, o según genere o no renacimiento. Es de tres tipos según su asociación con las tres vedanās y según su raíz: enraizado en la codicia, enraizado en el odio y enraizado en el delirio. De estos, el tipo enraizado en la codicia es de ocho clases según la distinción de alegría, ecuanimidad, visión errónea e instigación. A saber: uno acompañado de alegría, asociado con visión errónea y sin instigación; uno con instigación; uno acompañado de alegría, disociado de visión errónea y sin instigación; uno con instigación; uno acompañado de ecuanimidad, asociado con visión errónea y sin instigación; uno con instigación; uno acompañado de ecuanimidad, disociado de visión errónea y sin instigación; y uno con instigación."
+    "es": "Lo no kusala, según su plano, es de un solo tipo: perteneciente exclusivamente a la esfera de los sentidos. Es de dos tipos según se trate de un objeto determinado o indeterminado, según posea una o dos raíces, o según genere o no renacimiento. Es de tres tipos según su asociación con las tres vedanās y según su raíz: enraizado en la codicia, enraizado en el odio y enraizado en el delirio. De estos, el tipo enraizado en la codicia es de ocho clases según la distinción de alegría, ecuanimidad, visión errónea e instigación. A saber: uno acompañado de alegría, asociado con visión errónea y sin instigación; uno con instigación; uno acompañado de alegría, disociado de visión errónea y sin instigación; uno con instigación; uno acompañado de ecuanimidad, asociado con visión errónea y sin instigación; uno con instigación; uno acompañado de ecuanimidad, disociado de visión errónea y sin instigación; y uno con instigación."
   },
   {
     "id": 77,
@@ -780,7 +780,7 @@
     "pali": "Yadā hi ‘‘natthi kāmesu ādīnavo’’tiādinā nayena micchādiṭṭhiṃ purakkhatvā kevalaṃ haṭṭhatuṭṭho kāme vā paribhuñjati, diṭṭhamaṅgalādīni vā sārato pacceti sabhāvatikkheneva anussāhitena cittena, tadāssa paṭhamaṃ akusalacittaṃ uppajjati. Yadā pana mandena samussāhitena, tadā dutiyaṃ. Yadā micchādiṭṭhiṃ apurakkhatvā kevalaṃ haṭṭhatuṭṭho methunaṃ dhammaṃ vā paribhuñjati, parasampattiṃ vā abhijjhāyati, parassa bhaṇḍaṃ vā harati sabhāvatikkheneva anussāhitena cittena, tadā tatiyaṃ. Yadā mandena samussāhitena, tadā catutthaṃ uppajjati. Yadā pana kāmānaṃ vā asampattiṃ āgamma aññesaṃ vā somanassahetūnaṃ abhāvena catūsupi vikappesu somanassarahitā honti, tadā sesāni cattāri upekkhāsahagatāni uppajjantīti. Evaṃ somanassupekkhādiṭṭhippayogabhedato aṭṭhavidhaṃ lobhamūlaṃ veditabbaṃ.",
     "en": "For when one, giving precedence to wrong view with the reasoning, 'There is no danger in sensual pleasures,' etc., merely enjoys sensual pleasures, elated and delighted, or regards auspicious sights and other superstitions as essential, with a naturally keen and unprompted mind, then the first unwholesome consciousness arises in him. But when this occurs with a sluggish and prompted mind, then the second arises. When, without giving precedence to wrong view, one merely enjoys sexual intercourse, elated and delighted, or covets another's property, or steals another's belongings, with a naturally keen and unprompted mind, then the third arises. When this occurs with a sluggish and prompted mind, then the fourth arises. But when, due to the non-attainment of sensual pleasures or the absence of other causes for joy, one is devoid of joy in all four cases, then the remaining four accompanied by equanimity arise. Thus the eightfold greed-rooted consciousness should be understood by its distinctions regarding joy, equanimity, connection with view, and prompting.",
     "pt": "Pois quando alguém, colocando em primeiro plano a visão incorreta da seguinte maneira: 'Não há perigo nos prazeres sensoriais', e assim por diante, desfruta dos prazeres sensoriais meramente alegre e satisfeito, ou confia em presságios visuais e afins como sendo essenciais, com um citta que é naturalmente aguda e não induzida, então surge o seu primeiro citta akusala. Mas quando ela é induzida de forma fraca, surge a segunda. Quando, sem colocar em primeiro plano a visão incorreta, meramente alegre e satisfeito, alguém se engaja em relações sexuais, ou cobiça a propriedade alheia, ou rouba os bens de outrem com um citta naturalmente aguda e não induzida, então surge a terceira. Quando ela é induzida de forma fraca, surge a quarta. Mas quando, devido à falta de prazeres sensoriais ou pela ausência de outras causas de alegria, os cittas estão desprovidos de alegria em todas as quatro alternativas, então surgem as outras quatro acompanhadas de equanimidade. Assim deve ser compreendido o estado óctuplo enraizado na ganância, dividido de acordo com a alegria, a equanimidade, a visão incorreta e a preparação.",
-    "es": "Cuando alguien, anteponiendo una visión errónea con la idea de que 'no hay peligro en los placeres de los sentidos', disfruta de los placeres o confía en la esencia de los presagios visuales y otros similares, puramente regocijado y satisfecho, con una mente que es aguda por naturaleza y no instigada, entonces surge en él el primer tipo de conciencia no benéfica. Cuando es con una mente lenta e instigada, surge el segundo. Cuando, sin anteponer la visión errónea, simplemente regocijado y satisfecho, disfruta de la actividad sexual, o codicia la prosperidad ajena, o toma lo ajeno con una mente aguda por naturaleza y no instigada, surge el tercero. Cuando es con una mente lenta e instigada, surge el cuarto. Sin embargo, cuando debido a la falta de placeres sensuales o a la ausencia de otras causas de alegría, se carece de alegría en las cuatro variantes, entonces surgen las cuatro restantes acompañadas de ecuanimidad. Así deben entenderse los ocho tipos de conciencia enraizada en la codicia según la distinción de alegría, ecuanimidad, visión errónea e instigación."
+    "es": "Cuando alguien, anteponiendo una visión errónea con la idea de que 'no hay peligro en los placeres de los sentidos', disfruta de los placeres o confía en la esencia de los presagios visuales y otros similares, puramente regocijado y satisfecho, con una mente que es aguda por naturaleza y no instigada, entonces surge en él el primer tipo de conciencia no kusala. Cuando es con una mente lenta e instigada, surge el segundo. Cuando, sin anteponer la visión errónea, simplemente regocijado y satisfecho, disfruta de la actividad sexual, o codicia la prosperidad ajena, o toma lo ajeno con una mente aguda por naturaleza y no instigada, surge el tercero. Cuando es con una mente lenta e instigada, surge el cuarto. Sin embargo, cuando debido a la falta de placeres sensuales o a la ausencia de otras causas de alegría, se carece de alegría en las cuatro variantes, entonces surgen las cuatro restantes acompañadas de ecuanimidad. Así deben entenderse los ocho tipos de conciencia enraizada en la codicia según la distinción de alegría, ecuanimidad, visión errónea e instigación."
   },
   {
     "id": 78,
@@ -816,7 +816,7 @@
     "pali": "Evaṃ tāva dvādasavidhaṃ akusalacittaṃ veditabbaṃ, sabbaṃ panetaṃ yathānurūpaṃ apāyesu upapattiyā, sugatiyampi dukkhavisesassa abhinipphādakaṃ hoti.",
     "en": "Thus, these twelve kinds of unwholesome consciousness should be understood. All of this, according to its nature, leads to rebirth in the woeful states; and even in a happy destination, it is productive of particular kinds of suffering.",
     "pt": "Assim, primeiramente, deve ser compreendida o citta akusala de doze tipos; e toda ela, de maneira apropriada, produz o renascimento nos mundos de dukkha e também produz dukkhas específicos nos destinos felizes.",
-    "es": "Así deben entenderse los doce tipos de conciencia no benéfica; todos ellos, según corresponda, son causantes del renacimiento en los estados de carencia y producen dukkhas específicos incluso en los estados de existencia afortunados."
+    "es": "Así deben entenderse los doce tipos de conciencia no kusala; todos ellos, según corresponda, son causantes del renacimiento en los estados de carencia y producen dukkhas específicos incluso en los estados de existencia afortunados."
   },
   {
     "id": 81,
@@ -861,7 +861,7 @@
     "pali": "Itaraṃ pana abyākatamavipākārahato ekavidhaṃ hoti, jātibhedato duvidhaṃ vipākacittaṃ kiriyacittanti. Tattha <b>vipākacittaṃ</b> bhūmibhedato catubbidhaṃ kāmāvacaraṃ rūpāvacaraṃ arūpāvacaraṃ lokuttaranti. Tattha kāmāvacaraṃ duvidhaṃ kusalavipākaṃ akusalavipākanti. Kusalavipākaṃ duvidhaṃ sahetukamahetukañceti.",
     "en": "The other, the indeterminate, is of one kind in that it does not produce a result. By distinction of class, it is twofold: resultant consciousness and functional consciousness. Therein, resultant consciousness is fourfold by distinction of plane: sense-sphere, form-sphere, formless-sphere, and supramundane. Therein, sense-sphere resultant consciousness is twofold: wholesome-resultant and unwholesome-resultant. Wholesome-resultant, in turn, is twofold: with roots and without roots.",
     "pt": "O outro, porém, sendo indeterminado e não sendo um resultado para o Arahant, é de um único tipo; mas de acordo com a divisão de classe, é de dois tipos: citta resultante e citta funcional. Entre estas, o citta resultante é de quatro tipos de acordo com a divisão de planos: da esfera dos sentidos, da esfera da matéria sutil, da esfera imaterial e supramundana. Entre estas, a da esfera dos sentidos é de dois tipos: resultante de ações kusala e resultante de ações akusala. A resultante de ações kusala é de dois tipos: com raízes e sem raízes.",
-    "es": "El otro tipo, el indeterminado, es de una sola clase en cuanto a ser resultante y funcional; pero según la distinción de su origen, es de dos tipos: conciencia resultante y conciencia funcional. De estas, la conciencia resultante es de cuatro clases según la distinción de los planos: de la esfera de los sentidos, de la esfera de la materia sutil, de la esfera inmaterial y supramundana. La de la esfera de los sentidos es de dos tipos: resultante de lo benéfico y resultante de lo no benéfico. La resultante de lo benéfico es de dos tipos: con raíces y sin raíces."
+    "es": "El otro tipo, el indeterminado, es de una sola clase en cuanto a ser resultante y funcional; pero según la distinción de su origen, es de dos tipos: conciencia resultante y conciencia funcional. De estas, la conciencia resultante es de cuatro clases según la distinción de los planos: de la esfera de los sentidos, de la esfera de la materia sutil, de la esfera inmaterial y supramundana. La de la esfera de los sentidos es de dos tipos: resultante de lo kusala y resultante de lo no kusala. La resultante de lo kusala es de dos tipos: con raíces y sin raíces."
   },
   {
     "id": "86.1",
@@ -869,8 +869,8 @@
     "paranum": null,
     "pali": "Tattha <b>sahetukavipākacittaṃ</b> sakakusalaṃ viya somanassupekkhāñāṇappayogabhedato aṭṭhavidhaṃ.",
     "en": "Herein, the resultant consciousness with roots, like its corresponding wholesome consciousness, is eightfold by the distinctions of being associated with joy or equanimity, being associated with knowledge, and being unprompted or prompted.",
-    "pt": "Entre estas, o citta resultante com raízes, assim como a sua correspondente citta benéfico, é de oito tipos de acordo com a divisão de alegria, equanimidade, conhecimento e preparação.",
-    "es": "Allí, la conciencia resultante con raíces es de ocho clases, al igual que su correspondiente conciencia benéfica, según la distinción de alegría, ecuanimidad, conocimiento e instigación."
+    "pt": "Entre estas, o citta resultante com raízes, assim como a sua correspondente citta kusala, é de oito tipos de acordo com a divisão de alegria, equanimidade, conhecimento e preparação.",
+    "es": "Allí, la conciencia resultante con raíces es de ocho clases, al igual que su correspondiente conciencia kusala, según la distinción de alegría, ecuanimidad, conocimiento e instigación."
   },
   {
     "id": "86.2",
@@ -888,7 +888,7 @@
     "pali": "Yathā panassa kusalaṃ dānādivasena chasu ārammaṇesu pavattati, na idaṃ tathā. Idaṃ hi paṭisandhibhavaṅgacutitadārammaṇavasena parittadhammapariyāpannesuyeva chasu ārammaṇesu pavattati. Sampayuttadhammānañca visese asatipi ādāsatalādīsu mukhanimittaṃ viya nirussāhaṃ vipākaṃ, mukhaṃ viya saussāhaṃ kusalanti veditabbaṃ. Imesaṃ pana vipaccanaṭṭhānaṃ veditabbaṃ. Imāni hi paṭisandhibhavaṅgacutitadārammaṇāni hutvā vipaccanti.",
     "en": "However, this does not occur in the same way as one's wholesome consciousness, which occurs in relation to the six objects by way of giving, etc. For this resultant consciousness occurs only in relation to the six objects included among limited phenomena, by way of functioning as rebirth-linking, life-continuum, death, and registration. And although there is no difference in the associated mental states, the resultant should be understood as effortless, like the reflection of a face in a mirror, while the wholesome should be understood as effortful, like the face itself. Moreover, the occasions of their ripening should be understood, for these ripen by functioning as rebirth-linking, life-continuum, death, and registration.",
     "pt": "Mas assim como a mente kusala correspondente ocorre em relação aos seis objetos por meio da generosidade, etc., esta não ocorre da mesma forma. Pois esta ocorre apenas em relação aos seis objetos incluídos nas coisas limitadas, por meio do renascimento, do fluxo do ser, da morte e do registro. E embora não haja diferença nos fatores mentais associados, deve-se compreender que o resultado é sem esforço, como o reflexo de um rosto na superfície de um espelho, enquanto o kusala é com esforço, como o próprio rosto. O local de maturação destas mentes deve ser compreendido. Pois elas amadurecem tornando-se renascimento, fluxo do ser, morte e registro.",
-    "es": "Pero así como lo benéfico ocurre mediante la generosidad y otros actos hacia los seis objetos de los sentidos, esta resultante no actúa de esa manera. Pues esta ocurre en relación con los seis objetos que pertenecen solo a los dhammas limitados, cumpliendo las funciones de renacimiento, corriente del ser, muerte y registro. Y debe entenderse que, aunque no haya diferencia en los factores mentales asociados, la resultante carece de esfuerzo, como el reflejo de un rostro en la superficie de un espejo, mientras que lo benéfico posee esfuerzo, como el rostro mismo. Debe conocerse el lugar de maduración de estas; pues maduran convirtiéndose en renacimiento, corriente del ser, muerte y registro."
+    "es": "Pero así como lo kusala ocurre mediante la generosidad y otros actos hacia los seis objetos de los sentidos, esta resultante no actúa de esa manera. Pues esta ocurre en relación con los seis objetos que pertenecen solo a los dhammas limitados, cumpliendo las funciones de renacimiento, corriente del ser, muerte y registro. Y debe entenderse que, aunque no haya diferencia en los factores mentales asociados, la resultante carece de esfuerzo, como el reflejo de un rostro en la superficie de un espejo, mientras que lo kusala posee esfuerzo, como el rostro mismo. Debe conocerse el lugar de maduración de estas; pues maduran convirtiéndose en renacimiento, corriente del ser, muerte y registro."
   },
   {
     "id": 88,
@@ -960,7 +960,7 @@
     "pali": "Sabhūmikusaleheva, mahāpākā samā vinā;</p><p rend=\"gathalast\">Kammadvārañca kammañca, puññānaṃ kriyavatthukaṃ.",
     "en": "The great resultants are similar to the wholesome states of their own plane, except with regard to the doors of action, the action itself, and the basis for meritorious deeds.",
     "pt": "Os grandes resultantes são semelhantes aos dhammas kusala de seu próprio plano, exceto / Pelas portas da ação, pela própria ação e pela base de ação meritória dos méritos.",
-    "es": "Los grandes resultantes son iguales a las conciencias benéficas de su propio plano, excepto por la puerta de la acción, la acción misma y la base de las obras meritorias de los actos de mérito."
+    "es": "Los grandes resultantes son iguales a las conciencias kusala de su propio plano, excepto por la puerta de la acción, la acción misma y la base de las obras meritorias de los actos de mérito."
   },
   {
     "id": 96,
@@ -1014,7 +1014,7 @@
     "pali": "Tathā viratiyo tisso, na panetesu jāyare;</p><p rend=\"gathalast\">Pañca sikkhāpadā vuttā, kusalāti hi satthunā.",
     "en": "Similarly, the three abstinences do not arise in these, for the training precepts have been declared 'wholesome' by the Teacher.",
     "pt": "Da mesma forma, as três abstenções não surgem neles; / Pois os cinco preceitos de treinamento foram declarados como kusala pelo Mestre.",
-    "es": "Del mismo modo, las tres abstenciones no surgen en estos; pues los cinco preceptos han sido declarados por el Maestro como pertenecientes a lo benéfico."
+    "es": "Del mismo modo, las tres abstenciones no surgen en estos; pues los cinco preceptos han sido declarados por el Maestro como pertenecientes a lo kusala."
   },
   {
     "id": 102,
@@ -1238,7 +1238,7 @@
     "paranum": null,
     "pali": "Idāni <b>arūpāvacaravipākacittāni</b> vuccanti. Tāni sakakusalāni viya ārammaṇabhedato catubbidhāni honti. Kathaṃ? Ākāsānañcāyatanasaññāsahagataṃ, viññāṇañcāyatanasaññāsahagataṃ, ākiñcaññāyatanasaññāsahagataṃ, nevasaññānāsaññāyatanasaññāsahagatanti imāni cattāri arūpāvacaravipākacittāni.",
     "en": "Now the immaterial-sphere resultant consciousnesses are spoken of. Like their own wholesome counterparts, they are fourfold with respect to the difference in their object. How so? Consciousness accompanied by the perception of the base of infinite space; consciousness accompanied by the perception of the base of infinite consciousness; consciousness accompanied by the perception of the base of nothingness; and consciousness accompanied by the perception of the base of neither-perception-nor-non-perception—these are the four immaterial-sphere resultant consciousnesses.",
-    "pt": "Agora são descritas as mentes resultantes da esfera imaterial (arūpāvacaravipākacittāni). Assim como seus respectivos dhammas salutares, elas são de quatro tipos de acordo com a distinção de seus objetos. Como? Acompanhada pela percepção da esfera do espaço infinito, acompanhada pela percepção da esfera da consciência infinita, acompanhada pela percepção da esfera do nada, e acompanhada pela percepção da esfera da nem percepção, nem não-percepção — estas são as quatro mentes resultantes da esfera imaterial.",
+    "pt": "Agora são descritas as mentes resultantes da esfera imaterial (arūpāvacaravipākacittāni). Assim como seus respectivos dhammas kusala, elas são de quatro tipos de acordo com a distinção de seus objetos. Como? Acompanhada pela percepção da esfera do espaço infinito, acompanhada pela percepção da esfera da consciência infinita, acompanhada pela percepção da esfera do nada, e acompanhada pela percepção da esfera da nem percepção, nem não-percepção — estas são as quatro mentes resultantes da esfera imaterial.",
     "es": "Ahora se explican las conciencias resultantes del ámbito inmaterial. Al igual que sus propios estados de mérito, son de cuatro tipos según la distinción de su objeto. ¿Cómo? Acompañada por la percepción de la esfera del espacio infinito, acompañada por la percepción de la esfera de la conciencia infinita, acompañada por la percepción de la esfera de la nada, y acompañada por la percepción de la esfera de la ni-percepción-ni-no-percepción. Estas son las cuatro conciencias resultantes del ámbito inmaterial."
   },
   {
@@ -1365,7 +1365,7 @@
     "pali": "Idāni <b>lokuttaravipākacittāni</b> honti. Tāni catumaggayuttacittaphalattā catubbidhāni honti. Kathaṃ? Sotāpattimaggaphalacittaṃ, sakadāgāmimaggaphalacittaṃ, anāgāmimaggaphalacittaṃ, arahattamaggaphalacittanti. Evaṃ panettha ekekaṃ jhānaṅgayogabhedato pañcavidhaṃ, puna maggavīthiphalasamāpattivasena pavattito duvidhaṃ. Evaṃ lokuttarakusalavipākacittāni veditabbāni.",
     "en": "Now there are the supramundane resultant consciousnesses. They are fourfold, being the fruit of the consciousnesses of the four paths. How so? The fruition-consciousness of the path of stream-entry, the fruition-consciousness of the path of once-returning, the fruition-consciousness of the path of non-returning, and the fruition-consciousness of the path of arahantship. Herein, each of these is fivefold with respect to the different combinations of jhāna factors; and again, twofold as they proceed by way of the path process and by way of the fruition attainment. Thus are the resultant consciousnesses of the supramundane wholesome to be understood.",
     "pt": "Agora são descritas os cittas resultantes supramundanas. Elas são de quatro tipos por serem os frutos dos cittas associados aos quatro caminhos. Como? O citta do fruto do caminho de entrada na corrente, o citta do fruto do caminho de quem retorna uma vez, o citta do fruto do caminho de quem não retorna, e o citta do fruto do caminho do arahantado. Assim, aqui, cada uma delas é de cinco tipos de acordo com a associação com os fatores do jhāna, e novamente é de dois tipos de acordo com a ocorrência no processo do caminho e na realização do fruto. Assim devem ser compreendidas os cittas resultantes supramundanas.",
-    "es": "Ahora vienen los estados de conciencia resultantes supramundanos. Estos son de cuatro tipos, por ser frutos de los estados de conciencia asociados a los cuatro senderos. ¿Cómo? El estado de conciencia del fruto del sendero de la entrada en la corriente, el estado de conciencia del fruto del sendero del que retorna una sola vez, el estado de conciencia del fruto del sendero del que no retorna y el estado de conciencia del fruto del sendero del arahant. Así, cada uno de estos es de cinco clases según la división de la asociación con los factores de jhana; además, se presentan de dos maneras, por medio del proceso del sendero y por la consecución del fruto. Así deben entenderse los estados de conciencia resultantes benéficos supramundanos."
+    "es": "Ahora vienen los estados de conciencia resultantes supramundanos. Estos son de cuatro tipos, por ser frutos de los estados de conciencia asociados a los cuatro senderos. ¿Cómo? El estado de conciencia del fruto del sendero de la entrada en la corriente, el estado de conciencia del fruto del sendero del que retorna una sola vez, el estado de conciencia del fruto del sendero del que no retorna y el estado de conciencia del fruto del sendero del arahant. Así, cada uno de estos es de cinco clases según la división de la asociación con los factores de jhana; además, se presentan de dos maneras, por medio del proceso del sendero y por la consecución del fruto. Así deben entenderse los estados de conciencia resultantes kusala supramundanos."
   },
   {
     "id": 137,
@@ -1464,7 +1464,7 @@
     "pali": "Ettha pana upekkhāsahagatāhetukamanoviññāṇadhātu ekādasavidhenāpi akusalacittena kamme āyūhite kammakammanimittagatinimittesu aññataraṃ ārammaṇaṃ katvā catūsu apāyesu paṭisandhi hutvā vipaccati, paṭisandhiyā vītivattāya dutiyacittavāraṃ tato paṭṭhāya yāvatāyukaṃ bhavaṅgaṃ hutvā, aniṭṭhamajjhattārammaṇāya pañcaviññāṇavīthiyā santīraṇaṃ hutvā, balavārammaṇe chasu dvāresu tadārammaṇaṃ hutvā, maraṇakāle cuti hutvā vipaccati. Evaṃ pañcasu ṭhānesu vipaccati. Kevalaṃ hi tāni kusalavipākāhetukacittāni kusalakammapaccayāni, imāni akusalakammapaccayāni. Ayamimesaṃ, tesañca viseso.",
     "en": "Here, when kamma has been accumulated by the eleven kinds of unwholesome consciousness, the rootless mind-consciousness-element accompanied by equanimity takes as its object one of the following—kamma, the sign of kamma, or the sign of destiny—and ripens by becoming rebirth-linking in the four planes of misery. After the rebirth-linking has passed, from the second thought-moment onwards for as long as life lasts, it functions as the life-continuum; in a five-door cognitive process with an undesirable or neutral object, it functions as investigating consciousness; with a strong object at the six doors, it functions as registering consciousness; and at the time of death, it functions as the death consciousness. Thus it ripens in five instances. For those wholesome rootless resultant consciousnesses are conditioned by wholesome kamma, while these are conditioned by unwholesome kamma. This is the difference between them.",
     "pt": "Aqui, o elemento de consciência mental sem causa acompanhado de equanimidade, quando o kamma é acumulado por meio de qualquer uma das onze mentes akusala, tomando como objeto o kamma, o sinal do kamma ou o sinal do destino, amadurece tornando-se a consciência de renascimento nos quatro dhammas de infortúnio; tendo passado o renascimento, partindo do segundo momento mental e ao longo de toda a vida, torna-se o fluxo da existência (bhavaṅga); no processo das cinco consciências sensoriais diante de um objeto indesejável-neutro, atua como investigação; diante de um objeto forte nas seis portas sensoriais, atua como registro; e no momento da morte, amadurece como a consciência de morte. Assim, amadurece em cinco funções. Pois aquelas mentes sem causa resultantes de ações kusala têm como condição o kamma kusala, ao passo que estas têm como condição o kamma akusala. Esta é a diferença entre estas e aquelas.",
-    "es": "Aquí, el elemento de conciencia mental sin raíz acompañado de ecuanimidad madura habiéndose convertido en renacimiento en los cuatro estados de privación, tras haber tomado como objeto uno de los tres —el kamma, el signo del kamma o el signo del destino— acumulado por cualquiera de los once tipos de conciencia perjudicial. Una vez pasado el renacimiento, desde el segundo momento de conciencia en adelante y mientras dure la vida, funciona como continuo vital; funciona como investigación en el proceso de los cinco sentidos ante un objeto indeseable-neutro; funciona como registro en las seis puertas ante un objeto fuerte; y en el momento de la muerte, madura como muerte. Así madura en cinco funciones. La única diferencia es que aquellos estados de conciencia sin raíz resultantes de lo benéfico tienen como condición el kamma benéfico, mientras que estos tienen como condición el kamma perjudicial. Esta es la distinción entre estos y aquellos."
+    "es": "Aquí, el elemento de conciencia mental sin raíz acompañado de ecuanimidad madura habiéndose convertido en renacimiento en los cuatro estados de privación, tras haber tomado como objeto uno de los tres —el kamma, el signo del kamma o el signo del destino— acumulado por cualquiera de los once tipos de conciencia perjudicial. Una vez pasado el renacimiento, desde el segundo momento de conciencia en adelante y mientras dure la vida, funciona como continuo vital; funciona como investigación en el proceso de los cinco sentidos ante un objeto indeseable-neutro; funciona como registro en las seis puertas ante un objeto fuerte; y en el momento de la muerte, madura como muerte. Así madura en cinco funciones. La única diferencia es que aquellos estados de conciencia sin raíz resultantes de lo kusala tienen como condición el kamma kusala, mientras que estos tienen como condición el kamma perjudicial. Esta es la distinción entre estos y aquellos."
   },
   {
     "id": 148,
@@ -1490,8 +1490,8 @@
     "paranum": null,
     "pali": "Evaṃ kāmāvacarakusalavipākasahetukamaṭṭhavidhaṃ, ahetukamaṭṭhavidhaṃ, jhānaṅgayogabhedato rūpāvacaravipākaṃ pañcavidhaṃ, ārammaṇabhedato arūpāvacaravipākaṃ catubbidhaṃ, maggasampayuttacittaphalabhedato lokuttaravipākaṃ catubbidhaṃ, cakkhuviññāṇādibhedato akusalavipākaṃ sattavidhanti chattiṃsavidhaṃ vipākacittaṃ veditabbaṃ.",
     "en": "Thus, resultant consciousness should be understood as thirty-sixfold: eightfold sense-sphere wholesome resultant with roots; eightfold sense-sphere rootless resultant; fivefold form-sphere resultant by distinction of jhāna factors; fourfold formless-sphere resultant by distinction of objects; fourfold supramundane resultant as the fruits of the four path consciousnesses; and sevenfold unwholesome resultant by distinction of eye-consciousness and so on.",
-    "pt": "Assim, o resultado salutar da esfera sensorial com causa é de oito tipos, e sem causa é de oito tipos; o resultado da esfera da matéria sutil, de acordo com a associação com os fatores do jhāna, é de cinco tipos; o resultado da esfera imaterial, de acordo com a distinção de objetos, é de quatro tipos; o resultado supramundano, de acordo com a distinção dos frutos das mentes associadas aos caminhos, é de quatro tipos; e o resultado akusala, de acordo com a distinção de consciência visual e outras, é de sete tipos — assim, a mente resultante deve ser compreendida como sendo de trinta e seis tipos.",
-    "es": "De este modo, deben entenderse los treinta y seis tipos de conciencia resultante: ocho tipos con raíz resultantes de lo benéfico en la esfera de los sentidos, ocho tipos sin raíz, cinco tipos resultantes de la esfera de la materia sutil según la división de la asociación con los factores de jhana, cuatro tipos resultantes de la esfera inmaterial según la división del objeto, cuatro tipos resultantes supramundanos según la división del fruto de la conciencia asociada al sendero y siete tipos resultantes de lo perjudicial según la división de la conciencia visual y demás."
+    "pt": "Assim, o resultado kusala da esfera sensorial com causa é de oito tipos, e sem causa é de oito tipos; o resultado da esfera da matéria sutil, de acordo com a associação com os fatores do jhāna, é de cinco tipos; o resultado da esfera imaterial, de acordo com a distinção de objetos, é de quatro tipos; o resultado supramundano, de acordo com a distinção dos frutos das mentes associadas aos caminhos, é de quatro tipos; e o resultado akusala, de acordo com a distinção de consciência visual e outras, é de sete tipos — assim, a mente resultante deve ser compreendida como sendo de trinta e seis tipos.",
+    "es": "De este modo, deben entenderse los treinta y seis tipos de conciencia resultante: ocho tipos con raíz resultantes de lo kusala en la esfera de los sentidos, ocho tipos sin raíz, cinco tipos resultantes de la esfera de la materia sutil según la división de la asociación con los factores de jhana, cuatro tipos resultantes de la esfera inmaterial según la división del objeto, cuatro tipos resultantes supramundanos según la división del fruto de la conciencia asociada al sendero y siete tipos resultantes de lo perjudicial según la división de la conciencia visual y demás."
   },
   {
     "id": 151,
@@ -1517,8 +1517,8 @@
     "paranum": null,
     "pali": "<b>Kiriyābyākatacittaṃ</b> pana avipākato ekavidhaṃ, parittamahaggatato duvidhaṃ, kāmāvacararūpāvacaraarūpāvacarabhūmibhedato tividhaṃ. Tattha kāmāvacaraṃ duvidhaṃ sahetukamahetukanti. Tattha <b>sahetukaṃ</b> ekavidhaṃ arahato eva uppajjanato. Somanassupekkhāñāṇappayogabhedato kāmāvacarakusalaṃ viya aṭṭhavidhaṃ hoti. Seyyathidaṃ – somanassasahagataṃ ñāṇasampayuttaṃ asaṅkhārikaṃ, sasaṅkhārikaṃ, somanassasahagataṃ ñāṇavippayuttaṃ asaṅkhārikaṃ, sasaṅkhārikaṃ, upekkhāsahagataṃ ñāṇasampayuttaṃ asaṅkhārikaṃ, sasaṅkhārikaṃ, upekkhāsahagataṃ ñāṇavippayuttaṃ asaṅkhārikaṃ, sasaṅkhārikanti imāni aṭṭha sahetukakiriyacittāni. Etāni pana yathānurūpaṃ dānādivasena khīṇāsavānaṃyeva pavattanti. Evaṃ sahetukakiriyacittāni veditabbāni.",
     "en": "Functional consciousness, however, is of one kind as non-resultant; twofold as limited and exalted; and threefold according to the planes: sense-sphere, form-sphere, and formless-sphere. Herein, sense-sphere functional consciousness is twofold: with roots and without roots. Among these, the one with roots is of one kind, arising only in an Arahant. According to the distinctions of joy, equanimity, knowledge, and prompting, it is eightfold like the sense-sphere wholesome consciousness. Namely: 1. Accompanied by joy, associated with knowledge, unprompted. 2. Accompanied by joy, associated with knowledge, prompted. 3. Accompanied by joy, dissociated from knowledge, unprompted. 4. Accompanied by joy, dissociated from knowledge, prompted. 5. Accompanied by equanimity, associated with knowledge, unprompted. 6. Accompanied by equanimity, associated with knowledge, prompted. 7. Accompanied by equanimity, dissociated from knowledge, unprompted. 8. Accompanied by equanimity, dissociated from knowledge, prompted. These are the eight functional consciousnesses with roots. These, according to suitability, occur only in Arahants, by way of giving, etc. Thus the functional consciousnesses with roots should be understood.",
-    "pt": "O citta funcional indeterminada, por não produzir resultados, é de um único tipo; de acordo com o limitado e o sublime, é de dois tipos; e de acordo com a distinção dos planos da esfera sensorial, da esfera da matéria sutil e da esfera imaterial, é de três tipos. Dessas, a da esfera sensorial é de dois tipos: com causa e sem causa. Dessas, a com causa é de um único tipo por surgir apenas para o Arahant. De acordo com as distinções de alegria, equanimidade, conhecimento e esforço, ela é de oito tipos, assim como o salutar da esfera sensorial. sabendo: acompanhada de alegria, associada ao conhecimento, não-induzida; induzida; acompanhada de alegria, dissociada do conhecimento, não-induzida; induzida; acompanhada de equanimidade, associada ao conhecimento, não-induzida; induzida; acompanhada de equanimidade, dissociada do conhecimento, não-induzida; induzida — estas são os oito cittas funcionais com causa. Estas, de fato, ocorrem de maneira apropriada por meio da generosidade e outras ações, apenas para aqueles cujos influxos foram destruídos. Assim devem ser compreendidas os cittas funcionais com causa.",
-    "es": "La conciencia funcional indeterminada es de un solo tipo por no ser un resultado; es de dos tipos según sea limitada o de esfera superior; y es de tres tipos según la división de los planos de la esfera de los sentidos, de la materia sutil y de la esfera inmaterial. Allí, la de la esfera de los sentidos es de dos tipos: con raíz y sin raíz. Entre ellas, la que tiene raíz es de un solo tipo por surgir únicamente en el Arahant. Es de ocho clases, al igual que lo benéfico de la esfera de los sentidos, según la división del gozo, la ecuanimidad, el conocimiento y la preparación. A saber: acompañada de gozo, asociada con el conocimiento, no inducida; inducida; acompañada de gozo, desasociada del conocimiento, no inducida; inducida; acompañada de ecuanimidad, asociada con el conocimiento, no inducida; inducida; acompañada de ecuanimidad, desasociada del conocimiento, no inducida; inducida. Estos son los ocho estados de conciencia funcional con raíz. Estos se presentan en los que han destruido las máculas a través de actos como la generosidad, según corresponda. Así deben entenderse los estados de conciencia funcional con raíz."
+    "pt": "O citta funcional indeterminada, por não produzir resultados, é de um único tipo; de acordo com o limitado e o sublime, é de dois tipos; e de acordo com a distinção dos planos da esfera sensorial, da esfera da matéria sutil e da esfera imaterial, é de três tipos. Dessas, a da esfera sensorial é de dois tipos: com causa e sem causa. Dessas, a com causa é de um único tipo por surgir apenas para o Arahant. De acordo com as distinções de alegria, equanimidade, conhecimento e esforço, ela é de oito tipos, assim como o kusala da esfera sensorial. sabendo: acompanhada de alegria, associada ao conhecimento, não-induzida; induzida; acompanhada de alegria, dissociada do conhecimento, não-induzida; induzida; acompanhada de equanimidade, associada ao conhecimento, não-induzida; induzida; acompanhada de equanimidade, dissociada do conhecimento, não-induzida; induzida — estas são os oito cittas funcionais com causa. Estas, de fato, ocorrem de maneira apropriada por meio da generosidade e outras ações, apenas para aqueles cujos influxos foram destruídos. Assim devem ser compreendidas os cittas funcionais com causa.",
+    "es": "La conciencia funcional indeterminada es de un solo tipo por no ser un resultado; es de dos tipos según sea limitada o de esfera superior; y es de tres tipos según la división de los planos de la esfera de los sentidos, de la materia sutil y de la esfera inmaterial. Allí, la de la esfera de los sentidos es de dos tipos: con raíz y sin raíz. Entre ellas, la que tiene raíz es de un solo tipo por surgir únicamente en el Arahant. Es de ocho clases, al igual que lo kusala de la esfera de los sentidos, según la división del gozo, la ecuanimidad, el conocimiento y la preparación. A saber: acompañada de gozo, asociada con el conocimiento, no inducida; inducida; acompañada de gozo, desasociada del conocimiento, no inducida; inducida; acompañada de ecuanimidad, asociada con el conocimiento, no inducida; inducida; acompañada de ecuanimidad, desasociada del conocimiento, no inducida; inducida. Estos son los ocho estados de conciencia funcional con raíz. Estos se presentan en los que han destruido las máculas a través de actos como la generosidad, según corresponda. Así deben entenderse los estados de conciencia funcional con raíz."
   },
   {
     "id": 154,
@@ -1545,7 +1545,7 @@
     "pali": "Idha ṭhatvā hasanacittāni pariggaṇhitabbāni. Terasa hasanacittāni. Kusalato catūhi somanassasahagatehi, akusalato catūhīti imehi aṭṭhahi cittehi puthujjanā hasanti, sekhā pana kusalato catūhi, akusalato dvīhi diṭṭhigatavippayuttasomanassasahagatehīti chahi hasanti, khīṇāsavā kiriyato pañcahi somanassasahagatehi hasantīti.",
     "en": "Here, the smile-producing consciousnesses should be enumerated. There are thirteen smile-producing consciousnesses. Worldlings smile with eight consciousnesses: four wholesome ones accompanied by joy and four unwholesome ones. Trainees smile with six: four wholesome ones and two unwholesome ones accompanied by joy and dissociated from wrong view. Those whose cankers are destroyed smile with five functional consciousnesses accompanied by joy.",
     "pt": "Neste ponto, os cittas que produzem o riso devem ser examinadas. Há treze cittas que produzem o riso. As pessoas comuns riem com os oito tipos de cittas: quatro do lado kusala acompanhadas de alegria, e quatro do lado akusala. Os nobres aprendizes, por sua vez, riem com seis cittas: quatro do lado kusala e duas do lado akusala que são acompanhadas de alegria e dissociadas de visões incorretas. E aqueles cujos influxos foram destruídos riem com cinco cittas funcionais acompanhadas de alegria.",
-    "es": "Llegados a este punto, deben comprenderse los estados de conciencia que producen la risa. Hay trece estados de conciencia que producen la risa. Los mundanos ríen con ocho estados de conciencia: cuatro de lo benéfico y cuatro de lo perjudicial acompañados de gozo. Los aprendices ríen con seis: cuatro de lo benéfico y dos de lo perjudicial acompañados de gozo y desasociados de la visión errónea. Los que han destruido las máculas ríen con cinco estados de conciencia funcionales acompañados de gozo."
+    "es": "Llegados a este punto, deben comprenderse los estados de conciencia que producen la risa. Hay trece estados de conciencia que producen la risa. Los mundanos ríen con ocho estados de conciencia: cuatro de lo kusala y cuatro de lo perjudicial acompañados de gozo. Los aprendices ríen con seis: cuatro de lo kusala y dos de lo perjudicial acompañados de gozo y desasociados de la visión errónea. Los que han destruido las máculas ríen con cinco estados de conciencia funcionales acompañados de gozo."
   },
   {
     "id": 157,
@@ -1697,7 +1697,7 @@
     "paranum": null,
     "pali": "Kriyākriyāpattivibhāgadesako,</p><p rend=\"gatha2\">Kriyākriyaṃ cittamavoca yaṃ jino;</p><p rend=\"gatha3\">Hitāhitānaṃ sakriyākriyārato,</p><p rend=\"gathalast\">Kriyākriyaṃ tantu mayā samīritaṃ.",
     "en": "The Jina, who teaches the distinction between the functional and the non-functional, declared that consciousness is both functional and non-functional. Devoted to the functional and non-functional in terms of what is beneficial and harmful, I have now set forth this doctrine of the functional and non-functional.",
-    "pt": "O Vitorioso, expositor da classificação da ocorrência e não-ocorrência de ações, declarou o citta funcional e não-funcional; deleitado na atividade e inatividade em relação ao que é benéfico e prejudicial, esse citta funcional e não-funcional foi por mim explicada.",
+    "pt": "O Vitorioso, expositor da classificação da ocorrência e não-ocorrência de ações, declarou o citta funcional e não-funcional; deleitado na atividade e inatividade em relação ao que é kusala e prejudicial, esse citta funcional e não-funcional foi por mim explicada.",
     "es": "El Vencedor, quien enseña la clasificación de lo funcional y el logro de lo funcional, habló de la mente funcional y no funcional; deleitándose en lo funcional y no funcional para beneficio de los seres, este tratado sobre lo funcional y no funcional ha sido expuesto por mí."
   },
   {
@@ -1724,7 +1724,7 @@
     "paranum": null,
     "pali": "Ekavīsati puññāni, dvādasākusalāni ca;</p><p rend=\"gathalast\">Chattiṃseva vipākāni, kriyacittāni vīsati.",
     "en": "Twenty-one are the wholesome consciousnesses, and twelve the unwh wholesome; thirty-six are the resultants, and twenty the functional consciousnesses.",
-    "pt": "Vinte e um méritos, e doze não-salutares; trinta e seis resultantes, e vinte cittas funcionais.",
+    "pt": "Vinte e um méritos, e doze não-kusala; trinta e seis resultantes, e vinte cittas funcionais.",
     "es": "Veintiuna son meritorias, doce son insanas, treinta y seis son resultantes y veinte son conciencias funcionales."
   },
   {
@@ -2390,7 +2390,7 @@
     "paranum": null,
     "pali": "Yathā ca paṭhamena, evaṃ dutiyacittenāpi. Sasaṅkhārabhāvamattameva hi ettha viseso. Puna tatiyena ñāṇavippayogato ṭhapetvā amohaṃ avasesā dvattiṃsa vā tettiṃsa vā veditabbā. Tathā catutthenāpi sasaṅkhārabhāvamattameva viseso, paṭhame vuttesu pana ṭhapetvā pītiṃ avasesā pañcamena sampayogaṃ gacchanti. Somanassaṭṭhāne cettha upekkhāvedanā paviṭṭhā. Sā pana iṭṭhāniṭṭhaviparītānubhavanalakkhaṇā, pakkhapātupacchedanarasā. Yathā ca pañcamena, evaṃ chaṭṭhenāpi. Sasaṅkhāramattameva hoti viseso. Sattamena pana ṭhapetvā paññaṃ avasesā ekatiṃsa vā dvattiṃsa vā dhammā honti, tathā aṭṭhamenāpi. Sasaṅkhāramattameva viseso. Evaṃ tāva kāmāvacarakusalacetasikā veditabbā.",
     "en": "As with the first consciousness, so it is with the second. The only difference here is the fact of its being prompted. Again, with the third, since it is dissociated from knowledge, setting aside non-delusion, the remaining thirty-two or thirty-three should be understood. Similarly with the fourth, the only difference is the fact of its being prompted. But of those mentioned in connection with the first, setting aside joy, the remainder enter into association with the fifth. Here, neutral feeling has entered in place of gladness. This feeling has the characteristic of experiencing an object in a neutral manner and the function of cutting off partiality. As with the fifth, so it is with the sixth; the only difference is the fact of its being prompted. With the seventh, setting aside wisdom, the remaining thirty-one or thirty-two states are present; and similarly with the eighth, where the only difference is the fact of its being prompted. Thus the mental factors of wholesome sense-sphere consciousness should be understood.",
-    "pt": "E assim como ocorre com o primeiro citta, ocorre também com o segundo citta. Pois a única diferença aqui é o estado de ser induzido. Novamente, com o terceiro citta, devido à sua dissociação do conhecimento, excluindo a não-ilusão (amoha), os restantes trinta e dois ou trinta e três dhammas devem ser compreendidos. Da mesma forma com o quarto citta, a única diferença é o estado de ser induzido. Com o quinto citta, excluindo o entusiasmo (pīti) dentre os estados mencionados para o primeiro citta, os restantes entram em associação. E aqui, no lugar da alegria (somanassa), entra a vedanā de equanimidade (upekkhāvedanā). Ela tem como característica a experiência do que é neutro (oposto ao desejável e ao indesejável) e como função o corte da parcialidade. E assim como ocorre com o quinto citta, ocorre também com o sexto citta; a única diferença é o estado de ser induzido. Com o sétimo citta, excluindo a paññā, os restantes são trinta e um ou trinta e dois dhammas; da mesma forma com o oitavo citta, sendo a única diferença o estado de ser induzido. Assim devem ser compreendidos, primeiramente, os cetasikas benéficos da esfera dos sentidos.",
+    "pt": "E assim como ocorre com o primeiro citta, ocorre também com o segundo citta. Pois a única diferença aqui é o estado de ser induzido. Novamente, com o terceiro citta, devido à sua dissociação do conhecimento, excluindo a não-ilusão (amoha), os restantes trinta e dois ou trinta e três dhammas devem ser compreendidos. Da mesma forma com o quarto citta, a única diferença é o estado de ser induzido. Com o quinto citta, excluindo o entusiasmo (pīti) dentre os estados mencionados para o primeiro citta, os restantes entram em associação. E aqui, no lugar da alegria (somanassa), entra a vedanā de equanimidade (upekkhāvedanā). Ela tem como característica a experiência do que é neutro (oposto ao desejável e ao indesejável) e como função o corte da parcialidade. E assim como ocorre com o quinto citta, ocorre também com o sexto citta; a única diferença é o estado de ser induzido. Com o sétimo citta, excluindo a paññā, os restantes são trinta e um ou trinta e dois dhammas; da mesma forma com o oitavo citta, sendo a única diferença o estado de ser induzido. Assim devem ser compreendidos, primeiramente, os cetasikas kusala da esfera dos sentidos.",
     "es": "Y así como con la primera, sucede también con la segunda consciencia. Pues aquí la única diferencia es el estado de ser instigada (sasaṅkhāra). De nuevo, con la tercera, debido a la disociación del conocimiento, excluyendo la ausencia de engaño, deben entenderse los restantes treinta y dos o treinta y tres. Del mismo modo, con la cuarta, la única diferencia es el estado de ser instigada. En la quinta, excluyendo la alegría de las mencionadas para la primera, se asocian los restantes. Y aquí, en lugar de la felicidad, ha entrado la vedanā de ecuanimidad. Esta tiene como característica el experimentar lo opuesto a lo deseable y lo indeseable; como función, el cortar la parcialidad. Y así como con la quinta, sucede también con la sexta. La única diferencia es el estado de ser instigada. Con la séptima, excluyendo la paññā, hay treinta y uno o treinta y dos dhammas; lo mismo ocurre con la octava. La única diferencia es el estado de ser instigada. Así deben entenderse los factores mentales sanos de la esfera de los sentidos."
   },
   {
@@ -2417,8 +2417,8 @@
     "paranum": null,
     "pali": "Avasesesu pana rūpāvacaracittasampayuttā <b>rūpāvacarā,</b> tattha paṭhamacittasampayuttā tāva kāmāvacarapaṭhamacitte vuttesu ṭhapetvā viratittayaṃ avasesā veditabbā. Viratiyo pana kāmāvacarakusalalokuttaresveva uppajjanti, na aññesu. Dutiyena vitakkavajjā dvattiṃsa vā tettiṃsa vā. Tatiyena vicāravajjā ekatiṃsa vā dvattiṃsa vā. Catutthena tato pītivajjā tiṃsa vā ekatiṃsa vā. Pañcamena tato karuṇāmuditāvajjā tiṃsa honti, somanassaṭṭhāne upekkhā paviṭṭhā. Evaṃ rūpāvacarakusalacetasikā veditabbā.",
     "en": "As for the remaining, the mental factors associated with form-sphere consciousness are form-sphere factors. Therein, as to those associated with the first consciousness, the remainder should be understood after setting aside the three abstinences mentioned in connection with the first sense-sphere consciousness. The abstinences, however, arise only in wholesome sense-sphere and supramundane consciousnesses, not in others. With the second, excluding initial application, there are thirty-two or thirty-three. With the third, excluding sustained application, there are thirty-one or thirty-two. With the fourth, excluding joy, there are thirty or thirty-one. With the fifth, excluding compassion and appreciative joy, there are thirty, and equanimity has entered in place of gladness. Thus the wholesome form-sphere mental factors should be understood.",
-    "pt": "Quanto aos restantes, os associados aos cittas da esfera da matéria sutil são os da esfera da matéria sutil. Entre estes, primeiramente, os associados ao primeiro citta devem ser compreendidos como os restantes após excluir as três abstenções daqueles mencionados para o primeiro citta da esfera dos sentidos. Pois as abstenções surgem apenas nos dhammas benéficos da esfera dos sentidos e nos supramundanos, não em outros. Com o segundo citta, excluindo o pensamento aplicado (vitakka), há trinta e dois ou trinta e três. Com o terceiro citta, excluindo o pensamento sustentado (vicāra), há trinta e um ou trinta e dois. Com o quarto citta, excluindo também o entusiasmo (pīti), há trinta ou trinta e um. Com o quinto citta, excluindo também a compaixão e a alegria altruísta, há trinta, e no lugar da alegria entra a equanimidade. Assim devem ser compreendidos os cetasikas benéficos da esfera da matéria sutil.",
-    "es": "En cuanto a los restantes, los factores mentales asociados con la conciencia de la esfera de la materia sutil son de la esfera de la materia sutil. Entre ellos, para la primera conciencia de dicha esfera, se debe entender que están presentes los mismos factores mencionados para la primera conciencia de la esfera del sentido, a excepción de las tres abstinencias. Las abstinencias surgen únicamente en los estados benéficos de la esfera del sentido y en los estados supramundanos, no en otros. Para la segunda conciencia, excluyendo la aplicación inicial, hay treinta y dos o treinta y tres factores. Para la tercera, excluyendo la aplicación sostenida, son treinta y uno o treinta y dos. Para la cuarta, excluyendo además el gozo, son treinta o treinta y uno. Para la quinta, excluyendo además la compasión y la alegría altruista, hay treinta factores, habiendo entrado la ecuanimidad en el lugar de la alegría mental. Así deben entenderse los factores mentales benéficos de la esfera de la materia sutil."
+    "pt": "Quanto aos restantes, os associados aos cittas da esfera da matéria sutil são os da esfera da matéria sutil. Entre estes, primeiramente, os associados ao primeiro citta devem ser compreendidos como os restantes após excluir as três abstenções daqueles mencionados para o primeiro citta da esfera dos sentidos. Pois as abstenções surgem apenas nos dhammas kusala da esfera dos sentidos e nos supramundanos, não em outros. Com o segundo citta, excluindo o pensamento aplicado (vitakka), há trinta e dois ou trinta e três. Com o terceiro citta, excluindo o pensamento sustentado (vicāra), há trinta e um ou trinta e dois. Com o quarto citta, excluindo também o entusiasmo (pīti), há trinta ou trinta e um. Com o quinto citta, excluindo também a compaixão e a alegria altruísta, há trinta, e no lugar da alegria entra a equanimidade. Assim devem ser compreendidos os cetasikas kusala da esfera da matéria sutil.",
+    "es": "En cuanto a los restantes, los factores mentales asociados con la conciencia de la esfera de la materia sutil son de la esfera de la materia sutil. Entre ellos, para la primera conciencia de dicha esfera, se debe entender que están presentes los mismos factores mencionados para la primera conciencia de la esfera del sentido, a excepción de las tres abstinencias. Las abstinencias surgen únicamente en los estados kusala de la esfera del sentido y en los estados supramundanos, no en otros. Para la segunda conciencia, excluyendo la aplicación inicial, hay treinta y dos o treinta y tres factores. Para la tercera, excluyendo la aplicación sostenida, son treinta y uno o treinta y dos. Para la cuarta, excluyendo además el gozo, son treinta o treinta y uno. Para la quinta, excluyendo además la compasión y la alegría altruista, hay treinta factores, habiendo entrado la ecuanimidad en el lugar de la alegría mental. Así deben entenderse los factores mentales kusala de la esfera de la materia sutil."
   },
   {
     "id": 252,
@@ -2436,7 +2436,7 @@
     "pali": "Lokuttaracittasampayuttā <b>lokuttarā,</b> te pana paṭhamajjhānike maggacitte paṭhamarūpāvacaracitte vuttanayena dutiyajjhānikādibhedepi maggacitte dutiyarūpāvacaracittādīsu vuttanayeneva veditabbā. Karuṇāmuditānamabhāvo ca niyataviratibhāvo ca lokuttarabhāvo cettha viseso. Evaṃ tāva kusalacittasampayuttacetasikā veditabbā.",
     "en": "The mental factors associated with supramundane consciousness are supramundane factors. They should be understood, in the case of the path consciousness of the first jhana, according to the method stated for the first form-sphere consciousness; and in the case of the path consciousness with its divisions of the second jhana and so on, according to the method stated for the second form-sphere consciousness and so on. The differences here are the absence of compassion and appreciative joy, the fact that the abstinences are definite, and their supramundane nature. Thus the mental factors associated with wholesome consciousness should be understood.",
     "pt": "Os associados aos cittas supramundanos são os supramundanos. Estes, no citta do caminho correspondente ao primeiro jhāna, devem ser compreendidos de acordo com o método mencionado para o primeiro citta da esfera da matéria sutil; e nos cittas do caminho diferenciadas pelo segundo jhāna, etc., de acordo com o método mencionado para o segundo citta da esfera da matéria sutil, etc. A diferença aqui é a ausência de compaixão e alegria altruísta, o estado fixo das abstenções e o estado de ser supramundano. Assim devem ser compreendidos, primeiramente, os cetasikas associados aos cittas kusala.",
-    "es": "Los asociados con la conciencia supramundana son supramundanos; estos, en la conciencia del sendero perteneciente al primer jhāna, deben entenderse de la misma manera que en la primera conciencia de la esfera de la materia sutil. En las conciencias del sendero divididas según el segundo jhāna y los siguientes, deben entenderse tal como se explicó para la segunda conciencia de la esfera de la materia sutil y las sucesivas. Las distinciones aquí son la ausencia de compasión y alegría altruista, la presencia de abstinencias fijas y su naturaleza supramundana. Así deben entenderse los factores mentales asociados con la conciencia benéfica."
+    "es": "Los asociados con la conciencia supramundana son supramundanos; estos, en la conciencia del sendero perteneciente al primer jhāna, deben entenderse de la misma manera que en la primera conciencia de la esfera de la materia sutil. En las conciencias del sendero divididas según el segundo jhāna y los siguientes, deben entenderse tal como se explicó para la segunda conciencia de la esfera de la materia sutil y las sucesivas. Las distinciones aquí son la ausencia de compasión y alegría altruista, la presencia de abstinencias fijas y su naturaleza supramundana. Así deben entenderse los factores mentales asociados con la conciencia kusala."
   },
   {
     "id": 254,
@@ -2553,7 +2553,7 @@
     "pali": "Thinatā <b>thinaṃ</b>. Middhatā <b>middhaṃ</b>. Anussāhanasaṃsīdanatā, asattivighāto cāti attho. Thinañca middhañca thinamiddhaṃ. Tattha thinaṃ anussāhanalakkhaṇaṃ, vīriyavinodanarasaṃ, saṃsīdanabhāvapaccupaṭṭhānaṃ. Middhaṃ akammaññatālakkhaṇaṃ, onahanarasaṃ, līnatāpaccupaṭṭhānaṃ, ubhayampi ayonisomanasikārapadaṭṭhānaṃ. Sesā kusale vuttanayena veditabbā.",
     "en": "The state of being sluggish is sloth. The state of being drowsy is torpor. The meaning is lack of striving, sinking down, and impairment of application. Sloth and torpor are sloth-and-torpor. Herein, sloth has the characteristic of lack of striving, its function is to dispel energy, and it is manifested as a sinking state. Torpor has the characteristic of unwieldiness, its function is to envelop, and it is manifested as sluggishness. The proximate cause of both is unwise attention. The remaining factors should be understood by the method stated for the wholesome.",
     "pt": "O estado de rigidez é a preguiça (thina). O estado de torpor é o torpor (middha). O significado é a falta de entusiasmo, o esmorecimento e a obstrução da capacidade de agir. Preguiça e torpor juntos são a preguiça e torpor (thinamiddha). Entre estes, a preguiça tem como característica a falta de entusiasmo, como função a dissipação da energia, manifestando-se como esmorecimento. O torpor tem como característica a inaptidão para o trabalho, como função o obscurecimento, manifestando-se como sonolência; ambos têm como causa próxima a atenção inadequada. Os restantes devem ser compreendidos de acordo com o método mencionado para os dhammas kusala.",
-    "es": "El estado de ser lerdo es 'pereza'. El estado de ser torpe es 'torpor'. El significado es la falta de entusiasmo y el hundimiento, y la obstrucción de la capacidad. La unión de ambos es 'pereza y torpor'. Allí, la pereza tiene la característica de falta de entusiasmo, la función de disipar la energía y la manifestación del estado de hundimiento. El torpor tiene la característica de falta de maleabilidad, la función de envolver la mente y la manifestación de la somnolencia. Ambos tienen la atención inadecuada como causa próxima. Los restantes factores deben entenderse según el método explicado para los estados benéficos."
+    "es": "El estado de ser lerdo es 'pereza'. El estado de ser torpe es 'torpor'. El significado es la falta de entusiasmo y el hundimiento, y la obstrucción de la capacidad. La unión de ambos es 'pereza y torpor'. Allí, la pereza tiene la característica de falta de entusiasmo, la función de disipar la energía y la manifestación del estado de hundimiento. El torpor tiene la característica de falta de maleabilidad, la función de envolver la mente y la manifestación de la somnolencia. Ambos tienen la atención inadecuada como causa próxima. Los restantes factores deben entenderse según el método explicado para los estados kusala."
   },
   {
     "id": 267,
@@ -2625,7 +2625,7 @@
     "pali": "Idāni <b>abyākatā</b> vuccanti, abyākatā pana duvidhā vipākakiriyabhedato. Tattha <b>vipākā</b> kusalā viya bhūmivasena catubbidhā kāmāvacaraṃ rūpāvacaraṃ arūpāvacaraṃ lokuttarañceti. Tattha kāmāvacaravipākā sahetukāhetukavasena duvidhā. Tattha sahetukavipākasampayuttā <b>sahetukā</b>. Te sahetukakāmāvacarakusalasampayuttasadisā. Yā pana karuṇāmuditā aniyatā, tā sattārammaṇattā vipākesu nuppajjanti. Kāmāvacaravipākānaṃ ekantaparittārammaṇattā viratiyo panettha ekantakusalattā na labbhanti. <b>Vibhaṅge</b> ‘‘pañca sikkhāpadā kusalāyevā’’ti hi vuttaṃ. Evaṃ kāmāvacarasahetukavipākacetasikā veditabbā.",
     "en": "Now, the indeterminate are spoken of. The indeterminate, however, are twofold, distinguished as resultant and functional. Therein, resultants, like wholesome states, are fourfold by way of plane: sense-sphere, fine-material sphere, immaterial sphere, and supramundane. Therein, sense-sphere resultants are twofold: with roots and without roots. Therein, those associated with resultants with roots are themselves with roots. They are similar to the mental factors associated with wholesome sense-sphere consciousness with roots. However, compassion and appreciative joy, being unfixed, do not arise in resultants because they have beings as their object. Because sense-sphere resultants have exclusively limited objects, the abstinences are not found here, as they are exclusively wholesome. For in the Vibhaṅga it is said: “The five precepts are exclusively wholesome.” Thus should the mental factors of rooted sense-sphere resultants be understood.",
     "pt": "Agora são descritos os indeterminados. Os indeterminados são de dois tipos, divididos em resultantes e funcionais. Entre eles, os resultantes, assim como os kusala, são de quatro tipos de acordo com o plano de existência: da esfera dos sentidos, da esfera da matéria sutil, da esfera imaterial e supramundano. Entre estes, os resultantes da esfera dos sentidos são de dois tipos: com causa e sem causa. Entre eles, os associados com os resultantes com causa são os com causa. Eles são semelhantes aos associados com os kusala com causa da esfera dos sentidos. No entanto, a compaixão e a alegria altruísta, que são indefinidas, não surgem nos resultantes porque têm seres como objeto. E as abstenções não são obtidas aqui porque os resultantes da esfera dos sentidos têm objetos exclusivamente limitados e porque as abstenções são exclusivamente kusala. Pois foi dito no Vibhaṅga: 'Os cinco preceitos são exclusivamente kusala'. Assim devem ser entendidos os cetasikas dos resultantes com causa da esfera dos sentidos.",
-    "es": "Ahora se describen los indeterminados. Los indeterminados son de dos tipos, según la distinción entre resultantes y funcionales. Entre ellos, los resultantes, al igual que los benéficos, son de cuatro tipos según el plano: del plano sensorial, de la forma sutil, de lo inmaterial y supramundano. Los resultantes del plano sensorial son de dos tipos: con causa y sin causa. Los asociados con los resultantes con causa son factores con causa. Estos son similares a los asociados con los estados benéficos del plano sensorial con causa. Sin embargo, la compasión y el regocijo altruista, que son ocasionales, no surgen en los resultantes porque tienen seres como objeto. Puesto que los resultantes del plano sensorial tienen exclusivamente objetos limitados, las abstinencias no se encuentran aquí, ya que son exclusivamente benéficos. Pues en el Vibhanga se dice: 'Los cinco preceptos son únicamente benéficos'. Así deben conocerse los factores mentales de los resultantes con causa del plano sensorial."
+    "es": "Ahora se describen los indeterminados. Los indeterminados son de dos tipos, según la distinción entre resultantes y funcionales. Entre ellos, los resultantes, al igual que los kusala, son de cuatro tipos según el plano: del plano sensorial, de la forma sutil, de lo inmaterial y supramundano. Los resultantes del plano sensorial son de dos tipos: con causa y sin causa. Los asociados con los resultantes con causa son factores con causa. Estos son similares a los asociados con los estados kusala del plano sensorial con causa. Sin embargo, la compasión y el regocijo altruista, que son ocasionales, no surgen en los resultantes porque tienen seres como objeto. Puesto que los resultantes del plano sensorial tienen exclusivamente objetos limitados, las abstinencias no se encuentran aquí, ya que son exclusivamente kusala. Pues en el Vibhanga se dice: 'Los cinco preceptos son únicamente kusala'. Así deben conocerse los factores mentales de los resultantes con causa del plano sensorial."
   },
   {
     "id": 275,
@@ -2724,7 +2724,7 @@
     "pali": "Rūpāvacaravipākacittasampayuttā pana <b>rūpāvacarā</b>. Arūpāvacaravipākacittasampayuttā <b>arūpāvacarā</b>. Te sabbepi attano attano kusalacittasampayuttacetasikehi sadisāyevāti.",
     "en": "The mental factors associated with fine-material-sphere resultant consciousness are fine-material-sphere factors. The mental factors associated with immaterial-sphere resultant consciousness are immaterial-sphere factors. All of them are indeed similar to the mental factors associated with their respective wholesome consciousnesses.",
     "pt": "Mas os associados com os cittas resultantes da esfera da matéria sutil são os da esfera da matéria sutil. Os associados com os cittas resultantes da esfera imaterial são os da esfera imaterial. Todos eles são exatamente semelhantes aos cetasikas associados com seus respectivos cittas kusala.",
-    "es": "Aquellos asociados con los estados de consciencia resultantes del reino de la forma son del reino de la forma. Aquellos asociados con los estados de consciencia resultantes del reino inmaterial son del reino inmaterial. Todos ellos son exactamente iguales a los factores mentales asociados con sus respectivos estados de consciencia benéficos."
+    "es": "Aquellos asociados con los estados de consciencia resultantes del reino de la forma son del reino de la forma. Aquellos asociados con los estados de consciencia resultantes del reino inmaterial son del reino inmaterial. Todos ellos son exactamente iguales a los factores mentales asociados con sus respectivos estados de consciencia kusala."
   },
   {
     "id": 286,
@@ -2733,7 +2733,7 @@
     "pali": "Lokuttaravipākacittasampayuttā <b>lokuttarā</b>. Te sabbe tesaṃyeva lokuttaravipākacittānaṃ sadisā kusalacittasampayuttehi cetasikehi sadisā. Evaṃ rūpāvacarārūpāvacaralokuttaravipākacetasikā veditabbā.",
     "en": "The mental factors associated with supramundane resultant consciousness are supramundane factors. All of them are similar to the mental factors associated with the corresponding wholesome supramundane consciousnesses. Thus should the fine-material-sphere, immaterial-sphere, and supramundane resultant mental factors be understood.",
     "pt": "Os associados com os cittas resultantes supramundanas são os supramundanos. Todos eles, correspondentes o esses mesmos cittas resultantes supramundanas, são semelhantes aos cetasikas associados com os cittas kusala. Assim devem ser entendidos os cetasikas resultantes da esfera da matéria sutil, da esfera imaterial e supramundanos.",
-    "es": "Aquellos asociados con los estados de consciencia resultantes supramundanos son supramundanos. Todos ellos son similares a esos mismos estados de consciencia resultantes supramundanos, siendo iguales a los factores mentales asociados con los estados de consciencia benéficos. Así deben entenderse los factores mentales resultantes del reino de la forma, del reino inmaterial y los supramundanos."
+    "es": "Aquellos asociados con los estados de consciencia resultantes supramundanos son supramundanos. Todos ellos son similares a esos mismos estados de consciencia resultantes supramundanos, siendo iguales a los factores mentales asociados con los estados de consciencia kusala. Así deben entenderse los factores mentales resultantes del reino de la forma, del reino inmaterial y los supramundanos."
   },
   {
     "id": 287,
@@ -2742,7 +2742,7 @@
     "pali": "Akusalavipākacittasampayuttā pana <b>akusalavipākacetasikā</b> nāma. Te pana kusalavipākāhetukacittesu cakkhuviññāṇādīsu vuttacetasikasadisā. Ettha pana kāyaviññāṇe dukkhavedanā paviṭṭhā. Sā kāyikābādhalakkhaṇā. Sesā vuttanayāyevāti. Evaṃ chattiṃsa vipākacittasampayuttacetasikā veditabbā.",
     "en": "The mental factors associated with unwholesome-resultant consciousness are called unwholesome-resultant mental factors. They are similar to the mental factors mentioned in connection with the rootless wholesome-resultant consciousnesses, such as eye-consciousness. Here, however, painful feeling is included in body-consciousness; it has the characteristic of bodily affliction. The rest are as already stated. Thus, the mental factors associated with the thirty-six resultant consciousnesses should be understood.",
     "pt": "Mas os associados com as consciências resultantes akusala são chamados de cetasikas resultantes akusala. Eles são semelhantes aos cetasikas mencionados nas consciências resultantes kusala sem causa, como a consciência visual e outras. No entanto, aqui, na consciência corporal, entra a vedanā de dor. Ela tem a característica de aflição corporal. Os demais são do mesmo modo já descrito. Assim devem ser entendidos os cetasikas associados com as trinta e seis consciências resultantes.",
-    "es": "Aquellos asociados con los estados de consciencia resultantes de lo perjudicial se denominan factores mentales resultantes de lo perjudicial. Estos son similares a los factores mentales mencionados en las consciencias resultantes benéficos sin causa, como la consciencia visual y demás. Sin embargo, en la consciencia corporal se incluye la vedanā de dolor. Esta tiene la característica de la aflicción corporal. El resto sigue el método ya mencionado. Así deben entenderse los factores mentales asociados con los treinta y seis estados de consciencia resultantes."
+    "es": "Aquellos asociados con los estados de consciencia resultantes de lo perjudicial se denominan factores mentales resultantes de lo perjudicial. Estos son similares a los factores mentales mencionados en las consciencias resultantes kusala sin causa, como la consciencia visual y demás. Sin embargo, en la consciencia corporal se incluye la vedanā de dolor. Esta tiene la característica de la aflicción corporal. El resto sigue el método ya mencionado. Así deben entenderse los factores mentales asociados con los treinta y seis estados de consciencia resultantes."
   },
   {
     "id": 288,
@@ -2751,7 +2751,7 @@
     "pali": "Kiriyābyākatā ca cetasikā bhūmito tividhā honti kāmāvacarā rūpāvacarā arūpāvacarāti. Tattha <b>kāmāvacarā</b> sahetukāhetukato duvidhā honti. Tesu sahetukakiriyacittasampayuttā <b>sahetukā,</b> te pana aṭṭhahi kāmāvacarakusalacittasampayuttehi samānā ṭhapetvā viratittayaṃ aniyatayevāpanakesu karuṇāmuditāyeva uppajjanti. Ahetukakiriyacittasampayuttā <b>ahetukā,</b> te kusalavipākāhetukamanodhātumanoviññāṇadhātucittasampayuttehi samānā. Manoviññāṇadhātudvaye pana vīriyindriyaṃ adhikaṃ. Vīriyindriyasambhavato panettha balappatto samādhi hoti. Hasituppādacittena sampayuttā dvādasa dhammā honti pītiyā saha. Ayamettha viseso.",
     "en": "Functional indeterminate mental factors are threefold by way of plane: sense-sphere, fine-material sphere, and immaterial sphere. Therein, the sense-sphere factors are twofold: with roots and without roots. Of these, those associated with rooted functional consciousness are rooted; they are the same as those associated with the eight sense-sphere wholesome consciousnesses, except for the three abstinences. Among the unfixed occasional factors, only compassion and appreciative joy arise. Those associated with rootless functional consciousness are rootless; they are the same as those associated with the rootless wholesome-resultant mind-element and mind-consciousness-element. However, in the two types of mind-consciousness-element, the faculty of energy is additional. Because of the presence of the faculty of energy, concentration here becomes strong. Associated with the smile-producing consciousness, there are twelve factors, including joy. This is the distinction here.",
     "pt": "E os cetasikas funcionais indeterminados são de três tipos de acordo com o plano de existência: da esfera dos sentidos, da esfera da matéria sutil e da esfera imaterial. Entre eles, os da esfera dos sentidos são de dois tipos: com causa e sem causa. Entre estes, os associados com as consciências funcionais com causa são os com causa; eles são iguais aos associados com as oito consciências kusala da esfera dos sentidos, exceto pelas três abstenções, e entre os fatores adicionais indefinidos, apenas a compaixão e a alegria altruísta surgem. Os associados com as consciências funcionais sem causa são os sem causa; eles são iguais aos associados com o elemento mente e o elemento consciência mental resultantes kusala sem causa. No entanto, no par de elementos de consciência mental, a faculdade da energia é adicional. Devido ao surgimento da faculdade da energia, o samādhi aqui torna-se forte. Os associados com a consciência que gera o riso são doze dhammas, junto com o entusiasmo. Esta é a diferença aqui.",
-    "es": "Los factores mentales funcionales e indeterminados son de tres clases según el plano: del reino de los sentidos, del reino de la forma y del reino inmaterial. Entre ellos, los del reino de los sentidos son de dos tipos: con causa y sin causa. Los asociados con los estados de consciencia funcionales con causa son similares a los asociados con los ocho estados de consciencia benéficos del reino de los sentidos; exceptuando las tres abstenciones, la compasión y la alegría altruista surgen solo como factores facultativos. Los asociados con los estados de consciencia funcionales sin causa son similares a los asociados con el elemento mente y el elemento de consciencia mental resultantes benéficos sin causa. Sin embargo, en los dos elementos de consciencia mental, la facultad de la energía es adicional. Debido a la presencia de la facultad de la energía, aquí hay un samādhi que ha alcanzado fuerza. Asociados con la consciencia que produce la sonrisa hay doce realidades, junto con el rapto. Esta es la distinción en este caso."
+    "es": "Los factores mentales funcionales e indeterminados son de tres clases según el plano: del reino de los sentidos, del reino de la forma y del reino inmaterial. Entre ellos, los del reino de los sentidos son de dos tipos: con causa y sin causa. Los asociados con los estados de consciencia funcionales con causa son similares a los asociados con los ocho estados de consciencia kusala del reino de los sentidos; exceptuando las tres abstenciones, la compasión y la alegría altruista surgen solo como factores facultativos. Los asociados con los estados de consciencia funcionales sin causa son similares a los asociados con el elemento mente y el elemento de consciencia mental resultantes kusala sin causa. Sin embargo, en los dos elementos de consciencia mental, la facultad de la energía es adicional. Debido a la presencia de la facultad de la energía, aquí hay un samādhi que ha alcanzado fuerza. Asociados con la consciencia que produce la sonrisa hay doce realidades, junto con el rapto. Esta es la distinción en este caso."
   },
   {
     "id": 289,
@@ -2760,7 +2760,7 @@
     "pali": "Rūpāvacarakiriyacittasampayuttā pana <b>rūpāvacarā</b>. Arūpāvacarakiriyacittasampayuttā <b>arūpāvacarā</b>. Te sabbepi sakasakabhūmikusalacittasampayuttehi samānāti. Evaṃ vīsati kiriyacittasampayuttā ca cetasikā veditabbā.",
     "en": "The mental factors associated with fine-material-sphere functional consciousness are fine-material-sphere factors. The mental factors associated with immaterial-sphere functional consciousness are immaterial-sphere factors. All of them are similar to those associated with the wholesome consciousness of their respective planes. Thus should the mental factors associated with the twenty functional consciousnesses be understood.",
     "pt": "Mas os associados com os cittas funcionais da esfera da matéria sutil são os da esfera da matéria sutil. Os associados com os cittas funcionais da esfera imaterial são os da esfera imaterial. Todos eles são iguais aos associados com os cittas kusala de seus respectivos planos. Assim devem ser entendidos os cetasikas associados com os vinte cittas funcionais.",
-    "es": "Aquellos asociados con los estados de consciencia funcionales del reino de la forma son del reino de la forma. Aquellos asociados con los estados de consciencia funcionales del reino inmaterial son del reino inmaterial. Todos ellos son iguales a los asociados con los estados de consciencia benéficos de sus respectivos planos. Así deben entenderse también los factores mentales asociados con los veinte estados de consciencia funcionales."
+    "es": "Aquellos asociados con los estados de consciencia funcionales del reino de la forma son del reino de la forma. Aquellos asociados con los estados de consciencia funcionales del reino inmaterial son del reino inmaterial. Todos ellos son iguales a los asociados con los estados de consciencia kusala de sus respectivos planos. Así deben entenderse también los factores mentales asociados con los veinte estados de consciencia funcionales."
   },
   {
     "id": 290,
@@ -2769,7 +2769,7 @@
     "pali": "Ettāvatā kusalākusalavipākakiriyabhedabhinnena ekūnanavutiyā cittena sampayuttā cetasikā niddiṭṭhā honti.",
     "en": "Thus far have been explained the mental factors associated with the eighty-nine consciousnesses as distinguished by the divisions of wholesome, unwholesome, resultant, and functional.",
     "pt": "Até aqui, foram descritos os cetasikas associados com os oitenta e nove cittas, divididas em kusala, akusala, resultantes e funcionais.",
-    "es": "Hasta aquí, se han indicado los factores mentales asociados con los ochenta y nueve estados de consciencia, divididos por las categorías de benéfico, perjudicial, resultante y funcional."
+    "es": "Hasta aquí, se han indicado los factores mentales asociados con los ochenta y nueve estados de consciencia, divididos por las categorías de kusala, perjudicial, resultante y funcional."
   },
   {
     "id": 291,
@@ -2787,7 +2787,7 @@
     "pali": "Kusalākusalehi vipākakriyā-</p><p rend=\"gatha2\">Hadayehi yutā pana cetasikā;</p><p rend=\"gatha3\">Sakalāpi ca sādhu mayā kathitā,</p><p rend=\"gathalast\">Sugatena mahāmuninā kathitā.",
     "en": "The mental factors associated with the wholesome, unwholesome, resultant, and functional consciousnesses—all these have been well explained by me as they were taught by the Sugata, the Great Sage.",
     "pt": "Mas todos os cetasikas associados com as mentes kusala, akusala, resultantes e funcionais foram bem explicados por mim, conforme ensinado pelo Sugata, o Grande Sábio.",
-    "es": "Todos los factores mentales unidos a los corazones benéficos, perjudicial, resultantes y funcionales han sido bien explicados por mí, tal como fueron explicados por el Bienaventurado, el Gran Sabio."
+    "es": "Todos los factores mentales unidos a los corazones kusala, perjudicial, resultantes y funcionales han sido bien explicados por mí, tal como fueron explicados por el Bienaventurado, el Gran Sabio."
   },
   {
     "id": 293,
@@ -3137,7 +3137,7 @@
     "paranum": null,
     "pali": "Kāmāvacarapuññesu, sabbalokuttaresu ca;</p><p rend=\"gathalast\">Cattālīsavidhe citte, sāṭṭhake viratittayaṃ.",
     "en": "The three abstinences arise in the eight sense-sphere meritorious consciousnesses and in all forty supramundane consciousnesses.",
-    "pt": "Nas benéficas da esfera dos sentidos e em todas as supramundanas, as três abstenções ocorrem em quarenta e oito tipos de citta.",
+    "pt": "Nas kusala da esfera dos sentidos e em todas as supramundanas, as três abstenções ocorrem em quarenta e oito tipos de citta.",
     "es": "En los estados meritorios del reino de los sentidos y en todos los supramundanos, en cuarenta y ocho tipos de estados de consciencia, se encuentran las tres abstenciones."
   },
   {
@@ -3174,7 +3174,7 @@
     "pali": "Tathā viratiyo tisso, sabbe te pañcavīsati;</p><p rend=\"gathalast\">Kusalābyākatā cāpi, kusalena pakāsitā.",
     "en": "Likewise the three abstinences—all these are twenty-five. They are wholesome and also indeterminate, and are declared by the Wise One.",
     "pt": "bem como as três abstenções — todos estes vinte e cinco, tanto kusala quanto indeterminados, foram declarados pelo Virtuoso.",
-    "es": "Así también las tres abstinencias; todos estos son veinticinco. Han sido declarados por el Noble como benéficos e indeterminados."
+    "es": "Así también las tres abstinencias; todos estos son veinticinco. Han sido declarados por el Noble como kusala e indeterminados."
   },
   {
     "id": 336,
@@ -3300,7 +3300,7 @@
     "pali": "Chando cevādhimokkho ca, manasikāro ca cuddasa;</p><p rend=\"gathalast\">Kusalākusalā ceva, honti abyākatāpi ca.",
     "en": "And desire, decision, and attention—these fourteen factors can be wholesome, unwholesome, and also indeterminate.",
     "pt": "desejo de agir, decisão e atenção — estes quatorze são tanto kusala quanto akusala, e também indeterminados.",
-    "es": "El deseo de actuar y también la determinación, y la atención: estos catorce son tanto benéficos como perjudicial, y también indeterminados."
+    "es": "El deseo de actuar y también la determinación, y la atención: estos catorce son tanto kusala como perjudicial, y también indeterminados."
   },
   {
     "id": 350,
@@ -3839,7 +3839,7 @@
     "paranum": null,
     "pali": "Kāme dvādasadhā puñña-vipākakriyato pana;</p><p rend=\"gathalast\">Dasadhākusalā cāti, bāvīsati duhetukā.",
     "en": "Now, in the sense sphere, there are twelve from the standpoint of wholesome, resultant, and functional, and ten unwholesome; thus there are twenty-two that are two-rooted.",
-    "pt": "Na esfera dos sentidos, doze por meio de mérito, resultante e funcional, e dez não benéficos; estas vinte e duas possuem duas raízes.",
+    "pt": "Na esfera dos sentidos, doze por meio de mérito, resultante e funcional, e dez não kusala; estas vinte e duas possuem duas raízes.",
     "es": "Doce en la esfera sensorial (hábiles, resultantes y funcionales) y diez no hábiles; estas veintidós poseen dos raíces."
   },
   {
@@ -3893,7 +3893,7 @@
     "paranum": null,
     "pali": "Dvādasākusalā tattha, kusalā kāmadhātuyā;</p><p rend=\"gathalast\">Tathā dasa kriyā kāme, abhiññāmānasaṃ dvayaṃ.",
     "en": "Therein, the twelve unwholesome, the wholesome of the sense sphere, likewise ten functional in the sense sphere, and the two minds of supernormal knowledge...",
-    "pt": "Dentre elas, as doze não benéficas, as kusala da esfera dos sentidos, bem como as dez funcionais na esfera dos sentidos, e a dupla de mentes de conhecimento direto,",
+    "pt": "Dentre elas, as doze não kusala, as kusala da esfera dos sentidos, bem como as dez funcionais na esfera dos sentidos, e a dupla de mentes de conhecimento direto,",
     "es": "Allí, las doce no hábiles, las hábiles de la esfera sensorial, así como las diez funcionales en la esfera sensorial y el par de mentes de conocimiento directo."
   },
   {
@@ -4200,7 +4200,7 @@
     "pali": "Catuṭṭhānikacittāni, aṭṭha hontīti niddise;</p><p rend=\"gathalast\">Kusalākusalapākaṃ tu-pekkhāsahagatadvayaṃ.",
     "en": "One should declare that the four-functioned consciousnesses are eight. But the two resultant consciousnesses accompanied by equanimity, which are the fruit of wholesome and unwholesome kamma...",
     "pt": "deve-se indicar que são oito cittas com quatro lugares; mas a dupla de resultantes kusala e akusala acompanhada de equanimidade,",
-    "es": "Se debe señalar que hay ocho conciencias que ocurren en cuatro funciones; a saber, el par acompañado de ecuanimidad que es resultado de lo benéfico y lo no benéfico."
+    "es": "Se debe señalar que hay ocho conciencias que ocurren en cuatro funciones; a saber, el par acompañado de ecuanimidad que es resultado de lo kusala y lo no kusala."
   },
   {
     "id": 450,
@@ -4398,7 +4398,7 @@
     "pali": "Cittaṃ <b>navavidhaṃ</b> hoti, sattaviññāṇadhātusu;</p><p rend=\"gathalast\">Pacchimañca tidhā katvā, kusalākusalādito.",
     "en": "The mind becomes ninefold by taking the seven consciousness-elements and dividing the last one, the mind-consciousness-element, threefold, as wholesome, unwholesome, and other.",
     "pt": "A mente é de nove tipos entre os sete elementos de consciência, tendo dividido a última em três, por meio de kusala, akusala, etc.",
-    "es": "El citta es de nueve tipos entre los siete elementos de citta; dividiendo la última en tres clases según lo benéfico, lo no benéfico, etc."
+    "es": "El citta es de nueve tipos entre los siete elementos de citta; dividiendo la última en tres clases según lo kusala, lo no kusala, etc."
   },
   {
     "id": 472,
@@ -4470,7 +4470,7 @@
     "pali": "Manoviññāṇadhātumpi, kusalākusalādito;</p><p rend=\"gathalast\">Catudhā vibhajitvāna, vade <b>dvādasadhā</b> ṭhitaṃ.",
     "en": "By dividing the mind-consciousness-element fourfold as wholesome, unwholesome, resultant, and functional, one should speak of consciousness as being established in twelve ways.",
     "pt": "Tendo dividido também o elemento de consciência mental em quatro, por meio de kusala, akusala, etc., deve-se dizer que ele se estabelece de doze maneiras.",
-    "es": "Dividiendo también el elemento de conciencia mental en cuatro según lo benéfico, lo no benéfico, etc., se dice que consta de doce tipos."
+    "es": "Dividiendo también el elemento de conciencia mental en cuatro según lo kusala, lo no kusala, etc., se dice que consta de doce tipos."
   },
   {
     "id": 480,
@@ -5046,7 +5046,7 @@
     "pali": "Kusalākusalā kāme,</p><p rend=\"gatha2\">Tesaṃ pākā ahetukā;</p><p rend=\"gatha3\">Āvajjanadvayañcāti,</p><p rend=\"gathalast\">Sattatiṃseva mānasā.",
     "en": "The wholesome and unwholesome consciousnesses in the sense-sphere, their rootless resultants, and the two advertings: these are the thirty-seven mental states.",
     "pt": "As consciências kusala e akusala do plano sensorial, seus resultados sem causa (ahetukavipāka) e as duas advertências: estas são exatamente trinta e sete mentes.",
-    "es": "Lo benéfico y lo no benéfico en la esfera del sentido, sus resultantes sin raíz y los dos tipos de advertencia; estas son las treinta y siete conciencias."
+    "es": "Lo kusala y lo no kusala en la esfera del sentido, sus resultantes sin raíz y los dos tipos de advertencia; estas son las treinta y siete conciencias."
   },
   {
     "id": 544,
@@ -5208,7 +5208,7 @@
     "pali": "Kusalākusalā kāme,</p><p rend=\"gatha2\">Tesaṃ pākā ahetukā;</p><p rend=\"gatha3\">Āvajjanadvayañcāti,</p><p rend=\"gathalast\"><b>Sattatiṃseva</b> mānasā.",
     "en": "The wholesome and unwholesome consciousnesses in the sense-sphere, their rootless resultants, and the two advertings: these are the thirty-seven mental states.",
     "pt": "As consciências kusala e akusala do plano sensorial, seus resultados sem causa e as duas advertências: estas são exatamente trinta e sete mentes.",
-    "es": "Lo benéfico y lo no benéfico en la esfera del sentido, sus resultantes sin raíz y los dos tipos de advertencia; estas son las treinta y siete conciencias."
+    "es": "Lo kusala y lo no kusala en la esfera del sentido, sus resultantes sin raíz y los dos tipos de advertencia; estas son las treinta y siete conciencias."
   },
   {
     "id": 562,
@@ -6035,7 +6035,7 @@
     "paranum": null,
     "pali": "Heṭṭhimānaṃ arūpīnaṃ, brahmānaṃ uparūpari;</p><p rend=\"gathalast\">Arūpakusalā ceva, uppajjanti kriyāpi ca.",
     "en": "For the formless brahmas of the lower planes, formless wholesome and functional consciousnesses arise in the planes successively higher up.",
-    "pt": "Para os Brahmas imateriais inferiores, nas esferas cada vez mais elevadas, surgem consciências imateriais tanto salutares (kusalā) quanto funcionais (kriyā).",
+    "pt": "Para os Brahmas imateriais inferiores, nas esferas cada vez mais elevadas, surgem consciências imateriais tanto kusala (kusalā) quanto funcionais (kriyā).",
     "es": "Para los Brahmas de los planos inmateriales inferiores, en los planos superiores a los suyos, surgen tanto las conciencias meritorias inmateriales como las funcionales."
   },
   {
@@ -6071,7 +6071,7 @@
     "paranum": null,
     "pali": "Ṭhapetvā paṭhamaṃ maggaṃ, kusalānuttarā tayo;</p><p rend=\"gathalast\">Kāmāvacarapuññāni, apuññāni tathā dasa.",
     "en": "The three wholesome supramundane consciousnesses, excluding the first path; the sense-sphere meritorious consciousnesses; and likewise the ten demeritorious consciousnesses.",
-    "pt": "Excluindo o primeiro caminho, os três caminhos supramundanos salutares superiores, as ações meritórias da esfera dos sentidos e também dez prejudiciais.",
+    "pt": "Excluindo o primeiro caminho, os três caminhos supramundanos kusala superiores, as ações meritórias da esfera dos sentidos e também dez prejudiciais.",
     "es": "Excluyendo el primer camino, los tres tipos de conciencia meritoria supramundana, los ocho tipos de conciencia meritoria de la esfera de los sentidos y diez de los tipos insanos,"
   },
   {
@@ -7503,7 +7503,7 @@
     "pali": "Kusalārammaṇaṃ kāme, kusalākusalassa ca;</p><p rend=\"gathalast\">Abhiññāmānasassāpi, kusalassa kriyassa ca.",
     "en": "Sense-sphere wholesome consciousness can be an object for wholesome and unwholesome consciousness, for the wholesome and functional direct-knowledge consciousness,",
     "pt": "O objeto kusala na esfera dos sentidos é para o kusala e o akusala, e também para a mente de conhecimento direto, tanto kusala quanto funcional.",
-    "es": "Un objeto benéfico en la esfera de los sentidos para lo benéfico y lo no benéfico; también para la mente de conocimiento directo, para lo benéfico y para lo funcional."
+    "es": "Un objeto kusala en la esfera de los sentidos para lo kusala y lo no kusala; también para la mente de conocimiento directo, para lo kusala y para lo funcional."
   },
   {
     "id": 817,
@@ -7556,8 +7556,8 @@
     "paranum": null,
     "pali": "Āruppakusalañcāpi, tebhūmakusalassa ca;</p><p rend=\"gathalast\">Tebhūmakakriyassāpi, tathevākusalassapi.",
     "en": "Formless-sphere wholesome consciousness can become an object for wholesome consciousness of the three planes, for functional consciousness of the three planes, for unwholesome consciousness,",
-    "pt": "E também o kusala imaterial, para o kusala dos três planos, para o funcional dos três planos, e da mesma forma para o não benéfico.",
-    "es": "También lo benéfico de lo inmaterial y lo benéfico de los tres planos; también lo funcional de los tres planos, así como lo no benéfico."
+    "pt": "E também o kusala imaterial, para o kusala dos três planos, para o funcional dos três planos, e da mesma forma para o não kusala.",
+    "es": "También lo kusala de lo inmaterial y lo kusala de los tres planos; también lo funcional de los tres planos, así como lo no kusala."
   },
   {
     "id": 823,
@@ -7593,7 +7593,7 @@
     "pali": "Apariyāpannapuññampi, kāmāvacaratopi ca;</p><p rend=\"gathalast\">Rūpato pañcamassāpi, kusalassa kriyassa ca.",
     "en": "Supramundane wholesome consciousness can be an object for sense-sphere wholesome and functional consciousness, and for the wholesome and functional consciousness of the fifth form-sphere jhāna.",
     "pt": "O mérito supramundano também, para a esfera dos sentidos, e para a quinta da esfera da matéria sutil, tanto kusala quanto funcional.",
-    "es": "También el mérito supramundano, desde la esfera de los sentidos; también de lo benéfico y funcional de la quinta etapa de la forma fina."
+    "es": "También el mérito supramundano, desde la esfera de los sentidos; también de lo kusala y funcional de la quinta etapa de la forma fina."
   },
   {
     "id": 827,
@@ -7610,8 +7610,8 @@
     "paranum": null,
     "pali": "Catunnaṃ pana rāsīnaṃ, hoti ārammaṇaṃ sadā;</p><p rend=\"gathalast\">Tathevākusalaṃ kāma-rūpāvacarato pana.",
     "en": "It is always an object for these four classes. Likewise, unwholesome consciousness can be an object for sense-sphere and form-sphere wholesome and functional consciousness,",
-    "pt": "É sempre o objeto de quatro grupos; da mesma forma, o não benéfico da esfera dos sentidos e da esfera da matéria sutil...",
-    "es": "Para cuatro grupos es siempre el objeto; así también lo no benéfico de la esfera de los sentidos y de la forma fina."
+    "pt": "É sempre o objeto de quatro grupos; da mesma forma, o não kusala da esfera dos sentidos e da esfera da matéria sutil...",
+    "es": "Para cuatro grupos es siempre el objeto; así también lo no kusala de la esfera de los sentidos y de la forma fina."
   },
   {
     "id": 829,
@@ -7628,8 +7628,8 @@
     "paranum": null,
     "pali": "Kusalassa kriyassāpi, tathevākusalassa ca;</p><p rend=\"gathalast\">Kāmāvacarapākānaṃ, channaṃ rāsīnamīritaṃ.",
     "en": "for unwholesome consciousness, and for sense-sphere resultant consciousness. It is said to be an object for these six classes.",
-    "pt": "...para o kusala, para o funcional, e da mesma forma para o não benéfico, e para as resultantes da esfera dos sentidos; é declarado para estes seis grupos.",
-    "es": "Para lo benéfico y funcional, y de igual modo para lo no benéfico; se dice que es para los seis grupos de los resultados de la esfera de los sentidos."
+    "pt": "...para o kusala, para o funcional, e da mesma forma para o não kusala, e para as resultantes da esfera dos sentidos; é declarado para estes seis grupos.",
+    "es": "Para lo kusala y funcional, y de igual modo para lo no kusala; se dice que es para los seis grupos de los resultados de la esfera de los sentidos."
   },
   {
     "id": 831,
@@ -7647,7 +7647,7 @@
     "pali": "Vipākārammaṇaṃ kāme, kāmāvacaratopi ca;</p><p rend=\"gathalast\">Rūpāvacarato ceva, kusalassa kriyassa ca.",
     "en": "Sense-sphere resultant consciousness can be an object for sense-sphere and form-sphere wholesome and functional consciousness,",
     "pt": "O objeto resultante no plano sensorial pertence ao kusala e ao funcional, tanto do plano sensorial quanto do plano da forma.",
-    "es": "Un objeto resultante en lo sensorial, tanto de la esfera de los sentidos como de la esfera de la forma fina, para lo benéfico y funcional."
+    "es": "Un objeto resultante en lo sensorial, tanto de la esfera de los sentidos como de la esfera de la forma fina, para lo kusala y funcional."
   },
   {
     "id": 833,
@@ -7664,8 +7664,8 @@
     "paranum": null,
     "pali": "Kāmāvacarapākānaṃ, tathevākusalassa ca;</p><p rend=\"gathalast\">Channañca pana rāsīnaṃ, hotārammaṇapaccayo.",
     "en": "for sense-sphere resultant consciousness, and for unwholesome consciousness. It is an object-condition for these six classes.",
-    "pt": "Para as resultantes do plano sensorial, e da mesma forma para o insalutar, e para os seis grupos, ele serve como condição de objeto.",
-    "es": "Para los resultados de la esfera de los sentidos, y así también para lo no benéfico; para estos seis grupos, hay una condición de objeto."
+    "pt": "Para as resultantes do plano sensorial, e da mesma forma para o akusala, e para os seis grupos, ele serve como condição de objeto.",
+    "es": "Para los resultados de la esfera de los sentidos, y así también para lo no kusala; para estos seis grupos, hay una condición de objeto."
   },
   {
     "id": 835,
@@ -7683,7 +7683,7 @@
     "pali": "Vipākārammaṇaṃ rūpe, kāmāvacaratopi ca;</p><p rend=\"gathalast\">Rūpāvacarato ceva, kusalassa kriyassa ca.",
     "en": "Form-sphere resultant consciousness can be an object for sense-sphere and form-sphere wholesome and functional consciousness,",
     "pt": "O objeto resultante no plano da forma pertence ao kusala e ao funcional, tanto do plano sensorial quanto do plano da forma.",
-    "es": "Un objeto resultante en la forma fina, tanto de la esfera de los sentidos como de la esfera de la forma fina, para lo benéfico y lo funcional."
+    "es": "Un objeto resultante en la forma fina, tanto de la esfera de los sentidos como de la esfera de la forma fina, para lo kusala y lo funcional."
   },
   {
     "id": 837,
@@ -7719,7 +7719,7 @@
     "pali": "Apariyāpannapākampi, kāmato rūpatopi ca;</p><p rend=\"gathalast\">Kusalassa kriyassāpi, hoti ārammaṇaṃ pana.",
     "en": "Supramundane resultant consciousness can be an object for sense-sphere and form-sphere wholesome and functional consciousness.",
     "pt": "Mesmo a resultante supramundana torna-se o objeto do kusala e também do funcional do plano sensorial e do plano da forma.",
-    "es": "También el resultado supramundano, desde lo sensorial y desde la forma fina; para lo benéfico y lo funcional, sin embargo, es el objeto."
+    "es": "También el resultado supramundano, desde lo sensorial y desde la forma fina; para lo kusala y lo funcional, sin embargo, es el objeto."
   },
   {
     "id": 841,
@@ -7737,7 +7737,7 @@
     "pali": "Kriyacittamidaṃ kāme, kāmāvacaratopi ca;</p><p rend=\"gathalast\">Rūpāvacarato ceva, kusalassa kriyassa ca.",
     "en": "Sense-sphere functional consciousness can be an object for sense-sphere and form-sphere wholesome and functional consciousness,",
     "pt": "Este citta funcional no plano sensorial pertence ao kusala e ao funcional, tanto do plano sensorial quanto do plano da forma.",
-    "es": "Esta conciencia funcional en lo sensorial, tanto de la esfera de los sentidos como de la esfera de la forma fina, para lo benéfico y lo funcional."
+    "es": "Esta conciencia funcional en lo sensorial, tanto de la esfera de los sentidos como de la esfera de la forma fina, para lo kusala y lo funcional."
   },
   {
     "id": 843,
@@ -7754,8 +7754,8 @@
     "paranum": null,
     "pali": "Kāmāvacarapākassa, tathevākusalassa ca;</p><p rend=\"gathalast\">Channaṃ rāsīnametesaṃ, hotārammaṇapaccayo.",
     "en": "for sense-sphere resultant consciousness, and for unwholesome consciousness. It is an object-condition for these six classes.",
-    "pt": "Para a resultante do plano sensorial, e da mesma forma para o insalutar; para estes seis grupos, ela serve como condição de objeto.",
-    "es": "Para el resultado de la esfera de los sentidos, así como para lo no benéfico; para estos seis grupos, hay una condición de objeto."
+    "pt": "Para a resultante do plano sensorial, e da mesma forma para o akusala; para estes seis grupos, ela serve como condição de objeto.",
+    "es": "Para el resultado de la esfera de los sentidos, así como para lo no kusala; para estos seis grupos, hay una condición de objeto."
   },
   {
     "id": 845,
@@ -7809,7 +7809,7 @@
     "pali": "Rūpaṃ catusamuṭṭhānaṃ, rūpārammaṇasaññitaṃ;</p><p rend=\"gathalast\">Kāmāvacarapuññassa, tatheva kusalassa ca.",
     "en": "Material form of fourfold origin can be an object for sense-sphere wholesome and unwholesome consciousness,",
     "pt": "A matéria originada de quatro causas, designada como objeto visível, pertence ao mérito do plano sensorial e da mesma forma ao kusala.",
-    "es": "La forma originada de las cuatro maneras, conocida como el objeto de la forma; para el mérito de la esfera de los sentidos, y así también para lo benéfico."
+    "es": "La forma originada de las cuatro maneras, conocida como el objeto de la forma; para el mérito de la esfera de los sentidos, y así también para lo kusala."
   },
   {
     "id": 851,
@@ -7845,7 +7845,7 @@
     "pali": "Nibbānārammaṇaṃ kāma-rūpāvacarato pana;</p><p rend=\"gathalast\">Kusalassubhayassāpi, kāmarūpakriyassa ca.",
     "en": "Nibbāna can be an object for wholesome consciousness of both the sense-sphere and form-sphere, and for functional consciousness of the sense-sphere and form-sphere.",
     "pt": "O Nibbāna como objeto pertence ao kusala de ambos os planos, sensorial e da forma, e também ao funcional dos planos sensorial e da forma.",
-    "es": "El objeto del Nibbāna, sin embargo, desde la esfera de los sentidos y la esfera de la forma fina; para ambos tipos de lo benéfico, y para lo funcional de los sentidos y de la forma."
+    "es": "El objeto del Nibbāna, sin embargo, desde la esfera de los sentidos y la esfera de la forma fina; para ambos tipos de lo kusala, y para lo funcional de los sentidos y de la forma."
   },
   {
     "id": 855,
@@ -7863,7 +7863,7 @@
     "pali": "Apariyāpannato ceva, phalassa kusalassa ca;</p><p rend=\"gathalast\">Channaṃ rāsīnametesaṃ, hotārammaṇapaccayo.",
     "en": "And for the unincluded, and for the fruit and the wholesome, it is an object-condition for these six classes.",
     "pt": "E do supramundano, do fruto e do kusala. Para estes seis grupos, ele serve como condição de objeto.",
-    "es": "Y desde lo supramundano, para el fruto y para lo benéfico; para estos seis grupos, hay una condición de objeto."
+    "es": "Y desde lo supramundano, para el fruto y para lo kusala; para estos seis grupos, hay una condición de objeto."
   },
   {
     "id": 857,
@@ -7880,8 +7880,8 @@
     "paranum": null,
     "pali": "Nānappakārakaṃ sabbaṃ, paññattārammaṇaṃ pana;</p><p rend=\"gathalast\">Tebhūmakassa puññassa, tathevākusalassa ca.",
     "en": "The concept as object, being of all various kinds, is for the wholesome of the three planes, and likewise for the unwholesome.",
-    "pt": "Mas todo tipo de conceito como objeto pertence ao mérito dos três planos, e da mesma forma ao insalutar.",
-    "es": "Todo aquello de diversos tipos que tiene a los conceptos por objeto; para el mérito de los tres planos, y así también para lo no benéfico."
+    "pt": "Mas todo tipo de conceito como objeto pertence ao mérito dos três planos, e da mesma forma ao akusala.",
+    "es": "Todo aquello de diversos tipos que tiene a los conceptos por objeto; para el mérito de los tres planos, y así también para lo no kusala."
   },
   {
     "id": 859,
@@ -7971,7 +7971,7 @@
     "pali": "Paṭhamāruppakusalaṃ, dutiyāruppacetaso;</p><p rend=\"gathalast\">Kusalassa vipākassa, kriyassārammaṇaṃ bhave.",
     "en": "The first formless wholesome consciousness can be the object for the second formless consciousness, whether wholesome, resultant, or functional.",
     "pt": "O primeiro kusala imaterial seria o objeto do kusala, da resultante e do funcional da segunda mente imaterial.",
-    "es": "Lo benéfico de la primera esfera inmaterial puede ser el objeto para la conciencia resultante y funcional de la segunda esfera inmaterial."
+    "es": "Lo kusala de la primera esfera inmaterial puede ser el objeto para la conciencia resultante y funcional de la segunda esfera inmaterial."
   },
   {
     "id": 869,
@@ -7989,7 +7989,7 @@
     "pali": "Paṭhamāruppapākoyaṃ, dutiyāruppacetaso;</p><p rend=\"gathalast\">Kusalassa vipākassa, kriyassārammaṇaṃ na hi.",
     "en": "This first formless resultant consciousness is indeed not the object for the second formless consciousness, be it wholesome, resultant, or functional.",
     "pt": "Esta primeira resultante imaterial certamente não é o objeto do kusala, da resultante e do funcional da segunda mente imaterial.",
-    "es": "Este resultante de la primera esfera inmaterial no es el objeto para la conciencia benéfica, resultante o funcional de la segunda esfera inmaterial."
+    "es": "Este resultante de la primera esfera inmaterial no es el objeto para la conciencia kusala, resultante o funcional de la segunda esfera inmaterial."
   },
   {
     "id": 871,
@@ -8042,8 +8042,8 @@
     "paranum": null,
     "pali": "Puthujjanassa sekkhassa, arūpārammaṇaṃ dvidhā;</p><p rend=\"gathalast\">Kusalaṃ kusalassāpi, vipākassa ca taṃ siyā.",
     "en": "For the ordinary person and the learner, the formless object is twofold: a wholesome [consciousness] serves as an object for a wholesome and also for a resultant [consciousness].",
-    "pt": "Para o homem comum e o aprendiz, o objeto imaterial é duplo: pode ser salutar para o kusala, e também para a resultante.",
-    "es": "Para el mundano y el que está en aprendizaje (sekha), el objeto inmaterial es doble: puede ser benéfico para lo benéfico y también para lo resultante."
+    "pt": "Para o homem comum e o aprendiz, o objeto imaterial é duplo: pode ser kusala para o kusala, e também para a resultante.",
+    "es": "Para el mundano y el que está en aprendizaje (sekha), el objeto inmaterial es doble: puede ser kusala para lo kusala y también para lo resultante."
   },
   {
     "id": 877,
@@ -8079,7 +8079,7 @@
     "pali": "Kriyassāpi kriyā hoti, kusalampi kriyassa ca;</p><p rend=\"gathalast\">Kusalaṃ tu vipākassa, evaṃ hoti tidhā pana.",
     "en": "A functional [consciousness] is for a functional; a wholesome is also for a functional; and a wholesome is for a resultant. Thus, it is threefold.",
     "pt": "O funcional é para o funcional, o kusala também é para o funcional, e o kusala é para a resultante; assim, de fato, é de três maneiras.",
-    "es": "Lo funcional es para lo funcional, lo benéfico también es para lo funcional, y lo benéfico es para lo resultante; así es de tres tipos."
+    "es": "Lo funcional es para lo funcional, lo kusala también es para lo funcional, y lo kusala es para lo resultante; así es de tres tipos."
   },
   {
     "id": 881,
@@ -8223,7 +8223,7 @@
     "pali": "Kusalaṃ kāmalokasmiṃ, pavatte paṭisandhiyaṃ;</p><p rend=\"gathalast\">Taṃ taṃ paccayamāgamma, dadāti vividhaṃ phalaṃ.",
     "en": "A wholesome kamma in the sense-sphere, in the course of existence and at rebirth-linking, depending on various conditions, yields diverse fruits.",
     "pt": "O kusala no mundo sensorial, no curso da existência e no renascimento, dependendo de suas respectivas condições, dá vários frutos.",
-    "es": "Lo benéfico en el mundo de los sentidos, en el proceso y en el renacimiento; dependiendo de diversas condiciones, da diversos frutos."
+    "es": "Lo kusala en el mundo de los sentidos, en el proceso y en el renacimiento; dependiendo de diversas condiciones, da diversos frutos."
   },
   {
     "id": 897,
@@ -8349,7 +8349,7 @@
     "pali": "Ekāya cetanāyettha, kusalassa ca soḷasa;</p><p rend=\"gathalast\">Vidhā vipākacittāni, bhavantīti pakāsaye.",
     "en": "Here, it is explained that from a single wholesome volition, sixteen types of resultant consciousnesses arise.",
     "pt": "Aqui, por uma única volição do kusala, dezesseis tipos de cittas resultantes surgem; assim se deve declarar.",
-    "es": "Aquí, por una sola voluntad de lo benéfico, se debe declarar que ocurren dieciséis tipos de conciencias resultantes."
+    "es": "Aquí, por una sola voluntad de lo kusala, se debe declarar que ocurren dieciséis tipos de conciencias resultantes."
   },
   {
     "id": 911,
@@ -8385,7 +8385,7 @@
     "pali": "Kāmāvacaracittena, kusalenādinā pana;</p><p rend=\"gathalast\">Tulyena pākacittena, gahitā paṭisandhi ce.",
     "en": "If, however, rebirth-linking is taken up by a resultant consciousness of the same kind as a wholesome, or the like, sense-sphere consciousness...",
     "pt": "Se o renascimento for tomado por um citta resultante equivalente ao kusala, etc., do plano sensorial...",
-    "es": "Con la conciencia de la esfera de los sentidos, comenzando con lo benéfico; si el renacimiento es tomado por una conciencia resultante similar."
+    "es": "Con la conciencia de la esfera de los sentidos, comenzando con lo kusala; si el renacimiento es tomado por una conciencia resultante similar."
   },
   {
     "id": 915,
@@ -8439,7 +8439,7 @@
     "pali": "Sattakkhattuṃ javitvāna, paṭhame kusale gate;</p><p rend=\"gathalast\">Tadevārammaṇaṃ katvā, teneva sadisaṃ puna.",
     "en": "Having sped seven times, when the first wholesome impulsion has passed, making that same object its basis, again similar to it...",
     "pt": "Tendo impulsionado sete vezes, quando o primeiro kusala passa, tomando esse mesmo objeto e sendo semelhante a ele novamente...",
-    "es": "Habiendo corrido siete veces como javana, cuando el primer estado benéfico (kusala) ha pasado, tomando ese mismo objeto, nuevamente de manera similar a aquel..."
+    "es": "Habiendo corrido siete veces como javana, cuando el primer estado kusala (kusala) ha pasado, tomando ese mismo objeto, nuevamente de manera similar a aquel..."
   },
   {
     "id": 921,
@@ -8493,7 +8493,7 @@
     "pali": "Yadā hi dutiyaṃ cittaṃ, kusalaṃ javanaṃ tadā;</p><p rend=\"gathalast\">Tena tulyavipākampi, tadārammaṇakaṃ siyā.",
     "en": "For when the second wholesome impulsion arises, then a resultant consciousness similar to it may become a tadārammaṇa.",
     "pt": "Pois quando o segundo citta kusala é a impulsão, então o registro também seria de resultante equivalente a ela.",
-    "es": "Pues cuando la segunda mente benéfica es el javana, entonces el registro (tadārammaṇa) sería también su resultante igual."
+    "es": "Pues cuando la segunda mente kusala es el javana, entonces el registro (tadārammaṇa) sería también su resultante igual."
   },
   {
     "id": 927,
@@ -8565,7 +8565,7 @@
     "pali": "Yadā catutthaṃ kusalaṃ, javanaṃ hoti tena ca;</p><p rend=\"gathalast\">Tulyaṃ catutthaṃ pākaṃ tu, tadārammaṇataṃ vaje.",
     "en": "When the fourth wholesome impulsion arises, then a fourth resultant consciousness equal to it attains the state of tadārammaṇa.",
     "pt": "Quando o quarto kusala é a impulsão, então a quarta resultante, equivalente a ele, passaria ao estado de registro.",
-    "es": "Cuando el cuarto estado benéfico es el javana, el cuarto resultante igual a aquel llega a ser el registro."
+    "es": "Cuando el cuarto estado kusala es el javana, el cuarto resultante igual a aquel llega a ser el registro."
   },
   {
     "id": 935,
@@ -8745,7 +8745,7 @@
     "pali": "Evameva sasaṅkhāra-tihetukusalenapi;</p><p rend=\"gathalast\">Asaṅkhārasasaṅkhāru-pekkhāsahagatehipi.",
     "en": "Even so, by prompted three-rooted wholesome actions, and by unprompted and prompted actions accompanied by equanimity.",
     "pt": "Exatamente assim também pelo kamma kusala de três raízes instigado; e por aqueles acompanhados de equanimidade, tanto não instigados quanto instigados.",
-    "es": "Del mismo modo, por lo benéfico de triple raíz con esfuerzo (sasaṅkhāra); y por los acompañados de ecuanimidad, sin esfuerzo y con esfuerzo."
+    "es": "Del mismo modo, por lo kusala de triple raíz con esfuerzo (sasaṅkhāra); y por los acompañados de ecuanimidad, sin esfuerzo y con esfuerzo."
   },
   {
     "id": 955,
@@ -9500,7 +9500,7 @@
     "paranum": null,
     "pali": "Ayaṃ tāva kathā iṭṭha-iṭṭhamajjhattagocare;</p><p rend=\"gathalast\">Kāmāvacarapuññānaṃ, javanānaṃ vasenidha.",
     "en": "This discussion so far concerns agreeable and agreeable-neutral objects; here, it is by way of the javanas of sense-sphere meritorious kamma.",
-    "pt": "Esta é a explicação até aqui sobre um objeto desejável ou desejável-neutro, por meio dos javanas salutares da esfera sensorial aqui.",
+    "pt": "Esta é a explicação até aqui sobre um objeto desejável ou desejável-neutro, por meio dos javanas kusala da esfera sensorial aqui.",
     "es": "Esta explicación se refiere a objetos deseables o moderadamente deseables, según la influencia de los javanos meritorios de la esfera de los sentidos aquí."
   },
   {
@@ -9519,7 +9519,7 @@
     "pali": "Niyamatthaṃ tu yaṃ vuttaṃ, tadārammaṇacetaso;</p><p rend=\"gathalast\">Kusalaṃ pana sandhāya, taṃ vuttanti hi dīpitaṃ.",
     "en": "Whatever was stated for the sake of certainty concerning the tadārammaṇa consciousness, it is shown that this was stated with reference to the wholesome.",
     "pt": "Mas o que foi dito como regra para a mente de registro (tadārammaṇa), esclarece-se que foi dito com referência ao kusala.",
-    "es": "Se ha dicho que el propósito restrictivo de la conciencia de registro (tadārammaṇa) se ha expuesto en referencia a lo benéfico."
+    "es": "Se ha dicho que el propósito restrictivo de la conciencia de registro (tadārammaṇa) se ha expuesto en referencia a lo kusala."
   },
   {
     "id": 1041,
@@ -9536,7 +9536,7 @@
     "paranum": null,
     "pali": "Idhākusalacittesu, somanassayutesupi;</p><p rend=\"gathalast\">Iṭṭhe ārammaṇe tesu, javitesu catūsupi.",
     "en": "Here, when the four unwholesome consciousnesses accompanied by joy have impelled regarding an agreeable object.",
-    "pt": "Aqui, entre os cittas insalutares acompanhadas de alegria, quando qualquer uma dessas quatro correu como javana diante de um objeto desejável.",
+    "pt": "Aqui, entre os cittas akusala acompanhadas de alegria, quando qualquer uma dessas quatro correu como javana diante de um objeto desejável.",
     "es": "Aquí, incluso en las conciencias perjudiciales acompañadas de alegría, ante un objeto deseable, cuando ocurren esos cuatro javanos."
   },
   {
@@ -9572,7 +9572,7 @@
     "paranum": null,
     "pali": "Chasvākusalacittesu, upekkhāya yutesu hi;</p><p rend=\"gathalast\">Gocare iṭṭhamajjhatte, javitesu anantaraṃ.",
     "en": "When the six unwholesome consciousnesses accompanied by equanimity have impelled regarding an agreeable-neutral object, immediately thereafter.",
-    "pt": "Entre os seis cittas insalutares acompanhadas de equanimidade, quando correm como javana diante de um objeto desejável-neutro, imediatamente após...",
+    "pt": "Entre os seis cittas akusala acompanhadas de equanimidade, quando correm como javana diante de um objeto desejável-neutro, imediatamente após...",
     "es": "En las seis conciencias perjudiciales acompañadas de ecuanimidad, ante un objeto moderadamente deseable, después de que los javanos han ocurrido."
   },
   {

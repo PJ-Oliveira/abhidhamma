@@ -60,7 +60,7 @@
     "pali": "1. Kusalā dhammā",
     "en": "1. Wholesome states",
     "pt": "1. Dhammas kusala",
-    "es": "1.  dhammas benéficos."
+    "es": "1.  dhammas kusala."
   },
   {
     "id": 8,
@@ -78,7 +78,7 @@
     "pali": "(Ka) ye keci kusalā dhammā, sabbe te kusalamūlā?",
     "en": "1. (Ka) Whatever wholesome states there are, are all those states wholesome roots?",
     "pt": "1. (Ka) Quaisquer estados que sejam kusala, todos eles são raízes kusala?",
-    "es": "1. (a) Cualesquiera dhammas benéficos que existan, ¿son todos ellos raíces benéficas?"
+    "es": "1. (a) Cualesquiera dhammas kusala que existan, ¿son todos ellos raíces kusala?"
   },
   {
     "id": 10,
@@ -87,7 +87,7 @@
     "pali": "(Kha) ye vā pana kusalamūlā, sabbe te dhammā kusalā?",
     "en": "(Kha) Or again, whatever states are wholesome roots, are all those states wholesome?",
     "pt": "(Kha) Ou ainda, quaisquer que sejam raízes kusala, todos esses estados são kusala?",
-    "es": "(b) O bien, cualesquiera raíces benéficas que existan, ¿son todos esos dhammas benéficos?"
+    "es": "(b) O bien, cualesquiera raíces kusala que existan, ¿son todos esos dhammas kusala?"
   },
   {
     "id": 11,
@@ -96,7 +96,7 @@
     "pali": "(Ka) ye keci kusalā dhammā, sabbe te kusalamūlena ekamūlā?",
     "en": "2. (Ka) Whatever wholesome states there are, do all those states have a common root with a wholesome root?",
     "pt": "2. (Ka) Quaisquer estados que sejam kusala, todos eles têm a mesma raiz que a raiz kusala?",
-    "es": "2. (a) Cualesquiera dhammas benéficos que existan, ¿tienen todos ellos una misma raíz con la raíz benéfica?"
+    "es": "2. (a) Cualesquiera dhammas kusala que existan, ¿tienen todos ellos una misma raíz con la raíz kusala?"
   },
   {
     "id": 12,
@@ -105,7 +105,7 @@
     "pali": "(Kha) ye vā pana kusalamūlena ekamūlā, sabbe te dhammā kusalā?",
     "en": "(Kha) Or again, whatever states have a common root with a wholesome root, are all those states wholesome?",
     "pt": "(Kha) Ou ainda, quaisquer que tenham a mesma raiz que a raiz kusala, todos esses estados são kusala?",
-    "es": "(b) O bien, cualesquiera que tengan una misma raíz con la raíz benéfica, ¿son todos esos dhammas benéficos?"
+    "es": "(b) O bien, cualesquiera que tengan una misma raíz con la raíz kusala, ¿son todos esos dhammas kusala?"
   },
   {
     "id": 13,
@@ -114,7 +114,7 @@
     "pali": "(Ka) ye keci kusalamūlena ekamūlā dhammā, sabbe te kusalamūlena aññamaññamūlā?",
     "en": "3. (Ka) Whatever states have a common root with a wholesome root, are all those states mutually rooted by means of a wholesome root?",
     "pt": "3. (Ka) Quaisquer estados que tenham a mesma raiz que a raiz kusala, todos eles são mutuamente raízes um do outro em relação à raiz kusala?",
-    "es": "3. (a) Cualesquiera dhammas que tengan una misma raíz con la raíz benéfica, ¿son todos ellos raíces mutuas con la raíz benéfica?"
+    "es": "3. (a) Cualesquiera dhammas que tengan una misma raíz con la raíz kusala, ¿son todos ellos raíces mutuas con la raíz kusala?"
   },
   {
     "id": 14,
@@ -123,7 +123,7 @@
     "pali": "(Kha) ye vā pana kusalamūlena aññamaññamūlā, sabbe te dhammā kusalā?",
     "en": "(Kha) Or again, whatever states are mutually rooted by means of a wholesome root, are all those states wholesome?",
     "pt": "(Kha) Ou ainda, quaisquer que sejam mutuamente raízes um do outro em relação à raiz kusala, todos esses estados são kusala?",
-    "es": "(b) O bien, cualesquiera que sean raíces mutuas con la raíz benéfica, ¿son todos esos dhammas benéficos?"
+    "es": "(b) O bien, cualesquiera que sean raíces mutuas con la raíz kusala, ¿son todos esos dhammas kusala?"
   },
   {
     "id": 15,
@@ -141,7 +141,7 @@
     "pali": "(Ka) ye keci kusalā dhammā, sabbe te kusalamūlamūlā?",
     "en": "4. (Ka) Whatever wholesome states there are, are all those states the root of a wholesome root?",
     "pt": "4. (Ka) Quaisquer estados que sejam kusala, todos eles são raízes das raízes kusala?",
-    "es": "4. (a) Cualesquiera dhammas benéficos que existan, ¿son todos ellos raíces de la raíz benéfica?"
+    "es": "4. (a) Cualesquiera dhammas kusala que existan, ¿son todos ellos raíces de la raíz kusala?"
   },
   {
     "id": 17,
@@ -150,7 +150,7 @@
     "pali": "(Kha) ye vā pana kusalamūlamūlā, sabbe te dhammā kusalā?",
     "en": "(Kha) Or again, whatever states are the root of a wholesome root, are all those states wholesome?",
     "pt": "(Kha) Ou ainda, quaisquer que sejam raízes das raízes kusala, todos esses estados são kusala?",
-    "es": "(b) O bien, cualesquiera que sean raíces de la raíz benéfica, ¿son todos esos dhammas benéficos?"
+    "es": "(b) O bien, cualesquiera que sean raíces de la raíz kusala, ¿son todos esos dhammas kusala?"
   },
   {
     "id": 18,
@@ -159,7 +159,7 @@
     "pali": "(Ka) ye keci kusalā dhammā, sabbe te kusalamūlena ekamūlamūlā?",
     "en": "5. (Ka) Whatever wholesome states there are, do all those states have a common root of the root with a wholesome root?",
     "pt": "5. (Ka) Quaisquer estados que sejam kusala, todos eles têm a mesma raiz de raiz que a raiz kusala?",
-    "es": "5. (a) Cualesquiera dhammas benéficos que existan, ¿tienen todos ellos una misma raíz de la raíz con la raíz benéfica?"
+    "es": "5. (a) Cualesquiera dhammas kusala que existan, ¿tienen todos ellos una misma raíz de la raíz con la raíz kusala?"
   },
   {
     "id": 19,
@@ -168,7 +168,7 @@
     "pali": "(Kha) ye vā pana kusalamūlena ekamūlamūlā, sabbe te dhammā kusalā?",
     "en": "(Kha) Or again, whatever states have a common root of the root with a wholesome root, are all those states wholesome?",
     "pt": "(Kha) Ou ainda, quaisquer que tenham a mesma raiz de raiz que a raiz kusala, todos esses estados são kusala?",
-    "es": "(b) O bien, cualesquiera que tengan una misma raíz de la raíz con la raíz benéfica, ¿son todos esos dhammas benéficos?"
+    "es": "(b) O bien, cualesquiera que tengan una misma raíz de la raíz con la raíz kusala, ¿son todos esos dhammas kusala?"
   },
   {
     "id": 20,
@@ -177,7 +177,7 @@
     "pali": "(Ka) ye keci kusalamūlena ekamūlamūlā dhammā, sabbe te kusalamūlena aññamaññamūlamūlā?",
     "en": "6. (Ka) Whatever states have a common root of the root with a wholesome root, are all those states mutually the root of the root by means of a wholesome root?",
     "pt": "6. (Ka) Quaisquer estados que tenham a mesma raiz de raiz que a raiz kusala, todos eles são mutuamente raízes de raízes um do outro em relação à raiz kusala?",
-    "es": "6. (a) Cualesquiera dhammas que tengan una misma raíz de la raíz con la raíz benéfica, ¿son todos ellos raíces mutuas de la raíz con la raíz benéfica?"
+    "es": "6. (a) Cualesquiera dhammas que tengan una misma raíz de la raíz con la raíz kusala, ¿son todos ellos raíces mutuas de la raíz con la raíz kusala?"
   },
   {
     "id": 21,
@@ -186,7 +186,7 @@
     "pali": "(Kha) ye vā pana kusalamūlena aññamaññamūlamūlā, sabbe te dhammā kusalā?",
     "en": "(Kha) Or again, whatever states are mutually the root of the root by means of a wholesome root, are all those states wholesome?",
     "pt": "(Kha) Ou ainda, quaisquer que sejam mutuamente raízes de raízes um do outro em relação à raiz kusala, todos esses estados são kusala?",
-    "es": "(b) O bien, cualesquiera que sean raíces mutuas de la raíz con la raíz benéfica, ¿son todos esos dhammas benéficos?"
+    "es": "(b) O bien, cualesquiera que sean raíces mutuas de la raíz con la raíz kusala, ¿son todos esos dhammas kusala?"
   },
   {
     "id": 22,
@@ -204,7 +204,7 @@
     "pali": "(Ka) ye keci kusalā dhammā, sabbe te kusalamūlakā?",
     "en": "7. (Ka) Whatever wholesome states there are, do all those states have a wholesome root?",
     "pt": "7. (Ka) Quaisquer estados que sejam kusala, todos eles têm raízes kusala?",
-    "es": "7. (a) Cualesquiera dhammas benéficos que existan, ¿tienen todos ellos raíces benéficas?"
+    "es": "7. (a) Cualesquiera dhammas kusala que existan, ¿tienen todos ellos raíces kusala?"
   },
   {
     "id": 24,
@@ -213,7 +213,7 @@
     "pali": "(Kha) ye vā pana kusalamūlakā, sabbe te dhammā kusalā?",
     "en": "(Kha) Or again, whatever states have a wholesome root, are all those states wholesome?",
     "pt": "(Kha) Ou ainda, quaisquer que tenham raízes kusala, todos esses estados são kusala?",
-    "es": "(b) O bien, cualesquiera que tengan raíces benéficas, ¿son todos esos dhammas benéficos?"
+    "es": "(b) O bien, cualesquiera que tengan raíces kusala, ¿son todos esos dhammas kusala?"
   },
   {
     "id": 25,
@@ -222,7 +222,7 @@
     "pali": "(Ka) ye keci kusalā dhammā, sabbe te kusalamūlena ekamūlakā?",
     "en": "8. (Ka) Whatever wholesome states there are, do all those states have a common root with a wholesome root?",
     "pt": "8. (Ka) Quaisquer estados que sejam kusala, todos eles têm uma raiz comum com a raiz kusala?",
-    "es": "8. (a) Cualesquiera dhammas benéficos que existan, ¿tienen todos ellos una misma raíz con la raíz benéfica?"
+    "es": "8. (a) Cualesquiera dhammas kusala que existan, ¿tienen todos ellos una misma raíz con la raíz kusala?"
   },
   {
     "id": 26,
@@ -231,7 +231,7 @@
     "pali": "(Kha) ye vā pana kusalamūlena ekamūlakā, sabbe te dhammā kusalā?",
     "en": "(Kha) Or again, whatever states have a common root with a wholesome root, are all those states wholesome?",
     "pt": "(Kha) Ou ainda, quaisquer que tenham uma raiz comum com a raiz kusala, todos esses estados são kusala?",
-    "es": "(b) O bien, cualesquiera que tengan una misma raíz con la raíz benéfica, ¿son todos esos dhammas benéficos?"
+    "es": "(b) O bien, cualesquiera que tengan una misma raíz con la raíz kusala, ¿son todos esos dhammas kusala?"
   },
   {
     "id": 27,
@@ -240,7 +240,7 @@
     "pali": "(Ka) ye keci kusalamūlena ekamūlakā dhammā, sabbe te kusalamūlena aññamaññamūlakā?",
     "en": "9. (Ka) Whatever states have a common root with a wholesome root, do all those states have one another as a root by means of a wholesome root?",
     "pt": "9. (Ka) Quaisquer estados que tenham uma raiz comum com a raiz kusala, todos eles são mutuamente enraizados um no outro em relação à raiz kusala?",
-    "es": "9. (a) Cualesquiera dhammas que tengan una misma raíz con la raíz benéfica, ¿tienen todos ellos raíces mutuas con la raíz benéfica?"
+    "es": "9. (a) Cualesquiera dhammas que tengan una misma raíz con la raíz kusala, ¿tienen todos ellos raíces mutuas con la raíz kusala?"
   },
   {
     "id": 28,
@@ -249,7 +249,7 @@
     "pali": "(Kha) ye vā pana kusalamūlena aññamaññamūlakā, sabbe te dhammā kusalā?",
     "en": "(Kha) Or again, whatever states have one another as a root by means of a wholesome root, are all those states wholesome?",
     "pt": "(Kha) Ou ainda, quaisquer que sejam mutuamente enraizados um no outro em relação à raiz kusala, todos esses estados são kusala?",
-    "es": "(b) O bien, cualesquiera que tengan raíces mutuas con la raíz benéfica, ¿son todos esos dhammas benéficos?"
+    "es": "(b) O bien, cualesquiera que tengan raíces mutuas con la raíz kusala, ¿son todos esos dhammas kusala?"
   },
   {
     "id": 29,
@@ -267,7 +267,7 @@
     "pali": "(Ka) ye keci kusalā dhammā, sabbe te kusalamūlamūlakā?",
     "en": "10. (Ka) Whatever wholesome states there are, do all those states have the root of a wholesome root?",
     "pt": "10. (Ka) Quaisquer estados que sejam kusala, todos eles são enraizados na raiz das raízes kusala?",
-    "es": "10. (a) Cualesquiera dhammas benéficos que existan, ¿tienen todos ellos raíces de la raíz benéfica?"
+    "es": "10. (a) Cualesquiera dhammas kusala que existan, ¿tienen todos ellos raíces de la raíz kusala?"
   },
   {
     "id": 31,
@@ -1095,7 +1095,7 @@
     "pali": "Ye keci kusalā dhammā, sabbe te kusalahetū…pe… kusalanidānā…pe… kusalasambhavā…pe… kusalappabhavā…pe… kusalasamuṭṭhānā…pe… kusalāhārā…pe… kusalārammaṇā…pe… kusalapaccayā…pe… kusalasamudayā…pe….",
     "en": "49. Whatever wholesome phenomena there are, are all of them wholesome-cause... (and so on)... wholesome-source... wholesome-origin... wholesome-production... wholesome-arising... wholesome-nutriment... wholesome-object... wholesome-condition... wholesome-origination?",
     "pt": "49. Quaisquer estados que sejam kusala, todos eles são causas kusala?... origens kusala?... fontes kusala?... proveniências kusala?... originações kusala?... alimentos kusala?... objetos kusala?... condições kusala?... surgimentos kusala?...",
-    "es": "49.  Cualquiera que sean los estados benéficos, todos ellos son causas benéficos... son fuentes benéficos... son orígenes benéficos... son surgimientos benéficos... son producciones benéficos... son nutrimientos benéficos... son objetos benéficos... son condiciones benéficas... son acumulaciones benéficos."
+    "es": "49.  Cualquiera que sean los estados kusala, todos ellos son causas kusala... son fuentes kusala... son orígenes kusala... son surgimientos kusala... son producciones kusala... son nutrimientos kusala... son objetos kusala... son condiciones kusala... son acumulaciones kusala."
   },
   {
     "id": 123,
@@ -1143,7 +1143,7 @@
     "pali": "1. Kusalā dhammā (1) mūlanayo",
     "en": "1. Wholesome Phenomena. (1) The Root Method",
     "pt": "1. Dhammas kusala: (1) Método da Raiz",
-    "es": "1.  Estados benéficos: (1) El método de las raíces"
+    "es": "1.  Estados kusala: (1) El método de las raíces"
   },
   {
     "id": 128,
@@ -1152,7 +1152,7 @@
     "pali": "(Ka) ye keci kusalā dhammā, sabbe te kusalamūlāti? Tīṇeva kusalamūlāni. Avasesā kusalā dhammā na kusalamūlā.",
     "en": "50. (A) Whatever wholesome phenomena there are, are they all wholesome roots? There are only three wholesome roots. The remaining wholesome phenomena are not wholesome roots.",
     "pt": "50. (A) Quaisquer estados que sejam kusala, todos eles são raízes kusala? Apenas três são raízes kusala. Os demais dhammas kusala não são raízes kusala.",
-    "es": "50. (A) ¿Cualquiera que sean los estados benéficos, son todos ellos raíces benéficas? Solo hay tres raíces benéficas. Los restantes estados benéficos no son raíces benéficas."
+    "es": "50. (A) ¿Cualquiera que sean los estados kusala, son todos ellos raíces kusala? Solo hay tres raíces kusala. Los restantes estados kusala no son raíces kusala."
   },
   {
     "id": 129,
@@ -1161,7 +1161,7 @@
     "pali": "(Kha) ye vā pana kusalamūlā, sabbe te dhammā kusalāti? Āmantā.",
     "en": "(B) Or whatever are wholesome roots, are all those phenomena wholesome? Yes.",
     "pt": "(B) Ou, de outra forma, quaisquer estados que sejam raízes kusala, todos esses estados são kusala? Sim.",
-    "es": "(B) O bien, ¿cualquiera que sean las raíces benéficas, son todos esos estados benéficos? Sí."
+    "es": "(B) O bien, ¿cualquiera que sean las raíces kusala, son todos esos estados kusala? Sí."
   },
   {
     "id": 130,
@@ -1170,7 +1170,7 @@
     "pali": "(Ka) ye keci kusalā dhammā, sabbe te kusalamūlena ekamūlāti? Āmantā.",
     "en": "51. (A) Whatever wholesome phenomena there are, are they all of one root with the wholesome root? Yes.",
     "pt": "51. (A) Quaisquer estados que sejam kusala, todos eles possuem a mesma raiz que a raiz kusala? Sim.",
-    "es": "51. (A) ¿Cualquiera que sean los estados benéficos, tienen todos ellos la misma raíz que las raíces benéficas? Sí."
+    "es": "51. (A) ¿Cualquiera que sean los estados kusala, tienen todos ellos la misma raíz que las raíces kusala? Sí."
   },
   {
     "id": 131,
@@ -1179,7 +1179,7 @@
     "pali": "(Kha) ye vā pana kusalamūlena ekamūlā, sabbe te dhammā kusalāti?",
     "en": "(B) Or whatever phenomena are of one root with the wholesome root, are all those phenomena wholesome?",
     "pt": "(B) Ou, de outra forma, quaisquer estados que possuem a mesma raiz que a raiz kusala, todos esses estados são kusala?",
-    "es": "(B) O bien, ¿cualquiera que sean los que tienen la misma raíz que las raíces benéficas, son todos esos estados benéficos?"
+    "es": "(B) O bien, ¿cualquiera que sean los que tienen la misma raíz que las raíces kusala, son todos esos estados kusala?"
   },
   {
     "id": 132,
@@ -1188,7 +1188,7 @@
     "pali": "Kusalasamuṭṭhānaṃ rūpaṃ kusalamūlena ekamūlaṃ, na kusalaṃ. Kusalaṃ kusalamūlena ekamūlañceva kusalañca.",
     "en": "Material form originated from the wholesome is of one root with the wholesome root, but is not wholesome. The wholesome is both of one root with the wholesome root and is wholesome.",
     "pt": "A matéria originada pelo kusala possui a mesma raiz que a raiz kusala, mas não é kusala. O dhamma kusala possui a mesma raiz que a raiz kusala e é também kusala.",
-    "es": "La materia originada por lo benéfico tiene la misma raíz que las raíces benéficas, pero no es benéfico. Lo benéfico tiene la misma raíz que las raíces benéficas y también es benéfico."
+    "es": "La materia originada por lo kusala tiene la misma raíz que las raíces kusala, pero no es kusala. Lo kusala tiene la misma raíz que las raíces kusala y también es kusala."
   },
   {
     "id": 133,
@@ -1197,7 +1197,7 @@
     "pali": "(Ka) ye keci kusalamūlena ekamūlā dhammā, sabbe te kusalamūlena aññamaññamūlāti?",
     "en": "52. (A) Whatever phenomena are of one root with the wholesome root, are they all, by means of the wholesome root, mutually rooted?",
     "pt": "52. (A) Quaisquer estados que possuem a mesma raiz que a raiz kusala, todos eles são mutuamente raízes por meio da raiz kusala?",
-    "es": "52. (A) ¿Cualquiera que sean los estados que tienen la misma raíz que las raíces benéficas, son todos ellos raíces mutuas con las raíces benéficas?"
+    "es": "52. (A) ¿Cualquiera que sean los estados que tienen la misma raíz que las raíces kusala, son todos ellos raíces mutuas con las raíces kusala?"
   },
   {
     "id": 134,
@@ -1206,7 +1206,7 @@
     "pali": "Mūlāni yāni ekato uppajjanti kusalamūlāni ekamūlāni ceva aññamaññamūlāni ca. Avasesā kusalamūlasahajātā dhammā kusalamūlena ekamūlā, na ca aññamaññamūlā.",
     "en": "Those roots that arise together, the wholesome roots, are both of one root and mutually rooted. The remaining phenomena co-arisen with the wholesome root are of one root with the wholesome root, but are not mutually rooted.",
     "pt": "Aquelas raízes kusala que surgem juntas possuem a mesma raiz e são também mutuamente raízes. Os demais estados que co-surgem com as raízes kusala possuem a mesma raiz que a raiz kusala, mas não são mutuamente raízes.",
-    "es": "Las raíces que surgen juntas son tanto de la misma raíz como raíces mutuas. Los restantes estados nacidos junto con las raíces benéficas tienen la misma raíz que las raíces benéficas, pero no son raíces mutuas."
+    "es": "Las raíces que surgen juntas son tanto de la misma raíz como raíces mutuas. Los restantes estados nacidos junto con las raíces kusala tienen la misma raíz que las raíces kusala, pero no son raíces mutuas."
   },
   {
     "id": 135,
@@ -1215,7 +1215,7 @@
     "pali": "(Kha) ye vā pana kusalamūlena aññamaññamūlā, sabbe te dhammā kusalāti? Āmantā.",
     "en": "(B) Or whatever phenomena are mutually rooted by means of the wholesome root, are all those phenomena wholesome? Yes.",
     "pt": "(B) Ou, de outra forma, quaisquer dhammas que são mutuamente raízes por meio da raiz kusala, todos esses estados são kusala? Sim.",
-    "es": "(B) O bien, ¿cualquiera que sean los que son raíces mutuas con las raíces benéficas, son todos esos estados benéficos? Sí."
+    "es": "(B) O bien, ¿cualquiera que sean los que son raíces mutuas con las raíces kusala, son todos esos estados kusala? Sí."
   },
   {
     "id": 136,
@@ -1233,7 +1233,7 @@
     "pali": "(Ka) ye keci kusalā dhammā, sabbe te kusalamūlamūlāti? Tīṇeva kusalamūlamūlāni. Avasesā kusalā dhammā na kusalamūlamūlā.",
     "en": "53. (A) Whatever wholesome phenomena there are, are they all the root of the wholesome root? Only the three wholesome roots are the root of the wholesome root. The remaining wholesome phenomena are not the root of the wholesome root.",
     "pt": "53. (A) Quaisquer estados que sejam kusala, todos eles são raízes da raiz kusala? Apenas três são raízes da raiz kusala. Os demais dhammas kusala não são raízes da raiz kusala.",
-    "es": "53. (A) ¿Cualquiera que sean los estados benéficos, son todos ellos raíces de las raíces benéficas? Solo hay tres raíces de las raíces benéficas. Los restantes estados benéficos no son raíces de las raíces benéficas."
+    "es": "53. (A) ¿Cualquiera que sean los estados kusala, son todos ellos raíces de las raíces kusala? Solo hay tres raíces de las raíces kusala. Los restantes estados kusala no son raíces de las raíces kusala."
   },
   {
     "id": 138,
@@ -1242,7 +1242,7 @@
     "pali": "(Kha) ye vā pana kusalamūlamūlā, sabbe te dhammā kusalāti? Āmantā.",
     "en": "(B) Or whatever phenomena are the root of the wholesome root, are all those phenomena wholesome? Yes.",
     "pt": "(B) Ou, de outra forma, quaisquer estados que sejam raízes da raiz kusala, todos esses estados são kusala? Sim.",
-    "es": "(B) O bien, ¿cualquiera que sean las raíces de las raíces benéficas, son todos esos estados benéficos? Sí."
+    "es": "(B) O bien, ¿cualquiera que sean las raíces de las raíces kusala, son todos esos estados kusala? Sí."
   },
   {
     "id": 139,
@@ -1251,7 +1251,7 @@
     "pali": "(Ka) ye keci kusalā dhammā, sabbe te kusalamūlena ekamūlamūlāti? Āmantā.",
     "en": "54. (A) Whatever wholesome phenomena there are, are they all of one root's root by means of the wholesome root? Yes.",
     "pt": "54. (A) Quaisquer estados que sejam kusala, todos eles possuem a mesma raiz da raiz que a raiz kusala? Sim.",
-    "es": "54. (A) ¿Cualquiera que sean los estados benéficos, tienen todos ellos la misma raíz de la raíz que las raíces benéficas? Sí."
+    "es": "54. (A) ¿Cualquiera que sean los estados kusala, tienen todos ellos la misma raíz de la raíz que las raíces kusala? Sí."
   },
   {
     "id": 140,
@@ -1260,7 +1260,7 @@
     "pali": "(Kha) ye vā pana kusalamūlena ekamūlamūlā, sabbe te dhammā kusalāti?",
     "en": "(B) Or whatever phenomena are of one root's root by means of the wholesome root, are all those phenomena wholesome?",
     "pt": "(B) Ou, de outra forma, quaisquer estados que possuem a mesma raiz da raiz que a raiz kusala, todos esses estados são kusala?",
-    "es": "(B) O bien, ¿cualquiera que sean los que tienen la misma raíz de la raíz que las raíces benéficas, son todos esos estados benéficos?"
+    "es": "(B) O bien, ¿cualquiera que sean los que tienen la misma raíz de la raíz que las raíces kusala, son todos esos estados kusala?"
   },
   {
     "id": 141,
@@ -1269,7 +1269,7 @@
     "pali": "Kusalasamuṭṭhānaṃ rūpaṃ kusalamūlena ekamūlamūlaṃ, na kusalaṃ. Kusalaṃ kusalamūlena ekamūlamūlañceva kusalañca.",
     "en": "Material form originated from the wholesome is of one root's root by means of the wholesome root, but is not wholesome. The wholesome is both of one root's root by means of the wholesome root and is wholesome.",
     "pt": "A matéria originada pelo kusala possui a mesma raiz da raiz que a raiz kusala, mas não é kusala. O dhamma kusala possui a mesma raiz da raiz que a raiz kusala e é também kusala.",
-    "es": "La materia originada por lo benéfico tiene la misma raíz de la raíz que las raíces benéficas, pero no es benéfico. Lo benéfico tiene la misma raíz de la raíz que las raíces benéficas y también es benéfico."
+    "es": "La materia originada por lo kusala tiene la misma raíz de la raíz que las raíces kusala, pero no es kusala. Lo kusala tiene la misma raíz de la raíz que las raíces kusala y también es kusala."
   },
   {
     "id": 142,
@@ -1278,7 +1278,7 @@
     "pali": "(Ka) ye keci kusalamūlena ekamūlamūlā dhammā, sabbe te kusalamūlena aññamaññamūlamūlāti?",
     "en": "55. (A) Whatever phenomena are of one root's root by means of the wholesome root, are they all of a mutual root's root by means of the wholesome root?",
     "pt": "55. (A) Quaisquer estados que possuem a mesma raiz da raiz que a raiz kusala, todos eles são mutuamente raízes da raiz por meio da raiz kusala?",
-    "es": "55. (A) ¿Cualquiera que sean los estados que tienen la misma raíz de la raíz que las raíces benéficas, son todos ellos raíces de la raíz mutuas con las raíces benéficas?"
+    "es": "55. (A) ¿Cualquiera que sean los estados que tienen la misma raíz de la raíz que las raíces kusala, son todos ellos raíces de la raíz mutuas con las raíces kusala?"
   },
   {
     "id": 143,
@@ -1287,7 +1287,7 @@
     "pali": "Mūlāni yāni ekato uppajjanti kusalamūlāni ekamūlamūlāni ceva aññamaññamūlamūlāni ca. Avasesā kusalamūlasahajātā dhammā kusalamūlena ekamūlamūlā, na ca aññamaññamūlamūlā.",
     "en": "Those roots that arise together, the wholesome roots, are both of one root's root and of a mutual root's root. The remaining phenomena co-arisen with the wholesome roots are of one root's root by means of the wholesome root, but are not of a mutual root's root.",
     "pt": "Aquelas raízes kusala que surgem juntas possuem a mesma raiz da raiz e são também mutuamente raízes da raiz. Os demais estados que co-surgem com as raízes kusala possuem a mesma raiz da raiz que a raiz kusala, mas não são mutuamente raízes da raiz.",
-    "es": "Las raíces que surgen juntas son tanto de la misma raíz de la raíz como raíces de la raíz mutuas. Los restantes estados nacidos junto con las raíces benéficas tienen la misma raíz de la raíz que las raíces benéficas, pero no son raíces de la raíz mutuas."
+    "es": "Las raíces que surgen juntas son tanto de la misma raíz de la raíz como raíces de la raíz mutuas. Los restantes estados nacidos junto con las raíces kusala tienen la misma raíz de la raíz que las raíces kusala, pero no son raíces de la raíz mutuas."
   },
   {
     "id": 144,
@@ -1296,7 +1296,7 @@
     "pali": "(Kha) ye vā pana kusalamūlena aññamaññamūlamūlā, sabbe te dhammā kusalāti? Āmantā.",
     "en": "(B) Or whatever phenomena are of a mutual root's root by means of the wholesome root, are all those phenomena wholesome? Yes.",
     "pt": "(B) Ou, de outra forma, quaisquer dhammas que são mutuamente raízes da raiz por meio da raiz kusala, todos esses estados são kusala? Sim.",
-    "es": "(B) O bien, ¿cualquiera que sean los que son raíces de la raíz mutuas con las raíces benéficas, son todos esos estados benéficos? Sí."
+    "es": "(B) O bien, ¿cualquiera que sean los que son raíces de la raíz mutuas con las raíces kusala, son todos esos estados kusala? Sí."
   },
   {
     "id": 145,
@@ -1314,7 +1314,7 @@
     "pali": "(Ka) ye keci kusalā dhammā, sabbe te kusalamūlakāti? Āmantā.",
     "en": "56. (A) Whatever wholesome phenomena there are, do they all have a wholesome root? Yes.",
     "pt": "56. (A) Quaisquer estados que sejam kusala, todos eles têm raiz kusala? Sim.",
-    "es": "56. (A) ¿Cualquiera que sean los estados benéficos, tienen todos ellos raíces benéficas? Sí."
+    "es": "56. (A) ¿Cualquiera que sean los estados kusala, tienen todos ellos raíces kusala? Sí."
   },
   {
     "id": 147,
@@ -1323,7 +1323,7 @@
     "pali": "(Kha) ye vā pana kusalamūlakā, sabbe te dhammā kusalāti?",
     "en": "(B) Or whatever phenomena have a wholesome root, are all those phenomena wholesome?",
     "pt": "(B) Ou, de outra forma, quaisquer dhammas que têm raiz kusala, todos esses estados são kusala?",
-    "es": "(B) O bien, ¿cualquiera que sean los que tienen raíces benéficas, son todos esos estados benéficos?"
+    "es": "(B) O bien, ¿cualquiera que sean los que tienen raíces kusala, son todos esos estados kusala?"
   },
   {
     "id": 148,
@@ -1332,7 +1332,7 @@
     "pali": "Kusalasamuṭṭhānaṃ rūpaṃ kusalamūlakaṃ na kusalaṃ. Kusalaṃ kusalamūlakañceva kusalañca.",
     "en": "Material form originated from the wholesome has a wholesome root but is not wholesome. The wholesome both has a wholesome root and is wholesome.",
     "pt": "A matéria originada pelo kusala tem raiz kusala, mas não é kusala. O dhamma kusala tem raiz kusala e é também kusala.",
-    "es": "La materia originada por lo benéfico tiene raíces benéficas, pero no es benéfico. Lo benéfico tiene raíces benéficas y también es benéfico."
+    "es": "La materia originada por lo kusala tiene raíces kusala, pero no es kusala. Lo kusala tiene raíces kusala y también es kusala."
   },
   {
     "id": 149,
@@ -1341,7 +1341,7 @@
     "pali": "(Ka) ye keci kusalā dhammā, sabbe te kusalamūlena ekamūlakāti? Āmantā.",
     "en": "57. (A) Whatever wholesome phenomena there are, are they all of one root with the wholesome root? Yes.",
     "pt": "57. (A) Quaisquer estados que sejam kusala, todos eles têm a mesma raiz que a raiz kusala? Sim.",
-    "es": "57. (A) ¿Cualquiera que sean los estados benéficos, tienen todos ellos la misma raíz que las raíces benéficas? Sí."
+    "es": "57. (A) ¿Cualquiera que sean los estados kusala, tienen todos ellos la misma raíz que las raíces kusala? Sí."
   },
   {
     "id": 150,
@@ -1350,7 +1350,7 @@
     "pali": "(Kha) ye vā pana kusalamūlena ekamūlakā, sabbe te dhammā kusalāti?",
     "en": "(B) Or whatever phenomena are of one root with the wholesome root, are all those phenomena wholesome?",
     "pt": "(B) Ou, de outra forma, quaisquer dhammas que têm a mesma raiz que a raiz kusala, todos esses estados são kusala?",
-    "es": "(B) O bien, ¿cualquiera que sean los que tienen la misma raíz que las raíces benéficas, son todos esos estados benéficos?"
+    "es": "(B) O bien, ¿cualquiera que sean los que tienen la misma raíz que las raíces kusala, son todos esos estados kusala?"
   },
   {
     "id": 151,
@@ -1359,7 +1359,7 @@
     "pali": "Kusalasamuṭṭhānaṃ rūpaṃ kusalamūlena ekamūlakaṃ, na kusalaṃ. Kusalaṃ kusalamūlena ekamūlakañceva kusalañca.",
     "en": "Material form originated from the wholesome is of one root with the wholesome root, but is not wholesome. The wholesome is both of one root with the wholesome root and is wholesome.",
     "pt": "A matéria originada pelo kusala tem a mesma raiz que a raiz kusala, mas não é kusala. O dhamma kusala tem a mesma raiz que a raiz kusala e é também kusala.",
-    "es": "La materia originada de lo benéfico tiene una raíz común con la raíz benéfica, pero no es benéfico. Lo benéfico no solo tiene una raíz común con la raíz benéfica, sino que también es benéfico."
+    "es": "La materia originada de lo kusala tiene una raíz común con la raíz kusala, pero no es kusala. Lo kusala no solo tiene una raíz común con la raíz kusala, sino que también es kusala."
   },
   {
     "id": 152,
@@ -1368,7 +1368,7 @@
     "pali": "(Ka) ye keci kusalamūlena ekamūlakā dhammā, sabbe te kusalamūlena aññamaññamūlakāti?",
     "en": "58. (A) Whatever phenomena are of one root with the wholesome root, are they all mutually rooted by means of the wholesome root?",
     "pt": "58. (A) Quaisquer dhammas que têm a mesma raiz que a raiz kusala, todos eles têm uns aos outros como raiz por meio da raiz kusala?",
-    "es": "58. (a) ¿Son todos los dhammas que tienen una raíz común con la raíz benéfica, mutuamente raíces entre sí a través de la raíz benéfica?"
+    "es": "58. (a) ¿Son todos los dhammas que tienen una raíz común con la raíz kusala, mutuamente raíces entre sí a través de la raíz kusala?"
   },
   {
     "id": 153,
@@ -1377,7 +1377,7 @@
     "pali": "Mūlāni yāni ekato uppajjanti kusalamūlāni ekamūlakāni ceva aññamaññamūlakāni ca. Avasesā kusalamūlasahajātā dhammā kusalamūlena ekamūlakā, na ca aññamaññamūlakā.",
     "en": "Those roots that arise together, the wholesome roots, are both of one root and mutually rooted. The remaining phenomena co-arisen with the wholesome roots are of one root with the wholesome root, but are not mutually rooted.",
     "pt": "Aquelas raízes kusala que surgem juntas têm a mesma raiz e também têm umas às outras como raiz. Os demais estados que co-surgem com as raízes kusala têm a mesma raiz que a raiz kusala, mas não têm uns aos outros como raiz.",
-    "es": "Las raíces benéficas que surgen juntas tienen una raíz común y son mutuamente raíces entre sí. Los restantes dhammas que surgen junto con las raíces benéficas tienen una raíz común con la raíz benéfica, pero no son mutuamente raíces entre sí."
+    "es": "Las raíces kusala que surgen juntas tienen una raíz común y son mutuamente raíces entre sí. Los restantes dhammas que surgen junto con las raíces kusala tienen una raíz común con la raíz kusala, pero no son mutuamente raíces entre sí."
   },
   {
     "id": 154,
@@ -1386,7 +1386,7 @@
     "pali": "(Kha) ye vā pana kusalamūlena aññamaññamūlakā, sabbe te dhammā kusalāti? Āmantā.",
     "en": "(B) Or whatever phenomena are mutually rooted by means of the wholesome root, are all those phenomena wholesome? Yes.",
     "pt": "(B) Ou, de outra forma, quaisquer dhammas que têm uns aos outros como raiz por meio da raiz kusala, todos esses estados são kusala? Sim.",
-    "es": "(b) O bien, ¿son benéficos todos aquellos dhammas que son mutuamente raíces entre sí a través de la raíz benéfica? Sí."
+    "es": "(b) O bien, ¿son kusala todos aquellos dhammas que son mutuamente raíces entre sí a través de la raíz kusala? Sí."
   },
   {
     "id": 155,
@@ -1404,7 +1404,7 @@
     "pali": "(Ka) ye keci kusalā dhammā, sabbe te kusalamūlamūlakāti? Āmantā.",
     "en": "59. (A) Whatever wholesome phenomena there are, are they all rooted in a wholesome root? Yes.",
     "pt": "59. (A) Quaisquer estados que sejam kusala, todos eles têm como raiz a raiz da raiz kusala? Sim.",
-    "es": "59. (a) ¿Tienen todos los dhammas benéficos como raíz a la raíz de la raíz benéfica? Sí."
+    "es": "59. (a) ¿Tienen todos los dhammas kusala como raíz a la raíz de la raíz kusala? Sí."
   },
   {
     "id": 157,
@@ -1413,7 +1413,7 @@
     "pali": "(Kha) ye vā pana kusalamūlamūlakā, sabbe te dhammā kusalāti?",
     "en": "(B) Or whatever phenomena are rooted in a wholesome root, are all those phenomena wholesome?",
     "pt": "(B) Ou, de outra forma, quaisquer dhammas que têm como raiz a raiz da raiz kusala, todos esses estados são kusala?",
-    "es": "(b) O bien, ¿son benéficos todos aquellos dhammas que tienen como raíz a la raíz de la raíz benéfica?"
+    "es": "(b) O bien, ¿son kusala todos aquellos dhammas que tienen como raíz a la raíz de la raíz kusala?"
   },
   {
     "id": 158,
@@ -1422,7 +1422,7 @@
     "pali": "Kusalasamuṭṭhānaṃ rūpaṃ kusalamūlamūlakaṃ na kusalaṃ. Kusalaṃ kusalamūlamūlakañceva kusalañca.",
     "en": "Material form originated from the wholesome is rooted in a wholesome root but is not wholesome. The wholesome is both rooted in a wholesome root and is wholesome.",
     "pt": "A matéria originada pelo kusala tem como raiz a raiz da raiz kusala, mas não é kusala. O dhamma kusala tem como raiz a raiz da raiz kusala e é também kusala.",
-    "es": "La materia originada de lo benéfico tiene como raíz a la raíz de la raíz benéfica, pero no es benéfico. Lo benéfico no solo tiene como raíz a la raíz de la raíz benéfica, sino que también es benéfico."
+    "es": "La materia originada de lo kusala tiene como raíz a la raíz de la raíz kusala, pero no es kusala. Lo kusala no solo tiene como raíz a la raíz de la raíz kusala, sino que también es kusala."
   },
   {
     "id": 159,
@@ -1431,7 +1431,7 @@
     "pali": "(Ka) ye keci kusalā dhammā, sabbe te kusalamūlena ekamūlamūlakāti? Āmantā.",
     "en": "60. (A) Whatever wholesome phenomena there are, are they all, by means of a wholesome root, rooted in one root? Yes.",
     "pt": "60. (A) Quaisquer estados que sejam kusala, todos eles têm a mesma raiz da raiz que a raiz kusala? Sim.",
-    "es": "60. (a) ¿Tienen todos los dhammas benéficos una raíz común con la raíz benéfica en términos de raíz de la raíz? Sí."
+    "es": "60. (a) ¿Tienen todos los dhammas kusala una raíz común con la raíz kusala en términos de raíz de la raíz? Sí."
   },
   {
     "id": 160,
@@ -1440,7 +1440,7 @@
     "pali": "(Kha) ye vā pana kusalamūlena ekamūlamūlakā, sabbe te dhammā kusalāti?",
     "en": "(B) Or whatever phenomena are, by means of a wholesome root, rooted in one root, are all those phenomena wholesome?",
     "pt": "(B) Ou, de outra forma, quaisquer dhammas que têm a mesma raiz da raiz que a raiz kusala, todos esses estados são kusala?",
-    "es": "(b) O bien, ¿son benéficos todos aquellos dhammas que tienen una raíz común con la raíz benéfica en términos de raíz de la raíz?"
+    "es": "(b) O bien, ¿son kusala todos aquellos dhammas que tienen una raíz común con la raíz kusala en términos de raíz de la raíz?"
   },
   {
     "id": 161,
@@ -1449,7 +1449,7 @@
     "pali": "Kusalasamuṭṭhānaṃ rūpaṃ kusalamūlena ekamūlamūlakaṃ, na kusalaṃ. Kusalaṃ kusalamūlena ekamūlamūlakañceva kusalañca.",
     "en": "Material form originated from the wholesome, by means of a wholesome root, is rooted by the same root, but is not wholesome. The wholesome, by means of a wholesome root, is both rooted by the same root and is wholesome.",
     "pt": "A matéria originada pelo kusala tem a mesma raiz da raiz que a raiz kusala, mas não é kusala. O dhamma kusala tem a mesma raiz da raiz que a raiz kusala e é também kusala.",
-    "es": "La materia originada de lo benéfico tiene una raíz común con la raíz benéfica en términos de raíz de la raíz, pero no es benéfico. Lo benéfico no solo tiene una raíz común con la raíz benéfica en términos de raíz de la raíz, sino que también es benéfico."
+    "es": "La materia originada de lo kusala tiene una raíz común con la raíz kusala en términos de raíz de la raíz, pero no es kusala. Lo kusala no solo tiene una raíz común con la raíz kusala en términos de raíz de la raíz, sino que también es kusala."
   },
   {
     "id": 162,
@@ -1458,7 +1458,7 @@
     "pali": "(Ka) ye keci kusalamūlena ekamūlamūlakā dhammā, sabbe te kusalamūlena aññamaññamūlamūlakāti?",
     "en": "61. (Ka) Whatever states are rooted by the same root with a wholesome root, are all those states, by means of a wholesome root, mutually rooted?",
     "pt": "61. (A) Quaisquer dhammas que têm a mesma raiz da raiz que a raiz kusala, todos eles têm uns aos outros como raiz da raiz por meio da raiz kusala?",
-    "es": "61. (a) ¿Son todos los dhammas que tienen una raíz común con la raíz benéfica en términos de raíz de la raíz, mutuamente raíces de la raíz entre sí a través de la raíz benéfica?"
+    "es": "61. (a) ¿Son todos los dhammas que tienen una raíz común con la raíz kusala en términos de raíz de la raíz, mutuamente raíces de la raíz entre sí a través de la raíz kusala?"
   },
   {
     "id": 163,
@@ -1467,7 +1467,7 @@
     "pali": "Mūlāni yāni ekato uppajjanti kusalamūlāni ekamūlamūlakāni ceva aññamaññamūlamūlakāni ca. Avasesā kusalamūlasahajātā dhammā kusalamūlena ekamūlamūlakā, na ca aññamaññamūlamūlakā.",
     "en": "Those roots that arise together—the wholesome roots—are both rooted by the same root and mutually rooted. The remaining states co-arisen with the wholesome roots are, by means of a wholesome root, rooted by the same root, but are not mutually rooted.",
     "pt": "Aquelas raízes kusala que surgem juntas têm a mesma raiz da raiz e também têm umas às outras como raiz da raiz. Os demais estados que co-surgem com as raízes kusala têm a mesma raiz da raiz que a raiz kusala, mas não têm uns aos outros como raiz da raiz.",
-    "es": "Las raíces benéficas que surgen juntas tienen una raíz común en términos de raíz de la raíz y son mutuamente raíces de la raíz entre sí. Los restantes dhammas que surgen junto con las raíces benéficas tienen una raíz común con la raíz benéfica en términos de raíz de la raíz, pero no son mutuamente raíces de la raíz entre sí."
+    "es": "Las raíces kusala que surgen juntas tienen una raíz común en términos de raíz de la raíz y son mutuamente raíces de la raíz entre sí. Los restantes dhammas que surgen junto con las raíces kusala tienen una raíz común con la raíz kusala en términos de raíz de la raíz, pero no son mutuamente raíces de la raíz entre sí."
   },
   {
     "id": 164,
@@ -1476,7 +1476,7 @@
     "pali": "(Kha) ye vā pana kusalamūlena aññamaññamūlamūlakā, sabbe te dhammā kusalāti? Āmantā.",
     "en": "Or again, whatever states are mutually rooted by means of a wholesome root, are all those states wholesome? Yes.",
     "pt": "(B) Ou, de outra forma, quaisquer dhammas que têm uns aos outros como raiz da raiz por meio da raiz kusala, todos esses estados são kusala? Sim.",
-    "es": "(b) O bien, ¿son benéficos todos aquellos dhammas que son mutuamente raíces de la raíz entre sí a través de la raíz benéfica? Sí."
+    "es": "(b) O bien, ¿son kusala todos aquellos dhammas que son mutuamente raíces de la raíz entre sí a través de la raíz kusala? Sí."
   },
   {
     "id": 165,
@@ -1485,7 +1485,7 @@
     "pali": "2. Akusalā dhammā (1) mūlanayo",
     "en": "2. Unwholesome States (1) The Root Method",
     "pt": "2. Estados akusala: (1) Método da Raiz",
-    "es": "2.  dhammas no benéficos: (1) Método de la raíz"
+    "es": "2.  dhammas no kusala: (1) Método de la raíz"
   },
   {
     "id": 166,
@@ -1494,7 +1494,7 @@
     "pali": "(Ka) ye keci akusalā dhammā, sabbe te akusalamūlāti?",
     "en": "62. Are all unwholesome states unwholesome roots?",
     "pt": "62. (A) Quaisquer estados que sejam akusala, todos eles são raízes akusala?",
-    "es": "62. (a) ¿Son todos los dhammas no benéficos raíces no benéficas?"
+    "es": "62. (a) ¿Son todos los dhammas no kusala raíces no kusala?"
   },
   {
     "id": 167,
@@ -1503,7 +1503,7 @@
     "pali": "Tīṇeva akusalamūlāni. Avasesā akusalā dhammā na akusalamūlā.",
     "en": "Only three are unwholesome roots. The remaining unwholesome states are not unwholesome roots.",
     "pt": "Apenas três são raízes akusala. Os demais estados akusala não são raízes akusala.",
-    "es": "Existen solo tres raíces no benéficas. Los restantes dhammas no benéficos no son raíces no benéficas."
+    "es": "Existen solo tres raíces no kusala. Los restantes dhammas no kusala no son raíces no kusala."
   },
   {
     "id": 168,
@@ -1512,7 +1512,7 @@
     "pali": "(Kha) ye vā pana akusalamūlā, sabbe te dhammā akusalāti? Āmantā.",
     "en": "Or again, whatever states are unwholesome roots, are all those states unwholesome? Yes.",
     "pt": "(B) Ou, de outra forma, quaisquer estados que sejam raízes akusala, todos esses estados são akusala? Sim.",
-    "es": "(b) O bien, ¿son no benéficos todos aquellos dhammas que son raíces no benéficas? Sí."
+    "es": "(b) O bien, ¿son no kusala todos aquellos dhammas que son raíces no kusala? Sí."
   },
   {
     "id": 169,
@@ -1521,7 +1521,7 @@
     "pali": "(Ka) ye keci akusalā dhammā, sabbe te akusalamūlena ekamūlāti?",
     "en": "63. Are all unwholesome states of a common root with an unwholesome root?",
     "pt": "63. (A) Quaisquer estados que sejam akusala, todos eles possuem a mesma raiz que a raiz akusala?",
-    "es": "63. (a) ¿Tienen todos los dhammas no benéficos una raíz común con la raíz no benéfica?"
+    "es": "63. (a) ¿Tienen todos los dhammas no kusala una raíz común con la raíz no kusala?"
   },
   {
     "id": 170,
@@ -1530,7 +1530,7 @@
     "pali": "Ahetukaṃ akusalaṃ akusalamūlena na ekamūlaṃ. Sahetukaṃ akusalaṃ akusalamūlena ekamūlaṃ.",
     "en": "Rootless unwholesome [states] are not of a common root with an unwholesome root. Root-accompanied unwholesome [states] are of a common root with an unwholesome root.",
     "pt": "O estado akusala sem causa não possui a mesma raiz que a raiz akusala. O estado akusala com causa possui a mesma raiz que a raiz akusala.",
-    "es": "Lo no benéfico sin causa no tiene una raíz común con la raíz no benéfica. Lo no benéfico con causa tiene una raíz común con la raíz no benéfica."
+    "es": "Lo no kusala sin causa no tiene una raíz común con la raíz no kusala. Lo no kusala con causa tiene una raíz común con la raíz no kusala."
   },
   {
     "id": 171,
@@ -1539,7 +1539,7 @@
     "pali": "(Kha) ye vā pana akusalamūlena ekamūlā, sabbe te dhammā akusalāti?",
     "en": "Or again, whatever states are of a common root with an unwholesome root, are all those states unwholesome?",
     "pt": "(B) Ou, de outra forma, quaisquer estados que possuem a mesma raiz que a raiz akusala, todos esses estados são akusala?",
-    "es": "(b) O bien, ¿son no benéficos todos aquellos dhammas que tienen una raíz común con la raíz no benéfica?"
+    "es": "(b) O bien, ¿son no kusala todos aquellos dhammas que tienen una raíz común con la raíz no kusala?"
   },
   {
     "id": 172,
@@ -1548,7 +1548,7 @@
     "pali": "Akusalasamuṭṭhānaṃ rūpaṃ akusalamūlena ekamūlaṃ, na akusalaṃ. Akusalaṃ akusalamūlena ekamūlañceva akusalañca.",
     "en": "Material form originating from the unwholesome is of a common root with an unwholesome root, but is not unwholesome. The unwholesome [state] is both of a common root with an unwholesome root and is unwholesome.",
     "pt": "A matéria originada pelo akusala possui a mesma raiz que a raiz akusala, mas não é akusala. O estado akusala possui a mesma raiz que a raiz akusala e é também akusala.",
-    "es": "La materia originada de lo no benéfico tiene una raíz común con la raíz no benéfica, pero no es no benéfico. Lo no benéfico no solo tiene una raíz común con la raíz no benéfica, sino que también es no benéfico."
+    "es": "La materia originada de lo no kusala tiene una raíz común con la raíz no kusala, pero no es no kusala. Lo no kusala no solo tiene una raíz común con la raíz no kusala, sino que también es no kusala."
   },
   {
     "id": 173,
@@ -1557,7 +1557,7 @@
     "pali": "(Ka) ye keci akusalamūlena ekamūlā dhammā, sabbe te akusalamūlena aññamaññamūlāti?",
     "en": "64. Whatever states are of a common root with an unwholesome root, are they all mutually rooted by means of an unwholesome root?",
     "pt": "64. (A) Quaisquer estados que possuem a mesma raiz que a raiz akusala, todos eles são mutuamente raízes por meio da raiz akusala?",
-    "es": "64. (a) ¿Son todos los dhammas que tienen una raíz común con la raíz no benéfica, mutuamente raíces entre sí a través de la raíz no benéfica?"
+    "es": "64. (a) ¿Son todos los dhammas que tienen una raíz común con la raíz no kusala, mutuamente raíces entre sí a través de la raíz no kusala?"
   },
   {
     "id": 174,
@@ -1566,7 +1566,7 @@
     "pali": "Mūlāni yāni ekato uppajjanti akusalamūlāni ekamūlāni ceva aññamaññamūlāni ca. Avasesā akusalamūlasahajātā dhammā akusalamūlena ekamūlā, na ca aññamaññamūlā.",
     "en": "Those unwholesome roots that arise together are both of a common root and mutually rooted. The remaining states co-arisen with the unwholesome roots are of a common root with an unwholesome root, but are not mutually rooted.",
     "pt": "Aquelas raízes akusala que surgem juntas possuem a mesma raiz e são também mutuamente raízes. Os demais estados que co-surgem com as raízes akusala possuem a mesma raiz que a raiz akusala, mas não são mutuamente raízes.",
-    "es": "Las raíces no benéficas que surgen juntas tienen una raíz común y son mutuamente raíces entre sí. Los restantes dhammas que surgen junto con las raíces no benéficas tienen una raíz común con la raíz no benéfica, pero no son mutuamente raíces entre sí."
+    "es": "Las raíces no kusala que surgen juntas tienen una raíz común y son mutuamente raíces entre sí. Los restantes dhammas que surgen junto con las raíces no kusala tienen una raíz común con la raíz no kusala, pero no son mutuamente raíces entre sí."
   },
   {
     "id": 175,
@@ -1575,7 +1575,7 @@
     "pali": "(Kha) ye vā pana akusalamūlena aññamaññamūlā, sabbe te dhammā akusalāti? Āmantā.",
     "en": "Or again, whatever states are mutually rooted by means of an unwholesome root, are all those states unwholesome? Yes.",
     "pt": "(B) Ou, de outra forma, quaisquer dhammas que são mutuamente raízes por meio da raiz akusala, todos esses estados são akusala? Sim.",
-    "es": "(b) O bien, ¿son no benéficos todos aquellos dhammas que son mutuamente raíces entre sí a través de la raíz no benéfica? Sí."
+    "es": "(b) O bien, ¿son no kusala todos aquellos dhammas que son mutuamente raíces entre sí a través de la raíz no kusala? Sí."
   },
   {
     "id": 176,
@@ -1593,7 +1593,7 @@
     "pali": "(Ka) ye keci akusalā dhammā, sabbe te akusalamūlamūlāti?",
     "en": "65. Are all unwholesome states the roots of unwholesome roots?",
     "pt": "65. (A) Quaisquer estados que sejam akusala, todos eles são raízes da raiz akusala?",
-    "es": "65. (a) ¿Son todos los dhammas no benéficos raíces de la raíz no benéfica?"
+    "es": "65. (a) ¿Son todos los dhammas no kusala raíces de la raíz no kusala?"
   },
   {
     "id": 178,
@@ -1602,7 +1602,7 @@
     "pali": "Tīṇeva akusalamūlamūlāni. Avasesā akusalā dhammā na akusalamūlamūlā.",
     "en": "Only three are the roots of unwholesome roots. The remaining unwholesome states are not the roots of unwholesome roots.",
     "pt": "Apenas três são raízes da raiz akusala. Os demais estados akusala não são raízes da raiz akusala.",
-    "es": "Existen solo tres raíces de la raíz no benéfica. Los restantes dhammas no benéficos no son raíces de la raíz no benéfica."
+    "es": "Existen solo tres raíces de la raíz no kusala. Los restantes dhammas no kusala no son raíces de la raíz no kusala."
   },
   {
     "id": 179,
@@ -1611,7 +1611,7 @@
     "pali": "(Kha) ye vā pana akusalamūlamūlā, sabbe te dhammā akusalāti? Āmantā.",
     "en": "Or again, whatever states are the roots of unwholesome roots, are all those states unwholesome? Yes.",
     "pt": "(B) Ou, de outra forma, quaisquer estados que sejam raízes da raiz akusala, todos esses estados são akusala? Sim.",
-    "es": "(b) O bien, ¿son no benéficos todos aquellos dhammas que son raíces de la raíz no benéfica? Sí."
+    "es": "(b) O bien, ¿son no kusala todos aquellos dhammas que son raíces de la raíz no kusala? Sí."
   },
   {
     "id": 180,
@@ -1620,7 +1620,7 @@
     "pali": "(Ka) ye keci akusalā dhammā, sabbe te akusalamūlena ekamūlamūlāti?",
     "en": "66. Are all unwholesome states rooted by the same root with an unwholesome root?",
     "pt": "66. (A) Quaisquer estados que sejam akusala, todos eles possuem a mesma raiz da raiz que a raiz akusala?",
-    "es": "66. (a) ¿Tienen todos los dhammas no benéficos una raíz común con la raíz no benéfica en términos de raíz de la raíz?"
+    "es": "66. (a) ¿Tienen todos los dhammas no kusala una raíz común con la raíz no kusala en términos de raíz de la raíz?"
   },
   {
     "id": 181,
@@ -2700,7 +2700,7 @@
     "pali": "Ye keci kusalā dhammā, sabbe te kusalahetūti…?",
     "en": "98. Whatever wholesome phenomena there are, are all of them wholesome causes?",
     "pt": "98. Quaisquer dhammas que sejam kusala, todos eles são causas kusala...?",
-    "es": "98.  Cualesquiera dhammas que sean benéficos, ¿son todos ellos causas benéficos?..."
+    "es": "98.  Cualesquiera dhammas que sean kusala, ¿son todos ellos causas kusala?..."
   },
   {
     "id": 301,
@@ -2709,7 +2709,7 @@
     "pali": "Tayo eva kusalahetū, avasesā kusalā dhammā na kusalahetū…pe… kusalanidānā… kusalasambhavā… kusalappabhavā… kusalasamuṭṭhānā… kusalāhārā… kusalārammaṇā… kusalapaccayā… kusalasamudayā….",
     "en": "There are only three wholesome causes; the remaining wholesome phenomena are not wholesome causes… (and so on for) having wholesome as their basis… born of wholesome… originating from wholesome… arising from wholesome… having wholesome as nutriment… having wholesome as object… conditioned by wholesome… having wholesome as their origin.",
     "pt": "Apenas três são causas kusala; os restantes dhammas kusala não são causas kusala... [pe]... origens kusala... fontes kusala... proveniências kusala... surgimentos kusala... alimentos kusala... objetos kusala... condições kusala... causas de surgimento kusala.",
-    "es": "Solo hay tres raíces benéficas (kusala-hetū); los restantes estados benéficos no son raíces benéficas... [lo mismo para] causas de lo benéfico (kusala-nidāna)... orígenes de lo benéfico (kusala-sambhava)... fuentes de lo benéfico (kusala-pabhava)... causas originadoras de lo benéfico (kusala-samuṭṭhāna)... nutrientes de lo benéfico (kusala-āhāra)... objetos de lo benéfico (kusala-ārammaṇa)... condiciones de lo benéfico (kusala-paccaya)... orígenes de lo benéfico (kusala-samudaya)."
+    "es": "Solo hay tres raíces kusala (kusala-hetū); los restantes estados kusala no son raíces kusala... [lo mismo para] causas de lo kusala (kusala-nidāna)... orígenes de lo kusala (kusala-sambhava)... fuentes de lo kusala (kusala-pabhava)... causas originadoras de lo kusala (kusala-samuṭṭhāna)... nutrientes de lo kusala (kusala-āhāra)... objetos de lo kusala (kusala-ārammaṇa)... condiciones de lo kusala (kusala-paccaya)... orígenes de lo kusala (kusala-samudaya)."
   },
   {
     "id": 302,
@@ -2718,7 +2718,7 @@
     "pali": "Ye keci akusalā dhammā… ye keci abyākatā dhammā… ye keci nāmā dhammā, sabbe te nāmahetū ti… nāmanidānā… nāmasambhavā… nāmappabhavā… nāmasamuṭṭhānā… nāmāhārā… nāmārammaṇā… nāmapaccayā… nāmasamudayā….",
     "en": "99. Whatever unwholesome phenomena there are… whatever indeterminate phenomena there are… whatever phenomena are mentality, are all of them mental causes… having mentality as their basis… born of mentality… originating from mentality… arising from mentality… having mentality as nutriment… having mentality as object… conditioned by mentality… having mentality as their origin.",
     "pt": "99. Quaisquer dhammas akusala... quaisquer dhammas indeterminados... quaisquer estados mentais, todos eles são causas mentais?... origens mentais... fontes mentais... proveniências mentais... surgimentos mentais... alimentos mentais... objetos mentais... condições mentais... causas de surgimento mentais.",
-    "es": "99.  Cualesquiera estados no benéficos... cualesquiera estados indeterminados... cualesquiera estados mentales (nāma-dhamma), ¿son todos ellos raíces del nombre (nāma-hetu)?... ¿causas del nombre (nāma-nidāna)?... ¿orígenes del nombre (nāma-sambhava)?... ¿fuentes del nombre (nāma-pabhava)?... ¿causas originadoras del nombre (nāma-samuṭṭhāna)?... ¿nutrientes del nombre (nāma-āhāra)?... ¿objetos del nombre (nāma-ārammaṇa)?... ¿condiciones del nombre (nāma-paccaya)?... ¿orígenes del nombre (nāma-samudaya)?"
+    "es": "99.  Cualesquiera estados no kusala... cualesquiera estados indeterminados... cualesquiera estados mentales (nāma-dhamma), ¿son todos ellos raíces del nombre (nāma-hetu)?... ¿causas del nombre (nāma-nidāna)?... ¿orígenes del nombre (nāma-sambhava)?... ¿fuentes del nombre (nāma-pabhava)?... ¿causas originadoras del nombre (nāma-samuṭṭhāna)?... ¿nutrientes del nombre (nāma-āhāra)?... ¿objetos del nombre (nāma-ārammaṇa)?... ¿condiciones del nombre (nāma-paccaya)?... ¿orígenes del nombre (nāma-samudaya)?"
   },
   {
     "id": 303,

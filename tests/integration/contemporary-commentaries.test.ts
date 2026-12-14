@@ -54,19 +54,33 @@ describe("Contemporary Commentaries — Full Integration (3 New Works & 5 Versio
       "Thematic Dossiers"
     );
 
+    // Hierarchy: Author → Emphasis (Vipassanā / Abhidhamma) → Work, in document order.
     const commTitles = Array.from(
-      commGroup.querySelectorAll(":scope > ul > li > .node-label > span:nth-child(2)")
+      commGroup.querySelectorAll(".node-label:not(.leaf) > span:nth-child(2)")
     ).map((s) => s.textContent?.trim());
 
     expect(commTitles).toEqual([
+      "Nina van Gorkom",
+      "Vipassanā (emphasis)",
       "Buddhism in Daily Life",
       "The Buddha's Path",
+      "Letters on Vipassanā",
+      "Listening to the Dhamma",
+      "Alone with Dhamma",
+      "Buddhism: Learning to Understand Life",
+      "Abhidhamma (emphasis)",
       "Introduction to the Abhidhamma",
       "Abhidhamma in Daily Life",
       "The Conditionality of Life",
       "The Buddhist Teaching on Physical Phenomena",
+      "Robert Kirkpatrick",
+      "Vipassanā (emphasis)",
       "Path Without Ownership",
+      "Bhante Subhūti",
+      "Abhidhamma (emphasis)",
       "Lessons in Abhidhamma",
+      "Sarah Procter Abbott",
+      "Vipassanā (emphasis)",
       "Dhamma Now",
       "Dhamma Now 2",
     ]);

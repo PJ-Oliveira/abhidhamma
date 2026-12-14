@@ -2057,8 +2057,8 @@
     "paranum": null,
     "pali": "<b>Hetu</b> mūlaṭṭhato pāpe,</p><p rend=\"gatha2\">Lobhādittayamīritaṃ;</p><p rend=\"gatha3\">Kusalābyākate cāpi,</p><p rend=\"gathalast\">Alobhādittayaṃ tathā.",
     "en": "Causes are so called from their root-nature. In unwholesome states, the triad beginning with greed is declared; in wholesome and indeterminate states, likewise the triad beginning with non-greed.",
-    "pt": "Como raízes que servem de fundação, no que é prejudicial declaram-se as três que começam com a ganância; e no que é benéfico e indeterminado, declaram-se igualmente as três que começam com o desapego.",
-    "es": "En lo perjudicial, se dice que la tríada que comienza con la codicia son las raíces en el sentido de ser fundamentos; de igual modo, en lo benéfico y lo indeterminado, está la tríada que comienza con la no codicia."
+    "pt": "Como raízes que servem de fundação, no que é prejudicial declaram-se as três que começam com a ganância; e no que é kusala e indeterminado, declaram-se igualmente as três que começam com o desapego.",
+    "es": "En lo perjudicial, se dice que la tríada que comienza con la codicia son las raíces en el sentido de ser fundamentos; de igual modo, en lo kusala y lo indeterminado, está la tríada que comienza con la no codicia."
   },
   {
     "id": 9627,
@@ -2310,7 +2310,7 @@
     "pali": "<b>Cittaṃ</b> visayaggāhaṃ taṃ, pākāpākadato dudhā;</p><p rend=\"gathalast\">Kusalākusalaṃ pubbaṃ, paramabyākataṃ mataṃ.",
     "en": "That mind, which grasps an object, is twofold: resultant and non-resultant. The former is wholesome or unwholesome; the latter is considered indeterminate.",
     "pt": "O citta é aquilo que apreende o objeto; ela é de duas maneiras, de acordo com o fato de produzir maturação ou não. A primeira é habilidosa e akusala, e a outra é considerada indeterminada.",
-    "es": "El citta es la aprehensión del objeto; es de dos tipos según sea resultante o no resultante. La primera es benéfico y no benéfico, la última se conoce como indeterminada."
+    "es": "El citta es la aprehensión del objeto; es de dos tipos según sea resultante o no resultante. La primera es kusala y no kusala, la última se conoce como indeterminada."
   },
   {
     "id": 9655,
@@ -2328,7 +2328,7 @@
     "pali": "Kusalaṃ tattha kāmādibhūmito catudhā siyā;</p><p rend=\"gathalast\">Aṭṭha pañca cattāri ca, cattāri kamato kathaṃ.",
     "en": "Therein, wholesome consciousness, according to the planes beginning with the sense-sphere, may be fourfold. How are they eight, five, four, and four, in due order?",
     "pt": "O estado habilidoso ali é de quatro tipos de acordo com os planos de existência, começando com o plano dos sentidos: oito, cinco, quatro e quatro, respectivamente. Como assim?",
-    "es": "Allí, lo benéfico es de cuatro tipos según los planos como el de los sentidos; son ocho, cinco, cuatro y cuatro respectivamente. ¿Cómo?"
+    "es": "Allí, lo kusala es de cuatro tipos según los planos como el de los sentidos; son ocho, cinco, cuatro y cuatro respectivamente. ¿Cómo?"
   },
   {
     "id": 9657,
@@ -3660,7 +3660,7 @@
     "pali": "Kusalākusalaṃ sabbaṃ, kriyā cāvajjavajjitā;</p><p rend=\"gathalast\">Phalāni pañcapaññāsa, javanāni bhavantime.",
     "en": "All wholesome and unwholesome consciousnesses, functional consciousnesses excluding the advertings, and the supramundane fruit consciousnesses: these fifty-five become impulsions.",
     "pt": "Todos os dhammas kusala e akusala, os funcionais excluindo as advertências, e as fruições; estes cinquenta e cinco são os javanas.",
-    "es": "Toda conciencia benéfica y no benéfica, la funcional exceptuando las advertencias, y los frutos; estos cincuenta y cinco son las impulsiones (javanāni)."
+    "es": "Toda conciencia kusala y no kusala, la funcional exceptuando las advertencias, y los frutos; estos cincuenta y cinco son las impulsiones (javanāni)."
   },
   {
     "id": 9805,
@@ -4055,7 +4055,7 @@
     "paranum": null,
     "pali": "Puññesvādidvayā kāme, rūpapuññamanantakaṃ;</p><p rend=\"gathalast\">Tappādakuttarānantaṃ, bhavaṅgañcāditīraṇaṃ.",
     "en": "From the first two wholesome sense-sphere consciousnesses, form-sphere wholesome consciousness is the immediate successor; that which produces the supramundane is succeeded by it, as are the life-continuum and the initial investigating consciousness.",
-    "pt": "partindo dos dois primeiros sotaques salutares da esfera sensorial, o salutar da esfera da matéria sutil é imediato; o supramundano é imediato àquele que lhe serve de base, assim como o bhavaṅga e a primeira investigação.",
+    "pt": "partindo dos dois primeiros sotaques kusala da esfera sensorial, o kusala da esfera da matéria sutil é imediato; o supramundano é imediato àquele que lhe serve de base, assim como o bhavaṅga e a primeira investigação.",
     "es": "De las conciencias meritorias, las dos primeras en el sentido son seguidas por el mérito de la materia sutil; tras su base sigue lo supremo, y el continuo vital tras la primera investigación."
   },
   {
@@ -4073,7 +4073,7 @@
     "paranum": null,
     "pali": "Dutiyantadvayā tīraṃ, bhavaṅgaṃ tatiyadvayā;</p><p rend=\"gathalast\">Te anantāmalaṃ puññaṃ, majjhattañca mahaggataṃ.",
     "en": "From the last two, investigating consciousness [arises]; from the third pair, the life-continuum. Their immediate successors are the immaculate wholesome, the neutral, and the exalted.",
-    "pt": "partindo do segundo par de dhammas salutares, ocorrem a investigação e o bhavaṅga; partindo do terceiro par, ocorrem o salutar puro imediato e o sublime neutro.",
+    "pt": "partindo do segundo par de dhammas kusala, ocorrem a investigação e o bhavaṅga; partindo do terceiro par, ocorrem o kusala puro imediato e o sublime neutro.",
     "es": "Tras el segundo par final, la investigación y el continuo vital; tras el tercer par, el mérito inmaculado y lo sublime neutral."
   },
   {
@@ -4091,7 +4091,7 @@
     "paranum": null,
     "pali": "Sabbavāre sayañceti, tepaññāsa tisatta ca;</p><p rend=\"gathalast\">Tettiṃsa ca bhavantete, rūpesu pana puññato.",
     "en": "In all instances, and from themselves, these are fifty-three, twenty-one, and thirty-three. In the form-sphere, however, from the wholesome...",
-    "pt": "Em todos os casos, incluindo a si mesmas, estas somam cinquenta e três, trinta e sete e trinta e três mentes, respectivamente; mas partindo dos dhammas salutares da esfera da matéria sutil...",
+    "pt": "Em todos os casos, incluindo a si mesmas, estas somam cinquenta e três, trinta e sete e trinta e três mentes, respectivamente; mas partindo dos dhammas kusala da esfera da matéria sutil...",
     "es": "En todos los casos, estos son cincuenta y tres, treinta y siete y treinta y tres; pero en el reino de la materia sutil, a partir del mérito."
   },
   {
@@ -4109,7 +4109,7 @@
     "paranum": null,
     "pali": "Tappākā ca matiyutta-kāmapākā sayaṃ dasa;</p><p rend=\"gathalast\">Āruppapuññato te ca, sako pāko sayaṃ puna.",
     "en": "Its resultants, the ten knowledge-conjoined sense-sphere resultants, and from itself; and from immaterial wholesome, those same, its own resultant, and again from itself.",
-    "pt": "...surgem os seus próprios resultantes, os resultantes da esfera sensorial associados à sabedoria e a si mesmas, totalizando dez; partindo do salutar imaterial, surgem estes, o seu próprio resultante e a si mesmas novamente.",
+    "pt": "...surgem os seus próprios resultantes, os resultantes da esfera sensorial associados à sabedoria e a si mesmas, totalizando dez; partindo do kusala imaterial, surgem estes, o seu próprio resultante e a si mesmas novamente.",
     "es": "Sus resultantes y los resultantes del sentido asociados con el conocimiento son diez; del mérito inmaterial, ellos y su propio resultante nuevamente."
   },
   {
@@ -4145,7 +4145,7 @@
     "paranum": null,
     "pali": "Lobhamūlekahetūhi, antakāmasubhā viya;</p><p rend=\"gathalast\">Satta dosadvayā kāma-bhavaṅgapekkhavā sayaṃ.",
     "en": "From the one-rooted greed-rooted consciousnesses, as from the final beautiful sense-sphere consciousnesses, seven arise. From the two hatred-rooted consciousnesses, the sense-sphere life-continuum arises, depending, and from itself.",
-    "pt": "partindo das mentes enraizadas na ganância e com uma única causa, ocorrem dhammas semelhantes aos últimos salutares da esfera sensorial; partindo das duas mentes enraizadas na aversão, surgem sete mentes, o bhavaṅga da esfera sensorial com equanimidade e elas mesmas.",
+    "pt": "partindo das mentes enraizadas na ganância e com uma única causa, ocorrem dhammas semelhantes aos últimos kusala da esfera sensorial; partindo das duas mentes enraizadas na aversão, surgem sete mentes, o bhavaṅga da esfera sensorial com equanimidade e elas mesmas.",
     "es": "A partir de las conciencias con una sola raíz de codicia, como las hermosas del reino del deseo al final; siete surgen del par de odio, esperando ellas mismas el bhavaṅga del reino del deseo."
   },
   {
@@ -4703,7 +4703,7 @@
     "paranum": null,
     "pali": "Vitthāropi ca bhūmīsu, ñeyyo kāmasubhāsubhaṃ;</p><p rend=\"gathalast\">Hāsavajjamahetuñca, apāye sattatiṃsime.",
     "en": "The detailed explanation in the planes should also be known. In the woeful states, these thirty-seven arise: the sense-sphere wholesome and unwholesome, excluding the smile-producing and the rootless.",
-    "pt": "A detalhada exposição nos planos também deve ser conhecida: o benéfico e não-benéfico da esfera dos sentidos, e o sem causa excluindo o riso; estes trinta e sete ocorrem nos dhammas de infortúnio.",
+    "pt": "A detalhada exposição nos planos também deve ser conhecida: o kusala e não-kusala da esfera dos sentidos, e o sem causa excluindo o riso; estes trinta e sete ocorrem nos dhammas de infortúnio.",
     "es": "También se debe conocer la expansión en los planos: lo bello y lo no bello de la esfera del deseo; y lo incondicionado (ahetu) excepto la risa; en estos estados de privación hay treinta y siete."
   },
   {
@@ -4865,7 +4865,7 @@
     "paranum": null,
     "pali": "Ariyāpāyavajjesu, caturodipphalādikā;</p><p rend=\"gathalast\">Apāyāruppavajjesu, hāsarūpasubhakriyaṃ.",
     "en": "Excluding the [planes of] noble ones and the states of woe, the four [supramundane consciousnesses] beginning with the fruit; excluding the states of woe and the formless spheres, the laughter-producing, the form-sphere wholesome, and the functional [consciousnesses].",
-    "pt": "Excluindo os nobres e os dhammas de infortúnio, os quatro frutos iniciais, etc.; excluindo os dhammas de infortúnio e os imateriais, o riso, a forma benéfico e a funcional.",
+    "pt": "Excluindo os nobres e os dhammas de infortúnio, os quatro frutos iniciais, etc.; excluindo os dhammas de infortúnio e os imateriais, o riso, a forma kusala e a funcional.",
     "es": "Los cuatro frutos iniciales, etc., en los nobles excepto en los estados de privación; la risa y la acción funcional bella de la forma en los estados excepto la privación y lo inmaterial."
   },
   {
@@ -4883,8 +4883,8 @@
     "paranum": null,
     "pali": "Apāyuddhattayaṃ hitvā, hotākāsasubhakriyaṃ;</p><p rend=\"gathalast\">Tathāpāyuddhadve hitvā, viññāṇakusalakriyaṃ.",
     "en": "Excluding the three [related to] states of woe and restlessness, the wholesome and functional [consciousnesses] of the sphere of infinite space arise; likewise, excluding the two [related to] states of woe and restlessness, the wholesome and functional [consciousnesses] of the sphere of infinite consciousness [arise].",
-    "pt": "Excluindo os dhammas de infortúnio e as três mentes elevadas, ocorre o benéfico e funcional do espaço infinito; da mesma forma, excluindo os dhammas de infortúnio e as duas mentes elevadas, o benéfico e funcional da consciência infinita.",
-    "es": "Abandonando los tres estados superiores de privación, ocurre la acción funcional bella del espacio; asimismo, abandonando los dos superiores, la acción funcional y benéfico de la conciencia."
+    "pt": "Excluindo os dhammas de infortúnio e as três mentes elevadas, ocorre o kusala e funcional do espaço infinito; da mesma forma, excluindo os dhammas de infortúnio e as duas mentes elevadas, o kusala e funcional da consciência infinita.",
+    "es": "Abandonando los tres estados superiores de privación, ocurre la acción funcional bella del espacio; asimismo, abandonando los dos superiores, la acción funcional y kusala de la conciencia."
   },
   {
     "id": 9941,
@@ -4901,7 +4901,7 @@
     "paranum": null,
     "pali": "Bhavaggāpāyavajjesu, ākiñcaññasubhakriyaṃ;</p><p rend=\"gathalast\">Diṭṭhikaṅkhāyutā suddhe, vinā sabbāsu bhūmisu.",
     "en": "Excluding the highest existence and the states of woe, the wholesome and functional [consciousnesses] of the sphere of nothingness [arise]. Those [consciousnesses] associated with wrong view and doubt [arise] in all planes, except for the pure [planes].",
-    "pt": "Excluindo o topo da existência e os dhammas de infortúnio, o benéfico e funcional do nada; as mentes associadas com visões e dúvida ocorrem em todos os planos, exceto nas moradas puras.",
+    "pt": "Excluindo o topo da existência e os dhammas de infortúnio, o kusala e funcional do nada; as mentes associadas com visões e dúvida ocorrem em todos os planos, exceto nas moradas puras.",
     "es": "La acción funcional bella de la nada en todos los planos excepto el punto más alto de la existencia y la privación; los asociados con puntos de vista y duda en los planos puros, excepto en todos los planos."
   },
   {
@@ -4919,7 +4919,7 @@
     "paranum": null,
     "pali": "Amalāni ca tīṇante,</p><p rend=\"gatha2\">Bhavagge ca subhakriyā;</p><p rend=\"gatha3\">Mahākriyā ca hontete,</p><p rend=\"gathalast\">Terasevānapāyisu.",
     "en": "The three pure [fruits] at the end, the wholesome functional [consciousness] in the highest existence, and the great functional [consciousnesses]—these thirteen indeed arise in the planes that are not states of woe.",
-    "pt": "E as três puras no fim, e no topo da existência o benéfico e funcional; e a grande ação; estes treze ocorrem apenas nos dhammas que não são de infortúnio.",
+    "pt": "E as três puras no fim, e no topo da existência o kusala e funcional; e a grande ação; estes treze ocorrem apenas nos dhammas que não são de infortúnio.",
     "es": "Y los tres puros al final, la acción funcional bella en el punto más alto de la existencia; y las grandes acciones funcionales, estas son trece en los estados que no son de privación."
   },
   {
@@ -5153,7 +5153,7 @@
     "paranum": null,
     "pali": "Dosadvayā tadālambaṃ, na sukhikriyato pana;</p><p rend=\"gathalast\">Sabbaṃ subhāsubhe naṭṭhe, tadālambaṇavācato.",
     "en": "Registering consciousness does not arise after the two [consciousnesses rooted in] aversion, nor after the pleasant functional. When all beautiful and ugly [objects] are absent, [it does not arise], according to the teaching on registering.",
-    "pt": "partindo da dupla de aversão, o registro ocorre, mas não partindo da ação agradável; tudo ocorre quando o benéfico e o não-benéfico cessam, de acordo com a declaração sobre o registro.",
+    "pt": "partindo da dupla de aversão, o registro ocorre, mas não partindo da ação agradável; tudo ocorre quando o kusala e o não-kusala cessam, de acordo com a declaração sobre o registro.",
     "es": "El registro del par de odio no proviene de la acción placentera; todo desaparece en lo bello y no bello, según se dice sobre el registro."
   },
   {
@@ -5388,7 +5388,7 @@
     "pali": "Kāmapuññesu paccekaṃ,</p><p rend=\"gatha2\">Jayantāniyatesu hi;</p><p rend=\"gatha3\">Viratīyo dayāmodā,</p><p rend=\"gathalast\">Kāme sātasubhakriye.",
     "en": "Indeed, in the sense-sphere meritorious consciousnesses, the abstinences, compassion, and sympathetic joy arise individually and unfixedly; likewise in the sense-sphere's pleasant, beautiful, functional consciousnesses.",
     "pt": "Nas consciências meritórias da esfera sensorial, individualmente, surgindo de forma não fixa, estão as abstinências, a compaixão e a alegria altruísta, bem como nas ações belas e prazerosas do plano sensorial.",
-    "es": "En los méritos del reino del deseo, surgiendo individualmente como factores no fijos; las abstinencias, la compasión y la alegría apreciativa, en el funcional y el benéfico agradables del reino del deseo."
+    "es": "En los méritos del reino del deseo, surgiendo individualmente como factores no fijos; las abstinencias, la compasión y la alegría apreciativa, en el funcional y el kusala agradables del reino del deseo."
   },
   {
     "id": 9997,
@@ -5406,7 +5406,7 @@
     "pali": "Majjhattepi vadanteke, sahetukasubhakriye;</p><p rend=\"gathalast\">Sukhajjhānepi paccekaṃ, hontiyeva dayāmudā.",
     "en": "Some say they also arise in the neutral, rooted, beautiful, functional consciousnesses. Even in the pleasant jhānas, compassion and sympathetic joy do indeed arise individually.",
     "pt": "Alguns dizem que mesmo na consciência funcional neutra com causa, e individualmente no jhāna prazeroso, a compaixão e a alegria altruísta de fato ocorrem.",
-    "es": "Algunos dicen que también en la ecuanimidad, en lo benéfico y funcional con raíz; en cada jhāna placentero, ciertamente están presentes la compasión y la alegría apreciativa."
+    "es": "Algunos dicen que también en la ecuanimidad, en lo kusala y funcional con raíz; en cada jhāna placentero, ciertamente están presentes la compasión y la alegría apreciativa."
   },
   {
     "id": 9999,
