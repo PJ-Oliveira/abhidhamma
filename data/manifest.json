@@ -55643,6 +55643,154 @@
             ]
           }
         }
+      },
+      {
+        "id": "letters-on-vipassana",
+        "title": "Letters on Vipassanā",
+        "parts": {
+          "texto": {
+            "label": "Text",
+            "files": [
+              "texto__0.json",
+              "texto__1.json",
+              "texto__2.json",
+              "texto__3.json",
+              "texto__4.json",
+              "texto__5.json"
+            ],
+            "toc": [
+              {
+                "id": 4,
+                "rend": "chapter",
+                "text": "Preface",
+                "chunk": 0,
+                "pt": "Prefácio",
+                "es": "Prefacio"
+              },
+              {
+                "id": 7,
+                "rend": "chapter",
+                "text": "Introduction",
+                "chunk": 0,
+                "pt": "Introdução",
+                "es": "Introducción"
+              },
+              {
+                "id": 18,
+                "rend": "chapter",
+                "text": "Letter 1",
+                "chunk": 0,
+                "pt": "Carta 1",
+                "es": "Carta 1"
+              },
+              {
+                "id": 64,
+                "rend": "chapter",
+                "text": "Letter 2",
+                "chunk": 0,
+                "pt": "Carta 2",
+                "es": "Carta 2"
+              },
+              {
+                "id": 119,
+                "rend": "chapter",
+                "text": "Letter 3",
+                "chunk": 1,
+                "pt": "Carta 3",
+                "es": "Carta 3"
+              },
+              {
+                "id": 166,
+                "rend": "chapter",
+                "text": "Letter 4",
+                "chunk": 1,
+                "pt": "Carta 4",
+                "es": "Carta 4"
+              },
+              {
+                "id": 200,
+                "rend": "chapter",
+                "text": "Letter 5",
+                "chunk": 1,
+                "pt": "Carta 5",
+                "es": "Carta 5"
+              },
+              {
+                "id": 231,
+                "rend": "chapter",
+                "text": "Letter 6",
+                "chunk": 2,
+                "pt": "Carta 6",
+                "es": "Carta 6"
+              },
+              {
+                "id": 269,
+                "rend": "chapter",
+                "text": "Letter 7",
+                "chunk": 2,
+                "pt": "Carta 7",
+                "es": "Carta 7"
+              },
+              {
+                "id": 312,
+                "rend": "chapter",
+                "text": "Letter 8",
+                "chunk": 3,
+                "pt": "Carta 8",
+                "es": "Carta 8"
+              },
+              {
+                "id": 356,
+                "rend": "chapter",
+                "text": "Letter 9",
+                "chunk": 3,
+                "pt": "Carta 9",
+                "es": "Carta 9"
+              },
+              {
+                "id": 408,
+                "rend": "chapter",
+                "text": "Letter 10",
+                "chunk": 4,
+                "pt": "Carta 10",
+                "es": "Carta 10"
+              },
+              {
+                "id": 451,
+                "rend": "chapter",
+                "text": "Letter 11",
+                "chunk": 4,
+                "pt": "Carta 11",
+                "es": "Carta 11"
+              },
+              {
+                "id": 515,
+                "rend": "chapter",
+                "text": "Appendix A",
+                "chunk": 5,
+                "pt": "Apêndice A",
+                "es": "Apéndice A"
+              },
+              {
+                "id": 517,
+                "rend": "chapter",
+                "text": "Appendix B",
+                "chunk": 5,
+                "pt": "Apêndice B",
+                "es": "Apéndice B"
+              }
+            ],
+            "chunkStarts": [
+              1,
+              101,
+              201,
+              301,
+              401,
+              501
+            ],
+            "count": 526
+          }
+        }
       }
     ]
   }
