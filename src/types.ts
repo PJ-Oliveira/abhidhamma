@@ -7,6 +7,7 @@ export interface Segment {
   pt: string;
   es: string;
   notes?: string[];
+  notes_es?: string[];
 }
 
 export interface TocEntry {
@@ -31,6 +32,10 @@ export interface WorkEntry {
   title: string;
   parts: Record<string, WorkPart>;
   languages?: ("en" | "pt" | "es")[];
+  /** Contemporary Commentaries only: author name, as printed in the source. */
+  author?: string;
+  /** Contemporary Commentaries only: which emphasis subgroup the work belongs to. */
+  emphasis?: "vipassana" | "abhidhamma";
 }
 
 export interface Manifest {

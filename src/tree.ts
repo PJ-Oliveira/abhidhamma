@@ -29,8 +29,12 @@ export function renderTree(
     groupLi.appendChild(groupTitle);
 
     const workUl = document.createElement("ul");
-    for (const work of works) {
-      workUl.appendChild(buildWorkNode(work, onSelect));
+    if (group === "comentarios") {
+      for (const li of buildCommentaryNodes(works, onSelect)) workUl.appendChild(li);
+    } else {
+      for (const work of works) {
+        workUl.appendChild(buildWorkNode(work, onSelect));
+      }
     }
     groupLi.appendChild(workUl);
     root.appendChild(groupLi);
@@ -60,6 +64,75 @@ export function renderTree(
   }
 
   container.appendChild(root);
+}
+
+const EMPHASIS_ORDER = ["vipassana", "abhidhamma"] as const;
+
+/**
+ * Contemporary Commentaries: Autor → Ênfase (Vipassanā / Abhidhamma) → Obra.
+ * Works without an emphasis sit directly under their author. Works without
+ * an author stay at the top level of the group, so nothing is hidden.
+ */
+function buildCommentaryNodes(works: WorkEntry[], onSelect: SelectHandler): HTMLLIElement[] {
+  const authors: string[] = [];
+  for (const w of works) {
+    if (w.author && !authors.includes(w.author)) authors.push(w.author);
+  }
+
+  const nodes: HTMLLIElement[] = [];
+  for (const author of authors) {
+    const authorWorks = works.filter((w) => w.author === author);
+    const children: HTMLLIElement[] = [];
+    for (const emphasis of EMPHASIS_ORDER) {
+      const subset = authorWorks.filter((w) => w.emphasis === emphasis);
+      if (!subset.length) continue;
+      children.push(
+        buildCollapsibleNode(
+          t(`emphasis_${emphasis}`, settings.uiLang),
+          subset.map((w) => buildWorkNode(w, onSelect))
+        )
+      );
+    }
+    for (const w of authorWorks) {
+      if (!w.emphasis) children.push(buildWorkNode(w, onSelect));
+    }
+    nodes.push(buildCollapsibleNode(author, children));
+  }
+
+  for (const w of works) {
+    if (!w.author) nodes.push(buildWorkNode(w, onSelect));
+  }
+  return nodes;
+}
+
+function buildCollapsibleNode(title: string, children: HTMLLIElement[]): HTMLLIElement {
+  const li = document.createElement("li");
+  const label = document.createElement("div");
+  label.className = "node-label";
+  makeActivatable(label);
+
+  const caret = document.createElement("span");
+  caret.className = "caret";
+  caret.textContent = "▸";
+  label.appendChild(caret);
+
+  const text = document.createElement("span");
+  text.textContent = title;
+  label.appendChild(text);
+
+  const childUl = document.createElement("ul");
+  childUl.style.display = "none";
+  for (const child of children) childUl.appendChild(child);
+
+  label.addEventListener("click", () => {
+    const open = childUl.style.display !== "none";
+    childUl.style.display = open ? "none" : "block";
+    caret.classList.toggle("open", !open);
+  });
+
+  li.appendChild(label);
+  li.appendChild(childUl);
+  return li;
 }
 
 function buildWorkNode(work: WorkEntry, onSelect: SelectHandler): HTMLLIElement {

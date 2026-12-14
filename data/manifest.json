@@ -52431,7 +52431,9 @@
               313
             ]
           }
-        }
+        },
+        "author": "Nina van Gorkom",
+        "emphasis": "vipassana"
       },
       {
         "id": "the-buddhas-path",
@@ -52535,7 +52537,9 @@
             ],
             "count": 328
           }
-        }
+        },
+        "author": "Nina van Gorkom",
+        "emphasis": "vipassana"
       },
       {
         "id": "introduction-to-the-abhidhamma",
@@ -52825,7 +52829,9 @@
             ],
             "count": 95
           }
-        }
+        },
+        "author": "Nina van Gorkom",
+        "emphasis": "abhidhamma"
       },
       {
         "id": "abhidhamma-in-daily-life",
@@ -53277,7 +53283,9 @@
             ],
             "count": 904
           }
-        }
+        },
+        "author": "Nina van Gorkom",
+        "emphasis": "abhidhamma"
       },
       {
         "id": "the-conditionality-of-life",
@@ -53481,7 +53489,9 @@
             ],
             "count": 312
           }
-        }
+        },
+        "author": "Nina van Gorkom",
+        "emphasis": "abhidhamma"
       },
       {
         "id": "the-buddhist-teaching-on-physical-phenomena",
@@ -53603,7 +53613,9 @@
             ],
             "count": 480
           }
-        }
+        },
+        "author": "Nina van Gorkom",
+        "emphasis": "abhidhamma"
       },
       {
         "id": "path-without-ownership",
@@ -53789,7 +53801,9 @@
             ],
             "count": 629
           }
-        }
+        },
+        "author": "Rob Kirkpatrick",
+        "emphasis": "vipassana"
       },
       {
         "id": "lessons-in-abhidhamma",
@@ -54388,7 +54402,9 @@
               1
             ]
           }
-        }
+        },
+        "author": "Bhante Subhūti",
+        "emphasis": "abhidhamma"
       },
       {
         "id": "dhamma-now",
@@ -55019,7 +55035,9 @@
               1
             ]
           }
-        }
+        },
+        "author": "Sarah Procter Abbott",
+        "emphasis": "vipassana"
       },
       {
         "id": "dhamma-now-2",
@@ -55642,7 +55660,9 @@
               1
             ]
           }
-        }
+        },
+        "author": "Sarah Procter Abbott",
+        "emphasis": "vipassana"
       },
       {
         "id": "letters-on-vipassana",
@@ -55790,7 +55810,9 @@
             ],
             "count": 526
           }
-        }
+        },
+        "author": "Nina van Gorkom",
+        "emphasis": "vipassana"
       }
     ]
   }
