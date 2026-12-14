@@ -77,7 +77,8 @@ describe("Synthesis view — four-border panel on canvas (feature request)", () 
     h.add("nb_01");
     const panel = h.q("[data-synth-edge-panel]");
     expect(panel.dataset.cat).toBe("nibbana");
-    expect(panel.closest("[data-synth-viewport]")).not.toBeNull();
+    expect(panel.closest("[data-synth-viewport]")).toBeNull(); // never overlays the blocks
+    expect(panel.previousElementSibling?.matches("[data-synth-viewport]")).toBe(true);
     for (const side of ["top", "right", "bottom", "left"]) {
       expect(panel.querySelector(`[data-edge-row="${side}"]`)).not.toBeNull();
     }
@@ -172,6 +173,10 @@ describe("Synthesis CSS contract (responsiveness + wider canvas)", () => {
     expect(gloss).toContain("-webkit-line-clamp");
     expect(css).toMatch(/\.av-tile-core > \*\s*\{[^}]*flex:\s*0 0 auto/);
   });
+  it("edge panel is in normal flow (never covers the blocks) and the phone inventory list cannot spill out of its card", () => {
+    expect(css).toMatch(/\.av-synth-edge-panel\s*\{[^}]*position:\s*static/);
+    expect(css).toMatch(/@media \(max-width: 980px\)[\s\S]*\.av-synth-catalog-list\s*\{[^}]*min-height:\s*0[^}]*max-height:\s*460px/);
+  });
   it("collapses the edge panel to one column on narrow screens", () => {
     expect(css).toMatch(/@media \(max-width: 700px\)[\s\S]*\.av-synth-edge-panel-grid[\s\S]*minmax\(0, 1fr\)/);
   });
@@ -198,6 +203,24 @@ describe("Synthesis view — spawn slot / board clamping (bug fixes)", () => {
     h.add("ct_01");
     const t = h.progress.placedTiles[0]!;
     expect(t.x).toBeGreaterThan(250);
+  });
+
+  it("auto-fits the zoom on a narrow canvas so a whole block is visible (never below 65%)", () => {
+    const h = new Harness();
+    const vp = h.q("[data-synth-viewport]");
+    Object.defineProperty(vp, "clientWidth", { configurable: true, get: () => 224 });
+    h.q('[data-add-tile="ct_01"]').click();
+    expect(h.q(".av-synth-zoom-lbl").textContent).toBe("88%");
+    // wide canvas: zoom untouched
+    const h2 = new Harness();
+    Object.defineProperty(h2.q("[data-synth-viewport]"), "clientWidth", { configurable: true, get: () => 1200 });
+    h2.q('[data-add-tile="ct_01"]').click();
+    expect(h2.q(".av-synth-zoom-lbl").textContent).toBe("100%");
+    // absurdly narrow: floor at 65%
+    const h3 = new Harness();
+    Object.defineProperty(h3.q("[data-synth-viewport]"), "clientWidth", { configurable: true, get: () => 50 });
+    h3.q('[data-add-tile="ct_01"]').click();
+    expect(h3.q(".av-synth-zoom-lbl").textContent).toBe("65%");
   });
 
   it("clampToBoard keeps tiles inside the board", () => {
@@ -238,6 +261,132 @@ describe("Synthesis view — spawn slot / board clamping (bug fixes)", () => {
     const sat: typeof full = [];
     for (let x = 0; x <= BOARD_WIDTH; x += 100) for (let y = 0; y <= BOARD_HEIGHT; y += 100) sat.push({ instanceId: `s${x}_${y}`, tileId: "ct_01", x, y });
     expect(findFreeSpawnSlot(sat, 10, 10)).toEqual(clampToBoard(10, 10));
+  });
+});
+
+function key(el: Element, k: string, extra: Record<string, unknown> = {}): KeyboardEvent {
+  const e = new KeyboardEvent("keydown", { key: k, bubbles: true, cancelable: true, ...extra });
+  el.dispatchEvent(e);
+  return e;
+}
+
+describe("Synthesis view — keyboard & screen-reader operation (WCAG 2.1.1 / 4.1.2)", () => {
+  let h: Harness;
+  beforeEach(() => {
+    h = new Harness();
+    document.body.appendChild(h.root); // attached, so focus() works
+  });
+
+  it("blocks, inventory cards and the canvas are focusable and labelled", () => {
+    h.add("nb_01");
+    const tile = h.q(".av-tile");
+    expect(tile.tabIndex).toBe(0);
+    expect(tile.getAttribute("role")).toBe("group");
+    expect(tile.getAttribute("aria-label")).toContain("NB-01");
+    expect(h.q("[data-synth-viewport]").getAttribute("role")).toBe("region");
+    expect(h.q("[data-synth-viewport]").tabIndex).toBe(0);
+    expect(h.q("[data-inv-tile-id]").getAttribute("aria-label")).toContain("CK-MK1");
+    expect(h.q(".av-synth-kbd-hint").textContent).toContain("Keyboard");
+  });
+
+  it.each([["pt", "Teclado"], ["es", "Teclado"], ["en", "Keyboard"]] as const)("hint localised (%s)", (l, w) => {
+    h.lang = l;
+    h.draw();
+    expect(h.q(".av-synth-kbd-hint").textContent).toContain(w);
+    h.add("nb_01");
+    expect(h.q(".av-tile").getAttribute("aria-label")).toMatch(/NB-01/);
+  });
+
+  it("arrow keys move the focused block by 24px, Shift by one block, and keep focus", () => {
+    place(h, [{ tileId: "ct_01", x: 600, y: 600 }]);
+    let tile = h.q(".av-tile");
+    tile.focus();
+    expect(key(tile, "ArrowRight").defaultPrevented).toBe(true);
+    expect(h.progress.placedTiles[0]).toMatchObject({ x: 624, y: 600 });
+    tile = h.q(".av-tile");
+    expect(document.activeElement).toBe(tile);
+    key(tile, "ArrowDown");
+    key(h.q(".av-tile"), "ArrowLeft");
+    key(h.q(".av-tile"), "ArrowUp");
+    expect(h.progress.placedTiles[0]).toMatchObject({ x: 600, y: 600 });
+    key(h.q(".av-tile"), "ArrowRight", { shiftKey: true });
+    expect(h.progress.placedTiles[0]).toMatchObject({ x: 600 + TILE_WIDTH, y: 600 });
+    key(h.q(".av-tile"), "ArrowDown", { shiftKey: true });
+    expect(h.progress.placedTiles[0]!.y).toBe(600 + TILE_HEIGHT);
+  });
+
+  it("keyboard can complete a valid bond (Shift+Arrow next to an anchor)", () => {
+    place(h, [
+      { tileId: "ci_01", x: 600, y: 600 },
+      { tileId: "ct_01", x: 600 + TILE_WIDTH + 24, y: 600 },
+    ]);
+    const tile = h.qa(".av-tile")[1]!;
+    key(tile, "ArrowLeft"); // → x = 600 + TILE_WIDTH, snapped
+    expect(h.progress.validBondsFormed).toBe(1);
+    expect(h.root.querySelector(".av-tile-edge.is-bonded")).not.toBeNull();
+  });
+
+  it("Enter / Space select the block and open its panel; Delete / Backspace remove it", () => {
+    place(h, [
+      { tileId: "ct_01", x: 20, y: 20 },
+      { tileId: "ct_02", x: 500, y: 20 },
+    ]);
+    let second = h.qa(".av-tile")[1]!;
+    second.focus();
+    expect(key(second, "Enter").defaultPrevented).toBe(true);
+    expect(h.q("[data-synth-edge-panel]").textContent).toContain("CT-VD");
+    second = h.qa(".av-tile")[1]!;
+    expect(document.activeElement).toBe(second);
+    key(second, " ");
+    key(second, "Delete");
+    expect(h.progress.placedTiles).toHaveLength(1);
+    key(h.q(".av-tile"), "Backspace");
+    expect(h.progress.placedTiles).toHaveLength(0);
+  });
+
+  it("other keys and keys from inner controls are ignored", () => {
+    place(h, [{ tileId: "ct_01", x: 20, y: 20 }]);
+    const n = h.updates.length;
+    const tile = h.q(".av-tile");
+    expect(key(tile, "a").defaultPrevented).toBe(false);
+    key(h.q("[data-remove-instance]"), "ArrowRight"); // bubbles from the × button
+    expect(h.updates.length).toBe(n);
+    // unknown record
+    tile.dataset.instanceId = "ghost";
+    key(tile, "ArrowRight");
+    expect(h.updates.length).toBe(n);
+  });
+
+  it("inventory cards: Enter / Space inspect, other keys and inner button keys do not", () => {
+    const card = h.q('[data-inv-tile-id="ct_05"]');
+    card.focus();
+    expect(key(card, "Enter").defaultPrevented).toBe(true);
+    expect(h.q(".av-synth-inspector").textContent).toContain("CT-EK");
+    expect(document.activeElement?.getAttribute("data-inv-tile-id")).toBe("ct_05");
+    key(h.q('[data-inv-tile-id="ct_06"]'), " ");
+    expect(h.q(".av-synth-inspector").textContent).toContain("CT-JV");
+    expect(key(h.q('[data-inv-tile-id="ct_07"]'), "x").defaultPrevented).toBe(false);
+    key(h.q('[data-inv-tile-id="ct_07"] [data-add-tile]'), "Enter");
+    expect(h.progress.placedTiles).toHaveLength(0);
+  });
+
+  it("arrow keys pan the focused canvas; ignored from children or other keys", () => {
+    const vp = h.q("[data-synth-viewport]");
+    key(vp, "ArrowLeft");
+    key(vp, "ArrowUp");
+    expect(h.q("[data-synth-board]").style.transform).toContain("translate(84px, 84px)");
+    key(vp, "ArrowRight");
+    key(vp, "ArrowDown");
+    expect(h.q("[data-synth-board]").style.transform).toContain("translate(24px, 24px)");
+    expect(key(vp, "x").defaultPrevented).toBe(false);
+    place(h, [{ tileId: "ct_01", x: 20, y: 20 }]);
+    key(h.q(".av-tile"), "ArrowLeft"); // from a child: moves the block, not the view
+    expect(h.q("[data-synth-board]").style.transform).toContain("translate(24px, 24px)");
+  });
+
+  it("focus rings are defined in CSS", () => {
+    const css = readFileSync("css/style.css", "utf-8");
+    expect(css).toMatch(/\.av-tile:focus-visible[\s\S]*?outline:\s*3px/);
   });
 });
 

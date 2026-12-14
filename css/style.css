@@ -6220,7 +6220,7 @@ progress.mnem-progress-bar::-moz-progress-bar {
 .av-tile-core {
   grid-column: 2;
   grid-row: 2;
-  padding: 4px 6px;
+  padding: 3px 6px;
   display: flex;
   flex-direction: column;
   gap: 1px;
@@ -6249,8 +6249,8 @@ progress.mnem-progress-bar::-moz-progress-bar {
   letter-spacing: 0.03em;
 }
 .av-tile-remove {
-  width: 18px;
-  height: 18px;
+  width: 24px;
+  height: 24px;
   border: none;
   border-radius: 4px;
   background: transparent;
@@ -6266,7 +6266,7 @@ progress.mnem-progress-bar::-moz-progress-bar {
 }
 .av-tile-pali {
   font-family: "Gentium Book Plus", Georgia, serif;
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   font-weight: 700;
   color: #3a1610;
   line-height: 1.16;
@@ -6277,12 +6277,12 @@ progress.mnem-progress-bar::-moz-progress-bar {
   overflow-wrap: anywhere;
 }
 .av-tile-gloss {
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   font-weight: 600;
   color: #4f3d2f;
-  line-height: 1.16;
+  line-height: 1.12;
   display: -webkit-box;
-  -webkit-line-clamp: 4;
+  -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
   overflow-wrap: anywhere;
@@ -6290,13 +6290,7 @@ progress.mnem-progress-bar::-moz-progress-bar {
 
 /* ── On-canvas four-border detail panel (full, untruncated text) ─────────── */
 .av-synth-edge-panel {
-  position: absolute;
-  left: 10px;
-  right: 10px;
-  bottom: 10px;
-  max-height: 46%;
-  overflow-y: auto;
-  z-index: 40;
+  position: static;
   padding: 10px 12px;
   border-radius: 10px;
   border: 1px solid #c9b79d;
@@ -6321,6 +6315,7 @@ progress.mnem-progress-bar::-moz-progress-bar {
   margin-bottom: 6px;
 }
 .av-synth-edge-panel-toggle {
+  min-height: 24px;
   margin-left: auto;
   border: 1px solid #c9b79d;
   background: #f5efe4;
@@ -6331,10 +6326,7 @@ progress.mnem-progress-bar::-moz-progress-bar {
   cursor: pointer;
 }
 .av-synth-edge-panel-toggle.is-collapsed {
-  position: absolute;
-  left: 10px;
-  bottom: 10px;
-  z-index: 40;
+  align-self: flex-start;
   margin: 0;
   padding: 5px 11px;
   box-shadow: 0 3px 10px rgba(44, 32, 24, 0.18);
@@ -6357,6 +6349,19 @@ progress.mnem-progress-bar::-moz-progress-bar {
 .av-edge-row dd {
   margin: 0;
   color: #3d2f23;
+}
+.av-synth-kbd-hint {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: #6b5848;
+  overflow-wrap: anywhere;
+}
+.av-tile:focus-visible,
+.av-inv-tile:focus-visible,
+.av-synth-viewport:focus-visible {
+  outline: 3px solid #1a56c4;
+  outline-offset: 2px;
 }
 .av-synth-insp-title {
   font-size: 0.74rem;
@@ -6503,6 +6508,7 @@ progress.mnem-progress-bar::-moz-progress-bar {
   gap: 6px;
 }
 .av-inv-add-btn {
+  min-height: 24px;
   padding: 3px 8px;
   border-radius: 6px;
   border: 1px solid #cbb69a;
@@ -6544,16 +6550,25 @@ progress.mnem-progress-bar::-moz-progress-bar {
     height: 480px;
   }
   .av-synth-inventory-pane {
-    max-height: 520px;
+    max-height: none;
+  }
+  .av-synth-catalog-list {
+    flex: 0 0 auto;
+    min-height: 0;
+    max-height: 460px;
+  }
+}
+
+/* Touch: let a vertical swipe over empty canvas scroll the page (blocks keep touch-action:none to be draggable). */
+@media (pointer: coarse) {
+  .av-synth-viewport {
+    touch-action: pan-y;
   }
 }
 
 @media (max-width: 700px) {
   .av-synth-edge-panel-grid {
     grid-template-columns: minmax(0, 1fr);
-  }
-  .av-synth-edge-panel {
-    max-height: 55%;
   }
 }
 
@@ -6565,4 +6580,118 @@ progress.mnem-progress-bar::-moz-progress-bar {
   .av-synth-viewport {
     height: 380px;
   }
+}
+
+/* ── Synthesis: mode switch + challenge mode ─────────────────────────────── */
+.av-synth-modes,
+.av-ch-kinds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.av-synth-modes .av-btn,
+.av-ch-kinds .av-btn {
+  transition: none;
+}
+.av-synth-modes .av-btn.is-active,
+.av-synth-modes .av-btn.is-active:hover,
+.av-ch-kinds .av-btn.is-active,
+.av-ch-kinds .av-btn.is-active:hover {
+  background: #4c1710;
+  color: #fff;
+  border-color: #4c1710;
+}
+.av-ch {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #fffdf9;
+  border: 1px solid #dfd2be;
+  border-radius: 14px;
+  padding: 14px;
+  min-width: 0;
+}
+.av-ch-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.av-ch-title {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #4c1710;
+  overflow-wrap: anywhere;
+}
+.av-ch-help {
+  margin: 0;
+  font-size: 0.86rem;
+  color: #614e3f;
+  overflow-wrap: anywhere;
+}
+.av-ch-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 8px;
+  padding: 10px 12px;
+  border: 1px solid #d9c8b0;
+  border-left-width: 4px;
+  border-radius: 10px;
+  background: #faf5ec;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.av-ch-card[data-cat="citta"] { border-left-color: #8b1a1a; }
+.av-ch-card[data-cat="cetasika"] { border-left-color: #b26a00; }
+.av-ch-card[data-cat="rupa"] { border-left-color: #1d5f8a; }
+.av-ch-card[data-cat="nibbana"] { border-left-color: #6a1b9a; }
+.av-ch-gloss { color: #5b4839; font-size: 0.84rem; }
+.av-ch-edge { flex: 1 1 100%; font-size: 0.82rem; line-height: 1.4; }
+.av-ch-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 10px;
+  align-items: stretch;
+}
+.av-ch-touch {
+  align-self: center;
+  font-weight: 700;
+  color: #7a6350;
+}
+.av-ch-options {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 8px;
+}
+.av-ch-option {
+  border: 1px solid #dfd2be;
+  border-radius: 10px;
+  padding: 8px 10px;
+  background: #fff;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.av-ch-option label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  min-height: 24px;
+  cursor: pointer;
+}
+.av-ch-option input[type="checkbox"] { width: 20px; height: 20px; }
+.av-ch-option.is-right { border-color: #81c784; background: #f1f8f1; }
+.av-ch-option.is-wrong { border-color: #e59898; background: #fdf3f3; }
+.av-ch-mark { display: block; font-weight: 700; font-size: 0.82rem; margin-top: 4px; }
+.av-ch-why { display: block; font-size: 0.8rem; line-height: 1.4; color: #4d3b2c; margin-top: 2px; }
+.av-ch-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+@media (max-width: 700px) {
+  .av-ch-pair { grid-template-columns: minmax(0, 1fr); }
+  .av-ch-touch { justify-self: center; }
 }

@@ -1,12 +1,12 @@
-import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=ef96dacb";
-import { AvataraGameView } from "./game-view.js?v=ef96dacb";
-import { getAvataraStrings } from "./i18n.js?v=ef96dacb";
-import { avataraDatasetLoader } from "./loader.js?v=ef96dacb";
-import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=ef96dacb";
-import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=ef96dacb";
-import { AvataraStudyView } from "./study-view.js?v=ef96dacb";
-import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=ef96dacb";
-import { AvataraSynthesisView } from "./synthesis-view.js?v=ef96dacb";
+import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=10e040af";
+import { AvataraGameView } from "./game-view.js?v=10e040af";
+import { getAvataraStrings } from "./i18n.js?v=10e040af";
+import { avataraDatasetLoader } from "./loader.js?v=10e040af";
+import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=10e040af";
+import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=10e040af";
+import { AvataraStudyView } from "./study-view.js?v=10e040af";
+import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=10e040af";
+import { AvataraSynthesisView } from "./synthesis-view.js?v=10e040af";
 function esc(s) {
     if (!s)
         return "";
