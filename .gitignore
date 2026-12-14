@@ -13,3 +13,5 @@ scripts/.en_pt_es_cache.json
 coverage/
 .codegraph/
 
+test-results/
+playwright-report/

@@ -7,7 +7,7 @@ Scope: `src/abhidhammavatara/synthesis-{view,engine,catalog,catalog-dhammas,type
 
 | Request | Change |
 |---|---|
-| See Lakkhaṇa / Rasa / Paccupaṭṭhāna / Padaṭṭhāna of a block while it is on the canvas | New **four-border panel** docked inside the canvas viewport (`[data-synth-edge-panel]`). Appears when the selected block is on the board, shows the four borders with full, untruncated text in pt/en/es, plus gloss + sabhāva-lakkhaṇa. Collapsible (`Hide` / `Show four borders`). Click a block to switch the panel to it. |
+| See Lakkhaṇa / Rasa / Paccupaṭṭhāna / Padaṭṭhāna of a block while it is on the canvas | New **four-border panel** placed directly under the canvas, in normal flow so it never covers a block (`[data-synth-edge-panel]`). Appears when the selected block is on the board, shows the four borders with full, untruncated text in pt/en/es, plus gloss + sabhāva-lakkhaṇa. Collapsible (`Hide` / `Show four borders`). Click a block to switch the panel to it. |
 | Words cut off inside the Nibbāna block | Tile core no longer flex-shrinks (children were squeezed so lines were clipped half-way). Gloss wraps up to 4 lines instead of a one-line ellipsis; the low-priority sabhāva line moved to the panel/tooltip. Edge strips 22→26 px / 22→24 px. Full edge text stays in `title` + panel. |
 | Canvas bigger to the left | `.av-workspace.is-wide` was capped at 1400 px and centred (dead gutters on wide screens) → `max-width: none`, 10 px left padding. Inventory column is fluid (`clamp(300px, 24vw, 380px)`), viewport height fluid (`clamp(540px, 72vh, 760px)`). |
 
@@ -34,3 +34,42 @@ Scope: `src/abhidhammavatara/synthesis-{view,engine,catalog,catalog-dhammas,type
 
 Coverage of the five `synthesis-*.ts` files: **100 % statements / lines / functions** and 100 % branches.
 Run: `npx vitest run tests/unit/abhidhammavatara_synthesis*.test.ts --coverage --coverage.include='src/abhidhammavatara/synthesis-*.ts'`
+
+## Real-app responsive run (Playwright against the served app, Abhi-Avatāra → Synthesis)
+
+4 blocks placed (Nibbāna, Mahākusala 1, Phassa, Pathavīdhātu) at: Galaxy A06 5G 360×800, phone landscape 800×360, iPad 820×1180, notebook 1366×768, MacBook 1440×900, desktop 1920×1080.
+Checks per size: no horizontal page overflow, all 4 edge strips of every block rendered, no block core clipped, panel lists Top/Right/Bottom/Left with Lakkhaṇa/Rasa/Paccupaṭṭhāna/Padaṭṭhāna, panel not overlapping the canvas → all passed.
+
+Found in that run and fixed:
+* On phones the overlay panel covered the blocks' bottom borders → panel moved out of the canvas (normal flow).
+* On ≤980 px the inventory list spilled out of its card (min-height 240 inside a capped pane) → list gets its own `max-height: 460px`, pane uncapped.
+
+## Phase 2 — real-browser suite, accessibility, touch (`tests/browser/synthesis.spec.ts`)
+
+Run: `npm run test:browser` (Chromium) · `BROWSERS=all npm run test:browser` (adds Firefox + WebKit, needs
+`npx playwright install firefox webkit` — the download hosts are blocked in the cloud sandbox, so those two
+projects are configured but **not yet executed**). Visual baselines: `tests/browser/__screenshots__/<platform>/`
+(Linux/Chromium generated here; regenerate on macOS with `npm run test:browser -- --update-snapshots`).
+
+Matrix: 8 viewports (320, Galaxy A06 360, 412, 768, 1024, 1366, MacBook 1440, 1920) × 3 languages — no page overflow,
+4 non-empty edge strips per block, first block fully inside the canvas, no clipped block text, panel in flow under the
+canvas, translated labels, no panel overflow; WCAG 2.5.8 target size; axe (WCAG 2.1 A/AA) per language; real mouse
+drag-and-drop, bond, repulsion, pan, zoom clamp, centre; keyboard-only flows; reload persistence; CDP touch swipe.
+
+Found and fixed in this phase
+* **Blocks were not operable by keyboard / invisible to assistive tech** → blocks, inventory cards and the canvas are focusable with labels; Arrow = move 24 px, Shift+Arrow = one block (can complete a bond), Enter/Space = show borders, Delete/Backspace = remove; arrows on the canvas pan; visible focus ring; hint line in pt/en/es.
+* **Touch swipes over the canvas could not scroll the page** (`touch-action: none`) → `pan-y` on coarse pointers; blocks stay draggable.
+* **First block did not fit a 320 px phone canvas** → `+ Canvas` auto-fits zoom (min 65 %).
+* **Tap targets under 24 px** (remove ×, Hide, + Canvas) → 24 px minimum.
+* Clipped text in dense blocks after the larger × → tuned gloss/pali clamps.
+
+## Phase 3 — Challenge mode (learning games, step 2 of the study plan)
+
+New `Study mode` switch on the Synthesis tab: **Free canvas | Challenge mode**.
+* `synthesis-challenge.ts` (engine) + `synthesis-challenge-view.ts` (UI). All answer keys are computed by the same
+  `evaluateEdgeCompatibility` that judges the canvas, so quiz and doctrine can never disagree.
+* **Concomitance (sampayoga, Ch. 2–3):** a random citta of the 89; tick which of 8 cetasikas can co-arise. Per-option explanation from the engine; score 100 = perfect, wrong picks cancel right ones.
+* **Border match (Ch. 3, 10, 11):** two touching borders (Pāli label shown) → compatible or not; verdict + rule explained. Balanced ≈50/50, covers ≥7 of the 13 rule codes incl. Nibbāna and nāma × rūpa.
+* Session score / streak / best streak / answered. **Not persisted yet** (kept in memory) — persisting would need a storage-schema change.
+* Tests: `abhidhammavatara_synthesis_challenge.test.ts` (400/500-seed invariants, scoring, degenerate RNG, view flows in pt/en/es) and 3 languages × 8 sizes + axe + keyboard in the Playwright suite. All 5+2 `synthesis-*.ts` files at 100 %.
+* Found while building: mode-switch buttons measured mid-transition by axe (contrast) → `transition: none`, explicit `.is-active:hover`.
