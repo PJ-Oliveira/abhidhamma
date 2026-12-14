@@ -103,10 +103,16 @@ A aba "Combinatória" (desafio, classificação rápida, 170 realidades) cobre o
 * **Recall dos 4 critérios das 170 realidades** (aba Versos, seção "Quatro critérios"): 680 itens, cada um com escolha (aprender) e depois digitação do termo em Pāli; mesmo agendamento dos versos.
 * **Checkpoints A (capítulos 1–13) e B (tratado completo):** liberados quando 90% da faixa está no exercício 3 ou acima; a prova tem 10 questões e passa com 90%. O resultado fica salvo.
 
-* **Fila intercalada por pares confundíveis.** Cada resposta errada de significado (verso) ou de critério (escolha entre termos) registra o par de itens trocados. A fila diária e a sessão de critérios não colocam dois itens confundíveis em sequência quando a ordem permite.
+* **Fila intercalada por pares confundíveis.** Cada resposta errada registra o par de itens trocados:
+  * escolha de significado (verso) e escolha entre critérios: o par é o item pedido e o escolhido;
+  * lacuna: a palavra errada pertence a outro verso do mesmo capítulo;
+  * digitado: pelo menos três palavras contíguas pertencem a outro verso.
+
+  A fila diária, a sessão de critérios, a prova de chefe e os checkpoints não colocam dois itens confundíveis em sequência quando a ordem permite.
 * **Cartões SRS no mesmo agendador da Missão.** Cada cartão agora tem um `level` na escada de 0 a 5. Mapeamento: 1 (de novo) falha no exercício 3; 2 (difícil) passa no 2; 3 (bom) passa no 4; 4 (fácil) passa no 5. Um cartão é dominado no nível 5 com intervalo de pelo menos 14 dias (antes: intervalo de 6 dias em fase de revisão). Cartões antigos sem `level` começam no nível 0.
 
 **Ainda falta (não implementado):**
+* **Cobertura dos módulos de interface do Estudo.** `game-view.ts`, `ui.ts`, `loader.ts`, `study-view.ts` e `game-engine.ts` ainda não estão em 100%. `storage.ts` e `study-engine.ts` estão em 100%.
 * **Revisão do Pāli dos 1.416 versos** por quem conhece o tratado. A extração é automática; isto não se resolve no código. Verificações automáticas não substituem essa revisão.
 * **Firefox e WebKit** e **toque em aparelho real.** Neste ambiente os navegadores não baixam e não há aparelho. Na sua máquina: `npx playwright install firefox webkit` e depois `BROWSERS=all npm run test:browser`. As capturas de referência podem precisar de `--update-snapshots` no macOS.
 
