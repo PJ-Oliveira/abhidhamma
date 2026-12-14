@@ -1,6 +1,6 @@
-import { t } from "./i18n.js?v=a16ac678";
-import { settings } from "./state.js?v=a16ac678";
-import { createLogger } from "./logger.js?v=a16ac678";
+import { t } from "./i18n.js?v=34534161";
+import { settings } from "./state.js?v=34534161";
+import { createLogger } from "./logger.js?v=34534161";
 function localDayString(ms) {
     const d = new Date(ms);
     return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;

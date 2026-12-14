@@ -1,4 +1,4 @@
-import { Niggahatthana } from './kathavatthu.js?v=a16ac678';
+import { Niggahatthana } from './kathavatthu.js?v=34534161';
 export const AtthakathaOntology = {
     'puggala': {
         school: 'Puggalavāda (Vajjiputtakas / Sammitīyas)',

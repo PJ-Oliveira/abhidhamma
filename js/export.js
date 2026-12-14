@@ -1,6 +1,6 @@
-import { t } from "./i18n.js?v=a16ac678";
-import { settings } from "./state.js?v=a16ac678";
-import { createLogger } from "./logger.js?v=a16ac678";
+import { t } from "./i18n.js?v=34534161";
+import { settings } from "./state.js?v=34534161";
+import { createLogger } from "./logger.js?v=34534161";
 const log = createLogger("export");
 let glossaryData = null;
 async function loadGlossary() {
@@ -270,7 +270,7 @@ const WORK_AUTHORS = {
     "abhidhamma-in-daily-life": "Nina van Gorkom",
     "the-conditionality-of-life": "Nina van Gorkom",
     "the-buddhist-teaching-on-physical-phenomena": "Nina van Gorkom",
-    "path-without-ownership": "Rob Kirkpatrick",
+    "path-without-ownership": "Robert Kirkpatrick",
     "lessons-in-abhidhamma": "Bhikkhu Subhūti",
     "dhamma-now": "Sarah Procter Abbott",
     "dhamma-now-2": "Sarah Procter Abbott",
