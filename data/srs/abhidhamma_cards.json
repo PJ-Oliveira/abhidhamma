@@ -11533,7 +11533,7 @@
         "es": "¿Cómo se distinguen Sopādisesa-nibbānadhātu y Anupādisesa-nibbānadhātu siendo Nibbāna intrínsecamente único?"
       },
       "answer": {
-        "pt": "Nibbāna é uno em sua natureza intrínseca (sabhāva), mas designado duplamente segundo o contexto dos agregados: (1) Sopādisesa-nibbānadhātu (com resíduo de combustíveis/agregados): a extinção total dos kilesas alcançada pelo Arahat ainda vivo; (2) Anupādisesa-nibbānadhātu (sem resíduo): a cessação definitiva dos cinco agregados no Parinibbāna sem futuro renascimento.",
+        "pt": "Nibbāna é uno em sua natureza intrínseca (sabhāva), mas designado duplamente segundo o contexto dos agregados: (1) Sopādisesa-nibbānadhātu (com resíduo de combustíveis/agregados): a extinção total das kilesas alcançada pelo Arahat ainda vivo; (2) Anupādisesa-nibbānadhātu (sem resíduo): a cessação definitiva dos cinco agregados no Parinibbāna sem futuro renascimento.",
         "en": "Nibbāna is single in intrinsic nature, designated twofold by aggregate-status: (1) Sopādisesa (with residue of aggregates): complete extinction of defilements while the Arahat lives; (2) Anupādisesa (without residue): final cessation of the five aggregates at Parinibbāna with no future rebirth.",
         "es": "Nibbāna es único en su naturaleza intrínseca, designado doblemente: (1) Sopādisesa (con residuo de agregados en vida del Arahat); (2) Anupādisesa (sin residuo al cesar los cinco agregados en el Parinibbāna)."
       },
@@ -11628,7 +11628,7 @@
       "categoryLabel": {
         "pt": "Akusala-saṅgaha · Impurezas",
         "en": "Akusala-saṅgaha · Taints & Floods",
-        "es": "Akusala-saṅgaha · Contaminaciones"
+        "es": "Akusala-saṅgaha · Kilesas"
       },
       "prompt": {
         "pt": "Quais são os 4 Āsavas (impurezas/fermentações), idênticos em conteúdo aos 4 Oghas (torrentes) e 4 Yogas (jugos), e quais cetasikas os constituem?",
@@ -11937,7 +11937,7 @@
         "es": "Ignorancia de las Cuatro Nobles Verdades, pasado/futuro y originación dependiente (el cetasika moha)."
       },
       "mechanics": {
-        "pt": "Pertence à Kilesa-vaṭṭa (roda dos kilesas) e ao período passado; condiciona Saṅkhārā.",
+        "pt": "Pertence à Kilesa-vaṭṭa (roda das kilesas) e ao período passado; condiciona Saṅkhārā.",
         "en": "Belongs to Kilesa-vaṭṭa (round of defilements) in the past period; conditions Saṅkhārā.",
         "es": "Pertenece a Kilesa-vaṭṭa (rueda de kilesas) en el pasado; condiciona Saṅkhārā."
       },
@@ -12245,7 +12245,7 @@
         "es": "Taṇhā (cetasika lobha) dirigida a los 6 objetos en 3 modos (sensual, existencia, no-existencia)."
       },
       "mechanics": {
-        "pt": "Reabre a Kilesa-vaṭṭa (roda dos kilesas) no período presente, condicionando Upādāna.",
+        "pt": "Reabre a Kilesa-vaṭṭa (roda das kilesas) no período presente, condicionando Upādāna.",
         "en": "Re-opens Kilesa-vaṭṭa (defilements) in the present period, conditioning Upādāna.",
         "es": "Reabre la Kilesa-vaṭṭa en el período presente, condicionando Upādāna."
       },
@@ -15659,7 +15659,7 @@
       "answer": {
         "pt": "Todos são o MESMO cetasika único: Lobha. Recebem nomes conforme o papel/intensidade: Lobha (raiz/cobiça geral), Rāga (paixão que tinge a mente), Taṇhā (no Paṭiccasamuppāda), Kāmāsava (fluxo) e Kāmupādāna (upādāna agarrado aos prazeres).",
         "en": "All are the SINGLE cetasika Lobha. They take different names by role/intensity: Lobha (root/general greed), Rāga (lust dyeing the mind), Taṇhā (craving/thirst in Paṭiccasamuppāda), Kāmāsava (taint), and Kāmupādāna (clinging to sense-pleasures).",
-        "es": "Todos son el ÚNICO cetasika Lobha. Reciben distintos nombres según rol/intensidad: Lobha (raíz/codicia general), Rāga (pasión que tiñe la mente), Taṇhā (en Paṭiccasamuppāda), Kāmāsava (contaminación) y Kāmupādāna (upādāna sensual)."
+        "es": "Todos son el ÚNICO cetasika Lobha. Reciben distintos nombres según rol/intensidad: Lobha (raíz/codicia general), Rāga (pasión que tiñe la mente), Taṇhā (en Paṭiccasamuppāda), Kāmāsava (kilesa) y Kāmupādāna (upādāna sensual)."
       },
       "source": {
         "as": "VII.2",
