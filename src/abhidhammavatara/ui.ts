@@ -13,6 +13,9 @@ import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-e
 import { AvataraStudyView } from "./study-view.js";
 import { createEmptySynthesisProgress } from "./synthesis-engine.js";
 import { AvataraSynthesisView } from "./synthesis-view.js";
+import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js";
+import type { VerseItem } from "./verse-quest-types.js";
+import { AvataraVerseQuestView } from "./verse-quest-view.js";
 import type {
   AvataraDataset,
   AvataraLang,
@@ -43,6 +46,9 @@ export class AbhidhammavataraUI {
   private readonly studyView = new AvataraStudyView();
   private readonly gameView = new AvataraGameView();
   private readonly synthesisView = new AvataraSynthesisView();
+  private readonly verseQuestView = new AvataraVerseQuestView();
+  private verseBank: readonly VerseItem[] | null = null;
+  private verseBankState: "idle" | "loading" | "failed" = "idle";
   private readonly onRouteTabChange: ((tab: AvataraSectionTab) => void) | undefined;
 
   private lang: AvataraLang;
@@ -83,6 +89,7 @@ export class AbhidhammavataraUI {
 
   public setTab(tab: AvataraSectionTab, notifyRoute: boolean = false): void {
     this.activeTab = tab;
+    if (tab === "quest" && this.verseBankState === "failed") this.verseBankState = "idle"; // visiting the tab retries
     if (notifyRoute) {
       this.onRouteTabChange?.(tab);
     }
@@ -122,6 +129,31 @@ export class AbhidhammavataraUI {
     this.progress = next;
     void this.store.save(next);
     this.render();
+  }
+
+  /** Saves without re-rendering: the quest view keeps its own session state and draws itself. */
+  private persistQuiet(next: AvataraProgressSnapshot): void {
+    this.progress = next;
+    void this.store.save(next);
+  }
+
+  private ensureVerseBank(): void {
+    if (this.verseBank || this.verseBankState !== "idle") return;
+    this.verseBankState = "loading";
+    void fetch("./data/srs/abhidhammavatara_verses.json")
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error("http"))))
+      .then((raw: unknown) => {
+        const bank = parseVerseBank(raw);
+        if (!bank) throw new Error("schema");
+        this.verseBank = bank;
+        this.verseBankState = "idle";
+      })
+      .catch(() => {
+        this.verseBankState = "failed";
+      })
+      .finally(() => {
+        if (this.activeTab === "quest") this.render();
+      });
   }
 
   public render(): void {
@@ -191,6 +223,9 @@ export class AbhidhammavataraUI {
           <button type="button" role="tab" class="av-tab-btn${this.activeTab === "game" ? " active" : ""}" aria-selected="${this.activeTab === "game" ? "true" : "false"}" data-av-tab="game">
             🎮 ${esc(s.tabGame)}
           </button>
+          <button type="button" role="tab" class="av-tab-btn${this.activeTab === "quest" ? " active" : ""}" aria-selected="${this.activeTab === "quest" ? "true" : "false"}" data-av-tab="quest">
+            🏆 ${esc(s.tabQuest)}
+          </button>
           <button type="button" role="tab" class="av-tab-btn${this.activeTab === "synthesis" ? " active" : ""}" aria-selected="${this.activeTab === "synthesis" ? "true" : "false"}" data-av-tab="synthesis">
             🧩 ${esc(s.tabSynthesis)}
           </button>
@@ -206,7 +241,7 @@ export class AbhidhammavataraUI {
       btn.addEventListener("click", () => {
         const raw = btn.dataset.avTab;
         const nextTab: AvataraSectionTab =
-          raw === "game" ? "game" : raw === "synthesis" ? "synthesis" : "study";
+          raw === "game" ? "game" : raw === "synthesis" ? "synthesis" : raw === "quest" ? "quest" : "study";
         this.statusToast = null;
         this.setTab(nextTab, true);
       });
@@ -258,6 +293,17 @@ export class AbhidhammavataraUI {
           void this.store.save(next);
         },
       });
+    } else if (this.activeTab === "quest") {
+      this.ensureVerseBank();
+      const labels: Record<number, string> = {};
+      for (const ch of dataset.chapters) labels[ch.chapter] = `${ch.chapter}. ${ch.paliSubhead}`;
+      this.verseQuestView.render(
+        bodyMount,
+        this.progress.verseQuest ?? createEmptyVerseQuest(),
+        this.lang,
+        { onUpdate: (next) => this.persistQuiet({ ...this.progress, verseQuest: next }) },
+        { bank: this.verseBank, loadFailed: this.verseBankState === "failed", chapterLabels: labels }
+      );
     } else {
       const synthState = this.progress.synthesis ?? createEmptySynthesisProgress();
       this.synthesisView.render(bodyMount, synthState, this.lang, {

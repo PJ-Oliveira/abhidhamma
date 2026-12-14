@@ -1,5 +1,6 @@
 import type { UiLang } from "../types.js";
 import type { AvataraSynthesisProgress } from "./synthesis-types.js";
+import type { VerseQuestProgress } from "./verse-quest-types.js";
 
 export type AvataraLang = UiLang;
 
@@ -13,7 +14,7 @@ export type CommentaryLayer = "mula" | "purana_tika" | "abhinava_tika";
 
 export type AvataraGameMode = "gatha_forge" | "ekavidhadi_matrix" | "codana_arena" | "lakkhana_upama";
 
-export type AvataraSectionTab = "study" | "game" | "synthesis";
+export type AvataraSectionTab = "study" | "game" | "synthesis" | "quest";
 
 export interface CorpusExcerpt {
   readonly segId: number;
@@ -172,7 +173,10 @@ export type AvataraCardPhase = "new" | "learning" | "review" | "relearning";
 export interface AvataraSrsCardState {
   readonly cardId: string;
   readonly phase: AvataraCardPhase;
+  /** Exercise level on the shared ladder (0–5), the same scheduler used by the verse quest. */
+  readonly level: number;
   readonly intervalDays: number;
+  /** Kept for data compatibility; the ladder decides the interval now. */
   readonly easeFactor: number;
   readonly reps: number;
   readonly lapses: number;
@@ -245,6 +249,7 @@ export interface AvataraProgressSnapshot {
   readonly notes: Readonly<Record<string, ExegeticalNote>>;
   readonly game: AvataraGameProgress;
   readonly synthesis?: AvataraSynthesisProgress;
+  readonly verseQuest?: VerseQuestProgress;
 }
 
 export interface AvataraProgressMetaMirror {

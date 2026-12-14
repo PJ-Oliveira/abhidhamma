@@ -1,7 +1,4 @@
-const DAY_MS = 86_400_000;
-const LEARNING_STEP_MS = 10 * 60_000;
-const MASTERED_INTERVAL_DAYS = 6;
-const MAX_INTERVAL_DAYS = 180;
+import { applyVerseOutcome, MASTERED_INTERVAL_DAYS } from "./verse-quest-engine.js?v=83881182";
 export function localDayString(ms) {
     const d = new Date(ms);
     const y = d.getFullYear();
@@ -17,65 +14,47 @@ function previousLocalDayString(ms) {
 export function isCardMastered(state) {
     if (!state)
         return false;
-    return state.phase === "review" && state.intervalDays >= MASTERED_INTERVAL_DAYS;
+    return state.level >= 5 && state.intervalDays >= MASTERED_INTERVAL_DAYS;
 }
 export function isCardDue(state, now = Date.now()) {
     if (!state)
         return true;
     return state.dueAt <= now;
 }
+const RATING_TO_LADDER = {
+    1: { level: 3, passed: false },
+    2: { level: 2, passed: true },
+    3: { level: 4, passed: true },
+    4: { level: 5, passed: true },
+};
 export function scheduleAvataraCard(prev, cardId, rating, now = Date.now()) {
-    const ease0 = prev ? prev.easeFactor : 2.5;
-    const interval0 = prev ? prev.intervalDays : 0;
-    const reps0 = prev ? prev.reps : 0;
-    const lapses0 = prev ? prev.lapses : 0;
-    if (rating === 1) {
-        return {
-            cardId,
-            phase: prev && prev.phase === "review" ? "relearning" : "learning",
-            intervalDays: 0,
-            easeFactor: Math.max(1.3, Number((ease0 - 0.2).toFixed(2))),
-            reps: 0,
-            lapses: lapses0 + 1,
-            dueAt: now + LEARNING_STEP_MS,
-            lastReviewAt: now,
-        };
-    }
-    let nextEase = ease0;
-    let nextIntervalDays;
-    if (rating === 2) {
-        nextEase = Math.max(1.3, Number((ease0 - 0.15).toFixed(2)));
-        nextIntervalDays = interval0 <= 0 ? 1 : Math.max(1, Math.round(interval0 * 1.2));
-    }
-    else if (rating === 3) {
-        if (reps0 === 0 || interval0 <= 0) {
-            nextIntervalDays = 1;
+    const base = prev
+        ? {
+            level: prev.level,
+            intervalDays: prev.intervalDays,
+            dueAt: prev.dueAt,
+            lapses: prev.lapses,
+            attempts: prev.reps,
+            correct: prev.reps,
+            lastAt: prev.lastReviewAt,
         }
-        else if (reps0 === 1) {
-            nextIntervalDays = 6;
-        }
-        else {
-            nextIntervalDays = Math.max(interval0 + 1, Math.round(interval0 * ease0));
-        }
-    }
-    else {
-        nextEase = Math.min(3.0, Number((ease0 + 0.15).toFixed(2)));
-        if (reps0 === 0 || interval0 <= 0) {
-            nextIntervalDays = 4;
-        }
-        else {
-            nextIntervalDays = Math.max(interval0 + 2, Math.round(interval0 * nextEase * 1.3));
-        }
-    }
-    nextIntervalDays = Math.min(MAX_INTERVAL_DAYS, nextIntervalDays);
+        : undefined;
+    const step = RATING_TO_LADDER[rating];
+    const next = applyVerseOutcome(base, step.level, { passed: step.passed, accuracy: step.passed ? 1 : 0, exact: step.passed }, now);
+    const phase = step.passed
+        ? "review"
+        : prev && (prev.phase === "review" || prev.phase === "relearning")
+            ? "relearning"
+            : "learning";
     return {
         cardId,
-        phase: "review",
-        intervalDays: nextIntervalDays,
-        easeFactor: nextEase,
-        reps: reps0 + 1,
-        lapses: lapses0,
-        dueAt: now + nextIntervalDays * DAY_MS,
+        phase,
+        level: next.level,
+        intervalDays: next.intervalDays,
+        easeFactor: prev ? prev.easeFactor : 2.5,
+        reps: next.correct,
+        lapses: next.lapses,
+        dueAt: next.dueAt,
         lastReviewAt: now,
     };
 }
