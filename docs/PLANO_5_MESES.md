@@ -1,0 +1,89 @@
+# Plano de 5 meses — dominar o Abhidhammāvatāra (compreender + memorizar cada verso)
+
+Meta: **entender e memorizar verbatim todos os versos**, mais os conceitos, classificações, contagens e as quatro
+análises (lakkhaṇa, rasa, paccupaṭṭhāna, padaṭṭhāna). Duração: **22 semanas (~154 dias)**.
+
+Tamanho do trabalho, medido no dataset do projeto (`chapters[].verseRange`): **≈ 1.409 posições de verso** em 24 capítulos
+(o dataset vai até o v. 1416; o EPUB enviado numera até o 1395 — conferir essa diferença antes de fixar a meta).
+Os números de tempo abaixo são **estimativas de planejamento**, não medições; calibre na semana 1.
+
+## 1. Orçamento de tempo
+
+| Perfil | Por dia | Dias/semana | Total | O que cobre |
+|---|---|---|---|---|
+| **Completo (recomendado)** | ~2 h | 6 | ~260 h | todos os versos verbatim + conceitos + 4 critérios |
+| **Reduzido** | ~1 h | 6 | ~130 h | compreensão de todos os capítulos; verbatim só de ~500 versos-chave |
+
+Sem o orçamento completo, a meta "cada verso de cor" não é realista. Um dia por semana é de descanso (só 15 min de revisão).
+
+## 2. Ritmo diário (perfil completo, ~2 h)
+
+| Bloco | Min | O que fazer |
+|---|---|---|
+| Revisões vencidas | 25 | evocação ativa de tudo o que venceu (versos + conceitos); registrar confiança |
+| Versos novos | 40 | método abaixo; ~12–16 versos/dia |
+| Análise | 20 | jogos de conceito: classificação, recall dos 4 critérios, conjuntos, Combinatória |
+| Leitura | 20 | tradução + ṭīkā do trecho de hoje; explicar com suas palavras (teach-back) |
+| Fechamento | 15 | recitar de cabeça os versos do dia; anotar erros e confusões |
+
+**Método para cada verso (compreender antes de decorar):**
+1. Ler o Pāli e a tradução; identificar os termos técnicos e o ponto doutrinário (1–2 min).
+2. Dividir em pādas e recitar em voz alta 3×.
+3. Cloze com 2 palavras ocultas → depois pāda inteira → depois verso inteiro digitado (com acentos).
+4. Amarrar ao esquema do capítulo (qual parte da lista/estrutura este verso preenche).
+5. Revisões espaçadas: dia 1, 3, 7, 14, 30, 60, 120. Um verso só é "dominado" depois de 3 evocações livres espaçadas.
+
+## 3. Calendário
+
+| Sem. | Capítulos | Versos novos | Foco |
+|---|---|---|---|
+| 1 | preparação + vv. 1–7 | 7 | linha de base, aprender a ler o Pāli e a digitar com diacríticos, mapa dos 24 capítulos |
+| 2 | 1 Cittaniddesa | 59 | 4 paramatthas, 89/121 cittas |
+| 3 | 2–3 Cetasika, Cetasikavibhāga | 60 | os 52 cetasikas e seus grupos |
+| 4 | 4 Ekavidhādi | 55 | classificações por número |
+| 5–6 | 5 Bhūmi-puggala-cittuppatti | 109 | planos, indivíduos, citta que surgem |
+| 7 | 6 Ārammaṇa | 85 | objetos |
+| 8 | 7 Vipāka-cittappavatti | 99 | processos de resultante |
+| 9 | 8 Pakiṇṇaka | 85 | classificações miscelâneas |
+| 10 | 9, 11, 12, 13 | ≈ 83 | condições do fruto, Nibbāna, conceito, o que penetra |
+| 11–12 | 10 Rūpavibhāga | 146 | os 28 rūpas |
+| **13** | **consolidação Cap. 1–13** | 0 | **Checkpoint A** (ver §5) |
+| 14–15 | 14 Rūpāvacara-samādhi | 191 | kasiṇas e jhānas |
+| 16 | 15 Arūpāvacara | 63 | |
+| 17 | 16 Abhiññā | 61 | |
+| 18 | 17 Abhiññārammaṇa | 66 | |
+| 19 | 18–19 Visuddhi (visão, dúvida) | 93 | |
+| 20 | 20–22 Visuddhi (caminho, prática, conhecimento) | 112 (semana pesada) | |
+| 21 | 23–24 Kilesa, Paccaya | ≈ 42 | as 24 condições |
+| 22 | consolidação geral + prova final | 0 | **Checkpoint B** |
+
+Semanas pesadas (5–6, 8, 11–12, 14–15, 20) usam o dia de descanso como reserva. **Regra de atraso:** se as revisões vencidas
+passam de 2 dias de acúmulo, pare os versos novos até zerar. Nunca acumule revisões para "compensar depois".
+
+## 4. Camada de compreensão (paralela aos versos)
+
+* **Por capítulo, ao terminar:** mapa em uma página (estrutura, listas, contagens), 5 perguntas "por quê" respondidas por escrito e um debate Codanā explicado em voz alta.
+* **A partir da semana 2:** as 170 realidades no jogo de recall dos 4 critérios (680 fatos), 15–20 novas por semana.
+* **Semana 21–22:** grafo das 24 condições e simulados mistos entre capítulos.
+
+## 5. Provas e critérios objetivos
+
+| Quando | Teste | Critério de aprovação |
+|---|---|---|
+| Todo sábado | evocação digitada dos versos da semana + 10 do acumulado, escolhidos ao acaso | ≥ 90 % das palavras corretas |
+| Semana 13 (A) | Cap. 1–13: versos aleatórios (dar a 1ª palavra, completar), estrutura, contagens | ≥ 90 % em versos, ≥ 90 % em conceitos |
+| Semana 22 (B) | todos os capítulos, formato misturado, mais teach-back de 5 versos sorteados | ≥ 85 % de verbatim, ≥ 90 % de conceito, explicação doutrinária correta |
+| Retenção final | Cap. 1–5 (estudados há ~5 meses) sem revisão extra na última semana | ≥ 85 % |
+| Calibração | erros com alta confiança | < 5 % das respostas |
+
+## 6. O que o app faz hoje e o que falta
+
+* **Existe:** cartões SRS (96, de nível capítulo), 47 versos em cloze, 22 matrix, 8 debates, 10 lakkhaṇa-upamā, Combinatória, desafio com placar salvo e classificação rápida.
+* **Falta para este plano:** (1) banco com **todos** os versos como itens individuais com agendamento próprio; (2) recall digitado com tolerância a diacríticos e escada de dificuldade (cloze → pāda → verso); (3) recall dos 4 critérios das 170 realidades; (4) confiança e tempo de resposta; (5) fila intercalada entre capítulos; (6) painel de provas e checkpoints. Isso é o maior bloco de desenvolvimento (ver `docs/ABHIDHAMMAVATARA_LEARNING_AUDIT.md`, itens 1–8). O texto pāli dos versos precisa ser conferido por quem conhece o tratado antes de entrar no banco.
+* Sem essas peças, dá para executar o plano com um app de flashcards externo, mas perde-se a integração com os jogos.
+
+## 7. Limites honestos
+
+* Memorização verbatim de ~1.400 versos em 5 meses é exigente; existem tradições monásticas que fazem isso, mas com dedicação muito maior que 2 h/dia. Este plano é realista só com constância; se os checkpoints A e B não forem atingidos, estenda para 6–7 meses em vez de apertar o ritmo.
+* A eficácia de revisão espaçada e de evocação ativa é bem sustentada em geral. Não há medição, aqui, do ganho específico para este texto.
+* O plano **não** substitui um professor: ele corrige doutrina e pronúncia, algo que um app não faz.
