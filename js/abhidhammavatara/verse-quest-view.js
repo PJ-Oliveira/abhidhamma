@@ -1,6 +1,6 @@
-import { localDayString } from "./study-engine.js?v=b34095a6";
-import { allTetradItems, applyTetradOutcome, buildTetradSession, countTetradMastered, evaluateTetradChoose, evaluateTetradType, tetradChoices, tetradKey, tetradKeyForText, tetradModeFor, tetradTile, TETRAD_CHOOSE_LEVEL, TETRAD_LABELS, TETRAD_TYPE_LEVEL, } from "./tetrad-engine.js?v=b34095a6";
-import { CHECKPOINTS, buildCheckpointSession, checkpointReadiness, meanSeconds, recordCheckpointResult, recordMetrics, sureErrorRate, buildBossSession, buildDailySession, buildExercise, chapterStatus, evaluateCloze2, evaluateMeaning, evaluateTypedExercise, isBossUnlocked, isDue, masteredCount, playerLevel, recordBossResult, recordVerseAnswer, verseWords, wordsOf, } from "./verse-quest-engine.js?v=b34095a6";
+import { localDayString } from "./study-engine.js?v=e12f15bb";
+import { allTetradItems, applyTetradOutcome, buildTetradSession, countTetradMastered, evaluateTetradChoose, evaluateTetradType, tetradChoices, tetradKey, tetradKeyForText, tetradModeFor, tetradTile, TETRAD_CHOOSE_LEVEL, TETRAD_LABELS, TETRAD_TYPE_LEVEL, } from "./tetrad-engine.js?v=e12f15bb";
+import { CHECKPOINTS, buildCheckpointSession, checkpointReadiness, meanSeconds, recordCheckpointResult, recordMetrics, sureErrorRate, buildBossSession, buildDailySession, buildExercise, chapterStatus, evaluateCloze2, clozeConfusionTarget, evaluateMeaning, evaluateTypedExercise, isBossUnlocked, isDue, masteredCount, playerLevel, recordBossResult, recordVerseAnswer, typedConfusionTarget, verseWords, wordsOf, } from "./verse-quest-engine.js?v=e12f15bb";
 const BADGE_EMOJI = {
     first_verse: "🌱", mastered_10: "📿", mastered_100: "📚", mastered_500: "🏛️", mastered_all: "👑",
     streak_7: "🔥", streak_30: "🌋", streak_100: "☀️", combo_10: "⚡", boss_first: "🛡️", boss_all: "🏆",
@@ -657,13 +657,13 @@ export class AvataraVerseQuestView {
         });
         q("[data-vq-check]")?.addEventListener("click", () => {
             if (ex.level === 2) {
-                this.submit(evaluateCloze2(this.bank, ex, this.chosen), "");
+                this.submit(evaluateCloze2(this.bank, ex, this.chosen), "", clozeConfusionTarget(this.bank, ex, this.chosen));
                 return;
             }
             const typed = ex.level === 3
                 ? [...this.host.querySelectorAll("[data-vq-blank]")].map((i) => i.value).join(" ")
                 : q("[data-vq-typed]").value;
-            this.submit(evaluateTypedExercise(this.bank, ex, typed), typed);
+            this.submit(evaluateTypedExercise(this.bank, ex, typed), typed, typedConfusionTarget(this.bank, ex.verseN, typed));
         });
         this.host.querySelectorAll("[data-vq-blank]").forEach((inp) => {
             inp.addEventListener("keydown", (ev) => {
@@ -679,12 +679,12 @@ export class AvataraVerseQuestView {
         q("[data-vq-next]")?.addEventListener("click", () => this.advance());
         (q("[data-vq-blank]") ?? q("[data-vq-typed]"))?.focus();
     }
-    submit(result, typed, chosenVerseN) {
+    submit(result, typed, confusedWith) {
         const item = this.session[this.index];
         const meta = {
             confidence: this.confidence,
             ms: Date.now() - this.startedAt,
-            ...(chosenVerseN !== undefined ? { confusedWith: chosenVerseN } : {}),
+            ...(confusedWith !== undefined ? { confusedWith } : {}),
         };
         const out = recordVerseAnswer(this.bank, this.progress, item.verseN, item.level, result, this.combo, this.nowMs(), meta);
         this.progress = out.progress;

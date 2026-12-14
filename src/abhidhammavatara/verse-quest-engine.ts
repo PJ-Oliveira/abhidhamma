@@ -267,6 +267,49 @@ export function evaluateTypedExercise(bank: readonly VerseItem[], ex: TypedExerc
   return { passed: ev.passed, accuracy: ev.accuracy, exact: ev.exactAll, diffs: ev.diffs };
 }
 
+/** True when `needle` appears as a contiguous run inside `hay`. */
+function containsRun(hay: readonly string[], needle: readonly string[]): boolean {
+  if (needle.length === 0 || needle.length > hay.length) return false;
+  for (let i = 0; i + needle.length <= hay.length; i++) {
+    if (needle.every((w, k) => hay[i + k] === w)) return true;
+  }
+  return false;
+}
+
+/**
+ * A typed answer that is really another verse: at least 3 words that run
+ * contiguously inside a different verse and not inside this one.
+ */
+export function typedConfusionTarget(bank: readonly VerseItem[], verseN: number, typed: string): number | undefined {
+  const typedW = wordsOf(typed).map(foldWord);
+  if (typedW.length < 3) return undefined;
+  const own = bank.find((v) => v.n === verseN);
+  if (own && containsRun(verseWords(own).map(foldWord), typedW)) return undefined;
+  for (const v of bank) {
+    if (v.n !== verseN && containsRun(verseWords(v).map(foldWord), typedW)) return v.n;
+  }
+  return undefined;
+}
+
+/**
+ * A wrong word in a cloze that belongs to another verse of the same chapter.
+ * Distractors come from the chapter, so the owner is found by the word itself.
+ */
+export function clozeConfusionTarget(bank: readonly VerseItem[], ex: Cloze2Exercise, chosen: readonly string[]): number | undefined {
+  const verse = bank.find((v) => v.n === ex.verseN);
+  if (!verse) return undefined;
+  const words = verseWords(verse);
+  const ownFolded = new Set(words.map(foldWord));
+  for (let k = 0; k < ex.hidden.length; k++) {
+    const pick = chosen[k];
+    if (pick === undefined || pick === words[ex.hidden[k]!]) continue;
+    if (ownFolded.has(foldWord(pick))) continue;
+    const owner = bank.find((v) => v.n !== ex.verseN && v.chapter === verse.chapter && verseWords(v).includes(pick));
+    if (owner) return owner.n;
+  }
+  return undefined;
+}
+
 // ── Progress model ──────────────────────────────────────────────────────────
 
 export function createEmptyVerseQuest(now: number = Date.now()): VerseQuestProgress {
@@ -567,6 +610,11 @@ export function isBossUnlocked(bank: readonly VerseItem[], progress: VerseQuestP
   return chapterStatus(bank, progress, chapter).stars >= 1;
 }
 
+/** Boss and checkpoint questions alternate exercise levels 4 and 5 by position. */
+function withAlternatingLevels(verses: readonly VerseItem[]): SessionItem[] {
+  return verses.map((v, i) => ({ verseN: v.n, level: (i % 2 === 0 ? 4 : 5) as VerseExerciseLevel }));
+}
+
 export function buildBossSession(
   bank: readonly VerseItem[],
   progress: VerseQuestProgress,
@@ -574,7 +622,7 @@ export function buildBossSession(
   rng: Rng = Math.random
 ): SessionItem[] {
   const vs = chapterVerses(bank, chapter).filter((v) => (progress.verses[String(v.n)]?.level ?? 0) >= 1);
-  return pickDistinct(vs, BOSS_SIZE, rng).map((v, i) => ({ verseN: v.n, level: (i % 2 === 0 ? 4 : 5) as VerseExerciseLevel }));
+  return withAlternatingLevels(spreadConfusables(pickDistinct(vs, BOSS_SIZE, rng), (v) => `verse:${v.n}`, progress.confusions));
 }
 
 export function bossVictory(correct: number, total: number): boolean {
@@ -672,7 +720,7 @@ export function buildCheckpointSession(
   rng: Rng = Math.random
 ): SessionItem[] {
   const vs = checkpointVerses(bank, cp).filter((v) => (progress.verses[String(v.n)]?.level ?? 0) >= 3);
-  return pickDistinct(vs, BOSS_SIZE, rng).map((v, i) => ({ verseN: v.n, level: (i % 2 === 0 ? 4 : 5) as VerseExerciseLevel }));
+  return withAlternatingLevels(spreadConfusables(pickDistinct(vs, BOSS_SIZE, rng), (v) => `verse:${v.n}`, progress.confusions));
 }
 
 export function recordCheckpointResult(

@@ -1,14 +1,14 @@
-import { CHAPTER_2_SANGAHA_33_ITEMS } from "./chapters/ch2-sangaha.js?v=b34095a6";
-import { CHAPTER_2_LAWS_ITEMS } from "./chapters/ch2-laws.js?v=b34095a6";
-import { CHAPTER_3_PAKINNAKA_ITEMS } from "./chapters/ch3-pakinnaka.js?v=b34095a6";
-import { CHAPTER_4_VITHI_ITEMS } from "./chapters/ch4-vithi.js?v=b34095a6";
-import { CHAPTER_5_VITHIMUTTA_ITEMS } from "./chapters/ch5-vithimutta.js?v=b34095a6";
-import { CHAPTER_6_RUPA_ITEMS } from "./chapters/ch6-rupa.js?v=b34095a6";
-import { CHAPTER_7_SAMUCCAYA_ITEMS } from "./chapters/ch7-samuccaya.js?v=b34095a6";
-import { CHAPTER_7_GRANULAR_ITEMS } from "./chapters/ch7-granular.js?v=b34095a6";
-import { CHAPTER_8_PACCAYA_ITEMS } from "./chapters/ch8-paccaya.js?v=b34095a6";
-import { CHAPTER_9_KAMMATTHANA_ITEMS } from "./chapters/ch9-kammatthana.js?v=b34095a6";
-import { CHAPTER_3_SUPPLEMENT_ITEMS, CHAPTER_4_SUPPLEMENT_ITEMS, CHAPTER_5_SUPPLEMENT_ITEMS, CHAPTER_6_SUPPLEMENT_ITEMS, CHAPTER_8_SUPPLEMENT_ITEMS, CHAPTER_9_SUPPLEMENT_ITEMS, } from "./chapters/mula-supplements.js?v=b34095a6";
+import { CHAPTER_2_SANGAHA_33_ITEMS } from "./chapters/ch2-sangaha.js?v=e12f15bb";
+import { CHAPTER_2_LAWS_ITEMS } from "./chapters/ch2-laws.js?v=e12f15bb";
+import { CHAPTER_3_PAKINNAKA_ITEMS } from "./chapters/ch3-pakinnaka.js?v=e12f15bb";
+import { CHAPTER_4_VITHI_ITEMS } from "./chapters/ch4-vithi.js?v=e12f15bb";
+import { CHAPTER_5_VITHIMUTTA_ITEMS } from "./chapters/ch5-vithimutta.js?v=e12f15bb";
+import { CHAPTER_6_RUPA_ITEMS } from "./chapters/ch6-rupa.js?v=e12f15bb";
+import { CHAPTER_7_SAMUCCAYA_ITEMS } from "./chapters/ch7-samuccaya.js?v=e12f15bb";
+import { CHAPTER_7_GRANULAR_ITEMS } from "./chapters/ch7-granular.js?v=e12f15bb";
+import { CHAPTER_8_PACCAYA_ITEMS } from "./chapters/ch8-paccaya.js?v=e12f15bb";
+import { CHAPTER_9_KAMMATTHANA_ITEMS } from "./chapters/ch9-kammatthana.js?v=e12f15bb";
+import { CHAPTER_3_SUPPLEMENT_ITEMS, CHAPTER_4_SUPPLEMENT_ITEMS, CHAPTER_5_SUPPLEMENT_ITEMS, CHAPTER_6_SUPPLEMENT_ITEMS, CHAPTER_8_SUPPLEMENT_ITEMS, CHAPTER_9_SUPPLEMENT_ITEMS, } from "./chapters/mula-supplements.js?v=e12f15bb";
 export const CANONICAL_CHAPTERS_META = [
     {
         num: 1,

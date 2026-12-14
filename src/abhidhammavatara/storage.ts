@@ -333,6 +333,11 @@ function pickNewerCard(a: AvataraSrsCardState, b: AvataraSrsCardState): AvataraS
   return a.reps >= b.reps ? a : b;
 }
 
+/** The synthesis board of a snapshot, or an empty one for snapshots saved before it existed. */
+export function synthesisOf(snapshot: AvataraProgressSnapshot): AvataraSynthesisProgress {
+  return snapshot.synthesis ?? createEmptySynthesisProgress();
+}
+
 export function mergeAvataraProgress(
   current: AvataraProgressSnapshot,
   incoming: AvataraProgressSnapshot
@@ -414,8 +419,8 @@ export function mergeAvataraProgress(
 
   const missedQueue = [...new Set([...a.game.missedQueue, ...b.game.missedQueue])].slice(0, MAX_MISSED_QUEUE);
 
-  const synthA = a.synthesis ?? createEmptySynthesisProgress();
-  const synthB = b.synthesis ?? createEmptySynthesisProgress();
+  const synthA = synthesisOf(a);
+  const synthB = synthesisOf(b);
   const newerPlaced = a.updatedAt >= b.updatedAt ? synthA.placedTiles : synthB.placedTiles;
   const mergedSynthesis: AvataraSynthesisProgress = {
     placedTiles: newerPlaced.length > 0 ? newerPlaced : (synthA.placedTiles.length > 0 ? synthA.placedTiles : synthB.placedTiles),
@@ -563,11 +568,8 @@ async function writeIdbSnapshot(snapshot: AvataraProgressSnapshot): Promise<bool
 function getSafeLocalStorage(injected?: Storage | null): Storage | null {
   if (injected) return injected;
   try {
-    if (typeof window !== "undefined" && window.localStorage && typeof window.localStorage.getItem === "function") {
+    if (typeof window !== "undefined" && window.localStorage) {
       return window.localStorage;
-    }
-    if (typeof localStorage !== "undefined" && typeof localStorage.getItem === "function") {
-      return localStorage;
     }
   } catch {
     // Storage unavailable (private mode or restricted context).

@@ -31,6 +31,7 @@ import {
   buildExercise,
   chapterStatus,
   evaluateCloze2,
+  clozeConfusionTarget,
   evaluateMeaning,
   evaluateTypedExercise,
   isBossUnlocked,
@@ -39,6 +40,7 @@ import {
   playerLevel,
   recordBossResult,
   recordVerseAnswer,
+  typedConfusionTarget,
   verseWords,
   wordsOf,
   type Cloze2Exercise,
@@ -857,14 +859,14 @@ export class AvataraVerseQuestView {
     });
     q("[data-vq-check]")?.addEventListener("click", () => {
       if (ex.level === 2) {
-        this.submit(evaluateCloze2(this.bank, ex, this.chosen), "");
+        this.submit(evaluateCloze2(this.bank, ex, this.chosen), "", clozeConfusionTarget(this.bank, ex, this.chosen));
         return;
       }
       const typed =
         ex.level === 3
           ? [...this.host.querySelectorAll<HTMLInputElement>("[data-vq-blank]")].map((i) => i.value).join(" ")
           : q<HTMLTextAreaElement>("[data-vq-typed]")!.value;
-      this.submit(evaluateTypedExercise(this.bank, ex as TypedExercise, typed), typed);
+      this.submit(evaluateTypedExercise(this.bank, ex as TypedExercise, typed), typed, typedConfusionTarget(this.bank, ex.verseN, typed));
     });
     this.host.querySelectorAll<HTMLInputElement>("[data-vq-blank]").forEach((inp) => {
       inp.addEventListener("keydown", (ev) => {
@@ -881,12 +883,12 @@ export class AvataraVerseQuestView {
     (q<HTMLElement>("[data-vq-blank]") ?? q<HTMLElement>("[data-vq-typed]"))?.focus();
   }
 
-  private submit(result: ExerciseResult, typed: string, chosenVerseN?: number): void {
+  private submit(result: ExerciseResult, typed: string, confusedWith?: number): void {
     const item = this.session[this.index]!;
     const meta = {
       confidence: this.confidence,
       ms: Date.now() - this.startedAt,
-      ...(chosenVerseN !== undefined ? { confusedWith: chosenVerseN } : {}),
+      ...(confusedWith !== undefined ? { confusedWith } : {}),
     };
     const out = recordVerseAnswer(this.bank, this.progress, item.verseN, item.level, result, this.combo, this.nowMs(), meta);
     this.progress = out.progress;
