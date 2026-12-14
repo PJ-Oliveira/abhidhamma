@@ -1,5 +1,6 @@
-import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=10e040af";
-import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=10e040af";
+import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=41fa79dd";
+import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js?v=41fa79dd";
+import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=41fa79dd";
 export const AVATARA_IDB_NAME = "abhidhammavatara-study-vault-v1";
 export const AVATARA_IDB_VERSION = 1;
 const AVATARA_IDB_STORE = "snapshots";
@@ -98,6 +99,7 @@ function sanitizeSynthesisProgress(raw) {
         discoveredMilestones,
         validBondsFormed: Math.max(0, Math.floor(finiteNum(obj.validBondsFormed))),
         invalidAttempts: Math.max(0, Math.floor(finiteNum(obj.invalidAttempts))),
+        ...(obj.challenge !== undefined ? { challenge: sanitizeChallengeStats(obj.challenge) } : {}),
     };
 }
 function sanitizeCardState(id, raw) {
@@ -349,6 +351,15 @@ export function mergeAvataraProgress(current, incoming) {
         discoveredMilestones: [...new Set([...synthA.discoveredMilestones, ...synthB.discoveredMilestones])],
         validBondsFormed: Math.max(synthA.validBondsFormed, synthB.validBondsFormed),
         invalidAttempts: Math.max(synthA.invalidAttempts, synthB.invalidAttempts),
+        ...(synthA.challenge || synthB.challenge
+            ? {
+                challenge: synthA.challenge && synthB.challenge
+                    ? a.updatedAt >= b.updatedAt
+                        ? mergeChallengeStats(synthA.challenge, synthB.challenge)
+                        : mergeChallengeStats(synthB.challenge, synthA.challenge)
+                    : (synthA.challenge ?? synthB.challenge),
+            }
+            : {}),
     };
     return {
         schemaVersion: 1,
