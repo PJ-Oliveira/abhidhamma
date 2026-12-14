@@ -283,6 +283,19 @@ for (const size of SIZES) {
         await page.locator('[data-ch-answer="yes"]').click();
         await expect(page.locator("[data-ch-verdict]")).toBeVisible();
         expect(await noOverflow()).toBeLessThanOrEqual(0);
+
+        // quick classification: 4 category buttons, hint, full path, feedback
+        await page.locator("[data-ch-next]").click();
+        await page.locator('[data-ch-kind="classify"]').click();
+        await expect(page.locator("[data-ch-cat]")).toHaveCount(4);
+        await page.locator("[data-ch-hint]").click();
+        await expect(page.locator("[data-ch-hint-text]")).toBeVisible();
+        await page.locator("[data-ch-cat]").first().click();
+        if (await page.locator("[data-ch-div]").count()) await page.locator("[data-ch-div]").first().click();
+        await expect(page.locator("[data-ch-verdict]")).toBeVisible();
+        expect(await noOverflow()).toBeLessThanOrEqual(0);
+        const clipped = await page.locator(".av-ch-card, .av-ch-actions .av-btn").evaluateAll((els) => els.map((e) => e.scrollWidth - e.clientWidth));
+        expect(Math.max(...clipped)).toBeLessThanOrEqual(0);
       });
     }
   });
@@ -318,5 +331,50 @@ test.describe("challenge mode accessibility + keyboard", () => {
     await page.locator('[data-synth-mode="challenge"]').click();
     await page.locator('[data-synth-mode="canvas"]').click();
     await expect(page.locator(".av-tile")).toHaveCount(1);
+  });
+});
+
+test.describe("challenge mode — classify + persisted scoreboard", () => {
+  test.use({ viewport: { width: 1366, height: 768 } });
+
+  test("the scoreboard survives a page reload", async ({ page }) => {
+    await openChallenge(page, "en");
+    await page.locator('[data-ch-kind="pair"]').click();
+    await page.locator('[data-ch-answer="yes"]').click();
+    await expect(page.locator("[data-ch-verdict]")).toBeVisible();
+    const before = await page.locator(".av-synth-stats").innerText();
+    expect(before).toMatch(/1/);
+    await page.waitForTimeout(600); // let the debounced store flush
+    await page.reload();
+    await page.waitForSelector("[data-synth-mode]");
+    await page.locator('[data-synth-mode="challenge"]').click();
+    await page.waitForSelector(".av-ch");
+    expect(await page.locator(".av-synth-stats").innerText()).toBe(before);
+  });
+
+  for (const lang of LANGS) {
+    test(`[${lang}] classify axe: no serious or critical violations`, async ({ page }) => {
+      await openChallenge(page, lang);
+      await page.locator('[data-ch-kind="classify"]').click();
+      const scan = () =>
+        new AxeBuilder({ page }).include(".av-synth-shell").withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
+      let bad = (await scan()).violations.filter((v) => v.impact === "serious" || v.impact === "critical");
+      expect(bad.map((v) => `${v.id}: ${v.help}`)).toEqual([]);
+      await page.locator("[data-ch-cat]").first().click();
+      bad = (await scan()).violations.filter((v) => v.impact === "serious" || v.impact === "critical");
+      expect(bad.map((v) => `${v.id}: ${v.help}`)).toEqual([]);
+    });
+  }
+
+  test("keyboard only: Tab to a category, Enter to answer, next", async ({ page }) => {
+    await openChallenge(page, "en");
+    await page.locator('[data-ch-kind="classify"]').click();
+    await page.locator("[data-ch-cat]").first().focus();
+    await page.keyboard.press("Enter");
+    if (await page.locator("[data-ch-div]").count()) {
+      await page.locator("[data-ch-div]").first().focus();
+      await page.keyboard.press("Enter");
+    }
+    await expect(page.locator("[data-ch-next]")).toBeVisible();
   });
 });

@@ -1,5 +1,7 @@
-import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=10e040af";
-import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=10e040af";
+import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=2a347aa6";
+import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js?v=2a347aa6";
+import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=2a347aa6";
+import { mergeVerseQuest, sanitizeVerseQuest } from "./verse-quest-engine.js?v=2a347aa6";
 export const AVATARA_IDB_NAME = "abhidhammavatara-study-vault-v1";
 export const AVATARA_IDB_VERSION = 1;
 const AVATARA_IDB_STORE = "snapshots";
@@ -98,6 +100,7 @@ function sanitizeSynthesisProgress(raw) {
         discoveredMilestones,
         validBondsFormed: Math.max(0, Math.floor(finiteNum(obj.validBondsFormed))),
         invalidAttempts: Math.max(0, Math.floor(finiteNum(obj.invalidAttempts))),
+        ...(obj.challenge !== undefined ? { challenge: sanitizeChallengeStats(obj.challenge) } : {}),
     };
 }
 function sanitizeCardState(id, raw) {
@@ -242,6 +245,7 @@ export function normalizeAvataraProgress(raw) {
             recentSessions: recentSessions.slice(0, MAX_RECENT_SESSIONS),
         },
         synthesis: sanitizeSynthesisProgress(obj.synthesis),
+        ...(obj.verseQuest !== undefined ? { verseQuest: sanitizeVerseQuest(obj.verseQuest) } : {}),
     };
 }
 export function serializeAvataraBackupJson(snapshot) {
@@ -349,6 +353,15 @@ export function mergeAvataraProgress(current, incoming) {
         discoveredMilestones: [...new Set([...synthA.discoveredMilestones, ...synthB.discoveredMilestones])],
         validBondsFormed: Math.max(synthA.validBondsFormed, synthB.validBondsFormed),
         invalidAttempts: Math.max(synthA.invalidAttempts, synthB.invalidAttempts),
+        ...(synthA.challenge || synthB.challenge
+            ? {
+                challenge: synthA.challenge && synthB.challenge
+                    ? a.updatedAt >= b.updatedAt
+                        ? mergeChallengeStats(synthA.challenge, synthB.challenge)
+                        : mergeChallengeStats(synthB.challenge, synthA.challenge)
+                    : (synthA.challenge ?? synthB.challenge),
+            }
+            : {}),
     };
     return {
         schemaVersion: 1,
@@ -365,6 +378,15 @@ export function mergeAvataraProgress(current, incoming) {
             recentSessions,
         },
         synthesis: mergedSynthesis,
+        ...(a.verseQuest || b.verseQuest
+            ? {
+                verseQuest: a.verseQuest && b.verseQuest
+                    ? a.updatedAt >= b.updatedAt
+                        ? mergeVerseQuest(a.verseQuest, b.verseQuest)
+                        : mergeVerseQuest(b.verseQuest, a.verseQuest)
+                    : (a.verseQuest ?? b.verseQuest),
+            }
+            : {}),
     };
 }
 export function applyImportedProgress(current, incoming, strategy) {
