@@ -1,4 +1,4 @@
-import { applyVerseOutcome, MASTERED_INTERVAL_DAYS } from "./verse-quest-engine.js?v=e12f15bb";
+import { applyVerseOutcome, MASTERED_INTERVAL_DAYS } from "./verse-quest-engine.js?v=83881182";
 export function localDayString(ms) {
     const d = new Date(ms);
     const y = d.getFullYear();

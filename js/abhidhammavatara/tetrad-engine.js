@@ -1,6 +1,6 @@
-import { PARAMATTHA_TILES_170 } from "./synthesis-catalog.js?v=e12f15bb";
-import { applyVerseOutcome, isDue } from "./verse-quest-engine.js?v=e12f15bb";
-import { recordConfusion, spreadConfusables } from "./confusion-engine.js?v=e12f15bb";
+import { PARAMATTHA_TILES_170 } from "./synthesis-catalog.js?v=83881182";
+import { applyVerseOutcome, isDue } from "./verse-quest-engine.js?v=83881182";
+import { recordConfusion, spreadConfusables } from "./confusion-engine.js?v=83881182";
 export const TETRAD_SIDES = ["top", "right", "bottom", "left"];
 export const TETRAD_LABELS = {
     top: { pt: "Característica (lakkhaṇa)", en: "Characteristic (lakkhaṇa)", es: "Característica (lakkhaṇa)" },

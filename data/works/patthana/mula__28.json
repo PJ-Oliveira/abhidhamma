@@ -96,7 +96,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(Just as with the question section in the wholesome triad, so should this be elaborated.)",
     "pt": "(Como na seção de perguntas da tríade dos dhammas kusala, assim deve ser detalhado.)",
-    "es": "(Debe detallarse de la misma manera que la sección de preguntas de la tríada de lo benéfico)."
+    "es": "(Debe detallarse de la misma manera que la sección de preguntas de la tríada de lo kusala)."
   },
   {
     "id": 3070,
@@ -123,7 +123,7 @@
     "pali": "1-1. Kusalattika-hetudukaṃ",
     "en": "1-1. The Wholesome Triad and the Root Dyad",
     "pt": "1-1. A tríade dos dhammas kusala e a díade das causas",
-    "es": "1-1.  Tríada de lo benéfico y díada de la causa."
+    "es": "1-1.  Tríada de lo kusala y díada de la causa."
   },
   {
     "id": 3073,
@@ -158,8 +158,8 @@
     "paranum": "1",
     "pali": "Kusalaṃ hetuṃ dhammaṃ paṭicca nakusalo nahetu dhammo uppajjati hetupaccayā. Kusalaṃ hetuṃ dhammaṃ paṭicca naakusalo nahetu dhammo uppajjati hetupaccayā. Kusalaṃ hetuṃ dhammaṃ paṭicca naabyākato nahetu dhammo uppajjati hetupaccayā. Kusalaṃ hetuṃ dhammaṃ paṭicca naakusalo nahetu ca naabyākato nahetu ca dhammā uppajjanti hetupaccayā. Kusalaṃ hetuṃ dhammaṃ paṭicca nakusalo nahetu ca naakusalo nahetu ca dhammā uppajjanti hetupaccayā. (5)",
     "en": "1. Dependent on a wholesome root phenomenon, a non-wholesome non-root phenomenon arises by way of root condition. Dependent on a wholesome root phenomenon, a non-unwholesome non-root phenomenon arises by way of root condition. Dependent on a wholesome root phenomenon, a non-indeterminate non-root phenomenon arises by way of root condition. Dependent on a wholesome root phenomenon, non-unwholesome non-root and non-indeterminate non-root phenomena arise by way of root condition. Dependent on a wholesome root phenomenon, non-wholesome non-root and non-unwholesome non-root phenomena arise by way of root condition. (5)",
-    "pt": "1. Em dependência de um dhamma kusala que é uma causa, surge um estado que não é kusala e não é uma causa devido à condição de causa. Em dependência de um dhamma kusala que é uma causa, surge um estado que não é insalutar e não é uma causa devido à condição de causa. Em dependência de um dhamma kusala que é uma causa, surge um estado que não é indeterminado e não é uma causa devido à condição de causa. Em dependência de um dhamma kusala que é uma causa, surgem dhammas que não são insalutares e não são causas, e que não são indeterminados e não são causas devido à condição de causa. Em dependência de um dhamma kusala que é uma causa, surgem dhammas que não são kusala e não são causas, e que não são insalutares e não são causas devido à condição de causa. (5)",
-    "es": "1.  Debido a un dhamma benéfico que es una causa, surge un dhamma que no es benéfico y que no es una causa por condición de causa. Debido a un dhamma benéfico que es una causa, surge un dhamma que no es no-benéfico y que no es una causa por condición de causa. Debido a un dhamma benéfico que es una causa, surge un dhamma que no es indeterminado y que no es una causa por condición de causa. Debido a un dhamma benéfico que es una causa, surgen dhammas que no son no-benéficos y que no son una causa, y que no son indeterminados y que no son una causa, por condición de causa. Debido a un dhamma benéfico que es una causa, surgen dhammas que no son benéficos y que no son una causa, y que no son no-benéficos y que no son una causa, por condición de causa. (5)"
+    "pt": "1. Em dependência de um dhamma kusala que é uma causa, surge um estado que não é kusala e não é uma causa devido à condição de causa. Em dependência de um dhamma kusala que é uma causa, surge um estado que não é akusala e não é uma causa devido à condição de causa. Em dependência de um dhamma kusala que é uma causa, surge um estado que não é indeterminado e não é uma causa devido à condição de causa. Em dependência de um dhamma kusala que é uma causa, surgem dhammas que não são akusala e não são causas, e que não são indeterminados e não são causas devido à condição de causa. Em dependência de um dhamma kusala que é uma causa, surgem dhammas que não são kusala e não são causas, e que não são akusala e não são causas devido à condição de causa. (5)",
+    "es": "1.  Debido a un dhamma kusala que es una causa, surge un dhamma que no es kusala y que no es una causa por condición de causa. Debido a un dhamma kusala que es una causa, surge un dhamma que no es no-kusala y que no es una causa por condición de causa. Debido a un dhamma kusala que es una causa, surge un dhamma que no es indeterminado y que no es una causa por condición de causa. Debido a un dhamma kusala que es una causa, surgen dhammas que no son no-kusala y que no son una causa, y que no son indeterminados y que no son una causa, por condición de causa. Debido a un dhamma kusala que es una causa, surgen dhammas que no son kusala y que no son una causa, y que no son no-kusala y que no son una causa, por condición de causa. (5)"
   },
   {
     "id": 3077,
@@ -167,8 +167,8 @@
     "paranum": null,
     "pali": "Akusalaṃ hetuṃ dhammaṃ paṭicca naakusalo nahetu dhammo uppajjati hetupaccayā. Akusalaṃ hetuṃ dhammaṃ paṭicca nakusalo nahetu dhammo uppajjati hetupaccayā. Akusalaṃ hetuṃ dhammaṃ paṭicca naabyākato nahetu dhammo uppajjati hetupaccayā. Akusalaṃ hetuṃ dhammaṃ paṭicca nakusalo nahetu ca naabyākato nahetu ca dhammā uppajjanti hetupaccayā. Akusalaṃ hetuṃ dhammaṃ paṭicca nakusalo nahetu ca naakusalo nahetu ca dhammā uppajjanti hetupaccayā. (5)",
     "en": "Dependent on an unwholesome root phenomenon, a non-unwholesome non-root phenomenon arises by way of root condition. Dependent on an unwholesome root phenomenon, a non-wholesome non-root phenomenon arises by way of root condition. Dependent on an unwholesome root phenomenon, a non-indeterminate non-root phenomenon arises by way of root condition. Dependent on an unwholesome root phenomenon, non-wholesome non-root and non-indeterminate non-root phenomena arise by way of root condition. Dependent on an unwholesome root phenomenon, non-wholesome non-root and non-unwholesome non-root phenomena arise by way of root condition. (5)",
-    "pt": "Em dependência de um estado akusala que é uma causa, surge um estado que não é akusala e não é uma causa devido à condição de causa. Em dependência de um estado akusala que é uma causa, surge um estado que não é salutar e não é uma causa devido à condição de causa. Em dependência de um estado akusala que é uma causa, surge um estado que não é indeterminado e não é uma causa devido à condição de causa. Em dependência de um estado akusala que é uma causa, surgem dhammas que não são salutares e não são causas, e que não são indeterminados e não são causas devido à condição de causa. Em dependência de um estado akusala que é uma causa, surgem dhammas que não são salutares e não são causas, e que não são akusala e não são causas devido à condição de causa. (5)",
-    "es": "Debido a un dhamma no-benéfico que es una causa, surge un dhamma que no es no-benéfico y que no es una causa por condición de causa. Debido a un dhamma no-benéfico que es una causa, surge un dhamma que no es benéfico y que no es una causa por condición de causa. Debido a un dhamma no-benéfico que es una causa, surge un dhamma que no es indeterminado y que no es una causa por condición de causa. Debido a un dhamma no-benéfico que es una causa, surgen dhammas que no son benéficos y que no son una causa, y que no son indeterminados y que no son una causa, por condición de causa. Debido a un dhamma no-benéfico que es una causa, surgen dhammas que no son benéficos y que no son una causa, y que no son no-benéficos y que no son una causa, por condición de causa. (5)"
+    "pt": "Em dependência de um estado akusala que é uma causa, surge um estado que não é akusala e não é uma causa devido à condição de causa. Em dependência de um estado akusala que é uma causa, surge um estado que não é kusala e não é uma causa devido à condição de causa. Em dependência de um estado akusala que é uma causa, surge um estado que não é indeterminado e não é uma causa devido à condição de causa. Em dependência de um estado akusala que é uma causa, surgem dhammas que não são kusala e não são causas, e que não são indeterminados e não são causas devido à condição de causa. Em dependência de um estado akusala que é uma causa, surgem dhammas que não são kusala e não são causas, e que não são akusala e não são causas devido à condição de causa. (5)",
+    "es": "Debido a un dhamma no-kusala que es una causa, surge un dhamma que no es no-kusala y que no es una causa por condición de causa. Debido a un dhamma no-kusala que es una causa, surge un dhamma que no es kusala y que no es una causa por condición de causa. Debido a un dhamma no-kusala que es una causa, surge un dhamma que no es indeterminado y que no es una causa por condición de causa. Debido a un dhamma no-kusala que es una causa, surgen dhammas que no son kusala y que no son una causa, y que no son indeterminados y que no son una causa, por condición de causa. Debido a un dhamma no-kusala que es una causa, surgen dhammas que no son kusala y que no son una causa, y que no son no-kusala y que no son una causa, por condición de causa. (5)"
   },
   {
     "id": 3078,
@@ -176,8 +176,8 @@
     "paranum": null,
     "pali": "Abyākataṃ hetuṃ dhammaṃ paṭicca nakusalo nahetu dhammo uppajjati hetupaccayā. Abyākataṃ hetuṃ dhammaṃ paṭicca naakusalo nahetu dhammo uppajjati hetupaccayā. Abyākataṃ hetuṃ dhammaṃ paṭicca nakusalo nahetu ca naakusalo nahetu ca dhammā uppajjanti hetupaccayā. (3) (Saṃkhittaṃ.)",
     "en": "Dependent on an indeterminate root phenomenon, a non-wholesome non-root phenomenon arises by way of root condition. Dependent on an indeterminate root phenomenon, a non-unwholesome non-root phenomenon arises by way of root condition. Dependent on an indeterminate root phenomenon, non-wholesome non-root and non-unwholesome non-root phenomena arise by way of root condition. (3) (In brief.)",
-    "pt": "Em dependência de um dhamma indeterminado que é uma causa, surge um estado que não é salutar e não é uma causa devido à condição de causa. Em dependência de um dhamma indeterminado que é uma causa, surge um estado que não é insalutar e não é uma causa devido à condição de causa. Em dependência de um dhamma indeterminado que é uma causa, surgem dhammas que não são salutares e não são causas, e que não são insalutares e não são causas devido à condição de causa. (3) (Resumido.)",
-    "es": "Debido a un dhamma indeterminado que es una causa, surge un dhamma que no es benéfico y que no es una causa por condición de causa. Debido a un dhamma indeterminado que es una causa, surge un dhamma que no es no-benéfico y que no es una causa por condición de causa. Debido a un dhamma indeterminado que es una causa, surgen dhammas que no son benéficos y que no son una causa, y que no son no-benéficos y que no son una causa, por condición de causa. (3) (Abreviado)."
+    "pt": "Em dependência de um dhamma indeterminado que é uma causa, surge um estado que não é kusala e não é uma causa devido à condição de causa. Em dependência de um dhamma indeterminado que é uma causa, surge um estado que não é akusala e não é uma causa devido à condição de causa. Em dependência de um dhamma indeterminado que é uma causa, surgem dhammas que não são kusala e não são causas, e que não são akusala e não são causas devido à condição de causa. (3) (Resumido.)",
+    "es": "Debido a un dhamma indeterminado que es una causa, surge un dhamma que no es kusala y que no es una causa por condición de causa. Debido a un dhamma indeterminado que es una causa, surge un dhamma que no es no-kusala y que no es una causa por condición de causa. Debido a un dhamma indeterminado que es una causa, surgen dhammas que no son kusala y que no son una causa, y que no son no-kusala y que no son una causa, por condición de causa. (3) (Abreviado)."
   },
   {
     "id": 3079,
@@ -213,7 +213,7 @@
     "pali": "Kusalaṃ hetuṃ dhammaṃ paṭicca nakusalo nahetu dhammo uppajjati naārammaṇapaccayā. (Saṃkhittaṃ.)",
     "en": "2. Dependent on a wholesome root phenomenon, a non-wholesome non-root phenomenon arises, not by way of object condition. (In brief.)",
     "pt": "2. Em dependência de um dhamma kusala que é uma causa, surge um estado que não é kusala e não é uma causa pela condição de não-objeto. (Resumido.)",
-    "es": "2.  Debido a un dhamma benéfico que es una causa, surge un dhamma que no es benéfico y que no es una causa por condición de no-objeto. (Abreviado)."
+    "es": "2.  Debido a un dhamma kusala que es una causa, surge un dhamma que no es kusala y que no es una causa por condición de no-objeto. (Abreviado)."
   },
   {
     "id": 3083,
@@ -653,7 +653,7 @@
     "paranum": "17",
     "pali": "Abyākato appaccayo dhammo naabyākatassa naappaccayassa dhammassa ārammaṇapaccayena paccayo. Abyākato appaccayo dhammo nakusalassa naappaccayassa dhammassa ārammaṇapaccayena paccayo. Abyākato appaccayo dhammo naakusalassa naappaccayassa dhammassa ārammaṇapaccayena paccayo. Abyākato appaccayo dhammo naakusalassa naappaccayassa ca naabyākatassa naappaccayassa ca dhammassa ārammaṇapaccayena paccayo. Abyākato appaccayo dhammo nakusalassa naappaccayassa ca naakusalassa naappaccayassa ca dhammassa ārammaṇapaccayena paccayo. (5)",
     "en": "17. An indeterminate unconditioned phenomenon is a condition by way of object condition for a non-indeterminate phenomenon that is not unconditioned. An indeterminate unconditioned phenomenon is a condition by way of object condition for a non-wholesome phenomenon that is not unconditioned. An indeterminate unconditioned phenomenon is a condition by way of object condition for a non-unwholesome phenomenon that is not unconditioned. An indeterminate unconditioned phenomenon is a condition by way of object condition for non-unwholesome phenomena that are not unconditioned and non-indeterminate phenomena that are not unconditioned. An indeterminate unconditioned phenomenon is a condition by way of object condition for non-wholesome phenomena that are not unconditioned and non-unwholesome phenomena that are not unconditioned. (5)",
-    "pt": "17. Um dhamma indeterminado e sem condições é condição, por meio da condição de objeto, para um dhamma que não é indeterminado e não é sem condições. Um dhamma indeterminado e sem condições é condição, por meio da condição de objeto, para um dhamma que não é benéfico e não é sem condições. Um dhamma indeterminado e sem condições é condição, por meio da condição de objeto, para um dhamma que não é não-kusala e não é sem condições. Um dhamma indeterminado e sem condições é condição, por meio da condição de objeto, para um dhamma que não é não-kusala e não é sem condições, e para um dhamma que não é indeterminado e não é sem condições. Um dhamma indeterminado e sem condições é condição, por meio da condição de objeto, para um dhamma que não é benéfico e não é sem condições, e para um dhamma que não é não-kusala e não é sem condições. (5)",
+    "pt": "17. Um dhamma indeterminado e sem condições é condição, por meio da condição de objeto, para um dhamma que não é indeterminado e não é sem condições. Um dhamma indeterminado e sem condições é condição, por meio da condição de objeto, para um dhamma que não é kusala e não é sem condições. Um dhamma indeterminado e sem condições é condição, por meio da condição de objeto, para um dhamma que não é não-kusala e não é sem condições. Um dhamma indeterminado e sem condições é condição, por meio da condição de objeto, para um dhamma que não é não-kusala e não é sem condições, e para um dhamma que não é indeterminado e não é sem condições. Um dhamma indeterminado e sem condições é condição, por meio da condição de objeto, para um dhamma que não é kusala e não é sem condições, e para um dhamma que não é não-kusala e não é sem condições. (5)",
     "es": "17.  Un dhamma indeterminado incondicionado es condición para un dhamma que no es indeterminado ni es incondicionado, por condición de objeto. Un dhamma indeterminado incondicionado es condición para un dhamma que no es hábil ni es incondicionado, por condición de objeto. Un dhamma indeterminado incondicionado es condición para un dhamma que no es no-hábil ni es incondicionado, por condición de objeto. Un dhamma indeterminado incondicionado es condición para un dhamma que no es no-hábil ni es incondicionado, y para un dhamma que no es indeterminado ni es incondicionado, por condición de objeto. Un dhamma indeterminado incondicionado es condición para un dhamma que no es hábil ni es incondicionado, y para un dhamma que no es no-hábil ni es incondicionado, por condición de objeto. (5)"
   },
   {
@@ -680,7 +680,7 @@
     "paranum": "18",
     "pali": "Abyākato sanidassano dhammo naabyākatassa nasanidassanassa dhammassa ārammaṇapaccayena paccayo. Abyākato sanidassano dhammo nakusalassa nasanidassanassa…pe… (cha pañhā kātabbā).",
     "en": "18. An indeterminate visible phenomenon is a condition by way of object condition for a non-indeterminate non-visible phenomenon. An indeterminate visible phenomenon is a condition for a non-wholesome non-visible phenomenon… (six questions should be made).",
-    "pt": "18. Um dhamma indeterminado e visível é condição, por meio da condição de objeto, para um dhamma que não é indeterminado e não é visível. Um dhamma indeterminado e visível é condição, por meio da condição de objeto, para um dhamma que não é benéfico e não é visível... e assim por diante... (seis perguntas devem ser feitas).",
+    "pt": "18. Um dhamma indeterminado e visível é condição, por meio da condição de objeto, para um dhamma que não é indeterminado e não é visível. Um dhamma indeterminado e visível é condição, por meio da condição de objeto, para um dhamma que não é kusala e não é visível... e assim por diante... (seis perguntas devem ser feitas).",
     "es": "18.  Un dhamma indeterminado visible es condición para un dhamma que no es indeterminado ni es visible, por condición de objeto. Un dhamma indeterminado visible es condición para un dhamma que no es hábil ni es visible... pe... (se deben hacer seis preguntas)."
   },
   {
@@ -689,8 +689,8 @@
     "paranum": null,
     "pali": "Kusalaṃ anidassanaṃ dhammaṃ paṭicca nakusalo naanidassano dhammo uppajjati hetupaccayā. Akusalena tīṇiyeva. Abyākatena tīṇiyeva. Hetuyā nava.",
     "en": "Dependent on a wholesome non-visible phenomenon, a non-wholesome phenomenon that is not non-visible arises by way of root condition. For the unwholesome, three only. For the indeterminate, three only. Nine in root condition.",
-    "pt": "Dependendo de um dhamma kusala e invisível, surge um dhamma que não é kusala e não é invisível, por meio da condição de causa. Com o não-benéfico, há apenas três. Com o indeterminado, há apenas três. Em causa, há nove.",
-    "es": "En dependencia de un dhamma benéfico no visible, surge un dhamma que no es benéfico y que no es no visible, por la condición de causa. Con lo no benéfico, exactamente tres. Con lo indeterminado, exactamente tres. Por causa, nueve."
+    "pt": "Dependendo de um dhamma kusala e invisível, surge um dhamma que não é kusala e não é invisível, por meio da condição de causa. Com o não-kusala, há apenas três. Com o indeterminado, há apenas três. Em causa, há nove.",
+    "es": "En dependencia de un dhamma kusala no visible, surge un dhamma que no es kusala y que no es no visible, por la condición de causa. Con lo no kusala, exactamente tres. Con lo indeterminado, exactamente tres. Por causa, nueve."
   },
   {
     "id": 3136,
@@ -699,7 +699,7 @@
     "pali": "1-10. Kusalattika-sappaṭighadukaṃ",
     "en": "1-10. The Triplet of the Wholesome, etc., with the Dyad of With Impact.",
     "pt": "1-10. Tríade Kusala e Díade com Impacto",
-    "es": "1-10.  Tríada de lo benéfico y díada de lo que tiene impacto sensorial"
+    "es": "1-10.  Tríada de lo kusala y díada de lo que tiene impacto sensorial"
   },
   {
     "id": 3137,
@@ -707,8 +707,8 @@
     "paranum": "19",
     "pali": "Abyākataṃ sappaṭighaṃ dhammaṃ paṭicca nakusalo nasappaṭigho dhammo uppajjati hetupaccayā. Abyākataṃ sappaṭighaṃ dhammaṃ paṭicca naakusalo nasappaṭigho dhammo uppajjati hetupaccayā. Abyākataṃ sappaṭighaṃ dhammaṃ paṭicca nakusalo nasappaṭigho ca naakusalo nasappaṭigho ca dhammā uppajjanti hetupaccayā. Hetuyā tīṇi.",
     "en": "19. Dependent on an indeterminate phenomenon with impact, a non-wholesome phenomenon without impact arises by way of root condition. Dependent on an indeterminate phenomenon with impact, a non-unwholesome phenomenon without impact arises by way of root condition. Dependent on an indeterminate phenomenon with impact, non-wholesome phenomena without impact and non-unwholesome phenomena without impact arise by way of root condition. Three in root condition.",
-    "pt": "19. Dependendo de um dhamma indeterminado e com impacto, surge um dhamma que não é benéfico e não é com impacto, por meio da condição de causa. Dependendo de um dhamma indeterminado e com impacto, surge um dhamma que não é não-kusala e não é com impacto, por meio da condição de causa. Dependendo de um dhamma indeterminado e com impacto, surgem um dhamma que não é benéfico e não é com impacto e um dhamma que não é não-kusala e não é com impacto, por meio da condição de causa. Em causa, há três.",
-    "es": "19.  En dependencia de un dhamma indeterminado con impacto sensorial, surge un dhamma que no es benéfico y que no tiene impacto sensorial, por la condición de causa. En dependencia de un dhamma indeterminado con impacto sensorial, surge un dhamma que no es no benéfico y que no tiene impacto sensorial, por la condición de causa. En dependencia de un dhamma indeterminado con impacto sensorial, surgen dhammas que no son benéficos y que no tienen impacto sensorial, y que no son no benéficos y que no tienen impacto sensorial, por la condición de causa. Por causa, tres."
+    "pt": "19. Dependendo de um dhamma indeterminado e com impacto, surge um dhamma que não é kusala e não é com impacto, por meio da condição de causa. Dependendo de um dhamma indeterminado e com impacto, surge um dhamma que não é não-kusala e não é com impacto, por meio da condição de causa. Dependendo de um dhamma indeterminado e com impacto, surgem um dhamma que não é kusala e não é com impacto e um dhamma que não é não-kusala e não é com impacto, por meio da condição de causa. Em causa, há três.",
+    "es": "19.  En dependencia de un dhamma indeterminado con impacto sensorial, surge un dhamma que no es kusala y que no tiene impacto sensorial, por la condición de causa. En dependencia de un dhamma indeterminado con impacto sensorial, surge un dhamma que no es no kusala y que no tiene impacto sensorial, por la condición de causa. En dependencia de un dhamma indeterminado con impacto sensorial, surgen dhammas que no son kusala y que no tienen impacto sensorial, y que no son no kusala y que no tienen impacto sensorial, por la condición de causa. Por causa, tres."
   },
   {
     "id": 3138,
@@ -717,7 +717,7 @@
     "pali": "Kusalaṃ appaṭighena tīṇi. Akusalaṃ appaṭighena tīṇi. Abyākataṃ appaṭighena tīṇi. Kusalaṃ appaṭighañca abyākataṃ appaṭighañca tīṇi. Akusalaṃ appaṭighañca abyākataṃ appaṭighañca tīṇi. Hetuyā pannarasa.",
     "en": "For wholesome phenomena without impact, three. For unwholesome phenomena without impact, three. For indeterminate phenomena without impact, three. For wholesome phenomena without impact and indeterminate phenomena without impact, three. For unwholesome phenomena without impact and indeterminate phenomena without impact, three. Fifteen in root condition.",
     "pt": "Com o kusala e sem impacto, há três. Com o akusala e sem impacto, há três. Com o indeterminado e sem impacto, há três. Com o kusala e sem impacto e o indeterminado e sem impacto, há três. Com o akusala e sem impacto e o indeterminado e sem impacto, há três. Em causa, há quinze.",
-    "es": "Con lo benéfico sin impacto sensorial, tres. Con lo no benéfico sin impacto sensorial, tres. Con lo indeterminado sin impacto sensorial, tres. Con lo benéfico sin impacto sensorial y lo indeterminado sin impacto sensorial, tres. Con lo no benéfico sin impacto sensorial y lo indeterminado sin impacto sensorial, tres. Por causa, quince."
+    "es": "Con lo kusala sin impacto sensorial, tres. Con lo no kusala sin impacto sensorial, tres. Con lo indeterminado sin impacto sensorial, tres. Con lo kusala sin impacto sensorial y lo indeterminado sin impacto sensorial, tres. Con lo no kusala sin impacto sensorial y lo indeterminado sin impacto sensorial, tres. Por causa, quince."
   },
   {
     "id": 3139,
@@ -726,7 +726,7 @@
     "pali": "1-11. Kusalattika-rūpīdukaṃ",
     "en": "1-11. The Triplet of the Wholesome, etc., with the Dyad of the Material.",
     "pt": "1-11. Tríade Kusala e Díade Material",
-    "es": "1-11.  Tríada de lo benéfico y díada de lo material"
+    "es": "1-11.  Tríada de lo kusala y díada de lo material"
   },
   {
     "id": 3140,
@@ -734,8 +734,8 @@
     "paranum": "20",
     "pali": "Abyākataṃ rūpiṃ dhammaṃ paṭicca nakusalo narūpī dhammo uppajjati hetupaccayā. Abyākataṃ rūpiṃ dhammaṃ paṭicca naakusalo narūpī dhammo uppajjati hetupaccayā. Abyākataṃ rūpiṃ dhammaṃ paṭicca nakusalo narūpī ca naakusalo narūpī ca dhammā uppajjanti hetupaccayā. Hetuyā tīṇi.",
     "en": "20. Dependent on an indeterminate material phenomenon, a non-wholesome immaterial phenomenon arises by way of root condition. Dependent on an indeterminate material phenomenon, a non-unwholesome immaterial phenomenon arises by way of root condition. Dependent on an indeterminate material phenomenon, non-wholesome immaterial phenomena and non-unwholesome immaterial phenomena arise by way of root condition. Three in root condition.",
-    "pt": "20. Dependendo de um dhamma indeterminado e material, surge um dhamma que não é benéfico e não é material, por meio da condição de causa. Dependendo de um dhamma indeterminado e material, surge um dhamma que não é não-kusala e não é material, por meio da condição de causa. Dependendo de um dhamma indeterminado e material, surgem um dhamma que não é benéfico e não é material e um dhamma que não é não-kusala e não é material, por meio da condição de causa. Em causa, há três.",
-    "es": "20.  En dependencia de un dhamma indeterminado material, surge un dhamma que no es benéfico y que no es material, por la condición de causa. En dependencia de un dhamma indeterminado material, surge un dhamma que no es no benéfico y que no es material, por la condición de causa. En dependencia de un dhamma indeterminado material, surgen dhammas que no son benéficos y que no son materiales, y que no son no benéficos y que no son materiales, por la condición de causa. Por causa, tres."
+    "pt": "20. Dependendo de um dhamma indeterminado e material, surge um dhamma que não é kusala e não é material, por meio da condição de causa. Dependendo de um dhamma indeterminado e material, surge um dhamma que não é não-kusala e não é material, por meio da condição de causa. Dependendo de um dhamma indeterminado e material, surgem um dhamma que não é kusala e não é material e um dhamma que não é não-kusala e não é material, por meio da condição de causa. Em causa, há três.",
+    "es": "20.  En dependencia de un dhamma indeterminado material, surge un dhamma que no es kusala y que no es material, por la condición de causa. En dependencia de un dhamma indeterminado material, surge un dhamma que no es no kusala y que no es material, por la condición de causa. En dependencia de un dhamma indeterminado material, surgen dhammas que no son kusala y que no son materiales, y que no son no kusala y que no son materiales, por la condición de causa. Por causa, tres."
   },
   {
     "id": 3141,
@@ -744,7 +744,7 @@
     "pali": "Kusalaṃ arūpiṃ dhammaṃ paṭicca tīṇi. Akusalaṃ arūpiṃ dhammaṃ paṭicca tīṇi. Abyākataṃ arūpiṃ dhammaṃ paṭicca tīṇi. Hetuyā nava.",
     "en": "Dependent on a wholesome immaterial phenomenon, three. Dependent on an unwholesome immaterial phenomenon, three. Dependent on an indeterminate immaterial phenomenon, three. Nine in root condition.",
     "pt": "Dependendo de um dhamma kusala e imaterial, há três. Dependendo de um dhamma akusala e imaterial, há três. Dependendo de um dhamma indeterminado e imaterial, há três. Em causa, há nove.",
-    "es": "En dependencia de un dhamma benéfico inmaterial, tres. En dependencia de un dhamma no benéfico inmaterial, tres. En dependencia de un dhamma indeterminado inmaterial, tres. Por causa, nueve."
+    "es": "En dependencia de un dhamma kusala inmaterial, tres. En dependencia de un dhamma no kusala inmaterial, tres. En dependencia de un dhamma indeterminado inmaterial, tres. Por causa, nueve."
   },
   {
     "id": 3142,
@@ -753,7 +753,7 @@
     "pali": "1-12. Kusalattika-lokiyadukaṃ",
     "en": "1-12. The Triplet of the Wholesome, etc., with the Mundane Dyad.",
     "pt": "1-12. Tríade Kusala e Díade Mundana",
-    "es": "1-12.  Tríada de lo benéfico y díada de lo mundano"
+    "es": "1-12.  Tríada de lo kusala y díada de lo mundano"
   },
   {
     "id": 3143,
@@ -761,8 +761,8 @@
     "paranum": "21",
     "pali": "Abyākataṃ lokiyaṃ dhammaṃ paccayā naabyākato nalokiyo dhammo uppajjati hetupaccayā. Abyākataṃ lokiyaṃ dhammaṃ paccayā nakusalo nalokiyo dhammo uppajjati hetupaccayā. Abyākataṃ lokiyaṃ dhammaṃ paccayā naakusalo nalokiyo dhammo uppajjati hetupaccayā. Abyākataṃ lokiyaṃ dhammaṃ paccayā naakusalo nalokiyo ca naabyākato nalokiyo ca dhammā uppajjanti hetupaccayā. Abyākataṃ lokiyaṃ dhammaṃ paccayā nakusalo nalokiyo ca naakusalo nalokiyo ca dhammā uppajjanti hetupaccayā. Hetuyā pañca.",
     "en": "21. In dependence on an indeterminate mundane phenomenon, an indeterminate non-mundane phenomenon does not arise by way of root condition. In dependence on an indeterminate mundane phenomenon, a wholesome non-mundane phenomenon does not arise by way of root condition. In dependence on an indeterminate mundane phenomenon, an unwholesome non-mundane phenomenon does not arise by way of root condition. In dependence on an indeterminate mundane phenomenon, unwholesome non-mundane phenomena and indeterminate non-mundane phenomena do not arise by way of root condition. In dependence on an indeterminate mundane phenomenon, wholesome non-mundane phenomena and unwholesome non-mundane phenomena do not arise by way of root condition. By way of root, five.",
-    "pt": "21. partindo de um dhamma indeterminado e mundano, surge um dhamma que não é indeterminado e não é mundano, por meio da condição de causa. partindo de um dhamma indeterminado e mundano, surge um dhamma que não é benéfico e não é mundano, por meio da condição de causa. partindo de um dhamma indeterminado e mundano, surge um dhamma que não é não-kusala e não é mundano, por meio da condição de causa. partindo de um dhamma indeterminado e mundano, surgem um dhamma que não é não-kusala e não é mundano e um dhamma que não é indeterminado e não é mundano, por meio da condição de causa. partindo de um dhamma indeterminado e mundano, surgem um dhamma que não é benéfico e não é mundano e um dhamma que não é não-kusala e não é mundano, por meio da condição de causa. Em causa, há cinco.",
-    "es": "21.  En dependencia de un dhamma indeterminado mundano, surge un dhamma que no es indeterminado y que no es mundano, por la condición de causa. En dependencia de un dhamma indeterminado mundano, surge un dhamma que no es benéfico y que no es mundano, por la condición de causa. En dependencia de un dhamma indeterminado mundano, surge un dhamma que no es no benéfico y que no es mundano, por la condición de causa. En dependencia de un dhamma indeterminado mundano, surgen dhammas que no son no benéficos y que no son mundanos, y que no son indeterminados y que no son mundanos, por la condición de causa. En dependencia de un dhamma indeterminado mundano, surgen dhammas que no son benéficos y que no son mundanos, y que no son no benéficos y que no son mundanos, por la condición de causa. Por causa, cinco."
+    "pt": "21. partindo de um dhamma indeterminado e mundano, surge um dhamma que não é indeterminado e não é mundano, por meio da condição de causa. partindo de um dhamma indeterminado e mundano, surge um dhamma que não é kusala e não é mundano, por meio da condição de causa. partindo de um dhamma indeterminado e mundano, surge um dhamma que não é não-kusala e não é mundano, por meio da condição de causa. partindo de um dhamma indeterminado e mundano, surgem um dhamma que não é não-kusala e não é mundano e um dhamma que não é indeterminado e não é mundano, por meio da condição de causa. partindo de um dhamma indeterminado e mundano, surgem um dhamma que não é kusala e não é mundano e um dhamma que não é não-kusala e não é mundano, por meio da condição de causa. Em causa, há cinco.",
+    "es": "21.  En dependencia de un dhamma indeterminado mundano, surge un dhamma que no es indeterminado y que no es mundano, por la condición de causa. En dependencia de un dhamma indeterminado mundano, surge un dhamma que no es kusala y que no es mundano, por la condición de causa. En dependencia de un dhamma indeterminado mundano, surge un dhamma que no es no kusala y que no es mundano, por la condición de causa. En dependencia de un dhamma indeterminado mundano, surgen dhammas que no son no kusala y que no son mundanos, y que no son indeterminados y que no son mundanos, por la condición de causa. En dependencia de un dhamma indeterminado mundano, surgen dhammas que no son kusala y que no son mundanos, y que no son no kusala y que no son mundanos, por la condición de causa. Por causa, cinco."
   },
   {
     "id": 3144,
@@ -771,7 +771,7 @@
     "pali": "Kusalaṃ lokuttaraṃ dhammaṃ paṭicca nakusalo nalokuttaro dhammo uppajjati hetupaccayā. Kusalaṃ lokuttaraṃ dhammaṃ paṭicca naakusalo nalokuttaro dhammo uppajjati hetupaccayā. Kusalaṃ lokuttaraṃ dhammaṃ paṭicca nakusalo nalokuttaro ca naakusalo nalokuttaro ca dhammā uppajjanti hetupaccayā. Tīṇi.",
     "en": "In dependence on a wholesome supramundane phenomenon, a wholesome non-supramundane phenomenon does not arise by way of root condition. In dependence on a wholesome supramundane phenomenon, an unwholesome non-supramundane phenomenon does not arise by way of root condition. In dependence on a wholesome supramundane phenomenon, wholesome non-supramundane phenomena and unwholesome non-supramundane phenomena do not arise by way of root condition. Three.",
     "pt": "Dependendo de um dhamma kusala e supramundano, surge um dhamma que não é kusala e não é supramundano, por meio da condição de causa. Dependendo de um dhamma kusala e supramundano, surge um dhamma que não é não-kusala e não é supramundano, por meio da condição de causa. Dependendo de um dhamma kusala e supramundano, surgem um dhamma que não é kusala e não é supramundano e um dhamma que não é não-kusala e não é supramundano, por meio da condição de causa. Há três.",
-    "es": "En dependencia de un dhamma benéfico supramundano, surge un dhamma que no es benéfico y que no es supramundano, por la condición de causa. En dependencia de un dhamma benéfico supramundano, surge un dhamma que no es no benéfico y que no es supramundano, por la condición de causa. En dependencia de un dhamma benéfico supramundano, surgen dhammas que no son benéficos y que no son supramundanos, y que no son no benéficos y que no son supramundanos, por la condición de causa. Tres."
+    "es": "En dependencia de un dhamma kusala supramundano, surge un dhamma que no es kusala y que no es supramundano, por la condición de causa. En dependencia de un dhamma kusala supramundano, surge un dhamma que no es no kusala y que no es supramundano, por la condición de causa. En dependencia de un dhamma kusala supramundano, surgen dhammas que no son kusala y que no son supramundanos, y que no son no kusala y que no son supramundanos, por la condición de causa. Tres."
   },
   {
     "id": 3145,
@@ -779,8 +779,8 @@
     "paranum": null,
     "pali": "Abyākataṃ lokuttaraṃ dhammaṃ paṭicca nakusalo nalokuttaro dhammo uppajjati hetupaccayā. Abyākataṃ lokuttaraṃ dhammaṃ paṭicca naakusalo nalokuttaro dhammo uppajjati hetupaccayā. Abyākataṃ lokuttaraṃ dhammaṃ paṭicca nakusalo nalokuttaro ca naakusalo nalokuttaro ca dhammā uppajjanti hetupaccayā. Tīṇi.",
     "en": "In dependence on an indeterminate supramundane phenomenon, a wholesome non-supramundane phenomenon does not arise by way of root condition. In dependence on an indeterminate supramundane phenomenon, an unwholesome non-supramundane phenomenon does not arise by way of root condition. In dependence on an indeterminate supramundane phenomenon, wholesome non-supramundane phenomena and unwholesome non-supramundane phenomena do not arise by way of root condition. Three.",
-    "pt": "Dependendo de um dhamma indeterminado e supramundano, surge um dhamma que não é benéfico e não é supramundano, por meio da condição de causa. Dependendo de um dhamma indeterminado e supramundano, surge um dhamma que não é não-kusala e não é supramundano, por meio da condição de causa. Dependendo de um dhamma indeterminado e supramundano, surgem um dhamma que não é benéfico e não é supramundano e um dhamma que não é não-kusala e não é supramundano, por meio da condição de causa. Há três.",
-    "es": "En dependencia de un dhamma indeterminado supramundano, surge un dhamma que no es benéfico y que no es supramundano, por la condición de causa. En dependencia de un dhamma indeterminado supramundano, surge un dhamma que no es no benéfico y que no es supramundano, por la condición de causa. En dependencia de un dhamma indeterminado supramundano, surgen dhammas que no son benéficos y que no son supramundanos, y que no son no benéficos y que no son supramundanos, por la condición de causa. Tres."
+    "pt": "Dependendo de um dhamma indeterminado e supramundano, surge um dhamma que não é kusala e não é supramundano, por meio da condição de causa. Dependendo de um dhamma indeterminado e supramundano, surge um dhamma que não é não-kusala e não é supramundano, por meio da condição de causa. Dependendo de um dhamma indeterminado e supramundano, surgem um dhamma que não é kusala e não é supramundano e um dhamma que não é não-kusala e não é supramundano, por meio da condição de causa. Há três.",
+    "es": "En dependencia de un dhamma indeterminado supramundano, surge un dhamma que no es kusala y que no es supramundano, por la condición de causa. En dependencia de un dhamma indeterminado supramundano, surge un dhamma que no es no kusala y que no es supramundano, por la condición de causa. En dependencia de un dhamma indeterminado supramundano, surgen dhammas que no son kusala y que no son supramundanos, y que no son no kusala y que no son supramundanos, por la condición de causa. Tres."
   },
   {
     "id": 3146,
@@ -789,7 +789,7 @@
     "pali": "1-13. Kusalattika-kenaciviññeyyadukaṃ",
     "en": "1-13. The Wholesome Triad with the Dyad of What is Knowable by Someone",
     "pt": "1-13. Tríade Kusala e Díade do Cognoscível por Algo",
-    "es": "1-13.  Tríada de lo benéfico y díada de lo que es cognoscible por algo"
+    "es": "1-13.  Tríada de lo kusala y díada de lo que es cognoscible por algo"
   },
   {
     "id": 3147,
@@ -798,7 +798,7 @@
     "pali": "Kusalaṃ kenaci viññeyyaṃ dhammaṃ paṭicca nakusalo nakenaci viññeyyo dhammo uppajjati hetupaccayā. Kusalaṃ kenaci viññeyyaṃ dhammaṃ paṭicca naakusalo nakenaci viññeyyo dhammo uppajjati hetupaccayā. Kusalaṃ kenaci viññeyyaṃ dhammaṃ paṭicca naabyākato nakenaci viññeyyo dhammo uppajjati hetupaccayā. (Saṃkhittaṃ.) Hetuyā ekūnavīsati.",
     "en": "22. In dependence on a wholesome phenomenon knowable by someone, a wholesome phenomenon not knowable by someone does not arise by way of root condition. In dependence on a wholesome phenomenon knowable by someone, an unwholesome phenomenon not knowable by someone does not arise by way of root condition. In dependence on a wholesome phenomenon knowable by someone, an indeterminate phenomenon not knowable by someone does not arise by way of root condition. (Abbreviated.) By way of root, nineteen.",
     "pt": "22. Dependendo de um dhamma kusala e cognoscível por algo, surge um dhamma que não é kusala e não é cognoscível por algo, por meio da condição de causa. Dependendo de um dhamma kusala e cognoscível por algo, surge um dhamma que não é não-kusala e não é cognoscível por algo, por meio da condição de causa. Dependendo de um dhamma kusala e cognoscível por algo, surge um dhamma que não é indeterminado e não é cognoscível por algo, por meio da condição de causa. (Resumido.) Em causa, há dezenove.",
-    "es": "22.  En dependencia de un dhamma benéfico cognoscible por algo, surge un dhamma que no es benéfico y que no es cognoscible por algo, por la condición de causa. En dependencia de un dhamma benéfico cognoscible por algo, surge un dhamma que no es no benéfico y que no es cognoscible por algo, por la condición de causa. En dependencia de un dhamma benéfico cognoscible por algo, surge un dhamma que no es indeterminado y que no es cognoscible por algo, por la condición de causa. (Abreviado). Por causa, diecinueve."
+    "es": "22.  En dependencia de un dhamma kusala cognoscible por algo, surge un dhamma que no es kusala y que no es cognoscible por algo, por la condición de causa. En dependencia de un dhamma kusala cognoscible por algo, surge un dhamma que no es no kusala y que no es cognoscible por algo, por la condición de causa. En dependencia de un dhamma kusala cognoscible por algo, surge un dhamma que no es indeterminado y que no es cognoscible por algo, por la condición de causa. (Abreviado). Por causa, diecinueve."
   },
   {
     "id": 3148,
@@ -807,7 +807,7 @@
     "pali": "Kusalaṃ kenaci naviññeyyaṃ dhammaṃ paṭicca nakusalo nakenaci naviññeyyo dhammo uppajjati hetupaccayā. Kusalaṃ kenaci naviññeyyaṃ dhammaṃ paṭicca naakusalo nakenaci naviññeyyo dhammo uppajjati hetupaccayā. Kusalaṃ kenaci naviññeyyaṃ dhammaṃ paṭicca naabyākato nakenaci naviññeyyo dhammo uppajjati hetupaccayā. (Saṃkhittaṃ.)",
     "en": "23. In dependence on a wholesome phenomenon not knowable by someone, a wholesome phenomenon knowable by someone does not arise by way of root condition. In dependence on a wholesome phenomenon not knowable by someone, an unwholesome phenomenon knowable by someone does not arise by way of root condition. In dependence on a wholesome phenomenon not knowable by someone, an indeterminate phenomenon knowable by someone does not arise by way of root condition. (Abbreviated.)",
     "pt": "23. Dependendo de um dhamma kusala e não cognoscível por algo, surge um dhamma que não é kusala e não é não cognoscível por algo, por meio da condição de causa. Dependendo de um dhamma kusala e não cognoscível por algo, surge um dhamma que não é não-kusala e não é não cognoscível por algo, por meio da condição de causa. Dependendo de um dhamma kusala e não cognoscível por algo, surge um dhamma que não é indeterminado e não é não cognoscível por algo, por meio da condição de causa. (Resumido.)",
-    "es": "23.  En dependencia de un dhamma benéfico que no es cognoscible por algo, surge un dhamma que no es benéfico y que no es no cognoscible por algo, por la condición de causa. En dependencia de un dhamma benéfico que no es cognoscible por algo, surge un dhamma que no es no benéfico y que no es no cognoscible por algo, por la condición de causa. En dependencia de un dhamma benéfico que no es cognoscible por algo, surge un dhamma que no es indeterminado y que no es no cognoscible por algo, por la condición de causa. (Abreviado)."
+    "es": "23.  En dependencia de un dhamma kusala que no es cognoscible por algo, surge un dhamma que no es kusala y que no es no cognoscible por algo, por la condición de causa. En dependencia de un dhamma kusala que no es cognoscible por algo, surge un dhamma que no es no kusala y que no es no cognoscible por algo, por la condición de causa. En dependencia de un dhamma kusala que no es cognoscible por algo, surge un dhamma que no es indeterminado y que no es no cognoscible por algo, por la condición de causa. (Abreviado)."
   },
   {
     "id": 3149,
@@ -825,7 +825,7 @@
     "pali": "1-14-19. Kusalattika-āsavagocchakaṃ",
     "en": "1-14-19. The Wholesome Triad with the Taints Section",
     "pt": "1-14-19. Tríade Kusala e Grupo das Impurezas",
-    "es": "1-14-19.  Tríada de lo benéfico y grupo de las máculas"
+    "es": "1-14-19.  Tríada de lo kusala y grupo de las máculas"
   },
   {
     "id": 3151,
@@ -833,8 +833,8 @@
     "paranum": "24",
     "pali": "Akusalaṃ āsavaṃ dhammaṃ paṭicca naakusalo naāsavo dhammo…pe… nakusalo naāsavo dhammo…pe… naabyākato naāsavo dhammo…pe… nakusalo naāsavo ca naabyākato naāsavo ca dhammā…pe… nakusalo naāsavo ca naakusalo naāsavo ca dhammā uppajjanti hetupaccayā. Hetuyā pañca, ārammaṇe tīṇi…pe… avigate pañca.",
     "en": "24. In dependence on an unwholesome taint phenomenon, an unwholesome non-taint phenomenon does not arise... a wholesome non-taint phenomenon does not arise... an indeterminate non-taint phenomenon does not arise... wholesome non-taint phenomena and indeterminate non-taint phenomena do not arise... wholesome non-taint phenomena and unwholesome non-taint phenomena do not arise by way of root condition. By way of root, five; by way of object, three... by way of non-disappearance, five.",
-    "pt": "24. Dependendo de um dhamma não-benéfico que é uma impureza, surge um dhamma que não é não-benéfico e não é uma impureza... e assim por diante... um dhamma que não é benéfico e não é uma impureza... e assim por diante... um dhamma que não é indeterminado e não é uma impureza... e assim por diante... surgem um dhamma que não é benéfico e não é uma impureza e um dhamma que não é indeterminado e não é uma impureza... e assim por diante... surgem um dhamma que não é benéfico e não é uma impureza e um dhamma que não é não-benéfico e não é uma impureza, por meio da condição de causa. Em causa, há cinco; em objeto, há três... e assim por diante... em não-desaparecimento, há cinco.",
-    "es": "24.  En dependencia de un dhamma no benéfico que es una mácula, surge un dhamma que no es no benéfico y que no es una mácula... pe... que no es benéfico y que no es una mácula... pe... que no es indeterminado y que no es una mácula... pe... surgen dhammas que no son benéficos y que no son máculas, y que no son indeterminados y que no son máculas... pe... surgen dhammas que no son benéficos y que no son máculas, y que no son no benéficos y que no son máculas, por la condición de causa. Por causa, cinco; por objeto, tres... pe... por no-desaparición, cinco."
+    "pt": "24. Dependendo de um dhamma não-kusala que é uma impureza, surge um dhamma que não é não-kusala e não é uma impureza... e assim por diante... um dhamma que não é kusala e não é uma impureza... e assim por diante... um dhamma que não é indeterminado e não é uma impureza... e assim por diante... surgem um dhamma que não é kusala e não é uma impureza e um dhamma que não é indeterminado e não é uma impureza... e assim por diante... surgem um dhamma que não é kusala e não é uma impureza e um dhamma que não é não-kusala e não é uma impureza, por meio da condição de causa. Em causa, há cinco; em objeto, há três... e assim por diante... em não-desaparecimento, há cinco.",
+    "es": "24.  En dependencia de un dhamma no kusala que es una mácula, surge un dhamma que no es no kusala y que no es una mácula... pe... que no es kusala y que no es una mácula... pe... que no es indeterminado y que no es una mácula... pe... surgen dhammas que no son kusala y que no son máculas, y que no son indeterminados y que no son máculas... pe... surgen dhammas que no son kusala y que no son máculas, y que no son no kusala y que no son máculas, por la condición de causa. Por causa, cinco; por objeto, tres... pe... por no-desaparición, cinco."
   },
   {
     "id": 3152,
@@ -842,8 +842,8 @@
     "paranum": null,
     "pali": "Akusalaṃ noāsavaṃ dhammaṃ paṭicca nakusalo nanoāsavo dhammo uppajjati hetupaccayā. Akusalaṃ noāsavaṃ dhammaṃ paṭicca naabyākato nanoāsavo dhammo…pe… nakusalo nanoāsavo ca naabyākato nanoāsavo ca dhammā uppajjanti hetupaccayā. Hetuyā tīṇi…pe… avigate tīṇi.",
     "en": "In dependence on an unwholesome non-taint phenomenon, a wholesome taint phenomenon does not arise by way of root condition. In dependence on an unwholesome non-taint phenomenon, an indeterminate taint phenomenon does not arise... wholesome taint phenomena and indeterminate taint phenomena do not arise by way of root condition. By way of root, three... by way of non-disappearance, three.",
-    "pt": "Dependendo de um dhamma não-benéfico que não é uma impureza, surge um dhamma que não é benéfico e não é um não-impureza, por meio da condição de causa. Dependendo de um dhamma não-benéfico que não é uma impureza, surge um dhamma que não é indeterminado e não é um não-impureza... e assim por diante... surgem um dhamma que não é benéfico e não é um não-impureza e um dhamma que não é indeterminado e não é um não-impureza, por meio da condição de causa. Em causa, há três... e assim por diante... em não-desaparecimento, há três.",
-    "es": "En dependencia de un dhamma no benéfico que no es una mácula, surge un dhamma que no es benéfico y que no es lo que no es una mácula, por la condición de causa. En dependencia de un dhamma no benéfico que no es una mácula, surge un dhamma que no es indeterminado y que no es lo que no es una mácula... pe... surgen dhammas que no son benéficos y que no son lo que no es una mácula, y que no son indeterminados y que no son lo que no es una mácula, por la condición de causa. Por causa, tres... pe... por no-desaparición, tres."
+    "pt": "Dependendo de um dhamma não-kusala que não é uma impureza, surge um dhamma que não é kusala e não é um não-impureza, por meio da condição de causa. Dependendo de um dhamma não-kusala que não é uma impureza, surge um dhamma que não é indeterminado e não é um não-impureza... e assim por diante... surgem um dhamma que não é kusala e não é um não-impureza e um dhamma que não é indeterminado e não é um não-impureza, por meio da condição de causa. Em causa, há três... e assim por diante... em não-desaparecimento, há três.",
+    "es": "En dependencia de un dhamma no kusala que no es una mácula, surge un dhamma que no es kusala y que no es lo que no es una mácula, por la condición de causa. En dependencia de un dhamma no kusala que no es una mácula, surge un dhamma que no es indeterminado y que no es lo que no es una mácula... pe... surgen dhammas que no son kusala y que no son lo que no es una mácula, y que no son indeterminados y que no son lo que no es una mácula, por la condición de causa. Por causa, tres... pe... por no-desaparición, tres."
   },
   {
     "id": 3153,
@@ -860,8 +860,8 @@
     "paranum": "26",
     "pali": "Akusalaṃ āsavasampayuttaṃ dhammaṃ paṭicca naakusalo naāsavasampayutto dhammo …pe… nakusalo naāsavasampayutto dhammo…pe… naabyākato naāsavasampayutto dhammo…pe… nakusalo naāsavasampayutto ca naabyākato naāsavasampayutto ca dhammā…pe… nakusalo naāsavasampayutto ca naakusalo naāsavasampayutto ca dhammā uppajjanti hetupaccayā. Hetuyā pañca.",
     "en": "26. In dependence on an unwholesome phenomenon associated with taints, an unwholesome phenomenon dissociated from taints does not arise... a wholesome phenomenon dissociated from taints does not arise... an indeterminate phenomenon dissociated from taints does not arise... wholesome phenomena dissociated from taints and indeterminate phenomena dissociated from taints do not arise... wholesome phenomena dissociated from taints and unwholesome phenomena dissociated from taints do not arise by way of root condition. By way of root, five.",
-    "pt": "26. Dependendo de um dhamma não-benéfico associado a impurezas, surge um dhamma que não é não-benéfico e não é associado a impurezas... e assim por diante... um dhamma que não é benéfico e não é associado a impurezas... e assim por diante... um dhamma que não é indeterminado e não é associado a impurezas... e assim por diante... surgem um dhamma que não é benéfico e não é associado a impurezas e um dhamma que não é indeterminado e não é associado a impurezas... e assim por diante... surgem um dhamma que não é benéfico e não é associado a impurezas e um dhamma que não é não-benéfico e não é associado a impurezas, por meio da condição de causa. Em causa, há cinco.",
-    "es": "26.  En dependencia de un dhamma no benéfico asociado con las máculas, surge un dhamma que no es no benéfico y que no está asociado con las máculas... pe... que no es benéfico y que no está asociado con las máculas... pe... que no es indeterminado y que no está asociado con las máculas... pe... surgen dhammas que no son benéficos y que no están asociados con las máculas, y que no son indeterminados y que no están asociados con las máculas... pe... surgen dhammas que no son benéficos y que no están asociados con las máculas, y que no son no benéficos y que no están asociados con las máculas, por la condición de causa. Por causa, cinco."
+    "pt": "26. Dependendo de um dhamma não-kusala associado a impurezas, surge um dhamma que não é não-kusala e não é associado a impurezas... e assim por diante... um dhamma que não é kusala e não é associado a impurezas... e assim por diante... um dhamma que não é indeterminado e não é associado a impurezas... e assim por diante... surgem um dhamma que não é kusala e não é associado a impurezas e um dhamma que não é indeterminado e não é associado a impurezas... e assim por diante... surgem um dhamma que não é kusala e não é associado a impurezas e um dhamma que não é não-kusala e não é associado a impurezas, por meio da condição de causa. Em causa, há cinco.",
+    "es": "26.  En dependencia de un dhamma no kusala asociado con las máculas, surge un dhamma que no es no kusala y que no está asociado con las máculas... pe... que no es kusala y que no está asociado con las máculas... pe... que no es indeterminado y que no está asociado con las máculas... pe... surgen dhammas que no son kusala y que no están asociados con las máculas, y que no son indeterminados y que no están asociados con las máculas... pe... surgen dhammas que no son kusala y que no están asociados con las máculas, y que no son no kusala y que no están asociados con las máculas, por la condición de causa. Por causa, cinco."
   },
   {
     "id": 3155,
@@ -869,8 +869,8 @@
     "paranum": null,
     "pali": "Akusalaṃ āsavavippayuttaṃ dhammaṃ paṭicca nakusalo naāsavavippayutto dhammo…pe… naabyākato naāsavavippayutto dhammo…pe… nakusalo naāsavavippayutto ca naabyākato naāsavavippayutto ca dhammā uppajjanti hetupaccayā. Hetuyā tīṇi.",
     "en": "In dependence on an unwholesome phenomenon dissociated from taints, a wholesome phenomenon associated with taints does not arise... an indeterminate phenomenon associated with taints does not arise... wholesome phenomena associated with taints and indeterminate phenomena associated with taints do not arise by way of root condition. By way of root, three.",
-    "pt": "Dependendo de um dhamma não-benéfico dissociado de impurezas, surge um dhamma que não é benéfico e não é dissociado de impurezas... e assim por diante... um dhamma que não é indeterminado e não é dissociado de impurezas... e assim por diante... surgem um dhamma que não é benéfico e não é dissociado de impurezas e um dhamma que não é indeterminado e não é dissociado de impurezas, por meio da condição de causa. Em causa, há três.",
-    "es": "En dependencia de un dhamma no benéfico disociado de las máculas, surge un dhamma que no es benéfico y que no está disociado de las máculas... pe... que no es indeterminado y que no está disociado de las máculas... pe... surgen dhammas que no son benéficos y que no están disociados de las máculas, y que no son indeterminados y que no están disociados de las máculas, por la condición de causa. Por causa, tres."
+    "pt": "Dependendo de um dhamma não-kusala dissociado de impurezas, surge um dhamma que não é kusala e não é dissociado de impurezas... e assim por diante... um dhamma que não é indeterminado e não é dissociado de impurezas... e assim por diante... surgem um dhamma que não é kusala e não é dissociado de impurezas e um dhamma que não é indeterminado e não é dissociado de impurezas, por meio da condição de causa. Em causa, há três.",
+    "es": "En dependencia de un dhamma no kusala disociado de las máculas, surge un dhamma que no es kusala y que no está disociado de las máculas... pe... que no es indeterminado y que no está disociado de las máculas... pe... surgen dhammas que no son kusala y que no están disociados de las máculas, y que no son indeterminados y que no están disociados de las máculas, por la condición de causa. Por causa, tres."
   },
   {
     "id": 3156,
@@ -878,7 +878,7 @@
     "paranum": "27",
     "pali": "Akusalaṃ āsavañceva sāsavañca dhammaṃ paṭicca naakusalo naāsavo ceva naanāsavo ca dhammo…pe… nakusalo naāsavo ceva naanāsavo ca dhammo…pe… naabyākato naāsavo ceva naanāsavo ca dhammo…pe… nakusalo naāsavo ceva naanāsavo ca naabyākato naāsavo ceva naanāsavo ca dhammā…pe… nakusalo naāsavo ceva naanāsavo ca naakusalo naāsavo ceva naanāsavo ca dhammā uppajjanti hetupaccayā. Hetuyā pañca.",
     "en": "27. In dependence on an unwholesome phenomenon that is both a taint and tainted, an unwholesome phenomenon that is not a taint and is tainted does not arise... a wholesome phenomenon that is not a taint and is tainted does not arise... an indeterminate phenomenon that is not a taint and is tainted does not arise... wholesome phenomena that are not a taint and are tainted and indeterminate phenomena that are not a taint and are tainted do not arise... wholesome phenomena that are not a taint and are tainted and unwholesome phenomena that are not a taint and are tainted do not arise by way of root condition. By way of root, five.",
-    "pt": "27. Dependendo de um dhamma não-benéfico que é tanto uma impureza quanto sujeito a impurezas, surge um dhamma que não é não-benéfico, e que não é uma impureza e não é livre de impurezas... e assim por diante... um dhamma que não é benéfico, e que não é uma impureza e não é livre de impurezas... e assim por diante... um dhamma que não é indeterminado, e que não é uma impureza e não é livre de impurezas... e assim por diante... surgem um dhamma que não é benéfico, e que não é uma impureza e não é livre de impurezas, e um dhamma que não é indeterminado, e que não é uma impureza e não é livre de impurezas... e assim por diante... surgem um dhamma que não é benéfico, e que não é uma impureza e não é livre de impurezas, e um dhamma que não é não-benéfico, e que não é uma impureza e não é livre de impurezas, por meio da condição de causa. Em causa, há cinco.",
+    "pt": "27. Dependendo de um dhamma não-kusala que é tanto uma impureza quanto sujeito a impurezas, surge um dhamma que não é não-kusala, e que não é uma impureza e não é livre de impurezas... e assim por diante... um dhamma que não é kusala, e que não é uma impureza e não é livre de impurezas... e assim por diante... um dhamma que não é indeterminado, e que não é uma impureza e não é livre de impurezas... e assim por diante... surgem um dhamma que não é kusala, e que não é uma impureza e não é livre de impurezas, e um dhamma que não é indeterminado, e que não é uma impureza e não é livre de impurezas... e assim por diante... surgem um dhamma que não é kusala, e que não é uma impureza e não é livre de impurezas, e um dhamma que não é não-kusala, e que não é uma impureza e não é livre de impurezas, por meio da condição de causa. Em causa, há cinco.",
     "es": "27.  Dependiendo de un dhamma inhábil que es tanto una mácula como propenso a las máculas, surge un dhamma que no es inhábil y no es ni una mácula ni libre de máculas... etc... surge un dhamma que no es hábil y no es ni una mácula ni libre de máculas... etc... surge un dhamma que no es indeterminado y no es ni una mácula ni libre de máculas... etc... surgen dhammas que no son hábiles y no son ni una mácula ni libre de máculas y dhammas que no son indeterminados y no son ni una mácula ni libre de máculas... etc... surgen dhammas que no son hábiles y no son ni una mácula ni libre de máculas y dhammas que no son inhábiles y no son ni una mácula ni libre de máculas por la condición de causa. Cinco por causa."
   },
   {
@@ -887,7 +887,7 @@
     "paranum": null,
     "pali": "Akusalaṃ sāsavañceva no ca āsavaṃ dhammaṃ paṭicca naakusalo naanāsavo ceva nano ca āsavo dhammo…pe… naabyākato naanāsavo ceva nano ca āsavo dhammo…pe… nakusalo naanāsavo ceva nano ca āsavo naabyākato naanāsavo ceva nano āsavo ca dhammā uppajjanti hetupaccayā. Hetuyā tīṇi.",
     "en": "In dependence on an unwholesome phenomenon that is tainted but not a taint, an unwholesome phenomenon that is both tainted and a taint does not arise... an indeterminate phenomenon that is both tainted and a taint does not arise... wholesome phenomena that are both tainted and a taint and indeterminate phenomena that are both tainted and a taint do not arise by way of root condition. By way of root, three.",
-    "pt": "Dependendo de um dhamma não-benéfico que é sujeito a impurezas mas não é uma impureza, surge um dhamma que não é não-benéfico, e que não é livre de impurezas e não é um não-impureza... e assim por diante... um dhamma que não é indeterminado, e que não é livre de impurezas e não é um não-impureza... e assim por diante... surgem um dhamma que não é benéfico, e que não é livre de impurezas e não é um não-impureza, e um dhamma que não é indeterminado, e que não é livre de impurezas e não é um não-impureza, por meio da condição de causa. Em causa, há três.",
+    "pt": "Dependendo de um dhamma não-kusala que é sujeito a impurezas mas não é uma impureza, surge um dhamma que não é não-kusala, e que não é livre de impurezas e não é um não-impureza... e assim por diante... um dhamma que não é indeterminado, e que não é livre de impurezas e não é um não-impureza... e assim por diante... surgem um dhamma que não é kusala, e que não é livre de impurezas e não é um não-impureza, e um dhamma que não é indeterminado, e que não é livre de impurezas e não é um não-impureza, por meio da condição de causa. Em causa, há três.",
     "es": "En dependencia de un dhamma que es inhábil, que tiene influjos y que no es un influjo, surge un dhamma que no es inhábil, que no carece de influjos y que no es 'no-influjo'... [pe]... surge un dhamma que no es indeterminado, que no carece de influjos y que no es 'no-influjo'... [pe]... surgen dhammas que no son hábiles, que no carecen de influjos y que no son 'no-influjos', y dhammas que no son indeterminados, que no carecen de influjos y que no son 'no-influjos', debido a la condición de raíz. Tres en la raíz."
   },
   {
@@ -896,7 +896,7 @@
     "paranum": "28",
     "pali": "Akusalaṃ āsavañceva āsavasampayuttañca dhammaṃ paṭicca nakusalo naāsavo ceva naāsavavippayutto ca dhammo…pe… naabyākato naāsavo ceva naāsavavippayutto ca dhammo…pe… nakusalo naāsavo ceva naāsavavippayutto ca naabyākato naāsavo ceva naāsavavippayutto ca dhammā uppajjanti hetupaccayā. Hetuyā tīṇi.",
     "en": "28. In dependence on an unwholesome phenomenon that is both a taint and associated with taints, a wholesome phenomenon that is not a taint and is associated with taints does not arise... an indeterminate phenomenon that is not a taint and is associated with taints does not arise... wholesome phenomena that are not a taint and are associated with taints and indeterminate phenomena that are not a taint and are associated with taints do not arise by way of root condition. By way of root, three.",
-    "pt": "28. Dependendo de um dhamma não-benéfico que é tanto uma impureza quanto associado a impurezas, surge um dhamma que não é benéfico, e que não é uma impureza e não é dissociado de impurezas... e assim por diante... um dhamma que não é indeterminado, e que não é uma impureza e não é dissociado de impurezas... e assim por diante... surgem um dhamma que não é benéfico, e que não é uma impureza e não é dissociado de impurezas, e um dhamma que não é indeterminado, e que não é uma impureza e não é dissociado de impurezas, por meio da condição de causa. Em causa, há três.",
+    "pt": "28. Dependendo de um dhamma não-kusala que é tanto uma impureza quanto associado a impurezas, surge um dhamma que não é kusala, e que não é uma impureza e não é dissociado de impurezas... e assim por diante... um dhamma que não é indeterminado, e que não é uma impureza e não é dissociado de impurezas... e assim por diante... surgem um dhamma que não é kusala, e que não é uma impureza e não é dissociado de impurezas, e um dhamma que não é indeterminado, e que não é uma impureza e não é dissociado de impurezas, por meio da condição de causa. Em causa, há três.",
     "es": "28.  En dependencia de un dhamma que es inhábil, que es tanto un influjo como algo asociado con los influjos, surge un dhamma que no es hábil, que no es un influjo y que no está disociado de los influjos... [pe]... surge un dhamma que no es indeterminado, que no es un influjo y que no está disociado de los influjos... [pe]... surgen dhammas que no son hábiles, que no son influjos y que no están disociados de los influjos, y dhammas que no son indeterminados, que no son influjos y que no están disociados de los influjos, debido a la condición de raíz. Tres en la raíz."
   },
   {
@@ -905,7 +905,7 @@
     "paranum": null,
     "pali": "Akusalaṃ āsavasampayuttañceva no ca āsavaṃ dhammaṃ paṭicca nakusalo naāsavavippayutto ceva nano ca āsavo dhammo…pe… naabyākato naāsavavippayutto ceva nano ca āsavo dhammo …pe… nakusalo naāsavavippayutto ceva nanoāsavo ca naabyākato naāsavavippayutto ceva nano ca āsavo ca dhammā uppajjanti hetupaccayā. Hetuyā tīṇi.",
     "en": "Conditioned by an unwholesome phenomenon that is associated with taints but is not a taint, a not-wholesome, not-dissociated-from-taints, and not-a-taint phenomenon arises… a not-indeterminate, not-dissociated-from-taints, and not-a-taint phenomenon arises… both not-wholesome, not-dissociated-from-taints, and not-a-taint phenomena and not-indeterminate, not-dissociated-from-taints, and not-a-taint phenomena arise by way of root condition. By way of root, three.",
-    "pt": "Dependendo de um dhamma não-benéfico que é associado a impurezas mas não é uma impureza, surge um dhamma que não é benéfico, e que não é dissociado de impurezas e não é um não-impureza... e assim por diante... um dhamma que não é indeterminado, e que não é dissociado de impurezas e não é um não-impureza... e assim por diante... surgem um dhamma que não é benéfico, e que não é dissociado de impurezas e não é um não-impureza, e um dhamma que não é indeterminado, e que não é dissociado de impurezas e não é um não-impureza, por meio da condição de causa. Em causa, há três.",
+    "pt": "Dependendo de um dhamma não-kusala que é associado a impurezas mas não é uma impureza, surge um dhamma que não é kusala, e que não é dissociado de impurezas e não é um não-impureza... e assim por diante... um dhamma que não é indeterminado, e que não é dissociado de impurezas e não é um não-impureza... e assim por diante... surgem um dhamma que não é kusala, e que não é dissociado de impurezas e não é um não-impureza, e um dhamma que não é indeterminado, e que não é dissociado de impurezas e não é um não-impureza, por meio da condição de causa. Em causa, há três.",
     "es": "En dependencia de un dhamma que es inhábil, que está asociado con los influjos y que no es un influjo, surge un dhamma que no es hábil, que no está disociado de los influjos y que no es un influjo... [pe]... surge un dhamma que no es indeterminado, que no está disociado de los influjos y que no es un influjo... [pe]... surgen dhammas que no son hábiles, que no están disociados de los influjos y que no son influjos, y dhammas que no son indeterminados, que no están disociados de los influjos y que no son influjos, debido a la condición de raíz. Tres en la raíz."
   },
   {
@@ -959,7 +959,7 @@
     "paranum": null,
     "pali": "Akusalaṃ sārammaṇaṃ dhammaṃ paṭicca naakusalo nasārammaṇo dhammo uppajjati hetupaccayā. Akusalaṃ sārammaṇaṃ dhammaṃ paṭicca nakusalo nasārammaṇo dhammo uppajjati hetupaccayā. Akusalaṃ sārammaṇaṃ dhammaṃ paṭicca nakusalo nasārammaṇo ca naakusalo nasārammaṇo ca dhammā uppajjanti hetupaccayā. Tīṇi.",
     "en": "Conditioned by an unwholesome phenomenon that is object-supported, a not-unwholesome, not-object-supported phenomenon arises by root condition. Conditioned by an unwholesome phenomenon that is object-supported, a not-wholesome, not-object-supported phenomenon arises by root condition. Conditioned by an unwholesome phenomenon that is object-supported, both a not-wholesome, not-object-supported phenomenon and a not-unwholesome, not-object-supported phenomenon arise by root condition. Three.",
-    "pt": "Dependendo de um dhamma não-benéfico e com objeto, surge um dhamma que não é não-benéfico e não é com objeto, por meio da condição de causa. Dependendo de um dhamma não-benéfico e com objeto, surge um dhamma que não é benéfico e não é com objeto, por meio da condição de causa. Dependendo de um dhamma não-benéfico e com objeto, surgem um dhamma que não é benéfico e não é com objeto e um dhamma que não é não-benéfico e não é com objeto, por meio da condição de causa. Há três.",
+    "pt": "Dependendo de um dhamma não-kusala e com objeto, surge um dhamma que não é não-kusala e não é com objeto, por meio da condição de causa. Dependendo de um dhamma não-kusala e com objeto, surge um dhamma que não é kusala e não é com objeto, por meio da condição de causa. Dependendo de um dhamma não-kusala e com objeto, surgem um dhamma que não é kusala e não é com objeto e um dhamma que não é não-kusala e não é com objeto, por meio da condição de causa. Há três.",
     "es": "En dependencia de un dhamma inhábil que tiene un objeto, surge un dhamma que no es inhábil y que no tiene objeto, debido a la condición de raíz. En dependencia de un dhamma inhábil que tiene un objeto, surge un dhamma que no es hábil y que no tiene objeto, debido a la condición de raíz. En dependencia de un dhamma inhábil que tiene un objeto, surgen un dhamma que no es hábil y que no tiene objeto, y un dhamma que no es inhábil y que no tiene objeto, debido a la condición de raíz. Tres."
   },
   {
@@ -968,7 +968,7 @@
     "paranum": null,
     "pali": "Abyākataṃ sārammaṇaṃ dhammaṃ paṭicca nakusalo nasārammaṇo dhammo uppajjati hetupaccayā. Tīṇi.",
     "en": "Conditioned by an indeterminate phenomenon that is object-supported, a not-wholesome, not-object-supported phenomenon arises by root condition. Three.",
-    "pt": "Dependendo de um dhamma indeterminado e com objeto, surge um dhamma que não é benéfico e não é com objeto, por meio da condição de causa. Há três.",
+    "pt": "Dependendo de um dhamma indeterminado e com objeto, surge um dhamma que não é kusala e não é com objeto, por meio da condição de causa. Há três.",
     "es": "En dependencia de un dhamma indeterminado que tiene un objeto, surge un dhamma que no es hábil y que no tiene objeto, debido a la condición de raíz. Tres."
   },
   {
@@ -986,7 +986,7 @@
     "paranum": "32",
     "pali": "Abyākataṃ anārammaṇaṃ dhammaṃ paṭicca nakusalo naanārammaṇo dhammo uppajjati hetupaccayā. Abyākataṃ anārammaṇaṃ dhammaṃ paṭicca naakusalo naanārammaṇo dhammo uppajjati hetupaccayā. Abyākataṃ anārammaṇaṃ dhammaṃ paṭicca nakusalo naanārammaṇo ca naakusalo naanārammaṇo ca dhammā uppajjanti hetupaccayā. (Saṃkhittaṃ.) Hetuyā tīṇi.",
     "en": "32. Conditioned by an indeterminate phenomenon that is not object-supported, a not-wholesome, object-supported phenomenon arises by root condition. Conditioned by an indeterminate phenomenon that is not object-supported, a not-unwholesome, object-supported phenomenon arises by root condition. Conditioned by an indeterminate phenomenon that is not object-supported, both a not-wholesome, object-supported phenomenon and a not-unwholesome, object-supported phenomenon arise by root condition. (Abbreviated.) By root condition: three.",
-    "pt": "32. Dependendo de um dhamma indeterminado e sem objeto, surge um dhamma que não é benéfico e não é sem objeto, por meio da condição de causa. Dependendo de um dhamma indeterminado e sem objeto, surge um dhamma que não é não-kusala e não é sem objeto, por meio da condição de causa. Dependendo de um dhamma indeterminado e sem objeto, surgem um dhamma que não é benéfico e não é sem objeto e um dhamma que não é não-kusala e não é sem objeto, por meio da condição de causa. (Resumido.) Em causa, há três.",
+    "pt": "32. Dependendo de um dhamma indeterminado e sem objeto, surge um dhamma que não é kusala e não é sem objeto, por meio da condição de causa. Dependendo de um dhamma indeterminado e sem objeto, surge um dhamma que não é não-kusala e não é sem objeto, por meio da condição de causa. Dependendo de um dhamma indeterminado e sem objeto, surgem um dhamma que não é kusala e não é sem objeto e um dhamma que não é não-kusala e não é sem objeto, por meio da condição de causa. (Resumido.) Em causa, há três.",
     "es": "32.  En dependencia de un dhamma indeterminado que no tiene objeto, surge un dhamma que no es hábil y que no carece de objeto, debido a la condición de raíz. En dependencia de un dhamma indeterminado que no tiene objeto, surge un dhamma que no es inhábil y que no carece de objeto, debido a la condición de raíz. En dependencia de un dhamma indeterminado que no tiene objeto, surgen un dhamma que no es hábil y que no carece de objeto, y un dhamma que no es inhábil y que no carece de objeto, debido a la condición de raíz. (Breve). Tres en la raíz."
   },
   {
@@ -1013,7 +1013,7 @@
     "paranum": null,
     "pali": "Akusalaṃ cittaṃ dhammaṃ paṭicca naakusalo nacitto dhammo uppajjati hetupaccayā. Akusalaṃ cittaṃ dhammaṃ paṭicca nakusalo nacitto dhammo uppajjati hetupaccayā. Akusalaṃ cittaṃ dhammaṃ paṭicca naabyākato nacitto dhammo uppajjati hetupaccayā. Akusalaṃ cittaṃ dhammaṃ paṭicca nakusalo nacitto ca naabyākato nacitto ca dhammā uppajjanti hetupaccayā. Akusalaṃ cittaṃ dhammaṃ paṭicca nakusalo nacitto ca naakusalo nacitto ca dhammā uppajjanti hetupaccayā. Pañca.",
     "en": "Conditioned by an unwholesome phenomenon that is consciousness, a not-unwholesome, not-consciousness phenomenon arises by root condition. Conditioned by an unwholesome phenomenon that is consciousness, a not-wholesome, not-consciousness phenomenon arises by root condition. Conditioned by an unwholesome phenomenon that is consciousness, a not-indeterminate, not-consciousness phenomenon arises by root condition. Conditioned by an unwholesome phenomenon that is consciousness, both a not-wholesome, not-consciousness phenomenon and a not-indeterminate, not-consciousness phenomenon arise by root condition. Conditioned by an unwholesome phenomenon that is consciousness, both a not-wholesome, not-consciousness phenomenon and a not-unwholesome, not-consciousness phenomenon arise by root condition. Five.",
-    "pt": "Em dependência de um dhamma akusala que é citta, surge um dhamma não-prejudicial e não-mente devido à condição de causa. Em dependência de um dhamma akusala que é citta, surge um dhamma não-benéfico e não-mente devido à condição de causa. Em dependência de um dhamma akusala que é citta, surge um dhamma não-indeterminado e não-mente devido à condição de causa. Em dependência de um dhamma akusala que é citta, surgem dhammas não-benéficos e não-mente, e não-indeterminados e não-mente devido à condição de causa. Em dependência de um dhamma akusala que é citta, surgem dhammas não-benéficos e não-mente, e não-prejudiciais e não-mente devido à condição de causa. Cinco.",
+    "pt": "Em dependência de um dhamma akusala que é citta, surge um dhamma não-prejudicial e não-mente devido à condição de causa. Em dependência de um dhamma akusala que é citta, surge um dhamma não-kusala e não-mente devido à condição de causa. Em dependência de um dhamma akusala que é citta, surge um dhamma não-indeterminado e não-mente devido à condição de causa. Em dependência de um dhamma akusala que é citta, surgem dhammas não-kusala e não-mente, e não-indeterminados e não-mente devido à condição de causa. Em dependência de um dhamma akusala que é citta, surgem dhammas não-kusala e não-mente, e não-prejudiciais e não-mente devido à condição de causa. Cinco.",
     "es": "En dependencia de un dhamma que es inhábil y es mente, surge un dhamma que no es inhábil y que no es mente, debido a la condición de raíz. En dependencia de un dhamma que es inhábil y es mente, surge un dhamma que no es hábil y que no es mente, debido a la condición de raíz. En dependencia de un dhamma que es inhábil y es mente, surge un dhamma que no es indeterminado y que no es mente, debido a la condición de raíz. En dependencia de un dhamma que es inhábil y es mente, surgen un dhamma que no es hábil y que no es mente, y un dhamma que no es indeterminado y que no es mente, debido a la condición de raíz. En dependencia de un dhamma que es inhábil y es mente, surgen un dhamma que no es hábil y que no es mente, y un dhamma que no es inhábil y que no es mente, debido a la condición de raíz. Cinco."
   },
   {
@@ -1040,7 +1040,7 @@
     "paranum": null,
     "pali": "Akusalaṃ nocittaṃ dhammaṃ paṭicca nakusalo nanocitto dhammo uppajjati hetupaccayā. Akusalaṃ nocittaṃ dhammaṃ paṭicca naabyākato nanocitto dhammo uppajjati hetupaccayā. Akusalaṃ nocittaṃ dhammaṃ paṭicca nakusalo nanocitto ca naabyākato nanocitto ca dhammā uppajjanti hetupaccayā. Tīṇi.",
     "en": "Conditioned by an unwholesome phenomenon that is not consciousness, a not-wholesome, consciousness phenomenon arises by root condition. Conditioned by an unwholesome phenomenon that is not consciousness, a not-indeterminate, consciousness phenomenon arises by root condition. Conditioned by an unwholesome phenomenon that is not consciousness, both a not-wholesome, consciousness phenomenon and a not-indeterminate, consciousness phenomenon arise by root condition. Three.",
-    "pt": "Em dependência de um dhamma akusala que não é citta, surge um dhamma não-benéfico e não não-mente devido à condição de causa. Em dependência de um dhamma akusala que não é citta, surge um dhamma não-indeterminado e não não-mente devido à condição de causa. Em dependência de um dhamma akusala que não é citta, surgem dhammas não-benéficos e não não-mente, e não-indeterminados e não não-mente devido à condição de causa. Três.",
+    "pt": "Em dependência de um dhamma akusala que não é citta, surge um dhamma não-kusala e não não-mente devido à condição de causa. Em dependência de um dhamma akusala que não é citta, surge um dhamma não-indeterminado e não não-mente devido à condição de causa. Em dependência de um dhamma akusala que não é citta, surgem dhammas não-kusala e não não-mente, e não-indeterminados e não não-mente devido à condição de causa. Três.",
     "es": "En dependencia de un dhamma que es inhábil y no es mente, surge un dhamma que no es hábil y que no es 'no-mente', debido a la condición de raíz. En dependencia de un dhamma que es inhábil y no es mente, surge un dhamma que no es indeterminado y que no es 'no-mente', debido a la condición de raíz. En dependencia de un dhamma que es inhábil y no es mente, surgen un dhamma que no es hábil y que no es 'no-mente', y un dhamma que no es indeterminado y que no es 'no-mente', debido a la condición de raíz. Tres."
   },
   {
@@ -1076,7 +1076,7 @@
     "paranum": null,
     "pali": "Akusalaṃ cetasikaṃ dhammaṃ paṭicca naakusalo nacetasiko dhammo uppajjati hetupaccayā. Akusalaṃ cetasikaṃ dhammaṃ paṭicca nakusalo nacetasiko dhammo uppajjati hetupaccayā. Akusalaṃ cetasikaṃ dhammaṃ paṭicca naabyākato nacetasiko dhammo uppajjati hetupaccayā. Akusalaṃ cetasikaṃ dhammaṃ paṭicca nakusalo nacetasiko ca naabyākato nacetasiko ca dhammā uppajjanti hetupaccayā. Akusalaṃ cetasikaṃ dhammaṃ paṭicca nakusalo nacetasiko ca naakusalo nacetasiko ca dhammā uppajjanti hetupaccayā. Pañca.",
     "en": "Dependent on an unwholesome mental concomitant, a phenomenon that is neither unwholesome nor a mental concomitant arises by root condition. Dependent on an unwholesome mental concomitant, a phenomenon that is neither wholesome nor a mental concomitant arises by root condition. Dependent on an unwholesome mental concomitant, a phenomenon that is neither indeterminate nor a mental concomitant arises by root condition. Dependent on an unwholesome mental concomitant, phenomena that are neither wholesome nor mental concomitants and neither indeterminate nor mental concomitants arise by root condition. Dependent on an unwholesome mental concomitant, phenomena that are neither wholesome nor mental concomitants and neither unwholesome nor mental concomitants arise by root condition. Five.",
-    "pt": "Em dependência de um dhamma akusala que é fator mental, surge um dhamma não-prejudicial e não-fator mental devido à condição de causa. Em dependência de um dhamma akusala que é fator mental, surge um dhamma não-benéfico e não-fator mental devido à condição de causa. Em dependência de um dhamma akusala que é fator mental, surge um dhamma não-indeterminado e não-fator mental devido à condição de causa. Em dependência de um dhamma akusala que é fator mental, surgem dhammas não-benéficos e não-fator mental, e não-indeterminados e não-fator mental devido à condição de causa. Em dependência de um dhamma akusala que é fator mental, surgem dhammas não-benéficos e não-fator mental, e não-prejudiciais e não-fator mental devido à condição de causa. Cinco.",
+    "pt": "Em dependência de um dhamma akusala que é fator mental, surge um dhamma não-prejudicial e não-fator mental devido à condição de causa. Em dependência de um dhamma akusala que é fator mental, surge um dhamma não-kusala e não-fator mental devido à condição de causa. Em dependência de um dhamma akusala que é fator mental, surge um dhamma não-indeterminado e não-fator mental devido à condição de causa. Em dependência de um dhamma akusala que é fator mental, surgem dhammas não-kusala e não-fator mental, e não-indeterminados e não-fator mental devido à condição de causa. Em dependência de um dhamma akusala que é fator mental, surgem dhammas não-kusala e não-fator mental, e não-prejudiciais e não-fator mental devido à condição de causa. Cinco.",
     "es": "Dependiendo de un dhamma mental insano, surge un dhamma que no es insano ni mental por condición de raíz. Dependiendo de un dhamma mental insano, surge un dhamma que no es sano ni mental por condición de raíz. Dependiendo de un dhamma mental insano, surge un dhamma que no es indeterminado ni mental por condición de raíz. Dependiendo de un dhamma mental insano, surgen un dhamma que no es sano ni mental y un dhamma que no es indeterminado ni mental por condición de raíz. Dependiendo de un dhamma mental insano, surgen un dhamma que no es sano ni mental y un dhamma que no es insano ni mental por condición de raíz. Cinco."
   },
   {
@@ -1157,7 +1157,7 @@
     "paranum": null,
     "pali": "Akusalaṃ cittasaṃsaṭṭhaṃ dhammaṃ paṭicca naakusalo nacittasaṃsaṭṭho dhammo uppajjati hetupaccayā. Akusalaṃ cittasaṃsaṭṭhaṃ dhammaṃ paṭicca nakusalo nacittasaṃsaṭṭho dhammo uppajjati hetupaccayā. Akusalaṃ cittasaṃsaṭṭhaṃ dhammaṃ paṭicca naabyākato nacittasaṃsaṭṭho dhammo uppajjati hetupaccayā. Akusalaṃ cittasaṃsaṭṭhaṃ dhammaṃ paṭicca nakusalo nacittasaṃsaṭṭho ca naabyākato nacittasaṃsaṭṭho ca dhammā uppajjanti hetupaccayā. Akusalaṃ cittasaṃsaṭṭhaṃ dhammaṃ paṭicca nakusalo nacittasaṃsaṭṭho ca naakusalo nacittasaṃsaṭṭho ca dhammā uppajjanti hetupaccayā. Pañca.",
     "en": "Dependent on an unwholesome phenomenon conjoined with mind, a phenomenon that is neither unwholesome nor conjoined with mind arises by root condition. Dependent on an unwholesome phenomenon conjoined with mind, a phenomenon that is neither wholesome nor conjoined with mind arises by root condition. Dependent on an unwholesome phenomenon conjoined with mind, a phenomenon that is neither indeterminate nor conjoined with mind arises by root condition. Dependent on an unwholesome phenomenon conjoined with mind, phenomena that are neither wholesome nor conjoined with mind and neither indeterminate nor conjoined with mind arise by root condition. Dependent on an unwholesome phenomenon conjoined with mind, phenomena that are neither wholesome nor conjoined with mind and neither unwholesome nor conjoined with mind arise by root condition. Five.",
-    "pt": "Em dependência de um dhamma akusala conjungido com o citta, surge um dhamma não-prejudicial e não-conjungido com o citta devido à condição de causa. Em dependência de um dhamma akusala conjungido com o citta, surge um dhamma não-benéfico e não-conjungido com o citta devido à condição de causa. Em dependência de um dhamma akusala conjungido com o citta, surge um dhamma não-indeterminado e não-conjungido com o citta devido à condição de causa. Em dependência de um dhamma akusala conjungido com o citta, surgem dhammas não-benéficos e não-conjungidos com o citta, e não-indeterminados e não-conjungidos com o citta devido à condição de causa. Em dependência de um dhamma akusala conjungido com o citta, surgem dhammas não-benéficos e não-conjungidos com o citta, e não-prejudiciais e não-conjungidos com o citta devido à condição de causa. Cinco.",
+    "pt": "Em dependência de um dhamma akusala conjungido com o citta, surge um dhamma não-prejudicial e não-conjungido com o citta devido à condição de causa. Em dependência de um dhamma akusala conjungido com o citta, surge um dhamma não-kusala e não-conjungido com o citta devido à condição de causa. Em dependência de um dhamma akusala conjungido com o citta, surge um dhamma não-indeterminado e não-conjungido com o citta devido à condição de causa. Em dependência de um dhamma akusala conjungido com o citta, surgem dhammas não-kusala e não-conjungidos com o citta, e não-indeterminados e não-conjungidos com o citta devido à condição de causa. Em dependência de um dhamma akusala conjungido com o citta, surgem dhammas não-kusala e não-conjungidos com o citta, e não-prejudiciais e não-conjungidos com o citta devido à condição de causa. Cinco.",
     "es": "Dependiendo de un dhamma insano unido a la mente, surge un dhamma que no es insano ni está unido a la mente por condición de raíz. Dependiendo de un dhamma insano unido a la mente, surge un dhamma que no es sano ni está unido a la mente por condición de raíz. Dependiendo de un dhamma insano unido a la mente, surge un dhamma que no es indeterminado ni está unido a la mente por condición de raíz. Dependiendo de un dhamma insano unido a la mente, surgen un dhamma que no es sano ni está unido a la mente y un dhamma que no es indeterminado ni está unido a la mente por condición de raíz. Dependiendo de un dhamma insano unido a la mente, surgen un dhamma que no es sano ni está unido a la mente y un dhamma que no es insano ni está unido a la mente por condición de raíz. Cinco."
   },
   {
@@ -1193,7 +1193,7 @@
     "paranum": null,
     "pali": "Akusalaṃ cittasamuṭṭhānaṃ dhammaṃ paṭicca naakusalo nacittasamuṭṭhāno dhammo uppajjati hetupaccayā. Akusalaṃ cittasamuṭṭhānaṃ dhammaṃ paṭicca naabyākato nacittasamuṭṭhāno dhammo uppajjati hetupaccayā. Akusalaṃ cittasamuṭṭhānaṃ dhammaṃ paṭicca nakusalo nacittasamuṭṭhāno ca naabyākato nacittasamuṭṭhāno ca dhammā uppajjanti hetupaccayā. Tīṇi.",
     "en": "Depending on an unwholesome mind-originated phenomenon, a non-unwholesome, non-mind-originated phenomenon arises by way of root condition. Depending on an unwholesome mind-originated phenomenon, a non-indeterminate, non-mind-originated phenomenon arises by way of root condition. Depending on an unwholesome mind-originated phenomenon, non-wholesome, non-mind-originated phenomena and non-indeterminate, non-mind-originated phenomena arise by way of root condition. Three.",
-    "pt": "Em dependência de um dhamma akusala originado do citta, surge um dhamma não-prejudicial e não-originado do citta devido à condição de causa. Em dependência de um dhamma akusala originado do citta, surge um dhamma não-indeterminado e não-originado do citta devido à condição de causa. Em dependência de um dhamma akusala originado do citta, surgem dhammas não-benéficos e não-originados do citta, e não-indeterminados e não-originados do citta devido à condição de causa. Três.",
+    "pt": "Em dependência de um dhamma akusala originado do citta, surge um dhamma não-prejudicial e não-originado do citta devido à condição de causa. Em dependência de um dhamma akusala originado do citta, surge um dhamma não-indeterminado e não-originado do citta devido à condição de causa. Em dependência de um dhamma akusala originado do citta, surgem dhammas não-kusala e não-originados do citta, e não-indeterminados e não-originados do citta devido à condição de causa. Três.",
     "es": "Debido a un dhamma perjudicial originado por la mente, surge un dhamma que no es perjudicial y no es originado por la mente por la condición de causa. Debido a un dhamma perjudicial originado por la mente, surge un dhamma que no es indeterminado y no es originado por la mente por la condición de causa. Debido a un dhamma perjudicial originado por la mente, surgen un dhamma que no es beneficioso y no es originado por la mente y un dhamma que no es indeterminado y no es originado por la mente por la condición de causa. Tres."
   },
   {
@@ -3774,7 +3774,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as in the Wholesome Triad, the positive, negative, positive-negative, and negative-positive of the question section are enumerated, so should they be enumerated here.)",
     "pt": "(Assim como no método de perguntas da tríade do kusala foi calculado tanto no método direto, quanto no inverso, no direto-inverso e no inverso-direto, assim deve ser calculado.)",
-    "es": "(Tal como se calculó en el Triple de lo Benéfico para la sección de preguntas, tanto en el orden directo como en el inverso, directo-inverso e inverso-directo, así debe calcularse)."
+    "es": "(Tal como se calculó en el Triple de lo kusala para la sección de preguntas, tanto en el orden directo como en el inverso, directo-inverso e inverso-directo, así debe calcularse)."
   },
   {
     "id": 3478,
@@ -3818,7 +3818,7 @@
     "paranum": null,
     "pali": "Akusalaṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca naakusalo nasukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā. Akusalaṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca nakusalo nasukhāya vedanāya sampayutto dhammo uppajjati hetupaccayā…pe… akusalaṃ sukhāya vedanāya sampayuttaṃ dhammaṃ paṭicca nakusalo nasukhāya vedanāya sampayutto ca naakusalo nasukhāya vedanāya sampayutto ca dhammā uppajjanti hetupaccayā. Pañca.",
     "en": "Dependent on an unwholesome phenomenon associated with pleasant feeling, a not-unwholesome, not-associated-with-pleasant-feeling phenomenon arises by root condition. Dependent on an unwholesome phenomenon associated with pleasant feeling, a not-wholesome, not-associated-with-pleasant-feeling phenomenon arises by root condition... Dependent on an unwholesome phenomenon associated with pleasant feeling, both a not-wholesome, not-associated-with-pleasant-feeling phenomenon and a not-unwholesome, not-associated-with-pleasant-feeling phenomenon arise by root condition. Five.",
-    "pt": "Em dependência de um dhamma akusala associado à vedanā agradável, surge um dhamma não-prejudicial e não-associado à vedanā agradável por condição de causa. Em dependência de um dhamma akusala associado à vedanā agradável, surge um dhamma não-benéfico e não-associado à vedanā agradável por condição de causa... pe... Em dependência de um dhamma akusala associado à vedanā agradável, surgem um dhamma não-benéfico e não-associado à vedanā agradável e um dhamma não-prejudicial e não-associado à vedanā agradável por condição de causa. Cinco.",
+    "pt": "Em dependência de um dhamma akusala associado à vedanā agradável, surge um dhamma não-prejudicial e não-associado à vedanā agradável por condição de causa. Em dependência de um dhamma akusala associado à vedanā agradável, surge um dhamma não-kusala e não-associado à vedanā agradável por condição de causa... pe... Em dependência de um dhamma akusala associado à vedanā agradável, surgem um dhamma não-kusala e não-associado à vedanā agradável e um dhamma não-prejudicial e não-associado à vedanā agradável por condição de causa. Cinco.",
     "es": "En dependencia de un dhamma no-hábil asociado con una vedanā placentera, surge un dhamma que no es no-hábil y no está asociado con una vedanā placentera por condición de raíz. En dependencia de un dhamma no-hábil asociado con una vedanā placentera, surge un dhamma que no es hábil y no está asociado con una vedanā placentera por condición de raíz… pe… En dependencia de un dhamma no-hábil asociado con una vedanā placentera, surgen dhammas que no son hábiles y no están asociados con una vedanā placentera, y que no son no-hábiles y no están asociados con una vedanā placentera por condición de raíz. Cinco."
   },
   {
@@ -3971,7 +3971,7 @@
     "paranum": "6",
     "pali": "Akusalaṃ dukkhāya vedanāya sampayuttaṃ dhammaṃ paṭicca naakusalo nadukkhāya vedanāya sampayutto dhammo uppajjati hetupaccayā. Akusalaṃ dukkhāya vedanāya sampayuttaṃ dhammaṃ paṭicca nakusalo nadukkhāya vedanāya sampayutto dhammo uppajjati hetupaccayā…pe… akusalaṃ dukkhāya vedanāya sampayuttaṃ dhammaṃ paṭicca nakusalo nadukkhāya vedanāya sampayutto ca naakusalo nadukkhāya vedanāya sampayutto ca dhammā uppajjanti hetupaccayā. Hetuyā pañca, ārammaṇe cha…pe… avigate aṭṭha.",
     "en": "6. Dependent on an unwholesome phenomenon associated with painful feeling, a phenomenon that is neither unwholesome nor associated with painful feeling arises by way of root condition. Dependent on an unwholesome phenomenon associated with painful feeling, a phenomenon that is neither wholesome nor associated with painful feeling arises by way of root condition…pe… Dependent on an unwholesome phenomenon associated with painful feeling, phenomena that are neither wholesome nor associated with painful feeling and neither unwholesome nor associated with painful feeling arise by way of root condition. By way of root, five; in object, six…pe… in non-disappearance, eight.",
-    "pt": "6. Em dependência de um dhamma akusala associado à vedanā dolorosa, surge um dhamma não-prejudicial e não-associado à vedanā dolorosa por condição de causa. Em dependência de um dhamma akusala associado à vedanā dolorosa, surge um dhamma não-benéfico e não-associado à vedanā dolorosa por condição de causa... pe... Em dependência de um dhamma akusala associado à vedanā dolorosa, surgem um dhamma não-benéfico e não-associado à vedanā dolorosa e um dhamma não-prejudicial e não-associado à vedanā dolorosa por condição de causa. Cinco por causa, seis por objeto... pe... oito por não-ausência.",
+    "pt": "6. Em dependência de um dhamma akusala associado à vedanā dolorosa, surge um dhamma não-prejudicial e não-associado à vedanā dolorosa por condição de causa. Em dependência de um dhamma akusala associado à vedanā dolorosa, surge um dhamma não-kusala e não-associado à vedanā dolorosa por condição de causa... pe... Em dependência de um dhamma akusala associado à vedanā dolorosa, surgem um dhamma não-kusala e não-associado à vedanā dolorosa e um dhamma não-prejudicial e não-associado à vedanā dolorosa por condição de causa. Cinco por causa, seis por objeto... pe... oito por não-ausência.",
     "es": "6.  En dependencia de un dhamma no-hábil asociado con una vedanā dolorosa, surge un dhamma que no es no-hábil y no está asociado con una vedanā dolorosa por condición de raíz. En dependencia de un dhamma no-hábil asociado con una vedanā dolorosa, surge un dhamma que no es hábil y no está asociado con una vedanā dolorosa por condición de raíz… pe… En dependencia de un dhamma no-hábil asociado con una vedanā dolorosa, surgen dhammas que no son hábiles y no están asociados con una vedanā dolorosa, y que no son no-hábiles y no están asociados con una vedanā dolorosa por condición de raíz. En raíz cinco, en objeto seis… pe… en no-desaparecido ocho."
   },
   {
@@ -4052,7 +4052,7 @@
     "paranum": null,
     "pali": "Akusalaṃ vipākadhammadhammaṃ paṭicca naakusalo navipākadhammadhammo uppajjati hetupaccayā. Akusalaṃ vipākadhammadhammaṃ paṭicca nakusalo navipākadhammadhammo uppajjati hetupaccayā. Akusalaṃ vipākadhammadhammaṃ paṭicca nakusalo navipākadhammadhammo ca naakusalo navipākadhammadhammo ca dhammā uppajjanti hetupaccayā. (3) …Hetuyā cha.",
     "en": "Dependent on an unwholesome phenomenon that gives rise to resultants, a phenomenon that is neither unwholesome nor gives rise to resultants arises by way of root condition. Dependent on an unwholesome phenomenon that gives rise to resultants, a phenomenon that is neither wholesome nor gives rise to resultants arises by way of root condition. Dependent on an unwholesome phenomenon that gives rise to resultants, phenomena that are neither wholesome nor give rise to resultants and neither unwholesome nor give rise to resultants arise by way of root condition. (3) …By way of root, six.",
-    "pt": "Em dependência de um dhamma akusala que tem a natureza de produzir resultantes, surge um dhamma não-prejudicial e que não tem a natureza de produzir resultantes por condição de causa. Em dependência de um dhamma akusala que tem a natureza de produzir resultantes, surge um dhamma não-benéfico e que não tem a natureza de produzir resultantes por condição de causa. Em dependência de um dhamma akusala que tem a natureza de produzir resultantes, surgem um dhamma não-benéfico e que não tem a natureza de produzir resultantes e um dhamma não-prejudicial e que não tem a natureza de produzir resultantes por condição de causa. (3)... seis por causa.",
+    "pt": "Em dependência de um dhamma akusala que tem a natureza de produzir resultantes, surge um dhamma não-prejudicial e que não tem a natureza de produzir resultantes por condição de causa. Em dependência de um dhamma akusala que tem a natureza de produzir resultantes, surge um dhamma não-kusala e que não tem a natureza de produzir resultantes por condição de causa. Em dependência de um dhamma akusala que tem a natureza de produzir resultantes, surgem um dhamma não-kusala e que não tem a natureza de produzir resultantes e um dhamma não-prejudicial e que não tem a natureza de produzir resultantes por condição de causa. (3)... seis por causa.",
     "es": "En dependencia de un dhamma inhábil cuya naturaleza es el resultado, surge un dhamma que no es inhábil y no es de la naturaleza de ser resultado, por la condición de causa. En dependencia de un dhamma inhábil cuya naturaleza es el resultado, surge un dhamma que no es hábil y no es de la naturaleza de ser resultado, por la condición de causa. En dependencia de un dhamma inhábil cuya naturaleza es el resultado, surgen dhammas que no son hábiles y no son de la naturaleza de ser resultado, y que no son inhábiles y no son de la naturaleza de ser resultado, por la condición de causa. (3) ... Seis bajo la condición de causa."
   },
   {
@@ -4548,7 +4548,7 @@
     "pali": "1-15. Kusalattika-maggārammaṇattikaṃ",
     "en": "1-15. The Wholesome Triad and the Path-Object Triad.",
     "pt": "1-15. Tríade Kusala e Tríade do Objeto do Caminho",
-    "es": "1-15.  Tríada de lo benéfico y tríada del camino como objeto."
+    "es": "1-15.  Tríada de lo kusala y tríada del camino como objeto."
   },
   {
     "id": 3564,
@@ -4557,7 +4557,7 @@
     "pali": "Kusalaṃ maggārammaṇaṃ dhammaṃ paṭicca nakusalo namaggārammaṇo dhammo uppajjati hetupaccayā… hetuyā cha.",
     "en": "27. Dependent on a wholesome phenomenon with the path as object, a phenomenon that is neither wholesome nor has the path as object arises by way of root condition… six by way of root condition.",
     "pt": "27. Dependendo de um dhamma kusala que tem o caminho como objeto, surge um dhamma não-kusala que não é que tem o caminho como objeto por condição de causa... por causa: seis.",
-    "es": "27.  En dependencia de un dhamma benéfico que tiene el camino como objeto, surge un dhamma que no es benéfico y no tiene el camino como objeto por la condición de causa... seis en la raíz."
+    "es": "27.  En dependencia de un dhamma kusala que tiene el camino como objeto, surge un dhamma que no es kusala y no tiene el camino como objeto por la condición de causa... seis en la raíz."
   },
   {
     "id": 3565,
@@ -4566,7 +4566,7 @@
     "pali": "Kusalaṃ maggahetukaṃ dhammaṃ paṭicca nakusalo namaggahetuko dhammo uppajjati hetupaccayā… hetuyā tīṇi.",
     "en": "Dependent on a wholesome phenomenon with the path as root, a phenomenon that is neither wholesome nor has the path as root arises by way of root condition… three by way of root condition.",
     "pt": "Dependendo de um dhamma kusala que tem o caminho como causa, surge um dhamma não-kusala que não é que tem o caminho como causa por condição de causa... por causa: três.",
-    "es": "En dependencia de un dhamma benéfico que tiene el camino como raíz, surge un dhamma que no es benéfico y no tiene el camino como raíz por la condición de causa... tres en la raíz."
+    "es": "En dependencia de un dhamma kusala que tiene el camino como raíz, surge un dhamma que no es kusala y no tiene el camino como raíz por la condición de causa... tres en la raíz."
   },
   {
     "id": 3566,
@@ -4575,7 +4575,7 @@
     "pali": "Kusalaṃ maggādhipatiṃ dhammaṃ paṭicca nakusalo namaggādhipati dhammo uppajjati hetupaccayā… hetuyā cha.",
     "en": "Dependent on a wholesome phenomenon with the path as dominant factor, a phenomenon that is neither wholesome nor has the path as dominant factor arises by way of root condition… six by way of root condition.",
     "pt": "Dependendo de um dhamma kusala que tem o caminho como predominante, surge um dhamma não-kusala que não é que tem o caminho como predominante por condição de causa... por causa: seis.",
-    "es": "En dependencia de un dhamma benéfico que tiene el camino como predominante, surge un dhamma que no es benéfico y no tiene el camino como predominante por la condición de causa... seis en la raíz."
+    "es": "En dependencia de un dhamma kusala que tiene el camino como predominante, surge un dhamma que no es kusala y no tiene el camino como predominante por la condición de causa... seis en la raíz."
   },
   {
     "id": 3567,
@@ -4584,7 +4584,7 @@
     "pali": "1-16. Kusalattika-uppannattikaṃ",
     "en": "1-16. The Wholesome Triad and the Arisen Triad.",
     "pt": "1-16. Tríade Kusala e Tríade do Surgido",
-    "es": "1-16.  Tríada de lo benéfico y tríada de lo surgido."
+    "es": "1-16.  Tríada de lo kusala y tríada de lo surgido."
   },
   {
     "id": 3568,
@@ -4593,7 +4593,7 @@
     "pali": "Kusalo anuppanno dhammo nakusalassa naanuppannassa dhammassa ārammaṇapaccayena paccayo… ārammaṇe aṭṭhārasa. (Uppādī anuppannasadisaṃ.)",
     "en": "28. A wholesome, unarisen phenomenon is a condition for a phenomenon that is not wholesome and not unarisen by way of object condition… eighteen by way of object condition. (The 'about to arise' is similar to the unarisen.)",
     "pt": "28. Um dhamma kusala não-surgido é condição para um dhamma não-kusala que não é não-surgido por condição de objeto... no objeto: dezoito. (O que está prestes surgindo é semelhante ao não-surgido.)",
-    "es": "28.  Un dhamma benéfico no surgido es una condición para un dhamma que no es benéfico y no es no-surgido por la condición de objeto... dieciocho en objeto. (Lo que surgirá es similar a lo no surgido)."
+    "es": "28.  Un dhamma kusala no surgido es una condición para un dhamma que no es kusala y no es no-surgido por la condición de objeto... dieciocho en objeto. (Lo que surgirá es similar a lo no surgido)."
   },
   {
     "id": 3569,
@@ -4602,7 +4602,7 @@
     "pali": "1-17. Kusalattika-atītattikaṃ",
     "en": "1-17. The Wholesome Triad and the Past Triad.",
     "pt": "1-17. Tríade Kusala e Tríade do Passado",
-    "es": "1-17.  Tríada de lo benéfico y tríada de lo pasado."
+    "es": "1-17.  Tríada de lo kusala y tríada de lo pasado."
   },
   {
     "id": 3570,
@@ -4611,7 +4611,7 @@
     "pali": "Kusalo atīto dhammo nakusalassa naatītassa dhammassa ārammaṇapaccayena paccayo.",
     "en": "29. A wholesome, past phenomenon is a condition for a phenomenon that is neither wholesome nor past by way of object condition.",
     "pt": "29. Um dhamma kusala passado é condição para um dhamma não-kusala que não é passado por condição de objeto.",
-    "es": "29.  Un dhamma benéfico pasado es una condición para un dhamma que no es benéfico y no es pasado por la condición de objeto."
+    "es": "29.  Un dhamma kusala pasado es una condición para un dhamma que no es kusala y no es pasado por la condición de objeto."
   },
   {
     "id": 3571,
@@ -4629,7 +4629,7 @@
     "pali": "1-18. Kusalattika-atītārammaṇattikaṃ",
     "en": "1-18. The Wholesome Triplet with the Past Object Triplet",
     "pt": "1-18. Tríade Kusala - Tríade do Objeto Passado",
-    "es": "1-18.  Tríada de lo benéfico y tríada de tener el pasado como objeto."
+    "es": "1-18.  Tríada de lo kusala y tríada de tener el pasado como objeto."
   },
   {
     "id": 3573,
@@ -4638,7 +4638,7 @@
     "pali": "Kusalaṃ atītārammaṇaṃ dhammaṃ paṭicca nakusalo naatītārammaṇo dhammo uppajjati hetupaccayā… hetuyā nava.",
     "en": "30. When a wholesome phenomenon with the past as object is the condition, a phenomenon that is neither wholesome nor has the past as its object arises by way of root condition… There are nine by way of root condition.",
     "pt": "30. Em dependência de um dhamma kusala que tem um objeto passado, surge um dhamma que não é kusala e não tem um objeto passado devido à condição de causa... nove sob causa.",
-    "es": "30.  En dependencia de un dhamma benéfico que tiene el pasado como objeto, surge un dhamma que no es benéfico y no tiene el pasado como objeto por la condición de causa... nueve en la raíz."
+    "es": "30.  En dependencia de un dhamma kusala que tiene el pasado como objeto, surge un dhamma que no es kusala y no tiene el pasado como objeto por la condición de causa... nueve en la raíz."
   },
   {
     "id": 3574,
@@ -4647,7 +4647,7 @@
     "pali": "Kusalaṃ anāgatārammaṇaṃ dhammaṃ paṭicca nakusalo naanāgatārammaṇo dhammo uppajjati hetupaccayā… hetuyā nava.",
     "en": "When a wholesome phenomenon with the future as object is the condition, a phenomenon that is neither wholesome nor has the future as its object arises by way of root condition… There are nine by way of root condition.",
     "pt": "Em dependência de um dhamma kusala que tem um objeto futuro, surge um dhamma que não é kusala e não tem um objeto futuro devido à condição de causa... nove sob causa.",
-    "es": "En dependencia de un dhamma benéfico que tiene el futuro como objeto, surge un dhamma que no es benéfico y no tiene el futuro como objeto por la condición de causa... nueve en la raíz."
+    "es": "En dependencia de un dhamma kusala que tiene el futuro como objeto, surge un dhamma que no es kusala y no tiene el futuro como objeto por la condición de causa... nueve en la raíz."
   },
   {
     "id": 3575,
@@ -4656,7 +4656,7 @@
     "pali": "Kusalaṃ paccuppannārammaṇaṃ dhammaṃ paṭicca nakusalo napaccuppannārammaṇo dhammo uppajjati hetupaccayā… hetuyā nava.",
     "en": "When a wholesome phenomenon with the present as object is the condition, a phenomenon that is neither wholesome nor has the present as its object arises by way of root condition… There are nine by way of root condition.",
     "pt": "Em dependência de um dhamma kusala que tem um objeto presente, surge um dhamma que não é kusala e não tem um objeto presente devido à condição de causa... nove sob causa.",
-    "es": "En dependencia de un dhamma benéfico que tiene el presente como objeto, surge un dhamma que no es benéfico y no tiene el presente como objeto por la condición de causa... nueve en la raíz."
+    "es": "En dependencia de un dhamma kusala que tiene el presente como objeto, surge un dhamma que no es kusala y no tiene el presente como objeto por la condición de causa... nueve en la raíz."
   },
   {
     "id": 3576,
@@ -4665,7 +4665,7 @@
     "pali": "1-19-20. Kusalattika-ajjhattattikadvayaṃ",
     "en": "1-19-20. The Wholesome Triplet with the Internal and External Triplets",
     "pt": "1-19-20. Tríade Kusala e o Par de Tríades Internas",
-    "es": "1-19-20.  Tríada de lo benéfico y el par de tríadas de lo interno."
+    "es": "1-19-20.  Tríada de lo kusala y el par de tríadas de lo interno."
   },
   {
     "id": 3577,
@@ -4674,7 +4674,7 @@
     "pali": "Kusalo ajjhatto dhammo naajjhattassa nakusalassa dhammassa ārammaṇapaccayena paccayo. (Saṃkhittaṃ.)… Ārammaṇe aṭṭhārasa.",
     "en": "31. A wholesome, internal phenomenon is a condition for a phenomenon that is neither internal nor wholesome by way of object condition. (Abbreviated.)… There are eighteen by way of object condition.",
     "pt": "31. Um dhamma kusala interno é condição para um dhamma que não é interno e não é kusala por meio da condição de objeto. (Resumido)... dezoito sob objeto.",
-    "es": "31.  Un dhamma benéfico interno es una condición para un dhamma que no es interno y no es benéfico por la condición de objeto. (Resumido)... Dieciocho en objeto."
+    "es": "31.  Un dhamma kusala interno es una condición para un dhamma que no es interno y no es kusala por la condición de objeto. (Resumido)... Dieciocho en objeto."
   },
   {
     "id": 3578,
@@ -4683,7 +4683,7 @@
     "pali": "Kusalo bahiddhā dhammo nabahiddhā nakusalassa dhammassa ārammaṇapaccayena paccayo. (Saṃkhittaṃ.)… Ārammaṇe aṭṭhārasa.",
     "en": "A wholesome, external phenomenon is a condition for a phenomenon that is neither external nor wholesome by way of object condition. (Abbreviated.)… There are eighteen by way of object condition.",
     "pt": "Um dhamma kusala externo é condição para um dhamma que não é externo e não é kusala por meio da condição de objeto. (Resumido)... dezoito sob objeto.",
-    "es": "Un dhamma benéfico externo es una condición para un dhamma que no es externo y no es benéfico por la condición de objeto. (Resumido)... Dieciocho en objeto."
+    "es": "Un dhamma kusala externo es una condición para un dhamma que no es externo y no es kusala por la condición de objeto. (Resumido)... Dieciocho en objeto."
   },
   {
     "id": 3579,
@@ -4692,7 +4692,7 @@
     "pali": "Kusalaṃ ajjhattārammaṇaṃ dhammaṃ paṭicca nakusalo naajjhattārammaṇo dhammo uppajjati hetupaccayā… hetuyā nava.",
     "en": "32. When a wholesome phenomenon with an internal object is the condition, a phenomenon that is neither wholesome nor has an internal object arises by way of root condition… There are nine by way of root condition.",
     "pt": "32. Em dependência de um dhamma kusala que tem um objeto interno, surge um dhamma que não é kusala e não tem um objeto interno devido à condição de causa... nove sob causa.",
-    "es": "32.  En dependencia de un dhamma benéfico que tiene lo interno como objeto, surge un dhamma que no es benéfico y no tiene lo interno como objeto por la condición de causa... nueve en la raíz."
+    "es": "32.  En dependencia de un dhamma kusala que tiene lo interno como objeto, surge un dhamma que no es kusala y no tiene lo interno como objeto por la condición de causa... nueve en la raíz."
   },
   {
     "id": 3580,
@@ -4701,7 +4701,7 @@
     "pali": "Kusalaṃ bahiddhārammaṇaṃ dhammaṃ paṭicca nakusalo nabahiddhārammaṇo dhammo uppajjati hetupaccayā… hetuyā nava.",
     "en": "When a wholesome phenomenon with an external object is the condition, a phenomenon that is neither wholesome nor has an external object arises by way of root condition… There are nine by way of root condition.",
     "pt": "Em dependência de um dhamma kusala que tem um objeto externo, surge um dhamma que não é kusala e não tem um objeto externo devido à condição de causa... nove sob causa.",
-    "es": "En dependencia de un dhamma benéfico que tiene lo externo como objeto, surge un dhamma que no es benéfico y no tiene lo externo como objeto por la condición de causa... nueve en la raíz."
+    "es": "En dependencia de un dhamma kusala que tiene lo externo como objeto, surge un dhamma que no es kusala y no tiene lo externo como objeto por la condición de causa... nueve en la raíz."
   },
   {
     "id": 3581,
@@ -4710,7 +4710,7 @@
     "pali": "1-21. Kusalattika-sanidassanattikaṃ",
     "en": "1-21. The Wholesome Triplet with the Visible and With-Resistance Triplet",
     "pt": "1-21. Tríade Kusala - Tríade com Visibilidade",
-    "es": "1-21.  Tríada de lo benéfico y tríada de lo visible."
+    "es": "1-21.  Tríada de lo kusala y tríada de lo visible."
   },
   {
     "id": 3582,
@@ -4728,7 +4728,7 @@
     "pali": "Abyākataṃ anidassanasappaṭighaṃ dhammaṃ paṭicca kusalo naanidassanasappaṭigho dhammo uppajjati hetupaccayā. Abyākataṃ anidassanasappaṭighaṃ dhammaṃ paṭicca naakusalo naanidassanasappaṭigho dhammo uppajjati hetupaccayā. Abyākataṃ anidassanasappaṭighaṃ dhammaṃ paṭicca nakusalo naanidassanasappaṭigho ca naakusalo naanidassanasappaṭigho ca dhammā uppajjanti hetupaccayā. Hetuyā tīṇi.",
     "en": "34. When an indeterminate phenomenon that is invisible and with resistance is the condition, a wholesome phenomenon that is not invisible and with resistance arises by way of root condition. When an indeterminate phenomenon that is invisible and with resistance is the condition, a phenomenon that is not unwholesome and not invisible and with resistance arises by way of root condition. When an indeterminate phenomenon that is invisible and with resistance is the condition, phenomena that are not wholesome and not invisible and with resistance, and phenomena that are not unwholesome and not invisible and with resistance arise by way of root condition. There are three by way of root condition.",
     "pt": "34. Em dependência de um dhamma indeterminado invisível e com impacto, surge um dhamma kusala que não é invisível e com impacto devido à condição de causa. Em dependência de um dhamma indeterminado invisível e com impacto, surge um dhamma que não é prejudicial e não é invisível e com impacto devido à condição de causa. Em dependência de um dhamma indeterminado invisível e com impacto, surgem dhammas que não são kusala e não são invisíveis e com impacto, e que não são prejudiciais e não são invisíveis e com impacto devido à condição de causa. Três sob causa.",
-    "es": "34.  En dependencia de un dhamma indeterminado, invisible y con impacto resistente, surge un dhamma benéfico que no es invisible ni con impacto resistente por la condición de causa. En dependencia de un dhamma indeterminado, invisible y con impacto resistente, surge un dhamma no-insaludable que no es invisible ni con impacto resistente por la condición de causa. En dependencia de un dhamma indeterminado, invisible y con impacto resistente, surgen un dhamma que no es benéfico y no es invisible ni con impacto resistente y un dhamma que no es insaludable y no es invisible ni con impacto resistente por la condición de causa. Tres en la raíz."
+    "es": "34.  En dependencia de un dhamma indeterminado, invisible y con impacto resistente, surge un dhamma kusala que no es invisible ni con impacto resistente por la condición de causa. En dependencia de un dhamma indeterminado, invisible y con impacto resistente, surge un dhamma no-insaludable que no es invisible ni con impacto resistente por la condición de causa. En dependencia de un dhamma indeterminado, invisible y con impacto resistente, surgen un dhamma que no es kusala y no es invisible ni con impacto resistente y un dhamma que no es insaludable y no es invisible ni con impacto resistente por la condición de causa. Tres en la raíz."
   },
   {
     "id": 3584,
@@ -4737,7 +4737,7 @@
     "pali": "Kusalaṃ anidassanaappaṭighaṃ dhammaṃ paṭicca nakusalo naanidassanaappaṭigho dhammo uppajjati hetupaccayā. Kusalaṃ anidassanaappaṭighaṃ dhammaṃ paṭicca naakusalo naanidassanaappaṭigho dhammo uppajjati hetupaccayā. Kusalaṃ anidassanaappaṭighaṃ dhammaṃ paṭicca nakusalo naanidassanaappaṭigho ca naakusalo naanidassanaappaṭigho ca dhammā uppajjanti hetupaccayā. Tīṇi.",
     "en": "35. When a wholesome phenomenon that is invisible and without resistance is the condition, a phenomenon that is not wholesome and not invisible and without resistance arises by way of root condition. When a wholesome phenomenon that is invisible and without resistance is the condition, a phenomenon that is not unwholesome and not invisible and without resistance arises by way of root condition. When a wholesome phenomenon that is invisible and without resistance is the condition, phenomena that are not wholesome and not invisible and without resistance, and phenomena that are not unwholesome and not invisible and without resistance arise by way of root condition. There are three.",
     "pt": "35. Em dependência de um dhamma kusala invisível e sem impacto, surge um dhamma que não é kusala e não é invisível e sem impacto devido à condição de causa. Em dependência de um dhamma kusala invisível e sem impacto, surge um dhamma que não é prejudicial e não é invisível e sem impacto devido à condição de causa. Em dependência de um dhamma kusala invisível e sem impacto, surgem dhammas que não são kusala e não são invisíveis e sem impacto, e que não são prejudiciais e não são invisíveis e sem impacto devido à condição de causa. Três.",
-    "es": "35.  En dependencia de un dhamma benéfico, invisible e impacto no resistente, surge un dhamma que no es benéfico y no es invisible ni con impacto no resistente por la condición de causa. En dependencia de un dhamma benéfico, invisible e impacto no resistente, surge un dhamma que no es insaludable y no es invisible ni con impacto no resistente por la condición de causa. En dependencia de un dhamma benéfico, invisible e impacto no resistente, surgen un dhamma que no es benéfico y no es invisible ni con impacto no resistente y un dhamma que no es insaludable y no es invisible ni con impacto no resistente por la condición de causa. Tres."
+    "es": "35.  En dependencia de un dhamma kusala, invisible e impacto no resistente, surge un dhamma que no es kusala y no es invisible ni con impacto no resistente por la condición de causa. En dependencia de un dhamma kusala, invisible e impacto no resistente, surge un dhamma que no es insaludable y no es invisible ni con impacto no resistente por la condición de causa. En dependencia de un dhamma kusala, invisible e impacto no resistente, surgen un dhamma que no es kusala y no es invisible ni con impacto no resistente y un dhamma que no es insaludable y no es invisible ni con impacto no resistente por la condición de causa. Tres."
   },
   {
     "id": 3585,
@@ -4745,8 +4745,8 @@
     "paranum": null,
     "pali": "Akusalaṃ anidassanaappaṭighaṃ dhammaṃ paṭicca naakusalo naanidassanaappaṭigho dhammo uppajjati hetupaccayā. Akusalaṃ anidassanaappaṭighaṃ dhammaṃ paṭicca nakusalo naanidassanaappaṭigho dhammo uppajjati hetupaccayā. Akusalaṃ anidassanaappaṭighaṃ dhammaṃ paṭicca nakusalo naanidassanaappaṭigho ca naakusalo naanidassanaappaṭigho ca dhammā uppajjanti hetupaccayā. Tīṇi.",
     "en": "When an unwholesome phenomenon that is invisible and without resistance is the condition, a phenomenon that is not unwholesome and not invisible and without resistance arises by way of root condition. When an unwholesome phenomenon that is invisible and without resistance is the condition, a phenomenon that is not wholesome and not invisible and without resistance arises by way of root condition. When an unwholesome phenomenon that is invisible and without resistance is the condition, phenomena that are not wholesome and not invisible and without resistance, and phenomena that are not unwholesome and not invisible and without resistance arise by way of root condition. There are three.",
-    "pt": "Em dependência de um dhamma akusala invisível e sem impacto, surge um dhamma que não é akusala e não é invisível e sem impacto devido à condição de causa. Em dependência de um dhamma akusala invisível e sem impacto, surge um dhamma que não é benéfico e não é invisível e sem impacto devido à condição de causa. Em dependência de um dhamma akusala invisível e sem impacto, surgem dhammas que não são benéficos e não são invisíveis e sem impacto, e que não são akusala e não são invisíveis e sem impacto devido à condição de causa. Três.",
-    "es": "En dependencia de un dhamma insaludable, invisible e impacto no resistente, surge un dhamma que no es insaludable y no es invisible ni con impacto no resistente por la condición de causa. En dependencia de un dhamma insaludable, invisible e impacto no resistente, surge un dhamma que no es benéfico y no es invisible ni con impacto no resistente por la condición de causa. En dependencia de un dhamma insaludable, invisible e impacto no resistente, surgen un dhamma que no es benéfico y no es invisible ni con impacto no resistente y un dhamma que no es insaludable y no es invisible ni con impacto no resistente por la condición de causa. Tres."
+    "pt": "Em dependência de um dhamma akusala invisível e sem impacto, surge um dhamma que não é akusala e não é invisível e sem impacto devido à condição de causa. Em dependência de um dhamma akusala invisível e sem impacto, surge um dhamma que não é kusala e não é invisível e sem impacto devido à condição de causa. Em dependência de um dhamma akusala invisível e sem impacto, surgem dhammas que não são kusala e não são invisíveis e sem impacto, e que não são akusala e não são invisíveis e sem impacto devido à condição de causa. Três.",
+    "es": "En dependencia de un dhamma insaludable, invisible e impacto no resistente, surge un dhamma que no es insaludable y no es invisible ni con impacto no resistente por la condición de causa. En dependencia de un dhamma insaludable, invisible e impacto no resistente, surge un dhamma que no es kusala y no es invisible ni con impacto no resistente por la condición de causa. En dependencia de un dhamma insaludable, invisible e impacto no resistente, surgen un dhamma que no es kusala y no es invisible ni con impacto no resistente y un dhamma que no es insaludable y no es invisible ni con impacto no resistente por la condición de causa. Tres."
   },
   {
     "id": 3586,
@@ -4754,8 +4754,8 @@
     "paranum": null,
     "pali": "Abyākataṃ anidassanaappaṭighaṃ dhammaṃ paṭicca nakusalo naanidassanaappaṭigho dhammo uppajjati hetupaccayā. Abyākataṃ anidassanaappaṭighaṃ dhammaṃ paṭicca naakusalo naanidassanaappaṭigho dhammo uppajjati hetupaccayā. Abyākataṃ anidassanaappaṭighaṃ dhammaṃ paṭicca nakusalo naanidassanaappaṭigho ca naakusalo naanidassanaappaṭigho ca dhammā uppajjanti hetupaccayā. Tīṇi.",
     "en": "When an indeterminate phenomenon that is invisible and without resistance is the condition, a phenomenon that is not wholesome and not invisible and without resistance arises by way of root condition. When an indeterminate phenomenon that is invisible and without resistance is the condition, a phenomenon that is not unwholesome and not invisible and without resistance arises by way of root condition. When an indeterminate phenomenon that is invisible and without resistance is the condition, phenomena that are not wholesome and not invisible and without resistance, and phenomena that are not unwholesome and not invisible and without resistance arise by way of root condition. There are three.",
-    "pt": "Em dependência de um dhamma indeterminado invisível e sem impacto, surge um dhamma que não é benéfico e não é invisível e sem impacto devido à condição de causa. Em dependência de um dhamma indeterminado invisível e sem impacto, surge um dhamma que não é prejudicial e não é invisível e sem impacto devido à condição de causa. Em dependência de um dhamma indeterminado invisível e sem impacto, surgem dhammas que não são benéficos e não são invisíveis e sem impacto, e que não são prejudiciais e não são invisíveis e sem impacto devido à condição de causa. Três.",
-    "es": "En dependencia de un dhamma indeterminado, invisible e impacto no resistente, surge un dhamma que no es benéfico y no es invisible ni con impacto no resistente por la condición de causa. En dependencia de un dhamma indeterminado, invisible e impacto no resistente, surge un dhamma que no es insaludable y no es invisible ni con impacto no resistente por la condición de causa. En dependencia de un dhamma indeterminado, invisible e impacto no resistente, surgen un dhamma que no es benéfico y no es invisible ni con impacto no resistente y un dhamma que no es insaludable y no es invisible ni con impacto no resistente por la condición de causa. Tres."
+    "pt": "Em dependência de um dhamma indeterminado invisível e sem impacto, surge um dhamma que não é kusala e não é invisível e sem impacto devido à condição de causa. Em dependência de um dhamma indeterminado invisível e sem impacto, surge um dhamma que não é prejudicial e não é invisível e sem impacto devido à condição de causa. Em dependência de um dhamma indeterminado invisível e sem impacto, surgem dhammas que não são kusala e não são invisíveis e sem impacto, e que não são prejudiciais e não são invisíveis e sem impacto devido à condição de causa. Três.",
+    "es": "En dependencia de un dhamma indeterminado, invisible e impacto no resistente, surge un dhamma que no es kusala y no es invisible ni con impacto no resistente por la condición de causa. En dependencia de un dhamma indeterminado, invisible e impacto no resistente, surge un dhamma que no es insaludable y no es invisible ni con impacto no resistente por la condición de causa. En dependencia de un dhamma indeterminado, invisible e impacto no resistente, surgen un dhamma que no es kusala y no es invisible ni con impacto no resistente y un dhamma que no es insaludable y no es invisible ni con impacto no resistente por la condición de causa. Tres."
   },
   {
     "id": 3587,
@@ -4764,7 +4764,7 @@
     "pali": "Kusalaṃ anidassanaappaṭighañca abyākataṃ anidassanaappaṭighañca dhammaṃ paṭicca nakusalo naanidassanaappaṭigho dhammo uppajjati hetupaccayā… tīṇi.",
     "en": "When both a wholesome phenomenon that is invisible and without resistance and an indeterminate phenomenon that is invisible and without resistance are the conditions, a phenomenon that is not wholesome and not invisible and without resistance arises by way of root condition… There are three.",
     "pt": "Em dependência de um dhamma kusala invisível e sem impacto e de um dhamma indeterminado invisível e sem impacto, surge um dhamma que não é kusala e não é invisível e sem impacto devido à condição de causa... três.",
-    "es": "En dependencia de un dhamma benéfico, invisible e impacto no resistente y un dhamma indeterminado, invisible e impacto no resistente, surge un dhamma que no es benéfico y no es invisible ni con impacto no resistente por la condición de causa... tres."
+    "es": "En dependencia de un dhamma kusala, invisible e impacto no resistente y un dhamma indeterminado, invisible e impacto no resistente, surge un dhamma que no es kusala y no es invisible ni con impacto no resistente por la condición de causa... tres."
   },
   {
     "id": 3588,
@@ -4772,8 +4772,8 @@
     "paranum": null,
     "pali": "Akusalaṃ anidassanaappaṭighañca abyākataṃ anidassanaappaṭighañca dhammaṃ paṭicca nakusalo naanidassanaappaṭigho dhammo uppajjati hetupaccayā… tīṇi… hetuyā pannarasa.",
     "en": "When both an unwholesome phenomenon that is invisible and without resistance and an indeterminate phenomenon that is invisible and without resistance are the conditions, a phenomenon that is not wholesome and not invisible and without resistance arises by way of root condition… There are three… There are fifteen by way of root condition.",
-    "pt": "Em dependência de um dhamma akusala invisível e sem impacto e de um dhamma indeterminado invisível e sem impacto, surge um dhamma que não é benéfico e não é invisível e sem impacto devido à condição de causa... três... quinze sob causa.",
-    "es": "En dependencia de un dhamma insaludable, invisible e impacto no resistente y un dhamma indeterminado, invisible e impacto no resistente, surge un dhamma que no es benéfico y no es invisible ni con impacto no resistente por la condición de causa... tres... quince en la raíz."
+    "pt": "Em dependência de um dhamma akusala invisível e sem impacto e de um dhamma indeterminado invisível e sem impacto, surge um dhamma que não é kusala e não é invisível e sem impacto devido à condição de causa... três... quinze sob causa.",
+    "es": "En dependencia de un dhamma insaludable, invisible e impacto no resistente y un dhamma indeterminado, invisible e impacto no resistente, surge un dhamma que no es kusala y no es invisible ni con impacto no resistente por la condición de causa... tres... quince en la raíz."
   },
   {
     "id": 3589,
@@ -4782,7 +4782,7 @@
     "pali": "2-1. Vedanāttika-kusalattikaṃ",
     "en": "2-1. The Feeling Triplet with the Wholesome Triplet",
     "pt": "2-1. Tríade da Vedanā - Tríade Kusala",
-    "es": "2-1.  Tríada de la vedanā y tríada de lo benéfico."
+    "es": "2-1.  Tríada de la vedanā y tríada de lo kusala."
   },
   {
     "id": 3590,
@@ -4791,7 +4791,7 @@
     "pali": "Sukhāya vedanāya sampayuttaṃ kusalaṃ dhammaṃ paṭicca nasukhāya vedanāya sampayutto nakusalo dhammo uppajjati hetupaccayā. Sukhāya vedanāya sampayuttaṃ kusalaṃ dhammaṃ paṭicca nadukkhāya vedanāya sampayutto nakusalo dhammo uppajjati hetupaccayā. Sukhāya vedanāya sampayuttaṃ kusalaṃ dhammaṃ paṭicca naadukkhamasukhāya vedanāya sampayutto nakusalo dhammo uppajjati hetupaccayā. Sukhāya vedanāya sampayuttaṃ kusalaṃ dhammaṃ paṭicca nasukhāya vedanāya sampayutto nakusalo ca naadukkhamasukhāya vedanāya sampayutto nakusalo ca dhammā uppajjanti hetupaccayā. Sukhāya vedanāya sampayuttaṃ kusalaṃ dhammaṃ paṭicca nadukkhāya vedanāya sampayutto nakusalo ca naadukkhamasukhāya vedanāya sampayutto nakusalo ca dhammā uppajjanti hetupaccayā. Sukhāya vedanāya sampayuttaṃ kusalaṃ dhammaṃ paṭicca nasukhāya vedanāya sampayutto nakusalo ca nadukkhāya vedanāya sampayutto nakusalo ca dhammā uppajjanti hetupaccayā. Sukhāya vedanāya sampayuttaṃ kusalaṃ dhammaṃ paṭicca nasukhāya vedanāya sampayutto nakusalo ca nadukkhāya vedanāya sampayutto nakusalo ca naadukkhamasukhāya vedanāya sampayutto nakusalo ca dhammā uppajjanti hetupaccayā. Satta.",
     "en": "36. In dependence on a wholesome state associated with pleasant feeling, a not-wholesome state not associated with pleasant feeling arises by way of root condition. In dependence on a wholesome state associated with pleasant feeling, a not-wholesome state not associated with painful feeling arises by way of root condition. In dependence on a wholesome state associated with pleasant feeling, a not-wholesome state not associated with neither-painful-nor-pleasant feeling arises by way of root condition. In dependence on a wholesome state associated with pleasant feeling, a not-wholesome state not associated with pleasant feeling and a not-wholesome state not associated with neither-painful-nor-pleasant feeling arise by way of root condition. In dependence on a wholesome state associated with pleasant feeling, a not-wholesome state not associated with painful feeling and a not-wholesome state not associated with neither-painful-nor-pleasant feeling arise by way of root condition. In dependence on a wholesome state associated with pleasant feeling, a not-wholesome state not associated with pleasant feeling and a not-wholesome state not associated with painful feeling arise by way of root condition. In dependence on a wholesome state associated with pleasant feeling, a not-wholesome state not associated with pleasant feeling, a not-wholesome state not associated with painful feeling, and a not-wholesome state not associated with neither-painful-nor-pleasant feeling arise by way of root condition. Seven.",
     "pt": "36. Em dependência de um dhamma kusala associado à vedanā agradável, surge um dhamma que não é associado à vedanā agradável e não é kusala devido à condição de causa. Em dependência de um dhamma kusala associado à vedanā agradável, surge um dhamma que não é associado à vedanā dolorosa e não é kusala devido à condição de causa. Em dependência de um dhamma kusala associado à vedanā agradável, surge um dhamma que não é associado à vedanā nem dolorosa nem agradável e não é kusala devido à condição de causa. Em dependência de um dhamma kusala associado à vedanā agradável, surgem dhammas que não são associados à vedanā agradável e não são kusala, e que não são associados à vedanā nem dolorosa nem agradável e não são kusala devido à condição de causa. Em dependência de um dhamma kusala associado à vedanā agradável, surgem dhammas que não são associados à vedanā dolorosa e não são kusala, e que não são associados à vedanā nem dolorosa nem agradável e não são kusala devido à condição de causa. Em dependência de um dhamma kusala associado à vedanā agradável, surgem dhammas que não são associados à vedanā agradável e não são kusala, e que não são associados à vedanā dolorosa e não são kusala devido à condição de causa. Em dependência de um dhamma kusala associado à vedanā agradável, surgem dhammas que não são associados à vedanā agradável e não são kusala, que não são associados à vedanā dolorosa e não são kusala, e que não são associados à vedanā nem dolorosa nem agradável e não são kusala devido à condição de causa. Sete.",
-    "es": "36.  Dependiendo de un dhamma benéfico asociado con la vedanā placentera, surge un dhamma no benéfico que no está asociado con la vedanā placentera por la condición de causa. Dependiendo de un dhamma benéfico asociado con la vedanā placentera, surge un dhamma no benéfico que no está asociado con la vedanā dolorosa por la condición de causa. Dependiendo de un dhamma benéfico asociado con la vedanā placentera, surge un dhamma no benéfico que no está asociado con la vedanā ni dolorosa ni placentera por la condición de causa. Dependiendo de un dhamma benéfico asociado con la vedanā placentera, surgen dhammas no benéficos que no están asociados con la vedanā placentera y dhammas no benéficos que no están asociados con la vedanā ni dolorosa ni placentera por la condición de causa. Dependiendo de un dhamma benéfico asociado con la vedanā placentera, surgen dhammas no benéficos que no están asociados con la vedanā dolorosa y dhammas no benéficos que no están asociados con la vedanā ni dolorosa ni placentera por la condición de causa. Dependiendo de un dhamma benéfico asociado con la vedanā placentera, surgen dhammas no benéficos que no están asociados con la vedanā placentera y dhammas no benéficos que no están asociados con la vedanā dolorosa por la condición de causa. Dependiendo de un dhamma benéfico asociado con la vedanā placentera, surgen dhammas no benéficos que no están asociados con la vedanā placentera, dhammas no benéficos que no están asociados con la vedanā dolorosa y dhammas no benéficos que no están asociados con la vedanā ni dolorosa ni placentera por la condición de causa. Siete."
+    "es": "36.  Dependiendo de un dhamma kusala asociado con la vedanā placentera, surge un dhamma no kusala que no está asociado con la vedanā placentera por la condición de causa. Dependiendo de un dhamma kusala asociado con la vedanā placentera, surge un dhamma no kusala que no está asociado con la vedanā dolorosa por la condición de causa. Dependiendo de un dhamma kusala asociado con la vedanā placentera, surge un dhamma no kusala que no está asociado con la vedanā ni dolorosa ni placentera por la condición de causa. Dependiendo de un dhamma kusala asociado con la vedanā placentera, surgen dhammas no kusala que no están asociados con la vedanā placentera y dhammas no kusala que no están asociados con la vedanā ni dolorosa ni placentera por la condición de causa. Dependiendo de un dhamma kusala asociado con la vedanā placentera, surgen dhammas no kusala que no están asociados con la vedanā dolorosa y dhammas no kusala que no están asociados con la vedanā ni dolorosa ni placentera por la condición de causa. Dependiendo de un dhamma kusala asociado con la vedanā placentera, surgen dhammas no kusala que no están asociados con la vedanā placentera y dhammas no kusala que no están asociados con la vedanā dolorosa por la condición de causa. Dependiendo de un dhamma kusala asociado con la vedanā placentera, surgen dhammas no kusala que no están asociados con la vedanā placentera, dhammas no kusala que no están asociados con la vedanā dolorosa y dhammas no kusala que no están asociados con la vedanā ni dolorosa ni placentera por la condición de causa. Siete."
   },
   {
     "id": 3591,
@@ -4800,7 +4800,7 @@
     "pali": "Adukkhamasukhāya vedanāya sampayuttaṃ kusalaṃ dhammaṃ paṭicca naadukkhamasukhāya vedanāya sampayutto nakusalo dhammo uppajjati hetupaccayā… satta… hetuyā cuddasa.",
     "en": "In dependence on a wholesome state associated with neither-painful-nor-pleasant feeling, a not-wholesome state not associated with neither-painful-nor-pleasant feeling arises by way of root condition… seven… fourteen by way of root.",
     "pt": "Em dependência de um dhamma kusala associado à vedanā nem dolorosa nem agradável, surge um dhamma que não é associado à vedanā nem dolorosa nem agradável e não é kusala devido à condição de causa... sete... quatorze sob causa.",
-    "es": "Dependiendo de un dhamma benéfico asociado con la vedanā ni dolorosa ni placentera, surge un dhamma no benéfico que no está asociado con la vedanā ni dolorosa ni placentera por la condición de causa… siete… catorce por causa."
+    "es": "Dependiendo de un dhamma kusala asociado con la vedanā ni dolorosa ni placentera, surge un dhamma no kusala que no está asociado con la vedanā ni dolorosa ni placentera por la condición de causa… siete… catorce por causa."
   },
   {
     "id": 3592,
@@ -4808,8 +4808,8 @@
     "paranum": "37",
     "pali": "Sukhāya vedanāya sampayuttaṃ akusalaṃ dhammaṃ paṭicca nasukhāya vedanāya sampayutto nakusalo dhammo uppajjati hetupaccayā… satta.",
     "en": "37. In dependence on an unwholesome state associated with pleasant feeling, a not-wholesome state not associated with pleasant feeling arises by way of root condition… seven.",
-    "pt": "37. Em dependência de um dhamma akusala associado à vedanā agradável, surge um dhamma que não é associado à vedanā agradável e não é benéfico devido à condição de causa... sete.",
-    "es": "37.  Dependiendo de un dhamma no benéfico asociado con la vedanā placentera, surge un dhamma no benéfico que no está asociado con la vedanā placentera por la condición de causa… siete."
+    "pt": "37. Em dependência de um dhamma akusala associado à vedanā agradável, surge um dhamma que não é associado à vedanā agradável e não é kusala devido à condição de causa... sete.",
+    "es": "37.  Dependiendo de un dhamma no kusala asociado con la vedanā placentera, surge un dhamma no kusala que no está asociado con la vedanā placentera por la condición de causa… siete."
   },
   {
     "id": 3593,
@@ -4818,7 +4818,7 @@
     "pali": "Dukkhāya vedanāya sampayuttaṃ akusalaṃ dhammaṃ paṭicca nadukkhāya vedanāya sampayutto naakusalo dhammo uppajjati hetupaccayā… satta.",
     "en": "In dependence on an unwholesome state associated with painful feeling, a not-unwholesome state not associated with painful feeling arises by way of root condition… seven.",
     "pt": "Em dependência de um dhamma akusala associado à vedanā dolorosa, surge um dhamma que não é associado à vedanā dolorosa e não é akusala devido à condição de causa... sete.",
-    "es": "Dependiendo de un dhamma no benéfico asociado con la vedanā dolorosa, surge un dhamma que no es no benéfico y no está asociado con la vedanā dolorosa por la condición de causa… siete."
+    "es": "Dependiendo de un dhamma no kusala asociado con la vedanā dolorosa, surge un dhamma que no es no kusala y no está asociado con la vedanā dolorosa por la condición de causa… siete."
   },
   {
     "id": 3594,
@@ -4827,7 +4827,7 @@
     "pali": "Adukkhamasukhāya vedanāya sampayuttaṃ akusalaṃ dhammaṃ paṭicca naadukkhamasukhāya vedanāya sampayutto naakusalo dhammo uppajjati hetupaccayā… satta. (Ekavīsati pañhā.)",
     "en": "In dependence on an unwholesome state associated with neither-painful-nor-pleasant feeling, a not-unwholesome state not associated with neither-painful-nor-pleasant feeling arises by way of root condition… seven. (Twenty-one questions.)",
     "pt": "Em dependência de um dhamma akusala associado à vedanā nem dolorosa nem agradável, surge um dhamma que não é associado à vedanā nem dolorosa nem agradável e não é akusala devido à condição de causa... sete. (Vinte e uma perguntas.)",
-    "es": "Dependiendo de un dhamma no benéfico asociado con la vedanā ni dolorosa ni placentera, surge un dhamma que no es no benéfico y no está asociado con la vedanā ni dolorosa ni placentera por la condición de causa… siete. (Veintiuna preguntas)."
+    "es": "Dependiendo de un dhamma no kusala asociado con la vedanā ni dolorosa ni placentera, surge un dhamma que no es no kusala y no está asociado con la vedanā ni dolorosa ni placentera por la condición de causa… siete. (Veintiuna preguntas)."
   },
   {
     "id": 3595,
@@ -4854,7 +4854,7 @@
     "pali": "3-1. Vipākattika-kusalattikaṃ",
     "en": "3-1. The Resultant Triplet with the Wholesome Triplet",
     "pt": "3-1. Tríade do Amadurecimento - Tríade Kusala",
-    "es": "3-1.  Tríada de Resultados y Tríada de Benéficos."
+    "es": "3-1.  Tríada de Resultados y Tríada de kusala."
   },
   {
     "id": 3598,
@@ -4863,7 +4863,7 @@
     "pali": "Vipākadhammadhammaṃ kusalaṃ dhammaṃ paṭicca navipākadhammadhammo nakusalo dhammo uppajjati hetupaccayā… hetuyā tīṇi.",
     "en": "39. In dependence on a wholesome state that is of the nature to produce results, a not-wholesome state that is not of the nature to produce results arises by way of root condition… three by way of root.",
     "pt": "39. Em dependência de um dhamma kusala que tem a natureza de amadurecer, surge um dhamma que não tem a natureza de amadurecer e não é kusala devido à condição de causa... três sob causa.",
-    "es": "39.  Dependiendo de un dhamma benéfico que tiene la naturaleza de dar resultados, surge un dhamma no benéfico que no tiene la naturaleza de dar resultados por la condición de causa… tres por causa."
+    "es": "39.  Dependiendo de un dhamma kusala que tiene la naturaleza de dar resultados, surge un dhamma no kusala que no tiene la naturaleza de dar resultados por la condición de causa… tres por causa."
   },
   {
     "id": 3599,
@@ -4872,7 +4872,7 @@
     "pali": "Vipākadhammadhammaṃ akusalaṃ dhammaṃ paṭicca navipākadhammadhammo naakusalo dhammo uppajjati hetupaccayā… hetuyā tīṇi.",
     "en": "In dependence on an unwholesome state that is of the nature to produce results, a not-unwholesome state that is not of the nature to produce results arises by way of root condition… three by way of root.",
     "pt": "Em dependência de um dhamma akusala que tem a natureza de amadurecer, surge um dhamma que não tem a natureza de amadurecer e não é akusala devido à condição de causa... três sob causa.",
-    "es": "Dependiendo de un dhamma no benéfico que tiene la naturaleza de dar resultados, surge un dhamma que no es no benéfico y no tiene la naturaleza de dar resultados por la condición de causa… tres por causa."
+    "es": "Dependiendo de un dhamma no kusala que tiene la naturaleza de dar resultados, surge un dhamma que no es no kusala y no tiene la naturaleza de dar resultados por la condición de causa… tres por causa."
   },
   {
     "id": 3600,
@@ -4890,7 +4890,7 @@
     "pali": "4-1. Upādinnattika-kusalattikaṃ",
     "en": "4-1. The Grasped Triplet with the Wholesome Triplet",
     "pt": "4-1. Tríade do Apropriado - Tríade Kusala",
-    "es": "4-1.  Tríada de lo Aferrado y Tríada de Benéficos."
+    "es": "4-1.  Tríada de lo Aferrado y Tríada de kusala."
   },
   {
     "id": 3602,
@@ -4899,7 +4899,7 @@
     "pali": "Anupādinnupādāniyaṃ kusalaṃ dhammaṃ paṭicca naupādinnupādāniyo nakusalo dhammo uppajjati hetupaccayā… tīṇi.",
     "en": "40. In dependence on a wholesome state that is ungrasped-at but graspable, a not-wholesome state that is not grasped-at and graspable arises by way of root condition… three.",
     "pt": "40. Em dependência de um dhamma kusala não apropriado mas propício ao upādāna, surge um dhamma que não é apropriado mas propício ao upādāna e não é kusala devido à condição de causa... três.",
-    "es": "40.  Dependiendo de un dhamma benéfico no aferrado pero propenso al upādāna, surge un dhamma no benéfico que no es ni aferrado ni propenso al upādāna por la condición de causa… tres."
+    "es": "40.  Dependiendo de un dhamma kusala no aferrado pero propenso al upādāna, surge un dhamma no kusala que no es ni aferrado ni propenso al upādāna por la condición de causa… tres."
   },
   {
     "id": 3603,
@@ -4908,7 +4908,7 @@
     "pali": "Anupādinnaanupādāniyaṃ kusalaṃ dhammaṃ paṭicca naanupādinnaanupādāniyo nakusalo dhammo uppajjati hetupaccayā… tīṇi hetuyā cha.",
     "en": "In dependence on a wholesome state that is ungrasped-at and ungraspable, a not-wholesome state that is not ungrasped-at and ungraspable arises by way of root condition… three… six by way of root.",
     "pt": "Em dependência de um dhamma kusala não apropriado e não propício ao upādāna, surge um dhamma que não é 'não apropriado e não propício ao upādāna' e não é kusala devido à condição de causa... três, seis sob causa.",
-    "es": "Dependiendo de un dhamma benéfico ni aferrado ni propenso al upādāna, surge un dhamma no benéfico que no es ni aferrado ni propenso al upādāna por la condición de causa… tres. Seis por causa."
+    "es": "Dependiendo de un dhamma kusala ni aferrado ni propenso al upādāna, surge un dhamma no kusala que no es ni aferrado ni propenso al upādāna por la condición de causa… tres. Seis por causa."
   },
   {
     "id": 3604,
@@ -4917,7 +4917,7 @@
     "pali": "Anupādinnupādāniyaṃ akusalaṃ dhammaṃ paṭicca naupādinnupādāniyo naakusalo dhammo uppajjati hetupaccayā… hetuyā tīṇi.",
     "en": "In dependence on an unwholesome state that is ungrasped-at but graspable, a not-unwholesome state that is not grasped-at and graspable arises by way of root condition… three by way of root.",
     "pt": "Em dependência de um dhamma akusala não apropriado mas propício ao upādāna, surge um dhamma que não é apropriado mas propício ao upādāna e não é akusala devido à condição de causa... três sob causa.",
-    "es": "Dependiendo de un dhamma no benéfico no aferrado pero propenso al upādāna, surge un dhamma que no es no benéfico y no es ni aferrado ni propenso al upādāna por la condición de causa… tres por causa."
+    "es": "Dependiendo de un dhamma no kusala no aferrado pero propenso al upādāna, surge un dhamma que no es no kusala y no es ni aferrado ni propenso al upādāna por la condición de causa… tres por causa."
   },
   {
     "id": 3605,
@@ -4935,7 +4935,7 @@
     "pali": "5-1. Saṃkiliṭṭhattika-kusalattikaṃ",
     "en": "5-1. The Tainted Triplet with the Wholesome Triplet",
     "pt": "5-1. Tríade do Corrompido - Tríade Kusala",
-    "es": "5-1.  Tríada de lo Contaminado y Tríada de Benéficos."
+    "es": "5-1.  Tríada de lo Contaminado y Tríada de kusala."
   },
   {
     "id": 3607,
@@ -4944,7 +4944,7 @@
     "pali": "Asaṃkiliṭṭhasaṃkilesikaṃ kusalaṃ dhammaṃ paṭicca nasaṃkiliṭṭhasaṃkilesiko nakusalo dhammo uppajjati hetupaccayā… tīṇi.",
     "en": "41. In dependence on a wholesome state that is untainted but taintable, a not-wholesome state that is not tainted and taintable arises by way of root condition… three.",
     "pt": "41. Em dependência de um dhamma kusala não corrompido mas propício à corrupção, surge um dhamma que não é corrompido mas propício à corrupção e não é kusala devido à condição de causa... três.",
-    "es": "41.  Dependiendo de un dhamma benéfico no contaminado pero propenso a la contaminación, surge un dhamma no benéfico que no es contaminado ni propenso a la contaminación por la condición de causa… tres."
+    "es": "41.  Dependiendo de un dhamma kusala no contaminado pero propenso a la kilesa, surge un dhamma no kusala que no es contaminado ni propenso a la kilesa por la condición de causa… tres."
   },
   {
     "id": 3608,
@@ -4953,7 +4953,7 @@
     "pali": "Asaṃkiliṭṭhaasaṃkilesikaṃ kusalaṃ dhammaṃ paṭicca naasaṃkiliṭṭhaasaṃkilesiko nakusalo dhammo uppajjati hetupaccayā… tīṇi… hetuyā cha.",
     "en": "In dependence on a wholesome state that is untainted and untaintable, a not-wholesome state that is not untainted and untaintable arises by way of root condition… three… six by way of root.",
     "pt": "Em dependência de um dhamma kusala não corrompido e não propício à corrupção, surge um dhamma que não é 'não corrompido e não propício à corrupção' e não é kusala devido à condição de causa... três... seis sob causa.",
-    "es": "Dependiendo de un dhamma benéfico no contaminado y no propenso a la contaminación, surge un dhamma no benéfico que no es ni contaminado ni propenso a la contaminación por la condición de causa… tres… seis por causa."
+    "es": "Dependiendo de un dhamma kusala no contaminado y no propenso a la kilesa, surge un dhamma no kusala que no es ni contaminado ni propenso a la kilesa por la condición de causa… tres… seis por causa."
   },
   {
     "id": 3609,
@@ -4962,7 +4962,7 @@
     "pali": "Saṃkiliṭṭhasaṃkilesikaṃ akusalaṃ dhammaṃ paṭicca nasaṃkiliṭṭhasaṃkilesiko naakusalo dhammo uppajjati hetupaccayā… tīṇi.",
     "en": "In dependence on an unwholesome state that is tainted and taintable, a not-unwholesome state that is not tainted and taintable arises by way of root condition… three.",
     "pt": "Em dependência de um dhamma akusala corrompido e propício à corrupção, surge um dhamma que não é corrompido e propício à corrupção e não é akusala devido à condição de causa... três.",
-    "es": "Dependiendo de un dhamma no benéfico contaminado y propenso a la contaminación, surge un dhamma que no es no benéfico y no es contaminado ni propenso a la contaminación por la condición de causa… tres."
+    "es": "Dependiendo de un dhamma no kusala contaminado y propenso a la kilesa, surge un dhamma que no es no kusala y no es contaminado ni propenso a la kilesa por la condición de causa… tres."
   },
   {
     "id": 3610,
@@ -4971,7 +4971,7 @@
     "pali": "Asaṃkiliṭṭhasaṃkilesikaṃ abyākataṃ dhammaṃ paccayā naasaṃkiliṭṭhasaṃkilesiko naabyākato dhammo uppajjati hetupaccayā… (saṃkhittaṃ.) Hetuyā cha…pe… avigate cha.",
     "en": "In dependence on an indeterminate state that is untainted but taintable, a not-indeterminate state that is not untainted but taintable arises by way of root condition… (abbreviated). Six by way of root… and so on… six by way of non-disappearance.",
     "pt": "Em dependência de um dhamma indeterminado não corrompido mas propício à corrupção, surge um dhamma que não é 'não corrompido mas propício à corrupção' e não é indeterminado devido à condição de causa... (resumido.) Seis sob causa... pe... seis sob não-desaparecimento.",
-    "es": "Dependiendo de un dhamma indeterminado no contaminado pero propenso a la contaminación, surge un dhamma no indeterminado que no es ni no contaminado ni propenso a la contaminación por la condición de causa… (resumen). Seis por causa… hasta… seis por la condición de no desaparición."
+    "es": "Dependiendo de un dhamma indeterminado no contaminado pero propenso a la kilesa, surge un dhamma no indeterminado que no es ni no contaminado ni propenso a la kilesa por la condición de causa… (resumen). Seis por causa… hasta… seis por la condición de no desaparición."
   },
   {
     "id": 3611,
@@ -4980,7 +4980,7 @@
     "pali": "6-1. Vitakkattika-kusalattikaṃ",
     "en": "6-1. The Triplet of Initial Application with the Wholesome Triplet",
     "pt": "6-1. Tríade do Pensamento Aplicado - Tríade Kusala",
-    "es": "6-1.  Tríada de la Aplicación Inicial y Tríada de Benéficos."
+    "es": "6-1.  Tríada de la Aplicación Inicial y Tríada de kusala."
   },
   {
     "id": 3612,
@@ -4989,7 +4989,7 @@
     "pali": "Savitakkasavicāraṃ kusalaṃ dhammaṃ paṭicca nasavitakkasavicāro nakusalo dhammo uppajjati hetupaccayā… tīṇi.",
     "en": "42. In dependence on a wholesome state accompanied by initial application and sustained application, a not-wholesome state not accompanied by initial application and sustained application arises by way of root condition… three.",
     "pt": "42. Em dependência de um dhamma kusala acompanhado de pensamento aplicado e sustentado, surge um dhamma que não é acompanhado de pensamento aplicado e sustentado e não é kusala devido à condição de causa... três.",
-    "es": "42.  Dependiendo de un dhamma benéfico con aplicación inicial y aplicación sostenida, surge un dhamma no benéfico que no tiene aplicación inicial ni aplicación sostenida por la condición de causa… tres."
+    "es": "42.  Dependiendo de un dhamma kusala con aplicación inicial y aplicación sostenida, surge un dhamma no kusala que no tiene aplicación inicial ni aplicación sostenida por la condición de causa… tres."
   },
   {
     "id": 3613,
@@ -4998,7 +4998,7 @@
     "pali": "Avitakkavicāramattaṃ kusalaṃ dhammaṃ paṭicca naavitakkavicāramatto nakusalo dhammo uppajjati hetupaccayā… hetuyā pannarasa.",
     "en": "In dependence on a wholesome state that is without initial application but with sustained application only, a not-wholesome state that is not 'without initial application but with sustained application only' arises by way of root condition… fifteen by way of root.",
     "pt": "Em dependência de um dhamma kusala sem pensamento aplicado mas apenas com pensamento sustentado, surge um dhamma que não é 'sem pensamento aplicado mas apenas com pensamento sustentado' e não é kusala devido à condição de causa... quinze sob causa.",
-    "es": "Dependiendo de un dhamma benéfico con solo aplicación sostenida y sin aplicación inicial, surge un dhamma no benéfico que no tiene solo aplicación sostenida ni falta de aplicación inicial por la condición de causa… quince por causa."
+    "es": "Dependiendo de un dhamma kusala con solo aplicación sostenida y sin aplicación inicial, surge un dhamma no kusala que no tiene solo aplicación sostenida ni falta de aplicación inicial por la condición de causa… quince por causa."
   },
   {
     "id": 3614,
@@ -5007,7 +5007,7 @@
     "pali": "Savitakkasavicāraṃ akusalaṃ dhammaṃ paṭicca nasavitakkasavicāro naakusalo dhammo uppajjati hetupaccayā… hetuyā nava.",
     "en": "In dependence on an unwholesome state accompanied by initial application and sustained application, a not-unwholesome state not accompanied by initial application and sustained application arises by way of root condition… nine by way of root.",
     "pt": "Em dependência de um dhamma akusala acompanhado de pensamento aplicado e sustentado, surge um dhamma que não é acompanhado de pensamento aplicado e sustentado e não é akusala devido à condição de causa... nove sob causa.",
-    "es": "Dependiendo de un dhamma no benéfico con aplicación inicial y aplicación sostenida, surge un dhamma que no es no benéfico y no tiene aplicación inicial ni aplicación sostenida por la condición de causa… nueve por causa."
+    "es": "Dependiendo de un dhamma no kusala con aplicación inicial y aplicación sostenida, surge un dhamma que no es no kusala y no tiene aplicación inicial ni aplicación sostenida por la condición de causa… nueve por causa."
   },
   {
     "id": 3615,
@@ -5016,7 +5016,7 @@
     "pali": "7-1. Pītittika-kusalattikaṃ",
     "en": "7-1. The Joy Triplet with the Wholesome Triplet",
     "pt": "7-1. Tríade do Entusiasmo - Tríade Kusala",
-    "es": "7-1.  Tríada de la Alegría y Tríada de Benéficos."
+    "es": "7-1.  Tríada de la Alegría y Tríada de kusala."
   },
   {
     "id": 3616,
@@ -5025,7 +5025,7 @@
     "pali": "Pītisahagataṃ kusalaṃ dhammaṃ paṭicca napītisahagato nakusalo dhammo uppajjati hetupaccayā… satta.",
     "en": "43. In dependence on a wholesome state accompanied by joy, a not-wholesome state not accompanied by joy arises by way of root condition… seven.",
     "pt": "43. Em dependência de um dhamma kusala acompanhado de entusiasmo, surge um dhamma que não é acompanhado de entusiasmo e não é kusala devido à condição de causa... sete.",
-    "es": "43.  Dependiendo de un dhamma benéfico acompañado de alegría, surge un dhamma no benéfico que no está acompañado de alegría por la condición de causa… siete."
+    "es": "43.  Dependiendo de un dhamma kusala acompañado de alegría, surge un dhamma no kusala que no está acompañado de alegría por la condición de causa… siete."
   },
   {
     "id": 3617,
@@ -5034,7 +5034,7 @@
     "pali": "Sukhasahagataṃ kusalaṃ dhammaṃ paṭicca nasukhasahagato nakusalo dhammo uppajjati hetupaccayā… satta.",
     "en": "Dependent on a wholesome phenomenon accompanied by happiness, a phenomenon that is neither accompanied by happiness nor wholesome arises by root condition... seven.",
     "pt": "Em dependência de um dhamma kusala acompanhado de prazer, surge um dhamma que não é acompanhado de prazer e não é kusala devido à condição de causa... sete.",
-    "es": "Dependiendo de un dhamma benéfico acompañado de felicidad, surge un dhamma no benéfico que no está acompañado de felicidad por la condición de causa… siete."
+    "es": "Dependiendo de un dhamma kusala acompañado de felicidad, surge un dhamma no kusala que no está acompañado de felicidad por la condición de causa… siete."
   },
   {
     "id": 3618,
@@ -5043,7 +5043,7 @@
     "pali": "Upekkhāsahagataṃ kusalaṃ dhammaṃ paṭicca naupekkhāsahagato nakusalo dhammo uppajjati hetupaccayā… satta. (Vedanāttikasadisaṃ. Saṃkhittaṃ.)",
     "en": "Dependent on a wholesome phenomenon accompanied by equanimity, a phenomenon that is neither accompanied by equanimity nor wholesome arises by root condition... seven. (Similar to the Triad of Feeling. Abbreviated.)",
     "pt": "Em dependência de um dhamma kusala acompanhado de equanimidade, surge um dhamma que não é acompanhado de equanimidade e não é kusala devido à condição de causa... sete. (Semelhante à Tríade da Vedanā. Resumido.)",
-    "es": "Dependiendo de un dhamma benéfico acompañado de ecuanimidad, surge un dhamma no benéfico que no está acompañado de ecuanimidad por la condición de causa… siete. (Similar a la Tríada de la Vedanā. Resumen)."
+    "es": "Dependiendo de un dhamma kusala acompañado de ecuanimidad, surge un dhamma no kusala que no está acompañado de ecuanimidad por la condición de causa… siete. (Similar a la Tríada de la Vedanā. Resumen)."
   },
   {
     "id": 3619,
@@ -5052,7 +5052,7 @@
     "pali": "22-1. Sanidassanattika-kusalattikaṃ",
     "en": "22-1. The Triad of the Visible and the Wholesome Triad",
     "pt": "22-1. Tríade com Visibilidade - Tríade Kusala",
-    "es": "22-1.  Tríada de lo Visible y Tríada de Benéficos."
+    "es": "22-1.  Tríada de lo Visible y Tríada de kusala."
   },
   {
     "id": 3620,
@@ -5061,7 +5061,7 @@
     "pali": "Anidassanaappaṭighaṃ kusalaṃ dhammaṃ paṭicca naanidassanaappaṭigho nakusalo dhammo uppajjati hetupaccayā. Anidassanaappaṭighaṃ kusalaṃ dhammaṃ paṭicca nasanidassanasappaṭigho nakusalo dhammo uppajjati hetupaccayā…pe… anidassanaappaṭighaṃ kusalaṃ dhammaṃ paṭicca nasanidassanasappaṭigho nakusalo ca naanidassanasappaṭigho nakusalo ca dhammā uppajjanti hetupaccayā… hetuyā cha.",
     "en": "44. Dependent on an invisible and non-impinging wholesome phenomenon, a phenomenon that is neither invisible and non-impinging nor wholesome arises by root condition. Dependent on an invisible and non-impinging wholesome phenomenon, a phenomenon that is neither visible and impinging nor wholesome arises by root condition... Dependent on an invisible and non-impinging wholesome phenomenon, phenomena that are neither visible and impinging nor wholesome, and phenomena that are neither invisible and non-impinging nor wholesome arise by root condition... six by way of root.",
     "pt": "44. Em dependência de um dhamma kusala invisível e sem impacto, surge um dhamma que não é invisível e sem impacto e não é kusala devido à condição de causa. Em dependência de um dhamma kusala invisível e sem impacto, surge um dhamma que não é visível e com impacto e não é kusala devido à condição de causa... pe... em dependência de um dhamma kusala invisível e sem impacto, surgem dhammas que não são visíveis e com impacto e não são kusala, e que não são invisíveis e com impacto e não são kusala devido à condição de causa... seis sob causa.",
-    "es": "44.  En dependencia de un dhamma benéfico invisible e inimpingible, surge un dhamma que no es invisible e inimpingible y que no es benéfico por la condición de raíz. En dependencia de un dhamma benéfico invisible e inimpingible, surge un dhamma que no es visible e impingible y que no es benéfico por la condición de raíz... pe... En dependencia de un dhamma benéfico invisible e inimpingible, surgen un dhamma que no es visible e impingible y que no es benéfico, y un dhamma que no es invisible e impingible y que no es benéfico, por la condición de raíz... seis por raíz."
+    "es": "44.  En dependencia de un dhamma kusala invisible e inimpingible, surge un dhamma que no es invisible e inimpingible y que no es kusala por la condición de raíz. En dependencia de un dhamma kusala invisible e inimpingible, surge un dhamma que no es visible e impingible y que no es kusala por la condición de raíz... pe... En dependencia de un dhamma kusala invisible e inimpingible, surgen un dhamma que no es visible e impingible y que no es kusala, y un dhamma que no es invisible e impingible y que no es kusala, por la condición de raíz... seis por raíz."
   },
   {
     "id": 3621,
@@ -5069,8 +5069,8 @@
     "paranum": null,
     "pali": "Anidassanaappaṭighaṃ akusalaṃ dhammaṃ paṭicca naanidassanaappaṭigho naakusalo dhammo uppajjati hetupaccayā. Anidassanaappaṭighaṃ akusalaṃ dhammaṃ paṭicca nasanidassanasappaṭigho nakusalo dhammo uppajjati hetupaccayā…pe… anidassanaappaṭighaṃ akusalaṃ dhammaṃ paṭicca nasanidassanasappaṭigho nakusalo ca naanidassanasappaṭigho naakusalo ca dhammā uppajjanti hetupaccayā (saṃkhittaṃ.) Hetuyā cha…pe… avigate cha.",
     "en": "Dependent on an invisible and non-impinging unwholesome phenomenon, a phenomenon that is neither invisible and non-impinging nor unwholesome arises by root condition. Dependent on an invisible and non-impinging unwholesome phenomenon, a phenomenon that is neither visible and impinging nor wholesome arises by root condition... Dependent on an invisible and non-impinging unwholesome phenomenon, phenomena that are neither visible and impinging nor wholesome, and phenomena that are neither invisible and non-impinging nor unwholesome arise by root condition. (Abbreviated.) Six by way of root... six by non-disappearance condition.",
-    "pt": "Em dependência de um dhamma akusala invisível e sem impacto, surge um dhamma que não é invisível e sem impacto e não é akusala devido à condição de causa. Em dependência de um dhamma akusala invisível e sem impacto, surge um dhamma que não é visível e com impacto e não é benéfico devido à condição de causa... pe... em dependência de um dhamma akusala invisível e sem impacto, surgem dhammas que não são visíveis e com impacto e não são benéficos, e que não são invisíveis e com impacto e não são akusala devido à condição de causa (resumido.) Seis sob causa... pe... seis sob não-desaparecimento.",
-    "es": "En dependencia de un dhamma no benéfico invisible e inimpingible, surge un dhamma que no es invisible e inimpingible y que no es no benéfico por la condición de raíz. En dependencia de un dhamma no benéfico invisible e inimpingible, surge un dhamma que no es visible e impingible y que no es benéfico por la condición de raíz... pe... En dependencia de un dhamma no benéfico invisible e inimpingible, surgen un dhamma que no es visible e impingible y que no es benéfico, y un dhamma que no es invisible e impingible y que no es no benéfico, por la condición de raíz (resumido). Seis por raíz... pe... seis por no-desaparición."
+    "pt": "Em dependência de um dhamma akusala invisível e sem impacto, surge um dhamma que não é invisível e sem impacto e não é akusala devido à condição de causa. Em dependência de um dhamma akusala invisível e sem impacto, surge um dhamma que não é visível e com impacto e não é kusala devido à condição de causa... pe... em dependência de um dhamma akusala invisível e sem impacto, surgem dhammas que não são visíveis e com impacto e não são kusala, e que não são invisíveis e com impacto e não são akusala devido à condição de causa (resumido.) Seis sob causa... pe... seis sob não-desaparecimento.",
+    "es": "En dependencia de un dhamma no kusala invisible e inimpingible, surge un dhamma que no es invisible e inimpingible y que no es no kusala por la condición de raíz. En dependencia de un dhamma no kusala invisible e inimpingible, surge un dhamma que no es visible e impingible y que no es kusala por la condición de raíz... pe... En dependencia de un dhamma no kusala invisible e inimpingible, surgen un dhamma que no es visible e impingible y que no es kusala, y un dhamma que no es invisible e impingible y que no es no kusala, por la condición de raíz (resumido). Seis por raíz... pe... seis por no-desaparición."
   },
   {
     "id": 3622,
@@ -7347,7 +7347,7 @@
     "pali": "1. Kusalattikaṃ",
     "en": "1. The Wholesome Triad.",
     "pt": "1. A Tríade dos Kusala",
-    "es": "1.  Tríada de lo Benéfico."
+    "es": "1.  Tríada de lo kusala."
   },
   {
     "id": 3875,
@@ -7382,8 +7382,8 @@
     "paranum": "1",
     "pali": "Nakusalaṃ dhammaṃ paṭicca akusalo dhammo uppajjati hetupaccayā. Akusalaṃ ekaṃ khandhaṃ paṭicca tayo khandhā…pe… dve khandhe paṭicca dve khandhā nakusalaṃ dhammaṃ paṭicca abyākato dhammo uppajjati hetupaccayā. Vipākābyākataṃ kiriyābyākataṃ ekaṃ khandhaṃ paṭicca tayo khandhā cittasamuṭṭhānañca rūpaṃ…pe… nakusalaṃ dhammaṃ paṭicca akusalo ca abyākato ca dhammā uppajjanti hetupaccayā. Tīṇi.",
     "en": "1. Dependent on a non-wholesome phenomenon, an unwholesome phenomenon arises by way of root condition. Dependent on one unwholesome aggregate, three aggregates arise… and so on… dependent on two aggregates, two aggregates arise. Dependent on a non-wholesome phenomenon, an indeterminate phenomenon arises by way of root condition. Resultant-indeterminate and functional-indeterminate: dependent on one aggregate, three aggregates and mind-originated matter arise… and so on… Dependent on a non-wholesome phenomenon, unwholesome and indeterminate phenomena arise by way of root condition. Three.",
-    "pt": "1. Dependendo de um dhamma não-benéfico, surge um dhamma akusala por condição de causa. Dependendo de um agregado akusala, surgem três agregados... p.e... dependendo de dois agregados, surgem dois agregados. Dependendo de um dhamma não-benéfico, surge um dhamma indeterminado por condição de causa. Dependendo de um agregado indeterminado resultante ou indeterminado funcional, surgem três agregados e a matéria originada pelo citta... p.e... Dependendo de um dhamma não-benéfico, surgem dhammas akusala e indeterminados por condição de causa. Três.",
-    "es": "1.  En dependencia de un dhamma no-benéfico, surge un dhamma perjudicial por condición de causa. En dependencia de un agregado perjudicial, surgen tres agregados... pe... en dependencia de dos agregados, surgen dos agregados. En dependencia de un dhamma no-benéfico, surge un dhamma indeterminado por condición de causa. En dependencia de un agregado resultante-indeterminado o funcional-indeterminado, surgen tres agregados y materia producida por la mente... pe... En dependencia de un dhamma no-benéfico, surgen dhammas perjudiciales e indeterminados por condición de causa. Tres."
+    "pt": "1. Dependendo de um dhamma não-kusala, surge um dhamma akusala por condição de causa. Dependendo de um agregado akusala, surgem três agregados... p.e... dependendo de dois agregados, surgem dois agregados. Dependendo de um dhamma não-kusala, surge um dhamma indeterminado por condição de causa. Dependendo de um agregado indeterminado resultante ou indeterminado funcional, surgem três agregados e a matéria originada pelo citta... p.e... Dependendo de um dhamma não-kusala, surgem dhammas akusala e indeterminados por condição de causa. Três.",
+    "es": "1.  En dependencia de un dhamma no-kusala, surge un dhamma perjudicial por condición de causa. En dependencia de un agregado perjudicial, surgen tres agregados... pe... en dependencia de dos agregados, surgen dos agregados. En dependencia de un dhamma no-kusala, surge un dhamma indeterminado por condición de causa. En dependencia de un agregado resultante-indeterminado o funcional-indeterminado, surgen tres agregados y materia producida por la mente... pe... En dependencia de un dhamma no-kusala, surgen dhammas perjudiciales e indeterminados por condición de causa. Tres."
   },
   {
     "id": 3879,
@@ -7392,7 +7392,7 @@
     "pali": "Naakusalaṃ dhammaṃ paṭicca kusalo dhammo uppajjati hetupaccayā. Naakusalaṃ dhammaṃ paṭicca abyākato dhammo uppajjati hetupaccayā. Naakusalaṃ dhammaṃ paṭicca kusalo ca abyākato ca dhammā uppajjanti hetupaccayā. Tīṇi.",
     "en": "Dependent on a non-unwholesome phenomenon, a wholesome phenomenon arises by way of root condition. Dependent on a non-unwholesome phenomenon, an indeterminate phenomenon arises by way of root condition. Dependent on a non-unwholesome phenomenon, wholesome and indeterminate phenomena arise by way of root condition. Three.",
     "pt": "Dependendo de um dhamma não-akusala, surge um dhamma kusala por condição de causa. Dependendo de um dhamma não-akusala, surge um dhamma indeterminado por condição de causa. Dependendo de um dhamma não-akusala, surgem dhammas kusala e indeterminados por condição de causa. Três.",
-    "es": "En dependencia de un dhamma no-perjudicial, surge un dhamma benéfico por condición de causa. En dependencia de un dhamma no-perjudicial, surge un dhamma indeterminado por condición de causa. En dependencia de un dhamma no-perjudicial, surgen dhammas benéficos e indeterminados por condición de causa. Tres."
+    "es": "En dependencia de un dhamma no-perjudicial, surge un dhamma kusala por condición de causa. En dependencia de un dhamma no-perjudicial, surge un dhamma indeterminado por condición de causa. En dependencia de un dhamma no-perjudicial, surgen dhammas kusala e indeterminados por condición de causa. Tres."
   },
   {
     "id": 3880,
@@ -7401,7 +7401,7 @@
     "pali": "Naabyākataṃ dhammaṃ paṭicca abyākato dhammo uppajjati hetupaccayā. Naabyākataṃ dhammaṃ paṭicca kusalo dhammo uppajjati hetupaccayā. Naabyākataṃ dhammaṃ paṭicca akusalo dhammo uppajjati hetupaccayā. Naabyākataṃ dhammaṃ paṭicca kusalo ca abyākato ca dhammā uppajjanti hetupaccayā. Naabyākataṃ dhammaṃ paṭicca akusalo ca abyākato ca dhammā uppajjanti hetupaccayā. Pañca.",
     "en": "Dependent on a non-indeterminate phenomenon, an indeterminate phenomenon arises by way of root condition. Dependent on a non-indeterminate phenomenon, a wholesome phenomenon arises by way of root condition. Dependent on a non-indeterminate phenomenon, an unwholesome phenomenon arises by way of root condition. Dependent on a non-indeterminate phenomenon, wholesome and indeterminate phenomena arise by way of root condition. Dependent on a non-indeterminate phenomenon, unwholesome and indeterminate phenomena arise by way of root condition. Five.",
     "pt": "Dependendo de um dhamma não-indeterminado, surge um dhamma indeterminado por condição de causa. Dependendo de um dhamma não-indeterminado, surge um dhamma kusala por condição de causa. Dependendo de um dhamma não-indeterminado, surge um dhamma akusala por condição de causa. Dependendo de um dhamma não-indeterminado, surgem dhammas kusala e indeterminados por condição de causa. Dependendo de um dhamma não-indeterminado, surgem dhammas akusala e indeterminados por condição de causa. Cinco.",
-    "es": "En dependencia de un dhamma no-indeterminado, surge un dhamma indeterminado por condición de causa. En dependencia de un dhamma no-indeterminado, surge un dhamma benéfico por condición de causa. En dependencia de un dhamma no-indeterminado, surge un dhamma perjudicial por condición de causa. En dependencia de un dhamma no-indeterminado, surgen dhammas benéficos e indeterminados por condición de causa. En dependencia de un dhamma no-indeterminado, surgen dhammas perjudiciales e indeterminados por condición de causa. Cinco."
+    "es": "En dependencia de un dhamma no-indeterminado, surge un dhamma indeterminado por condición de causa. En dependencia de un dhamma no-indeterminado, surge un dhamma kusala por condición de causa. En dependencia de un dhamma no-indeterminado, surge un dhamma perjudicial por condición de causa. En dependencia de un dhamma no-indeterminado, surgen dhammas kusala e indeterminados por condición de causa. En dependencia de un dhamma no-indeterminado, surgen dhammas perjudiciales e indeterminados por condición de causa. Cinco."
   },
   {
     "id": 3881,
@@ -7409,8 +7409,8 @@
     "paranum": null,
     "pali": "Nakusalañca naabyākatañca dhammaṃ paṭicca akusalo dhammo uppajjati hetupaccayā. Nakusalañca naabyākatañca dhammaṃ paṭicca abyākato dhammo uppajjati hetupaccayā. Nakusalañca naabyākatañca dhammaṃ paṭicca akusalo ca abyākato ca dhammā uppajjanti hetupaccayā. Tīṇi.",
     "en": "Dependent on a phenomenon that is non-wholesome and non-indeterminate, an unwholesome phenomenon arises by way of root condition. Dependent on a phenomenon that is non-wholesome and non-indeterminate, an indeterminate phenomenon arises by way of root condition. Dependent on a phenomenon that is non-wholesome and non-indeterminate, unwholesome and indeterminate phenomena arise by way of root condition. Three.",
-    "pt": "Dependendo de um dhamma não-benéfico e não-indeterminado, surge um dhamma akusala por condição de causa. Dependendo de um dhamma não-benéfico e não-indeterminado, surge um dhamma indeterminado por condição de causa. Dependendo de um dhamma não-benéfico e não-indeterminado, surgem dhammas akusala e indeterminados por condição de causa. Três.",
-    "es": "En dependencia de un dhamma no-benéfico y no-indeterminado, surge un dhamma perjudicial por condición de causa. En dependencia de un dhamma no-benéfico y no-indeterminado, surge un dhamma indeterminado por condición de causa. En dependencia de un dhamma no-benéfico y no-indeterminado, surgen dhammas perjudiciales e indeterminados por condición de causa. Tres."
+    "pt": "Dependendo de um dhamma não-kusala e não-indeterminado, surge um dhamma akusala por condição de causa. Dependendo de um dhamma não-kusala e não-indeterminado, surge um dhamma indeterminado por condição de causa. Dependendo de um dhamma não-kusala e não-indeterminado, surgem dhammas akusala e indeterminados por condição de causa. Três.",
+    "es": "En dependencia de un dhamma no-kusala y no-indeterminado, surge un dhamma perjudicial por condición de causa. En dependencia de un dhamma no-kusala y no-indeterminado, surge un dhamma indeterminado por condición de causa. En dependencia de un dhamma no-kusala y no-indeterminado, surgen dhammas perjudiciales e indeterminados por condición de causa. Tres."
   },
   {
     "id": 3882,
@@ -7419,7 +7419,7 @@
     "pali": "Naakusalañca naabyākatañca dhammaṃ paṭicca kusalo dhammo uppajjati hetupaccayā. Naakusalañca naabyākatañca dhammaṃ paṭicca abyākato dhammo uppajjati hetupaccayā. Naakusalañca naabyākatañca dhammaṃ paṭicca kusalo ca abyākato ca dhammā uppajjanti hetupaccayā. Tīṇi.",
     "en": "Dependent on a non-unwholesome and a non-indeterminate state, a wholesome state arises by way of root condition. Dependent on a non-unwholesome and a non-indeterminate state, an indeterminate state arises by way of root condition. Dependent on a non-unwholesome and a non-indeterminate state, wholesome and indeterminate states arise by way of root condition. Three.",
     "pt": "Dependendo de um dhamma não-akusala e não-indeterminado, surge um dhamma kusala por condição de causa. Dependendo de um dhamma não-akusala e não-indeterminado, surge um dhamma indeterminado por condição de causa. Dependendo de um dhamma não-akusala e não-indeterminado, surgem dhammas kusala e indeterminados por condição de causa. Três.",
-    "es": "En dependencia de un dhamma no-perjudicial y no-indeterminado, surge un dhamma benéfico por condición de causa. En dependencia de un dhamma no-perjudicial y no-indeterminado, surge un dhamma indeterminado por condición de causa. En dependencia de un dhamma no-perjudicial y no-indeterminado, surgen dhammas benéficos e indeterminados por condición de causa. Tres."
+    "es": "En dependencia de un dhamma no-perjudicial y no-indeterminado, surge un dhamma kusala por condición de causa. En dependencia de un dhamma no-perjudicial y no-indeterminado, surge un dhamma indeterminado por condición de causa. En dependencia de un dhamma no-perjudicial y no-indeterminado, surgen dhammas kusala e indeterminados por condición de causa. Tres."
   },
   {
     "id": 3883,
@@ -7428,7 +7428,7 @@
     "pali": "Nakusalañca naakusalañca dhammaṃ paṭicca abyākato dhammo uppajjati hetupaccayā. Ekaṃ.",
     "en": "Dependent on a state that is neither wholesome nor unwholesome, an indeterminate state arises by way of root condition. One.",
     "pt": "Dependendo de um dhamma não-kusala e não-akusala, surge um dhamma indeterminado por condição de causa. Um.",
-    "es": "En dependencia de un dhamma no-benéfico y no-perjudicial, surge un dhamma indeterminado por condición de causa. Uno."
+    "es": "En dependencia de un dhamma no-kusala y no-perjudicial, surge un dhamma indeterminado por condición de causa. Uno."
   },
   {
     "id": 3884,
@@ -7436,8 +7436,8 @@
     "paranum": "2",
     "pali": "Nakusalaṃ dhammaṃ paṭicca akusalo dhammo uppajjati ārammaṇapaccayā. Nakusalaṃ dhammaṃ paṭicca abyākato dhammo uppajjati ārammaṇapaccayā. Dve.",
     "en": "2. Dependent on a non-wholesome state, an unwholesome state arises by way of object condition. Dependent on a non-wholesome state, an indeterminate state arises by way of object condition. Two.",
-    "pt": "2. Dependendo de um dhamma não-benéfico, surge um dhamma akusala por condição de objeto. Dependendo de um dhamma não-benéfico, surge um dhamma indeterminado por condição de objeto. Dois.",
-    "es": "2.  En dependencia de un dhamma no-benéfico, surge un dhamma perjudicial por condición de objeto. En dependencia de un dhamma no-benéfico, surge un dhamma indeterminado por condición de objeto. Dos."
+    "pt": "2. Dependendo de um dhamma não-kusala, surge um dhamma akusala por condição de objeto. Dependendo de um dhamma não-kusala, surge um dhamma indeterminado por condição de objeto. Dois.",
+    "es": "2.  En dependencia de un dhamma no-kusala, surge un dhamma perjudicial por condición de objeto. En dependencia de un dhamma no-kusala, surge un dhamma indeterminado por condición de objeto. Dos."
   },
   {
     "id": 3885,
@@ -7446,7 +7446,7 @@
     "pali": "Naakusalaṃ dhammaṃ paṭicca kusalo dhammo uppajjati ārammaṇapaccayā. Naakusalaṃ dhammaṃ paṭicca abyākato dhammo uppajjati ārammaṇapaccayā. Dve.",
     "en": "Dependent on a non-unwholesome state, a wholesome state arises by way of object condition. Dependent on a non-unwholesome state, an indeterminate state arises by way of object condition. Two.",
     "pt": "Dependendo de um dhamma não-akusala, surge um dhamma kusala por condição de objeto. Dependendo de um dhamma não-akusala, surge um dhamma indeterminado por condição de objeto. Dois.",
-    "es": "En dependencia de un dhamma no-perjudicial, surge un dhamma benéfico por condición de objeto. En dependencia de un dhamma no-perjudicial, surge un dhamma indeterminado por condición de objeto. Dos."
+    "es": "En dependencia de un dhamma no-perjudicial, surge un dhamma kusala por condición de objeto. En dependencia de un dhamma no-perjudicial, surge un dhamma indeterminado por condición de objeto. Dos."
   },
   {
     "id": 3886,
@@ -7455,7 +7455,7 @@
     "pali": "Naabyākataṃ dhammaṃ paṭicca kusalo dhammo uppajjati ārammaṇapaccayā. Naabyākataṃ dhammaṃ paṭicca akusalo dhammo uppajjati ārammaṇapaccayā. Dve.",
     "en": "Dependent on a non-indeterminate state, a wholesome state arises by way of object condition. Dependent on a non-indeterminate state, an unwholesome state arises by way of object condition. Two.",
     "pt": "Dependendo de um dhamma não-indeterminado, surge um dhamma kusala por condição de objeto. Dependendo de um dhamma não-indeterminado, surge um dhamma akusala por condição de objeto. Dois.",
-    "es": "En dependencia de un dhamma no-indeterminado, surge un dhamma benéfico por condición de objeto. En dependencia de un dhamma no-indeterminado, surge un dhamma perjudicial por condición de objeto. Dos."
+    "es": "En dependencia de un dhamma no-indeterminado, surge un dhamma kusala por condición de objeto. En dependencia de un dhamma no-indeterminado, surge un dhamma perjudicial por condición de objeto. Dos."
   },
   {
     "id": 3887,
@@ -7463,8 +7463,8 @@
     "paranum": null,
     "pali": "Nakusalañca naabyākatañca dhammaṃ paṭicca akusalo dhammo uppajjati ārammaṇapaccayā. Ekaṃ.",
     "en": "Dependent on a non-wholesome and a non-indeterminate state, an unwholesome state arises by way of object condition. One.",
-    "pt": "Dependendo de um dhamma não-benéfico e não-indeterminado, surge um dhamma akusala por condição de objeto. Um.",
-    "es": "En dependencia de un dhamma no-benéfico y no-indeterminado, surge un dhamma perjudicial por condición de objeto. Uno."
+    "pt": "Dependendo de um dhamma não-kusala e não-indeterminado, surge um dhamma akusala por condição de objeto. Um.",
+    "es": "En dependencia de un dhamma no-kusala y no-indeterminado, surge un dhamma perjudicial por condición de objeto. Uno."
   },
   {
     "id": 3888,
@@ -7508,7 +7508,7 @@
     "paranum": "3",
     "pali": "Nakusalaṃ dhammaṃ paṭicca akusalo dhammo uppajjati nahetupaccayā. Nakusalaṃ dhammaṃ paṭicca abyākato dhammo uppajjati nahetupaccayā…pe… nakusalañca naakusalañca dhammaṃ paṭicca abyākato dhammo uppajjati nahetupaccayā.",
     "en": "3. Dependent on a non-wholesome state, an unwholesome state arises by way of non-root condition. Dependent on a non-wholesome state, an indeterminate state arises by way of non-root condition... Dependent on a state that is neither wholesome nor unwholesome, an indeterminate state arises by way of non-root condition.",
-    "pt": "3. Dependendo de um dhamma não-benéfico, surge um dhamma akusala por condição de não-causa. Dependendo de um dhamma não-benéfico, surge um dhamma indeterminado por condição de não-causa... p.e... dependendo de um dhamma não-benéfico e não-prejudicial, surge um dhamma indeterminado por condição de não-causa.",
+    "pt": "3. Dependendo de um dhamma não-kusala, surge um dhamma akusala por condição de não-causa. Dependendo de um dhamma não-kusala, surge um dhamma indeterminado por condição de não-causa... p.e... dependendo de um dhamma não-kusala e não-prejudicial, surge um dhamma indeterminado por condição de não-causa.",
     "es": "3.  En dependencia de un dhamma que no es kusala, surge un dhamma akusala por condición de no-raíz. En dependencia de un dhamma que no es kusala, surge un dhamma abyākata por condición de no-raíz... pe... en dependencia de un dhamma que no es ni kusala ni akusala, surge un dhamma abyākata por condición de no-raíz."
   },
   {
@@ -7571,7 +7571,7 @@
     "paranum": "6",
     "pali": "Nakusalaṃ dhammaṃ paccayā kusalo dhammo uppajjati hetupaccayā. Nakusalaṃ dhammaṃ paccayā akusalo dhammo uppajjati hetupaccayā. Nakusalaṃ dhammaṃ paccayā abyākato dhammo uppajjati hetupaccayā. Nakusalaṃ dhammaṃ paccayā kusalo ca abyākato ca dhammā uppajjanti hetupaccayā. Nakusalaṃ dhammaṃ paccayā akusalo ca abyākato ca dhammā uppajjanti hetupaccayā. Pañca.",
     "en": "6. Through a non-wholesome state, a wholesome state arises by way of root condition. Through a non-wholesome state, an unwholesome state arises by way of root condition. Through a non-wholesome state, an indeterminate state arises by way of root condition. Through a non-wholesome state, wholesome and indeterminate states arise by way of root condition. Through a non-wholesome state, unwholesome and indeterminate states arise by way of root condition. Five.",
-    "pt": "6. Condicionado por um dhamma não-benéfico, surge um dhamma kusala por condição de causa. Condicionado por um dhamma não-benéfico, surge um dhamma akusala por condição de causa. Condicionado por um dhamma não-benéfico, surge um dhamma indeterminado por condição de causa. Condicionado por um dhamma não-benéfico, surgem dhammas kusala e indeterminados por condição de causa. Condicionado por um dhamma não-benéfico, surgem dhammas akusala e indeterminados por condição de causa. Cinco.",
+    "pt": "6. Condicionado por um dhamma não-kusala, surge um dhamma kusala por condição de causa. Condicionado por um dhamma não-kusala, surge um dhamma akusala por condição de causa. Condicionado por um dhamma não-kusala, surge um dhamma indeterminado por condição de causa. Condicionado por um dhamma não-kusala, surgem dhammas kusala e indeterminados por condição de causa. Condicionado por um dhamma não-kusala, surgem dhammas akusala e indeterminados por condição de causa. Cinco.",
     "es": "6.  Condicionado por un dhamma que no es kusala, surge un dhamma kusala por condición de raíz. Condicionado por un dhamma que no es kusala, surge un dhamma akusala por condición de raíz. Condicionado por un dhamma que no es kusala, surge un dhamma abyākata por condición de raíz. Condicionado por un dhamma que no es kusala, surgen realidades kusala y abyākata por condición de raíz. Condicionado por un dhamma que no es kusala, surgen realidades akusala y abyākata por condición de raíz. Cinco."
   },
   {
@@ -7634,7 +7634,7 @@
     "paranum": "7",
     "pali": "Nakusalo dhammo akusalassa dhammassa hetupaccayena paccayo. Nakusalo dhammo abyākatassa dhammassa hetupaccayena paccayo. Nakusalo dhammo akusalassa ca abyākatassa ca dhammassa hetupaccayena paccayo… tīṇi.",
     "en": "7. A non-wholesome state is a condition for an unwholesome state by way of root condition. A non-wholesome state is a condition for an indeterminate state by way of root condition. A non-wholesome state is a condition for an unwholesome and an indeterminate state by way of root condition... Three.",
-    "pt": "7. Um dhamma não-benéfico é condição para um dhamma akusala por condição de causa. Um dhamma não-benéfico é condição para um dhamma indeterminado por condição de causa. Um dhamma não-benéfico é condição para um dhamma akusala e um dhamma indeterminado por condição de causa... três.",
+    "pt": "7. Um dhamma não-kusala é condição para um dhamma akusala por condição de causa. Um dhamma não-kusala é condição para um dhamma indeterminado por condição de causa. Um dhamma não-kusala é condição para um dhamma akusala e um dhamma indeterminado por condição de causa... três.",
     "es": "7.  Un dhamma que no es kusala es condición para un dhamma akusala por condición de raíz. Un dhamma que no es kusala es condición para un dhamma abyākata por condición de raíz. Un dhamma que no es kusala es condición para un dhamma akusala y un dhamma abyākata por condición de raíz... tres."
   },
   {
@@ -7661,7 +7661,7 @@
     "paranum": null,
     "pali": "Nakusalo ca naabyākato ca dhammā akusalassa dhammassa hetupaccayena paccayo… tīṇi.",
     "en": "Non-wholesome and non-indeterminate states are a condition for an unwholesome state by way of root condition... Three.",
-    "pt": "Dhammas não-benéficos e não-indeterminados são condição para um dhamma akusala por condição de causa... três.",
+    "pt": "Dhammas não-kusala e não-indeterminados são condição para um dhamma akusala por condição de causa... três.",
     "es": "dhammas que no son ni kusala ni abyākata son condición para un dhamma akusala por condición de raíz... tres."
   },
   {
@@ -7724,7 +7724,7 @@
     "paranum": null,
     "pali": "Nakusalo ca naabyākato ca dhammā kusalassa dhammassa ārammaṇapaccayena paccayo. Nakusalo ca naabyākato ca dhammā akusalassa dhammassa ārammaṇapaccayena paccayo. Nakusalo ca naabyākato ca dhammā abyākatassa dhammassa ārammaṇapaccayena paccayo. Tīṇi.",
     "en": "Non-wholesome and non-indeterminate phenomena are conditions for a wholesome phenomenon by way of object condition. Non-wholesome and non-indeterminate phenomena are conditions for an unwholesome phenomenon by way of object condition. Non-wholesome and non-indeterminate phenomena are conditions for an indeterminate phenomenon by way of object condition. Three.",
-    "pt": "Dhammas não-benéficos e não-indeterminados são condição para um dhamma kusala por condição de objeto. Dhammas não-benéficos e não-indeterminados são condição para um dhamma akusala por condição de objeto. Dhammas não-benéficos e não-indeterminados são condição para um dhamma indeterminado por condição de objeto. Três.",
+    "pt": "Dhammas não-kusala e não-indeterminados são condição para um dhamma kusala por condição de objeto. Dhammas não-kusala e não-indeterminados são condição para um dhamma akusala por condição de objeto. Dhammas não-kusala e não-indeterminados são condição para um dhamma indeterminado por condição de objeto. Três.",
     "es": "dhammas que no son ni kusala ni abyākata son condición para un dhamma kusala por condición de objeto. dhammas que no son ni kusala ni abyākata son condición para un dhamma akusala por condición de objeto. dhammas que no son ni kusala ni abyākata son condición para un dhamma abyākata por condición de objeto. Tres."
   },
   {

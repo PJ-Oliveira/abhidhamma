@@ -1,6 +1,6 @@
-import { settings } from "./state.js?v=e12f15bb";
-import { createLogger } from "./logger.js?v=e12f15bb";
-import { t } from "./i18n.js?v=e12f15bb";
+import { settings } from "./state.js?v=83881182";
+import { createLogger } from "./logger.js?v=83881182";
+import { t } from "./i18n.js?v=83881182";
 const log = createLogger("reader");
 const chunkCache = new Map();
 export async function loadChunk(workId, partKey, fileName) {
@@ -131,7 +131,8 @@ export function renderSegments(segments, container, options = {}) {
         div.querySelectorAll(".var-note").forEach((sup) => {
             sup.addEventListener("mouseenter", (evt) => {
                 const idx = Number(sup.dataset.note);
-                const noteText = (seg.notes ?? [])[idx];
+                const notes = lang === "es" && seg.notes_es ? seg.notes_es : (seg.notes ?? []);
+                const noteText = notes[idx];
                 if (noteText)
                     onNoteHover?.(evt, noteText);
             });

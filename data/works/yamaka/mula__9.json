@@ -1113,7 +1113,7 @@
     "pali": "Yassa kusalaṃ cittaṃ uppajjati…pe… yassa akusalaṃ cittaṃ uppajjati… yassa abyākataṃ cittaṃ uppajjati… yassa sukhāya vedanāya sampayuttaṃ cittaṃ uppajjati…?",
     "en": "62. For whom a wholesome mind is arising… (etc.) … for whom an unwholesome mind is arising… for whom an indeterminate mind is arising… for whom a mind associated with pleasant feeling is arising…?",
     "pt": "62. Para quem quer que um citta kusala surja... pe... para quem quer que um citta akusala surja... para quem quer que um citta indeterminado surja... para quem quer que um citta associado à vedanā agradável surja?",
-    "es": "62.  ¿Para aquella persona a quien le surge una mente benéfica (kusala)... (p)... le surge una mente no benéfica (akusala)... le surge una mente indeterminada (abyākata)... le surge una mente asociada con una vedanā placentera?"
+    "es": "62.  ¿Para aquella persona a quien le surge una mente kusala (kusala)... (p)... le surge una mente no kusala (akusala)... le surge una mente indeterminada (abyākata)... le surge una mente asociada con una vedanā placentera?"
   },
   {
     "id": 3510,
@@ -4218,7 +4218,7 @@
     "pali": "Yassa kusalaṃ cittaṃ uppajjati na nirujjhati tassa kusalaṃ cittaṃ nirujjhissati na uppajjissatīti?",
     "en": "115. For whom a wholesome consciousness arises but does not cease, for them will that wholesome consciousness cease but not arise?",
     "pt": "115. Para aquele para quem o citta kusala está surgindo, mas não cessando, o citta kusala dele cessará, mas não surgirá?",
-    "es": "115.  ¿Para aquel a quien el citta benéfica le surge pero no cesa, a ese su citta benéfica le cesará pero no le surgirá?"
+    "es": "115.  ¿Para aquel a quien el citta kusala le surge pero no cesa, a ese su citta kusala le cesará pero no le surgirá?"
   },
   {
     "id": 3855,
@@ -4227,7 +4227,7 @@
     "pali": "Pacchimakusalacittassa uppādakkhaṇe tesaṃ kusalaṃ cittaṃ uppajjati na nirujjhati, nirujjhissati na uppajjissati. Itaresaṃ kusalacittassa uppādakkhaṇe tesaṃ…pe….",
     "en": "At the moment of arising of the last wholesome consciousness, for them a wholesome consciousness arises but does not cease; it will cease but not arise. For others, at the moment of arising of a wholesome consciousness, for them... and so on.",
     "pt": "No momento do surgimento do último citta kusala, para eles o citta kusala está surgindo, mas não cessando; ela cessará, mas não surgirá. No momento do surgimento do citta kusala dos outros, para eles... etc...",
-    "es": "En el momento del surgimiento de la último citta benéfica, para ellos el citta benéfica surge pero no cesa, cesará pero no surgirá. En el momento del surgimiento del citta benéfica de los demás, para ellos... etc."
+    "es": "En el momento del surgimiento de la último citta kusala, para ellos el citta kusala surge pero no cesa, cesará pero no surgirá. En el momento del surgimiento del citta kusala de los demás, para ellos... etc."
   },
   {
     "id": 3856,
@@ -4245,7 +4245,7 @@
     "pali": "Yassa akusalaṃ cittaṃ uppajjati na nirujjhati…pe…. Yassa abyākataṃ cittaṃ uppajjati na nirujjhati…pe….",
     "en": "116. For whom an unwholesome consciousness arises but does not cease... and so on. For whom an indeterminate consciousness arises but does not cease... and so on.",
     "pt": "116. Para aquele para quem o citta akusala está surgindo, mas não cessando... etc... Para aquele para quem o citta indeterminado está surgindo, mas não cessando... etc...",
-    "es": "116.  ¿Para aquel a quien el citta no benéfica le surge pero no cesa... etc.? ¿Para aquel a quien el citta indeterminada le surge pero no cesa... etc.?"
+    "es": "116.  ¿Para aquel a quien el citta no kusala le surge pero no cesa... etc.? ¿Para aquel a quien el citta indeterminada le surge pero no cesa... etc.?"
   },
   {
     "id": 3858,
@@ -4406,7 +4406,7 @@
     "paranum": "2",
     "pali": "(Ka) na kusalā na kusalā dhammā?",
     "en": "2. (Ka) Are not-wholesome [states] not-wholesome dhammas?",
-    "pt": "2. (a) Os [estados] não salutares são dhammas não salutares?",
+    "pt": "2. (a) Os [estados] akusala são dhammas akusala?",
     "es": "2. (a) ¿Son los que no son hábiles dhammas que no son hábiles?"
   },
   {
@@ -4415,7 +4415,7 @@
     "paranum": null,
     "pali": "(Kha) na kusalā dhammā na kusalā?",
     "en": "(Kha) Are not-wholesome dhammas not-wholesome [states]?",
-    "pt": "(b) Os dhammas não salutares são não salutares?",
+    "pt": "(b) Os dhammas akusala são akusala?",
     "es": "(b) ¿Son los dhammas que no son hábiles [estados] que no son hábiles?"
   },
   {
@@ -4424,7 +4424,7 @@
     "paranum": null,
     "pali": "(Ka) na akusalā na akusalā dhammā?",
     "en": "(Ka) Are not-unwholesome [states] not-unwholesome dhammas?",
-    "pt": "(a) Os [estados] não insalutares são dhammas não insalutares?",
+    "pt": "(a) Os [estados] não akusala são dhammas não akusala?",
     "es": "(a) ¿Son los que no son no hábiles dhammas que no son no hábiles?"
   },
   {
@@ -4433,7 +4433,7 @@
     "paranum": null,
     "pali": "(Kha) na akusalā dhammā na akusalā?",
     "en": "(Kha) Are not-unwholesome dhammas not-unwholesome [states]?",
-    "pt": "(b) Os dhammas não insalutares são não insalutares?",
+    "pt": "(b) Os dhammas não akusala são não akusala?",
     "es": "(b) ¿Son los dhammas que no son no hábiles [estados] que no son no hábiles?"
   },
   {
@@ -4560,7 +4560,7 @@
     "pali": "(Kha) dhammā kusalā dhammā?",
     "en": "(Kha) Are dhammas wholesome dhammas?",
     "pt": "(b) Os dhammas são dhammas kusala?",
-    "es": "(Kha) ¿Son los dhammas, dhammas benéficos?"
+    "es": "(Kha) ¿Son los dhammas, dhammas kusala?"
   },
   {
     "id": 34,
@@ -4595,8 +4595,8 @@
     "paranum": "6",
     "pali": "(Ka) na kusalā na kusalā dhammā?",
     "en": "6. (Ka) Are not-wholesome [states] not-wholesome dhammas?",
-    "pt": "6. (a) Os [estados] não salutares são dhammas não salutares?",
-    "es": "6. (Ka) ¿Son los no benéficos, dhammas no benéficos?"
+    "pt": "6. (a) Os [estados] akusala são dhammas akusala?",
+    "es": "6. (Ka) ¿Son los no kusala, dhammas no kusala?"
   },
   {
     "id": 38,
@@ -4604,7 +4604,7 @@
     "paranum": null,
     "pali": "(Kha) na dhammā na akusalā dhammā?",
     "en": "(Kha) Are not-dhammas not-unwholesome dhammas?",
-    "pt": "(b) Os não-dhammas são dhammas não insalutares?",
+    "pt": "(b) Os não-dhammas são dhammas não akusala?",
     "es": "(Kha) ¿Son los no realidades, dhammas no perjudiciales?"
   },
   {
@@ -4613,8 +4613,8 @@
     "paranum": null,
     "pali": "(Ka) na kusalā na kusalā dhammā?",
     "en": "(Ka) Are not-wholesome [states] not-wholesome dhammas?",
-    "pt": "(a) Os [estados] não salutares são dhammas não salutares?",
-    "es": "(Ka) ¿Son los no benéficos, dhammas no benéficos?"
+    "pt": "(a) Os [estados] akusala são dhammas akusala?",
+    "es": "(Ka) ¿Son los no kusala, dhammas no kusala?"
   },
   {
     "id": 40,
@@ -4631,7 +4631,7 @@
     "paranum": "7",
     "pali": "(Ka) na akusalā na akusalā dhammā?",
     "en": "7. (Ka) Are things that are not unwholesome, not unwholesome phenomena?",
-    "pt": "7. (a) Os [estados] não insalutares são dhammas não insalutares?",
+    "pt": "7. (a) Os [estados] não akusala são dhammas não akusala?",
     "es": "7. (Ka) ¿Son los no perjudiciales, dhammas no perjudiciales?"
   },
   {
@@ -4640,8 +4640,8 @@
     "paranum": null,
     "pali": "(Kha) na dhammā na kusalā dhammā?",
     "en": "(Kha) Are things that are not phenomena, not wholesome phenomena?",
-    "pt": "(b) Os não-dhammas são dhammas não salutares?",
-    "es": "(Kha) ¿Son los no realidades, dhammas no benéficos?"
+    "pt": "(b) Os não-dhammas são dhammas akusala?",
+    "es": "(Kha) ¿Son los no realidades, dhammas no kusala?"
   },
   {
     "id": 43,
@@ -4649,7 +4649,7 @@
     "paranum": null,
     "pali": "(Ka) na akusalā na akusalā dhammā?",
     "en": "Are things that are not unwholesome, not unwholesome phenomena?",
-    "pt": "(a) Os [estados] não insalutares são dhammas não insalutares?",
+    "pt": "(a) Os [estados] não akusala são dhammas não akusala?",
     "es": "(Ka) ¿Son los no perjudiciales, dhammas no perjudiciales?"
   },
   {
@@ -4676,8 +4676,8 @@
     "paranum": null,
     "pali": "(Kha) na dhammā na kusalā dhammā?",
     "en": "(Kha) Are things that are not phenomena, not wholesome phenomena?",
-    "pt": "(b) Os não-dhammas são dhammas não salutares?",
-    "es": "(Kha) ¿Son los no realidades, dhammas no benéficos?"
+    "pt": "(b) Os não-dhammas são dhammas akusala?",
+    "es": "(Kha) ¿Son los no realidades, dhammas no kusala?"
   },
   {
     "id": 47,
@@ -4694,7 +4694,7 @@
     "paranum": null,
     "pali": "(Kha) na dhammā na akusalā dhammā?",
     "en": "Are things that are not phenomena, not unwholesome phenomena?",
-    "pt": "(b) Os não-dhammas são dhammas não insalutares?",
+    "pt": "(b) Os não-dhammas são dhammas não akusala?",
     "es": "(Kha) ¿Son los no realidades, dhammas no perjudiciales?"
   },
   {
@@ -4722,7 +4722,7 @@
     "pali": "(Ka) kusalā dhammā?",
     "en": "9. (Ka) Are wholesome things phenomena?",
     "pt": "9. (a) Os [estados] kusala são dhammas?",
-    "es": "9. (Ka) ¿Son los benéficos, realidades?"
+    "es": "9. (Ka) ¿Son los kusala, realidades?"
   },
   {
     "id": 52,
@@ -4731,7 +4731,7 @@
     "pali": "(Kha) dhammā kusalā?",
     "en": "(Kha) Are phenomena wholesome?",
     "pt": "(b) Os dhammas são kusala?",
-    "es": "(Kha) ¿Son los dhammas, benéficos?"
+    "es": "(Kha) ¿Son los dhammas, kusala?"
   },
   {
     "id": 53,
@@ -4784,8 +4784,8 @@
     "paranum": "10",
     "pali": "(Ka) na kusalā na dhammā?",
     "en": "10. (Ka) Are not-wholesome things not phenomena?",
-    "pt": "10. (a) Os [estados] não salutares são não-dhammas?",
-    "es": "10. (Ka) ¿Son los no benéficos, no realidades?"
+    "pt": "10. (a) Os [estados] akusala são não-dhammas?",
+    "es": "10. (Ka) ¿Son los no kusala, no realidades?"
   },
   {
     "id": 59,
@@ -4793,8 +4793,8 @@
     "paranum": null,
     "pali": "(Kha) na dhammā na kusalā?",
     "en": "(Kha) Are not-phenomena not wholesome?",
-    "pt": "(b) Os não-dhammas são não salutares?",
-    "es": "(Kha) ¿Son los no realidades, no benéficos?"
+    "pt": "(b) Os não-dhammas são akusala?",
+    "es": "(Kha) ¿Son los no realidades, no kusala?"
   },
   {
     "id": 60,
@@ -4802,7 +4802,7 @@
     "paranum": null,
     "pali": "(Ka) na akusalā na dhammā?",
     "en": "(Ka) Are not-unwholesome things not phenomena?",
-    "pt": "(a) Os [estados] não insalutares são não-dhammas?",
+    "pt": "(a) Os [estados] não akusala são não-dhammas?",
     "es": "(Ka) ¿Son los no perjudiciales, no realidades?"
   },
   {
@@ -4812,7 +4812,7 @@
     "pali": "(Kha) na dhammā na akusalā?",
     "en": "(Kha) Are not-phenomena not unwholesome?",
     "pt": "(b) Aqueles que não são dhammas não são akusala?",
-    "es": "(Kha) ±Los que no son dhammas no son no benéficos?"
+    "es": "(Kha) ±Los que no son dhammas no son no kusala?"
   },
   {
     "id": 62,
@@ -4857,7 +4857,7 @@
     "pali": "(Ka) kusalā dhammā?",
     "en": "11. (Ka) Are wholesome things phenomena?",
     "pt": "11. (a) Os kusala são dhammas?",
-    "es": "11. (Ka) ±Son los [estados] benéficos dhammas?"
+    "es": "11. (Ka) ±Son los [estados] kusala dhammas?"
   },
   {
     "id": 67,
@@ -4866,7 +4866,7 @@
     "pali": "(Kha) dhammā akusalā?",
     "en": "(Kha) Are phenomena unwholesome?",
     "pt": "(b) Os dhammas são akusala?",
-    "es": "(Kha) ±Son los dhammas no benéficos?"
+    "es": "(Kha) ±Son los dhammas no kusala?"
   },
   {
     "id": 68,
@@ -4875,7 +4875,7 @@
     "pali": "(Ka) kusalā dhammā?",
     "en": "(Ka) Are wholesome things phenomena?",
     "pt": "(a) Os kusala são dhammas?",
-    "es": "(Ka) ±Son los [estados] benéficos dhammas?"
+    "es": "(Ka) ±Son los [estados] kusala dhammas?"
   },
   {
     "id": 69,
@@ -4893,7 +4893,7 @@
     "pali": "(Ka) akusalā dhammā?",
     "en": "12. (Ka) Are unwholesome things phenomena?",
     "pt": "12. (a) Os akusala são dhammas?",
-    "es": "12. (Ka) ±Son los [estados] no benéficos dhammas?"
+    "es": "12. (Ka) ±Son los [estados] no kusala dhammas?"
   },
   {
     "id": 71,
@@ -4902,7 +4902,7 @@
     "pali": "(Kha) dhammā kusalā?",
     "en": "(Kha) Are phenomena wholesome?",
     "pt": "(b) Os dhammas são kusala?",
-    "es": "(Kha) ±Son los dhammas benéficos?"
+    "es": "(Kha) ±Son los dhammas kusala?"
   },
   {
     "id": 72,
@@ -4911,7 +4911,7 @@
     "pali": "(Ka) akusalā dhammā?",
     "en": "(Ka) Are unwholesome things phenomena?",
     "pt": "(a) Os akusala são dhammas?",
-    "es": "(Ka) ±Son los [estados] no benéficos dhammas?"
+    "es": "(Ka) ±Son los [estados] no kusala dhammas?"
   },
   {
     "id": 73,
@@ -4938,7 +4938,7 @@
     "pali": "(Kha) dhammā kusalā?",
     "en": "(Kha) Are phenomena wholesome?",
     "pt": "(b) Os dhammas são kusala?",
-    "es": "(Kha) ±Son los dhammas benéficos?"
+    "es": "(Kha) ±Son los dhammas kusala?"
   },
   {
     "id": 76,
@@ -4956,7 +4956,7 @@
     "pali": "(Kha) dhammā akusalā?",
     "en": "(Kha) Are phenomena unwholesome?",
     "pt": "(b) Os dhammas são akusala?",
-    "es": "(Kha) ±Son los dhammas no benéficos?"
+    "es": "(Kha) ±Son los dhammas no kusala?"
   },
   {
     "id": 78,
@@ -4974,7 +4974,7 @@
     "pali": "(Ka) na kusalā na dhammā?",
     "en": "14. (Ka) Are not-wholesome things not phenomena?",
     "pt": "14. (a) Aqueles que não são kusala não são dhammas?",
-    "es": "14. (Ka) ±Los que no son benéficos no son dhammas?"
+    "es": "14. (Ka) ±Los que no son kusala no son dhammas?"
   },
   {
     "id": 80,
@@ -4983,7 +4983,7 @@
     "pali": "(Kha) na dhammā na akusalā?",
     "en": "(Kha) Are not-phenomena not unwholesome?",
     "pt": "(b) Aqueles que não são dhammas não são akusala?",
-    "es": "(Kha) ±Los que no son dhammas no son no benéficos?"
+    "es": "(Kha) ±Los que no son dhammas no son no kusala?"
   },
   {
     "id": 81,
@@ -4992,7 +4992,7 @@
     "pali": "(Ka) na kusalā na dhammā?",
     "en": "(Ka) Are not-wholesome phenomena not dhammas?",
     "pt": "(a) Aqueles que não são kusala não são dhammas?",
-    "es": "(Ka) ±Los que no son benéficos no son dhammas?"
+    "es": "(Ka) ±Los que no son kusala no son dhammas?"
   },
   {
     "id": 82,
@@ -5010,7 +5010,7 @@
     "pali": "(Ka) na akusalā na dhammā?",
     "en": "15. (Ka) Are not-unwholesome phenomena not dhammas?",
     "pt": "15. (a) Aqueles que não são akusala não são dhammas?",
-    "es": "15. (Ka) ±Los que no son no benéficos no son dhammas?"
+    "es": "15. (Ka) ±Los que no son no kusala no son dhammas?"
   },
   {
     "id": 84,
@@ -5019,7 +5019,7 @@
     "pali": "(Kha) na dhammā na kusalā?",
     "en": "(Kha) Are phenomena that are not dhammas, not wholesome?",
     "pt": "(b) Aqueles que não são dhammas não são kusala?",
-    "es": "(Kha) ±Los que no son dhammas no son benéficos?"
+    "es": "(Kha) ±Los que no son dhammas no son kusala?"
   },
   {
     "id": 85,
@@ -5028,7 +5028,7 @@
     "pali": "(Ka) na akusalā na dhammā?",
     "en": "(Ka) Are not-unwholesome phenomena not dhammas?",
     "pt": "(a) Aqueles que não são akusala não são dhammas?",
-    "es": "(Ka) ±Los que no son no benéficos no son dhammas?"
+    "es": "(Ka) ±Los que no son no kusala no son dhammas?"
   },
   {
     "id": 86,
@@ -5055,7 +5055,7 @@
     "pali": "(Kha) na dhammā na kusalā?",
     "en": "(Kha) Are phenomena that are not dhammas, not wholesome?",
     "pt": "(b) Aqueles que não são dhammas não são kusala?",
-    "es": "(Kha) ±Los que no son dhammas no son benéficos?"
+    "es": "(Kha) ±Los que no son dhammas no son kusala?"
   },
   {
     "id": 89,
@@ -5073,7 +5073,7 @@
     "pali": "(Kha) na dhammā na akusalā?",
     "en": "(Kha) Are phenomena that are not dhammas, not unwholesome?",
     "pt": "(b) Aqueles que não são dhammas não são akusala?",
-    "es": "(Kha) ±Los que no son dhammas no son no benéficos?"
+    "es": "(Kha) ±Los que no son dhammas no son no kusala?"
   },
   {
     "id": 91,
@@ -5109,7 +5109,7 @@
     "pali": "(Ka) kusalā kusalā dhammāti? Āmantā.",
     "en": "17. (Ka) Are wholesome phenomena wholesome states? Yes.",
     "pt": "17. (a) Os kusala são dhammas kusala? Sim.",
-    "es": "17. (Ka) ¿Son los benéficos, estados benéficos? Sí."
+    "es": "17. (Ka) ¿Son los kusala, estados kusala? Sí."
   },
   {
     "id": 95,
@@ -5118,7 +5118,7 @@
     "pali": "(Kha) kusalā dhammā kusalāti? Āmantā.",
     "en": "(Kha) Are wholesome states wholesome phenomena? Yes.",
     "pt": "(b) Os dhammas kusala são kusala? Sim.",
-    "es": "(Kh) ¿Son los estados benéficos, benéficos? Sí."
+    "es": "(Kh) ¿Son los estados kusala, kusala? Sí."
   },
   {
     "id": 96,
@@ -5127,7 +5127,7 @@
     "pali": "(Ka) akusalā akusalā dhammāti? Āmantā.",
     "en": "(Ka) Are unwholesome phenomena unwholesome states? Yes.",
     "pt": "(a) Os akusala são dhammas akusala? Sim.",
-    "es": "(Ka) ¿Son los no benéficos, estados no benéficos? Sí."
+    "es": "(Ka) ¿Son los no kusala, estados no kusala? Sí."
   },
   {
     "id": 97,
@@ -5136,7 +5136,7 @@
     "pali": "(Kha) akusalā dhammā akusalāti? Āmantā.",
     "en": "(Kha) Are unwholesome states unwholesome phenomena? Yes.",
     "pt": "(b) Os dhammas akusala são akusala? Sim.",
-    "es": "(Kh) ¿Son los estados no benéficos, no benéficos? Sí."
+    "es": "(Kh) ¿Son los estados no kusala, no kusala? Sí."
   },
   {
     "id": 98,
@@ -5172,7 +5172,7 @@
     "pali": "(Ka) na kusalā na kusalā dhammāti? Āmantā.",
     "en": "18. (Ka) Are not-wholesome phenomena not-wholesome states? Yes.",
     "pt": "18. (a) Aqueles que não são kusala não são dhammas kusala? Sim.",
-    "es": "18. (Ka) ¿Los que no son benéficos, no son estados benéficos? Sí."
+    "es": "18. (Ka) ¿Los que no son kusala, no son estados kusala? Sí."
   },
   {
     "id": 102,
@@ -5181,7 +5181,7 @@
     "pali": "(Kha) na kusalā dhammā na kusalāti? Āmantā.",
     "en": "(Kha) Are not-wholesome states not-wholesome phenomena? Yes.",
     "pt": "(b) Aqueles que não são dhammas kusala não são kusala? Sim.",
-    "es": "(Kh) ¿Los estados que no son benéficos, no son benéficos? Sí."
+    "es": "(Kh) ¿Los estados que no son kusala, no son kusala? Sí."
   },
   {
     "id": 103,
@@ -5190,7 +5190,7 @@
     "pali": "(Ka) na akusalā na akusalā dhammāti? Āmantā.",
     "en": "(Ka) Are not-unwholesome phenomena not-unwholesome states? Yes.",
     "pt": "(a) Aqueles que não são akusala não são dhammas akusala? Sim.",
-    "es": "(Ka) ¿Los que no son no benéficos, no son estados no benéficos? Sí."
+    "es": "(Ka) ¿Los que no son no kusala, no son estados no kusala? Sí."
   },
   {
     "id": 104,
@@ -5199,7 +5199,7 @@
     "pali": "(Kha) na akusalā dhammā na akusalāti? Āmantā.",
     "en": "(Kha) Are not-unwholesome states not-unwholesome phenomena? Yes.",
     "pt": "(b) Aqueles que não são dhammas akusala não são akusala? Sim.",
-    "es": "(Kh) ¿Los estados que no son no benéficos, no son no benéficos? Sí."
+    "es": "(Kh) ¿Los estados que no son no kusala, no son no kusala? Sí."
   },
   {
     "id": 105,
@@ -5244,7 +5244,7 @@
     "pali": "(Ka) kusalā kusalā dhammāti? Āmantā.",
     "en": "19. (Ka) Are wholesome phenomena wholesome states? Yes.",
     "pt": "19. (a) Os kusala são dhammas kusala? Sim.",
-    "es": "19. (Ka) ¿Son los benéficos, estados benéficos? Sí."
+    "es": "19. (Ka) ¿Son los kusala, estados kusala? Sí."
   },
   {
     "id": 110,
@@ -5253,7 +5253,7 @@
     "pali": "(Kha) dhammā akusalā dhammāti?",
     "en": "(Kha) Are phenomena unwholesome states?",
     "pt": "(b) Os dhammas são dhammas akusala?",
-    "es": "(Kh) ¿Son los dhammas, estados no benéficos?"
+    "es": "(Kh) ¿Son los dhammas, estados no kusala?"
   },
   {
     "id": 111,
@@ -5262,7 +5262,7 @@
     "pali": "Akusalā dhammā dhammā ceva akusalā dhammā ca. Avasesā dhammā na akusalā dhammā.",
     "en": "Unwholesome states are phenomena and they are unwholesome states. The remaining phenomena are not unwholesome states.",
     "pt": "Os dhammas akusala são tanto dhammas quanto dhammas akusala. Os dhammas restantes não são dhammas akusala.",
-    "es": "Los estados no benéficos son tanto realidades como estados no benéficos. Los dhammas restantes no son estados no benéficos."
+    "es": "Los estados no kusala son tanto realidades como estados no kusala. Los dhammas restantes no son estados no kusala."
   },
   {
     "id": 112,
@@ -5271,7 +5271,7 @@
     "pali": "(Ka) kusalā kusalā dhammāti? Āmantā.",
     "en": "(Ka) Are wholesome phenomena wholesome states? Yes.",
     "pt": "(a) Os kusala são dhammas kusala? Sim.",
-    "es": "(Ka) ¿Son los benéficos, estados benéficos? Sí."
+    "es": "(Ka) ¿Son los kusala, estados kusala? Sí."
   },
   {
     "id": 113,
@@ -5298,7 +5298,7 @@
     "pali": "(Ka) akusalā akusalā dhammāti? Āmantā.",
     "en": "20. (Ka) Are unwholesome phenomena unwholesome states? Yes.",
     "pt": "20. (a) Os akusala são dhammas akusala? Sim.",
-    "es": "20. (Ka) ¿Son los no benéficos, estados no benéficos? Sí."
+    "es": "20. (Ka) ¿Son los no kusala, estados no kusala? Sí."
   },
   {
     "id": 116,
@@ -5307,7 +5307,7 @@
     "pali": "(Kha) dhammā kusalā dhammāti?",
     "en": "(Kha) Are phenomena wholesome states?",
     "pt": "(b) Os dhammas são dhammas kusala?",
-    "es": "(Kh) ¿Son los dhammas, estados benéficos?"
+    "es": "(Kh) ¿Son los dhammas, estados kusala?"
   },
   {
     "id": 117,
@@ -5316,7 +5316,7 @@
     "pali": "Kusalā dhammā dhammā ceva kusalā dhammā ca. Avasesā dhammā na kusalā dhammā.",
     "en": "Wholesome states are phenomena and they are wholesome states. The remaining phenomena are not wholesome states.",
     "pt": "Os dhammas kusala são tanto dhammas quanto dhammas kusala. Os dhammas restantes não são dhammas kusala.",
-    "es": "Los estados benéficos son tanto realidades como estados benéficos. Los dhammas restantes no son estados benéficos."
+    "es": "Los estados kusala son tanto realidades como estados kusala. Los dhammas restantes no son estados kusala."
   },
   {
     "id": 118,
@@ -5325,7 +5325,7 @@
     "pali": "(Ka) akusalā akusalā dhammāti? Āmantā.",
     "en": "(Ka) Are unwholesome phenomena unwholesome states? Yes.",
     "pt": "(a) Os akusala são dhammas akusala? Sim.",
-    "es": "(Ka) ¿Son los no benéficos, estados no benéficos? Sí."
+    "es": "(Ka) ¿Son los no kusala, estados no kusala? Sí."
   },
   {
     "id": 119,
@@ -5361,7 +5361,7 @@
     "pali": "(Kha) dhammā kusalā dhammāti?",
     "en": "(b) Are phenomena wholesome phenomena?",
     "pt": "(b) Os dhammas são dhammas kusala?",
-    "es": "(Kha) ¿Son los dhammas dhammas benéficos?"
+    "es": "(Kha) ¿Son los dhammas dhammas kusala?"
   },
   {
     "id": 123,
@@ -5370,7 +5370,7 @@
     "pali": "Kusalā dhammā dhammā ceva kusalā dhammā ca. Avasesā dhammā na kusalā dhammā.",
     "en": "Wholesome phenomena are phenomena, and they are wholesome phenomena. The remaining phenomena are not wholesome phenomena.",
     "pt": "Os dhammas kusala são tanto dhammas quanto dhammas kusala. Os demais dhammas não são dhammas kusala.",
-    "es": "Los dhammas benéficos son tanto realidades como dhammas benéficos. Los dhammas restantes no son dhammas benéficos."
+    "es": "Los dhammas kusala son tanto realidades como dhammas kusala. Los dhammas restantes no son dhammas kusala."
   },
   {
     "id": 124,
@@ -5388,7 +5388,7 @@
     "pali": "(Kha) dhammā akusalā dhammāti?",
     "en": "(b) Are phenomena unwholesome phenomena?",
     "pt": "(b) Os dhammas são dhammas akusala?",
-    "es": "(Kha) ¿Son los dhammas dhammas no benéficos?"
+    "es": "(Kha) ¿Son los dhammas dhammas no kusala?"
   },
   {
     "id": 126,
@@ -5397,7 +5397,7 @@
     "pali": "Akusalā dhammā dhammā ceva akusalā dhammā ca. Avasesā dhammā na akusalā dhammā.",
     "en": "Unwholesome phenomena are phenomena, and they are unwholesome phenomena. The remaining phenomena are not unwholesome phenomena.",
     "pt": "Os dhammas akusala são tanto dhammas quanto dhammas akusala. Os demais dhammas não são dhammas akusala.",
-    "es": "Los dhammas no benéficos son tanto realidades como dhammas no benéficos. Los dhammas restantes no son dhammas no benéficos."
+    "es": "Los dhammas no kusala son tanto realidades como dhammas no kusala. Los dhammas restantes no son dhammas no kusala."
   },
   {
     "id": 127,
@@ -5415,7 +5415,7 @@
     "pali": "(Ka) na kusalā na kusalā dhammāti? Āmantā.",
     "en": "22. (a) Are not-wholesome states not-wholesome phenomena? Yes.",
     "pt": "22. (a) Aqueles que não são kusala não são dhammas kusala? Sim.",
-    "es": "22. (Ka) ¿Los que no son benéficos no son dhammas benéficos? Sí."
+    "es": "22. (Ka) ¿Los que no son kusala no son dhammas kusala? Sí."
   },
   {
     "id": 129,
@@ -5424,7 +5424,7 @@
     "pali": "(Kha) na dhammā na akusalā dhammāti? Āmantā.",
     "en": "(b) Are non-phenomena not-unwholesome phenomena? Yes.",
     "pt": "(b) Aqueles que não são dhammas não são dhammas akusala? Sim.",
-    "es": "(Kha) ¿Los que no son realidades no son dhammas no benéficos? Sí."
+    "es": "(Kha) ¿Los que no son realidades no son dhammas no kusala? Sí."
   },
   {
     "id": 130,
@@ -5433,7 +5433,7 @@
     "pali": "(Ka) na kusalā na kusalā dhammāti? Āmantā.",
     "en": "(a) Are not-wholesome states not-wholesome phenomena? Yes.",
     "pt": "(a) Aqueles que não são kusala não são dhammas kusala? Sim.",
-    "es": "(Ka) ¿Los que no son benéficos no son dhammas benéficos? Sí."
+    "es": "(Ka) ¿Los que no son kusala no son dhammas kusala? Sí."
   },
   {
     "id": 131,
@@ -5451,7 +5451,7 @@
     "pali": "(Ka) na akusalā na akusalā dhammāti? Āmantā.",
     "en": "23. (a) Are not-unwholesome states not-unwholesome phenomena? Yes.",
     "pt": "23. (a) Aqueles que não são akusala não são dhammas akusala? Sim.",
-    "es": "23. (Ka) ¿Los que no son no benéficos no son dhammas no benéficos? Sí."
+    "es": "23. (Ka) ¿Los que no son no kusala no son dhammas no kusala? Sí."
   },
   {
     "id": 133,
@@ -5460,7 +5460,7 @@
     "pali": "(Kha) na dhammā na kusalā dhammāti? Āmantā.",
     "en": "(b) Are non-phenomena not-wholesome phenomena? Yes.",
     "pt": "(b) Aqueles que não são dhammas não são dhammas kusala? Sim.",
-    "es": "(Kha) ¿Los que no son realidades no son dhammas benéficos? Sí."
+    "es": "(Kha) ¿Los que no son realidades no son dhammas kusala? Sí."
   },
   {
     "id": 134,
@@ -5469,7 +5469,7 @@
     "pali": "(Ka) na akusalā na akusalā dhammāti? Āmantā.",
     "en": "(a) Are not-unwholesome states not-unwholesome phenomena? Yes.",
     "pt": "(a) Aqueles que não são akusala não são dhammas akusala? Sim.",
-    "es": "(Ka) ¿Los que no son no benéficos no son dhammas no benéficos? Sí."
+    "es": "(Ka) ¿Los que no son no kusala no son dhammas no kusala? Sí."
   },
   {
     "id": 135,
@@ -5496,7 +5496,7 @@
     "pali": "(Kha) na dhammā na kusalā dhammāti? Āmantā.",
     "en": "(b) Are non-phenomena not-wholesome phenomena? Yes.",
     "pt": "(b) Aqueles que não são dhammas não são dhammas kusala? Sim.",
-    "es": "(Kha) ¿Los que no son realidades no son dhammas benéficos? Sí."
+    "es": "(Kha) ¿Los que no son realidades no son dhammas kusala? Sí."
   },
   {
     "id": 138,
@@ -5514,7 +5514,7 @@
     "pali": "(Kha) na dhammā na akusalā dhammāti? Āmantā.",
     "en": "(b) Are non-phenomena not-unwholesome phenomena? Yes.",
     "pt": "(b) Aqueles que não são dhammas não são dhammas akusala? Sim.",
-    "es": "(Kha) ¿Los que no son realidades no son dhammas no benéficos? Sí."
+    "es": "(Kha) ¿Los que no son realidades no son dhammas no kusala? Sí."
   },
   {
     "id": 140,
@@ -5541,7 +5541,7 @@
     "pali": "(Ka) kusalā dhammāti? Āmantā.",
     "en": "25. (a) Are wholesome states phenomena? Yes.",
     "pt": "25. (a) Os kusala são dhammas? Sim.",
-    "es": "25. (Ka) ¿Son los benéficos realidades? Sí."
+    "es": "25. (Ka) ¿Son los kusala realidades? Sí."
   },
   {
     "id": 143,
@@ -5550,7 +5550,7 @@
     "pali": "(Kha) dhammā kusalā dhammāti?",
     "en": "(b) Are phenomena wholesome phenomena?",
     "pt": "(b) Os dhammas são dhammas kusala?",
-    "es": "(Kha) ¿Son los dhammas dhammas benéficos?"
+    "es": "(Kha) ¿Son los dhammas dhammas kusala?"
   },
   {
     "id": 144,
@@ -5559,7 +5559,7 @@
     "pali": "Kusalā dhammā dhammā ceva kusalā dhammā ca. Avasesā dhammā na kusalā dhammā.",
     "en": "Wholesome phenomena are phenomena, and they are wholesome phenomena. The remaining phenomena are not wholesome phenomena.",
     "pt": "Os dhammas kusala são tanto dhammas quanto dhammas kusala. Os demais dhammas não são dhammas kusala.",
-    "es": "Los dhammas benéficos son tanto realidades como dhammas benéficos. Los dhammas restantes no son dhammas benéficos."
+    "es": "Los dhammas kusala son tanto realidades como dhammas kusala. Los dhammas restantes no son dhammas kusala."
   },
   {
     "id": 145,
@@ -5568,7 +5568,7 @@
     "pali": "(Ka) akusalā dhammāti? Āmantā.",
     "en": "(a) Are unwholesome states phenomena? Yes.",
     "pt": "(a) Os akusala são dhammas? Sim.",
-    "es": "(Ka) ¿Son los no benéficos realidades? Sí."
+    "es": "(Ka) ¿Son los no kusala realidades? Sí."
   },
   {
     "id": 146,
@@ -5577,7 +5577,7 @@
     "pali": "(Kha) dhammā akusalā dhammāti?",
     "en": "(b) Are phenomena unwholesome phenomena?",
     "pt": "(b) Os dhammas são dhammas akusala?",
-    "es": "(Kha) ¿Son los dhammas dhammas no benéficos?"
+    "es": "(Kha) ¿Son los dhammas dhammas no kusala?"
   },
   {
     "id": 147,
@@ -5586,7 +5586,7 @@
     "pali": "Akusalā dhammā dhammā ceva akusalā dhammā ca. Avasesā dhammā na akusalā dhammā.",
     "en": "Unwholesome phenomena are phenomena, and they are unwholesome phenomena. The remaining phenomena are not unwholesome phenomena.",
     "pt": "Os dhammas akusala são tanto dhammas quanto dhammas akusala. Os demais dhammas não são dhammas akusala.",
-    "es": "Los dhammas no benéficos son tanto realidades como dhammas no benéficos. Los dhammas restantes no son dhammas no benéficos."
+    "es": "Los dhammas no kusala son tanto realidades como dhammas no kusala. Los dhammas restantes no son dhammas no kusala."
   },
   {
     "id": 148,
@@ -5631,7 +5631,7 @@
     "pali": "(Ka) na kusalā na dhammāti?",
     "en": "26. (a) Are states that are not wholesome not phenomena?",
     "pt": "26. (a) Aqueles que não são kusala não são dhammas?",
-    "es": "26. (A) ¿Lo que no es benéfico no es un dhamma?"
+    "es": "26. (A) ¿Lo que no es kusala no es un dhamma?"
   },
   {
     "id": 153,
@@ -5640,7 +5640,7 @@
     "pali": "Kusalaṃ ṭhapetvā avasesā dhammā na kusalā, dhammā. Kusalañca dhamme ca ṭhapetvā avasesā na ceva kusalā na ca dhammā.",
     "en": "Excluding the wholesome, the remaining phenomena are not wholesome, but they are phenomena. Excluding the wholesome and phenomena, the remainder is neither wholesome nor a phenomenon.",
     "pt": "Excluindo o kusala, os demais dhammas não são kusala, mas são dhammas. Excluindo tanto o kusala quanto os dhammas, os demais não são nem kusala nem dhammas.",
-    "es": "Exceptuando lo benéfico, los dhammas restantes no son benéficos, [pero] son realidades. Exceptuando tanto lo benéfico como los dhammas, los restantes ni son benéficos ni son realidades."
+    "es": "Exceptuando lo kusala, los dhammas restantes no son kusala, [pero] son realidades. Exceptuando tanto lo kusala como los dhammas, los restantes ni son kusala ni son realidades."
   },
   {
     "id": 154,
@@ -5649,7 +5649,7 @@
     "pali": "(Kha) na dhammā na kusalā dhammāti? Āmantā.",
     "en": "(b) Are non-phenomena not wholesome-phenomena? Yes.",
     "pt": "(b) Aqueles que não são dhammas não são dhammas kusala? Sim.",
-    "es": "(B) ¿Lo que no es un dhamma no es un dhamma benéfico? Sí."
+    "es": "(B) ¿Lo que no es un dhamma no es un dhamma kusala? Sí."
   },
   {
     "id": 155,
@@ -5730,7 +5730,7 @@
     "pali": "(Ka) kusalā dhammāti? Āmantā.",
     "en": "27. Are wholesome states phenomena? Yes.",
     "pt": "27. (a) Os kusala são dhammas? Sim.",
-    "es": "27. (A) ¿Son los dhammas benéficos realidades? Sí."
+    "es": "27. (A) ¿Son los dhammas kusala realidades? Sí."
   },
   {
     "id": 164,
@@ -5757,7 +5757,7 @@
     "pali": "(Ka) kusalā dhammāti? Āmantā.",
     "en": "Are wholesome states phenomena? Yes.",
     "pt": "(a) Os kusala são dhammas? Sim.",
-    "es": "(A) ¿Son los dhammas benéficos realidades? Sí."
+    "es": "(A) ¿Son los dhammas kusala realidades? Sí."
   },
   {
     "id": 167,
@@ -5793,7 +5793,7 @@
     "pali": "(Kha) dhammā kusalā dhammāti?",
     "en": "Are phenomena wholesome phenomena?",
     "pt": "(b) Os dhammas são dhammas kusala?",
-    "es": "(B) ¿Son los dhammas dhammas benéficos?"
+    "es": "(B) ¿Son los dhammas dhammas kusala?"
   },
   {
     "id": 171,
@@ -5802,7 +5802,7 @@
     "pali": "Kusalā dhammā dhammā ceva kusalā dhammā ca. Avasesā dhammā na kusalā dhammā.",
     "en": "Wholesome phenomena are phenomena and they are wholesome phenomena. The remaining phenomena are not wholesome phenomena.",
     "pt": "Os dhammas kusala são tanto dhammas quanto dhammas kusala. Os demais dhammas não são dhammas kusala.",
-    "es": "Los dhammas benéficos son tanto realidades como dhammas benéficos. Los dhammas restantes no son dhammas benéficos."
+    "es": "Los dhammas kusala son tanto realidades como dhammas kusala. Los dhammas restantes no son dhammas kusala."
   },
   {
     "id": 172,
@@ -5847,7 +5847,7 @@
     "pali": "(Kha) dhammā kusalā dhammāti?",
     "en": "Are phenomena wholesome phenomena?",
     "pt": "(b) Os dhammas são dhammas kusala?",
-    "es": "(B) ¿Son los dhammas dhammas benéficos?"
+    "es": "(B) ¿Son los dhammas dhammas kusala?"
   },
   {
     "id": 177,
@@ -5856,7 +5856,7 @@
     "pali": "Kusalā dhammā dhammā ceva kusalā dhammā ca. Avasesā dhammā na kusalā dhammā.",
     "en": "Wholesome phenomena are phenomena and they are wholesome phenomena. The remaining phenomena are not wholesome phenomena.",
     "pt": "Os dhammas kusala são tanto dhammas quanto dhammas kusala. Os demais dhammas não são dhammas kusala.",
-    "es": "Los dhammas benéficos son tanto realidades como dhammas benéficos. Los dhammas restantes no son dhammas benéficos."
+    "es": "Los dhammas kusala son tanto realidades como dhammas kusala. Los dhammas restantes no son dhammas kusala."
   },
   {
     "id": 178,
@@ -5901,7 +5901,7 @@
     "pali": "(Ka) na kusalā na dhammāti?",
     "en": "30. (a) Are they not wholesome, not phenomena?",
     "pt": "30. (a) Aqueles que não são kusala não são dhammas?",
-    "es": "30. (A) ¿Aquéllos que no son benéficos (kusalā), no son realidades (dhammā)?"
+    "es": "30. (A) ¿Aquéllos que no son kusala (kusalā), no son realidades (dhammā)?"
   },
   {
     "id": 183,
@@ -5910,7 +5910,7 @@
     "pali": "Kusalaṃ ṭhapetvā avasesā dhammā na kusalā, dhammā. Kusalañca dhamme ca ṭhapetvā avasesā na ceva kusalā na ca dhammā.",
     "en": "Excluding the wholesome, the remaining phenomena are not wholesome, but they are phenomena. Excluding both the wholesome and phenomena, the remaining are neither wholesome nor phenomena.",
     "pt": "Excluindo o kusala, os demais dhammas não são kusala, mas são dhammas. Excluindo o kusala e os dhammas, os demais não são nem kusala nem dhammas.",
-    "es": "Exceptuando lo benéfico, los dhammas restantes no son benéficos, [pero] son realidades. Exceptuando tanto lo benéfico como los dhammas, lo restante ni es benéfico ni es dhamma."
+    "es": "Exceptuando lo kusala, los dhammas restantes no son kusala, [pero] son realidades. Exceptuando tanto lo kusala como los dhammas, lo restante ni es kusala ni es dhamma."
   },
   {
     "id": 184,
@@ -5928,7 +5928,7 @@
     "pali": "(Ka) na kusalā na dhammāti?",
     "en": "(a) Are they not wholesome, not phenomena?",
     "pt": "(a) Aqueles que não são kusala não são dhammas?",
-    "es": "(A) ¿Aquéllos que no son benéficos, no son realidades?"
+    "es": "(A) ¿Aquéllos que no son kusala, no son realidades?"
   },
   {
     "id": 186,
@@ -5937,7 +5937,7 @@
     "pali": "Kusalaṃ ṭhapetvā avasesā dhammā na kusalā, dhammā. Kusalañca dhamme ca ṭhapetvā avasesā na ceva kusalā na ca dhammā.",
     "en": "Excluding the wholesome, the remaining phenomena are not wholesome, but they are phenomena. Excluding both the wholesome and phenomena, the remaining are neither wholesome nor phenomena.",
     "pt": "Excluindo o kusala, os demais dhammas não são kusala, mas são dhammas. Excluindo o kusala e os dhammas, os demais não são nem kusala nem dhammas.",
-    "es": "Exceptuando lo benéfico, los dhammas restantes no son benéficos, [pero] son realidades. Exceptuando tanto lo benéfico como los dhammas, lo restante ni es benéfico ni es dhamma."
+    "es": "Exceptuando lo kusala, los dhammas restantes no son kusala, [pero] son realidades. Exceptuando tanto lo kusala como los dhammas, lo restante ni es kusala ni es dhamma."
   },
   {
     "id": 187,
@@ -6027,7 +6027,7 @@
     "pali": "(Kha) na dhammā na kusalā dhammāti? Āmantā.",
     "en": "(b) Are things that are not phenomena also not wholesome phenomena? Yes.",
     "pt": "(b) Aqueles que não são dhammas não são dhammas kusala? Sim.",
-    "es": "(B) ¿Aquéllos que no son realidades, no son dhammas benéficos? Sí."
+    "es": "(B) ¿Aquéllos que no son realidades, no son dhammas kusala? Sí."
   },
   {
     "id": 197,
@@ -6108,7 +6108,7 @@
     "pali": "(Ka) yassa kusalā dhammā uppajjanti tassa akusalā dhammā uppajjantīti? No.",
     "en": "33. For whom wholesome phenomena are arising, for him are unwholesome phenomena arising? No.",
     "pt": "33. (a) Para quem os dhammas kusala estão surgindo, os dhammas akusala também estão surgindo para essa pessoa? Não.",
-    "es": "33. (A) Para una persona a quien los dhammas benéficos le están surgiendo, ¿le están surgiendo a esa persona los dhammas perjudiciales? No."
+    "es": "33. (A) Para una persona a quien los dhammas kusala le están surgiendo, ¿le están surgiendo a esa persona los dhammas perjudiciales? No."
   },
   {
     "id": 206,
@@ -6117,7 +6117,7 @@
     "pali": "(Kha) yassa vā pana akusalā dhammā uppajjanti tassa kusalā dhammā uppajjantīti? No.",
     "en": "Or again, for whom unwholesome phenomena are arising, for him are wholesome phenomena arising? No.",
     "pt": "(b) Ou, para quem os dhammas akusala estão surgindo, os dhammas kusala também estão surgindo para essa pessoa? Não.",
-    "es": "(B) O bien, para una persona a quien los dhammas perjudiciales le están surgiendo, ¿le están surgiendo a esa persona los dhammas benéficos? No."
+    "es": "(B) O bien, para una persona a quien los dhammas perjudiciales le están surgiendo, ¿le están surgiendo a esa persona los dhammas kusala? No."
   },
   {
     "id": 207,
@@ -6126,7 +6126,7 @@
     "pali": "(Ka) yassa kusalā dhammā uppajjanti tassa abyākatā dhammā uppajjantīti?",
     "en": "For whom wholesome phenomena are arising, for him are indeterminate phenomena arising?",
     "pt": "(a) Para quem os dhammas kusala estão surgindo, os dhammas indeterminados também estão surgindo para essa pessoa?",
-    "es": "(A) Para una persona a quien los dhammas benéficos le están surgiendo, ¿le están surgiendo a esa persona los dhammas indeterminados?"
+    "es": "(A) Para una persona a quien los dhammas kusala le están surgiendo, ¿le están surgiendo a esa persona los dhammas indeterminados?"
   },
   {
     "id": 208,
@@ -6135,7 +6135,7 @@
     "pali": "Arūpe kusalānaṃ uppādakkhaṇe tesaṃ kusalā dhammā uppajjanti, no ca tesaṃ abyākatā dhammā uppajjanti. Pañcavokāre kusalānaṃ uppādakkhaṇe tesaṃ kusalā ca dhammā uppajjanti abyākatā ca dhammā uppajjanti.",
     "en": "At the moment of arising of wholesome states in the formless realm, for those persons wholesome phenomena are arising, but indeterminate phenomena are not arising for them. At the moment of arising of wholesome states in the five-constituent realm, for those persons both wholesome phenomena and indeterminate phenomena are arising.",
     "pt": "No momento do surgimento dos dhammas kusala no reino imaterial (arūpa), para essas pessoas os dhammas kusala estão surgindo, mas os dhammas indeterminados não estão surgindo para elas. No momento do surgimento dos dhammas kusala no reino dos cinco agregados (pañcavokāra), para essas pessoas tanto os dhammas kusala quanto os dhammas indeterminados estão surgindo.",
-    "es": "En el plano inmaterial (arūpa), en el momento del surgimiento de los dhammas benéficos, para esos seres surgen los dhammas benéficos, pero no surgen para ellos los dhammas indeterminados. En el plano de cinco agregados (pañcavokāra), en el momento del surgimiento de los dhammas benéficos, para esos seres surgen tanto los dhammas benéficos como los dhammas indeterminados."
+    "es": "En el plano inmaterial (arūpa), en el momento del surgimiento de los dhammas kusala, para esos seres surgen los dhammas kusala, pero no surgen para ellos los dhammas indeterminados. En el plano de cinco agregados (pañcavokāra), en el momento del surgimiento de los dhammas kusala, para esos seres surgen tanto los dhammas kusala como los dhammas indeterminados."
   },
   {
     "id": 209,
@@ -6144,7 +6144,7 @@
     "pali": "(Kha) yassa vā pana abyākatā dhammā uppajjanti tassa kusalā dhammā uppajjantīti?",
     "en": "Or again, for whom indeterminate phenomena are arising, for him are wholesome phenomena arising?",
     "pt": "(b) Ou, para quem os dhammas indeterminados estão surgindo, os dhammas kusala também estão surgindo para essa pessoa?",
-    "es": "(B) O bien, para una persona a quien los dhammas indeterminados le están surgiendo, ¿le están surgiendo a esa persona los dhammas benéficos?"
+    "es": "(B) O bien, para una persona a quien los dhammas indeterminados le están surgiendo, ¿le están surgiendo a esa persona los dhammas kusala?"
   },
   {
     "id": 210,
@@ -6153,7 +6153,7 @@
     "pali": "Sabbesaṃ upapajjantānaṃ pavatte kusalavippayuttacittassa uppādakkhaṇe tesaṃ abyākatā dhammā uppajjanti, no ca tesaṃ kusalā dhammā uppajjanti. Pañcavokāre kusalānaṃ uppādakkhaṇe tesaṃ abyākatā ca dhammā uppajjanti kusalā ca dhammā uppajjanti.",
     "en": "For all those who are being reborn, and for those at the moment of arising of consciousness dissociated from the wholesome in the course of existence, for them indeterminate phenomena are arising, but wholesome phenomena are not arising for them. At the moment of arising of wholesome states in the five-constituent realm, for those persons both indeterminate phenomena and wholesome phenomena are arising.",
     "pt": "Para todos os seres no momento do renascimento, e durante o curso da existência no momento do surgimento de um citta dissociado do kusala, para essas pessoas os dhammas indeterminados estão surgindo, mas os dhammas kusala não estão surgindo para elas. No momento do surgimento dos dhammas kusala no reino dos cinco agregados, para essas pessoas tanto os dhammas indeterminados quanto os dhammas kusala estão surgindo.",
-    "es": "Para todos los que están renaciendo, y durante la continuidad (pavatte) en el momento del surgimiento de una conciencia disociada de lo benéfico, para esos seres surgen los dhammas indeterminados, pero no surgen para ellos los dhammas benéficos. En el plano de cinco agregados, en el momento del surgimiento de los dhammas benéficos, para esos seres surgen tanto los dhammas indeterminados como los dhammas benéficos."
+    "es": "Para todos los que están renaciendo, y durante la continuidad (pavatte) en el momento del surgimiento de una conciencia disociada de lo kusala, para esos seres surgen los dhammas indeterminados, pero no surgen para ellos los dhammas kusala. En el plano de cinco agregados, en el momento del surgimiento de los dhammas kusala, para esos seres surgen tanto los dhammas indeterminados como los dhammas kusala."
   },
   {
     "id": 211,
@@ -6432,7 +6432,7 @@
     "pali": "Sabbesaṃ upapajjantānaṃ pavatte kusalavippayuttacittassa uppādakkhaṇe tesaṃ kusalā dhammā na uppajjanti, no ca tesaṃ abyākatā dhammā na uppajjanti. Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe akusalānaṃ uppādakkhaṇe tesaṃ kusalā ca dhammā na uppajjanti abyākatā ca dhammā na uppajjanti.",
     "en": "For all who are being reborn, and for those at the arising-moment of consciousness dissociated from wholesome states in the course of existence, for them wholesome states do not arise, but it is not that indeterminate states do not arise for them. For all who are passing away, for those at the dissolution-moment of consciousness in the course of existence, and for those at the arising-moment of unwholesome states in the formless realm, for them, neither wholesome states nor indeterminate states arise.",
     "pt": "Para todos aqueles que estão renascendo, e no momento do surgimento de um citta dissociado do kusala no curso da existência, para eles os dhammas kusala não estão surgindo, mas não é que para eles os dhammas indeterminados não estejam surgindo. Para todos aqueles que estão morrendo, no momento da dissolução do citta no curso da existência, e no momento do surgimento de dhammas akusala no reino imaterial, para eles tanto os dhammas kusala quanto os dhammas indeterminados não estão surgindo.",
-    "es": "Para todos los que están renaciendo, en el momento del surgimiento de un citta disociada de lo benéfico durante el transcurso de la vida, para ellos los estados benéficos no están surgiendo, pero no es que los estados indeterminados no están surgiendo. Para todos los que están falleciendo, en el momento de la disolución del citta durante el transcurso de la vida, y en el momento del surgimiento de estados perjudiciales en el reino inmaterial, para ellos tanto los estados benéficos como los estados indeterminados no están surgiendo."
+    "es": "Para todos los que están renaciendo, en el momento del surgimiento de un citta disociada de lo kusala durante el transcurso de la vida, para ellos los estados kusala no están surgiendo, pero no es que los estados indeterminados no están surgiendo. Para todos los que están falleciendo, en el momento de la disolución del citta durante el transcurso de la vida, y en el momento del surgimiento de estados perjudiciales en el reino inmaterial, para ellos tanto los estados kusala como los estados indeterminados no están surgiendo."
   },
   {
     "id": 242,
@@ -6441,7 +6441,7 @@
     "pali": "(Kha) yassa vā pana abyākatā dhammā na uppajjanti tassa kusalā dhammā na uppajjantīti?",
     "en": "Or for whomever indeterminate states do not arise, for that person, do wholesome states not arise?",
     "pt": "Ou, de outra parte, para aquele para quem os dhammas indeterminados não estão surgindo, para ele os dhammas kusala não estão surgindo?",
-    "es": "(Kha) O si para quien los estados indeterminados no están surgiendo, ¿para esa persona los estados benéficos no están surgiendo?"
+    "es": "(Kha) O si para quien los estados indeterminados no están surgiendo, ¿para esa persona los estados kusala no están surgiendo?"
   },
   {
     "id": 243,
@@ -6450,7 +6450,7 @@
     "pali": "Arūpe kusalānaṃ uppādakkhaṇe tesaṃ abyākatā dhammā na uppajjanti, no ca tesaṃ kusalā dhammā na uppajjanti. Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe akusalānaṃ uppādakkhaṇe tesaṃ abyākatā ca dhammā na uppajjanti kusalā ca dhammā na uppajjanti.",
     "en": "For those at the arising-moment of wholesome states in the formless realm, indeterminate states do not arise, but it is not that wholesome states do not arise for them. For all who are passing away, for those at the dissolution-moment of consciousness in the course of existence, and for those at the arising-moment of unwholesome states in the formless realm, for them, neither indeterminate states nor wholesome states arise.",
     "pt": "No momento do surgimento de dhammas kusala no reino imaterial, para eles os dhammas indeterminados não estão surgindo, mas não é que para eles os dhammas kusala não estejam surgindo. Para todos aqueles que estão morrendo, no momento da dissolução do citta no curso da existência, e no momento do surgimento de dhammas akusala no reino imaterial, para eles tanto os dhammas indeterminados quanto os dhammas kusala não estão surgindo.",
-    "es": "En el momento del surgimiento de los estados benéficos en el reino inmaterial, para ellos los estados indeterminados no están surgiendo, pero no es que los estados benéficos no están surgiendo. Para todos los que están falleciendo, en el momento de la disolución del citta durante el transcurso de la vida, y en el momento del surgimiento de estados perjudiciales en el reino inmaterial, para ellos tanto los estados indeterminados como los estados benéficos no están surgiendo."
+    "es": "En el momento del surgimiento de los estados kusala en el reino inmaterial, para ellos los estados indeterminados no están surgiendo, pero no es que los estados kusala no están surgiendo. Para todos los que están falleciendo, en el momento de la disolución del citta durante el transcurso de la vida, y en el momento del surgimiento de estados perjudiciales en el reino inmaterial, para ellos tanto los estados indeterminados como los estados kusala no están surgiendo."
   },
   {
     "id": 244,
@@ -6468,7 +6468,7 @@
     "pali": "Sabbesaṃ upapajjantānaṃ pavatte akusalavippayuttacittassa uppādakkhaṇe tesaṃ akusalā dhammā na uppajjanti, no ca tesaṃ abyākatā dhammā na uppajjanti. Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe kusalānaṃ uppādakkhaṇe tesaṃ akusalā ca dhammā na uppajjanti abyākatā ca dhammā na uppajjanti.",
     "en": "For all who are being reborn, and for those at the arising-moment of consciousness dissociated from unwholesome states in the course of existence, for them unwholesome states do not arise, but it is not that indeterminate states do not arise for them. For all who are passing away, for those at the dissolution-moment of consciousness in the course of existence, and for those at the arising-moment of wholesome states in the formless realm, for them, neither unwholesome states nor indeterminate states arise.",
     "pt": "Para todos aqueles que estão renascendo, e no momento do surgimento de um citta dissociado do akusala no curso da existência, para eles os dhammas akusala não estão surgindo, mas não é que para eles os dhammas indeterminados não estejam surgindo. Para todos aqueles que estão morrendo, no momento da dissolução do citta no curso da existência, e no momento do surgimento de dhammas kusala no reino imaterial, para eles tanto os dhammas akusala quanto os dhammas indeterminados não estão surgindo.",
-    "es": "Para todos los que están renaciendo, en el momento del surgimiento de un citta disociada de lo perjudicial durante el transcurso de la vida, para ellos los estados perjudiciales no están surgiendo, pero no es que los estados indeterminados no están surgiendo. Para todos los que están falleciendo, en el momento de la disolución del citta durante el transcurso de la vida, y en el momento del surgimiento de estados benéficos en el reino inmaterial, para ellos tanto los estados perjudiciales como los estados indeterminados no están surgiendo."
+    "es": "Para todos los que están renaciendo, en el momento del surgimiento de un citta disociada de lo perjudicial durante el transcurso de la vida, para ellos los estados perjudiciales no están surgiendo, pero no es que los estados indeterminados no están surgiendo. Para todos los que están falleciendo, en el momento de la disolución del citta durante el transcurso de la vida, y en el momento del surgimiento de estados kusala en el reino inmaterial, para ellos tanto los estados perjudiciales como los estados indeterminados no están surgiendo."
   },
   {
     "id": 246,
@@ -6486,7 +6486,7 @@
     "pali": "Arūpe akusalānaṃ uppādakkhaṇe tesaṃ abyākatā dhammā na uppajjanti, no ca tesaṃ akusalā dhammā na uppajjanti. Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe kusalānaṃ uppādakkhaṇe tesaṃ abyākatā ca dhammā na uppajjanti akusalā ca dhammā na uppajjanti.",
     "en": "For those at the arising-moment of unwholesome states in the formless realm, indeterminate states do not arise, but it is not that unwholesome states do not arise for them. For all who are passing away, for those at the dissolution-moment of consciousness in the course of existence, and for those at the arising-moment of wholesome states in the formless realm, for them, neither indeterminate states nor unwholesome states arise.",
     "pt": "No momento do surgimento de dhammas akusala no reino imaterial, para eles os dhammas indeterminados não estão surgindo, mas não é que para eles os dhammas akusala não estejam surgindo. Para todos aqueles que estão morrendo, no momento da dissolução do citta no curso da existência, e no momento do surgimento de dhammas kusala no reino imaterial, para eles tanto os dhammas indeterminados quanto os dhammas akusala não estão surgindo.",
-    "es": "En el momento del surgimiento de los estados perjudiciales en el reino inmaterial, para ellos los estados indeterminados no están surgiendo, pero no es que los estados perjudiciales no están surgiendo. Para todos los que están falleciendo, en el momento de la disolución del citta durante el transcurso de la vida, y en el momento del surgimiento de estados benéficos en el reino inmaterial, para ellos tanto los estados indeterminados como los estados perjudiciales no están surgiendo."
+    "es": "En el momento del surgimiento de los estados perjudiciales en el reino inmaterial, para ellos los estados indeterminados no están surgiendo, pero no es que los estados perjudiciales no están surgiendo. Para todos los que están falleciendo, en el momento de la disolución del citta durante el transcurso de la vida, y en el momento del surgimiento de estados kusala en el reino inmaterial, para ellos tanto los estados indeterminados como los estados perjudiciales no están surgiendo."
   },
   {
     "id": 248,
@@ -6504,7 +6504,7 @@
     "pali": "(Ka) yattha kusalā dhammā na uppajjanti tattha akusalā dhammā na uppajjantīti? Āmantā.",
     "en": "41. (Ka) Where wholesome states do not arise, there do unwholesome states not arise? Yes.",
     "pt": "41. Onde os dhammas kusala não estão surgindo, ali os dhammas akusala não estão surgindo? Sim.",
-    "es": "41. (Ka) Donde los estados benéficos no están surgiendo, ¿allí los estados perjudiciales no están surgiendo? Sí."
+    "es": "41. (Ka) Donde los estados kusala no están surgiendo, ¿allí los estados perjudiciales no están surgiendo? Sí."
   },
   {
     "id": 250,
@@ -6513,7 +6513,7 @@
     "pali": "(Kha) yattha vā pana akusalā dhammā na uppajjanti tattha kusalā dhammā na uppajjantīti? Āmantā.",
     "en": "(Kha) Or where unwholesome states do not arise, there do wholesome states not arise? Yes.",
     "pt": "Ou, de outra parte, onde os dhammas akusala não estão surgindo, ali os dhammas kusala não estão surgindo? Sim.",
-    "es": "(Kha) O si en un lugar los estados perjudiciales no están surgiendo, ¿allí los estados benéficos no están surgiendo? Sí."
+    "es": "(Kha) O si en un lugar los estados perjudiciales no están surgiendo, ¿allí los estados kusala no están surgiendo? Sí."
   },
   {
     "id": 251,
@@ -6522,7 +6522,7 @@
     "pali": "(Ka) yattha kusalā dhammā na uppajjanti tattha abyākatā dhammā na uppajjantīti? Uppajjanti.",
     "en": "(Ka) Where wholesome states do not arise, there do indeterminate states not arise? They arise.",
     "pt": "Onde os dhammas kusala não estão surgindo, ali os dhammas indeterminados não estão surgindo? Estão surgindo.",
-    "es": "(Ka) Donde los estados benéficos no están surgiendo, ¿allí los estados indeterminados no están surgiendo? Están surgiendo."
+    "es": "(Ka) Donde los estados kusala no están surgiendo, ¿allí los estados indeterminados no están surgiendo? Están surgiendo."
   },
   {
     "id": 252,
@@ -6531,7 +6531,7 @@
     "pali": "(Kha) yattha vā pana abyākatā dhammā na uppajjanti tattha kusalā dhammā na uppajjantīti? Natthi.",
     "en": "(Kha) Or where indeterminate states do not arise, there do wholesome states not arise? There is no such sphere.",
     "pt": "Ou, de outra parte, onde os dhammas indeterminados não estão surgindo, ali os dhammas kusala não estão surgindo? Não há.",
-    "es": "(Kha) O si en un lugar los estados indeterminados no están surgiendo, ¿allí los estados benéficos no están surgiendo? Ninguno."
+    "es": "(Kha) O si en un lugar los estados indeterminados no están surgiendo, ¿allí los estados kusala no están surgiendo? Ninguno."
   },
   {
     "id": 253,
@@ -6567,7 +6567,7 @@
     "pali": "(Ka) yassa yattha kusalā dhammā na uppajjanti tassa tattha akusalā dhammā na uppajjantīti?",
     "en": "43. (Ka) For whichever person in whichever sphere wholesome states do not arise, for that person in that sphere do unwholesome states not arise?",
     "pt": "43. Para aquele para quem, em determinado lugar, os dhammas kusala não estão surgindo, para ele, ali, os dhammas akusala não estão surgindo?",
-    "es": "43. (Ka) Para quien en un lugar los estados benéficos no están surgiendo, ¿para esa persona en ese lugar los estados perjudiciales no están surgiendo?"
+    "es": "43. (Ka) Para quien en un lugar los estados kusala no están surgiendo, ¿para esa persona en ese lugar los estados perjudiciales no están surgiendo?"
   },
   {
     "id": 257,
@@ -6576,7 +6576,7 @@
     "pali": "Akusalānaṃ uppādakkhaṇe tesaṃ tattha kusalā dhammā na uppajjanti, no ca tesaṃ tattha akusalā dhammā na uppajjanti. Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttaakusalavippayuttacittassa uppādakkhaṇe asaññasattānaṃ tesaṃ tattha kusalā ca dhammā na uppajjanti akusalā ca dhammā na uppajjanti.",
     "en": "For those at the arising-moment of unwholesome states, in that sphere, wholesome states do not arise, but it is not that unwholesome states do not arise for them in that sphere. For all at the dissolution-moment of consciousness, for those at the arising-moment of consciousness dissociated from both wholesome and unwholesome states, and for non-percipient beings, for them, in that sphere, neither wholesome states nor unwholesome states arise.",
     "pt": "No momento do surgimento de dhammas akusala, para eles, ali, os dhammas kusala não estão surgindo, mas não é que para eles, ali, os dhammas akusala não estejam surgindo. No momento da dissolução do citta de todos, no momento do surgimento de um citta dissociado do kusala e dissociada do akusala, e para os seres sem percepção, para eles, ali, tanto os dhammas kusala quanto os dhammas akusala não estão surgindo.",
-    "es": "En el momento del surgimiento de estados perjudiciales, para ellos en ese lugar los estados benéficos no están surgiendo, pero no es que los estados perjudiciales no están surgiendo. En el momento de la disolución del citta de todos, en el momento del surgimiento de un citta disociada de lo benéfico y de lo perjudicial, y para los seres inconscientes, para ellos en ese lugar tanto los estados benéficos como los estados perjudiciales no están surgiendo."
+    "es": "En el momento del surgimiento de estados perjudiciales, para ellos en ese lugar los estados kusala no están surgiendo, pero no es que los estados perjudiciales no están surgiendo. En el momento de la disolución del citta de todos, en el momento del surgimiento de un citta disociada de lo kusala y de lo perjudicial, y para los seres inconscientes, para ellos en ese lugar tanto los estados kusala como los estados perjudiciales no están surgiendo."
   },
   {
     "id": 258,
@@ -6585,7 +6585,7 @@
     "pali": "(Kha) yassa vā pana yattha akusalā dhammā na uppajjanti tassa tattha kusalā dhammā na uppajjantīti?",
     "en": "(Kha) Or for whichever person in whichever sphere unwholesome states do not arise, for that person in that sphere do wholesome states not arise?",
     "pt": "Ou, de outra parte, para aquele para quem, em determinado lugar, os dhammas akusala não estão surgindo, para ele, ali, os dhammas kusala não estão surgindo?",
-    "es": "(Kha) O si para quien en un lugar los estados perjudiciales no están surgiendo, ¿para esa persona en ese lugar los estados benéficos no están surgiendo?"
+    "es": "(Kha) O si para quien en un lugar los estados perjudiciales no están surgiendo, ¿para esa persona en ese lugar los estados kusala no están surgiendo?"
   },
   {
     "id": 259,
@@ -6594,7 +6594,7 @@
     "pali": "Kusalānaṃ uppādakkhaṇe tesaṃ tattha akusalā dhammā na uppajjanti, no ca tesaṃ tattha kusalā dhammā na uppajjanti. Sabbesaṃ cittassa bhaṅgakkhaṇe akusalavippayuttakusalavippayuttacittassa uppādakkhaṇe asaññasattānaṃ tesaṃ tattha akusalā ca dhammā na uppajjanti kusalā ca dhammā na uppajjanti.",
     "en": "For those at the arising-moment of wholesome states, in that sphere, unwholesome states do not arise, but it is not that wholesome states do not arise for them in that sphere. For all at the dissolution-moment of consciousness, for those at the arising-moment of consciousness dissociated from both unwholesome and wholesome states, and for non-percipient beings, for them, in that sphere, neither unwholesome states nor wholesome states arise.",
     "pt": "No momento do surgimento de dhammas kusala, para eles, ali, os dhammas akusala não estão surgindo, mas não é que para eles, ali, os dhammas kusala não estejam surgindo. No momento da dissolução do citta de todos, no momento do surgimento de um citta dissociado do akusala e dissociada do kusala, e para os seres sem percepção, para eles, ali, tanto os dhammas akusala quanto os dhammas kusala não estão surgindo.",
-    "es": "En el momento del surgimiento de estados benéficos, para ellos en ese lugar los estados perjudiciales no están surgiendo, pero no es que los estados benéficos no están surgiendo. En el momento de la disolución del citta de todos, en el momento del surgimiento de un citta disociada de lo perjudicial y de lo benéfico, y para los seres inconscientes, para ellos en ese lugar tanto los estados perjudiciales como los estados benéficos no están surgiendo."
+    "es": "En el momento del surgimiento de estados kusala, para ellos en ese lugar los estados perjudiciales no están surgiendo, pero no es que los estados kusala no están surgiendo. En el momento de la disolución del citta de todos, en el momento del surgimiento de un citta disociada de lo perjudicial y de lo kusala, y para los seres inconscientes, para ellos en ese lugar tanto los estados perjudiciales como los estados kusala no están surgiendo."
   },
   {
     "id": 260,
@@ -6603,7 +6603,7 @@
     "pali": "(Ka) yassa yattha kusalā dhammā na uppajjanti tassa tattha abyākatā dhammā na uppajjantīti?",
     "en": "(Ka) For whichever person in whichever sphere wholesome states do not arise, for that person in that sphere do indeterminate states not arise?",
     "pt": "Para aquele para quem, em determinado lugar, os dhammas kusala não estão surgindo, para ele, ali, os dhammas indeterminados não estão surgindo?",
-    "es": "(Ka) Para quien en un lugar los estados benéficos no están surgiendo, ¿para esa persona en ese lugar los estados indeterminados no están surgiendo?"
+    "es": "(Ka) Para quien en un lugar los estados kusala no están surgiendo, ¿para esa persona en ese lugar los estados indeterminados no están surgiendo?"
   },
   {
     "id": 261,
@@ -6612,7 +6612,7 @@
     "pali": "Sabbesaṃ upapajjantānaṃ pavatte kusalavippayuttacittassa uppādakkhaṇe tesaṃ tattha kusalā dhammā na uppajjanti, no ca tesaṃ tattha abyākatā dhammā na uppajjanti. Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe akusalānaṃ uppādakkhaṇe tesaṃ tattha kusalā ca dhammā na uppajjanti abyākatā ca dhammā na uppajjanti.",
     "en": "For all who are being reborn, and for those at the arising-moment of consciousness dissociated from wholesome states in the course of existence, for them, in that sphere, wholesome states do not arise, but it is not that indeterminate states do not arise for them. For all who are passing away, for those at the dissolution-moment of consciousness in the course of existence, and for those at the arising-moment of unwholesome states in the formless realm, for them, in that sphere, neither wholesome states nor indeterminate states arise.",
     "pt": "Para todos aqueles que estão renascendo, e no momento do surgimento de um citta dissociado do kusala no curso da existência, para eles, ali, os dhammas kusala não estão surgindo, mas não é que para eles, ali, os dhammas indeterminados não estejam surgindo. Para todos aqueles que estão morrendo, no momento da dissolução do citta no curso da existência, e no momento do surgimento de dhammas akusala no reino imaterial, para eles, ali, tanto os dhammas kusala quanto os dhammas indeterminados não estão surgindo.",
-    "es": "Para todos los que están renaciendo, en el momento del surgimiento de un citta disociada de lo benéfico durante el transcurso de la vida, para ellos en ese lugar los estados benéficos no están surgiendo, pero no es que los estados indeterminados no están surgiendo. Para todos los que están falleciendo, en el momento de la disolución del citta durante el transcurso de la vida, y en el momento del surgimiento de estados perjudiciales en el reino inmaterial, para ellos en ese lugar tanto los estados benéficos como los estados indeterminados no están surgiendo."
+    "es": "Para todos los que están renaciendo, en el momento del surgimiento de un citta disociada de lo kusala durante el transcurso de la vida, para ellos en ese lugar los estados kusala no están surgiendo, pero no es que los estados indeterminados no están surgiendo. Para todos los que están falleciendo, en el momento de la disolución del citta durante el transcurso de la vida, y en el momento del surgimiento de estados perjudiciales en el reino inmaterial, para ellos en ese lugar tanto los estados kusala como los estados indeterminados no están surgiendo."
   },
   {
     "id": 262,
@@ -6621,7 +6621,7 @@
     "pali": "(Kha) yassa vā pana yattha abyākatā dhammā na uppajjanti tassa tattha kusalā dhammā na uppajjantīti?",
     "en": "(Kha) Or for whomever in whichever sphere indeterminate states do not arise, for that person in that sphere do wholesome states not arise?",
     "pt": "Ou, de outra parte, para aquele para quem, em determinado lugar, os dhammas indeterminados não estão surgindo, para ele, ali, os dhammas kusala não estão surgindo?",
-    "es": "(Kha) O si para quien en un lugar los estados indeterminados no están surgiendo, ¿para esa persona en ese lugar los estados benéficos no están surgiendo?"
+    "es": "(Kha) O si para quien en un lugar los estados indeterminados no están surgiendo, ¿para esa persona en ese lugar los estados kusala no están surgiendo?"
   },
   {
     "id": 263,
@@ -6630,7 +6630,7 @@
     "pali": "Arūpe kusalānaṃ uppādakkhaṇe tesaṃ tattha abyākatā dhammā na uppajjanti, no ca tesaṃ tattha kusalā dhammā na uppajjanti. Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe akusalānaṃ uppādakkhaṇe tesaṃ tattha abyākatā ca dhammā na uppajjanti kusalā ca dhammā na uppajjanti.",
     "en": "For those at the moment of the arising of wholesome states in the formless plane, indeterminate states are not arising for them there, but wholesome states are arising. For all who are passing away, for those at the moment of the dissolution of consciousness in the course of existence, and for those at the moment of the arising of unwholesome states in the formless plane, neither indeterminate states nor wholesome states are arising for them there.",
     "pt": "No momento do surgimento de dhammas kusala no reino imaterial, para eles, ali, os dhammas indeterminados não estão surgindo, mas não é que para eles, ali, os dhammas kusala não estejam surgindo. Para todos aqueles que estão morrendo, no momento da dissolução do citta no curso da existência, e no momento do surgimento de dhammas akusala no reino imaterial, para eles, ali, tanto os dhammas indeterminados quanto os dhammas kusala não estão surgindo.",
-    "es": "En el momento del surgimiento de los estados benéficos en el reino inmaterial, para ellos en ese lugar los estados indeterminados no están surgiendo, pero no es que los estados benéficos no están surgiendo. Para todos los que están falleciendo, en el momento de la disolución del citta durante el transcurso de la vida, y en el momento del surgimiento de estados perjudiciales en el reino inmaterial, para ellos en ese lugar tanto los estados indeterminados como los estados benéficos no están surgiendo."
+    "es": "En el momento del surgimiento de los estados kusala en el reino inmaterial, para ellos en ese lugar los estados indeterminados no están surgiendo, pero no es que los estados kusala no están surgiendo. Para todos los que están falleciendo, en el momento de la disolución del citta durante el transcurso de la vida, y en el momento del surgimiento de estados perjudiciales en el reino inmaterial, para ellos en ese lugar tanto los estados indeterminados como los estados kusala no están surgiendo."
   },
   {
     "id": 264,
@@ -6648,7 +6648,7 @@
     "pali": "Sabbesaṃ upapajjantānaṃ pavatte akusalavippayuttacittassa uppādakkhaṇe tesaṃ tattha akusalā dhammā na uppajjanti, no ca tesaṃ tattha abyākatā dhammā na uppajjanti. Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe kusalānaṃ uppādakkhaṇe tesaṃ tattha akusalā ca dhammā na uppajjanti abyākatā ca dhammā na uppajjanti.",
     "en": "For all who are being reborn, and for those at the moment of the arising of a mind dissociated from unwholesome states in the course of existence, unwholesome states are not arising for them there, but indeterminate states are arising. For all who are passing away, for those at the moment of the dissolution of consciousness in the course of existence, and for those at the moment of the arising of wholesome states in the formless plane, neither unwholesome states nor indeterminate states are arising for them there.",
     "pt": "Para todos aqueles que estão renascendo, e no momento do surgimento de um citta dissociado do akusala no curso da existência, para eles, ali, os dhammas akusala não estão surgindo, mas não é que para eles, ali, os dhammas indeterminados não estejam surgindo. Para todos aqueles que estão morrendo, no momento da dissolução do citta no curso da existência, e no momento do surgimento de dhammas kusala no reino imaterial, para eles, ali, tanto os dhammas akusala quanto os dhammas indeterminados não estão surgindo.",
-    "es": "Para todos los que están renaciendo, en el momento del surgimiento de un citta disociada de lo perjudicial durante el transcurso de la vida, para ellos en ese lugar los estados perjudiciales no están surgiendo, pero no es que los estados indeterminados no están surgiendo. Para todos los que están falleciendo, en el momento de la disolución del citta durante el transcurso de la vida, y en el momento del surgimiento de estados benéficos en el reino inmaterial, para ellos en ese lugar tanto los estados perjudiciales como los estados indeterminados no están surgiendo."
+    "es": "Para todos los que están renaciendo, en el momento del surgimiento de un citta disociada de lo perjudicial durante el transcurso de la vida, para ellos en ese lugar los estados perjudiciales no están surgiendo, pero no es que los estados indeterminados no están surgiendo. Para todos los que están falleciendo, en el momento de la disolución del citta durante el transcurso de la vida, y en el momento del surgimiento de estados kusala en el reino inmaterial, para ellos en ese lugar tanto los estados perjudiciales como los estados indeterminados no están surgiendo."
   },
   {
     "id": 266,
@@ -6666,7 +6666,7 @@
     "pali": "Arūpe akusalānaṃ uppādakkhaṇe tesaṃ tattha abyākatā dhammā na uppajjanti, no ca tesaṃ tattha akusalā dhammā na uppajjanti. Sabbesaṃ cavantānaṃ pavatte cittassa bhaṅgakkhaṇe arūpe kusalānaṃ uppādakkhaṇe tesaṃ tattha abyākatā ca dhammā na uppajjanti akusalā ca dhammā na uppajjanti.",
     "en": "For those at the moment of the arising of unwholesome states in the formless plane, indeterminate states are not arising for them there, but unwholesome states are arising. For all who are passing away, for those at the moment of the dissolution of consciousness in the course of existence, and for those at the moment of the arising of wholesome states in the formless plane, neither indeterminate states nor unwholesome states are arising for them there.",
     "pt": "No momento do surgimento de dhammas akusala no reino imaterial, para eles, ali, os dhammas indeterminados não estão surgindo, mas não é que para eles, ali, os dhammas akusala não estejam surgindo. Para todos aqueles que estão morrendo, no momento da dissolução do citta no curso da existência, e no momento do surgimento de dhammas kusala no reino imaterial, para eles, ali, tanto os dhammas indeterminados quanto os dhammas akusala não estão surgindo.",
-    "es": "En el momento del surgimiento de los estados perjudiciales en el reino inmaterial, para ellos en ese lugar los estados indeterminados no están surgiendo, pero no es que los estados perjudiciales no están surgiendo. Para todos los que están falleciendo, en el momento de la disolución del citta durante el transcurso de la vida, y en el momento del surgimiento de estados benéficos en el reino inmaterial, para ellos en ese lugar tanto los estados indeterminados como los estados perjudiciales no están surgiendo."
+    "es": "En el momento del surgimiento de los estados perjudiciales en el reino inmaterial, para ellos en ese lugar los estados indeterminados no están surgiendo, pero no es que los estados perjudiciales no están surgiendo. Para todos los que están falleciendo, en el momento de la disolución del citta durante el transcurso de la vida, y en el momento del surgimiento de estados kusala en el reino inmaterial, para ellos en ese lugar tanto los estados indeterminados como los estados perjudiciales no están surgiendo."
   },
   {
     "id": 268,
@@ -6693,7 +6693,7 @@
     "pali": "(Ka) yassa kusalā dhammā uppajjittha tassa akusalā dhammā uppajjitthāti? Āmantā.",
     "en": "45. (Ka) For a person to whom wholesome states have arisen, have unwholesome states also arisen? Yes.",
     "pt": "45. Para aquele para quem os dhammas kusala já surgiram, para ele os dhammas akusala já surgiram? Sim.",
-    "es": "45. (Ka) Para quien los estados benéficos surgieron, ¿para esa persona los estados perjudiciales surgieron? Sí."
+    "es": "45. (Ka) Para quien los estados kusala surgieron, ¿para esa persona los estados perjudiciales surgieron? Sí."
   },
   {
     "id": 271,
@@ -8052,7 +8052,7 @@
     "pali": "Aggamaggassa uppādakkhaṇe yassa cittassa anantarā aggamaggaṃ paṭilabhissanti tassa cittassa uppādakkhaṇe tesaṃ kusalā dhammā uppajjanti, no ca tesaṃ akusalā dhammā uppajjissanti. Itaresaṃ kusalānaṃ uppādakkhaṇe tesaṃ kusalā ca dhammā uppajjanti akusalā ca dhammā uppajjissanti.",
     "en": "At the moment of arising of the highest path, and at the moment of arising of the consciousness immediately after which they will attain the highest path, for them wholesome states arise, but unwholesome states will not arise for them. At the moment of arising of other wholesome states, for them both wholesome states arise and unwholesome states will arise.",
     "pt": "No momento de surgimento do caminho supremo, e no momento de surgimento daquele citta imediatamente após a qual eles obterão o caminho supremo, para eles os dhammas kusala surgem, mas para eles os estados akusala não surgirão. No momento de surgimento de outros dhammas kusala, para eles tanto os dhammas kusala surgem quanto os estados akusala surgirão.",
-    "es": "En el momento del surgimiento del Sendero Supremo, para aquel cuya mente inmediatamente después obtendrá el Sendero Supremo, en el momento del surgimiento de esa mente, los estados benéficos surgen para ellos, pero los estados no benéficos no surgirán para ellos. En el momento del surgimiento de los otros estados benéficos, los estados benéficos surgen para ellos y los estados no benéficos surgirán para ellos."
+    "es": "En el momento del surgimiento del Sendero Supremo, para aquel cuya mente inmediatamente después obtendrá el Sendero Supremo, en el momento del surgimiento de esa mente, los estados kusala surgen para ellos, pero los estados no kusala no surgirán para ellos. En el momento del surgimiento de los otros estados kusala, los estados kusala surgen para ellos y los estados no kusala surgirán para ellos."
   },
   {
     "id": 422,
@@ -8061,7 +8061,7 @@
     "pali": "(Kha) yassa vā pana akusalā dhammā uppajjissanti tassa kusalā dhammā uppajjantīti?",
     "en": "(Kha) Or, for whom unwholesome states will arise, do wholesome states arise for them?",
     "pt": "(b) Ou, de outra forma, para aquele para quem os estados akusala surgirão, para ele os dhammas kusala surgem?",
-    "es": "(Kha) ¿O bien, a aquel para quien surgirán estados no benéficos, le surgen estados benéficos?"
+    "es": "(Kha) ¿O bien, a aquel para quien surgirán estados no kusala, le surgen estados kusala?"
   },
   {
     "id": 423,
@@ -8070,7 +8070,7 @@
     "pali": "Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ akusalā dhammā uppajjissanti, no ca tesaṃ kusalā dhammā uppajjanti. Kusalānaṃ uppādakkhaṇe tesaṃ akusalā ca dhammā uppajjissanti kusalā ca dhammā uppajjanti.",
     "en": "At the moment of dissolution of consciousness for all beings, at the moment of arising of consciousness dissociated from the wholesome, for those who have attained cessation, and for non-percipient beings, for them unwholesome states will arise, but wholesome states do not arise for them. At the moment of arising of wholesome states, for them both unwholesome states will arise and wholesome states arise.",
     "pt": "No momento de dissolução do citta de todos, no momento de surgimento do citta dissociado de dhammas kusala, para aqueles que alcançaram a cessação e para os seres sem percepção, para eles os estados akusala surgirão, mas para eles os dhammas kusala não surgem. No momento de surgimento dos dhammas kusala, para eles tanto os estados akusala surgirão quanto os dhammas kusala surgem.",
-    "es": "Para todos, en el momento de la disolución de la mente, en el momento del surgimiento de la mente desvinculada de lo benéfico, para aquellos que han alcanzado la cesación y para los seres sin percepción, los estados no benéficos surgirán para ellos, pero los estados benéficos no surgen para ellos. En el momento del surgimiento de los estados benéficos, los estados no benéficos surgirán para ellos y los estados benéficos surgen para ellos."
+    "es": "Para todos, en el momento de la disolución de la mente, en el momento del surgimiento de la mente desvinculada de lo kusala, para aquellos que han alcanzado la cesación y para los seres sin percepción, los estados no kusala surgirán para ellos, pero los estados kusala no surgen para ellos. En el momento del surgimiento de los estados kusala, los estados no kusala surgirán para ellos y los estados kusala surgen para ellos."
   },
   {
     "id": 424,
@@ -8079,7 +8079,7 @@
     "pali": "(Ka) yassa kusalā dhammā uppajjanti tassa abyākatā dhammā uppajjissantīti? Āmantā.",
     "en": "(Ka) For whom wholesome states arise, will indeterminate states arise for them? Yes.",
     "pt": "(a) Para aquele para quem os dhammas kusala surgem, para ele os dhammas indeterminados surgirão? Sim.",
-    "es": "(Ka) ¿A aquel para quien surgen estados benéficos, le surgirán estados indeterminados? Sí."
+    "es": "(Ka) ¿A aquel para quien surgen estados kusala, le surgirán estados indeterminados? Sí."
   },
   {
     "id": 425,
@@ -8088,7 +8088,7 @@
     "pali": "(Kha) yassa vā pana abyākatā dhammā uppajjissanti tassa kusalā dhammā uppajjantīti?",
     "en": "(Kha) Or, for whom indeterminate states will arise, do wholesome states arise for them?",
     "pt": "(b) Ou, de outra forma, para aquele para quem os dhammas indeterminados surgirão, para ele os dhammas kusala surgem?",
-    "es": "(Kha) ¿O bien, a aquel para quien surgirán estados indeterminados, le surgen estados benéficos?"
+    "es": "(Kha) ¿O bien, a aquel para quien surgirán estados indeterminados, le surgen estados kusala?"
   },
   {
     "id": 426,
@@ -8097,7 +8097,7 @@
     "pali": "Sabbesaṃ cittassa bhaṅgakkhaṇe kusalavippayuttacittassa uppādakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ abyākatā dhammā uppajjissanti, no ca tesaṃ kusalā dhammā uppajjanti. Kusalānaṃ uppādakkhaṇe tesaṃ abyākatā ca dhammā uppajjissanti kusalā ca dhammā uppajjanti.",
     "en": "At the moment of dissolution of consciousness for all beings, at the moment of arising of consciousness dissociated from the wholesome, for those who have attained cessation, and for non-percipient beings, for them indeterminate states will arise, but wholesome states do not arise for them. At the moment of arising of wholesome states, for them both indeterminate states will arise and wholesome states arise.",
     "pt": "No momento de dissolução do citta de todos, no momento de surgimento do citta dissociado de dhammas kusala, para aqueles que alcançaram a cessação e para os seres sem percepção, para eles os dhammas indeterminados surgirão, mas para eles os dhammas kusala não surgem. No momento de surgimento dos dhammas kusala, para eles tanto os dhammas indeterminados surgirão quanto os dhammas kusala surgem.",
-    "es": "Para todos, en el momento de la disolución de la mente, en el momento del surgimiento de la mente desvinculada de lo benéfico, para aquellos que han alcanzado la cesación y para los seres sin percepción, los estados indeterminados surgirán para ellos, pero los estados benéficos no surgen para ellos. En el momento del surgimiento de los estados benéficos, los estados indeterminados surgirán para ellos y los estados benéficos surgen para ellos."
+    "es": "Para todos, en el momento de la disolución de la mente, en el momento del surgimiento de la mente desvinculada de lo kusala, para aquellos que han alcanzado la cesación y para los seres sin percepción, los estados indeterminados surgirán para ellos, pero los estados kusala no surgen para ellos. En el momento del surgimiento de los estados kusala, los estados indeterminados surgirán para ellos y los estados kusala surgen para ellos."
   },
   {
     "id": 427,
@@ -8106,7 +8106,7 @@
     "pali": "(Ka) yassa akusalā dhammā uppajjanti tassa abyākatā dhammā uppajjissantīti? Āmantā.",
     "en": "80. (Ka) For whom unwholesome states arise, will indeterminate states arise for them? Yes.",
     "pt": "80. (a) Para aquele para quem os estados akusala surgem, para ele os dhammas indeterminados surgirão? Sim.",
-    "es": "80. (Ka) ¿A aquel para quien surgen estados no benéficos, le surgirán estados indeterminados? Sí."
+    "es": "80. (Ka) ¿A aquel para quien surgen estados no kusala, le surgirán estados indeterminados? Sí."
   },
   {
     "id": 428,
@@ -8115,7 +8115,7 @@
     "pali": "(Kha) yassa vā pana abyākatā dhammā uppajjissanti tassa akusalā dhammā uppajjantīti?",
     "en": "(Kha) Or, for whom indeterminate states will arise, do unwholesome states arise for them?",
     "pt": "(b) Ou, de outra forma, para aquele para quem os dhammas indeterminados surgirão, para ele os estados akusala surgem?",
-    "es": "(Kha) ¿O bien, a aquel para quien surgirán estados indeterminados, le surgen estados no benéficos?"
+    "es": "(Kha) ¿O bien, a aquel para quien surgirán estados indeterminados, le surgen estados no kusala?"
   },
   {
     "id": 429,
@@ -8124,6 +8124,6 @@
     "pali": "Sabbesaṃ cittassa bhaṅgakkhaṇe akusalavippayuttacittassa uppādakkhaṇe nirodhasamāpannānaṃ asaññasattānaṃ tesaṃ abyākatā dhammā uppajjissanti, no ca tesaṃ akusalā dhammā uppajjanti. Akusalānaṃ uppādakkhaṇe tesaṃ abyākatā ca dhammā uppajjissanti akusalā ca dhammā uppajjanti.",
     "en": "At the dissolution-moment of every consciousness, at the arising-moment of a consciousness dissociated from the unwholesome, for those who have attained cessation, and for non-percipient beings, for them indeterminate states will arise, but unwholesome states do not arise for them. At the arising-moment of unwholesome states, for them both indeterminate states will arise and unwholesome states arise.",
     "pt": "No momento de dissolução do citta de todos, no momento de surgimento do citta dissociado de estados akusala, para aqueles que alcançaram a cessação e para os seres sem percepção, para eles os dhammas indeterminados surgirão, mas para eles os estados akusala não surgem. No momento de surgimento dos estados akusala, para eles tanto os dhammas indeterminados surgirão quanto os estados akusala surgem.",
-    "es": "Para todos, en el momento de la disolución de la mente, en el momento del surgimiento de la mente desvinculada de lo no benéfico, para aquellos que han alcanzado la cesación y para los seres sin percepción, los estados indeterminados surgirán para ellos, pero los estados no benéficos no surgen para ellos. En el momento del surgimiento de los estados no benéficos, los estados indeterminados surgirán para ellos y los estados no benéficos surgen para ellos."
+    "es": "Para todos, en el momento de la disolución de la mente, en el momento del surgimiento de la mente desvinculada de lo no kusala, para aquellos que han alcanzado la cesación y para los seres sin percepción, los estados indeterminados surgirán para ellos, pero los estados no kusala no surgen para ellos. En el momento del surgimiento de los estados no kusala, los estados indeterminados surgirán para ellos y los estados no kusala surgen para ellos."
   }
 ]

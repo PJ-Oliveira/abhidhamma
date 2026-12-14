@@ -15,7 +15,7 @@
     "pali": "Hetuṃ kusalaṃ dhammaṃ paṭicca hetu kusalo dhammo uppajjati naadhipatipaccayā. Hetuṃ kusalaṃ dhammaṃ paṭicca nahetu kusalo dhammo uppajjati naadhipatipaccayā. Hetuṃ kusalaṃ dhammaṃ paṭicca hetu kusalo ca nahetu kusalo ca dhammā uppajjanti naadhipatipaccayā. (3)",
     "en": "6. Dependent on a wholesome root state, a wholesome root state arises not by way of dominance condition. Dependent on a wholesome root state, a wholesome non-root state arises not by way of dominance condition. Dependent on a wholesome root state, a wholesome root state and a wholesome non-root state arise not by way of dominance condition. (3)",
     "pt": "6. Em dependência de um dhamma kusala que é causa, surge um dhamma kusala que é causa por condição de não-predominância. Em dependência de um dhamma kusala que é causa, surge um dhamma kusala que não é causa por condição de não-predominância. Em dependência de um dhamma kusala que é causa, surgem um dhamma kusala que é causa e um dhamma kusala que não é causa por condição de não-predominância. (3)",
-    "es": "6.  Dependiendo de un dhamma benéfico que es causa, surge un dhamma benéfico que es causa por la condición de no-predominio. Dependiendo de un dhamma benéfico que es causa, surge un dhamma benéfico que no es causa por la condición de no-predominio. Dependiendo de un dhamma benéfico que es causa, surgen dhammas benéficos que son causa y que no son causa por la condición de no-predominio. (3)"
+    "es": "6.  Dependiendo de un dhamma kusala que es causa, surge un dhamma kusala que es causa por la condición de no-predominio. Dependiendo de un dhamma kusala que es causa, surge un dhamma kusala que no es causa por la condición de no-predominio. Dependiendo de un dhamma kusala que es causa, surgen dhammas kusala que son causa y que no son causa por la condición de no-predominio. (3)"
   },
   {
     "id": 1732,
@@ -24,7 +24,7 @@
     "pali": "Nahetuṃ kusalaṃ dhammaṃ paṭicca nahetu kusalo dhammo uppajjati naadhipatipaccayā… tīṇi.",
     "en": "7. Dependent on a wholesome non-root state, a wholesome non-root state arises not by way of dominance condition… three instances.",
     "pt": "7. Em dependência de um dhamma kusala que não é causa, surge um dhamma kusala que não é causa por condição de não-predominância... três.",
-    "es": "7.  Dependiendo de un dhamma benéfico que no es causa, surge un dhamma benéfico que no es causa por la condición de no-predominio... tres."
+    "es": "7.  Dependiendo de un dhamma kusala que no es causa, surge un dhamma kusala que no es causa por la condición de no-predominio... tres."
   },
   {
     "id": 1733,
@@ -33,7 +33,7 @@
     "pali": "Hetuṃ kusalañca nahetuṃ kusalañca dhammaṃ paṭicca hetu kusalo dhammo uppajjati naadhipatipaccayā… tīṇi.",
     "en": "Dependent on a wholesome root state and a wholesome non-root state, a wholesome root state arises not by way of dominance condition… three instances.",
     "pt": "Em dependência de um dhamma kusala que é causa e de um dhamma kusala que não é causa, surge um dhamma kusala que é causa por condição de não-predominância... três.",
-    "es": "Dependiendo de un dhamma benéfico que es causa y un dhamma benéfico que no es causa, surge un dhamma benéfico que es causa por la condición de no-predominio... tres."
+    "es": "Dependiendo de un dhamma kusala que es causa y un dhamma kusala que no es causa, surge un dhamma kusala que es causa por la condición de no-predominio... tres."
   },
   {
     "id": 1734,
@@ -51,7 +51,7 @@
     "pali": "Hetuṃ kusalaṃ dhammaṃ paṭicca hetu kusalo dhammo uppajjati napurejātapaccayā… nava… napacchājātapaccayā… nava… naāsevanapaccayā … nava.",
     "en": "8. Dependent on a wholesome root state, a wholesome root state arises not by way of pre-nascence condition… nine instances… not by way of post-nascence condition… nine instances… not by way of repetition condition… nine instances.",
     "pt": "8. Em dependência de um dhamma kusala que é causa, surge um dhamma kusala que é causa por condição de não-precedência... nove... por condição de não-sucessão... nove... por condição de não-repetição... nove.",
-    "es": "8.  Dependiendo de un dhamma benéfico que es causa, surge un dhamma benéfico que es causa por la condición de no-prenacimiento... nueve... por la condición de no-postnacimiento... nueve... por la condición de no-repetición... nueve."
+    "es": "8.  Dependiendo de un dhamma kusala que es causa, surge un dhamma kusala que es causa por la condición de no-prenacimiento... nueve... por la condición de no-postnacimiento... nueve... por la condición de no-repetición... nueve."
   },
   {
     "id": 1736,
@@ -69,7 +69,7 @@
     "pali": "Hetuṃ kusalaṃ dhammaṃ paṭicca nahetu kusalo dhammo uppajjati nakammapaccayā. (1)",
     "en": "9. A wholesome non-root phenomenon, depending on a wholesome root phenomenon, arises not by way of kamma condition. (1)",
     "pt": "9. Em dependência de um dhamma kusala que é causa, surge um dhamma kusala que não é causa por condição de não-kamma. (1)",
-    "es": "9.  Dependiendo de un dhamma benéfico que es causa, surge un dhamma benéfico que no es causa por la condición de no-kamma. (1)"
+    "es": "9.  Dependiendo de un dhamma kusala que es causa, surge un dhamma kusala que no es causa por la condición de no-kamma. (1)"
   },
   {
     "id": 1738,
@@ -78,7 +78,7 @@
     "pali": "Nahetuṃ kusalaṃ dhammaṃ paṭicca nahetu kusalo dhammo uppajjati nakammapaccayā. (1)",
     "en": "A wholesome non-root phenomenon, depending on a wholesome non-root phenomenon, arises not by way of kamma condition. (1)",
     "pt": "Em dependência de um dhamma kusala que não é causa, surge um dhamma kusala que não é causa por condição de não-kamma. (1)",
-    "es": "Dependiendo de un dhamma benéfico que no es causa, surge un dhamma benéfico que no es causa por la condición de no-kamma. (1)"
+    "es": "Dependiendo de un dhamma kusala que no es causa, surge un dhamma kusala que no es causa por la condición de no-kamma. (1)"
   },
   {
     "id": 1739,
@@ -87,7 +87,7 @@
     "pali": "Hetuṃ kusalañca nahetuṃ kusalañca dhammaṃ paṭicca nahetu kusalo dhammo uppajjati nakammapaccayā. (1)",
     "en": "A wholesome non-root phenomenon, depending on a wholesome root phenomenon and a wholesome non-root phenomenon, arises not by way of kamma condition. (1)",
     "pt": "Em dependência de um dhamma kusala que é causa e de um dhamma kusala que não é causa, surge um dhamma kusala que não é causa por condição de não-kamma. (1)",
-    "es": "Dependiendo de un dhamma benéfico que es causa y un dhamma benéfico que no es causa, surge un dhamma benéfico que no es causa por la condición de no-kamma. (1)"
+    "es": "Dependiendo de un dhamma kusala que es causa y un dhamma kusala que no es causa, surge un dhamma kusala que no es causa por la condición de no-kamma. (1)"
   },
   {
     "id": 1740,
@@ -105,7 +105,7 @@
     "pali": "Hetuṃ kusalaṃ dhammaṃ paṭicca hetu kusalo dhammo uppajjati navipākapaccayā… nava…pe… navippayuttapaccayā… nava.",
     "en": "10. A wholesome root phenomenon, depending on a wholesome root phenomenon, arises not by way of result condition… nine… etc.… not by way of dissociation condition… nine.",
     "pt": "10. Em dependência de um dhamma kusala que é causa, surge um dhamma kusala que é causa por condição de não-resultante... nove... etc... por condição de não-dissociação... nove.",
-    "es": "10.  Dependiendo de un dhamma benéfico que es causa, surge un dhamma benéfico que es causa por la condición de no-resultante... nueve... [pe]... por la condición de no-disociación... nueve."
+    "es": "10.  Dependiendo de un dhamma kusala que es causa, surge un dhamma kusala que es causa por la condición de no-resultante... nueve... [pe]... por la condición de no-disociación... nueve."
   },
   {
     "id": 1742,
@@ -177,7 +177,7 @@
     "pali": "Hetu kusalo dhammo hetussa kusalassa dhammassa hetupaccayena paccayo. Hetu kusalo dhammo nahetussa kusalassa dhammassa hetupaccayena paccayo. Hetu kusalo dhammo hetussa kusalassa ca nahetussa kusalassa ca dhammassa hetupaccayena paccayo. (3)",
     "en": "12. A wholesome root state is a condition for a wholesome root state by way of root condition. A wholesome root state is a condition for a wholesome non-root state by way of root condition. A wholesome root state is a condition for a wholesome root state and a wholesome non-root state by way of root condition. (3)",
     "pt": "12. Um dhamma kusala que é causa é uma condição para um dhamma kusala que é causa por via da condição de causa. Um dhamma kusala que é causa é uma condição para um dhamma kusala que não é causa por via da condição de causa. Um dhamma kusala que é causa é uma condição para um dhamma kusala que é causa e para um dhamma kusala que não é causa por via da condição de causa. (3)",
-    "es": "12.  Un dhamma de raíz benéfica es condición para un dhamma de raíz benéfica mediante la condición de raíz. Un dhamma de raíz benéfica es condición para un dhamma que no es de raíz benéfica mediante la condición de raíz. Un dhamma de raíz benéfica es condición para un dhamma de raíz benéfica y para un dhamma que no es de raíz benéfica mediante la condición de raíz. (3)"
+    "es": "12.  Un dhamma de raíz kusala es condición para un dhamma de raíz kusala mediante la condición de raíz. Un dhamma de raíz kusala es condición para un dhamma que no es de raíz kusala mediante la condición de raíz. Un dhamma de raíz kusala es condición para un dhamma de raíz kusala y para un dhamma que no es de raíz kusala mediante la condición de raíz. (3)"
   },
   {
     "id": 1750,
@@ -195,7 +195,7 @@
     "pali": "Hetu kusalo dhammo hetussa kusalassa dhammassa ārammaṇapaccayena paccayo… tīṇi.",
     "en": "13. A wholesome root state is a condition for a wholesome root state by way of object condition… three.",
     "pt": "13. Um dhamma kusala que é causa é uma condição para um dhamma kusala que é causa por via da condição de objeto... três.",
-    "es": "13.  Un dhamma de raíz benéfica es condición para un dhamma de raíz benéfica mediante la condición de objeto… tres."
+    "es": "13.  Un dhamma de raíz kusala es condición para un dhamma de raíz kusala mediante la condición de objeto… tres."
   },
   {
     "id": 1752,
@@ -204,7 +204,7 @@
     "pali": "Nahetu kusalo dhammo nahetussa kusalassa dhammassa ārammaṇapaccayena paccayo… tīṇi.",
     "en": "A wholesome non-root state is a condition for a wholesome non-root state by way of object condition… three.",
     "pt": "Um dhamma kusala que não é causa é uma condição para um dhamma kusala que não é causa por via da condição de objeto... três.",
-    "es": "Un dhamma que no es de raíz benéfica es condición para un dhamma que no es de raíz benéfica mediante la condición de objeto… tres."
+    "es": "Un dhamma que no es de raíz kusala es condición para un dhamma que no es de raíz kusala mediante la condición de objeto… tres."
   },
   {
     "id": 1753,
@@ -213,7 +213,7 @@
     "pali": "Hetu kusalo ca nahetu kusalo ca dhammā hetussa kusalassa dhammassa ārammaṇapaccayena paccayo… tīṇi.",
     "en": "Both a wholesome root state and a wholesome non-root state are a condition for a wholesome root state by way of object condition… three.",
     "pt": "Um dhamma kusala que é causa e um dhamma kusala que não é causa são uma condição para um dhamma kusala que é causa por via da condição de objeto... três.",
-    "es": "Un dhamma de raíz benéfica y un dhamma que no es de raíz benéfica son condición para un dhamma de raíz benéfica mediante la condición de objeto… tres."
+    "es": "Un dhamma de raíz kusala y un dhamma que no es de raíz kusala son condición para un dhamma de raíz kusala mediante la condición de objeto… tres."
   },
   {
     "id": 1754,
@@ -222,7 +222,7 @@
     "pali": "Hetu kusalo dhammo hetussa kusalassa dhammassa adhipatipaccayena paccayo – ārammaṇādhipati, sahajātādhipati… tīṇi.",
     "en": "14. A wholesome root state is a condition for a wholesome root state by way of dominance condition: object-dominance, co-nascent dominance… three.",
     "pt": "14. Um dhamma kusala que é causa é uma condição para um dhamma kusala que é causa por via da condição de predominância – predominância de objeto, predominância de co-nascimento... três.",
-    "es": "14.  Un dhamma de raíz benéfica es condición para un dhamma de raíz benéfica mediante la condición de predominio: predominio de objeto, predominio de coexistencia… tres."
+    "es": "14.  Un dhamma de raíz kusala es condición para un dhamma de raíz kusala mediante la condición de predominio: predominio de objeto, predominio de coexistencia… tres."
   },
   {
     "id": 1755,
@@ -231,7 +231,7 @@
     "pali": "Nahetu kusalo dhammo nahetussa kusalassa dhammassa adhipatipaccayena paccayo – ārammaṇādhipati, sahajātādhipati… tīṇi.",
     "en": "A wholesome non-root state is a condition for a wholesome non-root state by way of dominance condition: object-dominance, co-nascent dominance… three.",
     "pt": "Um dhamma kusala que não é causa é uma condição para um dhamma kusala que não é causa por via da condição de predominância – predominância de objeto, predominância de co-nascimento... três.",
-    "es": "Un dhamma que no es de raíz benéfica es condición para un dhamma que no es de raíz benéfica mediante la condición de predominio: predominio de objeto, predominio de coexistencia… tres."
+    "es": "Un dhamma que no es de raíz kusala es condición para un dhamma que no es de raíz kusala mediante la condición de predominio: predominio de objeto, predominio de coexistencia… tres."
   },
   {
     "id": 1756,
@@ -240,7 +240,7 @@
     "pali": "Hetu kusalo ca nahetu kusalo ca dhammā hetussa kusalassa dhammassa adhipatipaccayena paccayo – ārammaṇādhipati… tīṇi.",
     "en": "Both a wholesome root state and a wholesome non-root state are a condition for a wholesome root state by way of dominance condition: object-dominance… three.",
     "pt": "Um dhamma kusala que é causa e um dhamma kusala que não é causa são uma condição para um dhamma kusala que é causa por via da condição de predominância – predominância de objeto... três.",
-    "es": "Un dhamma de raíz benéfica y un dhamma que no es de raíz benéfica son condición para un dhamma de raíz benéfica mediante la condición de predominio: predominio de objeto… tres."
+    "es": "Un dhamma de raíz kusala y un dhamma que no es de raíz kusala son condición para un dhamma de raíz kusala mediante la condición de predominio: predominio de objeto… tres."
   },
   {
     "id": 1757,
@@ -258,7 +258,7 @@
     "pali": "Hetu kusalo dhammo hetussa kusalassa dhammassa anantarapaccayena paccayo… samanantarapaccayena paccayo… sahajātapaccayena paccayo… aññamaññapaccayena paccayo… nissayapaccayena paccayo.",
     "en": "15. A wholesome root state is a condition for a wholesome root state by way of contiguity condition… by way of proximity condition… by way of co-nascence condition… by way of mutuality condition… by way of support condition.",
     "pt": "15. Um dhamma kusala que é causa é uma condição para um dhamma kusala que é causa por via da condição de contiguidade... por via da condição de contiguidade imediata... por via da condição de co-nascimento... por via da condição de reciprocidade... por via da condição de apoio.",
-    "es": "15.  Un dhamma de raíz benéfica es condición para un dhamma de raíz benéfica mediante la condición de proximidad… mediante la condición de proximidad inmediata… mediante la condición de coexistencia… mediante la condición de mutualidad… mediante la condición de dependencia."
+    "es": "15.  Un dhamma de raíz kusala es condición para un dhamma de raíz kusala mediante la condición de proximidad… mediante la condición de proximidad inmediata… mediante la condición de coexistencia… mediante la condición de mutualidad… mediante la condición de dependencia."
   },
   {
     "id": 1759,
@@ -267,7 +267,7 @@
     "pali": "Hetu kusalo dhammo hetussa kusalassa dhammassa upanissayapaccayena paccayo – ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo… tīṇi.",
     "en": "16. A wholesome root state is a condition for a wholesome root state by way of decisive support condition: object decisive support, contiguity decisive support, natural decisive support… three.",
     "pt": "16. Um dhamma kusala que é causa é uma condição para um dhamma kusala que é causa por via da condição de apoio decisivo – apoio decisivo de objeto, apoio decisivo de contiguidade, apoio decisivo natural... três.",
-    "es": "16.  Un dhamma de raíz benéfica es condición para un dhamma de raíz benéfica mediante la condición de dependencia decisiva: dependencia decisiva de objeto, dependencia decisiva de proximidad, dependencia decisiva natural… tres."
+    "es": "16.  Un dhamma de raíz kusala es condición para un dhamma de raíz kusala mediante la condición de dependencia decisiva: dependencia decisiva de objeto, dependencia decisiva de proximidad, dependencia decisiva natural… tres."
   },
   {
     "id": 1760,
@@ -276,7 +276,7 @@
     "pali": "Nahetu kusalo dhammo nahetussa kusalassa dhammassa upanissayapaccayena paccayo – ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo… tīṇi.",
     "en": "A wholesome non-root state is a condition for a wholesome non-root state by way of decisive support condition: object decisive support, contiguity decisive support, natural decisive support… three.",
     "pt": "Um dhamma kusala que não é causa é uma condição para um dhamma kusala que não é causa por via da condição de apoio decisivo – apoio decisivo de objeto, apoio decisivo de contiguidade, apoio decisivo natural... três.",
-    "es": "Un dhamma que no es de raíz benéfica es condición para un dhamma que no es de raíz benéfica mediante la condición de dependencia decisiva: dependencia decisiva de objeto, dependencia decisiva de proximidad, dependencia decisiva natural… tres."
+    "es": "Un dhamma que no es de raíz kusala es condición para un dhamma que no es de raíz kusala mediante la condición de dependencia decisiva: dependencia decisiva de objeto, dependencia decisiva de proximidad, dependencia decisiva natural… tres."
   },
   {
     "id": 1761,
@@ -285,7 +285,7 @@
     "pali": "Hetu kusalo ca nahetu kusalo ca dhammā hetussa kusalassa dhammassa upanissayapaccayena paccayo – ārammaṇūpanissayo, anantarūpanissayo, pakatūpanissayo… tīṇi, āsevanapaccayena paccayo… nava.",
     "en": "Both a wholesome root state and a wholesome non-root state are a condition for a wholesome root state by way of decisive support condition: object decisive support, contiguity decisive support, natural decisive support… three; by way of repetition condition… nine.",
     "pt": "Um dhamma kusala que é causa e um dhamma kusala que não é causa são uma condição para um dhamma kusala que é causa por via da condição de apoio decisivo – apoio decisivo de objeto, apoio decisivo de contiguidade, apoio decisivo natural... três; por via da condição de repetição... nove.",
-    "es": "Un dhamma de raíz benéfica y un dhamma que no es de raíz benéfica son condición para un dhamma de raíz benéfica mediante la condición de dependencia decisiva: dependencia decisiva de objeto, dependencia decisiva de proximidad, dependencia decisiva natural… tres, mediante la condición de repetición… nueve."
+    "es": "Un dhamma de raíz kusala y un dhamma que no es de raíz kusala son condición para un dhamma de raíz kusala mediante la condición de dependencia decisiva: dependencia decisiva de objeto, dependencia decisiva de proximidad, dependencia decisiva natural… tres, mediante la condición de repetición… nueve."
   },
   {
     "id": 1762,
@@ -294,7 +294,7 @@
     "pali": "Nahetu kusalo dhammo nahetussa kusalassa dhammassa kammapaccayena paccayo. Nahetu kusalo dhammo hetussa kusalassa dhammassa kammapaccayena paccayo. Nahetu kusalo dhammo hetussa kusalassa ca nahetussa kusalassa ca dhammassa kammapaccayena paccayo. (3)",
     "en": "17. A wholesome non-root state is a condition for a wholesome non-root state by way of kamma condition. A wholesome non-root state is a condition for a wholesome root state by way of kamma condition. A wholesome non-root state is a condition for a wholesome root state and a wholesome non-root state by way of kamma condition. (3)",
     "pt": "17. Um dhamma kusala que não é causa é uma condição para um dhamma kusala que não é causa por via da condição de kamma. Um dhamma kusala que não é causa é uma condição para um dhamma kusala que é causa por via da condição de kamma. Um dhamma kusala que não é causa é uma condição para um dhamma kusala que é causa e para um dhamma kusala que não é causa por via da condição de kamma. (3)",
-    "es": "17.  Un dhamma que no es de raíz benéfica es condición para un dhamma que no es de raíz benéfica mediante la condición de kamma. Un dhamma que no es de raíz benéfica es condición para un dhamma de raíz benéfica mediante la condición de kamma. Un dhamma que no es de raíz benéfica es condición para un dhamma de raíz benéfica y para un dhamma que no es de raíz benéfica mediante la condición de kamma. (3)"
+    "es": "17.  Un dhamma que no es de raíz kusala es condición para un dhamma que no es de raíz kusala mediante la condición de kamma. Un dhamma que no es de raíz kusala es condición para un dhamma de raíz kusala mediante la condición de kamma. Un dhamma que no es de raíz kusala es condición para un dhamma de raíz kusala y para un dhamma que no es de raíz kusala mediante la condición de kamma. (3)"
   },
   {
     "id": 1763,
@@ -312,7 +312,7 @@
     "pali": "Nahetu kusalo dhammo nahetussa kusalassa dhammassa āhārapaccayena paccayo… tīṇi.",
     "en": "18. A wholesome non-root state is a condition for a wholesome non-root state by way of nutriment condition… three.",
     "pt": "18. Um dhamma kusala que não é causa é uma condição para um dhamma kusala que não é causa por via da condição de alimento... três.",
-    "es": "18.  Un dhamma que no es de raíz benéfica es condición para un dhamma que no es de raíz benéfica mediante la condición de nutrimento… tres."
+    "es": "18.  Un dhamma que no es de raíz kusala es condición para un dhamma que no es de raíz kusala mediante la condición de nutrimento… tres."
   },
   {
     "id": 1765,
@@ -321,7 +321,7 @@
     "pali": "Hetu kusalo dhammo hetussa kusalassa dhammassa indriyapaccayena paccayo… nava.",
     "en": "19. A wholesome root state is a condition for a wholesome root state by way of faculty condition… nine.",
     "pt": "19. Um dhamma kusala que é causa é uma condição para um dhamma kusala que é causa por via da condição de faculdade... nove.",
-    "es": "19.  Un dhamma de raíz benéfica es condición para un dhamma de raíz benéfica mediante la condición de facultad… nueve."
+    "es": "19.  Un dhamma de raíz kusala es condición para un dhamma de raíz kusala mediante la condición de facultad… nueve."
   },
   {
     "id": 1766,
@@ -330,7 +330,7 @@
     "pali": "Nahetu kusalo dhammo nahetussa kusalassa dhammassa jhānapaccayena paccayo… tīṇi.",
     "en": "20. A wholesome state without root is a condition for a wholesome state without root by way of the jhāna condition... three.",
     "pt": "20. Um dhamma kusala que não é causa é uma condição para um dhamma kusala que não é causa por via da condição de jhāna... três.",
-    "es": "20.  Un dhamma que no es de raíz benéfica es condición para un dhamma que no es de raíz benéfica mediante la condición de jhana… tres."
+    "es": "20.  Un dhamma que no es de raíz kusala es condición para un dhamma que no es de raíz kusala mediante la condición de jhana… tres."
   },
   {
     "id": 1767,
@@ -339,7 +339,7 @@
     "pali": "Hetu kusalo dhammo hetussa kusalassa dhammassa maggapaccayena paccayo… nava.",
     "en": "21. A wholesome state with root is a condition for a wholesome state with root by way of the path condition... nine.",
     "pt": "21. Um dhamma kusala que é causa é uma condição para um dhamma kusala que é causa por via da condição de caminho... nove.",
-    "es": "21.  Un dhamma de raíz benéfica es condición para un dhamma de raíz benéfica mediante la condición de camino… nueve."
+    "es": "21.  Un dhamma de raíz kusala es condición para un dhamma de raíz kusala mediante la condición de camino… nueve."
   },
   {
     "id": 1768,
@@ -366,7 +366,7 @@
     "pali": "Hetu kusalo dhammo hetussa kusalassa dhammassa ārammaṇapaccayena paccayo… sahajātapaccayena paccayo… upanissayapaccayena paccayo… tīṇi.",
     "en": "23. A wholesome state with root is a condition for a wholesome state with root by way of object condition... by way of co-nascence condition... by way of decisive support condition... three.",
     "pt": "23. Um dhamma kusala que é causa é uma condição para um dhamma kusala que é causa por via da condição de objeto... por via da condição de co-nascimento... por via da condição de apoio decisivo... três.",
-    "es": "23.  Un dhamma de raíz benéfica es condición para un dhamma de raíz benéfica mediante la condición de objeto… mediante la condición de coexistencia… mediante la condición de dependencia decisiva… tres."
+    "es": "23.  Un dhamma de raíz kusala es condición para un dhamma de raíz kusala mediante la condición de objeto… mediante la condición de coexistencia… mediante la condición de dependencia decisiva… tres."
   },
   {
     "id": 1771,
@@ -375,7 +375,7 @@
     "pali": "Nahetu kusalo dhammo nahetussa kusalassa dhammassa ārammaṇapaccayena paccayo… sahajātapaccayena paccayo… upanissayapaccayena paccayo. Nahetu kusalo dhammo hetussa kusalassa dhammassa ārammaṇapaccayena paccayo… sahajātapaccayena paccayo… upanissayapaccayena paccayo. Nahetu kusalo dhammo hetussa kusalassa ca nahetussa kusalassa ca dhammassa ārammaṇapaccayena paccayo… sahajātapaccayena paccayo… upanissayapaccayena paccayo. (3)",
     "en": "24. A wholesome state without root is a condition for a wholesome state without root by way of object condition... by way of co-nascence condition... by way of decisive support condition. A wholesome state without root is a condition for a wholesome state with root by way of object condition... by way of co-nascence condition... by way of decisive support condition. A wholesome state without root is a condition for a wholesome state with root and for a wholesome state without root by way of object condition... by way of co-nascence condition... by way of decisive support condition. (3)",
     "pt": "24. Um dhamma kusala que não é causa é uma condição para um dhamma kusala que não é causa por via da condição de objeto... por via da condição de co-nascimento... por via da condição de apoio decisivo. Um dhamma kusala que não é causa é uma condição para um dhamma kusala que é causa por via da condição de objeto... por via da condição de co-nascimento... por via da condição de apoio decisivo. Um dhamma kusala que não é causa é uma condição para um dhamma kusala que é causa e para um dhamma kusala que não é causa por via da condição de objeto... por via da condição de co-nascimento... por via da condição de apoio decisivo. (3)",
-    "es": "24.  Un dhamma que no es de raíz benéfica es condición para un dhamma que no es de raíz benéfica mediante la condición de objeto… mediante la condición de coexistencia… mediante la condición de dependencia decisiva. Un dhamma que no es de raíz benéfica es condición para un dhamma de raíz benéfica mediante la condición de objeto… mediante la condición de coexistencia… mediante la condición de dependencia decisiva. Un dhamma que no es de raíz benéfica es condición para un dhamma de raíz benéfica y para un dhamma que no es de raíz benéfica mediante la condición de objeto… mediante la condición de coexistencia… mediante la condición de dependencia decisiva. (3)"
+    "es": "24.  Un dhamma que no es de raíz kusala es condición para un dhamma que no es de raíz kusala mediante la condición de objeto… mediante la condición de coexistencia… mediante la condición de dependencia decisiva. Un dhamma que no es de raíz kusala es condición para un dhamma de raíz kusala mediante la condición de objeto… mediante la condición de coexistencia… mediante la condición de dependencia decisiva. Un dhamma que no es de raíz kusala es condición para un dhamma de raíz kusala y para un dhamma que no es de raíz kusala mediante la condición de objeto… mediante la condición de coexistencia… mediante la condición de dependencia decisiva. (3)"
   },
   {
     "id": 1772,
@@ -384,7 +384,7 @@
     "pali": "Hetu kusalo ca nahetu kusalo ca dhammā hetussa kusalassa dhammassa ārammaṇapaccayena paccayo… sahajātapaccayena paccayo… upanissayapaccayena paccayo… tīṇi. (3)",
     "en": "25. Both a wholesome state with root and a wholesome state without root are conditions for a wholesome state with root by way of object condition... by way of co-nascence condition... by way of decisive support condition... three. (3)",
     "pt": "25. Um dhamma kusala que é causa e um dhamma kusala que não é causa são uma condição para um dhamma kusala que é causa por via da condição de objeto... por via da condição de co-nascimento... por via da condição de apoio decisivo... três. (3)",
-    "es": "25.  Los dhammas que son causas y benéficos, y los dhammas que no son causas y benéficos, son para un dhamma que es causa y benéfico una condición por vía de objeto... una condición por vía de coexistencia... una condición por vía de apoyo decisivo... tres. (3)"
+    "es": "25.  Los dhammas que son causas y kusala, y los dhammas que no son causas y kusala, son para un dhamma que es causa y kusala una condición por vía de objeto... una condición por vía de coexistencia... una condición por vía de apoyo decisivo... tres. (3)"
   },
   {
     "id": 1773,
@@ -420,7 +420,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the reckoning was done for the direct order, the reverse order, the direct-reverse order, and the reverse-direct order in the question division of the wholesome triad, so should it be reckoned.)",
     "pt": "(Assim como na tríade de kusala a seção de perguntas foi calculada de forma direta, negativa, direta-negativa e negativa-direta, assim deve ser calculada.)",
-    "es": "(Tal como se contó en el tríptico de lo benéfico para la sección de preguntas, tanto en el orden directo, negativo, directo-negativo y negativo-directo, así debe contarse.)"
+    "es": "(Tal como se contó en el tríptico de lo kusala para la sección de preguntas, tanto en el orden directo, negativo, directo-negativo y negativo-directo, así debe contarse.)"
   },
   {
     "id": 1777,
@@ -429,7 +429,7 @@
     "pali": "2. Akusalapadaṃ",
     "en": "2. The Unwholesome Section",
     "pt": "2. O termo akusala",
-    "es": "2.  Sección de lo no benéfico"
+    "es": "2.  Sección de lo no kusala"
   },
   {
     "id": 1778,
@@ -465,7 +465,7 @@
     "pali": "Hetuṃ akusalaṃ dhammaṃ paṭicca hetu akusalo dhammo uppajjati hetupaccayā. Hetuṃ akusalaṃ dhammaṃ paṭicca nahetu akusalo dhammo uppajjati hetupaccayā. Hetuṃ akusalaṃ dhammaṃ paṭicca hetu akusalo ca nahetu akusalo ca dhammā uppajjanti hetupaccayā. (3)",
     "en": "27. Depending on an unwholesome state with root, an unwholesome state with root arises by way of root condition. Depending on an unwholesome state with root, an unwholesome state without root arises by way of root condition. Depending on an unwholesome state with root, both an unwholesome state with root and an unwholesome state without root arise by way of root condition. (3)",
     "pt": "27. Dependendo de um dhamma akusala que é causa, surge um dhamma akusala que é causa, partindo da condição de causa. Dependendo de um dhamma akusala que é causa, surge um dhamma akusala que não é causa, partindo da condição de causa. Dependendo de um dhamma akusala que é causa, surgem um dhamma akusala que é causa e um dhamma akusala que não é causa, partindo da condição de causa. (3)",
-    "es": "27.  Dependiendo de un dhamma que es causa y no benéfico, surge un dhamma que es causa y no benéfico por la condición de causa. Dependiendo de un dhamma que es causa y no benéfico, surge un dhamma que no es causa y no benéfico por la condición de causa. Dependiendo de un dhamma que es causa y no benéfico, surgen dhammas que son causas y no benéficos y dhammas que no son causas y no benéficos por la condición de causa. (3)"
+    "es": "27.  Dependiendo de un dhamma que es causa y no kusala, surge un dhamma que es causa y no kusala por la condición de causa. Dependiendo de un dhamma que es causa y no kusala, surge un dhamma que no es causa y no kusala por la condición de causa. Dependiendo de un dhamma que es causa y no kusala, surgen dhammas que son causas y no kusala y dhammas que no son causas y no kusala por la condición de causa. (3)"
   },
   {
     "id": 1782,
@@ -474,7 +474,7 @@
     "pali": "Nahetuṃ akusalaṃ dhammaṃ paṭicca nahetu akusalo dhammo uppajjati hetupaccayā. Nahetuṃ akusalaṃ dhammaṃ paṭicca hetu akusalo dhammo uppajjati hetupaccayā. Nahetuṃ akusalaṃ dhammaṃ paṭicca hetu akusalo ca nahetu akusalo ca dhammā uppajjanti hetupaccayā. (3)",
     "en": "28. Depending on an unwholesome state without root, an unwholesome state without root arises by way of root condition. Depending on an unwholesome state without root, an unwholesome state with root arises by way of root condition. Depending on an unwholesome state without root, both an unwholesome state with root and an unwholesome state without root arise by way of root condition. (3)",
     "pt": "28. Dependendo de um dhamma akusala que não é causa, surge um dhamma akusala que não é causa, partindo da condição de causa. Dependendo de um dhamma akusala que não é causa, surge um dhamma akusala que é causa, partindo da condição de causa. Dependendo de um dhamma akusala que não é causa, surgem um dhamma akusala que é causa e um dhamma akusala que não é causa, partindo da condição de causa. (3)",
-    "es": "28.  Dependiendo de un dhamma que no es causa y no benéfico, surge un dhamma que no es causa y no benéfico por la condición de causa. Dependiendo de un dhamma que no es causa y no benéfico, surge un dhamma que es causa y no benéfico por la condición de causa. Dependiendo de un dhamma que no es causa y no benéfico, surgen dhammas que son causas y no benéficos y dhammas que no son causas y no benéficos por la condición de causa. (3)"
+    "es": "28.  Dependiendo de un dhamma que no es causa y no kusala, surge un dhamma que no es causa y no kusala por la condición de causa. Dependiendo de un dhamma que no es causa y no kusala, surge un dhamma que es causa y no kusala por la condición de causa. Dependiendo de un dhamma que no es causa y no kusala, surgen dhammas que son causas y no kusala y dhammas que no son causas y no kusala por la condición de causa. (3)"
   },
   {
     "id": 1783,
@@ -483,7 +483,7 @@
     "pali": "Hetuṃ akusalañca nahetuṃ akusalañca dhammaṃ paṭicca hetu akusalo dhammo uppajjati hetupaccayā. Hetuṃ akusalañca nahetuṃ akusalañca dhammaṃ paṭicca nahetu akusalo dhammo uppajjati hetupaccayā. Hetuṃ akusalañca nahetuṃ akusalañca dhammaṃ paṭicca hetu akusalo ca nahetu akusalo ca dhammā uppajjanti hetupaccayā. (3)",
     "en": "29. Depending on an unwholesome state with root and an unwholesome state without root, an unwholesome state with root arises by way of root condition. Depending on an unwholesome state with root and an unwholesome state without root, an unwholesome state without root arises by way of root condition. Depending on an unwholesome state with root and an unwholesome state without root, both an unwholesome state with root and an unwholesome state without root arise by way of root condition. (3)",
     "pt": "29. Dependendo de um dhamma akusala que é causa e de um dhamma akusala que não é causa, surge um dhamma akusala que é causa, partindo da condição de causa. Dependendo de um dhamma akusala que é causa e de um dhamma akusala que não é causa, surge um dhamma akusala que não é causa, partindo da condição de causa. Dependendo de um dhamma akusala que é causa e de um dhamma akusala que não é causa, surgem um dhamma akusala que é causa e um dhamma akusala que não é causa, partindo da condição de causa. (3)",
-    "es": "29.  Dependiendo de un dhamma que es causa y no benéfico y de un dhamma que no es causa y no benéfico, surge un dhamma que es causa y no benéfico por la condición de causa. Dependiendo de un dhamma que es causa y no benéfico y de un dhamma que no es causa y no benéfico, surge un dhamma que no es causa y no benéfico por la condición de causa. Dependiendo de un dhamma que es causa y no benéfico y de un dhamma que no es causa y no benéfico, surgen dhammas que son causas y no benéficos y dhammas que no son causas y no benéficos por la condición de causa. (3)"
+    "es": "29.  Dependiendo de un dhamma que es causa y no kusala y de un dhamma que no es causa y no kusala, surge un dhamma que es causa y no kusala por la condición de causa. Dependiendo de un dhamma que es causa y no kusala y de un dhamma que no es causa y no kusala, surge un dhamma que no es causa y no kusala por la condición de causa. Dependiendo de un dhamma que es causa y no kusala y de un dhamma que no es causa y no kusala, surgen dhammas que son causas y no kusala y dhammas que no son causas y no kusala por la condición de causa. (3)"
   },
   {
     "id": 1784,
@@ -510,7 +510,7 @@
     "pali": "Nahetuṃ akusalaṃ dhammaṃ paṭicca hetu akusalo dhammo uppajjati nahetupaccayā. (1)",
     "en": "31. Depending on an unwholesome state without root, an unwholesome state with root arises by way of non-root condition. (1)",
     "pt": "31. Dependendo de um dhamma akusala que não é causa, surge um dhamma akusala que é causa, partindo da condição de não-causa. (1)",
-    "es": "31.  Dependiendo de un dhamma que no es causa y no benéfico, surge un dhamma que es causa y no benéfico por la condición de no-causa. (1)"
+    "es": "31.  Dependiendo de un dhamma que no es causa y no kusala, surge un dhamma que es causa y no kusala por la condición de no-causa. (1)"
   },
   {
     "id": 1787,
@@ -528,7 +528,7 @@
     "pali": "Hetuṃ akusalaṃ dhammaṃ paṭicca hetu akusalo dhammo uppajjati naadhipatipaccayā… nava…pe….",
     "en": "32. Depending on an unwholesome state with root, an unwholesome state with root arises by way of non-dominance condition... nine... and so on.",
     "pt": "32. Dependendo de um dhamma akusala que é causa, surge um dhamma akusala que é causa, partindo da condição de não-predominância... nove... pe...",
-    "es": "32.  Dependiendo de un dhamma que es causa y no benéfico, surge un dhamma que es causa y no benéfico por la condición de no-predominio... nueve... pe...."
+    "es": "32.  Dependiendo de un dhamma que es causa y no kusala, surge un dhamma que es causa y no kusala por la condición de no-predominio... nueve... pe...."
   },
   {
     "id": 1789,
@@ -537,7 +537,7 @@
     "pali": "Hetuṃ akusalaṃ dhammaṃ paṭicca nahetu akusalo dhammo uppajjati nakammapaccayā. (1)",
     "en": "Depending on an unwholesome state with root, an unwholesome state without root arises by way of non-kamma condition. (1)",
     "pt": "Dependendo de um dhamma akusala que é causa, surge um dhamma akusala que não é causa, partindo da condição de não-kamma. (1)",
-    "es": "Dependiendo de un dhamma que es causa y no benéfico, surge un dhamma que no es causa y no benéfico por la condición de no-kamma. (1)"
+    "es": "Dependiendo de un dhamma que es causa y no kusala, surge un dhamma que no es causa y no kusala por la condición de no-kamma. (1)"
   },
   {
     "id": 1790,
@@ -546,7 +546,7 @@
     "pali": "Nahetuṃ akusalaṃ dhammaṃ paṭicca nahetu akusalo dhammo uppajjati nakammapaccayā. (1)",
     "en": "Depending on an unwholesome state without root, an unwholesome state without root arises by way of non-kamma condition. (1)",
     "pt": "Dependendo de um dhamma akusala que não é causa, surge um dhamma akusala que não é causa, partindo da condição de não-kamma. (1)",
-    "es": "Dependiendo de un dhamma que no es causa y no benéfico, surge un dhamma que no es causa y no benéfico por la condición de no-kamma. (1)"
+    "es": "Dependiendo de un dhamma que no es causa y no kusala, surge un dhamma que no es causa y no kusala por la condición de no-kamma. (1)"
   },
   {
     "id": 1791,
@@ -555,7 +555,7 @@
     "pali": "Hetuṃ akusalañca nahetuṃ akusalañca dhammaṃ paṭicca nahetu akusalo dhammo uppajjati nakammapaccayā. (1) (Saṃkhittaṃ.)",
     "en": "Depending on an unwholesome state with root and an unwholesome state without root, an unwholesome state without root arises by way of non-kamma condition. (1) (In brief.)",
     "pt": "Dependendo de um dhamma akusala que é causa e de um dhamma akusala que não é causa, surge um dhamma akusala que não é causa, partindo da condição de não-kamma. (1) (Resumo.)",
-    "es": "Dependiendo de un dhamma que es causa y no benéfico y de un dhamma que no es causa y no benéfico, surge un dhamma que no es causa y no benéfico por la condición de no-kamma. (1) (Resumen)."
+    "es": "Dependiendo de un dhamma que es causa y no kusala y de un dhamma que no es causa y no kusala, surge un dhamma que no es causa y no kusala por la condición de no-kamma. (1) (Resumen)."
   },
   {
     "id": 1792,
@@ -627,7 +627,7 @@
     "pali": "Hetu akusalo dhammo hetussa akusalassa dhammassa hetupaccayena paccayo. Hetu akusalo dhammo nahetussa akusalassa dhammassa hetupaccayena paccayo. Hetu akusalo dhammo hetussa akusalassa ca nahetussa akusalassa ca dhammassa hetupaccayena paccayo. (3)",
     "en": "34. A root unwholesome state is a condition for a root unwholesome state by way of root condition. A root unwholesome state is a condition for a non-root unwholesome state by way of root condition. A root unwholesome state is a condition for both a root unwholesome state and a non-root unwholesome state by way of root condition. (3)",
     "pt": "34. Um dhamma akusala que é causa é uma condição para um dhamma akusala que é causa por via da condição de causa. Um dhamma akusala que é causa é uma condição para um dhamma akusala que não é causa por via da condição de causa. Um dhamma akusala que é causa é uma condição para um dhamma akusala que é causa e para um dhamma akusala que não é causa por via da condição de causa. (3)",
-    "es": "34.  Un dhamma que es causa y no benéfico es para un dhamma que es causa y no benéfico una condición por vía de causa. Un dhamma que es causa y no benéfico es para un dhamma que no es causa y no benéfico una condición por vía de causa. Un dhamma que es causa y no benéfico es para un dhamma que es causa y no benéfico y para un dhamma que no es causa y no benéfico una condición por vía de causa. (3)"
+    "es": "34.  Un dhamma que es causa y no kusala es para un dhamma que es causa y no kusala una condición por vía de causa. Un dhamma que es causa y no kusala es para un dhamma que no es causa y no kusala una condición por vía de causa. Un dhamma que es causa y no kusala es para un dhamma que es causa y no kusala y para un dhamma que no es causa y no kusala una condición por vía de causa. (3)"
   },
   {
     "id": 1800,
@@ -645,7 +645,7 @@
     "pali": "Hetu akusalo dhammo hetussa akusalassa dhammassa ārammaṇapaccayena paccayo… tīṇi.",
     "en": "35. A root unwholesome state is a condition for a root unwholesome state by way of object condition… three.",
     "pt": "35. Um dhamma akusala que é causa é uma condição para um dhamma akusala que é causa por via da condição de objeto... três.",
-    "es": "35.  Un dhamma que es causa y no benéfico es para un dhamma que es causa y no benéfico una condición por vía de objeto... tres."
+    "es": "35.  Un dhamma que es causa y no kusala es para un dhamma que es causa y no kusala una condición por vía de objeto... tres."
   },
   {
     "id": 1802,
@@ -1275,7 +1275,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as in the wholesome triad the positive, negative, positive-negative, and negative-positive of the question section have been enumerated, so should it be enumerated here.)",
     "pt": "(Assim como no trípode dos kusala a contagem foi feita para a seção de perguntas pelo método direto, pelo método negativo, pelo método direto-negativo e pelo método negativo-direto, assim também deve ser contado aqui.)",
-    "es": "(Tal como se calculó para la sección de preguntas de la tríada de lo benéfico, tanto el método directo como el negativo, el directo-negativo y el negativo-directo, así debe calcularse aquí)."
+    "es": "(Tal como se calculó para la sección de preguntas de la tríada de lo kusala, tanto el método directo como el negativo, el directo-negativo y el negativo-directo, así debe calcularse aquí)."
   },
   {
     "id": 1872,
@@ -1283,8 +1283,8 @@
     "paranum": null,
     "pali": "Hetudukakusalattikaṃ niṭṭhitaṃ.",
     "en": "The Root Dyad and Wholesome Triad is concluded.",
-    "pt": "O duka de raiz e o tika de salutar estão concluídos.",
-    "es": "La díada de las raíces con la tríada de lo benéfico ha terminado."
+    "pt": "O duka de raiz e o tika de kusala estão concluídos.",
+    "es": "La díada de las raíces con la tríada de lo kusala ha terminado."
   },
   {
     "id": 1873,
@@ -1635,7 +1635,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the reckoning was done for the direct order, the negative order, the direct-negative order, and the negative-direct order in the Question Section of the wholesome triad, so should it be reckoned.)",
     "pt": "(Assim como no trípode dos kusala a contagem foi feita para a seção de perguntas pelo método direto, pelo método negativo, pelo método direto-negativo e pelo método negativo-direto, assim também deve ser contado aqui.)",
-    "es": "(Así como se contó en el triplete de lo benéfico la sección de preguntas en orden directo, negativo, directo-negativo y negativo-directo, así debe contarse aquí)."
+    "es": "(Así como se contó en el triplete de lo kusala la sección de preguntas en orden directo, negativo, directo-negativo y negativo-directo, así debe contarse aquí)."
   },
   {
     "id": 1912,
@@ -1914,7 +1914,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the reckoning was done for the positive order, the negative order, the positive-negative order, and the negative-positive order in the Question Section of the wholesome triad, so should it be reckoned.)",
     "pt": "(Assim como na seção das questões da tríade do kusala foi calculado tanto o direto quanto o negativo, o direto-negativo e o negativo-direto, assim deve ser calculado.)",
-    "es": "(Como se contó en la sección de preguntas de la tríada de lo benéfico, tanto en el orden positivo, negativo, positivo-negativo y negativo-positivo, así debe contarse)."
+    "es": "(Como se contó en la sección de preguntas de la tríada de lo kusala, tanto en el orden positivo, negativo, positivo-negativo y negativo-positivo, así debe contarse)."
   },
   {
     "id": 1943,
@@ -2220,7 +2220,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the reckoning was done for the forward order, the reverse order, the forward-reverse order, and the reverse-forward order in the question section of the wholesome triad, so should it be reckoned.)",
     "pt": "(Assim como na seção das questões da tríade do kusala foi calculado tanto o direto quanto o negativo, o direto-negativo e o negativo-direto, assim deve ser calculado.)",
-    "es": "(Así como se calculó la sección de las preguntas en el tríptico de lo benéfico —ya sea directo, negativo, directo-negativo o negativo-directo— del mismo modo debe calcularse)."
+    "es": "(Así como se calculó la sección de las preguntas en el tríptico de lo kusala —ya sea directo, negativo, directo-negativo o negativo-directo— del mismo modo debe calcularse)."
   },
   {
     "id": 1977,
@@ -2562,7 +2562,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the reckoning was done for the direct mode, the negative mode, the direct-negative mode, and the negative-direct mode in the question section of the wholesome triad, so should it be reckoned.)",
     "pt": "(Assim como foram contados os métodos direto, negativo, direto-negativo e negativo-direto da seção das perguntas na tríade dos dhammas kusala, assim também deve ser contado aqui.)",
-    "es": "(Como se contó en la sección de preguntas de la tríada de lo benéfico, lo directo, lo negativo, lo directo-negativo y lo negativo-directo, así debe contarse)."
+    "es": "(Como se contó en la sección de preguntas de la tríada de lo kusala, lo directo, lo negativo, lo directo-negativo y lo negativo-directo, así debe contarse)."
   },
   {
     "id": 2015,
@@ -2886,7 +2886,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as in the wholesome triad, the direct mode, the negative mode, the direct-negative mode, and the negative-direct mode have been calculated in the question section, so it should be calculated.)",
     "pt": "(Assim como no Kusalattika a seção de perguntas foi contada de forma direta, negativa, direta-negativa e negativa-direta, assim deve ser contada.)",
-    "es": "(Así como se calculó para la sección de preguntas de la tríada de lo benéfico, tanto en el orden directo como en el negativo, y en el directo-negativo como en el negativo-directo, de igual manera debe calcularse aquí)."
+    "es": "(Así como se calculó para la sección de preguntas de la tríada de lo kusala, tanto en el orden directo como en el negativo, y en el directo-negativo como en el negativo-directo, de igual manera debe calcularse aquí)."
   },
   {
     "id": 2051,
@@ -3246,7 +3246,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the calculation was done for the affirmative, negative, affirmative-negative, and negative-affirmative of the Question Section in the Wholesome Triad, so should it be calculated.)",
     "pt": "(Assim como no Kusalattika a seção de perguntas foi contada de forma direta, negativa, direta-negativa e negativa-direta, assim deve ser contada.)",
-    "es": "(Como se contó en la sección de preguntas del tríptico de lo benéfico, tanto en el orden directo como en el inverso, directo-inverso e inverso-directo, así debe contarse)."
+    "es": "(Como se contó en la sección de preguntas del tríptico de lo kusala, tanto en el orden directo como en el inverso, directo-inverso e inverso-directo, así debe contarse)."
   },
   {
     "id": 2091,
@@ -3570,7 +3570,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the reckoning was done for the positive, the negative, the positive-negative, and the negative-positive in the Question Section of the wholesome triad, so should it be reckoned.)",
     "pt": "(Assim como na tríade dos dhammas kusala a seção das perguntas foi calculada por via direta, por via negativa, por via direta-negativa e por via negativa-direta, assim também deve ser calculada.)",
-    "es": "(Como se contó en la sección de preguntas del triplete de lo benéfico, tanto en el orden directo como en el negativo, en el directo-negativo y en el negativo-directo, así debe contarse)."
+    "es": "(Como se contó en la sección de preguntas del triplete de lo kusala, tanto en el orden directo como en el negativo, en el directo-negativo y en el negativo-directo, así debe contarse)."
   },
   {
     "id": 2127,
@@ -3876,7 +3876,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the enumeration was made for the Positive, the Reverse, the Positive-Reverse, and the Reverse-Positive in the Question Section of the Wholesome Triad, so should it be enumerated.)",
     "pt": "(Assim como na tríade dos dhammas kusala a seção das perguntas foi calculada por via direta, por via negativa, por via direta-negativa e por via negativa-direta, assim também deve ser calculada.)",
-    "es": "(Como se calculó en el triplete de lo benéfico para la sección de las preguntas, tanto en el orden directo como en el negativo, y en sus combinaciones, así debe calcularse aquí)."
+    "es": "(Como se calculó en el triplete de lo kusala para la sección de las preguntas, tanto en el orden directo como en el negativo, y en sus combinaciones, así debe calcularse aquí)."
   },
   {
     "id": 2161,
@@ -4128,7 +4128,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the enumeration was made for the direct order, the reverse order, the direct-reverse order, and the reverse-direct order in the question section of the triad of wholesome phenomena, so should it be enumerated.)",
     "pt": "(Assim como na tríade dos dhammas kusala a seção das perguntas foi calculada de forma direta, negativa, direta-negativa e negativa-direta, assim também deve ser calculada aqui.)",
-    "es": "(Tal como se contó en la sección de preguntas del triplete de lo benéfico, tanto en el orden directo, en el inverso, en el directo-inverso y en el inverso-directo, así debe contarse)."
+    "es": "(Tal como se contó en la sección de preguntas del triplete de lo kusala, tanto en el orden directo, en el inverso, en el directo-inverso y en el inverso-directo, así debe contarse)."
   },
   {
     "id": 2189,
@@ -4398,7 +4398,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the reckoning was done for the direct order, the reverse order, the direct-reverse order, and the reverse-direct order in the chapter on questions in the wholesome triad, so should it be reckoned.)",
     "pt": "(Assim como na tríade dos dhammas kusala a seção das perguntas foi calculada de forma direta, negativa, direta-negativa e negativa-direta, assim também deve ser calculada aqui.)",
-    "es": "(Así como se calculó en el triplete de lo benéfico la sección de las preguntas en el orden directo, en el orden inverso, en el orden directo-inverso y en el orden inverso-directo, así debe calcularse.)"
+    "es": "(Así como se calculó en el triplete de lo kusala la sección de las preguntas en el orden directo, en el orden inverso, en el orden directo-inverso y en el orden inverso-directo, así debe calcularse.)"
   },
   {
     "id": 2219,
@@ -4659,7 +4659,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the reckoning was done for the direct order, the reverse order, the direct-reverse order, and the reverse-direct order in the Division of Questions in the wholesome triad, so should it be reckoned.)",
     "pt": "(Assim como na Tríade dos Kusala a seção de perguntas foi calculada por via direta, por via negativa, por via direta-negativa e por via negativa-direta, assim também deve ser calculada aqui.)",
-    "es": "(Del mismo modo que se contó en la sección de preguntas de la tríada de lo benéfico, tanto en el orden directo como en el inverso, directo-inverso e inverso-directo, así debe contarse)."
+    "es": "(Del mismo modo que se contó en la sección de preguntas de la tríada de lo kusala, tanto en el orden directo como en el inverso, directo-inverso e inverso-directo, así debe contarse)."
   },
   {
     "id": 2248,
@@ -4884,7 +4884,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the reckoning was done for the direct order, the reverse order, the direct-reverse order, and the reverse-direct order in the Division of Questions in the wholesome triad, so should it be reckoned.)",
     "pt": "(Assim como na Tríade dos Kusala a seção de perguntas foi calculada por via direta, por via negativa, por via direta-negativa e por via negativa-direta, assim também deve ser calculada aqui.)",
-    "es": "(Debe contarse de la misma manera que se contó en la sección de preguntas del triplete de lo benéfico, tanto en el orden directo, como en el negativo, en el directo-negativo y en el negativo-directo)."
+    "es": "(Debe contarse de la misma manera que se contó en la sección de preguntas del triplete de lo kusala, tanto en el orden directo, como en el negativo, en el directo-negativo y en el negativo-directo)."
   },
   {
     "id": 2273,
@@ -5172,7 +5172,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the reckoning was done for the direct order, the reverse order, the direct-reverse order, and the reverse-direct order in the question section of the wholesome triad, so should it be reckoned.)",
     "pt": "(Assim como na tríade dos dhammas kusala a seção das perguntas foi calculada por via direta, por via negativa, por via direta-negativa e por via negativa-direta, assim também deve ser calculada.)",
-    "es": "(Debe contarse de la misma manera que se contó en la sección de las preguntas de la tríada de lo benéfico: en el orden directo, en el orden inverso, en el orden directo-inverso y en el orden inverso-directo)."
+    "es": "(Debe contarse de la misma manera que se contó en la sección de las preguntas de la tríada de lo kusala: en el orden directo, en el orden inverso, en el orden directo-inverso y en el orden inverso-directo)."
   },
   {
     "id": 2305,
@@ -5433,7 +5433,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the reckoning was done for the direct order, the reverse order, the direct-reverse order, and the reverse-direct order in the question section of the wholesome triad, so should it be reckoned.)",
     "pt": "(Assim como na tríade dos dhammas kusala a seção das perguntas foi calculada por via direta, por via negativa, por via direta-negativa e por via negativa-direta, assim também deve ser calculada.)",
-    "es": "(De la misma manera que en el triplete de lo benéfico se calcularon el método directo, el negativo, el directo-negativo y el negativo-directo de la sección de las preguntas, así debe calcularse aquí)."
+    "es": "(De la misma manera que en el triplete de lo kusala se calcularon el método directo, el negativo, el directo-negativo y el negativo-directo de la sección de las preguntas, así debe calcularse aquí)."
   },
   {
     "id": 2334,
@@ -5685,7 +5685,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the reckoning was done for the positive, the negative, the positive-negative, and the negative-positive in the Division of Questions of the Wholesome Triad, so should it be reckoned.)",
     "pt": "(Assim como na tríade dos dhammas kusala foram contados o método direto, o negativo, o direto-negativo e o negativo-direto do capítulo das perguntas, assim deve ser contado.)",
-    "es": "(Así como en la sección de preguntas del tríptico de lo benéfico se calcularon el método directo, el negativo, el directo-negativo y el negativo-directo, así debe calcularse aquí)."
+    "es": "(Así como en la sección de preguntas del tríptico de lo kusala se calcularon el método directo, el negativo, el directo-negativo y el negativo-directo, así debe calcularse aquí)."
   },
   {
     "id": 2362,
@@ -5982,7 +5982,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi naṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as in the Question Section of the Wholesome Triad, the direct, reverse, direct-reverse, and reverse-direct have been expounded, so should it be reckoned here.)",
     "pt": "(Assim como na tríade dos dhammas kusala foram contados o método direto, o negativo, o direto-negativo e o negativo-direto do capítulo das perguntas, assim deve ser contado.)",
-    "es": "(Debe contarse tal como se ha detallado en la sección de las preguntas de la tríada de lo benéfico: el método directo, el inverso, el directo-inverso y el inverso-directo)."
+    "es": "(Debe contarse tal como se ha detallado en la sección de las preguntas de la tríada de lo kusala: el método directo, el inverso, el directo-inverso y el inverso-directo)."
   },
   {
     "id": 2395,
@@ -6234,7 +6234,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi naṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as in the Question Section of the Wholesome Triad, the direct, reverse, direct-reverse, and reverse-direct have been expounded, so should it be reckoned here.)",
     "pt": "(Assim como na tríade dos dhammas kusala foram contados os métodos direto, negativo, direto-negativo e negativo-direto do capítulo das perguntas, assim deve ser contado.)",
-    "es": "(Al igual que en el triplete de lo benéfico se ha contado la sección de las preguntas de forma directa, inversa, directa-inversa e inversa-directa, así debe contarse aquí.)"
+    "es": "(Al igual que en el triplete de lo kusala se ha contado la sección de las preguntas de forma directa, inversa, directa-inversa e inversa-directa, así debe contarse aquí.)"
   },
   {
     "id": 2423,
@@ -6504,7 +6504,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi naṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "Just as the positive, the negative, the positive-negative, and the negative-positive have been enumerated in the question section of the wholesome triad, so should it be reckoned here.",
     "pt": "(Assim como na tríade dos dhammas kusala foram contados os métodos direto, negativo, direto-negativo e negativo-direto do capítulo das perguntas, assim deve ser contado.)",
-    "es": "(Así como se contó en la sección de preguntas del triplete de lo benéfico en el orden directo, negativo, directo-negativo y negativo-directo, así debe contarse)."
+    "es": "(Así como se contó en la sección de preguntas del triplete de lo kusala en el orden directo, negativo, directo-negativo y negativo-directo, así debe contarse)."
   },
   {
     "id": 2453,
@@ -6765,7 +6765,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi naṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "As in the wholesome triplet's Division of Questions, the direct order, the reverse order, the direct-reverse order, and the reverse-direct order are to be reckoned.",
     "pt": "(Assim como na tríade dos dhammas kusala, a ordem direta, a negativa, a direta-negativa e a negativa-direta do ciclo de perguntas foram contadas, assim deve ser contado.)",
-    "es": "(Tal como en el Triplete de lo Benéfico se detalló la sección de las preguntas tanto en forma directa, como negativa, directa-negativa y negativa-directa, así debe contarse)."
+    "es": "(Tal como en el Triplete de lo kusala se detalló la sección de las preguntas tanto en forma directa, como negativa, directa-negativa y negativa-directa, así debe contarse)."
   },
   {
     "id": 2482,
@@ -6999,7 +6999,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi naṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "As in the wholesome triplet's Division of Questions, the positive, the negative, the positive-negative, and the negative-positive should be calculated in the same way.",
     "pt": "(Assim como na tríade dos dhammas kusala, a ordem direta, a negativa, a direta-negativa e a negativa-direta do ciclo de perguntas foram contadas, assim deve ser contado.)",
-    "es": "(Así como se ha contado en la sección de preguntas del triplete de lo benéfico, ya sea en orden directo, negativo, directo-negativo o negativo-directo, así debe contarse)."
+    "es": "(Así como se ha contado en la sección de preguntas del triplete de lo kusala, ya sea en orden directo, negativo, directo-negativo o negativo-directo, así debe contarse)."
   },
   {
     "id": 2508,
@@ -7259,8 +7259,8 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi naṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(As in the question section of the wholesome triad, the positive, the negative, the positive-negative, and the negative-positive should be calculated in the same way.)",
-    "pt": "(Assim como foi detalhado na seção de perguntas da tríade dos dhammas benéficos para o método direto, o método inverso, o método direto-inverso e o método inverso-direto, assim deve ser calculado.)",
-    "es": "(Se debe contar como en la sección de preguntas de la tríada de lo benéfico, tanto en el método directo, como en el negativo, el directo-negativo y el negativo-directo)."
+    "pt": "(Assim como foi detalhado na seção de perguntas da tríade dos dhammas kusala para o método direto, o método inverso, o método direto-inverso e o método inverso-direto, assim deve ser calculado.)",
+    "es": "(Se debe contar como en la sección de preguntas de la tríada de lo kusala, tanto en el método directo, como en el negativo, el directo-negativo y el negativo-directo)."
   },
   {
     "id": 2537,
@@ -7511,8 +7511,8 @@
     "paranum": null,
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi naṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "As in the question section of the wholesome triplet, the positive, the negative, the positive-negative, and the negative-positive should be reckoned in the same way.",
-    "pt": "(Assim como foi detalhado na seção de perguntas da tríade dos dhammas benéficos para o método direto, o método inverso, o método direto-inverso e o método inverso-direto, assim deve ser calculated.)",
-    "es": "(Al igual que se calculó para el triplete de lo benéfico en el capítulo de las preguntas, tanto en el orden directo como en el negativo, en el directo-negativo y en el negativo-directo, así debe ser contado)."
+    "pt": "(Assim como foi detalhado na seção de perguntas da tríade dos dhammas kusala para o método direto, o método inverso, o método direto-inverso e o método inverso-direto, assim deve ser calculated.)",
+    "es": "(Al igual que se calculó para el triplete de lo kusala en el capítulo de las preguntas, tanto en el orden directo como en el negativo, en el directo-negativo y en el negativo-directo, así debe ser contado)."
   },
   {
     "id": 2565,
@@ -7737,7 +7737,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi naṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "As in the wholesome triplet's question section, the direct method, the negative method, the direct-negative method, and the negative-direct method should be reckoned.",
     "pt": "(Assim como na seção de perguntas da tríade dos kusala foi detalhado em ordem direta, inversa, direta-inversa e inversa-direta, assim deve ser contado.)",
-    "es": "(Así como en el Triplete de lo Benéfico se detalló el orden directo, el negativo, el directo-negativo y el negativo-directo de la sección de preguntas, así debe contarse)."
+    "es": "(Así como en el Triplete de lo kusala se detalló el orden directo, el negativo, el directo-negativo y el negativo-directo de la sección de preguntas, así debe contarse)."
   },
   {
     "id": 2590,
@@ -7944,7 +7944,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi naṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "Just as in the question section of the wholesome triplet, the direct method, the reverse method, the direct-reverse method, and the reverse-direct method are set forth, so they are to be reckoned here.",
     "pt": "(Assim como na seção de perguntas da tríade dos kusala foi detalhado em ordem direta, inversa, direta-inversa e inversa-direta, assim deve ser contado.)",
-    "es": "(Así como en la sección de preguntas de la tríada de lo benéfico se ha contado tanto en orden directo como en orden inverso, en orden directo-inverso e inverso-directo; así debe contarse)."
+    "es": "(Así como en la sección de preguntas de la tríada de lo kusala se ha contado tanto en orden directo como en orden inverso, en orden directo-inverso e inverso-directo; así debe contarse)."
   },
   {
     "id": 2613,
