@@ -1,4 +1,4 @@
-import { CETASIKA_TILES_52, L, makeEdges, NIBBANA_TILE_1, RUPA_TILES_28, } from "./synthesis-catalog-dhammas.js?v=48aafd09";
+import { CETASIKA_TILES_52, L, makeEdges, NIBBANA_TILE_1, RUPA_TILES_28, } from "./synthesis-catalog-dhammas.js?v=878a53ea";
 const UNIV_7 = ["ct_01", "ct_02", "ct_03", "ct_04", "ct_05", "ct_06", "ct_07"];
 const OCC_ALL_6 = ["ct_08", "ct_09", "ct_10", "ct_11", "ct_12", "ct_13"];
 const OCC_NO_PITI_5 = ["ct_08", "ct_09", "ct_10", "ct_11", "ct_13"];

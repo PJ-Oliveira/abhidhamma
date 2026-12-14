@@ -243,3 +243,80 @@ test.describe("touch", () => {
     expect(await board.getAttribute("style")).not.toBe(t0);
   });
 });
+
+// ── Challenge mode ───────────────────────────────────────────────────────────
+
+async function openChallenge(page: Page, lang: Lang): Promise<void> {
+  await openSynthesis(page, lang, []);
+  await page.locator('[data-synth-mode="challenge"]').click();
+  await page.waitForSelector(".av-ch");
+}
+
+for (const size of SIZES) {
+  test.describe(`challenge mode ${size.name}`, () => {
+    test.use({
+      viewport: { width: size.width, height: size.height },
+      hasTouch: size.touch,
+      isMobile: size.touch && size.width < 800,
+    });
+    for (const lang of LANGS) {
+      test(`[${lang}] both challenge kinds fit, answer and explain`, async ({ page }) => {
+        await openChallenge(page, lang);
+        const noOverflow = () => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+
+        // concomitance: options readable, answerable, results explained
+        expect(await noOverflow()).toBeLessThanOrEqual(0);
+        const opts = page.locator("[data-ch-opt]");
+        expect(await opts.count()).toBeGreaterThanOrEqual(4);
+        await opts.first().check();
+        await page.locator("[data-ch-check]").click();
+        await expect(page.locator(".av-ch-why").first()).toBeVisible();
+        await expect(page.locator('[role="status"]')).toBeVisible();
+        expect(await noOverflow()).toBeLessThanOrEqual(0);
+        await page.locator("[data-ch-next]").click();
+
+        // pair: both borders shown with their Pāli labels, verdict explained
+        await page.locator('[data-ch-kind="pair"]').click();
+        await expect(page.locator(".av-ch-edge")).toHaveCount(2);
+        const cards = await page.locator(".av-ch-card").evaluateAll((els) => els.map((e) => e.scrollWidth - e.clientWidth));
+        expect(Math.max(...cards)).toBeLessThanOrEqual(0);
+        await page.locator('[data-ch-answer="yes"]').click();
+        await expect(page.locator("[data-ch-verdict]")).toBeVisible();
+        expect(await noOverflow()).toBeLessThanOrEqual(0);
+      });
+    }
+  });
+}
+
+test.describe("challenge mode accessibility + keyboard", () => {
+  test.use({ viewport: { width: 1366, height: 768 } });
+  for (const lang of LANGS) {
+    test(`[${lang}] axe: no serious or critical violations (question and answered state)`, async ({ page }) => {
+      await openChallenge(page, lang);
+      const scan = () =>
+        new AxeBuilder({ page }).include(".av-synth-shell").withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
+      let bad = (await scan()).violations.filter((v) => v.impact === "serious" || v.impact === "critical");
+      expect(bad.map((v) => `${v.id}: ${v.help}`)).toEqual([]);
+      await page.locator("[data-ch-check]").click();
+      bad = (await scan()).violations.filter((v) => v.impact === "serious" || v.impact === "critical");
+      expect(bad.map((v) => `${v.id}: ${v.help}`)).toEqual([]);
+    });
+  }
+
+  test("keyboard only: tick with Space, check with Enter, next", async ({ page }) => {
+    await openChallenge(page, "en");
+    await page.locator("[data-ch-opt]").first().focus();
+    await page.keyboard.press("Space");
+    await expect(page.locator("[data-ch-opt]").first()).toBeChecked();
+    await page.locator("[data-ch-check]").focus();
+    await page.keyboard.press("Enter");
+    await expect(page.locator("[data-ch-next]")).toBeVisible();
+  });
+
+  test("switching modes keeps the canvas blocks", async ({ page }) => {
+    await openSynthesis(page, "en", ["ct_01"]);
+    await page.locator('[data-synth-mode="challenge"]').click();
+    await page.locator('[data-synth-mode="canvas"]').click();
+    await expect(page.locator(".av-tile")).toHaveCount(1);
+  });
+});

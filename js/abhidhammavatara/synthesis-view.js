@@ -1,5 +1,6 @@
-import { CATEGORY_LABELS, filterCatalogTiles, getCascadeFilterOptions, L, PARAMATTHA_TILE_MAP, PARAMATTHA_TILES_170, } from "./synthesis-catalog.js?v=48aafd09";
-import { computeActiveBonds, detectSynthesisMilestones, evaluateEdgeCompatibility, clampToBoard, findFreeSpawnSlot, findMagneticSnapCandidate, getClusterSpecsForInstance, TILE_HEIGHT, TILE_WIDTH, } from "./synthesis-engine.js?v=48aafd09";
+import { CATEGORY_LABELS, filterCatalogTiles, getCascadeFilterOptions, L, PARAMATTHA_TILE_MAP, PARAMATTHA_TILES_170, } from "./synthesis-catalog.js?v=878a53ea";
+import { computeActiveBonds, detectSynthesisMilestones, evaluateEdgeCompatibility, clampToBoard, findFreeSpawnSlot, findMagneticSnapCandidate, getClusterSpecsForInstance, TILE_HEIGHT, TILE_WIDTH, } from "./synthesis-engine.js?v=878a53ea";
+import { AvataraSynthesisChallengeView } from "./synthesis-challenge-view.js?v=878a53ea";
 const COPY = {
     pt: {
         title: "Combinatória — Síntese Abhidhámmica (170 Realidades Últimas)",
@@ -36,6 +37,9 @@ const COPY = {
         edgePanelTitle: "Quatro bordas do bloco no tabuleiro",
         edgePanelHide: "Ocultar",
         edgePanelShow: "Mostrar quatro bordas",
+        modeCanvas: "Tabuleiro livre",
+        modeChallenge: "Modo desafio",
+        modesLabel: "Modo de estudo",
         kbdHint: "Teclado: Tab seleciona um bloco · setas movem (Shift = um bloco inteiro) · Enter mostra as bordas · Delete remove. Com o tabuleiro focado, as setas deslocam a vista.",
         tileAria: (c, p, g) => `Bloco ${c} ${p} — ${g}`,
     },
@@ -74,6 +78,9 @@ const COPY = {
         edgePanelTitle: "Four borders of the block on the canvas",
         edgePanelHide: "Hide",
         edgePanelShow: "Show four borders",
+        modeCanvas: "Free canvas",
+        modeChallenge: "Challenge mode",
+        modesLabel: "Study mode",
         kbdHint: "Keyboard: Tab to a block · arrows move it (Shift = one full block) · Enter shows its borders · Delete removes it. With the canvas focused, arrows pan the view.",
         tileAria: (c, p, g) => `Block ${c} ${p} — ${g}`,
     },
@@ -112,6 +119,9 @@ const COPY = {
         edgePanelTitle: "Cuatro bordes del bloque en el tablero",
         edgePanelHide: "Ocultar",
         edgePanelShow: "Mostrar cuatro bordes",
+        modeCanvas: "Tablero libre",
+        modeChallenge: "Modo desafío",
+        modesLabel: "Modo de estudio",
         kbdHint: "Teclado: Tab selecciona un bloque · flechas lo mueven (Shift = un bloque entero) · Enter muestra sus bordes · Supr lo elimina. Con el tablero enfocado, las flechas desplazan la vista.",
         tileAria: (c, p, g) => `Bloque ${c} ${p} — ${g}`,
     },
@@ -154,12 +164,18 @@ export class AvataraSynthesisView {
     rejectedFlash = null;
     edgePanelOpen = true;
     pendingFocusInstance = null;
+    mode = "canvas";
+    challengeView = new AvataraSynthesisChallengeView();
     zoom = 1;
     panX = 24;
     panY = 24;
     nextInstanceSeq = 1;
     render(container, progress, lang, callbacks) {
         const c = COPY[lang];
+        if (this.mode === "challenge") {
+            this.renderChallengeShell(container, progress, lang, callbacks);
+            return;
+        }
         const activeBonds = computeActiveBonds(progress.placedTiles);
         const filteredCatalog = filterCatalogTiles(this.filter, lang);
         const cascadeOpts = getCascadeFilterOptions(this.filter, lang);
@@ -230,6 +246,7 @@ export class AvataraSynthesisView {
             <h2>${esc(c.title)}</h2>
             <p>${esc(c.subtitle)}</p>
           </div>
+          ${this.modeSwitchHtml(c)}
           <div class="av-synth-stats">
             <span class="av-badge">${esc(c.statPlaced)}: <strong>${progress.placedTiles.length}</strong></span>
             <span class="av-badge">${esc(c.statBonds)}: <strong>${activeBonds.length}</strong></span>
@@ -306,6 +323,7 @@ export class AvataraSynthesisView {
         </div>
       </div>
     `;
+        this.wireModeSwitch(container, progress, lang, callbacks);
         this.wireControls(container, progress, lang, callbacks, activeBonds);
         if (this.pendingFocusInstance) {
             const wanted = this.pendingFocusInstance;
@@ -314,6 +332,34 @@ export class AvataraSynthesisView {
                 ?.focus();
             this.pendingFocusInstance = null;
         }
+    }
+    modeSwitchHtml(c) {
+        const btn = (m, label) => `<button type="button" class="av-btn av-btn-ghost${this.mode === m ? " is-active" : ""}" data-synth-mode="${m}" aria-pressed="${this.mode === m}">${esc(label)}</button>`;
+        return `<div class="av-synth-modes" role="group" aria-label="${esc(c.modesLabel)}">${btn("canvas", c.modeCanvas)}${btn("challenge", c.modeChallenge)}</div>`;
+    }
+    wireModeSwitch(container, progress, lang, callbacks) {
+        container.querySelectorAll("[data-synth-mode]").forEach((btn) => {
+            btn.addEventListener("click", () => {
+                this.mode = btn.dataset.synthMode === "challenge" ? "challenge" : "canvas";
+                this.render(container, progress, lang, callbacks);
+            });
+        });
+    }
+    renderChallengeShell(container, progress, lang, callbacks) {
+        const c = COPY[lang];
+        container.innerHTML = `
+      <div class="av-synth-shell">
+        <header class="av-synth-top">
+          <div class="av-synth-top-text">
+            <h2>${esc(c.title)}</h2>
+          </div>
+          ${this.modeSwitchHtml(c)}
+        </header>
+        <div data-synth-challenge-host></div>
+      </div>
+    `;
+        this.challengeView.mount(container.querySelector("[data-synth-challenge-host]"), lang);
+        this.wireModeSwitch(container, progress, lang, callbacks);
     }
     renderEdgePanelHtml(spec, lang, c) {
         if (!this.edgePanelOpen) {
