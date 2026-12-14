@@ -1,17 +1,17 @@
-import { t } from "./i18n.js?v=41fa79dd";
-import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, } from "./state.js?v=41fa79dd";
-import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=41fa79dd";
-import { loadChunk, renderSegments } from "./reader.js?v=41fa79dd";
-import { makeActivatable } from "./a11y.js?v=41fa79dd";
-import { findDossier, loadAndRenderDossier } from "./dossier.js?v=41fa79dd";
-import { initDictionaryPanel } from "./dictionary.js?v=41fa79dd";
-import { initSearchPanel } from "./search.js?v=41fa79dd";
-import { initExportPanel } from "./export.js?v=41fa79dd";
-import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=41fa79dd";
-import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=41fa79dd";
-import { AbhidhammavataraUI } from "./abhidhammavatara/ui.js?v=41fa79dd";
-import { initSelectionHandler, clearSelection } from "./selection.js?v=41fa79dd";
-import { createLogger } from "./logger.js?v=41fa79dd";
+import { t } from "./i18n.js?v=892762ab";
+import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, } from "./state.js?v=892762ab";
+import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=892762ab";
+import { loadChunk, renderSegments } from "./reader.js?v=892762ab";
+import { makeActivatable } from "./a11y.js?v=892762ab";
+import { findDossier, loadAndRenderDossier } from "./dossier.js?v=892762ab";
+import { initDictionaryPanel } from "./dictionary.js?v=892762ab";
+import { initSearchPanel } from "./search.js?v=892762ab";
+import { initExportPanel } from "./export.js?v=892762ab";
+import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=892762ab";
+import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=892762ab";
+import { AbhidhammavataraUI } from "./abhidhammavatara/ui.js?v=892762ab";
+import { initSelectionHandler, clearSelection } from "./selection.js?v=892762ab";
+import { createLogger } from "./logger.js?v=892762ab";
 const log = createLogger("app");
 function el(id) {
     const found = document.getElementById(id);
@@ -830,6 +830,7 @@ async function cacheAllForOffline(btn) {
             './data/srs/abhidhamma_cards.json',
             './data/srs/vocabulary.json',
             './data/srs/abhidhammavatara_dataset.json',
+            './data/srs/abhidhammavatara_verses.json',
             './data/dossiers/sukkhavipassaka.html',
             './js/app.js',
             './js/dictionary.js',
@@ -888,6 +889,9 @@ async function cacheAllForOffline(btn) {
             './js/abhidhammavatara/synthesis-engine.js',
             './js/abhidhammavatara/synthesis-challenge.js',
             './js/abhidhammavatara/synthesis-challenge-view.js',
+            './js/abhidhammavatara/verse-quest-engine.js',
+            './js/abhidhammavatara/verse-quest-types.js',
+            './js/abhidhammavatara/verse-quest-view.js',
             './js/abhidhammavatara/synthesis-view.js',
             './js/abhidhammavatara/ui.js',
         ];
@@ -1190,7 +1194,7 @@ function parseHash() {
         const sub = parts[1];
         parts.shift();
         panel = "study-abhidhammavatara";
-        if (sub === "game" || sub === "study" || sub === "synthesis") {
+        if (sub === "game" || sub === "study" || sub === "synthesis" || sub === "quest") {
             parts.shift();
             avataraTab = sub;
         }
@@ -1379,7 +1383,7 @@ if (toggleInterlocutorBtn && interlocutorContainer) {
         if (!isInterlocutorLoaded) {
             toggleInterlocutorBtn.textContent = t('debate_btn_loading', settings.uiLang);
             try {
-                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=41fa79dd');
+                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=892762ab');
                 initInterlocutorPanel(interlocutorContainer);
                 isInterlocutorLoaded = true;
                 interlocutorContainer.addEventListener('interlocutor-submit', (e) => {

@@ -6695,3 +6695,78 @@ progress.mnem-progress-bar::-moz-progress-bar {
   .av-ch-pair { grid-template-columns: minmax(0, 1fr); }
   .av-ch-touch { justify-self: center; }
 }
+
+/* ── Verse Quest (gamified verse memorisation) ─────────────────────────── */
+.av-vq { display: flex; flex-direction: column; gap: 14px; min-width: 0; max-width: 1100px; margin: 0 auto; }
+.av-vq h2, .av-vq h3 { margin: 0; overflow-wrap: anywhere; }
+.av-vq-head { display: flex; flex-direction: column; gap: 8px; }
+.av-vq-stats { display: flex; flex-wrap: wrap; gap: 6px; }
+.av-vq-xpbar, .av-vq-goal, .av-vq-bar {
+  height: 10px; border-radius: 999px; background: #e8dccb; overflow: hidden; display: block; width: 100%;
+}
+.av-vq-xpbar > span, .av-vq-goal > span, .av-vq-bar > span {
+  display: block; height: 100%; background: linear-gradient(90deg, #b26a00, #8b1a1a); border-radius: inherit; transition: width 0.3s ease;
+}
+.av-vq-bar { height: 6px; }
+.av-vq-today {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px 14px; border: 1px solid #d9c8b0; border-radius: 12px; background: #faf5ec;
+}
+.av-vq-today > div { flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.av-vq-today p { margin: 0; font-size: 0.9rem; color: #4d3b2c; }
+.av-vq-msg { color: #614e3f; font-size: 0.9rem; margin: 0; }
+.av-vq-chapters {
+  list-style: none; margin: 0; padding: 0; display: grid; gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+}
+.av-vq-chapter {
+  display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; min-width: 0;
+  border: 1px solid #dfd2be; border-radius: 12px; background: #fff;
+}
+.av-vq-chname { overflow-wrap: anywhere; font-size: 0.92rem; }
+.av-vq-stars { color: #b26a00; letter-spacing: 2px; font-size: 1.05rem; }
+.av-vq-chmeta { font-size: 0.8rem; color: #614e3f; }
+.av-vq-chactions { display: flex; flex-wrap: wrap; gap: 6px; }
+.av-vq-chactions .av-btn { min-height: 32px; padding: 4px 10px; font-size: 0.82rem; }
+.av-vq-badges { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.av-vq-badge { padding: 4px 10px; border-radius: 999px; background: #f3e9d6; border: 1px solid #d9c8b0; font-size: 0.84rem; overflow-wrap: anywhere; }
+.av-vq-help { margin: 0; font-size: 0.88rem; color: #614e3f; }
+.av-vq-verse {
+  display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; min-width: 0;
+  border-left: 4px solid #8b1a1a; background: #faf5ec; border-radius: 8px;
+  font-family: "Gentium Book Plus", Georgia, serif; font-size: 1.15rem; line-height: 1.5; overflow-wrap: anywhere;
+}
+.av-vq-verse.is-answer { border-left-color: #2e7d32; }
+.av-vq-line { display: block; }
+.av-vq-cue { margin: 0; padding: 10px 12px; background: #faf5ec; border-radius: 8px; overflow-wrap: anywhere; }
+.av-vq-gap { display: inline-block; min-width: 4.5ch; padding: 0 6px; border-bottom: 2px dashed #8b1a1a; text-align: center; color: #8b1a1a; }
+.av-vq-blank { font: inherit; padding: 2px 6px; border: 1px solid #b9a789; border-radius: 6px; background: #fff; max-width: 100%; min-height: 28px; }
+.av-vq-typed { width: 100%; box-sizing: border-box; font-family: "Gentium Book Plus", Georgia, serif; font-size: 1.1rem; padding: 10px; border: 1px solid #b9a789; border-radius: 8px; resize: vertical; min-height: 96px; }
+.av-vq-options, .av-vq-chips { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.av-vq-options { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.av-vq-chips { grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); }
+.av-vq-opt, .av-vq-chip {
+  width: 100%; min-height: 44px; padding: 8px 12px; text-align: left; font: inherit; line-height: 1.35;
+  border: 1px solid #d9c8b0; border-radius: 10px; background: #fff; color: #2b1d12; cursor: pointer; overflow-wrap: anywhere;
+}
+.av-vq-chip { text-align: center; font-family: "Gentium Book Plus", Georgia, serif; font-size: 1.05rem; }
+.av-vq-opt:hover:not(:disabled), .av-vq-chip:hover:not(:disabled) { border-color: #8b1a1a; background: #fdf3f3; }
+.av-vq-opt:focus-visible, .av-vq-chip:focus-visible, .av-vq-blank:focus-visible, .av-vq-typed:focus-visible { outline: 3px solid #1a56c4; outline-offset: 2px; }
+.av-vq-chip:disabled { opacity: 0.55; cursor: default; }
+.av-vq-opt.is-right { border-color: #2e7d32; background: #f1f8f1; }
+.av-vq-opt.is-wrong { border-color: #c62828; background: #fdf3f3; }
+.av-vq-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.av-vq-diff { margin: 6px 0; display: flex; flex-wrap: wrap; gap: 4px 8px; font-family: "Gentium Book Plus", Georgia, serif; }
+.av-vq-w { padding: 0 4px; border-radius: 4px; }
+.av-vq-w.is-exact { background: #e3f3e4; }
+.av-vq-w.is-tolerant { background: #fff4cf; }
+.av-vq-w.is-wrong { background: #f8d9d9; text-decoration: line-through; }
+.av-vq-w.is-missing { background: #f8d9d9; }
+.av-vq-xp, .av-vq-combo { margin-left: 8px; font-weight: 700; color: #8b1a1a; }
+.av-vq-note { margin: 4px 0; font-size: 0.82rem; color: #614e3f; }
+.av-vq-answer, .av-vq-meaning { margin: 6px 0; font-size: 0.9rem; overflow-wrap: anywhere; }
+.av-vq-summary-list { margin: 0; padding-left: 18px; line-height: 1.7; }
+@media (max-width: 700px) {
+  .av-vq-verse { font-size: 1.05rem; padding: 10px 12px; }
+  .av-vq-today { flex-direction: column; align-items: stretch; }
+}

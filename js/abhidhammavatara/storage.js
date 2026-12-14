@@ -1,6 +1,7 @@
-import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=41fa79dd";
-import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js?v=41fa79dd";
-import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=41fa79dd";
+import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=892762ab";
+import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js?v=892762ab";
+import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=892762ab";
+import { mergeVerseQuest, sanitizeVerseQuest } from "./verse-quest-engine.js?v=892762ab";
 export const AVATARA_IDB_NAME = "abhidhammavatara-study-vault-v1";
 export const AVATARA_IDB_VERSION = 1;
 const AVATARA_IDB_STORE = "snapshots";
@@ -244,6 +245,7 @@ export function normalizeAvataraProgress(raw) {
             recentSessions: recentSessions.slice(0, MAX_RECENT_SESSIONS),
         },
         synthesis: sanitizeSynthesisProgress(obj.synthesis),
+        ...(obj.verseQuest !== undefined ? { verseQuest: sanitizeVerseQuest(obj.verseQuest) } : {}),
     };
 }
 export function serializeAvataraBackupJson(snapshot) {
@@ -376,6 +378,15 @@ export function mergeAvataraProgress(current, incoming) {
             recentSessions,
         },
         synthesis: mergedSynthesis,
+        ...(a.verseQuest || b.verseQuest
+            ? {
+                verseQuest: a.verseQuest && b.verseQuest
+                    ? a.updatedAt >= b.updatedAt
+                        ? mergeVerseQuest(a.verseQuest, b.verseQuest)
+                        : mergeVerseQuest(b.verseQuest, a.verseQuest)
+                    : (a.verseQuest ?? b.verseQuest),
+            }
+            : {}),
     };
 }
 export function applyImportedProgress(current, incoming, strategy) {

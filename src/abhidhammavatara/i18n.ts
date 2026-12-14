@@ -7,6 +7,7 @@ export interface AvataraStrings {
   readonly tabStudy: string;
   readonly tabGame: string;
   readonly tabSynthesis: string;
+  readonly tabQuest: string;
   readonly backupBtn: string;
   readonly importBtn: string;
   readonly importMerge: string;
@@ -92,6 +93,7 @@ const PT: AvataraStrings = {
   tabStudy: "Estudo (Study)",
   tabGame: "Jogo (Game)",
   tabSynthesis: "Combinatória",
+  tabQuest: "Versos (Quest)",
   backupBtn: "Exportar JSON",
   importBtn: "Importar JSON",
   importMerge: "Mesclar com progresso atual",
@@ -192,6 +194,7 @@ const EN: AvataraStrings = {
   tabStudy: "Study",
   tabGame: "Game",
   tabSynthesis: "Abhidhammic Synthesis",
+  tabQuest: "Verse Quest",
   backupBtn: "Export JSON",
   importBtn: "Import JSON",
   importMerge: "Merge with current progress",
@@ -292,6 +295,7 @@ const ES: AvataraStrings = {
   tabStudy: "Estudio (Study)",
   tabGame: "Juego (Game)",
   tabSynthesis: "Combinatoria",
+  tabQuest: "Versos (Quest)",
   backupBtn: "Exportar JSON",
   importBtn: "Importar JSON",
   importMerge: "Combinar con progreso actual",

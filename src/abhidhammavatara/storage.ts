@@ -1,6 +1,7 @@
 import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js";
 import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js";
 import { createEmptySynthesisProgress } from "./synthesis-engine.js";
+import { mergeVerseQuest, sanitizeVerseQuest } from "./verse-quest-engine.js";
 import type {
   AvataraSynthesisProgress,
   CompatibilityRuleCode,
@@ -284,6 +285,7 @@ export function normalizeAvataraProgress(raw: unknown): AvataraProgressSnapshot 
       recentSessions: recentSessions.slice(0, MAX_RECENT_SESSIONS),
     },
     synthesis: sanitizeSynthesisProgress(obj.synthesis),
+    ...(obj.verseQuest !== undefined ? { verseQuest: sanitizeVerseQuest(obj.verseQuest) } : {}),
   };
 }
 
@@ -432,6 +434,16 @@ export function mergeAvataraProgress(
       recentSessions,
     },
     synthesis: mergedSynthesis,
+    ...(a.verseQuest || b.verseQuest
+      ? {
+          verseQuest:
+            a.verseQuest && b.verseQuest
+              ? a.updatedAt >= b.updatedAt
+                ? mergeVerseQuest(a.verseQuest, b.verseQuest)
+                : mergeVerseQuest(b.verseQuest, a.verseQuest)
+              : (a.verseQuest ?? b.verseQuest)!,
+        }
+      : {}),
   };
 }
 

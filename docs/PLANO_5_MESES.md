@@ -3,8 +3,7 @@
 Meta: **entender e memorizar verbatim todos os versos**, mais os conceitos, classificações, contagens e as quatro
 análises (lakkhaṇa, rasa, paccupaṭṭhāna, padaṭṭhāna). Duração: **22 semanas (~154 dias)**.
 
-Tamanho do trabalho, medido no dataset do projeto (`chapters[].verseRange`): **≈ 1.409 posições de verso** em 24 capítulos
-(o dataset vai até o v. 1416; o EPUB enviado numera até o 1395 — conferir essa diferença antes de fixar a meta).
+Tamanho do trabalho, medido no texto Mūla do projeto: **1.416 versos** (vv. 1–1416, contíguos, sem lacunas) em prólogo + 24 capítulos.\nO texto do projeto também contém tratados anexos com numeração própria (Nāmarūpapariccheda, Paramatthavinicchaya, Saccasaṅkhepa); eles **não** entram nesta meta.
 Os números de tempo abaixo são **estimativas de planejamento**, não medições; calibre na semana 1.
 
 ## 1. Orçamento de tempo
@@ -76,11 +75,31 @@ passam de 2 dias de acúmulo, pare os versos novos até zerar. Nunca acumule rev
 | Retenção final | Cap. 1–5 (estudados há ~5 meses) sem revisão extra na última semana | ≥ 85 % |
 | Calibração | erros com alta confiança | < 5 % das respostas |
 
-## 6. O que o app faz hoje e o que falta
+## 6. Gamificação: a aba "Versos (Quest)" já implementa o núcleo
 
-* **Existe:** cartões SRS (96, de nível capítulo), 47 versos em cloze, 22 matrix, 8 debates, 10 lakkhaṇa-upamā, Combinatória, desafio com placar salvo e classificação rápida.
-* **Falta para este plano:** (1) banco com **todos** os versos como itens individuais com agendamento próprio; (2) recall digitado com tolerância a diacríticos e escada de dificuldade (cloze → pāda → verso); (3) recall dos 4 critérios das 170 realidades; (4) confiança e tempo de resposta; (5) fila intercalada entre capítulos; (6) painel de provas e checkpoints. Isso é o maior bloco de desenvolvimento (ver `docs/ABHIDHAMMAVATARA_LEARNING_AUDIT.md`, itens 1–8). O texto pāli dos versos precisa ser conferido por quem conhece o tratado antes de entrar no banco.
-* Sem essas peças, dá para executar o plano com um app de flashcards externo, mas perde-se a integração com os jogos.
+A aba **🏆 Versos (Quest)** do Abhi-Avatāra transforma este plano em jogo. Os **1.416 versos** (vv. 1–1416, extraídos do texto Mūla do projeto
+por `scripts/build_verse_bank.py` → `data/srs/abhidhammavatara_verses.json`) são todos itens individuais.
+
+| Mecânica | Como funciona |
+|---|---|
+| **Escada de 5 exercícios por verso** | 1 Compreender (escolher o significado) → 2 Lacunas (2 palavras) → 3 Metade (digitar ~50 %) → 4 Pāda (dada a 1ª linha, digitar o resto) → 5 Verso inteiro (só a 1ª palavra) |
+| **Espaçamento real** | passar o exercício *k* agenda o verso em 0 / 1 / 3 / 7 / 14 dias; depois de 14 dias o intervalo cresce ×2,2 (máx. 180). **Dominado** = exercício 5 passado com intervalo ≥ 14 dias, ou seja, no mínimo ~2 semanas de recall espaçado |
+| **Erro tem custo justo** | errar no exercício ≥ 3 volta um degrau; "quase" (≥ 70 %) não pune; passa com ≥ 90 % das palavras |
+| **Acentos opcionais** | `rupam` vale por `rūpaṃ`, mas a tela avisa e mostra o diff palavra a palavra |
+| **XP, nível, combo** | XP por exercício (8/12/20/30/50) × precisão × combo (até ×2) × bônus de acerto exato; nível = 50·n·(n−1) XP |
+| **Meta e sequência diárias** | meta de versos por dia (padrão 12) com +50 XP; sequência de dias seguidos |
+| **Mapa de 25 capítulos** | ★ metade dos versos no exercício 3+, ★★ todos, ★★★ todos dominados |
+| **Chefe do capítulo** | 10 questões (exercícios 4 e 5 alternados) com versos sorteados; vence com ≥ 80 %; desbloqueia com ★ |
+| **Conquistas** | primeiro verso, 10/100/500/todos dominados, sequências de 7/30/100 dias, combo 10, chefes, medalha por capítulo dominado |
+| **Fila diária** | revisões vencidas primeiro (mais atrasadas, intercaladas entre capítulos), depois versos novos em ordem do texto |
+| **Persistência** | salvo no progresso do Abhi-Avatāra (reload, backup JSON, mesclagem entre aparelhos) |
+
+**Como usar no plano:** a meta diária (12 versos novos) corresponde ao ritmo da §3; ajuste a meta por semana (semanas pesadas ≈ 16–20).
+A aba "Combinatória" (desafio, classificação rápida, 170 realidades) cobre o bloco de **análise** do dia.
+
+**Ainda falta (não implementado):** recall dos 4 critérios das 170 realidades como jogo próprio com agendamento; confiança + tempo de resposta
+por resposta; fila intercalada por pares confundíveis; painel de provas/checkpoints (§5); ligação dos cartões SRS (96) ao mesmo agendador;
+revisão dos 1.416 textos Pāli por quem conhece o tratado (a extração é automática a partir do texto do projeto).
 
 ## 7. Limites honestos
 

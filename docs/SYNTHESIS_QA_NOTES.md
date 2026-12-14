@@ -81,3 +81,14 @@ New `Study mode` switch on the Synthesis tab: **Free canvas | Challenge mode**.
 * **Quick classification (new kind).** A Pāli name (code hidden on purpose) → pick the category (citta / cetasika / rūpa / Nibbāna) → pick the division. Score 20 (category) + 40 (division); a hint (shows the gloss) halves it; a wrong category ends the round; a single-division category (Nibbāna) skips step 2. Feedback shows the correct path and the sabhāva-lakkhaṇa. Nibbāna is drawn rarely (5 %). Every one of the 170 tiles' divisions is verified to be offered by the step-2 options in all 3 languages.
 * Tests: `abhidhammavatara_synthesis_scoreboard.test.ts` (19) + Playwright (3 languages × 8 sizes, axe, keyboard, reload persistence). All `synthesis-*.ts` files at 100 % statements/branches/functions/lines.
 * Not done yet from the study plan: vīthi/sequence ordering, unlockable meditation trail (Ch. 14–23), graph of the 24 conditions, verse citations in the feedback (needs a tile→verse table from the EPUB).
+
+## Phase 5 — Verse Quest (gamified verse memorisation)
+
+New tab `🏆 Verse Quest` (route `#/study-abhidhammavatara/quest`). Design and mechanics: `docs/PLANO_5_MESES.md` §6.
+* Data: `scripts/build_verse_bank.py` extracts vv. 1–1416 from the Mūla segments (stops where the appended treatises restart the numbering at 1; strips inline `<b>` markup without splitting words — an early bug produced "naya mekavidhādikaṃ"). Bank is loaded lazily and cached by the service worker.
+* Engine `verse-quest-engine.ts` (100 % statements/branches/functions/lines): LCS-aligned, diacritic-tolerant typed evaluation; 5-exercise ladder; spaced scheduling; XP/level/combo; daily goal + streak; badges; chapter stars; boss sessions; sanitise/merge for backups.
+* View `verse-quest-view.ts` (100 %): home map, play, feedback with word diff, summary; pt/en/es.
+* Bugs found while building: (1) `ui.ts` retried a failed verse-bank fetch inside every render → infinite async loop; retry now only on a new visit to the tab. (2) Shown words lost their punctuation in exercises 3–5; the original punctuation is now kept for displayed words. (3) A failed boss attempt can lower verse levels and re-lock the boss — kept on purpose (answers are real recalls), covered by a test.
+* Tests: 46 unit (engine + view), 4 integration (tab, lazy load, persistence, failed/malformed bank, backup), Playwright `tests/browser/verse-quest.spec.ts` (8 sizes × 3 languages, axe on home/exercise/feedback, full 12-question session with reload persistence, free recall with and without diacritics, keyboard).
+* Not verified: Firefox/WebKit; the Pāli text itself (automatic extraction, needs a human proofread); real-device touch.
+
