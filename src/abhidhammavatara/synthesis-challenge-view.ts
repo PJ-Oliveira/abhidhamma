@@ -1,22 +1,45 @@
-import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js";
+import { CATEGORY_LABELS, PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js";
+import { CHALLENGE_KINDS } from "./synthesis-types.js";
 import {
+  CLASSIFY_CATEGORIES,
+  createEmptyChallengeStats,
+  evaluateClassify,
   evaluateConcomitance,
   evaluatePair,
+  generateClassifyChallenge,
   generateConcomitanceChallenge,
   generatePairChallenge,
+  getClassifyDivisionOptions,
+  recordChallengeResult,
+  summarizeChallengeStats,
   type Challenge,
+  type ClassifyResult,
   type ConcomitanceResult,
   type PairResult,
   type Rng,
 } from "./synthesis-challenge.js";
-import type { ParamatthaTileSpec, TileEdgeSide } from "./synthesis-types.js";
+import type {
+  ChallengeKindId,
+  ChallengeStats,
+  ParamatthaCategoryId,
+  ParamatthaTileSpec,
+  TileEdgeSide,
+} from "./synthesis-types.js";
 import type { AvataraLang } from "./types.js";
 
-export type ChallengeKind = "concomitance" | "pair";
+export type ChallengeKind = ChallengeKindId;
 
 interface ChallengeCopy {
   readonly kindConcomitance: string;
   readonly kindPair: string;
+  readonly kindClassify: string;
+  readonly classifyTitle: string;
+  readonly classifyHelp: string;
+  readonly classifyStep2: string;
+  readonly hint: string;
+  readonly hintUsed: string;
+  readonly correctPath: string;
+  readonly statAccuracy: string;
   readonly statScore: string;
   readonly statStreak: string;
   readonly statBest: string;
@@ -47,6 +70,14 @@ const COPY: Readonly<Record<AvataraLang, ChallengeCopy>> = {
   pt: {
     kindConcomitance: "Concomitância (sampayoga)",
     kindPair: "Encaixe de bordas",
+    kindClassify: "Classificação rápida",
+    classifyTitle: "Em que categoria ontológica esta realidade se enquadra?",
+    classifyHelp: "Escolha a categoria (Cap. 1, v. 8) e, depois, a divisão. O código fica oculto de propósito.",
+    classifyStep2: "Agora, a qual divisão pertence?",
+    hint: "Mostrar dica (vale metade)",
+    hintUsed: "dica usada",
+    correctPath: "Caminho correto",
+    statAccuracy: "Precisão",
     statScore: "Pontos",
     statStreak: "Sequência",
     statBest: "Melhor sequência",
@@ -75,6 +106,14 @@ const COPY: Readonly<Record<AvataraLang, ChallengeCopy>> = {
   en: {
     kindConcomitance: "Concomitance (sampayoga)",
     kindPair: "Border match",
+    kindClassify: "Quick classification",
+    classifyTitle: "Which ontological category does this reality belong to?",
+    classifyHelp: "Pick the category (Ch. 1, v. 8), then its division. The code is hidden on purpose.",
+    classifyStep2: "Now, which division does it belong to?",
+    hint: "Show hint (worth half)",
+    hintUsed: "hint used",
+    correctPath: "Correct path",
+    statAccuracy: "Accuracy",
     statScore: "Score",
     statStreak: "Streak",
     statBest: "Best streak",
@@ -103,6 +142,14 @@ const COPY: Readonly<Record<AvataraLang, ChallengeCopy>> = {
   es: {
     kindConcomitance: "Concomitancia (sampayoga)",
     kindPair: "Encaje de bordes",
+    kindClassify: "Clasificación rápida",
+    classifyTitle: "¿A qué categoría ontológica pertenece esta realidad?",
+    classifyHelp: "Elige la categoría (Cap. 1, v. 8) y luego su división. El código está oculto a propósito.",
+    classifyStep2: "Ahora, ¿a qué división pertenece?",
+    hint: "Mostrar pista (vale la mitad)",
+    hintUsed: "pista usada",
+    correctPath: "Camino correcto",
+    statAccuracy: "Precisión",
     statScore: "Puntos",
     statStreak: "Racha",
     statBest: "Mejor racha",
@@ -138,12 +185,12 @@ export class AvataraSynthesisChallengeView {
   private kind: ChallengeKind = "concomitance";
   private challenge: Challenge;
   private selected = new Set<string>();
-  private result: ConcomitanceResult | PairResult | null = null;
+  private result: ConcomitanceResult | PairResult | ClassifyResult | null = null;
   private pairAnswer: boolean | null = null;
-  private score = 0;
-  private streak = 0;
-  private best = 0;
-  private answered = 0;
+  private classifyCategory: ParamatthaCategoryId | null = null;
+  private hintUsed = false;
+  private stats: ChallengeStats = createEmptyChallengeStats();
+  private onStats: ((next: ChallengeStats) => void) | undefined;
 
   public constructor(private readonly rng: Rng = Math.random) {
     this.challenge = generateConcomitanceChallenge(this.rng);
@@ -153,38 +200,57 @@ export class AvataraSynthesisChallengeView {
     this.selected = new Set();
     this.result = null;
     this.pairAnswer = null;
+    this.classifyCategory = null;
+    this.hintUsed = false;
     this.challenge =
-      this.kind === "concomitance" ? generateConcomitanceChallenge(this.rng) : generatePairChallenge(this.rng);
+      this.kind === "concomitance"
+        ? generateConcomitanceChallenge(this.rng)
+        : this.kind === "pair"
+          ? generatePairChallenge(this.rng)
+          : generateClassifyChallenge(this.rng);
   }
 
   private record(correct: boolean, points: number): void {
-    this.answered += 1;
-    this.score += points;
-    this.streak = correct ? this.streak + 1 : 0;
-    this.best = Math.max(this.best, this.streak);
+    this.stats = recordChallengeResult(this.stats, this.kind, correct, points);
+    this.onStats?.(this.stats);
   }
 
-  public mount(host: HTMLElement, lang: AvataraLang): void {
+  public mount(
+    host: HTMLElement,
+    lang: AvataraLang,
+    stats: ChallengeStats = this.stats,
+    onStats?: (next: ChallengeStats) => void
+  ): void {
+    this.stats = stats;
+    if (onStats) this.onStats = onStats;
     const c = COPY[lang];
+    const sum = summarizeChallengeStats(this.stats);
+    const kindLabel = (k: ChallengeKind): string =>
+      k === "concomitance" ? c.kindConcomitance : k === "pair" ? c.kindPair : c.kindClassify;
+    const body =
+      this.challenge.kind === "concomitance"
+        ? this.concomitanceHtml(this.challenge, lang)
+        : this.challenge.kind === "pair"
+          ? this.pairHtml(this.challenge, lang)
+          : this.classifyHtml(this.challenge, lang);
     host.innerHTML = `
-      <section class="av-ch" aria-label="${esc(c.kindConcomitance)} / ${esc(c.kindPair)}">
+      <section class="av-ch" aria-label="${esc(c.kindConcomitance)} / ${esc(c.kindPair)} / ${esc(c.kindClassify)}">
         <div class="av-ch-top">
           <div class="av-ch-kinds" role="group">
-            ${(["concomitance", "pair"] as const)
-              .map(
-                (k) =>
-                  `<button type="button" class="av-btn av-btn-ghost${this.kind === k ? " is-active" : ""}" data-ch-kind="${k}" aria-pressed="${this.kind === k}">${esc(k === "concomitance" ? c.kindConcomitance : c.kindPair)}</button>`
-              )
-              .join("")}
+            ${CHALLENGE_KINDS.map(
+              (k) =>
+                `<button type="button" class="av-btn av-btn-ghost${this.kind === k ? " is-active" : ""}" data-ch-kind="${k}" aria-pressed="${this.kind === k}">${esc(kindLabel(k))}</button>`
+            ).join("")}
           </div>
           <div class="av-synth-stats">
-            <span class="av-badge">${esc(c.statScore)}: <strong data-ch-score>${this.score}</strong></span>
-            <span class="av-badge">${esc(c.statStreak)}: <strong>${this.streak}</strong></span>
-            <span class="av-badge">${esc(c.statBest)}: <strong>${this.best}</strong></span>
-            <span class="av-badge">${esc(c.statAnswered)}: <strong>${this.answered}</strong></span>
+            <span class="av-badge">${esc(c.statScore)}: <strong data-ch-score>${sum.score}</strong></span>
+            <span class="av-badge">${esc(c.statStreak)}: <strong>${this.stats.streak}</strong></span>
+            <span class="av-badge">${esc(c.statBest)}: <strong>${this.stats.bestStreak}</strong></span>
+            <span class="av-badge">${esc(c.statAnswered)}: <strong>${sum.answered}</strong></span>
+            <span class="av-badge">${esc(c.statAccuracy)}: <strong data-ch-accuracy>${sum.answered === 0 ? "—" : Math.round((100 * sum.correct) / sum.answered) + "%"}</strong></span>
           </div>
         </div>
-        ${this.challenge.kind === "concomitance" ? this.concomitanceHtml(this.challenge, lang) : this.pairHtml(this.challenge, lang)}
+        ${body}
       </section>
     `;
     this.wire(host, lang);
@@ -263,6 +329,50 @@ export class AvataraSynthesisChallengeView {
       ${feedback}`;
   }
 
+  private classifyHtml(ch: Extract<Challenge, { kind: "classify" }>, lang: AvataraLang): string {
+    const c = COPY[lang];
+    const tile = PARAMATTHA_TILE_MAP.get(ch.tileId)!;
+    const res = this.result as ClassifyResult | null;
+    const cat = this.classifyCategory;
+    const showStep2 = cat !== null && res === null;
+    const divisions = cat !== null ? getClassifyDivisionOptions(cat, lang) : [];
+    const hint = this.hintUsed || res
+      ? `<span class="av-ch-gloss" data-ch-hint-text>${esc(tile.gloss[lang])}${this.hintUsed ? ` (${esc(c.hintUsed)})` : ""}</span>`
+      : "";
+    const catButtons = CLASSIFY_CATEGORIES.map(
+      (k) =>
+        `<button type="button" class="av-btn av-btn-ghost" data-ch-cat="${k}"${cat !== null || res ? " disabled" : ""}>${esc(CATEGORY_LABELS[k][lang])}</button>`
+    ).join("");
+    const divButtons = showStep2
+      ? `<p class="av-ch-help">${esc(c.classifyStep2)}</p><div class="av-ch-actions">${divisions
+          .map(
+            (d) =>
+              `<button type="button" class="av-btn av-btn-ghost" data-ch-div="${esc(d.id)}">${esc(d.label)}</button>`
+          )
+          .join("")}</div>`
+      : "";
+    const correctDivision = res
+      ? (getClassifyDivisionOptions(res.correctCategory, lang).find((d) => d.id === res.correctDivisionId)!.label)
+      : "";
+    const feedback = res
+      ? this.feedbackHtml(res.correct, res.correct ? c.correct : c.wrong, res.score, lang) +
+        `<div class="av-synth-feedback ${res.correct ? "is-valid" : "is-invalid"}" data-ch-verdict><strong>${esc(c.correctPath)}:</strong> ${esc(CATEGORY_LABELS[res.correctCategory][lang])} › ${esc(correctDivision)}<p>${esc(tile.sabhavaLakkhana[lang])}</p></div>`
+      : "";
+    return `
+      <h3 class="av-ch-title">${esc(c.classifyTitle)}</h3>
+      <p class="av-ch-help">${esc(c.classifyHelp)}</p>
+      <div class="av-ch-card" data-ch-classify-card>
+        <strong>${esc(tile.paliName)}</strong>
+        ${hint}
+      </div>
+      <div class="av-ch-actions" role="group">${catButtons}</div>
+      ${divButtons}
+      <div class="av-ch-actions">
+        ${res ? `<button type="button" class="av-btn av-btn-primary" data-ch-next>${esc(c.next)}</button>` : `<button type="button" class="av-btn av-btn-ghost" data-ch-hint${this.hintUsed ? " disabled" : ""}>${esc(c.hint)}</button>`}
+      </div>
+      ${feedback}`;
+  }
+
   private feedbackHtml(ok: boolean, text: string, points: number, lang: AvataraLang): string {
     return `<div class="av-synth-feedback ${ok ? "is-valid" : "is-invalid"}" role="status" aria-live="polite"><strong>${ok ? "✦ " : "✕ "}${esc(text)}</strong> <span>${esc(COPY[lang].points(points))}</span></div>`;
   }
@@ -299,6 +409,39 @@ export class AvataraSynthesisChallengeView {
         const ch = this.challenge as Extract<Challenge, { kind: "pair" }>;
         this.pairAnswer = btn.dataset.chAnswer === "yes";
         const res = evaluatePair(ch, this.pairAnswer);
+        this.result = res;
+        this.record(res.correct, res.score);
+        this.mount(host, lang);
+      });
+    });
+
+    host.querySelector("[data-ch-hint]")?.addEventListener("click", () => {
+      this.hintUsed = true;
+      this.mount(host, lang);
+    });
+
+    host.querySelectorAll<HTMLButtonElement>("[data-ch-cat]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const ch = this.challenge as Extract<Challenge, { kind: "classify" }>;
+        const category = btn.dataset.chCat as ParamatthaCategoryId;
+        const tile = PARAMATTHA_TILE_MAP.get(ch.tileId)!;
+        const divisions = getClassifyDivisionOptions(category, lang);
+        this.classifyCategory = category;
+        if (category !== tile.hierarchy.category || divisions.length <= 1) {
+          // Wrong category ends the round; a single-division category skips step 2.
+          const divisionId = category === tile.hierarchy.category ? tile.hierarchy.divisionId : null;
+          const res = evaluateClassify(ch, category, divisionId, this.hintUsed);
+          this.result = res;
+          this.record(res.correct, res.score);
+        }
+        this.mount(host, lang);
+      });
+    });
+
+    host.querySelectorAll<HTMLButtonElement>("[data-ch-div]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const ch = this.challenge as Extract<Challenge, { kind: "classify" }>;
+        const res = evaluateClassify(ch, this.classifyCategory!, btn.dataset.chDiv!, this.hintUsed);
         this.result = res;
         this.record(res.correct, res.score);
         this.mount(host, lang);

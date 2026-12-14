@@ -1,7 +1,23 @@
-import { CITTA_TILES_89, PARAMATTHA_TILE_MAP, PARAMATTHA_TILES_170 } from "./synthesis-catalog.js";
+import {
+  CITTA_TILES_89,
+  getCascadeFilterOptions,
+  PARAMATTHA_TILE_MAP,
+  PARAMATTHA_TILES_170,
+  type FilterOptionItem,
+} from "./synthesis-catalog.js";
 import { CETASIKA_TILES_52 } from "./synthesis-catalog-dhammas.js";
 import { evaluateEdgeCompatibility, oppositeEdge } from "./synthesis-engine.js";
-import type { CittaCombinatorialProfile, EdgeCompatibilityVerdict, ParamatthaTileSpec, TileEdgeSide } from "./synthesis-types.js";
+import {
+  CHALLENGE_KINDS,
+  type ChallengeKindId,
+  type ChallengeStats,
+  type CittaCombinatorialProfile,
+  type EdgeCompatibilityVerdict,
+  type ParamatthaCategoryId,
+  type ParamatthaTileSpec,
+  type TileEdgeSide,
+} from "./synthesis-types.js";
+import type { AvataraLang } from "./types.js";
 
 /**
  * Challenge mode for the Abhidhammic Synthesis feature.
@@ -175,7 +191,161 @@ export function generatePairChallenge(rng: Rng = Math.random): PairChallenge {
   return { kind: "pair", movingId: a.id, movingSide: "left", anchorId: b.id, anchorSide: "right", verdict: evaluateEdgeCompatibility(a, "left", b, "right") };
 }
 
-export type Challenge = ConcomitanceChallenge | PairChallenge;
+// ── Challenge 3: quick classification (category → division) ────────────────
+
+export interface ClassifyChallenge {
+  readonly kind: "classify";
+  readonly tileId: string;
+}
+
+export interface ClassifyResult {
+  readonly categoryCorrect: boolean;
+  readonly divisionCorrect: boolean;
+  readonly correct: boolean;
+  readonly score: number;
+  readonly correctCategory: ParamatthaCategoryId;
+  readonly correctDivisionId: string;
+}
+
+export const CLASSIFY_CATEGORY_SCORE = 20;
+export const CLASSIFY_DIVISION_SCORE = 40;
+export const CLASSIFY_CATEGORIES: readonly ParamatthaCategoryId[] = ["citta", "cetasika", "rupa", "nibbana"];
+
+/** Nibbāna is a single tile, so it is drawn rarely; the other three share the rest. */
+const CLASSIFY_WEIGHTS: readonly (readonly [ParamatthaCategoryId, number])[] = [
+  ["citta", 35],
+  ["cetasika", 32],
+  ["rupa", 28],
+  ["nibbana", 5],
+];
+
+export function generateClassifyChallenge(rng: Rng = Math.random): ClassifyChallenge {
+  let roll = rng() * 100;
+  let category: ParamatthaCategoryId = "nibbana";
+  for (const [cat, weight] of CLASSIFY_WEIGHTS) {
+    if (roll < weight) {
+      category = cat;
+      break;
+    }
+    roll -= weight;
+  }
+  const pool = PARAMATTHA_TILES_170.filter((t) => t.hierarchy.category === category);
+  return { kind: "classify", tileId: pick(pool, rng).id };
+}
+
+/** Divisions of one category, in catalog order (the second step of the game). */
+export function getClassifyDivisionOptions(
+  category: ParamatthaCategoryId,
+  lang: AvataraLang
+): readonly FilterOptionItem[] {
+  return getCascadeFilterOptions({ category, divisionId: "all", subgroupId: "all", query: "" }, lang).divisions;
+}
+
+/**
+ * `divisionId` is null when the category was wrong (step 2 never happens) or when the
+ * category has a single division (then the second step is skipped and counts as right).
+ */
+export function evaluateClassify(
+  challenge: ClassifyChallenge,
+  category: ParamatthaCategoryId,
+  divisionId: string | null,
+  usedHint: boolean
+): ClassifyResult {
+  const tile = PARAMATTHA_TILE_MAP.get(challenge.tileId)!;
+  const categoryCorrect = category === tile.hierarchy.category;
+  const divisionCorrect = categoryCorrect && divisionId === tile.hierarchy.divisionId;
+  const raw =
+    (categoryCorrect ? CLASSIFY_CATEGORY_SCORE : 0) + (divisionCorrect ? CLASSIFY_DIVISION_SCORE : 0);
+  return {
+    categoryCorrect,
+    divisionCorrect,
+    correct: categoryCorrect && divisionCorrect,
+    score: usedHint ? Math.round(raw / 2) : raw,
+    correctCategory: tile.hierarchy.category,
+    correctDivisionId: tile.hierarchy.divisionId,
+  };
+}
+
+// ── Persistent scoreboard ───────────────────────────────────────────────────
+
+export function createEmptyChallengeStats(): ChallengeStats {
+  return {
+    streak: 0,
+    bestStreak: 0,
+    kinds: {
+      concomitance: { answered: 0, correct: 0, score: 0 },
+      pair: { answered: 0, correct: 0, score: 0 },
+      classify: { answered: 0, correct: 0, score: 0 },
+    },
+  };
+}
+
+export function recordChallengeResult(
+  stats: ChallengeStats,
+  kind: ChallengeKindId,
+  correct: boolean,
+  points: number
+): ChallengeStats {
+  const prev = stats.kinds[kind];
+  const streak = correct ? stats.streak + 1 : 0;
+  return {
+    streak,
+    bestStreak: Math.max(stats.bestStreak, streak),
+    kinds: {
+      ...stats.kinds,
+      [kind]: { answered: prev.answered + 1, correct: prev.correct + (correct ? 1 : 0), score: prev.score + points },
+    },
+  };
+}
+
+export function summarizeChallengeStats(stats: ChallengeStats): {
+  readonly score: number;
+  readonly answered: number;
+  readonly correct: number;
+} {
+  return CHALLENGE_KINDS.reduce(
+    (acc, k) => ({
+      score: acc.score + stats.kinds[k].score,
+      answered: acc.answered + stats.kinds[k].answered,
+      correct: acc.correct + stats.kinds[k].correct,
+    }),
+    { score: 0, answered: 0, correct: 0 }
+  );
+}
+
+/** Defensive normalisation of untrusted (stored / imported) stats. */
+export function sanitizeChallengeStats(raw: unknown): ChallengeStats {
+  const empty = createEmptyChallengeStats();
+  if (!raw || typeof raw !== "object") return empty;
+  const obj = raw as Record<string, unknown>;
+  const int = (v: unknown): number => (typeof v === "number" && Number.isFinite(v) ? Math.max(0, Math.floor(v)) : 0);
+  const kindsRaw = obj.kinds && typeof obj.kinds === "object" ? (obj.kinds as Record<string, unknown>) : {};
+  const kinds = { ...empty.kinds };
+  for (const k of CHALLENGE_KINDS) {
+    const r = kindsRaw[k] && typeof kindsRaw[k] === "object" ? (kindsRaw[k] as Record<string, unknown>) : {};
+    const answered = int(r.answered);
+    kinds[k] = { answered, correct: Math.min(int(r.correct), answered), score: int(r.score) };
+  }
+  const streak = int(obj.streak);
+  return { streak, bestStreak: Math.max(int(obj.bestStreak), streak), kinds };
+}
+
+/** Merge two snapshots of the scoreboard: counters only grow, the streak follows the newer side. */
+export function mergeChallengeStats(newer: ChallengeStats, older: ChallengeStats): ChallengeStats {
+  const kinds = { ...newer.kinds };
+  for (const k of CHALLENGE_KINDS) {
+    const a = newer.kinds[k];
+    const b = older.kinds[k];
+    kinds[k] = {
+      answered: Math.max(a.answered, b.answered),
+      correct: Math.max(a.correct, b.correct),
+      score: Math.max(a.score, b.score),
+    };
+  }
+  return { streak: newer.streak, bestStreak: Math.max(newer.bestStreak, older.bestStreak), kinds };
+}
+
+export type Challenge = ConcomitanceChallenge | PairChallenge | ClassifyChallenge;
 
 export function evaluatePair(challenge: PairChallenge, answerCompatible: boolean): PairResult {
   const correct = answerCompatible === challenge.verdict.compatible;

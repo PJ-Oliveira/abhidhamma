@@ -1,5 +1,7 @@
 import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js";
+import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js";
 import { createEmptySynthesisProgress } from "./synthesis-engine.js";
+import { mergeVerseQuest, sanitizeVerseQuest } from "./verse-quest-engine.js";
 import type {
   AvataraSynthesisProgress,
   CompatibilityRuleCode,
@@ -128,7 +130,21 @@ function sanitizeSynthesisProgress(raw: unknown): AvataraSynthesisProgress {
     discoveredMilestones,
     validBondsFormed: Math.max(0, Math.floor(finiteNum(obj.validBondsFormed))),
     invalidAttempts: Math.max(0, Math.floor(finiteNum(obj.invalidAttempts))),
+    ...(obj.challenge !== undefined ? { challenge: sanitizeChallengeStats(obj.challenge) } : {}),
   };
+}
+
+/**
+ * Cards saved before the shared ladder have no `level`. A card in review keeps its
+ * place by interval: 14+ days → level 5, 7+ → 4, 3+ → 3, 1+ → 2. Other phases start at 0.
+ */
+function legacyCardLevel(phase: AvataraCardPhase, intervalDays: number): number {
+  if (phase !== "review") return 0;
+  if (intervalDays >= 14) return 5;
+  if (intervalDays >= 7) return 4;
+  if (intervalDays >= 3) return 3;
+  if (intervalDays >= 1) return 2;
+  return 0;
 }
 
 function sanitizeCardState(id: string, raw: unknown): AvataraSrsCardState | null {
@@ -140,6 +156,9 @@ function sanitizeCardState(id: string, raw: unknown): AvataraSrsCardState | null
   return {
     cardId: typeof r.cardId === "string" && r.cardId ? r.cardId : id,
     phase,
+    level: typeof r.level === "number"
+      ? Math.min(5, Math.max(0, Math.floor(finiteNum(r.level, 0))))
+      : legacyCardLevel(phase, Math.max(0, finiteNum(r.intervalDays, 0))),
     intervalDays: Math.max(0, finiteNum(r.intervalDays, 0)),
     easeFactor: Math.max(1.3, finiteNum(r.easeFactor, 2.5)),
     reps: Math.max(0, Math.floor(finiteNum(r.reps, 0))),
@@ -282,6 +301,7 @@ export function normalizeAvataraProgress(raw: unknown): AvataraProgressSnapshot 
       recentSessions: recentSessions.slice(0, MAX_RECENT_SESSIONS),
     },
     synthesis: sanitizeSynthesisProgress(obj.synthesis),
+    ...(obj.verseQuest !== undefined ? { verseQuest: sanitizeVerseQuest(obj.verseQuest) } : {}),
   };
 }
 
@@ -311,6 +331,11 @@ function pickNewerCard(a: AvataraSrsCardState, b: AvataraSrsCardState): AvataraS
     return a.lastReviewAt > b.lastReviewAt ? a : b;
   }
   return a.reps >= b.reps ? a : b;
+}
+
+/** The synthesis board of a snapshot, or an empty one for snapshots saved before it existed. */
+export function synthesisOf(snapshot: AvataraProgressSnapshot): AvataraSynthesisProgress {
+  return snapshot.synthesis ?? createEmptySynthesisProgress();
 }
 
 export function mergeAvataraProgress(
@@ -394,8 +419,8 @@ export function mergeAvataraProgress(
 
   const missedQueue = [...new Set([...a.game.missedQueue, ...b.game.missedQueue])].slice(0, MAX_MISSED_QUEUE);
 
-  const synthA = a.synthesis ?? createEmptySynthesisProgress();
-  const synthB = b.synthesis ?? createEmptySynthesisProgress();
+  const synthA = synthesisOf(a);
+  const synthB = synthesisOf(b);
   const newerPlaced = a.updatedAt >= b.updatedAt ? synthA.placedTiles : synthB.placedTiles;
   const mergedSynthesis: AvataraSynthesisProgress = {
     placedTiles: newerPlaced.length > 0 ? newerPlaced : (synthA.placedTiles.length > 0 ? synthA.placedTiles : synthB.placedTiles),
@@ -403,6 +428,16 @@ export function mergeAvataraProgress(
     discoveredMilestones: [...new Set([...synthA.discoveredMilestones, ...synthB.discoveredMilestones])],
     validBondsFormed: Math.max(synthA.validBondsFormed, synthB.validBondsFormed),
     invalidAttempts: Math.max(synthA.invalidAttempts, synthB.invalidAttempts),
+    ...(synthA.challenge || synthB.challenge
+      ? {
+          challenge:
+            synthA.challenge && synthB.challenge
+              ? a.updatedAt >= b.updatedAt
+                ? mergeChallengeStats(synthA.challenge, synthB.challenge)
+                : mergeChallengeStats(synthB.challenge, synthA.challenge)
+              : (synthA.challenge ?? synthB.challenge)!,
+        }
+      : {}),
   };
 
   return {
@@ -420,6 +455,16 @@ export function mergeAvataraProgress(
       recentSessions,
     },
     synthesis: mergedSynthesis,
+    ...(a.verseQuest || b.verseQuest
+      ? {
+          verseQuest:
+            a.verseQuest && b.verseQuest
+              ? a.updatedAt >= b.updatedAt
+                ? mergeVerseQuest(a.verseQuest, b.verseQuest)
+                : mergeVerseQuest(b.verseQuest, a.verseQuest)
+              : (a.verseQuest ?? b.verseQuest)!,
+        }
+      : {}),
   };
 }
 
@@ -523,11 +568,8 @@ async function writeIdbSnapshot(snapshot: AvataraProgressSnapshot): Promise<bool
 function getSafeLocalStorage(injected?: Storage | null): Storage | null {
   if (injected) return injected;
   try {
-    if (typeof window !== "undefined" && window.localStorage && typeof window.localStorage.getItem === "function") {
+    if (typeof window !== "undefined" && window.localStorage) {
       return window.localStorage;
-    }
-    if (typeof localStorage !== "undefined" && typeof localStorage.getItem === "function") {
-      return localStorage;
     }
   } catch {
     // Storage unavailable (private mode or restricted context).

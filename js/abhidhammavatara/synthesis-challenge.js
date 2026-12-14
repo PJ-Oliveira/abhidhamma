@@ -1,6 +1,7 @@
-import { CITTA_TILES_89, PARAMATTHA_TILE_MAP, PARAMATTHA_TILES_170 } from "./synthesis-catalog.js?v=34534161";
-import { CETASIKA_TILES_52 } from "./synthesis-catalog-dhammas.js?v=34534161";
-import { evaluateEdgeCompatibility, oppositeEdge } from "./synthesis-engine.js?v=34534161";
+import { CITTA_TILES_89, getCascadeFilterOptions, PARAMATTHA_TILE_MAP, PARAMATTHA_TILES_170, } from "./synthesis-catalog.js?v=83881182";
+import { CETASIKA_TILES_52 } from "./synthesis-catalog-dhammas.js?v=83881182";
+import { evaluateEdgeCompatibility, oppositeEdge } from "./synthesis-engine.js?v=83881182";
+import { CHALLENGE_KINDS, } from "./synthesis-types.js?v=83881182";
 export function mulberry32(seed) {
     let a = seed >>> 0;
     return () => {
@@ -99,6 +100,104 @@ export function generatePairChallenge(rng = Math.random) {
     const a = CETASIKAS[0];
     const b = CITTAS[0];
     return { kind: "pair", movingId: a.id, movingSide: "left", anchorId: b.id, anchorSide: "right", verdict: evaluateEdgeCompatibility(a, "left", b, "right") };
+}
+export const CLASSIFY_CATEGORY_SCORE = 20;
+export const CLASSIFY_DIVISION_SCORE = 40;
+export const CLASSIFY_CATEGORIES = ["citta", "cetasika", "rupa", "nibbana"];
+const CLASSIFY_WEIGHTS = [
+    ["citta", 35],
+    ["cetasika", 32],
+    ["rupa", 28],
+    ["nibbana", 5],
+];
+export function generateClassifyChallenge(rng = Math.random) {
+    let roll = rng() * 100;
+    let category = "nibbana";
+    for (const [cat, weight] of CLASSIFY_WEIGHTS) {
+        if (roll < weight) {
+            category = cat;
+            break;
+        }
+        roll -= weight;
+    }
+    const pool = PARAMATTHA_TILES_170.filter((t) => t.hierarchy.category === category);
+    return { kind: "classify", tileId: pick(pool, rng).id };
+}
+export function getClassifyDivisionOptions(category, lang) {
+    return getCascadeFilterOptions({ category, divisionId: "all", subgroupId: "all", query: "" }, lang).divisions;
+}
+export function evaluateClassify(challenge, category, divisionId, usedHint) {
+    const tile = PARAMATTHA_TILE_MAP.get(challenge.tileId);
+    const categoryCorrect = category === tile.hierarchy.category;
+    const divisionCorrect = categoryCorrect && divisionId === tile.hierarchy.divisionId;
+    const raw = (categoryCorrect ? CLASSIFY_CATEGORY_SCORE : 0) + (divisionCorrect ? CLASSIFY_DIVISION_SCORE : 0);
+    return {
+        categoryCorrect,
+        divisionCorrect,
+        correct: categoryCorrect && divisionCorrect,
+        score: usedHint ? Math.round(raw / 2) : raw,
+        correctCategory: tile.hierarchy.category,
+        correctDivisionId: tile.hierarchy.divisionId,
+    };
+}
+export function createEmptyChallengeStats() {
+    return {
+        streak: 0,
+        bestStreak: 0,
+        kinds: {
+            concomitance: { answered: 0, correct: 0, score: 0 },
+            pair: { answered: 0, correct: 0, score: 0 },
+            classify: { answered: 0, correct: 0, score: 0 },
+        },
+    };
+}
+export function recordChallengeResult(stats, kind, correct, points) {
+    const prev = stats.kinds[kind];
+    const streak = correct ? stats.streak + 1 : 0;
+    return {
+        streak,
+        bestStreak: Math.max(stats.bestStreak, streak),
+        kinds: {
+            ...stats.kinds,
+            [kind]: { answered: prev.answered + 1, correct: prev.correct + (correct ? 1 : 0), score: prev.score + points },
+        },
+    };
+}
+export function summarizeChallengeStats(stats) {
+    return CHALLENGE_KINDS.reduce((acc, k) => ({
+        score: acc.score + stats.kinds[k].score,
+        answered: acc.answered + stats.kinds[k].answered,
+        correct: acc.correct + stats.kinds[k].correct,
+    }), { score: 0, answered: 0, correct: 0 });
+}
+export function sanitizeChallengeStats(raw) {
+    const empty = createEmptyChallengeStats();
+    if (!raw || typeof raw !== "object")
+        return empty;
+    const obj = raw;
+    const int = (v) => (typeof v === "number" && Number.isFinite(v) ? Math.max(0, Math.floor(v)) : 0);
+    const kindsRaw = obj.kinds && typeof obj.kinds === "object" ? obj.kinds : {};
+    const kinds = { ...empty.kinds };
+    for (const k of CHALLENGE_KINDS) {
+        const r = kindsRaw[k] && typeof kindsRaw[k] === "object" ? kindsRaw[k] : {};
+        const answered = int(r.answered);
+        kinds[k] = { answered, correct: Math.min(int(r.correct), answered), score: int(r.score) };
+    }
+    const streak = int(obj.streak);
+    return { streak, bestStreak: Math.max(int(obj.bestStreak), streak), kinds };
+}
+export function mergeChallengeStats(newer, older) {
+    const kinds = { ...newer.kinds };
+    for (const k of CHALLENGE_KINDS) {
+        const a = newer.kinds[k];
+        const b = older.kinds[k];
+        kinds[k] = {
+            answered: Math.max(a.answered, b.answered),
+            correct: Math.max(a.correct, b.correct),
+            score: Math.max(a.score, b.score),
+        };
+    }
+    return { streak: newer.streak, bestStreak: Math.max(newer.bestStreak, older.bestStreak), kinds };
 }
 export function evaluatePair(challenge, answerCompatible) {
     const correct = answerCompatible === challenge.verdict.compatible;

@@ -166,21 +166,45 @@ function buildSampleDataset(): AvataraDataset {
 }
 
 describe("Abhidhammāvatāra Study Engine", () => {
-  it("schedules SM-2 intervals across ratings, lapses, and mastery threshold", () => {
+  it("schedules cards on the shared ladder across ratings, lapses, and mastery threshold", () => {
     const t0 = new Date("2026-12-10T10:00:00").getTime();
     const s1 = scheduleAvataraCard(undefined, "c1", 3, t0);
     expect(s1.phase).toBe("review");
-    expect(s1.intervalDays).toBe(1);
+    expect(s1.level).toBe(4);
+    expect(s1.intervalDays).toBe(7);
     expect(isCardMastered(s1)).toBe(false);
 
-    const s2 = scheduleAvataraCard(s1, "c1", 3, t0 + 86_400_000);
-    expect(s2.intervalDays).toBe(6);
+    const s2 = scheduleAvataraCard(s1, "c1", 4, t0 + 86_400_000);
+    expect(s2.level).toBe(5);
+    expect(s2.intervalDays).toBe(14);
     expect(isCardMastered(s2)).toBe(true);
 
     const lapsed = scheduleAvataraCard(s2, "c1", 1, t0 + 2 * 86_400_000);
     expect(lapsed.phase).toBe("relearning");
     expect(lapsed.lapses).toBe(1);
+    expect(lapsed.level).toBe(4);
     expect(isCardMastered(lapsed)).toBe(false);
+  });
+
+  it("maps hard, good, and again ratings to their ladder steps", () => {
+    const t0 = new Date("2026-12-10T10:00:00").getTime();
+    const hard = scheduleAvataraCard(undefined, "c2", 2, t0);
+    expect(hard.level).toBe(2);
+    expect(hard.intervalDays).toBe(1);
+    expect(hard.phase).toBe("review");
+
+    const again = scheduleAvataraCard(undefined, "c3", 1, t0);
+    expect(again.phase).toBe("learning");
+    expect(again.level).toBe(0);
+    expect(again.intervalDays).toBe(0);
+    expect(again.dueAt).toBe(t0 + 10 * 60_000);
+    expect(again.lapses).toBe(1);
+    expect(again.lastReviewAt).toBe(t0);
+    expect(again.easeFactor).toBe(2.5);
+
+    const relapsedLearning = scheduleAvataraCard(again, "c3", 1, t0 + 60_000);
+    expect(relapsedLearning.phase).toBe("learning");
+    expect(relapsedLearning.lapses).toBe(2);
   });
 
   it("tracks streak rollover, unit reading, notes, due queue, and chapter summaries", () => {
@@ -191,10 +215,10 @@ describe("Abhidhammāvatāra Study Engine", () => {
     let prog = createEmptyAvataraProgress(day1);
     prog = toggleUnitRead(prog, "u_ch01_1", day1);
     prog = upsertExegeticalNote(prog, "u_ch01_1", "Key Vikāsinī gloss", day1);
-    prog = applyCardReview(prog, "srs_ch01_1", 3, day1);
+    prog = applyCardReview(prog, "srs_ch01_1", 4, day1);
     expect(prog.studyStats.streakDays).toBe(1);
 
-    prog = applyCardReview(prog, "srs_ch01_1", 3, day2);
+    prog = applyCardReview(prog, "srs_ch01_1", 4, day2);
     expect(prog.studyStats.streakDays).toBe(2);
 
     const dueNow = getDueAvataraCards(dataset, prog, { chapter: 1 }, day2 + 1000);
