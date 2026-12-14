@@ -570,10 +570,16 @@
   "id": 64,
   "rend": "bodytext",
   "paranum": null,
-  "pali": "“The eye, friends, is suffering... Forms1 are suffering... Whatever feeling arises with eye-contact as condition... that too is suffering... the mind is suffering... Whatever feeling arises with mind-contact as condition...that too is suffering: it is for the full understanding of this that the holy life is lived under the Blessed One. This, friends, is that suffering for the full understanding of which the holy is lived under the Blessed One.”",
+  "pali": "“The eye, friends, is suffering... Forms<sup class=\"var-note\" data-note=\"0\">1</sup> are suffering... Whatever feeling arises with eye-contact as condition... that too is suffering... the mind is suffering... Whatever feeling arises with mind-contact as condition...that too is suffering: it is for the full understanding of this that the holy life is lived under the Blessed One. This, friends, is that suffering for the full understanding of which the holy is lived under the Blessed One.”",
   "pt": "“O olho, amigos, é sofrimento… As formas são sofrimento… Qualquer sentimento que surja com o contato do olho como condição… também isso é sofrimento… a mente é sofrimento… Qualquer sentimento que surja com o contato da mente como condição… também isso é sofrimento: é para a compreensão plena disso que a vida santa é vivida sob o Abençoado. Isto, amigos, é aquele sofrimento para cuja compreensão plena a vida santa é vivida sob o Abençoado.”",
   "en": "",
-  "es": "“El ojo, amigos, es sufrimiento… Las formas son sufrimiento… Cualquier sentimiento que surja con el contacto del ojo como condición… también eso es sufrimiento… la mente es sufrimiento… Cualquier sentimiento que surja con el contacto mental como condición… también eso es sufrimiento: es para la comprensión plena de esto que la vida santa se vive bajo el Bienaventurado. Esto, amigos, es aquel sufrimiento para cuya comprensión plena la vida santa se vive bajo el Bienaventurado.”"
+  "es": "“El ojo, amigos, es sufrimiento… Las formas son sufrimiento… Cualquier sentimiento que surja con el contacto del ojo como condición… también eso es sufrimiento… la mente es sufrimiento… Cualquier sentimiento que surja con el contacto mental como condición… también eso es sufrimiento: es para la comprensión plena de esto que la vida santa se vive bajo el Bienaventurado. Esto, amigos, es aquel sufrimiento para cuya comprensión plena la vida santa se vive bajo el Bienaventurado.”",
+  "notes": [
+   "Rūpas, objetos visíveis."
+  ],
+  "notes_es": [
+   "Rūpas, objetos visibles."
+  ]
  },
  {
   "id": 65,
