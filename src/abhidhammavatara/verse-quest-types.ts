@@ -45,4 +45,30 @@ export interface VerseQuestProgress {
   readonly bestCombo: number;
   readonly totalAnswers: number;
   readonly totalCorrect: number;
+  /** Self-rated confidence before answering, and how often that rating was right. */
+  readonly calibration: Readonly<Record<ConfidenceLevel, ConfidenceStat>>;
+  /** Response time per exercise kind ("1".."5" for verses, "tetrad" for the four criteria). */
+  readonly timing: Readonly<Record<string, TimingStat>>;
+  /** Four-criteria recall items, keyed "<tileId>:<side>". */
+  readonly tetrads: Readonly<Record<string, VerseState>>;
+  /** Result of each checkpoint test, keyed by checkpoint id. */
+  readonly checkpoints: Readonly<Record<string, CheckpointResult>>;
+}
+
+export type ConfidenceLevel = "sure" | "unsure" | "guess";
+
+export interface ConfidenceStat {
+  readonly n: number;
+  readonly correct: number;
+}
+
+export interface TimingStat {
+  readonly n: number;
+  readonly ms: number;
+}
+
+export interface CheckpointResult {
+  readonly passed: boolean;
+  readonly score: number;
+  readonly at: number;
 }

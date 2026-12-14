@@ -1,5 +1,8 @@
 import { localDayString } from "./study-engine.js";
 import type {
+  CheckpointResult,
+  ConfidenceLevel,
+  TimingStat,
   VerseDaily,
   VerseExerciseLevel,
   VerseItem,
@@ -279,6 +282,10 @@ export function createEmptyVerseQuest(now: number = Date.now()): VerseQuestProgr
     bestCombo: 0,
     totalAnswers: 0,
     totalCorrect: 0,
+    calibration: { sure: { n: 0, correct: 0 }, unsure: { n: 0, correct: 0 }, guess: { n: 0, correct: 0 } },
+    timing: {},
+    tetrads: {},
+    checkpoints: {},
   };
 }
 
@@ -377,6 +384,11 @@ export interface AnswerOutcome {
   readonly leveledUp: boolean;
 }
 
+export interface AnswerMeta {
+  readonly confidence: ConfidenceLevel;
+  readonly ms: number;
+}
+
 export function recordVerseAnswer(
   bank: readonly VerseItem[],
   progress0: VerseQuestProgress,
@@ -384,7 +396,8 @@ export function recordVerseAnswer(
   level: VerseExerciseLevel,
   result: ExerciseResult,
   combo: number,
-  now: number = Date.now()
+  now: number = Date.now(),
+  meta?: AnswerMeta
 ): AnswerOutcome {
   const progress = rolloverDaily(progress0, now);
   const key = String(verseN);
@@ -422,6 +435,7 @@ export function recordVerseAnswer(
     totalAnswers: progress.totalAnswers + 1,
     totalCorrect: progress.totalCorrect + (result.passed ? 1 : 0),
   };
+  if (meta) next = recordMetrics(next, String(level), meta, result.passed);
   const earned = newlyEarnedBadges(bank, next);
   if (earned.length > 0) next = { ...next, badges: [...next.badges, ...earned] };
   return {
@@ -580,6 +594,92 @@ export function recordBossResult(
   return { progress: next, won, newBadges: earned };
 }
 
+// ── Calibration and timing ──────────────────────────────────────────────────
+
+/** Adds one answer to the confidence calibration and the response-time record of its exercise kind. */
+export function recordMetrics(
+  progress: VerseQuestProgress,
+  kind: string,
+  meta: AnswerMeta,
+  passed: boolean
+): VerseQuestProgress {
+  const c = progress.calibration[meta.confidence];
+  const t: TimingStat = progress.timing[kind] ?? { n: 0, ms: 0 };
+  return {
+    ...progress,
+    calibration: {
+      ...progress.calibration,
+      [meta.confidence]: { n: c.n + 1, correct: c.correct + (passed ? 1 : 0) },
+    },
+    timing: { ...progress.timing, [kind]: { n: t.n + 1, ms: t.ms + Math.max(0, Math.round(meta.ms)) } },
+  };
+}
+
+/** Share of "sure" answers that were wrong: the hypercorrection signal the learner should watch. */
+export function sureErrorRate(progress: VerseQuestProgress): number | null {
+  const sure = progress.calibration.sure;
+  return sure.n === 0 ? null : (sure.n - sure.correct) / sure.n;
+}
+
+/** Mean response time in seconds for an exercise kind, or null before any answer. */
+export function meanSeconds(progress: VerseQuestProgress, kind: string): number | null {
+  const t = progress.timing[kind];
+  return !t || t.n === 0 ? null : t.ms / t.n / 1000;
+}
+
+// ── Checkpoints (plan §5) ───────────────────────────────────────────────────
+
+export interface CheckpointDef {
+  readonly id: "A" | "B";
+  readonly fromChapter: number;
+  readonly toChapter: number;
+}
+
+/** A: chapters 1–13 (week 13). B: the whole treatise (week 22). */
+export const CHECKPOINTS: readonly CheckpointDef[] = [
+  { id: "A", fromChapter: 1, toChapter: 13 },
+  { id: "B", fromChapter: 0, toChapter: 24 },
+];
+export const CHECKPOINT_PASS = 0.9;
+/** Share of the range that must reach exercise 3 before the test is open. */
+export const CHECKPOINT_READY = 0.9;
+
+export function checkpointVerses(bank: readonly VerseItem[], cp: CheckpointDef): readonly VerseItem[] {
+  return bank.filter((v) => v.chapter >= cp.fromChapter && v.chapter <= cp.toChapter);
+}
+
+export function checkpointReadiness(
+  bank: readonly VerseItem[],
+  progress: VerseQuestProgress,
+  cp: CheckpointDef
+): { readonly reached: number; readonly total: number; readonly ready: boolean } {
+  const vs = checkpointVerses(bank, cp);
+  const reached = vs.filter((v) => (progress.verses[String(v.n)]?.level ?? 0) >= 3).length;
+  return { reached, total: vs.length, ready: vs.length > 0 && reached / vs.length >= CHECKPOINT_READY };
+}
+
+export function buildCheckpointSession(
+  bank: readonly VerseItem[],
+  progress: VerseQuestProgress,
+  cp: CheckpointDef,
+  rng: Rng = Math.random
+): SessionItem[] {
+  const vs = checkpointVerses(bank, cp).filter((v) => (progress.verses[String(v.n)]?.level ?? 0) >= 3);
+  return pickDistinct(vs, BOSS_SIZE, rng).map((v, i) => ({ verseN: v.n, level: (i % 2 === 0 ? 4 : 5) as VerseExerciseLevel }));
+}
+
+export function recordCheckpointResult(
+  progress: VerseQuestProgress,
+  cp: CheckpointDef,
+  correct: number,
+  total: number,
+  now: number = Date.now()
+): { readonly progress: VerseQuestProgress; readonly result: CheckpointResult } {
+  const score = total === 0 ? 0 : correct / total;
+  const result: CheckpointResult = { passed: score >= CHECKPOINT_PASS, score, at: now };
+  return { progress: { ...progress, checkpoints: { ...progress.checkpoints, [cp.id]: result } }, result };
+}
+
 // ── Persistence helpers ─────────────────────────────────────────────────────
 
 function int(v: unknown, max = Number.MAX_SAFE_INTEGER): number {
@@ -629,7 +729,65 @@ export function sanitizeVerseQuest(raw: unknown, now: number = Date.now()): Vers
     bestCombo: int(o.bestCombo),
     totalAnswers: int(o.totalAnswers),
     totalCorrect: Math.min(int(o.totalCorrect), int(o.totalAnswers)),
+    calibration: sanitizeCalibration(o.calibration),
+    timing: sanitizeTiming(o.timing),
+    tetrads: sanitizeStates(o.tetrads, /^[A-Za-z0-9_]{1,24}:(top|right|bottom|left)$/),
+    checkpoints: sanitizeCheckpoints(o.checkpoints),
   };
+}
+
+function sanitizeCalibration(raw: unknown): VerseQuestProgress["calibration"] {
+  const src = raw && typeof raw === "object" ? (raw as Record<string, unknown>) : {};
+  const one = (k: string) => {
+    const r = src[k] && typeof src[k] === "object" ? (src[k] as Record<string, unknown>) : {};
+    const n = int(r.n);
+    return { n, correct: Math.min(int(r.correct), n) };
+  };
+  return { sure: one("sure"), unsure: one("unsure"), guess: one("guess") };
+}
+
+function sanitizeTiming(raw: unknown): Record<string, TimingStat> {
+  const out: Record<string, TimingStat> = {};
+  if (!raw || typeof raw !== "object") return out;
+  for (const [k, v] of Object.entries(raw as Record<string, unknown>)) {
+    if (!/^(tetrad|[1-5])$/.test(k) || !v || typeof v !== "object") continue;
+    const r = v as Record<string, unknown>;
+    out[k] = { n: int(r.n), ms: int(r.ms) };
+  }
+  return out;
+}
+
+function sanitizeStates(raw: unknown, keyOk: RegExp): Record<string, VerseState> {
+  const out: Record<string, VerseState> = {};
+  if (!raw || typeof raw !== "object") return out;
+  for (const [k, v] of Object.entries(raw as Record<string, unknown>)) {
+    if (!keyOk.test(k) || !v || typeof v !== "object") continue;
+    const s = v as Record<string, unknown>;
+    const attempts = int(s.attempts);
+    out[k] = {
+      level: int(s.level, 5),
+      intervalDays: int(s.intervalDays, MAX_INTERVAL_DAYS),
+      dueAt: int(s.dueAt),
+      lapses: int(s.lapses),
+      attempts,
+      correct: Math.min(int(s.correct), attempts),
+      lastAt: int(s.lastAt),
+    };
+  }
+  return out;
+}
+
+function sanitizeCheckpoints(raw: unknown): Record<string, CheckpointResult> {
+  const out: Record<string, CheckpointResult> = {};
+  if (!raw || typeof raw !== "object") return out;
+  for (const [k, v] of Object.entries(raw as Record<string, unknown>)) {
+    if (k !== "A" && k !== "B") continue;
+    if (!v || typeof v !== "object") continue;
+    const r = v as Record<string, unknown>;
+    const score = typeof r.score === "number" && Number.isFinite(r.score) ? Math.min(1, Math.max(0, r.score)) : 0;
+    out[k] = { passed: r.passed === true, score, at: int(r.at) };
+  }
+  return out;
 }
 
 /** `newer` wins for streak/daily/goal; counters and unions never shrink; per verse the most recently practised state wins. */
@@ -649,5 +807,35 @@ export function mergeVerseQuest(newer: VerseQuestProgress, older: VerseQuestProg
     bestCombo: Math.max(newer.bestCombo, older.bestCombo),
     totalAnswers: Math.max(newer.totalAnswers, older.totalAnswers),
     totalCorrect: Math.max(newer.totalCorrect, older.totalCorrect),
+    calibration: {
+      sure: maxStat(newer.calibration.sure, older.calibration.sure),
+      unsure: maxStat(newer.calibration.unsure, older.calibration.unsure),
+      guess: maxStat(newer.calibration.guess, older.calibration.guess),
+    },
+    timing: mergeTiming(newer.timing, older.timing),
+    tetrads: mergeStates(newer.tetrads, older.tetrads),
+    checkpoints: { ...older.checkpoints, ...newer.checkpoints },
   };
+}
+
+function maxStat(a: { n: number; correct: number }, b: { n: number; correct: number }) {
+  return a.n >= b.n ? a : b;
+}
+
+function mergeTiming(a: Readonly<Record<string, TimingStat>>, b: Readonly<Record<string, TimingStat>>): Record<string, TimingStat> {
+  const out: Record<string, TimingStat> = { ...b };
+  for (const [k, v] of Object.entries(a)) {
+    const o = out[k];
+    out[k] = !o || v.n >= o.n ? v : o;
+  }
+  return out;
+}
+
+function mergeStates(a: Readonly<Record<string, VerseState>>, b: Readonly<Record<string, VerseState>>): Record<string, VerseState> {
+  const out: Record<string, VerseState> = { ...b };
+  for (const [k, v] of Object.entries(a)) {
+    const o = out[k];
+    out[k] = !o || v.lastAt >= o.lastAt ? v : o;
+  }
+  return out;
 }

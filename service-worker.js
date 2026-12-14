@@ -83,6 +83,7 @@ const CORE_ASSETS = [
   './js/abhidhammavatara/verse-quest-engine.js',
   './js/abhidhammavatara/verse-quest-types.js',
   './js/abhidhammavatara/verse-quest-view.js',
+  './js/abhidhammavatara/tetrad-engine.js',
   './js/abhidhammavatara/synthesis-view.js',
   './js/abhidhammavatara/ui.js',
 ];
