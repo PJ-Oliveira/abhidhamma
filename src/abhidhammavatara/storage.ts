@@ -134,6 +134,19 @@ function sanitizeSynthesisProgress(raw: unknown): AvataraSynthesisProgress {
   };
 }
 
+/**
+ * Cards saved before the shared ladder have no `level`. A card in review keeps its
+ * place by interval: 14+ days → level 5, 7+ → 4, 3+ → 3, 1+ → 2. Other phases start at 0.
+ */
+function legacyCardLevel(phase: AvataraCardPhase, intervalDays: number): number {
+  if (phase !== "review") return 0;
+  if (intervalDays >= 14) return 5;
+  if (intervalDays >= 7) return 4;
+  if (intervalDays >= 3) return 3;
+  if (intervalDays >= 1) return 2;
+  return 0;
+}
+
 function sanitizeCardState(id: string, raw: unknown): AvataraSrsCardState | null {
   if (!raw || typeof raw !== "object") return null;
   const r = raw as Record<string, unknown>;
@@ -143,6 +156,9 @@ function sanitizeCardState(id: string, raw: unknown): AvataraSrsCardState | null
   return {
     cardId: typeof r.cardId === "string" && r.cardId ? r.cardId : id,
     phase,
+    level: typeof r.level === "number"
+      ? Math.min(5, Math.max(0, Math.floor(finiteNum(r.level, 0))))
+      : legacyCardLevel(phase, Math.max(0, finiteNum(r.intervalDays, 0))),
     intervalDays: Math.max(0, finiteNum(r.intervalDays, 0)),
     easeFactor: Math.max(1.3, finiteNum(r.easeFactor, 2.5)),
     reps: Math.max(0, Math.floor(finiteNum(r.reps, 0))),
@@ -317,6 +333,11 @@ function pickNewerCard(a: AvataraSrsCardState, b: AvataraSrsCardState): AvataraS
   return a.reps >= b.reps ? a : b;
 }
 
+/** The synthesis board of a snapshot, or an empty one for snapshots saved before it existed. */
+export function synthesisOf(snapshot: AvataraProgressSnapshot): AvataraSynthesisProgress {
+  return snapshot.synthesis ?? createEmptySynthesisProgress();
+}
+
 export function mergeAvataraProgress(
   current: AvataraProgressSnapshot,
   incoming: AvataraProgressSnapshot
@@ -398,8 +419,8 @@ export function mergeAvataraProgress(
 
   const missedQueue = [...new Set([...a.game.missedQueue, ...b.game.missedQueue])].slice(0, MAX_MISSED_QUEUE);
 
-  const synthA = a.synthesis ?? createEmptySynthesisProgress();
-  const synthB = b.synthesis ?? createEmptySynthesisProgress();
+  const synthA = synthesisOf(a);
+  const synthB = synthesisOf(b);
   const newerPlaced = a.updatedAt >= b.updatedAt ? synthA.placedTiles : synthB.placedTiles;
   const mergedSynthesis: AvataraSynthesisProgress = {
     placedTiles: newerPlaced.length > 0 ? newerPlaced : (synthA.placedTiles.length > 0 ? synthA.placedTiles : synthB.placedTiles),
@@ -547,11 +568,8 @@ async function writeIdbSnapshot(snapshot: AvataraProgressSnapshot): Promise<bool
 function getSafeLocalStorage(injected?: Storage | null): Storage | null {
   if (injected) return injected;
   try {
-    if (typeof window !== "undefined" && window.localStorage && typeof window.localStorage.getItem === "function") {
+    if (typeof window !== "undefined" && window.localStorage) {
       return window.localStorage;
-    }
-    if (typeof localStorage !== "undefined" && typeof localStorage.getItem === "function") {
-      return localStorage;
     }
   } catch {
     // Storage unavailable (private mode or restricted context).

@@ -87,6 +87,7 @@ describe("Abhidhammāvatāra Storage & JSON Portability", () => {
         c1: {
           cardId: "c1",
           phase: "review",
+          level: 3,
           intervalDays: 4,
           easeFactor: 2.5,
           reps: 2,
@@ -123,6 +124,7 @@ describe("Abhidhammāvatāra Storage & JSON Portability", () => {
         c1: {
           cardId: "c1",
           phase: "review",
+          level: 3,
           intervalDays: 10,
           easeFactor: 2.6,
           reps: 3,

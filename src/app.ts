@@ -966,6 +966,7 @@ async function cacheAllForOffline(btn: HTMLButtonElement): Promise<void> {
       './js/abhidhammavatara/verse-quest-types.js',
       './js/abhidhammavatara/verse-quest-view.js',
       './js/abhidhammavatara/tetrad-engine.js',
+      './js/abhidhammavatara/confusion-engine.js',
       './js/abhidhammavatara/synthesis-view.js',
       './js/abhidhammavatara/ui.js',
     ];

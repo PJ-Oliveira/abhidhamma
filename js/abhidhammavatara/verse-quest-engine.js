@@ -1,4 +1,5 @@
-import { localDayString } from "./study-engine.js?v=2a347aa6";
+import { localDayString } from "./study-engine.js?v=e12f15bb";
+import { mergeConfusionLogs, recordConfusion, sanitizeConfusionLog, spreadConfusables } from "./confusion-engine.js?v=e12f15bb";
 const DAY_MS = 86_400_000;
 const RETRY_MS = 10 * 60_000;
 export const PASS_ACCURACY = 0.9;
@@ -178,6 +179,46 @@ export function evaluateTypedExercise(bank, ex, typed) {
     const ev = evaluateTyped(expected, typed);
     return { passed: ev.passed, accuracy: ev.accuracy, exact: ev.exactAll, diffs: ev.diffs };
 }
+function containsRun(hay, needle) {
+    if (needle.length === 0 || needle.length > hay.length)
+        return false;
+    for (let i = 0; i + needle.length <= hay.length; i++) {
+        if (needle.every((w, k) => hay[i + k] === w))
+            return true;
+    }
+    return false;
+}
+export function typedConfusionTarget(bank, verseN, typed) {
+    const typedW = wordsOf(typed).map(foldWord);
+    if (typedW.length < 3)
+        return undefined;
+    const own = bank.find((v) => v.n === verseN);
+    if (own && containsRun(verseWords(own).map(foldWord), typedW))
+        return undefined;
+    for (const v of bank) {
+        if (v.n !== verseN && containsRun(verseWords(v).map(foldWord), typedW))
+            return v.n;
+    }
+    return undefined;
+}
+export function clozeConfusionTarget(bank, ex, chosen) {
+    const verse = bank.find((v) => v.n === ex.verseN);
+    if (!verse)
+        return undefined;
+    const words = verseWords(verse);
+    const ownFolded = new Set(words.map(foldWord));
+    for (let k = 0; k < ex.hidden.length; k++) {
+        const pick = chosen[k];
+        if (pick === undefined || pick === words[ex.hidden[k]])
+            continue;
+        if (ownFolded.has(foldWord(pick)))
+            continue;
+        const owner = bank.find((v) => v.n !== ex.verseN && v.chapter === verse.chapter && verseWords(v).includes(pick));
+        if (owner)
+            return owner.n;
+    }
+    return undefined;
+}
 export function createEmptyVerseQuest(now = Date.now()) {
     return {
         xp: 0,
@@ -187,6 +228,7 @@ export function createEmptyVerseQuest(now = Date.now()) {
         goal: DEFAULT_DAILY_GOAL,
         daily: { day: localDayString(now), practiced: 0, newStarted: 0, xp: 0, goalMet: false },
         verses: {},
+        confusions: {},
         badges: [],
         bossWins: [],
         bestCombo: 0,
@@ -302,6 +344,9 @@ export function recordVerseAnswer(bank, progress0, verseN, level, result, combo,
     };
     if (meta)
         next = recordMetrics(next, String(level), meta, result.passed);
+    if (meta?.confusedWith !== undefined && !result.passed) {
+        next = { ...next, confusions: recordConfusion(next.confusions, `verse:${verseN}`, `verse:${meta.confusedWith}`) };
+    }
     const earned = newlyEarnedBadges(bank, next);
     if (earned.length > 0)
         next = { ...next, badges: [...next.badges, ...earned] };
@@ -389,14 +434,17 @@ export function buildDailySession(bank, progress0, now = Date.now(), options = {
     const fresh = pool.filter((v) => progress.verses[String(v.n)] === undefined).slice(0, Math.min(room, allowance));
     for (const v of fresh)
         items.push({ verseN: v.n, level: 1 });
-    return items;
+    return spreadConfusables(items, (it) => `verse:${it.verseN}`, progress.confusions);
 }
 export function isBossUnlocked(bank, progress, chapter) {
     return chapterStatus(bank, progress, chapter).stars >= 1;
 }
+function withAlternatingLevels(verses) {
+    return verses.map((v, i) => ({ verseN: v.n, level: (i % 2 === 0 ? 4 : 5) }));
+}
 export function buildBossSession(bank, progress, chapter, rng = Math.random) {
     const vs = chapterVerses(bank, chapter).filter((v) => (progress.verses[String(v.n)]?.level ?? 0) >= 1);
-    return pickDistinct(vs, BOSS_SIZE, rng).map((v, i) => ({ verseN: v.n, level: (i % 2 === 0 ? 4 : 5) }));
+    return withAlternatingLevels(spreadConfusables(pickDistinct(vs, BOSS_SIZE, rng), (v) => `verse:${v.n}`, progress.confusions));
 }
 export function bossVictory(correct, total) {
     return total > 0 && correct / total >= BOSS_PASS_RATIO;
@@ -452,7 +500,7 @@ export function checkpointReadiness(bank, progress, cp) {
 }
 export function buildCheckpointSession(bank, progress, cp, rng = Math.random) {
     const vs = checkpointVerses(bank, cp).filter((v) => (progress.verses[String(v.n)]?.level ?? 0) >= 3);
-    return pickDistinct(vs, BOSS_SIZE, rng).map((v, i) => ({ verseN: v.n, level: (i % 2 === 0 ? 4 : 5) }));
+    return withAlternatingLevels(spreadConfusables(pickDistinct(vs, BOSS_SIZE, rng), (v) => `verse:${v.n}`, progress.confusions));
 }
 export function recordCheckpointResult(progress, cp, correct, total, now = Date.now()) {
     const score = total === 0 ? 0 : correct / total;
@@ -511,6 +559,7 @@ export function sanitizeVerseQuest(raw, now = Date.now()) {
         timing: sanitizeTiming(o.timing),
         tetrads: sanitizeStates(o.tetrads, /^[A-Za-z0-9_]{1,24}:(top|right|bottom|left)$/),
         checkpoints: sanitizeCheckpoints(o.checkpoints),
+        confusions: sanitizeConfusionLog(o.confusions),
     };
 }
 function sanitizeCalibration(raw) {
@@ -594,6 +643,7 @@ export function mergeVerseQuest(newer, older) {
         timing: mergeTiming(newer.timing, older.timing),
         tetrads: mergeStates(newer.tetrads, older.tetrads),
         checkpoints: { ...older.checkpoints, ...newer.checkpoints },
+        confusions: mergeConfusionLogs(older.confusions, newer.confusions),
     };
 }
 function maxStat(a, b) {

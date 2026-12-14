@@ -1,6 +1,7 @@
 import { PARAMATTHA_TILES_170 } from "./synthesis-catalog.js";
 import type { ParamatthaTileSpec, TileEdgeSide } from "./synthesis-types.js";
 import { applyVerseOutcome, isDue, type ExerciseResult, type Rng } from "./verse-quest-engine.js";
+import { recordConfusion, spreadConfusables } from "./confusion-engine.js";
 import type { VerseQuestProgress, VerseState } from "./verse-quest-types.js";
 import type { AvataraLang } from "./types.js";
 
@@ -122,7 +123,13 @@ export function buildTetradSession(
       }
     }
   }
-  return ordered;
+  return spreadConfusables(ordered, (it) => it.key, progress.confusions);
+}
+
+/** Key of the criterion whose attribute text was chosen instead, for a wrong choice on the same side. */
+export function tetradKeyForText(item: TetradItem, lang: AvataraLang, text: string): string | undefined {
+  const hit = PARAMATTHA_TILES_170.find((t) => t.edges[item.side].attribute[lang] === text);
+  return hit ? tetradKey(hit.id, item.side) : undefined;
 }
 
 export function applyTetradOutcome(
@@ -130,10 +137,15 @@ export function applyTetradOutcome(
   item: TetradItem,
   level: number,
   result: ExerciseResult,
-  now: number
+  now: number,
+  confusedWith?: string
 ): VerseQuestProgress {
   const state = applyVerseOutcome(progress.tetrads[item.key], level as 1 | 2 | 3 | 4 | 5, result, now);
-  return { ...progress, tetrads: { ...progress.tetrads, [item.key]: state } };
+  const confusions =
+    confusedWith !== undefined && !result.passed
+      ? recordConfusion(progress.confusions, item.key, confusedWith)
+      : progress.confusions;
+  return { ...progress, tetrads: { ...progress.tetrads, [item.key]: state }, confusions };
 }
 
 export function countTetradMastered(progress: VerseQuestProgress): number {

@@ -1,7 +1,7 @@
-import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=2a347aa6";
-import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js?v=2a347aa6";
-import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=2a347aa6";
-import { mergeVerseQuest, sanitizeVerseQuest } from "./verse-quest-engine.js?v=2a347aa6";
+import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=e12f15bb";
+import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js?v=e12f15bb";
+import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=e12f15bb";
+import { mergeVerseQuest, sanitizeVerseQuest } from "./verse-quest-engine.js?v=e12f15bb";
 export const AVATARA_IDB_NAME = "abhidhammavatara-study-vault-v1";
 export const AVATARA_IDB_VERSION = 1;
 const AVATARA_IDB_STORE = "snapshots";
@@ -103,6 +103,19 @@ function sanitizeSynthesisProgress(raw) {
         ...(obj.challenge !== undefined ? { challenge: sanitizeChallengeStats(obj.challenge) } : {}),
     };
 }
+function legacyCardLevel(phase, intervalDays) {
+    if (phase !== "review")
+        return 0;
+    if (intervalDays >= 14)
+        return 5;
+    if (intervalDays >= 7)
+        return 4;
+    if (intervalDays >= 3)
+        return 3;
+    if (intervalDays >= 1)
+        return 2;
+    return 0;
+}
 function sanitizeCardState(id, raw) {
     if (!raw || typeof raw !== "object")
         return null;
@@ -113,6 +126,9 @@ function sanitizeCardState(id, raw) {
     return {
         cardId: typeof r.cardId === "string" && r.cardId ? r.cardId : id,
         phase,
+        level: typeof r.level === "number"
+            ? Math.min(5, Math.max(0, Math.floor(finiteNum(r.level, 0))))
+            : legacyCardLevel(phase, Math.max(0, finiteNum(r.intervalDays, 0))),
         intervalDays: Math.max(0, finiteNum(r.intervalDays, 0)),
         easeFactor: Math.max(1.3, finiteNum(r.easeFactor, 2.5)),
         reps: Math.max(0, Math.floor(finiteNum(r.reps, 0))),
@@ -274,6 +290,9 @@ function pickNewerCard(a, b) {
     }
     return a.reps >= b.reps ? a : b;
 }
+export function synthesisOf(snapshot) {
+    return snapshot.synthesis ?? createEmptySynthesisProgress();
+}
 export function mergeAvataraProgress(current, incoming) {
     const a = normalizeAvataraProgress(current);
     const b = normalizeAvataraProgress(incoming);
@@ -344,8 +363,8 @@ export function mergeAvataraProgress(current, incoming) {
         .sort((x, y) => y.playedAt - x.playedAt)
         .slice(0, MAX_RECENT_SESSIONS);
     const missedQueue = [...new Set([...a.game.missedQueue, ...b.game.missedQueue])].slice(0, MAX_MISSED_QUEUE);
-    const synthA = a.synthesis ?? createEmptySynthesisProgress();
-    const synthB = b.synthesis ?? createEmptySynthesisProgress();
+    const synthA = synthesisOf(a);
+    const synthB = synthesisOf(b);
     const newerPlaced = a.updatedAt >= b.updatedAt ? synthA.placedTiles : synthB.placedTiles;
     const mergedSynthesis = {
         placedTiles: newerPlaced.length > 0 ? newerPlaced : (synthA.placedTiles.length > 0 ? synthA.placedTiles : synthB.placedTiles),
@@ -485,11 +504,8 @@ function getSafeLocalStorage(injected) {
     if (injected)
         return injected;
     try {
-        if (typeof window !== "undefined" && window.localStorage && typeof window.localStorage.getItem === "function") {
+        if (typeof window !== "undefined" && window.localStorage) {
             return window.localStorage;
-        }
-        if (typeof localStorage !== "undefined" && typeof localStorage.getItem === "function") {
-            return localStorage;
         }
     }
     catch {

@@ -8,6 +8,7 @@ import {
   evaluateTetradType,
   tetradChoices,
   tetradKey,
+  tetradKeyForText,
   tetradModeFor,
   tetradTile,
   TETRAD_CHOOSE_LEVEL,
@@ -30,6 +31,7 @@ import {
   buildExercise,
   chapterStatus,
   evaluateCloze2,
+  clozeConfusionTarget,
   evaluateMeaning,
   evaluateTypedExercise,
   isBossUnlocked,
@@ -38,6 +40,7 @@ import {
   playerLevel,
   recordBossResult,
   recordVerseAnswer,
+  typedConfusionTarget,
   verseWords,
   wordsOf,
   type Cloze2Exercise,
@@ -635,7 +638,13 @@ export class AvataraVerseQuestView {
   private submitTetrad(result: ExerciseResult, chosenText: string | null, typed: string, level: number): void {
     const item = this.tetradItems[this.tetradIndex]!;
     const meta = { confidence: this.tetradConfidence, ms: Date.now() - this.tetradStartedAt };
-    this.progress = recordMetrics(applyTetradOutcome(this.progress, item, level, result, this.nowMs()), "tetrad", meta, result.passed);
+    const confusedWith = chosenText === null ? undefined : tetradKeyForText(item, this.lang, chosenText);
+    this.progress = recordMetrics(
+      applyTetradOutcome(this.progress, item, level, result, this.nowMs(), confusedWith),
+      "tetrad",
+      meta,
+      result.passed
+    );
     if (result.passed) this.tetradRight++;
     this.tetradAnswer = { result, chosenText, typed };
     this.callbacks.onUpdate(this.progress);
@@ -833,7 +842,7 @@ export class AvataraVerseQuestView {
       btn.addEventListener("click", () => {
         const n = Number(btn.dataset.vqMeaning);
         this.chosenMeaning = n;
-        this.submit(evaluateMeaning(ex as MeaningExercise, n), "");
+        this.submit(evaluateMeaning(ex as MeaningExercise, n), "", n);
       });
     });
     this.host.querySelectorAll<HTMLButtonElement>("[data-vq-opt]").forEach((btn) => {
@@ -850,14 +859,14 @@ export class AvataraVerseQuestView {
     });
     q("[data-vq-check]")?.addEventListener("click", () => {
       if (ex.level === 2) {
-        this.submit(evaluateCloze2(this.bank, ex, this.chosen), "");
+        this.submit(evaluateCloze2(this.bank, ex, this.chosen), "", clozeConfusionTarget(this.bank, ex, this.chosen));
         return;
       }
       const typed =
         ex.level === 3
           ? [...this.host.querySelectorAll<HTMLInputElement>("[data-vq-blank]")].map((i) => i.value).join(" ")
           : q<HTMLTextAreaElement>("[data-vq-typed]")!.value;
-      this.submit(evaluateTypedExercise(this.bank, ex as TypedExercise, typed), typed);
+      this.submit(evaluateTypedExercise(this.bank, ex as TypedExercise, typed), typed, typedConfusionTarget(this.bank, ex.verseN, typed));
     });
     this.host.querySelectorAll<HTMLInputElement>("[data-vq-blank]").forEach((inp) => {
       inp.addEventListener("keydown", (ev) => {
@@ -874,9 +883,13 @@ export class AvataraVerseQuestView {
     (q<HTMLElement>("[data-vq-blank]") ?? q<HTMLElement>("[data-vq-typed]"))?.focus();
   }
 
-  private submit(result: ExerciseResult, typed: string): void {
+  private submit(result: ExerciseResult, typed: string, confusedWith?: number): void {
     const item = this.session[this.index]!;
-    const meta = { confidence: this.confidence, ms: Date.now() - this.startedAt };
+    const meta = {
+      confidence: this.confidence,
+      ms: Date.now() - this.startedAt,
+      ...(confusedWith !== undefined ? { confusedWith } : {}),
+    };
     const out = recordVerseAnswer(this.bank, this.progress, item.verseN, item.level, result, this.combo, this.nowMs(), meta);
     this.progress = out.progress;
     this.combo = out.newCombo;
