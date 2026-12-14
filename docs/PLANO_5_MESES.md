@@ -112,7 +112,7 @@ A aba "Combinatória" (desafio, classificação rápida, 170 realidades) cobre o
 * **Cartões SRS no mesmo agendador da Missão.** Cada cartão agora tem um `level` na escada de 0 a 5. Mapeamento: 1 (de novo) falha no exercício 3; 2 (difícil) passa no 2; 3 (bom) passa no 4; 4 (fácil) passa no 5. Um cartão é dominado no nível 5 com intervalo de pelo menos 14 dias (antes: intervalo de 6 dias em fase de revisão). Cartões antigos sem `level` começam no nível 0.
 
 **Ainda falta (não implementado):**
-* **Cobertura dos módulos de interface do Estudo.** `game-view.ts`, `ui.ts`, `loader.ts`, `study-view.ts` e `game-engine.ts` ainda não estão em 100%. `storage.ts` e `study-engine.ts` estão em 100%.
+* **Cobertura dos módulos de interface do Estudo.** Em 100%: `storage.ts`, `study-engine.ts`, `loader.ts` e `game-engine.ts`. Ainda abaixo de 100%: `study-view.ts` (cerca de 78% das linhas), `ui.ts` (cerca de 68%) e `game-view.ts` (cerca de 55%). São telas com muitos fluxos de clique e de formulário; cada fluxo precisa de teste de DOM.
 * **Revisão do Pāli dos 1.416 versos** por quem conhece o tratado. A extração é automática; isto não se resolve no código. Verificações automáticas não substituem essa revisão.
 * **Firefox e WebKit** e **toque em aparelho real.** Neste ambiente os navegadores não baixam e não há aparelho. Na sua máquina: `npx playwright install firefox webkit` e depois `BROWSERS=all npm run test:browser`. As capturas de referência podem precisar de `--update-snapshots` no macOS.
 
