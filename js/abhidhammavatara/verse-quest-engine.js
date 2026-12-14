@@ -1,4 +1,4 @@
-import { localDayString } from "./study-engine.js?v=892762ab";
+import { localDayString } from "./study-engine.js?v=2a347aa6";
 const DAY_MS = 86_400_000;
 const RETRY_MS = 10 * 60_000;
 export const PASS_ACCURACY = 0.9;
@@ -192,6 +192,10 @@ export function createEmptyVerseQuest(now = Date.now()) {
         bestCombo: 0,
         totalAnswers: 0,
         totalCorrect: 0,
+        calibration: { sure: { n: 0, correct: 0 }, unsure: { n: 0, correct: 0 }, guess: { n: 0, correct: 0 } },
+        timing: {},
+        tetrads: {},
+        checkpoints: {},
     };
 }
 export function isMastered(state) {
@@ -261,7 +265,7 @@ function previousDay(now) {
     d.setDate(d.getDate() - 1);
     return localDayString(d.getTime());
 }
-export function recordVerseAnswer(bank, progress0, verseN, level, result, combo, now = Date.now()) {
+export function recordVerseAnswer(bank, progress0, verseN, level, result, combo, now = Date.now(), meta) {
     const progress = rolloverDaily(progress0, now);
     const key = String(verseN);
     const prev = progress.verses[key];
@@ -296,6 +300,8 @@ export function recordVerseAnswer(bank, progress0, verseN, level, result, combo,
         totalAnswers: progress.totalAnswers + 1,
         totalCorrect: progress.totalCorrect + (result.passed ? 1 : 0),
     };
+    if (meta)
+        next = recordMetrics(next, String(level), meta, result.passed);
     const earned = newlyEarnedBadges(bank, next);
     if (earned.length > 0)
         next = { ...next, badges: [...next.badges, ...earned] };
@@ -410,6 +416,49 @@ export function recordBossResult(bank, progress, chapter, correct, total) {
         next = { ...next, badges: [...next.badges, ...earned] };
     return { progress: next, won, newBadges: earned };
 }
+export function recordMetrics(progress, kind, meta, passed) {
+    const c = progress.calibration[meta.confidence];
+    const t = progress.timing[kind] ?? { n: 0, ms: 0 };
+    return {
+        ...progress,
+        calibration: {
+            ...progress.calibration,
+            [meta.confidence]: { n: c.n + 1, correct: c.correct + (passed ? 1 : 0) },
+        },
+        timing: { ...progress.timing, [kind]: { n: t.n + 1, ms: t.ms + Math.max(0, Math.round(meta.ms)) } },
+    };
+}
+export function sureErrorRate(progress) {
+    const sure = progress.calibration.sure;
+    return sure.n === 0 ? null : (sure.n - sure.correct) / sure.n;
+}
+export function meanSeconds(progress, kind) {
+    const t = progress.timing[kind];
+    return !t || t.n === 0 ? null : t.ms / t.n / 1000;
+}
+export const CHECKPOINTS = [
+    { id: "A", fromChapter: 1, toChapter: 13 },
+    { id: "B", fromChapter: 0, toChapter: 24 },
+];
+export const CHECKPOINT_PASS = 0.9;
+export const CHECKPOINT_READY = 0.9;
+export function checkpointVerses(bank, cp) {
+    return bank.filter((v) => v.chapter >= cp.fromChapter && v.chapter <= cp.toChapter);
+}
+export function checkpointReadiness(bank, progress, cp) {
+    const vs = checkpointVerses(bank, cp);
+    const reached = vs.filter((v) => (progress.verses[String(v.n)]?.level ?? 0) >= 3).length;
+    return { reached, total: vs.length, ready: vs.length > 0 && reached / vs.length >= CHECKPOINT_READY };
+}
+export function buildCheckpointSession(bank, progress, cp, rng = Math.random) {
+    const vs = checkpointVerses(bank, cp).filter((v) => (progress.verses[String(v.n)]?.level ?? 0) >= 3);
+    return pickDistinct(vs, BOSS_SIZE, rng).map((v, i) => ({ verseN: v.n, level: (i % 2 === 0 ? 4 : 5) }));
+}
+export function recordCheckpointResult(progress, cp, correct, total, now = Date.now()) {
+    const score = total === 0 ? 0 : correct / total;
+    const result = { passed: score >= CHECKPOINT_PASS, score, at: now };
+    return { progress: { ...progress, checkpoints: { ...progress.checkpoints, [cp.id]: result } }, result };
+}
 function int(v, max = Number.MAX_SAFE_INTEGER) {
     return typeof v === "number" && Number.isFinite(v) ? Math.min(max, Math.max(0, Math.floor(v))) : 0;
 }
@@ -458,7 +507,68 @@ export function sanitizeVerseQuest(raw, now = Date.now()) {
         bestCombo: int(o.bestCombo),
         totalAnswers: int(o.totalAnswers),
         totalCorrect: Math.min(int(o.totalCorrect), int(o.totalAnswers)),
+        calibration: sanitizeCalibration(o.calibration),
+        timing: sanitizeTiming(o.timing),
+        tetrads: sanitizeStates(o.tetrads, /^[A-Za-z0-9_]{1,24}:(top|right|bottom|left)$/),
+        checkpoints: sanitizeCheckpoints(o.checkpoints),
     };
+}
+function sanitizeCalibration(raw) {
+    const src = raw && typeof raw === "object" ? raw : {};
+    const one = (k) => {
+        const r = src[k] && typeof src[k] === "object" ? src[k] : {};
+        const n = int(r.n);
+        return { n, correct: Math.min(int(r.correct), n) };
+    };
+    return { sure: one("sure"), unsure: one("unsure"), guess: one("guess") };
+}
+function sanitizeTiming(raw) {
+    const out = {};
+    if (!raw || typeof raw !== "object")
+        return out;
+    for (const [k, v] of Object.entries(raw)) {
+        if (!/^(tetrad|[1-5])$/.test(k) || !v || typeof v !== "object")
+            continue;
+        const r = v;
+        out[k] = { n: int(r.n), ms: int(r.ms) };
+    }
+    return out;
+}
+function sanitizeStates(raw, keyOk) {
+    const out = {};
+    if (!raw || typeof raw !== "object")
+        return out;
+    for (const [k, v] of Object.entries(raw)) {
+        if (!keyOk.test(k) || !v || typeof v !== "object")
+            continue;
+        const s = v;
+        const attempts = int(s.attempts);
+        out[k] = {
+            level: int(s.level, 5),
+            intervalDays: int(s.intervalDays, MAX_INTERVAL_DAYS),
+            dueAt: int(s.dueAt),
+            lapses: int(s.lapses),
+            attempts,
+            correct: Math.min(int(s.correct), attempts),
+            lastAt: int(s.lastAt),
+        };
+    }
+    return out;
+}
+function sanitizeCheckpoints(raw) {
+    const out = {};
+    if (!raw || typeof raw !== "object")
+        return out;
+    for (const [k, v] of Object.entries(raw)) {
+        if (k !== "A" && k !== "B")
+            continue;
+        if (!v || typeof v !== "object")
+            continue;
+        const r = v;
+        const score = typeof r.score === "number" && Number.isFinite(r.score) ? Math.min(1, Math.max(0, r.score)) : 0;
+        out[k] = { passed: r.passed === true, score, at: int(r.at) };
+    }
+    return out;
 }
 export function mergeVerseQuest(newer, older) {
     const verses = { ...older.verses };
@@ -476,6 +586,33 @@ export function mergeVerseQuest(newer, older) {
         bestCombo: Math.max(newer.bestCombo, older.bestCombo),
         totalAnswers: Math.max(newer.totalAnswers, older.totalAnswers),
         totalCorrect: Math.max(newer.totalCorrect, older.totalCorrect),
+        calibration: {
+            sure: maxStat(newer.calibration.sure, older.calibration.sure),
+            unsure: maxStat(newer.calibration.unsure, older.calibration.unsure),
+            guess: maxStat(newer.calibration.guess, older.calibration.guess),
+        },
+        timing: mergeTiming(newer.timing, older.timing),
+        tetrads: mergeStates(newer.tetrads, older.tetrads),
+        checkpoints: { ...older.checkpoints, ...newer.checkpoints },
     };
+}
+function maxStat(a, b) {
+    return a.n >= b.n ? a : b;
+}
+function mergeTiming(a, b) {
+    const out = { ...b };
+    for (const [k, v] of Object.entries(a)) {
+        const o = out[k];
+        out[k] = !o || v.n >= o.n ? v : o;
+    }
+    return out;
+}
+function mergeStates(a, b) {
+    const out = { ...b };
+    for (const [k, v] of Object.entries(a)) {
+        const o = out[k];
+        out[k] = !o || v.lastAt >= o.lastAt ? v : o;
+    }
+    return out;
 }
 //# sourceMappingURL=verse-quest-engine.js.map

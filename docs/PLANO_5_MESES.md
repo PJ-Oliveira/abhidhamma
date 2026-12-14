@@ -97,9 +97,17 @@ por `scripts/build_verse_bank.py` → `data/srs/abhidhammavatara_verses.json`) s
 **Como usar no plano:** a meta diária (12 versos novos) corresponde ao ritmo da §3; ajuste a meta por semana (semanas pesadas ≈ 16–20).
 A aba "Combinatória" (desafio, classificação rápida, 170 realidades) cobre o bloco de **análise** do dia.
 
-**Ainda falta (não implementado):** recall dos 4 critérios das 170 realidades como jogo próprio com agendamento; confiança + tempo de resposta
-por resposta; fila intercalada por pares confundíveis; painel de provas/checkpoints (§5); ligação dos cartões SRS (96) ao mesmo agendador;
-revisão dos 1.416 textos Pāli por quem conhece o tratado (a extração é automática a partir do texto do projeto).
+**Adicionado depois (implementado):**
+* **Confiança antes de responder** (certeza / não tenho certeza / chute). Erro com certeza mostra aviso de hipercorreção e volta logo. O painel da home mostra a taxa de erros com certeza.
+* **Tempo de resposta** por tipo de exercício (1–5 e 4 critérios). Mostrado como média em segundos; é a medida de fluência.
+* **Recall dos 4 critérios das 170 realidades** (aba Versos, seção "Quatro critérios"): 680 itens, cada um com escolha (aprender) e depois digitação do termo em Pāli; mesmo agendamento dos versos.
+* **Checkpoints A (capítulos 1–13) e B (tratado completo):** liberados quando 90% da faixa está no exercício 3 ou acima; a prova tem 10 questões e passa com 90%. O resultado fica salvo.
+
+**Ainda falta (não implementado):**
+* **Revisão do Pāli dos 1.416 versos** por quem conhece o tratado. A extração é automática; isto não se resolve no código.
+* **Fila intercalada por pares confundíveis** (precisa de um registro de confusões; não feito).
+* **Ligação dos 96 cartões SRS ao mesmo agendador** (não feito; hoje os cartões e a Missão usam agendadores separados).
+* **Firefox e WebKit** e **toque em aparelho real** (ambiente sem acesso a esses navegadores e aparelhos).
 
 ## 7. Limites honestos
 

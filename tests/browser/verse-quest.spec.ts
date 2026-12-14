@@ -178,3 +178,35 @@ test.describe("verse quest — playing", () => {
     await expect(page.locator("[data-vq-summary-score]")).toHaveText("3 of 3 correct");
   });
 });
+
+test.describe("verse quest — calibration, four criteria, checkpoints", () => {
+  test.use({ viewport: { width: 1366, height: 768 } });
+
+  test("confidence buttons, four-criteria session by choice, checkpoint locked on a fresh learner", async ({ page }) => {
+    await openQuest(page, "en");
+    await expect(page.locator("[data-vq-checkpoint='A']")).toBeDisabled();
+    await expect(page.locator("[data-vq-checkpoint='B']")).toBeDisabled();
+    await page.locator("[data-vq-start]").click();
+    await page.locator('[data-vq-conf="sure"]').click();
+    await expect(page.locator('[data-vq-conf="sure"]')).toHaveAttribute("aria-pressed", "true");
+    await expect(page.locator('[data-vq-conf="unsure"]')).toHaveAttribute("aria-pressed", "false");
+    await page.locator("[data-vq-meaning]").first().click();
+    await expect(page.locator("[data-vq-feedback]")).toBeVisible();
+    await expect(page.locator("[data-vq-conf]")).toHaveCount(0);
+    await page.locator("[data-vq-next]").click();
+    await page.reload();
+    await page.waitForSelector("[data-vq-tetrad]");
+    await page.locator("[data-vq-tetrad]").click();
+    await expect(page.locator("[data-tt-choice]")).toHaveCount(4);
+    await page.locator("[data-tt-choice]").first().click();
+    await expect(page.locator("[data-tt-feedback]")).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+  });
+
+  test("axe on the four-criteria screen (pt)", async ({ page }) => {
+    await openQuest(page, "pt");
+    await page.locator("[data-vq-tetrad]").click();
+    const res = await new AxeBuilder({ page }).include(".av-vq").withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
+    expect(res.violations.filter((v) => v.impact === "serious" || v.impact === "critical").map((v) => `${v.id}: ${v.help}`)).toEqual([]);
+  });
+});

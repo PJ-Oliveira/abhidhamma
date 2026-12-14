@@ -1,14 +1,14 @@
-import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=892762ab";
-import { AvataraGameView } from "./game-view.js?v=892762ab";
-import { getAvataraStrings } from "./i18n.js?v=892762ab";
-import { avataraDatasetLoader } from "./loader.js?v=892762ab";
-import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=892762ab";
-import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=892762ab";
-import { AvataraStudyView } from "./study-view.js?v=892762ab";
-import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=892762ab";
-import { AvataraSynthesisView } from "./synthesis-view.js?v=892762ab";
-import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js?v=892762ab";
-import { AvataraVerseQuestView } from "./verse-quest-view.js?v=892762ab";
+import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=2a347aa6";
+import { AvataraGameView } from "./game-view.js?v=2a347aa6";
+import { getAvataraStrings } from "./i18n.js?v=2a347aa6";
+import { avataraDatasetLoader } from "./loader.js?v=2a347aa6";
+import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=2a347aa6";
+import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=2a347aa6";
+import { AvataraStudyView } from "./study-view.js?v=2a347aa6";
+import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=2a347aa6";
+import { AvataraSynthesisView } from "./synthesis-view.js?v=2a347aa6";
+import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js?v=2a347aa6";
+import { AvataraVerseQuestView } from "./verse-quest-view.js?v=2a347aa6";
 function esc(s) {
     if (!s)
         return "";
