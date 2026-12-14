@@ -959,6 +959,8 @@ async function cacheAllForOffline(btn: HTMLButtonElement): Promise<void> {
       './js/abhidhammavatara/synthesis-catalog-dhammas.js',
       './js/abhidhammavatara/synthesis-catalog.js',
       './js/abhidhammavatara/synthesis-engine.js',
+      './js/abhidhammavatara/synthesis-challenge.js',
+      './js/abhidhammavatara/synthesis-challenge-view.js',
       './js/abhidhammavatara/synthesis-view.js',
       './js/abhidhammavatara/ui.js',
     ];
