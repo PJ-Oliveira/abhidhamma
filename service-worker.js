@@ -20,6 +20,7 @@ const CORE_ASSETS = [
   './data/srs/abhidhamma_cards.json',
   './data/srs/vocabulary.json',
   './data/srs/abhidhammavatara_dataset.json',
+  './data/srs/abhidhammavatara_verses.json',
   './data/dossiers/sukkhavipassaka.html',
   './js/app.js',
   './js/dictionary.js',
@@ -79,6 +80,9 @@ const CORE_ASSETS = [
   './js/abhidhammavatara/synthesis-engine.js',
   './js/abhidhammavatara/synthesis-challenge.js',
   './js/abhidhammavatara/synthesis-challenge-view.js',
+  './js/abhidhammavatara/verse-quest-engine.js',
+  './js/abhidhammavatara/verse-quest-types.js',
+  './js/abhidhammavatara/verse-quest-view.js',
   './js/abhidhammavatara/synthesis-view.js',
   './js/abhidhammavatara/ui.js',
 ];

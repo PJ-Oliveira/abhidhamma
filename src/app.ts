@@ -903,6 +903,7 @@ async function cacheAllForOffline(btn: HTMLButtonElement): Promise<void> {
       './data/srs/abhidhamma_cards.json',
       './data/srs/vocabulary.json',
       './data/srs/abhidhammavatara_dataset.json',
+      './data/srs/abhidhammavatara_verses.json',
       './data/dossiers/sukkhavipassaka.html',
       './js/app.js',
       './js/dictionary.js',
@@ -961,6 +962,9 @@ async function cacheAllForOffline(btn: HTMLButtonElement): Promise<void> {
       './js/abhidhammavatara/synthesis-engine.js',
       './js/abhidhammavatara/synthesis-challenge.js',
       './js/abhidhammavatara/synthesis-challenge-view.js',
+      './js/abhidhammavatara/verse-quest-engine.js',
+      './js/abhidhammavatara/verse-quest-types.js',
+      './js/abhidhammavatara/verse-quest-view.js',
       './js/abhidhammavatara/synthesis-view.js',
       './js/abhidhammavatara/ui.js',
     ];
@@ -1281,7 +1285,7 @@ function parseHash(): Route | null {
     const sub = parts[1];
     parts.shift();
     panel = "study-abhidhammavatara";
-    if (sub === "game" || sub === "study" || sub === "synthesis") {
+    if (sub === "game" || sub === "study" || sub === "synthesis" || sub === "quest") {
       parts.shift();
       avataraTab = sub;
     }
