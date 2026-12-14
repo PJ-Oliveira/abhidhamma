@@ -1,7 +1,7 @@
-import { t } from "./i18n.js?v=10e040af";
-import { settings } from "./state.js?v=10e040af";
-import { createLogger } from "./logger.js?v=10e040af";
-import { makeActivatable } from "./a11y.js?v=10e040af";
+import { t } from "./i18n.js?v=a16ac678";
+import { settings } from "./state.js?v=a16ac678";
+import { createLogger } from "./logger.js?v=a16ac678";
+import { makeActivatable } from "./a11y.js?v=a16ac678";
 const log = createLogger("search");
 const MAX_RESULTS = 50;
 let shardManifest = null;
