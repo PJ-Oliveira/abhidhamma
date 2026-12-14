@@ -1,5 +1,6 @@
-import { PARAMATTHA_TILES_170 } from "./synthesis-catalog.js?v=2a347aa6";
-import { applyVerseOutcome, isDue } from "./verse-quest-engine.js?v=2a347aa6";
+import { PARAMATTHA_TILES_170 } from "./synthesis-catalog.js?v=e12f15bb";
+import { applyVerseOutcome, isDue } from "./verse-quest-engine.js?v=e12f15bb";
+import { recordConfusion, spreadConfusables } from "./confusion-engine.js?v=e12f15bb";
 export const TETRAD_SIDES = ["top", "right", "bottom", "left"];
 export const TETRAD_LABELS = {
     top: { pt: "Característica (lakkhaṇa)", en: "Characteristic (lakkhaṇa)", es: "Característica (lakkhaṇa)" },
@@ -89,11 +90,18 @@ export function buildTetradSession(progress, now, size = TETRAD_SESSION, rng = M
             }
         }
     }
-    return ordered;
+    return spreadConfusables(ordered, (it) => it.key, progress.confusions);
 }
-export function applyTetradOutcome(progress, item, level, result, now) {
+export function tetradKeyForText(item, lang, text) {
+    const hit = PARAMATTHA_TILES_170.find((t) => t.edges[item.side].attribute[lang] === text);
+    return hit ? tetradKey(hit.id, item.side) : undefined;
+}
+export function applyTetradOutcome(progress, item, level, result, now, confusedWith) {
     const state = applyVerseOutcome(progress.tetrads[item.key], level, result, now);
-    return { ...progress, tetrads: { ...progress.tetrads, [item.key]: state } };
+    const confusions = confusedWith !== undefined && !result.passed
+        ? recordConfusion(progress.confusions, item.key, confusedWith)
+        : progress.confusions;
+    return { ...progress, tetrads: { ...progress.tetrads, [item.key]: state }, confusions };
 }
 export function countTetradMastered(progress) {
     return Object.values(progress.tetrads).filter(tetradMastered).length;

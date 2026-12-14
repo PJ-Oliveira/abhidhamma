@@ -173,7 +173,10 @@ export type AvataraCardPhase = "new" | "learning" | "review" | "relearning";
 export interface AvataraSrsCardState {
   readonly cardId: string;
   readonly phase: AvataraCardPhase;
+  /** Exercise level on the shared ladder (0–5), the same scheduler used by the verse quest. */
+  readonly level: number;
   readonly intervalDays: number;
+  /** Kept for data compatibility; the ladder decides the interval now. */
   readonly easeFactor: number;
   readonly reps: number;
   readonly lapses: number;
