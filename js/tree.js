@@ -1,7 +1,7 @@
-import { t } from "./i18n.js?v=2a347aa6";
-import { settings } from "./state.js?v=2a347aa6";
-import { DOSSIERS } from "./dossier.js?v=2a347aa6";
-import { makeActivatable } from "./a11y.js?v=2a347aa6";
+import { t } from "./i18n.js?v=c1136b3e";
+import { settings } from "./state.js?v=c1136b3e";
+import { DOSSIERS } from "./dossier.js?v=c1136b3e";
+import { makeActivatable } from "./a11y.js?v=c1136b3e";
 const GROUP_ORDER = ["abhidhamma", "outros", "visuddhimagga", "comentarios"];
 export function renderTree(manifest, container, onSelect, onSelectDossier) {
     container.innerHTML = "";

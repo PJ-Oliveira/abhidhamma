@@ -8,6 +8,7 @@ import {
   evaluateTetradType,
   tetradChoices,
   tetradKey,
+  tetradKeyForText,
   tetradModeFor,
   tetradTile,
   TETRAD_CHOOSE_LEVEL,
@@ -635,7 +636,13 @@ export class AvataraVerseQuestView {
   private submitTetrad(result: ExerciseResult, chosenText: string | null, typed: string, level: number): void {
     const item = this.tetradItems[this.tetradIndex]!;
     const meta = { confidence: this.tetradConfidence, ms: Date.now() - this.tetradStartedAt };
-    this.progress = recordMetrics(applyTetradOutcome(this.progress, item, level, result, this.nowMs()), "tetrad", meta, result.passed);
+    const confusedWith = chosenText === null ? undefined : tetradKeyForText(item, this.lang, chosenText);
+    this.progress = recordMetrics(
+      applyTetradOutcome(this.progress, item, level, result, this.nowMs(), confusedWith),
+      "tetrad",
+      meta,
+      result.passed
+    );
     if (result.passed) this.tetradRight++;
     this.tetradAnswer = { result, chosenText, typed };
     this.callbacks.onUpdate(this.progress);
@@ -833,7 +840,7 @@ export class AvataraVerseQuestView {
       btn.addEventListener("click", () => {
         const n = Number(btn.dataset.vqMeaning);
         this.chosenMeaning = n;
-        this.submit(evaluateMeaning(ex as MeaningExercise, n), "");
+        this.submit(evaluateMeaning(ex as MeaningExercise, n), "", n);
       });
     });
     this.host.querySelectorAll<HTMLButtonElement>("[data-vq-opt]").forEach((btn) => {
@@ -874,9 +881,13 @@ export class AvataraVerseQuestView {
     (q<HTMLElement>("[data-vq-blank]") ?? q<HTMLElement>("[data-vq-typed]"))?.focus();
   }
 
-  private submit(result: ExerciseResult, typed: string): void {
+  private submit(result: ExerciseResult, typed: string, chosenVerseN?: number): void {
     const item = this.session[this.index]!;
-    const meta = { confidence: this.confidence, ms: Date.now() - this.startedAt };
+    const meta = {
+      confidence: this.confidence,
+      ms: Date.now() - this.startedAt,
+      ...(chosenVerseN !== undefined ? { confusedWith: chosenVerseN } : {}),
+    };
     const out = recordVerseAnswer(this.bank, this.progress, item.verseN, item.level, result, this.combo, this.nowMs(), meta);
     this.progress = out.progress;
     this.combo = out.newCombo;

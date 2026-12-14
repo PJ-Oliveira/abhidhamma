@@ -1,6 +1,6 @@
-import { localDayString } from "./study-engine.js?v=2a347aa6";
-import { allTetradItems, applyTetradOutcome, buildTetradSession, countTetradMastered, evaluateTetradChoose, evaluateTetradType, tetradChoices, tetradKey, tetradModeFor, tetradTile, TETRAD_CHOOSE_LEVEL, TETRAD_LABELS, TETRAD_TYPE_LEVEL, } from "./tetrad-engine.js?v=2a347aa6";
-import { CHECKPOINTS, buildCheckpointSession, checkpointReadiness, meanSeconds, recordCheckpointResult, recordMetrics, sureErrorRate, buildBossSession, buildDailySession, buildExercise, chapterStatus, evaluateCloze2, evaluateMeaning, evaluateTypedExercise, isBossUnlocked, isDue, masteredCount, playerLevel, recordBossResult, recordVerseAnswer, verseWords, wordsOf, } from "./verse-quest-engine.js?v=2a347aa6";
+import { localDayString } from "./study-engine.js?v=c1136b3e";
+import { allTetradItems, applyTetradOutcome, buildTetradSession, countTetradMastered, evaluateTetradChoose, evaluateTetradType, tetradChoices, tetradKey, tetradKeyForText, tetradModeFor, tetradTile, TETRAD_CHOOSE_LEVEL, TETRAD_LABELS, TETRAD_TYPE_LEVEL, } from "./tetrad-engine.js?v=c1136b3e";
+import { CHECKPOINTS, buildCheckpointSession, checkpointReadiness, meanSeconds, recordCheckpointResult, recordMetrics, sureErrorRate, buildBossSession, buildDailySession, buildExercise, chapterStatus, evaluateCloze2, evaluateMeaning, evaluateTypedExercise, isBossUnlocked, isDue, masteredCount, playerLevel, recordBossResult, recordVerseAnswer, verseWords, wordsOf, } from "./verse-quest-engine.js?v=c1136b3e";
 const BADGE_EMOJI = {
     first_verse: "🌱", mastered_10: "📿", mastered_100: "📚", mastered_500: "🏛️", mastered_all: "👑",
     streak_7: "🔥", streak_30: "🌋", streak_100: "☀️", combo_10: "⚡", boss_first: "🛡️", boss_all: "🏆",
@@ -452,7 +452,8 @@ export class AvataraVerseQuestView {
     submitTetrad(result, chosenText, typed, level) {
         const item = this.tetradItems[this.tetradIndex];
         const meta = { confidence: this.tetradConfidence, ms: Date.now() - this.tetradStartedAt };
-        this.progress = recordMetrics(applyTetradOutcome(this.progress, item, level, result, this.nowMs()), "tetrad", meta, result.passed);
+        const confusedWith = chosenText === null ? undefined : tetradKeyForText(item, this.lang, chosenText);
+        this.progress = recordMetrics(applyTetradOutcome(this.progress, item, level, result, this.nowMs(), confusedWith), "tetrad", meta, result.passed);
         if (result.passed)
             this.tetradRight++;
         this.tetradAnswer = { result, chosenText, typed };
@@ -638,7 +639,7 @@ export class AvataraVerseQuestView {
             btn.addEventListener("click", () => {
                 const n = Number(btn.dataset.vqMeaning);
                 this.chosenMeaning = n;
-                this.submit(evaluateMeaning(ex, n), "");
+                this.submit(evaluateMeaning(ex, n), "", n);
             });
         });
         this.host.querySelectorAll("[data-vq-opt]").forEach((btn) => {
@@ -678,9 +679,13 @@ export class AvataraVerseQuestView {
         q("[data-vq-next]")?.addEventListener("click", () => this.advance());
         (q("[data-vq-blank]") ?? q("[data-vq-typed]"))?.focus();
     }
-    submit(result, typed) {
+    submit(result, typed, chosenVerseN) {
         const item = this.session[this.index];
-        const meta = { confidence: this.confidence, ms: Date.now() - this.startedAt };
+        const meta = {
+            confidence: this.confidence,
+            ms: Date.now() - this.startedAt,
+            ...(chosenVerseN !== undefined ? { confusedWith: chosenVerseN } : {}),
+        };
         const out = recordVerseAnswer(this.bank, this.progress, item.verseN, item.level, result, this.combo, this.nowMs(), meta);
         this.progress = out.progress;
         this.combo = out.newCombo;

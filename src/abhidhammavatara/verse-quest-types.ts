@@ -53,6 +53,8 @@ export interface VerseQuestProgress {
   readonly tetrads: Readonly<Record<string, VerseState>>;
   /** Result of each checkpoint test, keyed by checkpoint id. */
   readonly checkpoints: Readonly<Record<string, CheckpointResult>>;
+  /** Wrong choices counted per unordered pair of items ("verse:12|verse:40"). */
+  readonly confusions: Readonly<Record<string, number>>;
 }
 
 export type ConfidenceLevel = "sure" | "unsure" | "guess";
