@@ -1,5 +1,5 @@
-import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=a16ac678";
-import { evaluateConcomitance, evaluatePair, generateConcomitanceChallenge, generatePairChallenge, } from "./synthesis-challenge.js?v=a16ac678";
+import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=34534161";
+import { evaluateConcomitance, evaluatePair, generateConcomitanceChallenge, generatePairChallenge, } from "./synthesis-challenge.js?v=34534161";
 const COPY = {
     pt: {
         kindConcomitance: "Concomitância (sampayoga)",

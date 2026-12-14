@@ -74,7 +74,7 @@ describe('buildPrintHtml', () => {
 
   it('author falls back from work id -> group -> default tradition', () => {
     const a = (w?: string, g?: string) => buildPrintHtml(SEGS, 'W', 'en', '', new Map(), w, g).match(/<meta name="author" content="([^"]*)"/)![1];
-    expect(a('path-without-ownership', 'comentarios')).toBe('Rob Kirkpatrick');
+    expect(a('path-without-ownership', 'comentarios')).toBe('Robert Kirkpatrick');
     expect(a('lessons-in-abhidhamma')).toBe('Bhikkhu Subhūti');
     expect(a('dhamma-now', 'x')).toBe('Sarah Procter Abbott');
     expect(a('unknown-work', 'abhidhamma')).toBe('Tipiṭaka (Chaṭṭha Saṅgāyana) · Ācariya Buddhaghosa · Ācariya Dhammapāla');
