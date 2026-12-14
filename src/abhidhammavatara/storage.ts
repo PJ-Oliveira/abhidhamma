@@ -134,6 +134,19 @@ function sanitizeSynthesisProgress(raw: unknown): AvataraSynthesisProgress {
   };
 }
 
+/**
+ * Cards saved before the shared ladder have no `level`. A card in review keeps its
+ * place by interval: 14+ days → level 5, 7+ → 4, 3+ → 3, 1+ → 2. Other phases start at 0.
+ */
+function legacyCardLevel(phase: AvataraCardPhase, intervalDays: number): number {
+  if (phase !== "review") return 0;
+  if (intervalDays >= 14) return 5;
+  if (intervalDays >= 7) return 4;
+  if (intervalDays >= 3) return 3;
+  if (intervalDays >= 1) return 2;
+  return 0;
+}
+
 function sanitizeCardState(id: string, raw: unknown): AvataraSrsCardState | null {
   if (!raw || typeof raw !== "object") return null;
   const r = raw as Record<string, unknown>;
@@ -143,7 +156,9 @@ function sanitizeCardState(id: string, raw: unknown): AvataraSrsCardState | null
   return {
     cardId: typeof r.cardId === "string" && r.cardId ? r.cardId : id,
     phase,
-    level: Math.min(5, Math.max(0, Math.floor(finiteNum(r.level, 0)))),
+    level: typeof r.level === "number"
+      ? Math.min(5, Math.max(0, Math.floor(finiteNum(r.level, 0))))
+      : legacyCardLevel(phase, Math.max(0, finiteNum(r.intervalDays, 0))),
     intervalDays: Math.max(0, finiteNum(r.intervalDays, 0)),
     easeFactor: Math.max(1.3, finiteNum(r.easeFactor, 2.5)),
     reps: Math.max(0, Math.floor(finiteNum(r.reps, 0))),

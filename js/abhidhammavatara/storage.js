@@ -1,7 +1,7 @@
-import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=c1136b3e";
-import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js?v=c1136b3e";
-import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=c1136b3e";
-import { mergeVerseQuest, sanitizeVerseQuest } from "./verse-quest-engine.js?v=c1136b3e";
+import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=b34095a6";
+import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js?v=b34095a6";
+import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=b34095a6";
+import { mergeVerseQuest, sanitizeVerseQuest } from "./verse-quest-engine.js?v=b34095a6";
 export const AVATARA_IDB_NAME = "abhidhammavatara-study-vault-v1";
 export const AVATARA_IDB_VERSION = 1;
 const AVATARA_IDB_STORE = "snapshots";
@@ -103,6 +103,19 @@ function sanitizeSynthesisProgress(raw) {
         ...(obj.challenge !== undefined ? { challenge: sanitizeChallengeStats(obj.challenge) } : {}),
     };
 }
+function legacyCardLevel(phase, intervalDays) {
+    if (phase !== "review")
+        return 0;
+    if (intervalDays >= 14)
+        return 5;
+    if (intervalDays >= 7)
+        return 4;
+    if (intervalDays >= 3)
+        return 3;
+    if (intervalDays >= 1)
+        return 2;
+    return 0;
+}
 function sanitizeCardState(id, raw) {
     if (!raw || typeof raw !== "object")
         return null;
@@ -113,7 +126,9 @@ function sanitizeCardState(id, raw) {
     return {
         cardId: typeof r.cardId === "string" && r.cardId ? r.cardId : id,
         phase,
-        level: Math.min(5, Math.max(0, Math.floor(finiteNum(r.level, 0)))),
+        level: typeof r.level === "number"
+            ? Math.min(5, Math.max(0, Math.floor(finiteNum(r.level, 0))))
+            : legacyCardLevel(phase, Math.max(0, finiteNum(r.intervalDays, 0))),
         intervalDays: Math.max(0, finiteNum(r.intervalDays, 0)),
         easeFactor: Math.max(1.3, finiteNum(r.easeFactor, 2.5)),
         reps: Math.max(0, Math.floor(finiteNum(r.reps, 0))),
