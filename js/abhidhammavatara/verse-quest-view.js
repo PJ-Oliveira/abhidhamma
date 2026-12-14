@@ -1,6 +1,6 @@
-import { localDayString } from "./study-engine.js?v=c1136b3e";
-import { allTetradItems, applyTetradOutcome, buildTetradSession, countTetradMastered, evaluateTetradChoose, evaluateTetradType, tetradChoices, tetradKey, tetradKeyForText, tetradModeFor, tetradTile, TETRAD_CHOOSE_LEVEL, TETRAD_LABELS, TETRAD_TYPE_LEVEL, } from "./tetrad-engine.js?v=c1136b3e";
-import { CHECKPOINTS, buildCheckpointSession, checkpointReadiness, meanSeconds, recordCheckpointResult, recordMetrics, sureErrorRate, buildBossSession, buildDailySession, buildExercise, chapterStatus, evaluateCloze2, evaluateMeaning, evaluateTypedExercise, isBossUnlocked, isDue, masteredCount, playerLevel, recordBossResult, recordVerseAnswer, verseWords, wordsOf, } from "./verse-quest-engine.js?v=c1136b3e";
+import { localDayString } from "./study-engine.js?v=b34095a6";
+import { allTetradItems, applyTetradOutcome, buildTetradSession, countTetradMastered, evaluateTetradChoose, evaluateTetradType, tetradChoices, tetradKey, tetradKeyForText, tetradModeFor, tetradTile, TETRAD_CHOOSE_LEVEL, TETRAD_LABELS, TETRAD_TYPE_LEVEL, } from "./tetrad-engine.js?v=b34095a6";
+import { CHECKPOINTS, buildCheckpointSession, checkpointReadiness, meanSeconds, recordCheckpointResult, recordMetrics, sureErrorRate, buildBossSession, buildDailySession, buildExercise, chapterStatus, evaluateCloze2, evaluateMeaning, evaluateTypedExercise, isBossUnlocked, isDue, masteredCount, playerLevel, recordBossResult, recordVerseAnswer, verseWords, wordsOf, } from "./verse-quest-engine.js?v=b34095a6";
 const BADGE_EMOJI = {
     first_verse: "🌱", mastered_10: "📿", mastered_100: "📚", mastered_500: "🏛️", mastered_all: "👑",
     streak_7: "🔥", streak_30: "🌋", streak_100: "☀️", combo_10: "⚡", boss_first: "🛡️", boss_all: "🏆",
