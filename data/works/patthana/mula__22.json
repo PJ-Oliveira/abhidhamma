@@ -15,7 +15,7 @@
     "pali": "Pariyāpannaṃ kusalaṃ dhammaṃ paṭicca pariyāpanno kusalo dhammo uppajjati hetupaccayā. (1)",
     "en": "85. In dependence on an included wholesome state, an included wholesome state arises by root condition. (1)",
     "pt": "85. Em dependência de um dhamma kusala incluído, surge um dhamma kusala incluído por condição de causa. (1)",
-    "es": "85.  Dependiendo de un dhamma benéfico incluido [en la existencia], surge un dhamma benéfico incluido [en la existencia] por la condición de causa. (1)"
+    "es": "85.  Dependiendo de un dhamma kusala incluido [en la existencia], surge un dhamma kusala incluido [en la existencia] por la condición de causa. (1)"
   },
   {
     "id": 5366,
@@ -24,7 +24,7 @@
     "pali": "Apariyāpannaṃ kusalaṃ dhammaṃ paṭicca apariyāpanno kusalo dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "In dependence on an unincluded wholesome state, an unincluded wholesome state arises by root condition. (1) (In brief.)",
     "pt": "Em dependência de um dhamma kusala não-incluído, surge um dhamma kusala não-incluído por condição de causa. (1) (Resumo.)",
-    "es": "Dependiendo de un dhamma benéfico no incluido [en la existencia], surge un dhamma benéfico no incluido [en la existencia] por la condición de causa. (1) (Resumido)."
+    "es": "Dependiendo de un dhamma kusala no incluido [en la existencia], surge un dhamma kusala no incluido [en la existencia] por la condición de causa. (1) (Resumido)."
   },
   {
     "id": 5367,
@@ -32,8 +32,8 @@
     "paranum": "86",
     "pali": "Hetuyā dve, ārammaṇe dve…pe… avigate dve (saṃkhittaṃ. Lokiyadukakusalasadisaṃ. Sahajātavāropi…pe… pañhāvāropi vitthāretabbā).",
     "en": "86. By root condition, two; by object condition, two …pe… by non-disappearance condition, two. (In brief. Similar to the wholesome permutations of the Worldly Dyad. The Conascence Section …pe… and the Question Section should be elaborated.)",
-    "pt": "86. Com causa, dois; com objeto, dois... etc... com não-desaparecimento, dois (resumo. Semelhante à díade do mundano com os dhammas benéficos. O método de co-nascimento também... etc... o método de questionamento também deve ser detalhado).",
-    "es": "86.  Dos por causa, dos por objeto... [abreviado]... dos por no-desaparición (resumido. Similar al par de lo mundano y el triple de lo benéfico. El capítulo de coexistencia... [abreviado]... el capítulo de las preguntas también debe ser detallado)."
+    "pt": "86. Com causa, dois; com objeto, dois... etc... com não-desaparecimento, dois (resumo. Semelhante à díade do mundano com os dhammas kusala. O método de co-nascimento também... etc... o método de questionamento também deve ser detalhado).",
+    "es": "86.  Dos por causa, dos por objeto... [abreviado]... dos por no-desaparición (resumido. Similar al par de lo mundano y el triple de lo kusala. El capítulo de coexistencia... [abreviado]... el capítulo de las preguntas también debe ser detallado)."
   },
   {
     "id": 5368,
@@ -42,7 +42,7 @@
     "pali": "Pariyāpannaṃ akusalaṃ dhammaṃ paṭicca pariyāpanno akusalo dhammo uppajjati hetupaccayā (saṃkhittaṃ).",
     "en": "87. In dependence on an included unwholesome state, an included unwholesome state arises by root condition. (In brief.)",
     "pt": "87. Em dependência de um dhamma akusala incluído, surge um dhamma akusala incluído por condição de causa (resumo).",
-    "es": "87.  Dependiendo de un dhamma no benéfico incluido [en la existencia], surge un dhamma no benéfico incluido [en la existencia] por la condición de causa (resumido)."
+    "es": "87.  Dependiendo de un dhamma no kusala incluido [en la existencia], surge un dhamma no kusala incluido [en la existencia] por la condición de causa (resumido)."
   },
   {
     "id": 5369,
@@ -105,7 +105,7 @@
     "pali": "97-1. Niyyānikaduka-kusalattikaṃ",
     "en": "97-1. The Deliverance Dyad and the Wholesome Triad",
     "pt": "97-1. Díade do que Conduz à Libertação e Tríade dos Estados Kusala",
-    "es": "97-1.  Díada de lo que conduce a la liberación y tríada de lo benéfico."
+    "es": "97-1.  Díada de lo que conduce a la liberación y tríada de lo kusala."
   },
   {
     "id": 5376,
@@ -132,7 +132,7 @@
     "pali": "Niyyānikaṃ kusalaṃ dhammaṃ paṭicca niyyāniko kusalo dhammo uppajjati hetupaccayā. (1)",
     "en": "90. In dependence on a liberating wholesome state, a liberating wholesome state arises by root condition. (1)",
     "pt": "90. Em dependência de um dhamma kusala que conduz à libertação, surge um dhamma kusala que conduz à libertação por condição de causa. (1)",
-    "es": "90.  Dependiendo de un dhamma benéfico que conduce a la liberación, surge un dhamma benéfico que conduce a la liberación por la condición de causa. (1)"
+    "es": "90.  Dependiendo de un dhamma kusala que conduce a la liberación, surge un dhamma kusala que conduce a la liberación por la condición de causa. (1)"
   },
   {
     "id": 5379,
@@ -141,7 +141,7 @@
     "pali": "Aniyyānikaṃ kusalaṃ dhammaṃ paṭicca aniyyāniko kusalo dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "In dependence on a non-liberating wholesome state, a non-liberating wholesome state arises by root condition. (1) (In brief.)",
     "pt": "Em dependência de um dhamma kusala que não conduz à libertação, surge um dhamma kusala que não conduz à libertação por condição de causa. (1) (Resumo.)",
-    "es": "Dependiendo de un dhamma benéfico que no conduce a la liberación, surge un dhamma benéfico que no conduce a la liberación por la condición de causa. (1) (Resumido)."
+    "es": "Dependiendo de un dhamma kusala que no conduce a la liberación, surge un dhamma kusala que no conduce a la liberación por la condición de causa. (1) (Resumido)."
   },
   {
     "id": 5380,
@@ -159,7 +159,7 @@
     "pali": "Aniyyānikaṃ akusalaṃ dhammaṃ paṭicca aniyyāniko akusalo dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "92. In dependence on a non-liberating unwholesome state, a non-liberating unwholesome state arises by root condition. (1) (In brief.)",
     "pt": "92. Em dependência de um dhamma akusala que não conduz à libertação, surge um dhamma akusala que não conduz à libertação por condição de causa. (1) (Resumo.)",
-    "es": "92.  Dependiendo de un dhamma no benéfico que no conduce a la liberación, surge un dhamma no benéfico que no conduce a la liberación por la condición de causa. (1) (Resumido)."
+    "es": "92.  Dependiendo de un dhamma no kusala que no conduce a la liberación, surge un dhamma no kusala que no conduce a la liberación por la condición de causa. (1) (Resumido)."
   },
   {
     "id": 5382,
@@ -213,7 +213,7 @@
     "pali": "98-1. Niyataduka-kusalattikaṃ",
     "en": "98-1. The Fixed Dyad and the Wholesome Triad",
     "pt": "98-1. Díade do Determinado e Tríade dos Estados Kusala",
-    "es": "98-1.  Díada de lo determinado y tríada de lo benéfico."
+    "es": "98-1.  Díada de lo determinado y tríada de lo kusala."
   },
   {
     "id": 5388,
@@ -240,7 +240,7 @@
     "pali": "Niyataṃ kusalaṃ dhammaṃ paṭicca niyato kusalo dhammo uppajjati hetupaccayā. (1)",
     "en": "94. In dependence on a fixed wholesome state, a fixed wholesome state arises by root condition. (1)",
     "pt": "94. Em dependência de um dhamma kusala determinado, surge um dhamma kusala determinado por condição de causa. (1)",
-    "es": "94.  Dependiendo de un dhamma benéfico determinado, surge un dhamma benéfico determinado por la condición de causa. (1)"
+    "es": "94.  Dependiendo de un dhamma kusala determinado, surge un dhamma kusala determinado por la condición de causa. (1)"
   },
   {
     "id": 5391,
@@ -249,7 +249,7 @@
     "pali": "Aniyataṃ kusalaṃ dhammaṃ paṭicca aniyato kusalo dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "In dependence on an unfixed wholesome state, an unfixed wholesome state arises by way of root condition. (1) (In brief.)",
     "pt": "Em dependência de um dhamma kusala não-determinado, surge um dhamma kusala não-determinado por condição de causa. (1) (Resumo.)",
-    "es": "Dependiendo de un dhamma benéfico no determinado, surge un dhamma benéfico no determinado por la condición de causa. (1) (Resumido)."
+    "es": "Dependiendo de un dhamma kusala no determinado, surge un dhamma kusala no determinado por la condición de causa. (1) (Resumido)."
   },
   {
     "id": 5392,
@@ -257,8 +257,8 @@
     "paranum": "95",
     "pali": "Hetuyā dve, ārammaṇe dve…pe… avigate dve (saṃkhittaṃ. Lokiyadukakusalasadisaṃ. Sahajātavārampi…pe… pañhāvārampi vitthāretabbaṃ).",
     "en": "95. By root condition, two; by object condition, two … by non-disappearance condition, two. (In brief. Similar to the wholesome permutations of the Worldly Dyad. The Co-nascence Section … and the Question Section should be elaborated.)",
-    "pt": "95. Com causa, dois; com objeto, dois... etc... com não-desaparecimento, dois (resumo. Semelhante à díade do mundano com os dhammas benéficos. O método de co-nascimento também... etc... o método de questionamento também deve ser detalhado).",
-    "es": "95.  Por la condición de causa dos, por la de objeto dos... pe... por la de no-desaparición dos (Resumido. Similar a la parte de los dhammas benéficos de la díada mundana. El ciclo de surgimiento simultáneo... pe... el ciclo de preguntas también debe ser detallado)."
+    "pt": "95. Com causa, dois; com objeto, dois... etc... com não-desaparecimento, dois (resumo. Semelhante à díade do mundano com os dhammas kusala. O método de co-nascimento também... etc... o método de questionamento também deve ser detalhado).",
+    "es": "95.  Por la condición de causa dos, por la de objeto dos... pe... por la de no-desaparición dos (Resumido. Similar a la parte de los dhammas kusala de la díada mundana. El ciclo de surgimiento simultáneo... pe... el ciclo de preguntas también debe ser detallado)."
   },
   {
     "id": 5393,
@@ -267,7 +267,7 @@
     "pali": "Niyataṃ akusalaṃ dhammaṃ paṭicca niyato akusalo dhammo uppajjati hetupaccayā. (1)",
     "en": "96. In dependence on a fixed unwholesome state, a fixed unwholesome state arises by way of root condition. (1)",
     "pt": "96. Em dependência de um dhamma akusala determinado, surge um dhamma akusala determinado por condição de causa. (1)",
-    "es": "96.  Dependiendo de un dhamma no benéfico determinado, surge un dhamma no benéfico determinado por la condición de causa. (1)"
+    "es": "96.  Dependiendo de un dhamma no kusala determinado, surge un dhamma no kusala determinado por la condición de causa. (1)"
   },
   {
     "id": 5394,
@@ -276,7 +276,7 @@
     "pali": "Aniyataṃ akusalaṃ dhammaṃ paṭicca aniyato akusalo dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "In dependence on an unfixed unwholesome state, an unfixed unwholesome state arises by way of root condition. (1) (In brief.)",
     "pt": "Em dependência de um dhamma akusala não-determinado, surge um dhamma akusala não-determinado por condição de causa. (1) (Resumo.)",
-    "es": "Dependiendo de un dhamma no benéfico no determinado, surge un dhamma no benéfico no determinado por la condición de causa. (1) (Resumido)."
+    "es": "Dependiendo de un dhamma no kusala no determinado, surge un dhamma no kusala no determinado por la condición de causa. (1) (Resumido)."
   },
   {
     "id": 5395,
@@ -303,7 +303,7 @@
     "pali": "Niyato akusalo dhammo niyatassa akusalassa dhammassa hetupaccayena paccayo. (1)",
     "en": "98. A fixed unwholesome state is a condition for a fixed unwholesome state by way of root condition. (1)",
     "pt": "98. Um dhamma akusala determinado é condição para um dhamma akusala determinado por condição de causa. (1)",
-    "es": "98.  Un dhamma no benéfico determinado es una condición para un dhamma no benéfico determinado por la condición de causa. (1)"
+    "es": "98.  Un dhamma no kusala determinado es una condición para un dhamma no kusala determinado por la condición de causa. (1)"
   },
   {
     "id": 5398,
@@ -312,7 +312,7 @@
     "pali": "Aniyato akusalo dhammo aniyatassa akusalassa dhammassa hetupaccayena paccayo. (1) (Saṃkhittaṃ.)",
     "en": "An unfixed unwholesome state is a condition for an unfixed unwholesome state by way of root condition. (1) (In brief.)",
     "pt": "Um dhamma akusala não-determinado é condição para um dhamma akusala não-determinado por condição de causa. (1) (Resumo.)",
-    "es": "Un dhamma no benéfico no determinado es una condición para un dhamma no benéfico no determinado por la condición de causa. (1) (Resumido)."
+    "es": "Un dhamma no kusala no determinado es una condición para un dhamma no kusala no determinado por la condición de causa. (1) (Resumido)."
   },
   {
     "id": 5399,
@@ -348,7 +348,7 @@
     "pali": "99-1. Sauttaraduka-kusalattikaṃ",
     "en": "99-1. The Dyad with a Superior–The Wholesome Triad.",
     "pt": "99-1. Díade do Superável e Tríade dos Estados Kusala",
-    "es": "99-1.  Dúo de lo superable y trío de lo benéfico"
+    "es": "99-1.  Dúo de lo superable y trío de lo kusala"
   },
   {
     "id": 5403,
@@ -375,7 +375,7 @@
     "pali": "Sauttaraṃ kusalaṃ dhammaṃ paṭicca sauttaro kusalo dhammo uppajjati hetupaccayā. (1)",
     "en": "101. Dependent on a wholesome state with a superior, a wholesome state with a superior arises by way of root condition. (1)",
     "pt": "101. Em dependência de um dhamma kusala superável, surge um dhamma kusala superável por condição de causa. (1)",
-    "es": "101.  Dependiendo de un dhamma benéfico superable, surge un dhamma benéfico superable por la condición de causa. (1)"
+    "es": "101.  Dependiendo de un dhamma kusala superable, surge un dhamma kusala superable por la condición de causa. (1)"
   },
   {
     "id": 5406,
@@ -384,7 +384,7 @@
     "pali": "Anuttaraṃ kusalaṃ dhammaṃ paṭicca anuttaro kusalo dhammo uppajjati hetupaccayā. (1) (Saṃkhittaṃ.)",
     "en": "Dependent on an unsurpassed wholesome state, an unsurpassed wholesome state arises by way of root condition. (1) (Abbreviated.)",
     "pt": "Em dependência de um dhamma kusala insuperável, surge um dhamma kusala insuperável por condição de causa. (1) (Resumo.)",
-    "es": "Dependiendo de un dhamma benéfico insuperable, surge un dhamma benéfico insuperable por la condición de causa. (1) (Resumido)."
+    "es": "Dependiendo de un dhamma kusala insuperable, surge un dhamma kusala insuperable por la condición de causa. (1) (Resumido)."
   },
   {
     "id": 5407,
@@ -402,7 +402,7 @@
     "pali": "Sauttaraṃ akusalaṃ dhammaṃ paṭicca sauttaro akusalo dhammo uppajjati hetupaccayā (saṃkhittaṃ).",
     "en": "103. Dependent on an unwholesome state with a superior, an unwholesome state with a superior arises by way of root condition. (Abbreviated.)",
     "pt": "103. Em dependência de um dhamma akusala com superior, surge um dhamma akusala com superior pela condição de causa (resumo).",
-    "es": "103.  Dependiendo de un dhamma no benéfico superable, surge un dhamma no benéfico superable por la condición de causa (resumido)."
+    "es": "103.  Dependiendo de un dhamma no kusala superable, surge un dhamma no kusala superable por la condición de causa (resumido)."
   },
   {
     "id": 5409,
@@ -456,7 +456,7 @@
     "pali": "100-1. Saraṇaduka-kusalattikaṃ",
     "en": "100-1. The Dyad with Defilements–The Wholesome Triad.",
     "pt": "100-1. A Dupla 'Com Conflito' e a Tríade 'Kusala'",
-    "es": "100-1.  Dúo con aflicción y trío de lo benéfico"
+    "es": "100-1.  Dúo con aflicción y trío de lo kusala"
   },
   {
     "id": 5415,
@@ -483,7 +483,7 @@
     "pali": "Araṇaṃ kusalaṃ dhammaṃ paṭicca araṇo kusalo dhammo uppajjati hetupaccayā (saṃkhittaṃ).",
     "en": "105. Dependent on a wholesome state without defilements, a wholesome state without defilements arises by way of root condition. (Abbreviated.)",
     "pt": "105. Em dependência de um dhamma kusala sem conflito, surge um dhamma kusala sem conflito pela condição de causa (resumo).",
-    "es": "105.  Dependiendo de un dhamma benéfico sin aflicción, surge un dhamma benéfico sin aflicción por la condición de causa (resumido)."
+    "es": "105.  Dependiendo de un dhamma kusala sin aflicción, surge un dhamma kusala sin aflicción por la condición de causa (resumido)."
   },
   {
     "id": 5418,
@@ -501,7 +501,7 @@
     "pali": "Saraṇaṃ akusalaṃ dhammaṃ paṭicca saraṇo akusalo dhammo uppajjati hetupaccayā (saṃkhittaṃ).",
     "en": "106. Dependent on an unwholesome state with defilements, an unwholesome state with defilements arises by way of root condition. (Abbreviated.)",
     "pt": "106. Em dependência de um dhamma akusala com conflito, surge um dhamma akusala com conflito pela condição de causa (resumo).",
-    "es": "106.  Dependiendo de un dhamma no benéfico con aflicción, surge un dhamma no benéfico con aflicción por la condición de causa (resumido)."
+    "es": "106.  Dependiendo de un dhamma no kusala con aflicción, surge un dhamma no kusala con aflicción por la condición de causa (resumido)."
   },
   {
     "id": 5420,
@@ -555,7 +555,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ evaṃ vitthāretabbaṃ.)",
     "en": "(The Question Section should be elaborated in full just as in the Wholesome Triad.)",
     "pt": "(Assim como na seção das perguntas da tríade kusala, deve ser detalhado da mesma forma.)",
-    "es": "(Debe detallarse como la sección de preguntas en el trío de lo benéfico)."
+    "es": "(Debe detallarse como la sección de preguntas en el trío de lo kusala)."
   },
   {
     "id": 5426,
@@ -564,7 +564,7 @@
     "pali": "Piṭṭhidukakusalattikaṃ niṭṭhitaṃ.",
     "en": "The Supplementary Duka and the Wholesome Triad is finished.",
     "pt": "A Dupla Posterior e a Tríade Kusala estão concluídas.",
-    "es": "El dúo final y el trío de lo benéfico han concluido."
+    "es": "El dúo final y el trío de lo kusala han concluido."
   },
   {
     "id": 5427,
@@ -2049,7 +2049,7 @@
     "pali": "Hetuyā cattāri, ārammaṇe dve…pe… avigate satta. (Saṃkhittaṃ.) (Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "59. In root condition, four; in object condition, two …pe… in non-disappearance condition, seven. (Abbreviated.) (This should be elaborated as in the question section of the Wholesome Triad.)",
     "pt": "59. Quatro em causa raiz, dois em objeto... pe... sete em não-desaparecimento. (Em resumo.) (Como na seção das perguntas da tríade dos kusala, assim deve ser detalhado.)",
-    "es": "59.  En la condición de causa cuatro, en la condición de objeto dos... y en la condición de no-desaparecido siete. (Resumen). (Como en la sección de preguntas de la tríada de lo benéfico, así debe detallarse)."
+    "es": "59.  En la condición de causa cuatro, en la condición de objeto dos... y en la condición de no-desaparecido siete. (Resumen). (Como en la sección de preguntas de la tríada de lo kusala, así debe detallarse)."
   },
   {
     "id": 5592,
@@ -2103,7 +2103,7 @@
     "pali": "Hetuyā cattāri, ārammaṇe dve…pe… avigate satta. (Saṃkhittaṃ.) (Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "In root condition, four; in object condition, two …pe… in non-disappearance condition, seven. (Abbreviated.) (This should be elaborated as in the question section of the Wholesome Triad.)",
     "pt": "Quatro em causa raiz, dois em objeto... pe... sete em não-desaparecimento. (Em resumo.) (Como na seção das perguntas da tríade dos kusala, assim deve ser detalhado.)",
-    "es": "En la condición de causa cuatro, en la condición de objeto dos... y en la condición de no-desaparecido siete. (Resumen). (Como en la sección de preguntas de la tríada de lo benéfico, así debe detallarse)."
+    "es": "En la condición de causa cuatro, en la condición de objeto dos... y en la condición de no-desaparecido siete. (Resumen). (Como en la sección de preguntas de la tríada de lo kusala, así debe detallarse)."
   },
   {
     "id": 5598,
@@ -2544,7 +2544,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the enumeration was done for the positive, the negative, the positive-negative, and the negative-positive in the question section of the Wholesome Triad, so too should it be enumerated here.)",
     "pt": "(Como a contagem da seção das perguntas da tríade dos kusala foi feita em ordem direta, em ordem inversa, em ordem direta-inversa e em ordem inversa-direta, assim deve ser contado.)",
-    "es": "(Así como se realizó el conteo para la Sección de Preguntas de la Tríada de lo Benéfico en los métodos directo, indirecto, directo-indirecto e indirecto-directo, así debe contarse)."
+    "es": "(Así como se realizó el conteo para la Sección de Preguntas de la Tríada de lo kusala en los métodos directo, indirecto, directo-indirecto e indirecto-directo, así debe contarse)."
   },
   {
     "id": 5647,
@@ -2571,7 +2571,7 @@
     "pali": "1-1. Kusalattika-hetudukaṃ",
     "en": "1-1. The Wholesome Triad, the Root Dyad",
     "pt": "1-1. A tríade dos kusala e o par das causas",
-    "es": "1-1.  Tríada de lo Benéfico - Díada de la Raíz."
+    "es": "1-1.  Tríada de lo kusala - Díada de la Raíz."
   },
   {
     "id": 5650,
@@ -2616,7 +2616,7 @@
     "pali": "Kusalaṃ hetuṃ dhammaṃ paṭicca kusalo hetu dhammo uppajjati hetupaccayā.",
     "en": "1. Dependent on a wholesome root phenomenon, a wholesome root phenomenon arises by way of root condition.",
     "pt": "1. Dependendo de um dhamma que é uma causa kusala, surge um dhamma que é uma causa kusala, devido à condição de causa.",
-    "es": "1.  Dependiendo de un dhamma de raíz benéfica, surge un dhamma de raíz benéfica por condición de raíz."
+    "es": "1.  Dependiendo de un dhamma de raíz kusala, surge un dhamma de raíz kusala por condición de raíz."
   },
   {
     "id": 5655,
@@ -2625,7 +2625,7 @@
     "pali": "Akusalaṃ hetuṃ dhammaṃ paṭicca akusalo hetu dhammo uppajjati hetupaccayā. (1)",
     "en": "Dependent on an unwholesome root phenomenon, an unwholesome root phenomenon arises by way of root condition. (1)",
     "pt": "Dependendo de um dhamma que é uma causa akusala, surge um dhamma que é uma causa akusala, devido à condição de causa. (1)",
-    "es": "Dependiendo de un dhamma de raíz no benéfica, surge un dhamma de raíz no benéfica por condición de raíz. (1)"
+    "es": "Dependiendo de un dhamma de raíz no kusala, surge un dhamma de raíz no kusala por condición de raíz. (1)"
   },
   {
     "id": 5656,
@@ -2643,7 +2643,7 @@
     "pali": "Kusalaṃ hetuṃ dhammaṃ paṭicca kusalo hetu dhammo uppajjati ārammaṇapaccayā. (1)",
     "en": "2. Dependent on a wholesome root phenomenon, a wholesome root phenomenon arises by way of object condition. (1)",
     "pt": "2. Dependendo de um dhamma que é uma causa kusala, surge um dhamma que é uma causa kusala, devido à condição de objeto. (1)",
-    "es": "2.  Dependiendo de un dhamma de raíz benéfica, surge un dhamma de raíz benéfica por condición de objeto. (1)"
+    "es": "2.  Dependiendo de un dhamma de raíz kusala, surge un dhamma de raíz kusala por condición de objeto. (1)"
   },
   {
     "id": 5658,
@@ -2652,7 +2652,7 @@
     "pali": "Akusalaṃ hetuṃ dhammaṃ paṭicca akusalo hetu dhammo uppajjati ārammaṇapaccayā. (1)",
     "en": "Dependent on an unwholesome root phenomenon, an unwholesome root phenomenon arises by way of object condition. (1)",
     "pt": "Dependendo de um dhamma que é uma causa akusala, surge um dhamma que é uma causa akusala, devido à condição de objeto. (1)",
-    "es": "Dependiendo de un dhamma de raíz no benéfica, surge un dhamma de raíz no benéfica por condición de objeto. (1)"
+    "es": "Dependiendo de un dhamma de raíz no kusala, surge un dhamma de raíz no kusala por condición de objeto. (1)"
   },
   {
     "id": 5659,
@@ -2688,7 +2688,7 @@
     "pali": "Kusalaṃ hetuṃ dhammaṃ paṭicca kusalo hetu dhammo uppajjati naadhipatipaccayā. (1)",
     "en": "4. Dependent on a wholesome root state, a wholesome root state arises, not by way of dominance condition. (1)",
     "pt": "4. Dependendo de um dhamma que é uma causa kusala, surge um dhamma que é uma causa kusala, devido à condição de não-predominância. (1)",
-    "es": "4.  Dependiendo de un dhamma de raíz benéfica, surge un dhamma de raíz benéfica por condición de no-predominio. (1)"
+    "es": "4.  Dependiendo de un dhamma de raíz kusala, surge un dhamma de raíz kusala por condición de no-predominio. (1)"
   },
   {
     "id": 5663,
@@ -2697,7 +2697,7 @@
     "pali": "Akusalaṃ hetuṃ dhammaṃ paṭicca akusalo hetu dhammo uppajjati naadhipatipaccayā. (1)",
     "en": "Dependent on an unwholesome root state, an unwholesome root state arises, not by way of dominance condition. (1)",
     "pt": "Dependendo de um dhamma que é uma causa akusala, surge um dhamma que é uma causa akusala, devido à condição de não-predominância. (1)",
-    "es": "Dependiendo de un dhamma de raíz no benéfica, surge un dhamma de raíz no benéfica por condición de no-predominio. (1)"
+    "es": "Dependiendo de un dhamma de raíz no kusala, surge un dhamma de raíz no kusala por condición de no-predominio. (1)"
   },
   {
     "id": 5664,
@@ -3048,7 +3048,7 @@
     "pali": "(Yathā kusalattike pañhāvārassa anulomampi paccanīyampi anulomapaccanīyampi paccanīyānulomampi gaṇitaṃ, evaṃ gaṇetabbaṃ.)",
     "en": "(Just as the enumeration was done for the positive, the negative, the positive-negative, and the negative-positive in the Question Section on the Wholesome Triad, so it should be done here.)",
     "pt": "(Assim como na tríade dos kusala a seção das perguntas foi calculada no método direto, no método negativo, no método direto-negativo e no método negativo-direto, assim deve ser calculada.)",
-    "es": "(Como en la sección de preguntas de la tríada de lo benéfico se contó el orden directo, el orden inverso, el orden directo-inverso y el orden inverso-directo, así debe contarse)."
+    "es": "(Como en la sección de preguntas de la tríada de lo kusala se contó el orden directo, el orden inverso, el orden directo-inverso y el orden inverso-directo, así debe contarse)."
   },
   {
     "id": 5703,
@@ -3093,7 +3093,7 @@
     "pali": "Kusalaṃ nahetuṃ dhammaṃ paṭicca kusalo nahetu dhammo uppajjati hetupaccayā. Kusalaṃ nahetuṃ dhammaṃ paṭicca abyākato nahetu dhammo uppajjati hetupaccayā. Kusalaṃ nahetuṃ dhammaṃ paṭicca kusalo nahetu ca abyākato nahetu ca dhammā uppajjanti hetupaccayā. (3)",
     "en": "15. Dependent on a wholesome non-root state, a wholesome non-root state arises by root condition. Dependent on a wholesome non-root state, an indeterminate non-root state arises by root condition. Dependent on a wholesome non-root state, both wholesome non-root and indeterminate non-root states arise by root condition. (3)",
     "pt": "15. Dependendo de um dhamma kusala que não é causa, surge um dhamma kusala que não é causa, devido à condição de causa. Dependendo de um dhamma kusala que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de causa. Dependendo de um dhamma kusala que não é causa, surgem dhammas kusala que não são causas e indeterminados que não são causas, devido à condição de causa. (3)",
-    "es": "15.  Dependiendo de un dhamma benéfico que no es una causa, surge un dhamma benéfico que no es una causa por la condición de causa. Dependiendo de un dhamma benéfico que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de causa. Dependiendo de un dhamma benéfico que no es una causa, surgen dhammas benéficos e indeterminados que no son causas por la condición de causa. (3)"
+    "es": "15.  Dependiendo de un dhamma kusala que no es una causa, surge un dhamma kusala que no es una causa por la condición de causa. Dependiendo de un dhamma kusala que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de causa. Dependiendo de un dhamma kusala que no es una causa, surgen dhammas kusala e indeterminados que no son causas por la condición de causa. (3)"
   },
   {
     "id": 5708,
@@ -3102,7 +3102,7 @@
     "pali": "Akusalaṃ nahetuṃ dhammaṃ paṭicca akusalo nahetu dhammo uppajjati hetupaccayā. Akusalaṃ nahetuṃ dhammaṃ paṭicca abyākato nahetu dhammo uppajjati hetupaccayā. Akusalaṃ nahetuṃ dhammaṃ paṭicca akusalo nahetu ca abyākato nahetu ca dhammā uppajjanti hetupaccayā. (3)",
     "en": "Dependent on an unwholesome non-root state, an unwholesome non-root state arises by root condition. Dependent on an unwholesome non-root state, an indeterminate non-root state arises by root condition. Dependent on an unwholesome non-root state, both unwholesome non-root and indeterminate non-root states arise by root condition. (3)",
     "pt": "Dependendo de um dhamma akusala que não é causa, surge um dhamma akusala que não é causa, devido à condição de causa. Dependendo de um dhamma akusala que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de causa. Dependendo de um dhamma akusala que não é causa, surgem dhammas akusala que não são causas e indeterminados que não são causas, devido à condição de causa. (3)",
-    "es": "Dependiendo de un dhamma no benéfico que no es una causa, surge un dhamma no benéfico que no es una causa por la condición de causa. Dependiendo de un dhamma no benéfico que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de causa. Dependiendo de un dhamma no benéfico que no es una causa, surgen dhammas no benéficos e indeterminados que no son causas por la condición de causa. (3)"
+    "es": "Dependiendo de un dhamma no kusala que no es una causa, surge un dhamma no kusala que no es una causa por la condición de causa. Dependiendo de un dhamma no kusala que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de causa. Dependiendo de un dhamma no kusala que no es una causa, surgen dhammas no kusala e indeterminados que no son causas por la condición de causa. (3)"
   },
   {
     "id": 5709,
@@ -3120,7 +3120,7 @@
     "pali": "Kusalaṃ nahetuñca abyākataṃ nahetuñca dhammaṃ paṭicca abyākato nahetu dhammo uppajjati hetupaccayā. (1)",
     "en": "Dependent on a wholesome non-root state and an indeterminate non-root state, an indeterminate non-root state arises by root condition. (1)",
     "pt": "Dependendo de um dhamma kusala que não é causa e de um dhamma indeterminado que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de causa. (1)",
-    "es": "Dependiendo de un dhamma benéfico que no es una causa y de un dhamma indeterminado que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de causa. (1)"
+    "es": "Dependiendo de un dhamma kusala que no es una causa y de un dhamma indeterminado que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de causa. (1)"
   },
   {
     "id": 5711,
@@ -3129,7 +3129,7 @@
     "pali": "Akusalaṃ nahetuñca abyākataṃ nahetuñca dhammaṃ paṭicca abyākato nahetu dhammo uppajjati hetupaccayā. (1)",
     "en": "Dependent on an unwholesome non-root state and an indeterminate non-root state, an indeterminate non-root state arises by root condition. (1)",
     "pt": "Dependendo de um dhamma akusala que não é causa e de um dhamma indeterminado que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de causa. (1)",
-    "es": "Dependiendo de un dhamma no benéfico que no es una causa y de un dhamma indeterminado que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de causa. (1)"
+    "es": "Dependiendo de un dhamma no kusala que no es una causa y de un dhamma indeterminado que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de causa. (1)"
   },
   {
     "id": 5712,
@@ -3138,7 +3138,7 @@
     "pali": "Kusalaṃ nahetuṃ dhammaṃ paṭicca kusalo nahetu dhammo uppajjati ārammaṇapaccayā. (1)",
     "en": "16. Dependent on a wholesome non-root state, a wholesome non-root state arises by object condition. (1)",
     "pt": "16. Dependendo de um dhamma kusala que não é causa, surge um dhamma kusala que não é causa, devido à condição de objeto. (1)",
-    "es": "16.  Dependiendo de un dhamma benéfico que no es una causa, surge un dhamma benéfico que no es una causa por la condición de objeto. (1)"
+    "es": "16.  Dependiendo de un dhamma kusala que no es una causa, surge un dhamma kusala que no es una causa por la condición de objeto. (1)"
   },
   {
     "id": 5713,
@@ -3147,7 +3147,7 @@
     "pali": "Akusalaṃ nahetuṃ dhammaṃ paṭicca akusalo nahetu dhammo uppajjati ārammaṇapaccayā. (1)",
     "en": "Dependent on an unwholesome non-root state, an unwholesome non-root state arises by object condition. (1)",
     "pt": "Dependendo de um dhamma akusala que não é causa, surge um dhamma akusala que não é causa, devido à condição de objeto. (1)",
-    "es": "Dependiendo de un dhamma no benéfico que no es una causa, surge un dhamma no benéfico que no es una causa por la condición de objeto. (1)"
+    "es": "Dependiendo de un dhamma no kusala que no es una causa, surge un dhamma no kusala que no es una causa por la condición de objeto. (1)"
   },
   {
     "id": 5714,
@@ -3192,7 +3192,7 @@
     "pali": "Kusalaṃ nahetuṃ dhammaṃ paṭicca abyākato nahetu dhammo uppajjati naārammaṇapaccayā. (1)",
     "en": "Dependent on a wholesome non-root state, an indeterminate non-root state arises by not-object condition. (1)",
     "pt": "Dependendo de um dhamma kusala que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de não-objeto. (1)",
-    "es": "Dependiendo de un dhamma benéfico que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de no-objeto. (1)"
+    "es": "Dependiendo de un dhamma kusala que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de no-objeto. (1)"
   },
   {
     "id": 5719,
@@ -3201,7 +3201,7 @@
     "pali": "Akusalaṃ nahetuṃ dhammaṃ paṭicca abyākato nahetu dhammo uppajjati naārammaṇapaccayā. (1)",
     "en": "Dependent on an unwholesome non-root state, an indeterminate non-root state arises by not-object condition. (1)",
     "pt": "Dependendo de um dhamma akusala que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de não-objeto. (1)",
-    "es": "Dependiendo de un dhamma no benéfico que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de no-objeto. (1)"
+    "es": "Dependiendo de un dhamma no kusala que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de no-objeto. (1)"
   },
   {
     "id": 5720,
@@ -3219,7 +3219,7 @@
     "pali": "Kusalaṃ nahetuñca abyākataṃ nahetuñca dhammaṃ paṭicca abyākato nahetu dhammo uppajjati naārammaṇapaccayā. (1)",
     "en": "In dependence on a wholesome rootless phenomenon and an indeterminate rootless phenomenon, an indeterminate rootless phenomenon arises by not-object condition. (1)",
     "pt": "Dependendo de um dhamma kusala que não é causa e de um dhamma indeterminado que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de não-objeto. (1)",
-    "es": "Dependiendo de un dhamma benéfico que no es una causa y de un dhamma indeterminado que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de no-objeto. (1)"
+    "es": "Dependiendo de un dhamma kusala que no es una causa y de un dhamma indeterminado que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de no-objeto. (1)"
   },
   {
     "id": 5722,
@@ -3228,7 +3228,7 @@
     "pali": "Akusalaṃ nahetuñca abyākataṃ nahetuñca dhammaṃ paṭicca abyākato nahetu dhammo uppajjati naārammaṇapaccayā. (1) (Saṃkhittaṃ.)",
     "en": "In dependence on an unwholesome rootless phenomenon and an indeterminate rootless phenomenon, an indeterminate rootless phenomenon arises by not-object condition. (1) (In brief.)",
     "pt": "Dependendo de um dhamma akusala que não é causa e de um dhamma indeterminado que não é causa, surge um dhamma indeterminado que não é causa, devido à condição de não-objeto. (1) (Resumido.)",
-    "es": "Dependiendo de un dhamma no benéfico que no es una causa y de un dhamma indeterminado que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de no-objeto. (1) (abreviado)."
+    "es": "Dependiendo de un dhamma no kusala que no es una causa y de un dhamma indeterminado que no es una causa, surge un dhamma indeterminado que no es una causa por la condición de no-objeto. (1) (abreviado)."
   },
   {
     "id": 5723,
@@ -3300,7 +3300,7 @@
     "pali": "Kusalo nahetu dhammo kusalassa nahetussa dhammassa ārammaṇapaccayena paccayo. Kusalo nahetu dhammo akusalassa nahetussa dhammassa ārammaṇapaccayena paccayo. Kusalo nahetu dhammo abyākatassa nahetussa dhammassa ārammaṇapaccayena paccayo. (3)",
     "en": "20. A wholesome rootless phenomenon is a condition for a wholesome rootless phenomenon by object condition. A wholesome rootless phenomenon is a condition for an unwholesome rootless phenomenon by object condition. A wholesome rootless phenomenon is a condition for an indeterminate rootless phenomenon by object condition. (3)",
     "pt": "20. Um dhamma kusala que não é causa é condição para um dhamma kusala que não é causa por meio da condição de objeto. Um dhamma kusala que não é causa é condição para um dhamma akusala que não é causa por meio da condição de objeto. Um dhamma kusala que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de objeto. (3)",
-    "es": "20.  Un dhamma benéfico que no es una causa es una condición para un dhamma benéfico que no es una causa por la condición de objeto. Un dhamma benéfico que no es una causa es una condición para un dhamma no benéfico que no es una causa por la condición de objeto. Un dhamma benéfico que no es una causa es una condición para un dhamma indeterminado que no es una causa por la condición de objeto. (3)"
+    "es": "20.  Un dhamma kusala que no es una causa es una condición para un dhamma kusala que no es una causa por la condición de objeto. Un dhamma kusala que no es una causa es una condición para un dhamma no kusala que no es una causa por la condición de objeto. Un dhamma kusala que no es una causa es una condición para un dhamma indeterminado que no es una causa por la condición de objeto. (3)"
   },
   {
     "id": 5731,
@@ -3309,7 +3309,7 @@
     "pali": "Akusalo nahetu dhammo akusalassa nahetussa dhammassa ārammaṇapaccayena paccayo. Akusalo nahetu dhammo kusalassa nahetussa dhammassa ārammaṇapaccayena paccayo. Akusalo nahetu dhammo abyākatassa nahetussa dhammassa ārammaṇapaccayena paccayo. (3)",
     "en": "An unwholesome rootless phenomenon is a condition for an unwholesome rootless phenomenon by object condition. An unwholesome rootless phenomenon is a condition for a wholesome rootless phenomenon by object condition. An unwholesome rootless phenomenon is a condition for an indeterminate rootless phenomenon by object condition. (3)",
     "pt": "Um dhamma akusala que não é causa é condição para um dhamma akusala que não é causa por meio da condição de objeto. Um dhamma akusala que não é causa é condição para um dhamma kusala que não é causa por meio da condição de objeto. Um dhamma akusala que não é causa é condição para um dhamma indeterminado que não é causa por meio da condição de objeto. (3)",
-    "es": "Un dhamma no benéfico que no es una causa es una condición para un dhamma no benéfico que no es una causa por la condición de objeto. Un dhamma no benéfico que no es una causa es una condición para un dhamma benéfico que no es una causa por la condición de objeto. Un dhamma no benéfico que no es una causa es una condición para un dhamma indeterminado que no es una causa por la condición de objeto. (3)"
+    "es": "Un dhamma no kusala que no es una causa es una condición para un dhamma no kusala que no es una causa por la condición de objeto. Un dhamma no kusala que no es una causa es una condición para un dhamma kusala que no es una causa por la condición de objeto. Un dhamma no kusala que no es una causa es una condición para un dhamma indeterminado que no es una causa por la condición de objeto. (3)"
   },
   {
     "id": 5732,
@@ -3660,7 +3660,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(Just as the question section in the wholesome triplet, so too should this be elaborated in detail.)",
     "pt": "(Como na seção das perguntas da tríade dos kusala, assim deve ser detalhado.)",
-    "es": "(Como en la sección de preguntas de la tríada de lo benéfico, así debe detallarse)."
+    "es": "(Como en la sección de preguntas de la tríada de lo kusala, así debe detallarse)."
   },
   {
     "id": 5771,
@@ -3921,7 +3921,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(As in the Question Section of the Wholesome Triad, so it should be elaborated in detail.)",
     "pt": "(Como na seção das perguntas da tríade dos kusala, assim deve ser detalhado.)",
-    "es": "(Como en el capítulo de preguntas de la tríada de lo benéfico, así debe detallarse)."
+    "es": "(Como en el capítulo de preguntas de la tríada de lo kusala, así debe detallarse)."
   },
   {
     "id": 5800,
@@ -4146,7 +4146,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(As in the Question Section of the Wholesome Triad, so it should be elaborated in detail.)",
     "pt": "(Como na seção das perguntas da tríade dos kusala, assim deve ser detalhado.)",
-    "es": "(Como la sección de preguntas en el triplete de lo benéfico, así debe ser expandido)."
+    "es": "(Como la sección de preguntas en el triplete de lo kusala, así debe ser expandido)."
   },
   {
     "id": 5825,
@@ -4398,7 +4398,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in the same way as the question section in the Wholesome Triad.)",
     "pt": "(Assim como na Seção das Perguntas da tríade dos dhammas kusala, deve ser detalhado.)",
-    "es": "(Al igual que en la sección de preguntas del triplete de lo benéfico, así debe expandirse)."
+    "es": "(Al igual que en la sección de preguntas del triplete de lo kusala, así debe expandirse)."
   },
   {
     "id": 5853,
@@ -4677,7 +4677,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in the same way as the Question Section in the Wholesome Triad.)",
     "pt": "(Assim como na Seção das Perguntas da tríade dos dhammas kusala, deve ser detalhado.)",
-    "es": "(Al igual que en la sección de preguntas de la tríada de lo benéfico, así debe detallarse)."
+    "es": "(Al igual que en la sección de preguntas de la tríada de lo kusala, así debe detallarse)."
   },
   {
     "id": 5884,
@@ -4839,7 +4839,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in full, just as the question section in the Wholesome Triad.)",
     "pt": "(Como na seção das perguntas da tríade dos dhammas kusala, assim deve ser detalhado.)",
-    "es": "(Al igual que en la sección de preguntas de la tríada de lo benéfico, así debe detallarse)."
+    "es": "(Al igual que en la sección de preguntas de la tríada de lo kusala, así debe detallarse)."
   },
   {
     "id": 5902,
@@ -5100,7 +5100,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in full, just as the question section in the Wholesome Triad.)",
     "pt": "(Como na seção das perguntas da tríade dos dhammas kusala, assim deve ser detalhado.)",
-    "es": "(Al igual que la sección de preguntas de la tríada de lo benéfico, así debe detallarse)."
+    "es": "(Al igual que la sección de preguntas de la tríada de lo kusala, así debe detallarse)."
   },
   {
     "id": 5931,
@@ -5352,7 +5352,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in full, just as in the question section of the Wholesome Triad.)",
     "pt": "(Como o capítulo das perguntas na tríade dos kusala, assim deve ser detalhado.)",
-    "es": "(Como en el capítulo de las preguntas del triplete de lo benéfico, así debe detallarse)."
+    "es": "(Como en el capítulo de las preguntas del triplete de lo kusala, así debe detallarse)."
   },
   {
     "id": 5959,
@@ -5613,7 +5613,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in detail in the same way as the Question Section in the Wholesome Triad.)",
     "pt": "(Como o capítulo das perguntas na tríade dos kusala, assim deve ser detalhado.)",
-    "es": "(Como la sección de preguntas de la tríada de lo benéfico, así debe detallarse)."
+    "es": "(Como la sección de preguntas de la tríada de lo kusala, así debe detallarse)."
   },
   {
     "id": 5988,
@@ -6036,7 +6036,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in the same way as the Question Section of the Wholesome Triad.)",
     "pt": "(Assim como na seção de perguntas da tríade dos dhammas kusala, deve ser detalhado.)",
-    "es": "(Tal como en la sección de preguntas de la tríada de lo benéfico, así debe detallarse)."
+    "es": "(Tal como en la sección de preguntas de la tríada de lo kusala, así debe detallarse)."
   },
   {
     "id": 6035,
@@ -6279,7 +6279,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in the same way as the Question Section of the Wholesome Triad.)",
     "pt": "(Como na Seção de Perguntas da tríade dos dhammas kusala, assim deve ser detalhado.)",
-    "es": "(Debe expandirse de la misma manera que el capítulo de las preguntas en la tríada de lo benéfico)."
+    "es": "(Debe expandirse de la misma manera que el capítulo de las preguntas en la tríada de lo kusala)."
   },
   {
     "id": 6062,
@@ -6594,7 +6594,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(As the Question Section in the Wholesome Triad, so this should be elaborated.)",
     "pt": "(Como na Seção de Perguntas da tríade dos dhammas kusala, assim deve ser detalhado.)",
-    "es": "(Como en la sección de preguntas de la tríada de lo benéfico, así debe ser detallado)."
+    "es": "(Como en la sección de preguntas de la tríada de lo kusala, así debe ser detallado)."
   },
   {
     "id": 6097,
@@ -6729,7 +6729,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(Just as the question section in the Wholesome Triplet, so too should this be elaborated.)",
     "pt": "(Como a seção de perguntas na tríade dos kusala, assim deve ser detalhado.)",
-    "es": "(Como en la sección de preguntas de la tríada de lo benéfico, así debe expandirse)."
+    "es": "(Como en la sección de preguntas de la tríada de lo kusala, así debe expandirse)."
   },
   {
     "id": 6112,
@@ -7035,7 +7035,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in full in the same way as the Section of Questions in the Wholesome Triad.)",
     "pt": "(Como a seção de perguntas na tríade dos kusala, assim deve ser detalhado.)",
-    "es": "(Debe detallarse igual que la sección de preguntas de la tríada de lo benéfico)."
+    "es": "(Debe detallarse igual que la sección de preguntas de la tríada de lo kusala)."
   },
   {
     "id": 6146,
@@ -7170,7 +7170,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in full in the same way as the Section of Questions in the Wholesome Triad.)",
     "pt": "(Como a seção de perguntas na tríade dos kusala, assim deve ser detalhado.)",
-    "es": "(Debe detallarse igual que la sección de preguntas de la tríada de lo benéfico)."
+    "es": "(Debe detallarse igual que la sección de preguntas de la tríada de lo kusala)."
   },
   {
     "id": 6161,
@@ -7386,7 +7386,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(This should be elaborated in full in the same way as the Section on Questions in the Wholesome Triad.)",
     "pt": "(Assim como o método de perguntas na tríade dos kusala, assim deve ser detalhado.)",
-    "es": "(Debe detallarse igual que la sección de preguntas en el triplete de lo benéfico.)"
+    "es": "(Debe detallarse igual que la sección de preguntas en el triplete de lo kusala.)"
   },
   {
     "id": 6185,
@@ -7656,7 +7656,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(As in the Question Section of the Wholesome Triad, so this should be elaborated.)",
     "pt": "(Assim como o método de perguntas na tríade dos kusala, assim deve ser detalhado.)",
-    "es": "(Debe expandirse tal como la sección de preguntas en la tríada de lo benéfico)."
+    "es": "(Debe expandirse tal como la sección de preguntas en la tríada de lo kusala)."
   },
   {
     "id": 6215,
@@ -7989,7 +7989,7 @@
     "pali": "(Yathā kusalattike pañhāvāraṃ, evaṃ vitthāretabbaṃ.)",
     "en": "(Just as the question section in the wholesome triad, so this should be elaborated.)",
     "pt": "(Assim como o capítulo das perguntas na tríade dos dhammas kusala, deve ser detalhado.)",
-    "es": "(Como en el capítulo de preguntas de la tríada de lo benéfico, así debe ser detallado.)"
+    "es": "(Como en el capítulo de preguntas de la tríada de lo kusala, así debe ser detallado.)"
   },
   {
     "id": 6252,
