@@ -275,7 +275,7 @@ const STRINGS: Record<UiLang, Strings> = {
     debate_dissecting: "Dissecting the Syllogism",
     debate_btn_open: "💬 Debate",
     donate_title: "Support the Dhamma",
-    donate_body: "This library is free. Every donation will be used to keep the website running, develop more pariyatti study material, and visit my teachers at least once a year.",
+    donate_body: "This library is free. Every donation will be used to <strong>keep the website running, develop more pariyatti study material, and visit my teachers at least once a year</strong>.",
     donate_btn: "☕ Donate on Ko-fi",
     debate_btn_close: "❌ Close Debate",
     debate_btn_loading: "⏳ Loading…",

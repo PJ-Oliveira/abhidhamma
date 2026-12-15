@@ -1048,8 +1048,13 @@ function applyStaticI18n() {
     document.documentElement.lang = settings.uiLang;
     document.querySelectorAll("[data-i18n]").forEach((node) => {
         const key = node.dataset.i18n;
-        if (key)
-            node.textContent = t(key, settings.uiLang);
+        if (key) {
+            const value = t(key, settings.uiLang);
+            if (node.hasAttribute("data-i18n-html"))
+                node.innerHTML = value;
+            else
+                node.textContent = value;
+        }
     });
     document.querySelectorAll("[data-i18n-placeholder]").forEach((node) => {
         const key = node.dataset.i18nPlaceholder;
