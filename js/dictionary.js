@@ -1,6 +1,6 @@
-import { t } from "./i18n.js?v=82bceae5";
-import { settings } from "./state.js?v=82bceae5";
-import { createLogger } from "./logger.js?v=82bceae5";
+import { t } from "./i18n.js?v=2592b205";
+import { settings } from "./state.js?v=2592b205";
+import { createLogger } from "./logger.js?v=2592b205";
 const log = createLogger("dictionary");
 let dictData = [];
 let coreData = [];

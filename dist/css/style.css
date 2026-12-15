@@ -6015,6 +6015,8 @@ progress.mnem-progress-bar::-moz-progress-bar {
 .av-anki-card { background: #fffdf9; border: 1px solid #d5c5ae; border-radius: 16px; padding: 22px; box-shadow: 0 2px 8px rgba(60, 40, 20, 0.06); }
 .av-anki-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #8f4f12; margin-bottom: 10px; }
 .av-anki-pali { font-family: 'Gentium Book Plus', Georgia, serif; font-size: 1.2rem; line-height: 1.9; color: #2b1d14; margin-bottom: 18px; overflow-wrap: anywhere; }
+.av-anki-pali .pali-word { cursor: pointer; border-radius: 3px; padding: 0 1px; margin: 0 -1px; transition: background-color 0.14s ease; }
+.av-anki-pali .pali-word:hover, .av-anki-pali .pali-word:focus-visible { background-color: rgba(179, 102, 63, 0.14); outline: none; }
 .av-anki-back { border-top: 1px dashed #d5c5ae; padding-top: 16px; margin-bottom: 16px; }
 .av-anki-translation { font-family: 'Gentium Book Plus', Georgia, serif; font-size: 1.05rem; line-height: 1.7; margin: 0 0 8px; overflow-wrap: anywhere; }
 .av-anki-ref { font-size: 0.8rem; color: #6b5a4a; }

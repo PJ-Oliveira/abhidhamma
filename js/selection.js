@@ -1,6 +1,6 @@
-import { lookupPali } from "./dictionary.js?v=82bceae5";
-import { settings } from "./state.js?v=82bceae5";
-import { t } from "./i18n.js?v=82bceae5";
+import { lookupPali } from "./dictionary.js?v=2592b205";
+import { settings } from "./state.js?v=2592b205";
+import { t } from "./i18n.js?v=2592b205";
 let selectedWordSpans = [];
 let popoverEl = null;
 let contentEl = null;
@@ -38,6 +38,9 @@ function highlightPaliWords(words) {
     for (const span of selectedWordSpans) {
         span.classList.add("pali-word-selected");
     }
+}
+export function lookupPaliWordInDictionary(word) {
+    activateDictionaryTabWithWord(word);
 }
 function activateDictionaryTabWithWord(word) {
     const cleaned = word

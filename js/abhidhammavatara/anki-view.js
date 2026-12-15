@@ -1,5 +1,6 @@
-import { previewAnkiIntervals } from "../abhidhamma-srs/scheduler.js?v=82bceae5";
-import { applyAvataraAnkiRating, buildAvataraAnkiQueue, cardStateOf, isDueInSession, summarizeChapter, summarizeDeck, } from "./anki-engine.js?v=82bceae5";
+import { previewAnkiIntervals } from "../abhidhamma-srs/scheduler.js?v=2592b205";
+import { lookupPaliWordInDictionary } from "../selection.js?v=2592b205";
+import { applyAvataraAnkiRating, buildAvataraAnkiQueue, cardStateOf, isDueInSession, summarizeChapter, summarizeDeck, } from "./anki-engine.js?v=2592b205";
 export const ANKI_STRINGS = {
     pt: {
         title: "Anki — Abhidhammāvatāra",
@@ -86,6 +87,20 @@ export const ANKI_STRINGS = {
         backToChapters: "Volver a los capítulos",
     },
 };
+const PALI_WORD_SRC = "[A-Za-zāīūṃṁṅñṭḍṇḷĀĪŪṂṀṄÑṬḌṆḶçÇéáíóúüãõâêôÁÉÍÓÚÜÃÕÂÊÔ]+(?:[’'][A-Za-zāīūṃṁṅñṭḍṇḷĀĪŪṂṀṄÑṬḌṆḶçÇéáíóúüãõâêôÁÉÍÓÚÜÃÕÂÊÔ]+)*";
+function paliLineHtml(line) {
+    const re = new RegExp(PALI_WORD_SRC, "g");
+    let html = "";
+    let last = 0;
+    for (const m of line.matchAll(re)) {
+        const word = m[0];
+        const at = m.index ?? 0;
+        html += esc(line.slice(last, at));
+        html += `<span class="pali-word" data-word="${esc(word)}" role="button" tabindex="0">${esc(word)}</span>`;
+        last = at + word.length;
+    }
+    return html + esc(line.slice(last));
+}
 function esc(s) {
     return (s ?? "")
         .replace(/&/g, "&amp;")
@@ -207,7 +222,7 @@ export class AvataraAnkiView {
         </div>
         <article class="av-anki-card">
           <div class="av-anki-label">${esc(s.frontLabel)}</div>
-          <div class="av-anki-pali" lang="pi">${card.lines.map((l) => esc(l)).join("<br>")}</div>
+          <div class="av-anki-pali" lang="pi">${card.lines.map((l) => paliLineHtml(l)).join("<br>")}</div>
           ${back}
         </article>
       </section>`;
@@ -230,6 +245,24 @@ export class AvataraAnkiView {
         container.querySelector("[data-anki-exit]")?.addEventListener("click", () => {
             this.session = null;
             this.redraw();
+        });
+        container.querySelector(".av-anki-pali")?.addEventListener("click", (e) => {
+            const word = e.target?.closest(".pali-word");
+            if (!word?.dataset.word)
+                return;
+            const sel = window.getSelection();
+            if (sel && !sel.isCollapsed && sel.toString().trim() !== word.dataset.word)
+                return;
+            lookupPaliWordInDictionary(word.dataset.word);
+        });
+        container.querySelector(".av-anki-pali")?.addEventListener("keydown", (e) => {
+            if (e.key !== "Enter" && e.key !== " ")
+                return;
+            const word = e.target?.closest(".pali-word");
+            if (!word?.dataset.word)
+                return;
+            e.preventDefault();
+            lookupPaliWordInDictionary(word.dataset.word);
         });
     }
     start(chapter) {
