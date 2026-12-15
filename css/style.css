@@ -5999,6 +5999,34 @@ progress.mnem-progress-bar::-moz-progress-bar {
 
 
 /* ── Combinatória — Abhidhammic Synthesis (Canvas + 4-Edge Tiles + Right Inventory) ── */
+/* Anki tab (Abhidhammāvatāra flashcards) */
+.av-anki { display: flex; flex-direction: column; gap: 16px; }
+.av-anki-head h2 { margin: 0 0 6px; font-size: clamp(1.1rem, 2.4vw, 1.4rem); color: #7b1414; }
+.av-anki-head p { margin: 0 0 6px; font-size: 0.92rem; line-height: 1.5; }
+.av-anki-rule { color: #8f4f12; font-weight: 600; }
+.av-anki-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.av-anki-stat { background: #fffdf9; border: 1px solid #d5c5ae; border-radius: 12px; padding: 10px 14px; display: flex; flex-direction: column; gap: 4px; }
+.av-anki-stat span { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: #6b5a4a; font-weight: 700; }
+.av-anki-stat strong { font-size: 1.4rem; color: #7b1414; }
+.av-anki-note { font-size: 0.85rem; color: #6b5a4a; margin: 0; }
+.av-anki-actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.av-anki-session { max-width: 760px; margin: 0 auto; width: 100%; }
+.av-anki-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 0.9rem; color: #6b5a4a; }
+.av-anki-card { background: #fffdf9; border: 1px solid #d5c5ae; border-radius: 16px; padding: 22px; box-shadow: 0 2px 8px rgba(60, 40, 20, 0.06); }
+.av-anki-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #8f4f12; margin-bottom: 10px; }
+.av-anki-pali { font-family: 'Gentium Book Plus', Georgia, serif; font-size: 1.2rem; line-height: 1.9; color: #2b1d14; margin-bottom: 18px; overflow-wrap: anywhere; }
+.av-anki-back { border-top: 1px dashed #d5c5ae; padding-top: 16px; margin-bottom: 16px; }
+.av-anki-translation { font-family: 'Gentium Book Plus', Georgia, serif; font-size: 1.05rem; line-height: 1.7; margin: 0 0 8px; overflow-wrap: anywhere; }
+.av-anki-ref { font-size: 0.8rem; color: #6b5a4a; }
+.av-anki-ratings { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.av-anki-rate { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 10px 6px; border-radius: 10px; border: 2px solid #d3c3ab; background: #fffdf9; cursor: pointer; font-weight: 700; color: #3f2f23; font-size: 0.95rem; }
+.av-anki-rate small { font-weight: 500; color: #6b5a4a; font-size: 0.75rem; }
+.av-anki-rate-1 { border-color: #b45a5a; }
+.av-anki-rate-2 { border-color: #c9893a; }
+.av-anki-rate-3 { border-color: #5f8f5f; }
+.av-anki-rate-4 { border-color: #3f7aa0; }
+.av-anki-done { text-align: center; }
+@media (max-width: 560px) { .av-anki-ratings { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .av-workspace.is-wide {
   max-width: none;
   padding-left: 10px;

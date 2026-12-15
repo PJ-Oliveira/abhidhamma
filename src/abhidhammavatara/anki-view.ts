@@ -1,0 +1,360 @@
+import { previewAnkiIntervals } from "../abhidhamma-srs/scheduler.js";
+import type { AnkiRating } from "../abhidhamma-srs/types.js";
+import type { AvataraLang } from "./types.js";
+import {
+  applyAvataraAnkiRating,
+  buildAvataraAnkiQueue,
+  cardStateOf,
+  isDueInSession,
+  summarizeChapter,
+  summarizeDeck,
+  type AvataraAnkiDeck,
+  type AvataraAnkiState,
+} from "./anki-engine.js";
+
+export interface AnkiStrings {
+  readonly title: string;
+  readonly subtitle: string;
+  readonly rule: string;
+  readonly statTotal: string;
+  readonly statMemorized: string;
+  readonly statDue: string;
+  readonly statNewLeft: string;
+  readonly capNote: (cap: number) => string;
+  readonly startDaily: string;
+  readonly studyChapter: string;
+  readonly chapterMetrics: (memorized: number, total: number) => string;
+  readonly prologue: string;
+  readonly chapterWord: string;
+  readonly frontLabel: string;
+  readonly backLabel: string;
+  readonly reveal: string;
+  readonly verseRef: (n: number, chapter: number, prologue: string) => string;
+  readonly rate: Readonly<Record<AnkiRating, string>>;
+  readonly progress: (i: number, total: number) => string;
+  readonly exit: string;
+  readonly doneTitle: string;
+  readonly doneBody: (n: number) => string;
+  readonly nothingToday: string;
+  readonly loading: string;
+  readonly failed: string;
+  readonly backToChapters: string;
+}
+
+export const ANKI_STRINGS: Readonly<Record<AvataraLang, AnkiStrings>> = {
+  pt: {
+    title: "Anki — Abhidhammāvatāra",
+    subtitle: "Um cartão por verso: o Pāli na frente, a tradução no verso. Mesma lógica de repetição espaçada do Anki do Abhidhammatthasaṅgaha.",
+    rule: "Ordem: capítulo por capítulo, do verso mais simples ao mais complexo (medido pelo número de palavras em Pāli).",
+    statTotal: "Cartões",
+    statMemorized: "Consolidados",
+    statDue: "Para revisar agora",
+    statNewLeft: "Novos disponíveis hoje",
+    capNote: (cap) => `Limite de ${cap} cartões novos por dia, como no Anki padrão.`,
+    startDaily: "Sessão do dia",
+    studyChapter: "Estudar",
+    chapterMetrics: (m, t) => `${m}/${t} consolidados`,
+    prologue: "Prólogo",
+    chapterWord: "Capítulo",
+    frontLabel: "Pāli",
+    backLabel: "Tradução",
+    reveal: "Mostrar tradução",
+    verseRef: (n, ch, pro) => `Verso ${n} · ${ch === 0 ? pro : `Capítulo ${ch}`}`,
+    rate: { 1: "Errei", 2: "Difícil", 3: "Bom", 4: "Fácil" },
+    progress: (i, t) => `${i} / ${t}`,
+    exit: "Sair da sessão",
+    doneTitle: "Sessão concluída",
+    doneBody: (n) => `${n} cartões avaliados.`,
+    nothingToday: "Nenhum cartão pendente agora. Os novos do dia já foram introduzidos; volte amanhã.",
+    loading: "Carregando versos…",
+    failed: "Não foi possível carregar os versos. Verifique a conexão e recarregue a página.",
+    backToChapters: "Voltar aos capítulos",
+  },
+  en: {
+    title: "Anki — Abhidhammāvatāra",
+    subtitle: "One card per verse: the Pāli on the front, the translation on the back. The same spaced-repetition logic as the Abhidhammatthasaṅgaha Anki deck.",
+    rule: "Order: chapter by chapter, from the simplest verse to the most complex (measured by the number of Pāli words).",
+    statTotal: "Cards",
+    statMemorized: "Consolidated",
+    statDue: "Due for review now",
+    statNewLeft: "New available today",
+    capNote: (cap) => `Limit of ${cap} new cards per day, as in standard Anki.`,
+    startDaily: "Today's session",
+    studyChapter: "Study",
+    chapterMetrics: (m, t) => `${m}/${t} consolidated`,
+    prologue: "Prologue",
+    chapterWord: "Chapter",
+    frontLabel: "Pāli",
+    backLabel: "Translation",
+    reveal: "Show translation",
+    verseRef: (n, ch, pro) => `Verse ${n} · ${ch === 0 ? pro : `Chapter ${ch}`}`,
+    rate: { 1: "Again", 2: "Hard", 3: "Good", 4: "Easy" },
+    progress: (i, t) => `${i} / ${t}`,
+    exit: "Leave session",
+    doneTitle: "Session complete",
+    doneBody: (n) => `${n} cards reviewed.`,
+    nothingToday: "No cards pending right now. Today's new cards have already been introduced; come back tomorrow.",
+    loading: "Loading verses…",
+    failed: "The verses could not be loaded. Check your connection and reload the page.",
+    backToChapters: "Back to chapters",
+  },
+  es: {
+    title: "Anki — Abhidhammāvatāra",
+    subtitle: "Una tarjeta por verso: el Pāli en el anverso, la traducción en el reverso. La misma lógica de repetición espaciada que el mazo Anki del Abhidhammatthasaṅgaha.",
+    rule: "Orden: capítulo por capítulo, del verso más sencillo al más complejo (medido por el número de palabras en Pāli).",
+    statTotal: "Tarjetas",
+    statMemorized: "Consolidadas",
+    statDue: "Para repasar ahora",
+    statNewLeft: "Nuevas disponibles hoy",
+    capNote: (cap) => `Límite de ${cap} tarjetas nuevas por día, como en Anki estándar.`,
+    startDaily: "Sesión del día",
+    studyChapter: "Estudiar",
+    chapterMetrics: (m, t) => `${m}/${t} consolidadas`,
+    prologue: "Prólogo",
+    chapterWord: "Capítulo",
+    frontLabel: "Pāli",
+    backLabel: "Traducción",
+    reveal: "Mostrar traducción",
+    verseRef: (n, ch, pro) => `Verso ${n} · ${ch === 0 ? pro : `Capítulo ${ch}`}`,
+    rate: { 1: "Fallé", 2: "Difícil", 3: "Bien", 4: "Fácil" },
+    progress: (i, t) => `${i} / ${t}`,
+    exit: "Salir de la sesión",
+    doneTitle: "Sesión completada",
+    doneBody: (n) => `${n} tarjetas evaluadas.`,
+    nothingToday: "No hay tarjetas pendientes ahora. Las nuevas del día ya se introdujeron; vuelve mañana.",
+    loading: "Cargando versos…",
+    failed: "No se pudieron cargar los versos. Revisa la conexión y recarga la página.",
+    backToChapters: "Volver a los capítulos",
+  },
+};
+
+export interface AnkiChapterInfo {
+  readonly pali: string;
+  readonly title: string;
+}
+
+export interface AvataraAnkiViewData {
+  readonly deck: AvataraAnkiDeck | null;
+  readonly state: AvataraAnkiState;
+  readonly lang: AvataraLang;
+  readonly chapterInfo: ReadonlyMap<number, AnkiChapterInfo>;
+  readonly loadFailed: boolean;
+  readonly nowMs?: number;
+}
+
+export interface AvataraAnkiViewCallbacks {
+  readonly onUpdate: (next: AvataraAnkiState) => void;
+}
+
+interface Session {
+  readonly chapter: number | null;
+  readonly ids: string[];
+  index: number;
+  revealed: boolean;
+  reviewed: number;
+}
+
+function esc(s: string | undefined | null): string {
+  return (s ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+const RATINGS: readonly AnkiRating[] = [1, 2, 3, 4];
+
+/**
+ * Anki study surface for the Abhidhammāvatāra verses. Holds only the transient sitting
+ * (which card is on screen); scheduling state lives in the parent via `onUpdate`.
+ */
+export class AvataraAnkiView {
+  private session: Session | null = null;
+  private container: HTMLElement | null = null;
+  private data: AvataraAnkiViewData | null = null;
+  private callbacks: AvataraAnkiViewCallbacks | null = null;
+
+  public render(
+    container: HTMLElement,
+    data: AvataraAnkiViewData,
+    callbacks: AvataraAnkiViewCallbacks
+  ): void {
+    this.container = container;
+    this.data = data;
+    this.callbacks = callbacks;
+    const s = ANKI_STRINGS[data.lang];
+
+    if (!data.deck) {
+      container.innerHTML = `<section class="av-anki"><p class="av-anki-note">${esc(data.loadFailed ? s.failed : s.loading)}</p></section>`;
+      return;
+    }
+
+    container.innerHTML = this.session ? this.sessionHtml(data, s) : this.overviewHtml(data, s);
+    this.bind(container);
+  }
+
+  private nowOf(data: AvataraAnkiViewData): number {
+    return data.nowMs ?? Date.now();
+  }
+
+  private overviewHtml(data: AvataraAnkiViewData, s: AnkiStrings): string {
+    const deck = data.deck!;
+    const now = this.nowOf(data);
+    const total = summarizeDeck(deck, data.state, now);
+    const todayAll = buildAvataraAnkiQueue(deck, data.state, now);
+    const chapters = deck.chapters
+      .map((ch) => {
+        const sum = summarizeChapter(deck, data.state, ch, now);
+        const info = data.chapterInfo.get(ch);
+        const pct = sum.total === 0 ? 0 : Math.round((sum.memorized / sum.total) * 100);
+        const heading = ch === 0 ? s.prologue : `${s.chapterWord} ${ch}`;
+        return `
+        <article class="av-chapter-card">
+          <div class="av-chapter-head">
+            <span class="av-chapter-pali">${esc(heading)}</span>
+          </div>
+          ${info ? `<div class="av-chapter-title">${esc(info.title)}</div>` : ""}
+          ${info?.pali ? `<div class="av-chapter-focus"><em lang="pi">${esc(info.pali)}</em></div>` : ""}
+          <div class="av-progress-bar" aria-hidden="true"><div class="av-progress-fill" style="width:${pct}%"></div></div>
+          <div class="av-chapter-metrics">${esc(s.chapterMetrics(sum.memorized, sum.total))}${sum.dueNow > 0 ? ` · ${sum.dueNow} ↻` : ""}</div>
+          <div class="av-chapter-actions">
+            <button type="button" class="av-btn av-btn-primary" data-anki-start="${ch}">${esc(s.studyChapter)}</button>
+          </div>
+        </article>`;
+      })
+      .join("");
+
+    return `
+      <section class="av-anki" aria-labelledby="av-anki-title">
+        <div class="av-anki-head">
+          <h2 id="av-anki-title">${esc(s.title)}</h2>
+          <p>${esc(s.subtitle)}</p>
+          <p class="av-anki-rule">${esc(s.rule)}</p>
+        </div>
+        <div class="av-anki-stats">
+          <div class="av-anki-stat"><span>${esc(s.statTotal)}</span><strong>${total.total}</strong></div>
+          <div class="av-anki-stat"><span>${esc(s.statMemorized)}</span><strong>${total.memorized}</strong></div>
+          <div class="av-anki-stat"><span>${esc(s.statDue)}</span><strong>${total.dueNow}</strong></div>
+          <div class="av-anki-stat"><span>${esc(s.statNewLeft)}</span><strong>${Math.min(total.newLeft, data.state.config.newCardsPerDay)}</strong></div>
+        </div>
+        <p class="av-anki-note">${esc(s.capNote(data.state.config.newCardsPerDay))}</p>
+        <div class="av-anki-actions">
+          <button type="button" class="av-btn av-btn-accent av-btn-lg" data-anki-start="all"${todayAll.length === 0 ? " disabled" : ""}>
+            🃏 ${esc(s.startDaily)} (${todayAll.length})
+          </button>
+        </div>
+        <div class="av-chapter-grid">${chapters}</div>
+      </section>`;
+  }
+
+  private sessionHtml(data: AvataraAnkiViewData, s: AnkiStrings): string {
+    const session = this.session!;
+    const deck = data.deck!;
+    const exitBtn = `<button type="button" class="av-btn av-btn-ghost" data-anki-exit>${esc(s.exit)}</button>`;
+
+    if (session.index >= session.ids.length) {
+      return `
+        <section class="av-anki av-anki-session">
+          <div class="av-anki-card av-anki-done">
+            <h2>${esc(s.doneTitle)}</h2>
+            <p>${esc(s.doneBody(session.reviewed))}</p>
+            <div class="av-anki-actions">${exitBtn}</div>
+          </div>
+        </section>`;
+    }
+
+    const id = session.ids[session.index]!;
+    const card = deck.byId.get(id);
+    if (!card) {
+      this.session = null;
+      return this.overviewHtml(data, s);
+    }
+    const now = this.nowOf(data);
+    const intervals = previewAnkiIntervals(cardStateOf(data.state, id), data.lang, now, data.state.config);
+    const back = session.revealed
+      ? `
+        <div class="av-anki-back">
+          <div class="av-anki-label">${esc(s.backLabel)}</div>
+          <p class="av-anki-translation">${esc(card.tr[data.lang])}</p>
+          <div class="av-anki-ref">${esc(s.verseRef(card.n, card.chapter, s.prologue))}</div>
+        </div>
+        <div class="av-anki-ratings" role="group" aria-label="${esc(s.backLabel)}">
+          ${RATINGS.map(
+            (r) => `<button type="button" class="av-anki-rate av-anki-rate-${r}" data-anki-rate="${r}">
+              <span>${esc(s.rate[r])}</span><small>${esc(intervals[r])}</small>
+            </button>`
+          ).join("")}
+        </div>`
+      : `<div class="av-anki-actions"><button type="button" class="av-btn av-btn-primary av-btn-lg" data-anki-reveal>${esc(s.reveal)}</button></div>`;
+
+    return `
+      <section class="av-anki av-anki-session">
+        <div class="av-anki-top">
+          <span>${esc(s.verseRef(card.n, card.chapter, s.prologue))}</span>
+          <span aria-live="polite">${esc(s.progress(session.index + 1, session.ids.length))}</span>
+          ${exitBtn}
+        </div>
+        <article class="av-anki-card">
+          <div class="av-anki-label">${esc(s.frontLabel)}</div>
+          <div class="av-anki-pali" lang="pi">${card.lines.map((l) => esc(l)).join("<br>")}</div>
+          ${back}
+        </article>
+      </section>`;
+  }
+
+  private bind(container: HTMLElement): void {
+    container.querySelectorAll<HTMLButtonElement>("[data-anki-start]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const raw = btn.dataset.ankiStart;
+        this.start(raw === "all" ? null : Number(raw));
+      });
+    });
+    container.querySelector<HTMLButtonElement>("[data-anki-reveal]")?.addEventListener("click", () => {
+      if (this.session) this.session.revealed = true;
+      this.redraw();
+    });
+    container.querySelectorAll<HTMLButtonElement>("[data-anki-rate]").forEach((btn) => {
+      btn.addEventListener("click", () => this.rate(Number(btn.dataset.ankiRate) as AnkiRating));
+    });
+    container.querySelector<HTMLButtonElement>("[data-anki-exit]")?.addEventListener("click", () => {
+      this.session = null;
+      this.redraw();
+    });
+  }
+
+  private start(chapter: number | null): void {
+    if (!this.data?.deck) return;
+    const ids = buildAvataraAnkiQueue(this.data.deck, this.data.state, this.nowOf(this.data), chapter);
+    this.session = { chapter, ids, index: 0, revealed: false, reviewed: 0 };
+    this.redraw();
+  }
+
+  private rate(rating: AnkiRating): void {
+    const session = this.session;
+    const data = this.data;
+    const callbacks = this.callbacks;
+    if (!session || !data?.deck || !callbacks) return;
+    const id = session.ids[session.index];
+    if (!id) return;
+    const now = this.nowOf(data);
+    const next = applyAvataraAnkiRating(data.state, id, rating, now);
+    const after = cardStateOf(next, id);
+    // A learning card that comes due inside the learn-ahead window is shown again in this sitting.
+    if ((after.phase === "learning" || after.phase === "relearning") && isDueInSession(after, now)) {
+      session.ids.push(id);
+    }
+    session.index++;
+    session.reviewed++;
+    session.revealed = false;
+    this.data = { ...data, state: next };
+    callbacks.onUpdate(next);
+  }
+
+  private redraw(): void {
+    if (this.container && this.data && this.callbacks) {
+      this.render(this.container, this.data, this.callbacks);
+    }
+  }
+}
+

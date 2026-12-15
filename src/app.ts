@@ -1291,7 +1291,7 @@ function parseHash(): Route | null {
     const sub = parts[1];
     parts.shift();
     panel = "study-abhidhammavatara";
-    if (sub === "game" || sub === "study" || sub === "synthesis" || sub === "quest") {
+    if (sub === "game" || sub === "study" || sub === "synthesis" || sub === "quest" || sub === "anki") {
       parts.shift();
       avataraTab = sub;
     }
