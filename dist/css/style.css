@@ -1680,19 +1680,19 @@ details[open] > summary::before { transform: rotate(90deg); }
   transform: translateX(-50%);
   bottom: 84px;
   z-index: 50;
-  width: clamp(260px, 23vw, 360px);
+  width: clamp(195px, 17.25vw, 270px);
   box-sizing: border-box;
-  padding: 16px 18px;
+  padding: 12px 14px;
   background: var(--bg-panel, #f5ece0);
   border: 1px solid var(--border, #d9c3a6);
-  border-radius: 10px;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
   text-align: center;
-  font-size: var(--base-font);
+  font-size: calc(var(--base-font) * 0.75);
 }
 
 #donate-card h2 {
-  margin: 0 0 8px;
+  margin: 0 0 6px;
   font-size: inherit;
   font-weight: 700;
   line-height: 1.25;
@@ -1700,7 +1700,7 @@ details[open] > summary::before { transform: rotate(90deg); }
 }
 
 #donate-card p {
-  margin: 0 0 12px;
+  margin: 0 0 9px;
   font-size: inherit;
   line-height: 1.45;
 }
@@ -1708,14 +1708,14 @@ details[open] > summary::before { transform: rotate(90deg); }
 .donate-kofi {
   display: block;
   white-space: nowrap;
-  padding: 8px 16px;
+  padding: 6px 12px;
   background: #ff5e5b;
   color: #ffffff;
-  border-radius: 20px;
+  border-radius: 15px;
   font-weight: 700;
   font-size: inherit;
   text-decoration: none;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
 }
 
 .donate-kofi:hover {
