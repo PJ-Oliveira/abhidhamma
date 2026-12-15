@@ -1,4 +1,4 @@
-import { t } from "./i18n.js?v=3392e0e9";
+import { t } from "./i18n.js?v=82bceae5";
 export const DOSSIERS = [
     {
         id: "sukkhavipassaka",

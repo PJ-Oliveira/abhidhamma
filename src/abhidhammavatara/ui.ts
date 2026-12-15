@@ -1,6 +1,14 @@
 import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js";
 import { AvataraGameView } from "./game-view.js";
 import { getAvataraStrings } from "./i18n.js";
+import {
+  buildAvataraAnkiDeck,
+  loadAvataraAnkiState,
+  saveAvataraAnkiState,
+  type AvataraAnkiDeck,
+  type AvataraAnkiState,
+} from "./anki-engine.js";
+import { AvataraAnkiView, type AnkiChapterInfo } from "./anki-view.js";
 import { avataraDatasetLoader, type AvataraDatasetLoader } from "./loader.js";
 import {
   applyImportedProgress,
@@ -47,6 +55,9 @@ export class AbhidhammavataraUI {
   private readonly gameView = new AvataraGameView();
   private readonly synthesisView = new AvataraSynthesisView();
   private readonly verseQuestView = new AvataraVerseQuestView();
+  private readonly ankiView = new AvataraAnkiView();
+  private ankiState: AvataraAnkiState = loadAvataraAnkiState();
+  private ankiDeck: AvataraAnkiDeck | null = null;
   private verseBank: readonly VerseItem[] | null = null;
   private verseBankState: "idle" | "loading" | "failed" = "idle";
   private readonly onRouteTabChange: ((tab: AvataraSectionTab) => void) | undefined;
@@ -89,7 +100,7 @@ export class AbhidhammavataraUI {
 
   public setTab(tab: AvataraSectionTab, notifyRoute: boolean = false): void {
     this.activeTab = tab;
-    if (tab === "quest" && this.verseBankState === "failed") this.verseBankState = "idle"; // visiting the tab retries
+    if ((tab === "quest" || tab === "anki") && this.verseBankState === "failed") this.verseBankState = "idle"; // visiting the tab retries
     if (notifyRoute) {
       this.onRouteTabChange?.(tab);
     }
@@ -131,6 +142,12 @@ export class AbhidhammavataraUI {
     this.render();
   }
 
+  private persistAnki(next: AvataraAnkiState): void {
+    this.ankiState = next;
+    saveAvataraAnkiState(next);
+    this.render();
+  }
+
   /** Saves without re-rendering: the quest view keeps its own session state and draws itself. */
   private persistQuiet(next: AvataraProgressSnapshot): void {
     this.progress = next;
@@ -152,7 +169,7 @@ export class AbhidhammavataraUI {
         this.verseBankState = "failed";
       })
       .finally(() => {
-        if (this.activeTab === "quest") this.render();
+        if (this.activeTab === "quest" || this.activeTab === "anki") this.render();
       });
   }
 
@@ -229,6 +246,9 @@ export class AbhidhammavataraUI {
           <button type="button" role="tab" class="av-tab-btn${this.activeTab === "synthesis" ? " active" : ""}" aria-selected="${this.activeTab === "synthesis" ? "true" : "false"}" data-av-tab="synthesis">
             🧩 ${esc(s.tabSynthesis)}
           </button>
+          <button type="button" role="tab" class="av-tab-btn${this.activeTab === "anki" ? " active" : ""}" aria-selected="${this.activeTab === "anki" ? "true" : "false"}" data-av-tab="anki">
+            🃏 ${esc(s.tabAnki)}
+          </button>
         </nav>
 
         ${toastHtml}
@@ -241,7 +261,7 @@ export class AbhidhammavataraUI {
       btn.addEventListener("click", () => {
         const raw = btn.dataset.avTab;
         const nextTab: AvataraSectionTab =
-          raw === "game" ? "game" : raw === "synthesis" ? "synthesis" : raw === "quest" ? "quest" : "study";
+          raw === "game" ? "game" : raw === "synthesis" ? "synthesis" : raw === "quest" ? "quest" : raw === "anki" ? "anki" : "study";
         this.statusToast = null;
         this.setTab(nextTab, true);
       });
@@ -303,6 +323,24 @@ export class AbhidhammavataraUI {
         this.lang,
         { onUpdate: (next) => this.persistQuiet({ ...this.progress, verseQuest: next }) },
         { bank: this.verseBank, loadFailed: this.verseBankState === "failed", chapterLabels: labels }
+      );
+    } else if (this.activeTab === "anki") {
+      this.ensureVerseBank();
+      if (this.verseBank && !this.ankiDeck) this.ankiDeck = buildAvataraAnkiDeck(this.verseBank);
+      const chapterInfo = new Map<number, AnkiChapterInfo>();
+      for (const ch of dataset.chapters) {
+        chapterInfo.set(ch.chapter, { pali: ch.paliSubhead, title: ch.title[this.lang] });
+      }
+      this.ankiView.render(
+        bodyMount,
+        {
+          deck: this.ankiDeck,
+          state: this.ankiState,
+          lang: this.lang,
+          chapterInfo,
+          loadFailed: this.verseBankState === "failed",
+        },
+        { onUpdate: (next) => this.persistAnki(next) }
       );
     } else {
       const synthState = this.progress.synthesis ?? createEmptySynthesisProgress();

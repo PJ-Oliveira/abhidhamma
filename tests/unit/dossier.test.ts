@@ -60,8 +60,6 @@ describe("Sukkhavipassaka & Paññāvimutta Thematic Dossier", () => {
       expect(card.querySelector("h3")?.textContent?.trim().length).toBeGreaterThan(3);
       expect(card.querySelector(".dossier-pali-text")?.textContent?.trim().length).toBeGreaterThan(20);
       expect(card.querySelector(".dossier-eng-text")?.textContent?.trim().length).toBeGreaterThan(20);
-      // Passage 30 has no verified source link yet (no TPR URL confirmed); its reference is shown as text.
-      if (card.id === "dossier-passage-30") continue;
       expect(card.querySelectorAll(".dossier-ref-link").length).toBeGreaterThanOrEqual(1);
     }
   });
@@ -190,6 +188,11 @@ describe("Sukkhavipassaka & Paññāvimutta Thematic Dossier", () => {
     expect(visibleText()).toHaveLength(1);
     expect(visibleText()[0]).toContain("Firstly, having contemplated");
     expect(card.querySelector<HTMLElement>('.dossier-col-label[data-dossier-lang="en"]')!.hidden).toBe(false);
+
+    // Source link points to the site's own reader (Abhidhammāvatāra Ṭīkā, segment 1033)
+    const srcLink = card.querySelector<HTMLAnchorElement>(".dossier-ref-link");
+    expect(srcLink?.getAttribute("href")).toBe("#/abhidhammavatara/tika/1?seg=1033");
+    expect(srcLink?.getAttribute("target")).toBeNull();
 
     // Other passages are unaffected: they have no language variants and stay visible
     const other = container.querySelector<HTMLElement>("#dossier-passage-29 .dossier-eng-text")!;

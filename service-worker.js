@@ -87,6 +87,8 @@ const CORE_ASSETS = [
   './js/abhidhammavatara/confusion-engine.js',
   './js/abhidhammavatara/synthesis-view.js',
   './js/abhidhammavatara/ui.js',
+  './js/abhidhammavatara/anki-engine.js',
+  './js/abhidhammavatara/anki-view.js',
 ];
 
 async function precacheAllData() {

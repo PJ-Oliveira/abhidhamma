@@ -14,7 +14,7 @@ export type CommentaryLayer = "mula" | "purana_tika" | "abhinava_tika";
 
 export type AvataraGameMode = "gatha_forge" | "ekavidhadi_matrix" | "codana_arena" | "lakkhana_upama";
 
-export type AvataraSectionTab = "study" | "game" | "synthesis" | "quest";
+export type AvataraSectionTab = "study" | "game" | "synthesis" | "quest" | "anki";
 
 export interface CorpusExcerpt {
   readonly segId: number;
