@@ -1,4 +1,4 @@
-const CACHE_NAME = 'abhidhamma-cache-v34';
+const CACHE_NAME = 'abhidhamma-cache-v35';
 const VAULT_CACHE_NAME = 'abhidhamma-anki-vault-v1';
 const PROTECTED_CACHES = new Set([CACHE_NAME, VAULT_CACHE_NAME]);
 
@@ -19,6 +19,8 @@ const CORE_ASSETS = [
   './data/dictionary/common_pali.json',
   './data/srs/abhidhamma_cards.json',
   './data/srs/vocabulary.json',
+  './data/srs/abhidhammavatara_dataset.json',
+  './data/srs/abhidhammavatara_verses.json',
   './data/dossiers/sukkhavipassaka.html',
   './js/app.js',
   './js/dictionary.js',
@@ -31,6 +33,7 @@ const CORE_ASSETS = [
   './js/search.js',
   './js/selection.js',
   './js/srs.js',
+  './js/a11y.js',
   './js/state.js',
   './js/tree.js',
   './js/types.js',
@@ -63,6 +66,29 @@ const CORE_ASSETS = [
   './js/mnemonic-lab/chapters/mula-supplements.js',
   './js/mnemonic-lab/engine.js',
   './js/mnemonic-lab/ui.js',
+  './js/abhidhammavatara/types.js',
+  './js/abhidhammavatara/i18n.js',
+  './js/abhidhammavatara/loader.js',
+  './js/abhidhammavatara/storage.js',
+  './js/abhidhammavatara/study-engine.js',
+  './js/abhidhammavatara/game-engine.js',
+  './js/abhidhammavatara/study-view.js',
+  './js/abhidhammavatara/game-view.js',
+  './js/abhidhammavatara/synthesis-types.js',
+  './js/abhidhammavatara/synthesis-catalog-dhammas.js',
+  './js/abhidhammavatara/synthesis-catalog.js',
+  './js/abhidhammavatara/synthesis-engine.js',
+  './js/abhidhammavatara/synthesis-challenge.js',
+  './js/abhidhammavatara/synthesis-challenge-view.js',
+  './js/abhidhammavatara/verse-quest-engine.js',
+  './js/abhidhammavatara/verse-quest-types.js',
+  './js/abhidhammavatara/verse-quest-view.js',
+  './js/abhidhammavatara/tetrad-engine.js',
+  './js/abhidhammavatara/confusion-engine.js',
+  './js/abhidhammavatara/synthesis-view.js',
+  './js/abhidhammavatara/ui.js',
+  './js/abhidhammavatara/anki-engine.js',
+  './js/abhidhammavatara/anki-view.js',
 ];
 
 async function precacheAllData() {
@@ -112,7 +138,7 @@ self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(CORE_ASSETS).catch(() => {});
+      return cache.addAll(CORE_ASSETS).catch((err) => { console.error('[SW] Install cache failed:', err); });
     })
   );
   // Run background precache without blocking install completion

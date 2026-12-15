@@ -1,17 +1,17 @@
-import { t } from "./i18n.js?v=36b7ca77";
-import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, } from "./state.js?v=36b7ca77";
-import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=36b7ca77";
-import { loadChunk, renderSegments } from "./reader.js?v=36b7ca77";
-import { findDossier, loadAndRenderDossier } from "./dossier.js?v=36b7ca77";
-import { initDictionaryPanel } from "./dictionary.js?v=36b7ca77";
-import { initSearchPanel } from "./search.js?v=36b7ca77";
-import { initExportPanel } from "./export.js?v=36b7ca77";
-import { initSrsPanel } from "./srs.js?v=36b7ca77";
-import { AbhidhammaSrsUI } from "./abhidhamma-srs/ui.js?v=36b7ca77";
-import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=36b7ca77";
-import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=36b7ca77";
-import { initSelectionHandler, clearSelection } from "./selection.js?v=36b7ca77";
-import { createLogger } from "./logger.js?v=36b7ca77";
+import { t } from "./i18n.js?v=82bceae5";
+import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, } from "./state.js?v=82bceae5";
+import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=82bceae5";
+import { loadChunk, renderSegments } from "./reader.js?v=82bceae5";
+import { makeActivatable } from "./a11y.js?v=82bceae5";
+import { findDossier, loadAndRenderDossier } from "./dossier.js?v=82bceae5";
+import { initDictionaryPanel } from "./dictionary.js?v=82bceae5";
+import { initSearchPanel } from "./search.js?v=82bceae5";
+import { initExportPanel } from "./export.js?v=82bceae5";
+import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=82bceae5";
+import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=82bceae5";
+import { AbhidhammavataraUI } from "./abhidhammavatara/ui.js?v=82bceae5";
+import { initSelectionHandler, clearSelection } from "./selection.js?v=82bceae5";
+import { createLogger } from "./logger.js?v=82bceae5";
 const log = createLogger("app");
 function el(id) {
     const found = document.getElementById(id);
@@ -121,7 +121,10 @@ function updateHash() {
     const activeBtn = document.querySelector(".rail-btn.active");
     const panel = activeBtn ? (activeBtn.dataset.panel || "tipitaka") : "tipitaka";
     let base = `#/${panel}`;
-    if (panel !== "srs" && state.dossierId) {
+    if (panel === "study-abhidhammavatara") {
+        base = `#/study-abhidhammavatara`;
+    }
+    else if (panel !== "srs" && state.dossierId) {
         base = `#/dossier/${state.dossierId}`;
     }
     else if (panel !== "srs" && state.work && state.partKey && state.chunkIndex !== undefined) {
@@ -521,7 +524,7 @@ async function selectDossier(dossierId, passageNum) {
     renderChapterNav();
     markActiveDossierLeaf(el("tree"), entry.id);
     try {
-        const ctrl = await loadAndRenderDossier(entry.id, contentEl, settings.uiLang, passageNum);
+        const ctrl = await loadAndRenderDossier(entry.id, contentEl, settings.uiLang, passageNum, () => reqSeq !== selectWorkSeq);
         if (reqSeq !== selectWorkSeq)
             return;
         state.dossierCtrl = ctrl;
@@ -558,6 +561,7 @@ function renderHistory() {
     for (const entry of history) {
         const div = document.createElement("div");
         div.className = "side-item";
+        makeActivatable(div);
         div.textContent = entry.title;
         div.addEventListener("click", () => void selectWork(entry.workId, entry.partKey, entry.chunk));
         listEl.appendChild(div);
@@ -574,6 +578,7 @@ function renderBookmarks() {
     for (const entry of bookmarks) {
         const div = document.createElement("div");
         div.className = "side-item";
+        makeActivatable(div);
         div.textContent = entry.snippet || `${entry.workId} / ${entry.partKey}`;
         div.addEventListener("click", () => void selectWork(entry.workId, entry.partKey, entry.chunk, entry.segId));
         listEl.appendChild(div);
@@ -628,11 +633,12 @@ function wireIconRail() {
         if (w >= MIN_W)
             root.style.setProperty("--panel-w", w + "px");
     }
-    const FULLSCREEN_PANELS = new Set(["srs", "abhidhamma-srs", "mnemonic-srs"]);
+    const FULLSCREEN_PANELS = new Set(["srs", "abhidhamma-srs", "mnemonic-srs", "study-abhidhammavatara"]);
     const readerHeader = el("reader-header");
     const readerContent = el("content");
     const tocNav = el("toc-nav");
     const readerSrs = el("reader-srs");
+    const readerAvatara = document.getElementById("reader-avatara");
     function toggleReaderOverlay(target) {
         const isFullscreen = target && FULLSCREEN_PANELS.has(target);
         readerHeader.style.display = isFullscreen ? "none" : "";
@@ -640,6 +646,9 @@ function wireIconRail() {
         tocNav.style.display = isFullscreen || state.dossierId ? "none" : "";
         const isSrsOverlay = target === "srs" || target === "abhidhamma-srs" || target === "mnemonic-srs";
         readerSrs.style.display = isSrsOverlay ? "flex" : "none";
+        if (readerAvatara) {
+            readerAvatara.style.display = target === "study-abhidhammavatara" ? "flex" : "none";
+        }
     }
     switchPanel = (target, skipHashUpdate = false) => {
         if (!target)
@@ -666,14 +675,11 @@ function wireIconRail() {
             : `panel-${target}`;
         panels.forEach((p) => p.classList.toggle("active", p.id === panelIdTarget));
         toggleReaderOverlay(target);
-        if (target === "abhidhamma-srs") {
-            setSrsModeGlobal?.("abhidhamma", false);
-        }
-        else if (target === "mnemonic-srs") {
+        if (target === "srs" || target === "mnemonic-srs" || target === "abhidhamma-srs") {
             setSrsModeGlobal?.("mnemonic", false);
         }
-        else if (target === "srs") {
-            setSrsModeGlobal?.("vocab", false);
+        else if (target === "study-abhidhammavatara") {
+            ensureAvataraMounted();
         }
         if (target === "export" && state.work) {
             const exportWorkSel = document.getElementById("export-work");
@@ -779,7 +785,9 @@ function rerenderContent() {
         },
     });
     applyStaticI18n();
-    setTimeout(() => { content.scrollTop = savedScroll; }, 0);
+    if (savedScroll > 0) {
+        setTimeout(() => { content.scrollTop = savedScroll; }, 0);
+    }
 }
 let deferredPrompt = window.__deferredPwaPrompt ?? null;
 window.addEventListener('beforeinstallprompt', (e) => {
@@ -821,6 +829,8 @@ async function cacheAllForOffline(btn) {
             './data/dictionary/common_pali.json',
             './data/srs/abhidhamma_cards.json',
             './data/srs/vocabulary.json',
+            './data/srs/abhidhammavatara_dataset.json',
+            './data/srs/abhidhammavatara_verses.json',
             './data/dossiers/sukkhavipassaka.html',
             './js/app.js',
             './js/dictionary.js',
@@ -865,6 +875,27 @@ async function cacheAllForOffline(btn) {
             './js/mnemonic-lab/chapters/mula-supplements.js',
             './js/mnemonic-lab/engine.js',
             './js/mnemonic-lab/ui.js',
+            './js/abhidhammavatara/types.js',
+            './js/abhidhammavatara/i18n.js',
+            './js/abhidhammavatara/loader.js',
+            './js/abhidhammavatara/storage.js',
+            './js/abhidhammavatara/study-engine.js',
+            './js/abhidhammavatara/game-engine.js',
+            './js/abhidhammavatara/study-view.js',
+            './js/abhidhammavatara/game-view.js',
+            './js/abhidhammavatara/synthesis-types.js',
+            './js/abhidhammavatara/synthesis-catalog-dhammas.js',
+            './js/abhidhammavatara/synthesis-catalog.js',
+            './js/abhidhammavatara/synthesis-engine.js',
+            './js/abhidhammavatara/synthesis-challenge.js',
+            './js/abhidhammavatara/synthesis-challenge-view.js',
+            './js/abhidhammavatara/verse-quest-engine.js',
+            './js/abhidhammavatara/verse-quest-types.js',
+            './js/abhidhammavatara/verse-quest-view.js',
+            './js/abhidhammavatara/tetrad-engine.js',
+            './js/abhidhammavatara/confusion-engine.js',
+            './js/abhidhammavatara/synthesis-view.js',
+            './js/abhidhammavatara/ui.js',
         ];
         if (state.manifest?.groups) {
             for (const group of Object.values(state.manifest.groups)) {
@@ -915,6 +946,9 @@ function wireSettingsPanel() {
         navigator.standalone === true;
     if (installContainer && isStandalone) {
         installContainer.style.display = 'none';
+    }
+    else if (installContainer && 'caches' in window && !('onbeforeinstallprompt' in window)) {
+        installContainer.style.display = 'block';
     }
     const installBtn = document.getElementById('btn-install-pwa');
     if (installBtn) {
@@ -1014,8 +1048,13 @@ function applyStaticI18n() {
     document.documentElement.lang = settings.uiLang;
     document.querySelectorAll("[data-i18n]").forEach((node) => {
         const key = node.dataset.i18n;
-        if (key)
-            node.textContent = t(key, settings.uiLang);
+        if (key) {
+            const value = t(key, settings.uiLang);
+            if (node.hasAttribute("data-i18n-html"))
+                node.innerHTML = value;
+            else
+                node.textContent = value;
+        }
     });
     document.querySelectorAll("[data-i18n-placeholder]").forEach((node) => {
         const key = node.dataset.i18nPlaceholder;
@@ -1034,8 +1073,22 @@ function applyStaticI18n() {
     });
     updateSettingsLabels();
 }
-let abhidhammaSrsInstance = null;
 let mnemonicLabInstance = null;
+let avataraStudyInstance = null;
+function ensureAvataraMounted() {
+    if (avataraStudyInstance)
+        return avataraStudyInstance;
+    const avataraMount = document.getElementById("reader-avatara");
+    if (!avataraMount)
+        return null;
+    avataraStudyInstance = new AbhidhammavataraUI(avataraMount, settings.uiLang, {
+        onRouteTabChange: (tab) => {
+            history.replaceState(null, "", `#/study-abhidhammavatara/${tab}`);
+        },
+    });
+    avataraStudyInstance.init();
+    return avataraStudyInstance;
+}
 function refreshLocalizedUI() {
     applyStaticI18n();
     updateSettingsLabels();
@@ -1051,11 +1104,11 @@ function refreshLocalizedUI() {
                 ? t("debate_btn_close", settings.uiLang)
                 : t("debate_btn_open", settings.uiLang);
     }
-    if (abhidhammaSrsInstance) {
-        abhidhammaSrsInstance.setLang(settings.uiLang);
-    }
     if (mnemonicLabInstance) {
         mnemonicLabInstance.setLang(settings.uiLang);
+    }
+    if (avataraStudyInstance) {
+        avataraStudyInstance.setLang(settings.uiLang);
     }
     if (state.dossierCtrl) {
         state.dossierCtrl.localize(settings.uiLang);
@@ -1098,76 +1151,34 @@ function wireChunkNav() {
 let setSrsModeGlobal = null;
 function wireSrsNavigation() {
     const menuItems = document.querySelectorAll(".srs-menu-item, .srs-tab-btn");
-    const vocabPanel = document.getElementById("srs-full-body");
-    const abhidhammaPanel = document.getElementById("srs-abhidhamma-main");
     const mnemonicPanel = document.getElementById("srs-mnemonic-main");
-    const setMode = (mode, updateHashRoute = true) => {
+    const setMode = (_mode, updateHashRoute = true) => {
         menuItems.forEach((b) => {
-            const active = b.dataset.srsMode === mode;
+            const active = b.dataset.srsMode === "mnemonic";
             b.classList.toggle("active", active);
             if (b.hasAttribute("aria-selected")) {
                 b.setAttribute("aria-selected", active ? "true" : "false");
             }
         });
-        if (mode === "abhidhamma") {
-            if (vocabPanel)
-                vocabPanel.style.display = "none";
-            if (mnemonicPanel)
-                mnemonicPanel.style.display = "none";
-            if (abhidhammaPanel) {
-                abhidhammaPanel.style.display = "flex";
-                if (!abhidhammaSrsInstance) {
-                    abhidhammaSrsInstance = new AbhidhammaSrsUI(abhidhammaPanel, settings.uiLang);
-                    void abhidhammaSrsInstance.init();
-                }
-            }
-            if (updateHashRoute) {
-                history.replaceState(null, "", "#/srs/abhidhamma");
+        if (mnemonicPanel) {
+            mnemonicPanel.style.display = "flex";
+            if (!mnemonicLabInstance) {
+                mnemonicLabInstance = new MnemonicLabUI(mnemonicPanel, settings.uiLang);
+                mnemonicLabInstance.init();
             }
         }
-        else if (mode === "mnemonic") {
-            if (vocabPanel)
-                vocabPanel.style.display = "none";
-            if (abhidhammaPanel)
-                abhidhammaPanel.style.display = "none";
-            if (mnemonicPanel) {
-                mnemonicPanel.style.display = "flex";
-                if (!mnemonicLabInstance) {
-                    mnemonicLabInstance = new MnemonicLabUI(mnemonicPanel, settings.uiLang);
-                    mnemonicLabInstance.init();
-                }
-            }
-            if (updateHashRoute) {
-                history.replaceState(null, "", "#/srs/mnemonic");
-            }
-        }
-        else {
-            if (abhidhammaPanel)
-                abhidhammaPanel.style.display = "none";
-            if (mnemonicPanel)
-                mnemonicPanel.style.display = "none";
-            if (vocabPanel)
-                vocabPanel.style.display = "flex";
-            if (updateHashRoute) {
-                history.replaceState(null, "", "#/srs");
-            }
+        if (updateHashRoute) {
+            history.replaceState(null, "", "#/srs/mnemonic");
         }
     };
     setSrsModeGlobal = setMode;
     menuItems.forEach((btn) => {
         btn.addEventListener("click", () => {
-            const mode = btn.dataset.srsMode || "vocab";
-            setMode(mode, true);
+            setMode("mnemonic", true);
             collapseSidePanel?.();
         });
     });
-    const activeBtn = document.querySelector(".srs-tab-btn.active, .srs-menu-item.active");
-    if (activeBtn?.dataset.srsMode === "abhidhamma") {
-        setMode("abhidhamma", false);
-    }
-    else if (activeBtn?.dataset.srsMode === "mnemonic") {
-        setMode("mnemonic", false);
-    }
+    setMode("mnemonic", false);
 }
 function parseHash() {
     const hash = location.hash.replace(/^#\/?/, "");
@@ -1179,11 +1190,21 @@ function parseHash() {
     let panel = "tipitaka";
     let workId, partKey, chunkIndexStr;
     let dossierId;
-    const knownPanels = new Set(["tipitaka", "dictionary", "history", "search", "settings", "export", "srs", "abhidhamma-srs", "mnemonic-srs"]);
+    let avataraTab;
+    const knownPanels = new Set(["tipitaka", "dictionary", "history", "search", "settings", "export", "srs", "abhidhamma-srs", "mnemonic-srs", "study-abhidhammavatara"]);
     if (parts[0] === "dossier" && parts[1]) {
         parts.shift();
         dossierId = parts.shift();
         panel = "tipitaka";
+    }
+    else if (parts[0] === "study-abhidhammavatara") {
+        const sub = parts[1];
+        parts.shift();
+        panel = "study-abhidhammavatara";
+        if (sub === "game" || sub === "study" || sub === "synthesis" || sub === "quest" || sub === "anki") {
+            parts.shift();
+            avataraTab = sub;
+        }
     }
     else if (parts[0] === "srs" && parts[1] === "abhidhamma") {
         parts.shift();
@@ -1205,10 +1226,14 @@ function parseHash() {
     if (dossierId) {
         route.dossierId = dossierId;
     }
+    if (avataraTab) {
+        route.avataraTab = avataraTab;
+    }
     if (workId && partKey && chunkIndexStr) {
         route.workId = workId;
         route.partKey = partKey;
-        route.chunkIndex = Number(chunkIndexStr);
+        const parsedChunk = Number(chunkIndexStr);
+        route.chunkIndex = Number.isFinite(parsedChunk) ? parsedChunk : 0;
     }
     const queryPart = location.hash.split('?')[1];
     const urlParams = new URLSearchParams(queryPart || "");
@@ -1233,8 +1258,16 @@ function wireRouting() {
         if (!route)
             return;
         const activeBtn = document.querySelector(".rail-btn.active");
-        if (!activeBtn || activeBtn.dataset.panel !== route.panel || route.panel === "srs" || route.panel === "abhidhamma-srs" || route.panel === "mnemonic-srs") {
+        if (!activeBtn ||
+            activeBtn.dataset.panel !== route.panel ||
+            route.panel === "srs" ||
+            route.panel === "abhidhamma-srs" ||
+            route.panel === "mnemonic-srs" ||
+            route.panel === "study-abhidhammavatara") {
             switchPanel?.(route.panel, true);
+        }
+        if (route.panel === "study-abhidhammavatara" && route.avataraTab) {
+            ensureAvataraMounted()?.setTab(route.avataraTab, false);
         }
         if (route.dossierId) {
             if (state.dossierId === route.dossierId) {
@@ -1320,12 +1353,6 @@ async function init() {
     initSearchPanel(el("search-input"), el("search-results"), (hit) => void selectWork(hit.workId, hit.partKey, hit.chunk || 0, hit.segId));
     initSelectionHandler(el("content"));
     initExportPanel(state.manifest, el("export-panel-body"), () => state.work?.id ?? null);
-    initSrsPanel(el("srs-full-body"));
-    const abhidhammaMount = document.getElementById("srs-abhidhamma-main");
-    if (abhidhammaMount) {
-        abhidhammaSrsInstance = new AbhidhammaSrsUI(abhidhammaMount, settings.uiLang);
-        void abhidhammaSrsInstance.init();
-    }
     const mnemonicMount = document.getElementById("srs-mnemonic-main");
     if (mnemonicMount) {
         mnemonicLabInstance = new MnemonicLabUI(mnemonicMount, settings.uiLang);
@@ -1336,6 +1363,9 @@ async function init() {
     if (route) {
         if (route.panel !== "tipitaka") {
             switchPanel?.(route.panel, true);
+        }
+        if (route.panel === "study-abhidhammavatara" && route.avataraTab) {
+            ensureAvataraMounted()?.setTab(route.avataraTab, false);
         }
         if (route.dossierId) {
             await selectDossier(route.dossierId, route.passageNum);
@@ -1360,7 +1390,7 @@ if (toggleInterlocutorBtn && interlocutorContainer) {
         if (!isInterlocutorLoaded) {
             toggleInterlocutorBtn.textContent = t('debate_btn_loading', settings.uiLang);
             try {
-                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=36b7ca77');
+                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=82bceae5');
                 initInterlocutorPanel(interlocutorContainer);
                 isInterlocutorLoaded = true;
                 interlocutorContainer.addEventListener('interlocutor-submit', (e) => {
@@ -1376,10 +1406,12 @@ if (toggleInterlocutorBtn && interlocutorContainer) {
         if (interlocutorContainer.style.display === 'none') {
             interlocutorContainer.style.display = 'block';
             toggleInterlocutorBtn.textContent = t('debate_btn_close', settings.uiLang);
+            toggleInterlocutorBtn.setAttribute('aria-expanded', 'true');
         }
         else {
             interlocutorContainer.style.display = 'none';
             toggleInterlocutorBtn.textContent = t('debate_btn_open', settings.uiLang);
+            toggleInterlocutorBtn.setAttribute('aria-expanded', 'false');
         }
     });
 }

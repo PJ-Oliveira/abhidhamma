@@ -39,7 +39,7 @@ Realidade última discreta (paramattha-dhamma). No sistema Abhidhammika, designa
 Ação volitiva (*cetanā*) que produz resultado (*vipāka*). No Abhidhamma, kamma é definido como a *cetanā* (intenção) que constitui o elemento formativo (*saṅkhāra*) nos processos cognitivos (*vīthicitta*). Dividido em kamma kusala (hábil), akusala (não-hábil) e abyākata (indeterminado). A forma sânscrita "karma" é um sânscritismo que contamina os textos Pāli e deve ser sempre corrigida para "kamma".
 
 **Compostos principais:**
-- *kammapaccaya* — condição de kamma (12ª entre os 24 paccayas da Paṭṭhāna)
+- *kammapaccaya* — condição de kamma (13ª entre os 24 paccayas da Paṭṭhāna)
 - *kammaja rūpa* — materialidade nascida do kamma
 - *kammavipāka* — resultado do kamma
 - *kammajā kalāpā* — grupos de materialidade gerados pelo kamma
@@ -86,7 +86,7 @@ Estado de absorção meditativa caracterizado pelo desenvolvimento de fatores es
 **Variantes ortográficas incorretas:** samsara, Samsara (sem anusvāra)
 
 **Definição técnica:**
-O ciclo contínuo de renascimentos (*punabbhava*) impulsionado por *taṇhā* (sede) e *avijjā* (ignorância). No Abhidhamma, saṃsāra é compreendido como a concatenação ininterrupta de processos cognitivos (*citta-vīthi*) através de múltiplas existências, ligados pelo processo de paṭisandhi-citta (consciência de reconexão) e bhavanga-citta (consciência de existência).
+O ciclo contínuo de renascimentos (*punabbhava*) impulsionado por *taṇhā* (sede) e *avijjā* (ignorância). No Abhidhamma, saṃsāra é compreendido como a concatenação ininterrupta de processos cognitivos (*citta-vīthi*) através de múltiplas existências, ligados pelo processo de paṭisandhi-citta (consciência de reconexão) e bhavaṅga-citta (consciência de existência).
 
 **Erros corrigidos:** 69 instâncias de "samsara" → "saṃsāra".
 
@@ -98,7 +98,7 @@ O ciclo contínuo de renascimentos (*punabbhava*) impulsionado por *taṇhā* (s
 **Tradução recorrente problemática:** "fatores mentais" (aceitável mas imprecisa)
 
 **Definição técnica:**
-Concomitante mental. Dentre as quatro categorias de paramatthadhammā, os cetasikas são os 52 fatores mentais que surgem e desaparecem conjuntamente com o citta (*cittasampayutta*), têm o mesmo objeto (*ekārammaṇa*), a mesma base (*ekavatthu*) e surgem ao mesmo tempo (*ekuppāda*). Classificados em: *aññasamānā* (universais + ocasionais = 25), *akusala* (14) e *sobhana* (25).
+Concomitante mental. Dentre as quatro categorias de paramatthadhammā, os cetasikas são os 52 fatores mentais que surgem e desaparecem conjuntamente com o citta (*cittasampayutta*), têm o mesmo objeto (*ekārammaṇa*), a mesma base (*ekavatthu*) e surgem ao mesmo tempo (*ekuppāda*). Classificados em: *aññasamānā* (universais + ocasionais = 13), *akusala* (14) e *sobhana* (25).
 
 **Nota terminológica:** "fatores mentais" (579 instâncias) é uma tradução pedagogicamente funcional mas ontologicamente imprecisa, pois "fator" (do latim *factor*) implica agente causal ativo, enquanto *cetasika* é um concomitante discreto que CO-SURGE com o citta, não uma causa separada. Preferir "cetasikas" (sem tradução) ou "concomitantes mentais" para maior precisão técnica.
 
@@ -110,7 +110,7 @@ Concomitante mental. Dentre as quatro categorias de paramatthadhammā, os cetasi
 **Tradução corrigida:** dhamma-dhātu (não: "elemento dos fenômenos mentais")
 
 **Definição técnica:**
-O 18º elemento (*dhātu*) no sistema das 18 dhātus. Corresponde ao objeto da consciência mental (*manoviññāṇa-dhātu*). Inclui: os 52 cetasikas, os 16 rūpas sutis (excluindo os 10 pasāda-rūpas e os 4 mahābhūtas), o nibbāna, e os paññattis (conceitos). Distingue-se de *mano-dhātu* (que inclui pañca-dvārāvajjana-citta e as 2 sampaṭicchana-cittas).
+O 17º elemento (*dhātu*) no sistema das 18 dhātus. Corresponde ao objeto da consciência mental (*manoviññāṇa-dhātu*). Inclui: os 52 cetasikas, os 16 rūpas sutis (*sukhuma-rūpa*: as 28 rūpas menos os 5 *pasāda-rūpas* e os 7 *gocara-rūpas*) e o nibbāna (52 + 16 + 1 = 69 dhammas). Os paññattis (conceitos) não são *paramattha-dhammā* e não estão incluídos. Distingue-se de *mano-dhātu* (que inclui pañca-dvārāvajjana-citta e as 2 sampaṭicchana-cittas).
 
 **Erros corrigidos:** 83 instâncias de "elemento dos fenômenos mentais" / "elemento dos fenômenos" → "dhamma-dhātu".
 
@@ -154,9 +154,9 @@ A abertura da Dhammasaṅgaṇī traduz *kusalā dhammā* → "Estados benéfico
 **Traduções variadas identificadas no corpus:** "benéfico/prejudicial", "hábil/inábil", "saudável/insalubre", "virtuoso/vicioso"
 
 **Definição técnica:**
-*Kusala*: habilidoso, virtuoso, psicologicamente saudável. Tecnicamente: dhamma que, quando praticado, produz resultado kammico desejável (*sukhavipāka*) e não gera arrependimento (*anutāpa*). *Akusala*: o oposto — dhamma não-hábil, que produz resultado indesejável e gera arrependimento. A tradução "benéfico/prejudicial" é funcional mas perde a conotação de habilidade (*kośala*) implícita no Pāli.
+*Kusala*: habilidoso (*kosalla*), virtuoso, conducente ao bem-estar. Tecnicamente: dhamma que, quando praticado, produz resultado kammico desejável (*sukhavipāka*) e não gera arrependimento (*anutāpa*). *Akusala*: o oposto — dhamma não-hábil, que produz resultado indesejável e gera arrependimento. Traduções como "benéfico/prejudicial" são funcionais mas perdem a conotação de habilidade (*kosalla*) implícita no Pāli.
 
-**Tradução recomendada:** "hábil/não-hábil" ou conservar "kusala/akusala" sem tradução em textos técnicos.
+**Política adotada (2026-12):** conservar *kusala* / *akusala* sem tradução em todo o texto em português (invariáveis: "ações kusala", "estados akusala"). O mesmo vale para *kilesa* (plural *kilesas*), *citta*, *manas* e *cetasika*.
 
 ---
 

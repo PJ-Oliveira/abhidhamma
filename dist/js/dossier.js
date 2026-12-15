@@ -1,4 +1,4 @@
-import { t } from "./i18n.js?v=36b7ca77";
+import { t } from "./i18n.js?v=82bceae5";
 export const DOSSIERS = [
     {
         id: "sukkhavipassaka",
@@ -14,7 +14,30 @@ export function findDossier(id) {
 export function clearDossierCache() {
     htmlCache.clear();
 }
+const LANG_BLOCK_FALLBACK = "en";
+export function localizeDossierLangBlocks(root, uiLang) {
+    const groups = new Map();
+    root.querySelectorAll("[data-dossier-lang]").forEach((node) => {
+        const parent = node.parentElement ?? root;
+        const name = node.dataset.dossierLangGroup ?? "";
+        const byName = groups.get(parent) ?? new Map();
+        const group = byName.get(name) ?? [];
+        group.push(node);
+        byName.set(name, group);
+        groups.set(parent, byName);
+    });
+    groups.forEach((byName) => {
+        byName.forEach((group) => {
+            const match = group.find((node) => node.dataset.dossierLang === uiLang) ??
+                group.find((node) => node.dataset.dossierLang === LANG_BLOCK_FALLBACK);
+            group.forEach((node) => {
+                node.hidden = node !== match;
+            });
+        });
+    });
+}
 export function localizeDossierChrome(root, uiLang) {
+    localizeDossierLangBlocks(root, uiLang);
     root.querySelectorAll("[data-dossier-i18n]").forEach((node) => {
         const key = node.dataset.dossierI18n;
         if (key)
@@ -90,7 +113,7 @@ function wireToolbarRovingTabindex(toolbar) {
         }
     });
 }
-export async function loadAndRenderDossier(dossierId, container, uiLang, initialPassageNum) {
+export async function loadAndRenderDossier(dossierId, container, uiLang, initialPassageNum, isStale) {
     const entry = findDossier(dossierId);
     if (!entry)
         return null;
@@ -103,6 +126,8 @@ export async function loadAndRenderDossier(dossierId, container, uiLang, initial
         html = await res.text();
         htmlCache.set(entry.id, html);
     }
+    if (isStale?.())
+        return null;
     container.innerHTML = html;
     const root = container.querySelector(".dossier-root") ?? container;
     let currentLang = uiLang;

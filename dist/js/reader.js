@@ -1,6 +1,6 @@
-import { settings } from "./state.js?v=36b7ca77";
-import { createLogger } from "./logger.js?v=36b7ca77";
-import { t } from "./i18n.js?v=36b7ca77";
+import { settings } from "./state.js?v=82bceae5";
+import { createLogger } from "./logger.js?v=82bceae5";
+import { t } from "./i18n.js?v=82bceae5";
 const log = createLogger("reader");
 const chunkCache = new Map();
 export async function loadChunk(workId, partKey, fileName) {
@@ -125,13 +125,14 @@ export function renderSegments(segments, container, options = {}) {
         if (!showPali)
             translationLine.appendChild(bookmarkBtn);
         div.appendChild(translationLine);
-        if (!translText)
+        if (!translText && showPali)
             translationLine.style.display = "none";
         container.appendChild(div);
         div.querySelectorAll(".var-note").forEach((sup) => {
             sup.addEventListener("mouseenter", (evt) => {
                 const idx = Number(sup.dataset.note);
-                const noteText = (seg.notes ?? [])[idx];
+                const notes = lang === "es" && seg.notes_es ? seg.notes_es : (seg.notes ?? []);
+                const noteText = notes[idx];
                 if (noteText)
                     onNoteHover?.(evt, noteText);
             });

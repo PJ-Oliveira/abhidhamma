@@ -1,0 +1,940 @@
+[
+ {
+  "id": 1,
+  "rend": "book",
+  "paranum": null,
+  "pali": "Letters on Vipassanā",
+  "pt": "Cartas sobre a Vipassanā",
+  "en": "",
+  "es": "Cartas sobre la Vipassanā"
+ },
+ {
+  "id": 2,
+  "rend": "subhead",
+  "paranum": null,
+  "pali": "Nina van Gorkom",
+  "pt": "Nina van Gorkom",
+  "en": "",
+  "es": "Nina van Gorkom"
+ },
+ {
+  "id": 3,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Letters on Vipassanā",
+  "pt": "Cartas sobre a Vipassanā",
+  "en": "",
+  "es": "Cartas sobre la Vipassanā"
+ },
+ {
+  "id": 4,
+  "rend": "chapter",
+  "paranum": null,
+  "pali": "Preface",
+  "pt": "Prefácio",
+  "en": "",
+  "es": "Prefacio"
+ },
+ {
+  "id": 5,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "This book consists of a compilation of letters on the Dhamma to Sarah Abbott, Alan Weller, Robert Kirkpatrick and other friends. These letters were written in the period between 1980 until 1992. The material I have used are tapes of Acharn Sujin’s lectures and conversations with her on the development of right understanding. She encourages people to develop understanding of the present moment, since that is the way to the ultimate goal, namely, the eradication of the clinging to the concept of self and of all other defilements. What the Buddha taught is not mere theory, but it is to be realized right now, at this moment. The Buddha taught that all mental phenomena and physical phenomena which naturally appear in our daily life can be object of mindfulness and right understanding.",
+  "pt": "Este livro consiste em uma compilação de cartas sobre o Dhamma dirigidas a Sarah Abbott, Alan Weller, Robert Kirkpatrick e outros amigos. Estas cartas foram escritas no período entre 1980 e 1992. O material que utilizei são gravações das palestras de Acharn Sujin e de conversas com ela sobre o desenvolvimento da compreensão correta. Ela encoraja as pessoas a desenvolver a compreensão do momento presente, pois esse é o caminho para a meta última, a saber, a erradicação do apego ao conceito de eu e de todas as outras kilesas. O que o Buda ensinou não é mera teoria; deve ser realizado agora, neste exato momento. O Buda ensinou que todos as realidades mentais e realidades físicas que surgem naturalmente em nossa vida diária podem ser objeto de atenção e de compreensão correta.",
+  "en": "",
+  "es": "Este libro consiste en una compilación de cartas sobre el Dhamma dirigidas a Sarah Abbott, Alan Weller, Robert Kirkpatrick y otros amigos. Estas cartas se escribieron en el período comprendido entre 1980 y 1992. El material que he utilizado son grabaciones de las charlas de Acharn Sujin y de conversaciones con ella sobre el desarrollo de la comprensión correcta. Ella anima a las personas a desarrollar la comprensión del momento presente, pues ese es el camino hacia la meta última, a saber, la erradicación del apego al concepto de yo y de todas las demás kilesas. Lo que enseñó el Buda no es mera teoría; debe realizarse ahora mismo, en este momento. El Buda enseñó que todos las realidades mentales y realidades físicas que surgen naturalmente en nuestra vida diaria pueden ser objeto de atención y de comprensión correcta."
+ },
+ {
+  "id": 6,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "I greatly appreciate Acharn Sujin’s constant reminders to develop right understanding naturally, and not to force oneself to particular practices. Before one realizes it, one is lured by clinging to the idea of self. The scriptures are subtle, profound in meaning, and when one is reading them one may be deluded by wrong understanding. Acharn Sujin’s clear explanations of the Dhamma are of immense value and can have a great impact on one’s life. I hope that the reader will find these letters on vipassanā beneficial.",
+  "pt": "Aprecio muito os lembretes constantes de Acharn Sujin para que se desenvolva a compreensão correta de maneira natural, e para que não se force a práticas particulares. Antes que se perceba, a pessoa é seduzida pelo apego à ideia de eu. As escrituras são sutis e profundas em seu significado, e quem as lê pode se iludir com uma compreensão errada. As explicações claras de Acharn Sujin sobre o Dhamma são de imenso valor e podem ter grande impacto na vida da pessoa. Espero que o leitor considere estas cartas sobre a vipassanā kusala.",
+  "en": "",
+  "es": "Aprecio mucho los recordatorios constantes de Acharn Sujin para desarrollar la comprensión correcta de manera natural, y para no forzarse a prácticas particulares. Antes de darse cuenta, uno es seducido por el apego a la idea de yo. Las escrituras son sutiles y profundas en su significado, y quien las lee puede engañarse con una comprensión errónea. Las explicaciones claras de Acharn Sujin sobre el Dhamma son de un valor inmenso y pueden tener un gran impacto en la vida de uno. Espero que el lector encuentre beneficiosas estas cartas sobre la vipassanā."
+ },
+ {
+  "id": 7,
+  "rend": "chapter",
+  "paranum": null,
+  "pali": "Introduction",
+  "pt": "Introdução",
+  "en": "",
+  "es": "Introducción"
+ },
+ {
+  "id": 8,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "I shall explain some terms and notions of the Dhamma I am using in order to facilitate the reading of this book.",
+  "pt": "Explicarei alguns termos e noções do Dhamma que utilizo para facilitar a leitura deste livro.",
+  "en": "",
+  "es": "Explicaré algunos términos y nociones del Dhamma que utilizo para facilitar la lectura de este libro."
+ },
+ {
+  "id": 9,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "It is essential to know the difference between what is real in conventional sense and what is real in the absolute or ultimate sense. If we only know conventional truth and do not know ultimate truth, the clinging to the concept of self and all other defilements cannot be eradicated. Notions such as person, world or tree are conventional truth, they are concepts we can think of, but they are not real in the ultimate sense. Mental phenomena or nāma and physical phenomena or rūpa are ultimate realities or paramattha dhammas. They have each their own inalterable characteristic, they are real for everybody; the names of realities can be changed but their characteristics are inalterable. Nāma is the reality which experiences something, whereas rūpa does not experience anything. Seeing, for example, is nāma, it experiences visible object which is rūpa. We may change the names “seeing” or “visible object”, but their characteristics cannot be changed. Seeing is real for everybody, anger is real for everybody, no matter how we name it. A person is not real in the ultimate sense; what we take for a person are ever changing nāmas and rūpas.",
+  "pt": "É essencial saber a diferença entre o que é real no sentido convencional e o que é real no sentido absoluto, ou último. Se conhecemos apenas a verdade convencional e não conhecemos a verdade última, o apego ao conceito de eu e todas as outras kilesas não podem ser erradicados. Noções como pessoa, mundo ou árvore são verdade convencional; são conceitos em que podemos pensar, mas não são reais no sentido último. As realidades mentais, ou nāma, e as realidades físicas, ou rūpa, são realidades últimas, ou paramattha dhammas. Cada um tem sua própria característica imutável; são reais para todos. Os nomes das realidades podem ser mudados, mas suas características são imutáveis. Nāma é a realidade que experiencia algo, ao passo que rūpa não experiencia nada. Ver, por exemplo, é nāma; experiencia o objeto visível, que é rūpa. Podemos mudar os nomes “ver” ou “objeto visível”, mas suas características não podem ser mudadas. Ver é real para todos, a raiva é real para todos, não importa como a chamemos. Uma pessoa não é real no sentido último; o que tomamos por pessoa são nāmas e rūpas em constante mudança.",
+  "en": "",
+  "es": "Es esencial saber la diferencia entre lo que es real en sentido convencional y lo que es real en sentido absoluto, o último. Si solo conocemos la verdad convencional y no conocemos la verdad última, no pueden erradicarse el apego al concepto de yo ni todas las demás kilesas. Nociones como persona, mundo o árbol son verdad convencional; son conceptos en los que podemos pensar, pero no son reales en sentido último. Las realidades mentales, o nāma, y las realidades físicas, o rūpa, son realidades últimas, o paramattha dhammas. Cada uno tiene su propia característica inalterable; son reales para todos. Los nombres de las realidades pueden cambiarse, pero sus características son inalterables. Nāma es la realidad que experimenta algo, mientras que rūpa no experimenta nada. Ver, por ejemplo, es nāma; experimenta el objeto visible, que es rūpa. Podemos cambiar los nombres “ver” u “objeto visible”, pero sus características no pueden cambiarse. Ver es real para todos, la ira es real para todos, no importa cómo la llamemos. Una persona no es real en sentido último; lo que tomamos por persona son nāmas y rūpas en constante cambio."
+ },
+ {
+  "id": 10,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Citta, or a moment of consciousness, is nāma, it experiences an object. Seeing is a citta which experiences visible object, hearing is a citta which experiences sound. Cittas experience their appropriate objects through six doors, the doors of the senses and the mind-door.",
+  "pt": "Citta, ou um momento de consciência, é nāma; experiencia um objeto. Ver é um citta que experiencia o objeto visível, ouvir é um citta que experiencia o som. Os cittas experienciam seus objetos apropriados por seis portas: as portas dos sentidos e a porta da mente.",
+  "en": "",
+  "es": "Citta, o un momento de consciencia, es nāma; experimenta un objeto. Ver es un citta que experimenta el objeto visible, oír es un citta que experimenta el sonido. Los cittas experimentan sus objetos apropiados a través de seis puertas: las puertas de los sentidos y la puerta de la mente."
+ },
+ {
+  "id": 11,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Cittas are variegated: some cittas are wholesome, kusala, some are unwholesome, akusala, and some are neither kusala nor akusala. One citta arises at a time and then falls away, to be succeeded by the next citta. Our life is an unbroken series of citta. Each citta is accompanied by several mental factors, cetasikas, which each perform their own function while they assist the citta in knowing the object. Some cetasikas accompany each citta, whereas other types of cetasikas accompany only particular types of citta. Attachment, lobha, aversion, dosa and ignorance, moha, are akusala cetasikas which accompany only akusala cittas. Non-attachment, alobha, non-aversion or kindness, adosa, and wisdom, amoha or paññā, are sobhana cetasikas, beautiful cetasikas, which can accompany only sobhana cittas.",
+  "pt": "Os cittas são variados: alguns são kusala, kusala; alguns são não kusala, akusala; e alguns não são nem kusala nem akusala. Um citta surge de cada vez e depois desaparece, sendo sucedido pelo citta seguinte. Nossa vida é uma série ininterrupta de cittas. Cada citta é acompanhado por vários fatores mentais, os cetasikas, que desempenham cada um sua própria função enquanto auxiliam o citta a conhecer o objeto. Alguns cetasikas acompanham cada citta, ao passo que outros tipos de cetasikas acompanham apenas determinados tipos de citta. Apego, lobha, aversão, dosa, e ignorância, moha, são cetasikas akusala, que acompanham apenas cittas akusala. Não-apego, alobha, não-aversão ou bondade, adosa, e sabedoria, amoha ou paññā, são cetasikas sobhana, cetasikas belos, que só podem acompanhar cittas sobhana.",
+  "en": "",
+  "es": "Los cittas son variados: algunos son beneficiosos, kusala; algunos son no beneficiosos, akusala; y algunos no son ni kusala ni akusala. Un citta surge a la vez y luego desaparece, siendo sucedido por el citta siguiente. Nuestra vida es una serie ininterrumpida de cittas. Cada citta está acompañado por varios factores mentales, los cetasikas, que cumplen cada uno su propia función mientras ayudan al citta a conocer el objeto. Algunos cetasikas acompañan a cada citta, mientras que otros tipos de cetasikas acompañan solo a determinados tipos de citta. El apego, lobha, y la aversión, dosa, y la ignorancia, moha, son cetasikas akusala, que acompañan solo a cittas akusala. El no-apego, alobha, la no-aversión o bondad, adosa, y la sabiduría, amoha o paññā, son cetasikas sobhana, cetasikas bellos, que solo pueden acompañar a cittas sobhana."
+ },
+ {
+  "id": 12,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Citta and cetasika which are both nāma, arise because of their appropriate conditions. Wholesome qualities and unwholesome qualities which arose in the past can condition the arising of such qualities at present. Since each citta is succeeded by the next one wholesome qualities and unwholesome qualities can be accumulated from one moment to the next moment, and thus there are conditions for their arising at the present time.",
+  "pt": "O citta e o cetasika, que são ambos nāma, surgem por suas condições apropriadas. Qualidades kusala e qualidades não kusala que surgiram no passado podem condicionar o surgimento de tais qualidades no presente. Como cada citta é sucedido pelo seguinte, qualidades kusala e não kusala podem se acumular de um momento para o outro, e assim há condições para o seu surgimento no presente.",
+  "en": "",
+  "es": "El citta y el cetasika, que son ambos nāma, surgen por sus condiciones apropiadas. Las cualidades beneficiosas y las no beneficiosas que surgieron en el pasado pueden condicionar el surgimiento de tales cualidades en el presente. Como cada citta es sucedido por el siguiente, las cualidades beneficiosas y no beneficiosas pueden acumularse de un momento al siguiente, y así hay condiciones para su surgimiento en el tiempo presente."
+ },
+ {
+  "id": 13,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Some cittas are results of akusala kamma and kusala kamma, they are vipākacittas. Kamma is intention or volition. An unwholesome volition can motivate an unwholesome deed which can bring an unpleasant result later on, and a wholesome volition can motivate a wholesome deed which can bring a pleasant result later on. Akusala kamma and kusala kamma are accumulated from one moment to the next moment of citta, and thus they can produce result later on. Kamma produces result in the form of rebirth-consciousness, or, in the course of life, in the form of seeing, hearing, smelling, tasting and the experience of tangible object through the bodysense. These vipākacittas experience pleasant objects or unpleasant objects, depending on the kamma which produces them. Cittas which experience objects through the six doors arise in a process of cittas. When, for example, hearing arises, it occurs within a series or process of cittas, all of which experience sound. Only hearing-consciousness hears, but the other cittas within that process, which is called the ear-door process, perform each their own function. Hearing-consciousness is vipākacitta, it merely hears the sound, it neither likes it nor dislikes it. After hearing-consciousness has fallen away there are, within that process, akusala cittas or kusala cittas which experience the sound with unwholesomeness or with wholesomeness. There can be akusala cittas with attachment or with aversion towards the sound, or there can be kusala cittas. There are processes of cittas experiencing an object through the eye-door, the ear-door, the nose-door, the tongue-door, the body-door and the mind-door. After the cittas of a sense-door process have fallen away, the object is experienced by cittas arising in a mind-door process, and after that process has been completed there can be other mind-door processes of cittas which think of concepts. Cittas arise and fall away in succession so rapidly that it seems that cittas such as seeing and thinking of what is seen occur at the same time, but in reality there are different types of citta arising in different processes. We believe, for example, that we see a table, but in reality there is a process of cittas experiencing visible object through the eyesense, and then there is a process of cittas experiencing visible object through the mind-door, and later on there are other mind-door processes of cittas which think of the concept of table. For the development of right understanding it is important to know that there are different cittas which experience different objects through the six doorways.",
+  "pt": "Alguns cittas são resultados de akusala kamma e de kusala kamma; são os vipākacittas. Kamma é intenção ou volição. Uma volição não kusala pode motivar uma ação não kusala que trará um resultado desagradável mais tarde, e uma volição kusala pode motivar uma ação kusala que trará um resultado agradável mais tarde. O akusala kamma e o kusala kamma se acumulam de um momento de citta para o seguinte, e assim podem produzir resultado mais tarde. O kamma produz resultado na forma do citta de renascimento, ou, no curso da vida, na forma de ver, ouvir, cheirar, saborear e da experiência do objeto tangível pelo sentido do corpo. Esses vipākacittas experienciam objetos agradáveis ou objetos desagradáveis, dependendo do kamma que os produz. Os cittas que experienciam objetos pelas seis portas surgem em um processo de cittas. Quando, por exemplo, surge o ouvir, ele ocorre dentro de uma série ou processo de cittas, todos os quais experienciam o som. Somente o ouvir-consciência ouve, mas os demais cittas dentro desse processo, que se chama processo da porta do ouvido, desempenham cada um sua própria função. O ouvir-consciência é um vipākacitta; apenas ouve o som, não gosta nem desgosta dele. Depois que o ouvir-consciência desapareceu, dentro desse processo há akusala cittas ou kusala cittas que experienciam o som com não-benefício ou com benefício. Pode haver akusala cittas com apego ou com aversão em relação ao som, ou pode haver kusala cittas. Há processos de cittas que experienciam um objeto pela porta do olho, pela porta do ouvido, pela porta do nariz, pela porta da língua, pela porta do corpo e pela porta da mente. Depois que os cittas de um processo de porta dos sentidos desapareceram, o objeto é experienciado por cittas que surgem em um processo da porta da mente, e depois que esse processo se completa podem surgir outros processos da porta da mente, com cittas que pensam em conceitos. Os cittas surgem e desaparecem em sucessão tão rapidamente que parece que cittas como ver e pensar sobre o que se vê ocorrem ao mesmo tempo; na realidade, há diferentes tipos de citta surgindo em processos diferentes. Acreditamos, por exemplo, que vemos uma mesa, mas na realidade há um processo de cittas que experienciam o objeto visível pelo órgão da visão, depois há um processo de cittas que experienciam o objeto visível pela porta da mente, e mais tarde há outros processos da porta da mente, com cittas que pensam no conceito de mesa. Para o desenvolvimento da compreensão correta, é importante saber que há diferentes cittas que experienciam diferentes objetos pelas seis portas.",
+  "en": "",
+  "es": "Algunos cittas son resultados del akusala kamma y del kusala kamma; son los vipākacittas. El kamma es intención o volición. Una volición no beneficiosa puede motivar una acción no beneficiosa que traerá más tarde un resultado desagradable, y una volición beneficiosa puede motivar una acción beneficiosa que traerá más tarde un resultado agradable. El akusala kamma y el kusala kamma se acumulan de un momento de citta al siguiente, y así pueden producir resultado más tarde. El kamma produce resultado en forma de citta de renacimiento o, en el curso de la vida, en forma de ver, oír, oler, saborear y de la experiencia del objeto tangible a través del sentido corporal. Estos vipākacittas experimentan objetos agradables u objetos desagradables, según el kamma que los produce. Los cittas que experimentan objetos a través de las seis puertas surgen en un proceso de cittas. Cuando, por ejemplo, surge el oír, ocurre dentro de una serie o proceso de cittas, todos los cuales experimentan el sonido. Solo el oír-consciencia oye, pero los demás cittas dentro de ese proceso, que se llama proceso de la puerta del oído, cumplen cada uno su propia función. El oír-consciencia es un vipākacitta; solo oye el sonido, no le gusta ni le disgusta. Después de que el oír-consciencia ha desaparecido, dentro de ese proceso hay cittas akusala o cittas kusala que experimentan el sonido con no beneficio o con beneficio. Puede haber cittas akusala con apego o con aversión hacia el sonido, o puede haber cittas kusala. Hay procesos de cittas que experimentan un objeto a través de la puerta del ojo, de la puerta del oído, de la puerta de la nariz, de la puerta de la lengua, de la puerta del cuerpo y de la puerta de la mente. Después de que los cittas de un proceso de puerta de los sentidos han desaparecido, el objeto es experimentado por cittas que surgen en un proceso de la puerta de la mente, y después de que ese proceso se completa puede haber otros procesos de la puerta de la mente, con cittas que piensan en conceptos. Los cittas surgen y desaparecen en sucesión tan rápidamente que parece que cittas como el ver y el pensar en lo que se ve ocurren al mismo tiempo; en realidad, hay distintos tipos de citta que surgen en procesos diferentes. Creemos, por ejemplo, que vemos una mesa, pero en realidad hay un proceso de cittas que experimentan el objeto visible a través del órgano de la vista, luego hay un proceso de cittas que experimentan el objeto visible a través de la puerta de la mente, y más tarde hay otros procesos de la puerta de la mente, con cittas que piensan en el concepto de mesa. Para el desarrollo de la comprensión correcta es importante saber que hay distintos cittas que experimentan distintos objetos a través de las seis puertas."
+ },
+ {
+  "id": 14,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Rūpa does not know or experience anything. What we call the body are different kinds of rūpa which arise and then fall away. Rūpas arise and fall away in groups or units of rūpas. Each group consists of several kinds of rūpas which always include four kinds of rūpas which are called the four Great Elements: the Element of Earth or solidity, appearing as hardness or softness, the Element of Water or cohesion, the Element of Fire or temperature, appearing as heat or cold, and the Element of Wind, appearing as motion or pressure. Solidity, temperature and motion or pressure are objects which can be experienced through the bodysense, whereas cohesion can only be experienced through the mind-door.",
+  "pt": "Rūpa no conhece nem experiencia nada. O que chamamos de corpo são diferentes tipos de rūpa que surgem e depois desaparecem. Os rūpas surgem e desaparecem em grupos ou unidades de rūpas. Cada grupo consiste em vários tipos de rūpas, que sempre incluem quatro tipos de rūpas chamados os quatro Grandes Elementos: o Elemento Terra, ou solidez, que aparece como dureza ou maciez; o Elemento Água, ou coesão; o Elemento Fogo, ou temperatura, que aparece como calor ou frio; e o Elemento Vento, que aparece como movimento ou pressão. A solidez, a temperatura e o movimento ou pressão são objetos que podem ser experienciados pelo sentido do corpo, ao passo que a coesão só pode ser experienciada pela porta da mente.",
+  "en": "",
+  "es": "Rūpa no conoce ni experimenta nada. Lo que llamamos cuerpo son distintos tipos de rūpa que surgen y luego desaparecen. Los rūpas surgen y desaparecen en grupos o unidades de rūpas. Cada grupo está formado por varios tipos de rūpas, que siempre incluyen cuatro tipos de rūpas llamados los cuatro Grandes Elementos: el Elemento Tierra, o solidez, que aparece como dureza o suavidad; el Elemento Agua, o cohesión; el Elemento Fuego, o temperatura, que aparece como calor o frío; y el Elemento Viento, que aparece como movimiento o presión. La solidez, la temperatura y el movimiento o presión son objetos que pueden experimentarse a través del sentido corporal, mientras que la cohesión solo puede experimentarse a través de la puerta de la mente."
+ },
+ {
+  "id": 15,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Intellectual understanding (pariyatti) can condition direct understanding of realities (paṭipatti) and this can condition the direct realization of the truth, paṭivedha. Pariyatti is not theoretical understanding, it is understanding of what appears now. When pariyatti has become very firm it can condition direct understanding, satipaṭṭhāna. Sati and paññā of the level of satipaṭṭhana are direct awareness and direct understanding of the nāma and rūpa appearing at the present moment.",
+  "pt": "A compreensão intelectual (pariyatti) pode condicionar a compreensão direta das realidades (paṭipatti), e esta pode condicionar a realização direta da verdade, paṭivedha. Pariyatti não é compreensão teórica; é a compreensão do que aparece agora. Quando o pariyatti se tornou muito firme, pode condicionar a compreensão direta, satipaṭṭhāna. Sati e paññā no nível do satipaṭṭhāna são a consciência direta e a compreensão direta dos nāma e rūpa que aparecem no momento presente.",
+  "en": "",
+  "es": "La comprensión intelectual (pariyatti) puede condicionar la comprensión directa de las realidades (paṭipatti), y esta puede condicionar la realización directa de la verdad, paṭivedha. Pariyatti no es comprensión teórica; es la comprensión de lo que aparece ahora. Cuando el pariyatti se ha vuelto muy firme, puede condicionar la comprensión directa, satipaṭṭhāna. Sati y paññā en el nivel del satipaṭṭhāna son la conciencia directa y la comprensión directa de los nāma y rūpa que aparecen en el momento presente."
+ },
+ {
+  "id": 16,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "There are many levels of sati; sati is heedful, non-forgetful, of what is wholesome. There is sati with generosity, dāna, with the observance of moral conduct, sīla, with the development of tranquil meditation, samatha, and with the development of right understanding of the present reality. Ultimate realities, nāma and rūpa, not concepts, are the objects of mindfulness and right understanding.",
+  "pt": "Há muitos níveis de atenção (sati); a atenção é vigilante, não esquecida, em relação ao que é kusala. Há atenção com a generosidade, dāna, com a observância da conduta moral, sīla, com o desenvolvimento da meditação de calma, samatha, e com o desenvolvimento da compreensão correta da realidade presente. As realidades últimas, nāma e rūpa, e não os conceitos, são os objetos da atenção e da compreensão correta.",
+  "en": "",
+  "es": "Hay muchos niveles de atención (sati); la atención es vigilante, no olvidadiza, respecto de lo beneficioso. Hay atención con la generosidad, dāna, con la observancia de la conducta moral, sīla, con el desarrollo de la meditación de calma, samatha, y con el desarrollo de la comprensión correcta de la realidad presente. Las realidades últimas, nāma y rūpa, y no los conceptos, son los objetos de la atención y de la comprensión correcta."
+ },
+ {
+  "id": 17,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Understanding of mental phenomena and physical phenomena develops progressively in different stages. We come across the terms “development of the eightfold Path”, “development of insight”, vipassanā, and “development of satipaṭṭhāna” or the four Applications of Mindfulness. All these terms refer to the development of right understanding of mental phenomena, nāma, and physical phenomena, rūpa. By the teaching of the four Applications of Mindfulness the Buddha showed that all nāmas and rūpas which naturally appear in our daily life can be the objects of mindfulness and right understanding.",
+  "pt": "A compreensão das realidades mentais e das realidades físicas se desenvolve progressivamente, em diferentes estágios. Encontramos os termos “desenvolvimento do Caminho Óctuplo”, “desenvolvimento da percepção profunda” (vipassanā) e “desenvolvimento do satipaṭṭhāna”, ou as Quatro Bases de Atenção. Todos esses termos se referem ao desenvolvimento da compreensão correta das realidades mentais, nāma, e das realidades físicas, rūpa. Pelo ensinamento das Quatro Bases de Atenção, o Buda mostrou que todos os nāmas e rūpas que surgem naturalmente em nossa vida diária podem ser objetos da atenção e da compreensão correta.",
+  "en": "",
+  "es": "La comprensión de las realidades mentales y de las realidades físicas se desarrolla progresivamente, en distintas etapas. Encontramos los términos “desarrollo del Camino Óctuple”, “desarrollo de la percepción profunda” (vipassanā) y “desarrollo del satipaṭṭhāna”, o las Cuatro Bases de la Atención. Todos estos términos se refieren al desarrollo de la comprensión correcta de las realidades mentales, nāma, y de las realidades físicas, rūpa. Mediante la enseñanza de las Cuatro Bases de la Atención, el Buda mostró que todos los nāmas y rūpas que surgen naturalmente en nuestra vida diaria pueden ser objetos de la atención y de la comprensión correcta."
+ },
+ {
+  "id": 18,
+  "rend": "chapter",
+  "paranum": null,
+  "pali": "Letter 1",
+  "pt": "Carta 1",
+  "en": "",
+  "es": "Carta 1"
+ },
+ {
+  "id": 19,
+  "rend": "subhead",
+  "paranum": null,
+  "pali": "The object of mindfulness",
+  "pt": "O objeto da atenção",
+  "en": "",
+  "es": "El objeto de la atención"
+ },
+ {
+  "id": 20,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Dear Dhamma friends,",
+  "pt": "Queridos amigos do Dhamma,",
+  "en": "",
+  "es": "Queridos amigos del Dhamma:"
+ },
+ {
+  "id": 21,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Sarah and Jonothan traveled from Hong Kong to Bangkok in order have conversations with Acharn Sujin about the development of right understanding. I received the cassette tapes of these discussions and I would like to share with you what I learnt from these recordings.",
+  "pt": "Sarah e Jonothan viajaram de Hong Kong para Bangkok a fim de ter conversas com Acharn Sujin sobre o desenvolvimento da compreensão correta. Recebi as fitas cassete dessas conversas e gostaria de compartilhar com vocês o que aprendi com essas gravações.",
+  "en": "",
+  "es": "Sarah y Jonothan viajaron de Hong Kong a Bangkok para tener conversaciones con Acharn Sujin sobre el desarrollo de la comprensión correcta. Recibí las cintas de casete de esas conversaciones y quisiera compartir con ustedes lo que aprendí de esas grabaciones."
+ },
+ {
+  "id": 22,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "The discussions dealt with the aim of the development of right understanding of realities which appear through the six doors. Acharn Sujin explained that it is useless to have many moments of sati of the level of satipaṭṭhāna without understanding anything, without understanding the reality which appears through one of the six doors. We should remember what the object of direct understanding and awareness is: paramattha dhammas, absolute realities, that is, nāma, mental phenomena, and rūpa, physical phenomena, appearing one at a time. Before we studied the Dhamma we knew only conventional truth, such as people, houses and trees. Through the Buddha’s teachings we learn to know paramattha dhammas, nāma and rūpa. Citta, consciousness, is nāma, it experiences something. Rūpa is the reality which does not experience anything. Seeing is a citta, it experiences an object, visible object. Visible object is rūpa, it does not experience anything. It is useful to combine the study of the suttas with the study of the Abhidhamma, Acharn Sujin remarked, because this helps us to understand our life as different realities, as nāma and rūpa.",
+  "pt": "As conversas trataram do objetivo do desenvolvimento da compreensão correta das realidades que aparecem pelas seis portas. Acharn Sujin explicou que é inútil ter muitos momentos de atenção do nível do satipaṭṭhāna sem compreender nada, sem compreender a realidade que aparece por uma das seis portas. Devemos lembrar qual é o objeto da compreensão direta e da consciência: os paramattha dhammas, as realidades absolutas, isto é, o nāma, as realidades mentais, e o rūpa, as realidades físicas, que aparecem um de cada vez. Antes de estudarmos o Dhamma, conhecíamos apenas a verdade convencional, como pessoas, casas e árvores. Pelos ensinamentos do Buda aprendemos a conhecer os paramattha dhammas, nāma e rūpa. O citta, consciência, é nāma; experiencia algo. Rūpa é a realidade que não experiencia nada. Ver é um citta; experiencia um objeto, o objeto visível. O objeto visível é rūpa; não experiencia nada. É útil combinar o estudo dos suttas com o estudo do Abhidhamma, observou Acharn Sujin, porque isso nos ajuda a compreender nossa vida como realidades diferentes, como nāma e rūpa.",
+  "en": "",
+  "es": "Las conversaciones trataron sobre el objetivo del desarrollo de la comprensión correcta de las realidades que aparecen a través de las seis puertas. Acharn Sujin explicó que es inútil tener muchos momentos de atención del nivel del satipaṭṭhāna sin comprender nada, sin comprender la realidad que aparece a través de una de las seis puertas. Debemos recordar cuál es el objeto de la comprensión directa y de la conciencia: los paramattha dhammas, las realidades absolutas, es decir, el nāma, las realidades mentales, y el rūpa, las realidades físicas, que aparecen uno a la vez. Antes de estudiar el Dhamma conocíamos solo la verdad convencional, como personas, casas y árboles. Mediante las enseñanzas del Buda aprendemos a conocer los paramattha dhammas, nāma y rūpa. El citta, consciencia, es nāma; experimenta algo. Rūpa es la realidad que no experimenta nada. Ver es un citta; experimenta un objeto, el objeto visible. El objeto visible es rūpa; no experimenta nada. Es útil combinar el estudio de los suttas con el estudio del Abhidhamma, observó Acharn Sujin, porque eso nos ayuda a comprender nuestra vida como realidades distintas, como nāma y rūpa."
+ },
+ {
+  "id": 23,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "We should reflect more on the nature of citta, the reality which experiences an object. When we know more about the conditions for its arising we shall have more understanding of its characteristic of anattā, not self. Acharn Sujin said that different objects appear because cittas arise in processes which experience objects through the doors of eyes, ears, nose, tongue, bodysense or mind. When we are fast asleep there are no objects appearing through the different doorways. Bhavanga-cittas (lifecontinuum) arise and fall away in succession, and they have as their function to preserve the continuity of life as this particular person<sup class=\"var-note\" data-note=\"0\">1</sup>. If there were no citta we would not be alive. When we are fast asleep we do not know any object of this world, we do not know who our parents are, what our possessions are, we are not involved with anything of this world. When we wake up we experience again the objects of this world. Visible object impinges on the eye-door and is experienced by seeing and by the other cittas of the eye-door process.<sup class=\"var-note\" data-note=\"1\">2</sup> Sound impinges on the ear-door and the other sense objects impinge on their corresponding doorways. On account of the objects which are experienced there are mostly akusala cittas with like or dislike. We keep on thinking of the objects which are experienced through the senses and we create long stories about people and things. We take it for granted that different objects appear all day long, but, we should remember that they appear just because there are cittas arising in processes, in Pāli: vīthi-cittas. In the case of seeing, several conditions are needed for seeing to experience visible object. Seeing is vipākacitta, the result of kamma, a deed performed in the past. Eyesense is also a condition for seeing; eyesense is produced by kamma. Visible object is another condition for seeing; if it would not impinge on the eyesense there could not be seeing. Seeing sees visible object, and after seeing has fallen away we pay attention to shape and form which is not seeing. It is important to reflect on the difference between seeing and thinking of concepts such as people and things. In that way, it will be clearer that realities such as seeing and visible object can be the objects of mindfulness and right understanding, and that conventional truth, concepts or ideas, are objects of thinking but not objects of right understanding. However, the reality which thinks about concepts is a type of nāma and thus it can be object of understanding. When there is more intellectual understanding of the reality appearing at the present moment and this has become firm, there can be the right conditions for the arising of direct awareness and understanding of the characteristics of realities.",
+  "pt": "Devemos refletir mais sobre a natureza do citta, a realidade que experiencia um objeto. Quando conhecemos mais as condições de seu surgimento, teremos mais compreensão de sua característica de anattā, não-eu. Acharn Sujin disse que objetos diferentes aparecem porque os cittas surgem em processos que experienciam objetos pelas portas dos olhos, dos ouvidos, do nariz, da língua, do corpo ou da mente. Quando estamos profundamente adormecidos, não há objetos aparecendo pelas diferentes portas. Os bhavanga-cittas (contínuo da vida) surgem e desaparecem em sucessão, e têm como função preservar a continuidade da vida desta pessoa em particular. Se não houvesse citta, não estaríamos vivos. Quando estamos profundamente adormecidos, não conhecemos nenhum objeto deste mundo; não sabemos quem são nossos pais, quais são nossas posses; não estamos envolvidos com nada deste mundo. Quando acordamos, experienciamos de novo os objetos deste mundo. O objeto visível impinge na porta do olho e é experienciado pelo ver e pelos outros cittas do processo da porta do olho. O som impinge na porta do ouvido, e os demais objetos dos sentidos impingem em suas portas correspondentes. Por causa dos objetos experienciados, há sobretudo cittas akusala com gostar ou desgostar. Continuamos pensando nos objetos experienciados pelos sentidos e criamos longas histórias sobre pessoas e coisas. Tomamos como certo que diferentes objetos aparecem o dia inteiro, mas devemos lembrar que eles aparecem somente porque há cittas surgindo em processos, em pāli: vīthi-cittas. No caso do ver, são necessárias várias condições para que o ver experiencie o objeto visível. O ver é um vipākacitta, resultado de um kamma praticado no passado. O órgão da visão também é uma condição para o ver; é produzido pelo kamma. O objeto visível é outra condição para o ver; se não impingisse no órgão da visão, não poderia haver ver. O ver vê o objeto visível, e depois que o ver desapareceu prestamos atenção à forma e à figura, que não são o ver. É importante refletir sobre a diferença entre o ver e o pensar em conceitos, como pessoas e coisas. Desse modo, ficará mais claro que realidades como o ver e o objeto visível podem ser objetos da atenção e da compreensão correta, e que a verdade convencional, conceitos ou ideias, são objetos do pensar, mas não objetos da compreensão correta. No entanto, a realidade que pensa em conceitos é um tipo de nāma, e por isso pode ser objeto de compreensão. Quando há mais compreensão intelectual da realidade que aparece no momento presente, e ela se tornou firme, podem surgir as condições certas para o surgimento da consciência direta e da compreensão das características das realidades.",
+  "en": "",
+  "es": "Debemos reflexionar más sobre la naturaleza del citta, la realidad que experimenta un objeto. Cuando conocemos más las condiciones de su surgimiento, tendremos más comprensión de su característica de anattā, no-yo. Acharn Sujin dijo que aparecen objetos diferentes porque los cittas surgen en procesos que experimentan objetos a través de las puertas del ojo, el oído, la nariz, la lengua, el cuerpo o la mente. Cuando estamos profundamente dormidos, no aparecen objetos por las distintas puertas. Los bhavanga-cittas (continuidad de la vida) surgen y desaparecen en sucesión, y su función es preservar la continuidad de la vida de esta persona en particular. Si no hubiera citta, no estaríamos vivos. Cuando estamos profundamente dormidos no conocemos ningún objeto de este mundo; no sabemos quiénes son nuestros padres, cuáles son nuestras posesiones; no estamos involucrados con nada de este mundo. Cuando despertamos, volvemos a experimentar los objetos de este mundo. El objeto visible impacta en la puerta del ojo y es experimentado por el ver y por los demás cittas del proceso de la puerta del ojo. El sonido impacta en la puerta del oído, y los demás objetos de los sentidos impactan en sus puertas correspondientes. A causa de los objetos experimentados, hay sobre todo cittas akusala con gusto o disgusto. Seguimos pensando en los objetos experimentados por los sentidos y creamos largas historias sobre personas y cosas. Damos por sentado que distintos objetos aparecen todo el día, pero debemos recordar que aparecen solo porque hay cittas que surgen en procesos, en pāli: vīthi-cittas. En el caso del ver, se necesitan varias condiciones para que el ver experimente el objeto visible. El ver es un vipākacitta, resultado de un kamma realizado en el pasado. El órgano de la vista también es una condición para el ver; es producido por el kamma. El objeto visible es otra condición para el ver; si no impactara en el órgano de la vista, no podría haber ver. El ver ve el objeto visible, y después de que el ver ha desaparecido prestamos atención a la forma y a la figura, que no son el ver. Es importante reflexionar sobre la diferencia entre el ver y el pensar en conceptos como personas y cosas. De esa manera quedará más claro que realidades como el ver y el objeto visible pueden ser objetos de la atención y de la comprensión correcta, y que la verdad convencional, los conceptos o las ideas, son objetos del pensar, pero no objetos de la comprensión correcta. Sin embargo, la realidad que piensa en conceptos es un tipo de nāma, y por eso puede ser objeto de comprensión. Cuando hay más comprensión intelectual de la realidad que aparece en el momento presente, y esta se ha vuelto firme, pueden surgir las condiciones adecuadas para el surgimiento de la conciencia directa y de la comprensión de las características de las realidades.",
+  "notes": [
+   "Bhavanga-cittas não experienciam objetos pelas seis portas; experienciam o mesmo objeto que o citta de renascimento.",
+   "Veja a Introdução."
+  ],
+  "notes_es": [
+   "Los bhavanga-cittas no experimentan objetos a través de las seis puertas; experimentan el mismo objeto que el citta de renacimiento.",
+   "Véase la Introducción."
+  ]
+ },
+ {
+  "id": 24,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "I shall quote from a letter of Alan Weller in England, who describes his own experience concerning the study of Dhamma, in order to encourage my husband Lodewijk:",
+  "pt": "Vou citar uma carta de Alan Weller, na Inglaterra, que descreve a própria experiência no estudo do Dhamma, para encorajar meu marido Lodewijk:",
+  "en": "",
+  "es": "Citaré una carta de Alan Weller, en Inglaterra, que describe su propia experiencia en el estudio del Dhamma, para animar a mi esposo Lodewijk:"
+ },
+ {
+  "id": 25,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "“I remember getting stuck with Acharn Sujin’s tapes, listening to the same ones over and over again. Books like the Visuddhimagga used to send me to sleep. I could not cope with the endless classifications. However, very gradually I just keep on walking. I have no problems now with the Visuddhimagga and I delight in its precision. The teachings are so wide, books, recordings, discussions with people. I like to study what I am interested in and if I find something tiring or difficult I turn to what I find interesting. The Jātaka stories are very easy to read and so useful for daily life. The wide reading is a condition to have great respect for Acharn Sujin’s words, for without those recordings I could not understand the depth of the Dhamma or have the confidence that I have now. This is my advice to Lodewijk: just keep on walking.”",
+  "pt": "“Lembro-me de ficar preso às fitas de Acharn Sujin, ouvindo as mesmas vezes sem conta. Livros como o Visuddhimagga costumavam me dar sono. Não conseguia lidar com as classificações sem fim. No entanto, muito gradualmente, apenas continuo caminhando. Não tenho mais problemas com o Visuddhimagga, e me deleito com sua precisão. Os ensinamentos são tão amplos: livros, gravações, discussões com pessoas. Gosto de estudar o que me interessa, e, se encontro algo cansativo ou difícil, volto-me para o que me interessa. As histórias dos Jātakas são muito fáceis de ler e tão úteis para a vida diária. A leitura ampla é uma condição para ter grande respeito pelas palavras de Acharn Sujin, pois sem aquelas gravações eu não poderia compreender a profundidade do Dhamma nem ter a confiança que tenho agora. Este é o meu conselho para Lodewijk: apenas continue caminhando.”",
+  "en": "",
+  "es": "“Recuerdo haberme quedado atascado con las cintas de Acharn Sujin, escuchando las mismas una y otra vez. Libros como el Visuddhimagga solían darme sueño. No podía con las clasificaciones interminables. Sin embargo, muy gradualmente, solo sigo caminando. Ya no tengo problemas con el Visuddhimagga, y me deleito en su precisión. Las enseñanzas son tan amplias: libros, grabaciones, discusiones con personas. Me gusta estudiar lo que me interesa, y si encuentro algo cansado o difícil, me vuelvo hacia lo que me resulta interesante. Los cuentos de los Jātakas son muy fáciles de leer y tan útiles para la vida diaria. La lectura amplia es una condición para tener un gran respeto por las palabras de Acharn Sujin, porque sin esas grabaciones no podría comprender la profundidad del Dhamma ni tener la confianza que tengo ahora. Este es mi consejo para Lodewijk: simplemente sigue caminando.”"
+ },
+ {
+  "id": 26,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Alan refers to what Acharn Sujin once said in India: “Keep on walking, even if it is just one step at a time.” We should have more confidence in the value of listening to the Dhamma, studying the scriptures and considering the reality appearing now. We can be sure that in this way there will be conditions for the arising of direct awareness and direct understanding later on, which is different from thinking about realities.",
+  "pt": "Alan se refere ao que Acharn Sujin disse uma vez na Índia: “Continue caminhando, mesmo que seja apenas um passo de cada vez.” Devemos ter mais confiança no valor de ouvir o Dhamma, estudar as escrituras e considerar a realidade que aparece agora. Podemos ter certeza de que, dessa maneira, haverá condições para o surgimento da consciência direta e da compreensão direta mais tarde, algo diferente de pensar sobre as realidades.",
+  "en": "",
+  "es": "Alan se refiere a lo que Acharn Sujin dijo una vez en la India: “Sigue caminando, aunque sea un paso a la vez.” Debemos tener más confianza en el valor de escuchar el Dhamma, estudiar las escrituras y considerar la realidad que aparece ahora. Podemos estar seguros de que de esta manera habrá condiciones para el surgimiento de la conciencia directa y de la comprensión directa más adelante, algo distinto de pensar sobre las realidades."
+ },
+ {
+  "id": 27,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "The gradual development of understanding is in the scriptures (Gradual Sayings, Book of the Sevens, Ch VII, § 7) compared to the wearing out of a knife handle which one holds each day. However, it wears out so slowly that one cannot see its wearing away. A friend remarked that if one’s practice is right one should see some progress. He found that there was no sati while working in his office. The world of work seems to be different from the world of Dhamma. He thought that being under stress was not a good condition for sati. One should be in the right mood and have some leisure time.",
+  "pt": "O desenvolvimento gradual da compreensão é comparado, nas escrituras (Palavras Graduais, Livro dos Sete, Cap. VII, § 7), ao desgaste do cabo de uma faca que se segura todos os dias. No entanto, ele se desgasta tão lentamente que não se percebe o desgaste. Um amigo observou que, se a prática é correta, deve-se ver algum progresso. Ele constatou que não havia atenção enquanto trabalhava em seu escritório. O mundo do trabalho parece diferente do mundo do Dhamma. Ele pensava que estar sob estresse não era uma boa condição para a atenção. É preciso estar no humor certo e ter algum tempo de lazer.",
+  "en": "",
+  "es": "El desarrollo gradual de la comprensión se compara, en las escrituras (Palabras Graduales, Libro de los Sietes, Cap. VII, § 7), con el desgaste del mango de un cuchillo que se sostiene cada día. Sin embargo, se desgasta tan lentamente que no puede verse el desgaste. Un amigo observó que, si la práctica es correcta, debería verse algún progreso. Él notó que no había atención mientras trabajaba en su oficina. El mundo del trabajo parece distinto del mundo del Dhamma. Pensaba que estar bajo estrés no era una buena condición para la atención. Hay que estar en el estado de ánimo adecuado y tener algo de tiempo libre."
+ },
+ {
+  "id": 28,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Acharn Sujin answered that this is only thinking. One should know the difference between a moment of understanding a reality and thinking. Only through satipaṭṭhāna one can know the difference. This is a good reminder. We are so involved in our thoughts about having understanding, in finding ways to have more, but what is there right at that moment? Only a nāma which thinks. When we realize this, the infatuation is gone, no more worry. Acharn Sujin said:",
+  "pt": "Acharn Sujin respondeu que isso é apenas pensar. É preciso saber a diferença entre o momento de compreender uma realidade e o pensar. Somente por meio do satipaṭṭhāna é possível conhecer essa diferença. É um bom lembrete. Estamos tão envolvidos com nossos pensamentos sobre ter compreensão, procurando maneiras de ter mais, mas o que há exatamente naquele momento? Apenas um nāma que pensa. Quando percebemos isso, a infatuação desaparece, e não há mais preocupação. Acharn Sujin disse:",
+  "en": "",
+  "es": "Acharn Sujin respondió que eso es solo pensar. Hay que saber la diferencia entre el momento de comprender una realidad y el pensar. Solo mediante el satipaṭṭhāna se puede conocer esa diferencia. Es un buen recordatorio. Estamos tan involucrados en nuestros pensamientos sobre tener comprensión, buscando maneras de tener más, pero ¿qué hay exactamente en ese momento? Solo un nāma que piensa. Cuando nos damos cuenta de esto, la obsesión desaparece y no hay más preocupación. Acharn Sujin dijo:"
+ },
+ {
+  "id": 29,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "“Do not think of the past or the future. Realities appear, why do you have to move away from them. That is not the way to understand this moment. There is seeing, hearing, smelling, tasting, touching or thinking, no matter whether one is working or not.”",
+  "pt": "“Não pense no passado nem no futuro. As realidades aparecem; por que você precisa se afastar delas? Esse não é o modo de compreender este momento. Há ver, ouvir, cheirar, saborear, tocar ou pensar, não importa se a pessoa está trabalhando ou não.”",
+  "en": "",
+  "es": "“No pienses en el pasado ni en el futuro. Las realidades aparecen; ¿por qué tienes que alejarte de ellas? Ese no es el modo de comprender este momento. Hay ver, oír, oler, saborear, tocar o pensar, no importa si uno está trabajando o no.”"
+ },
+ {
+  "id": 30,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "If one does not know that there are cittas which experience objects through the six doors one cannot develop understanding of this moment. Time and again objects such as visible object, sound or tangible object are appearing. They can only appear because there is citta which experiences them. Did we consider this enough? There may be sound but if hearing-consciousness does not arise sound is not an object which is experienced, sound does not appear. We believe that we see the world of people and different things, but there is only citta which thinks about what has appeared to seeing. Seeing does not occur at the same time as thinking. Seeing experiences visible object which has impinged on the eyesense, it does not pay attention to shape and form. However, seeing conditions thinking of shape and form, of defining them as people and different things. Acharn Sujin writes in her book “A Survey of Paramattha Dhammas”:",
+  "pt": "Se não sabemos que há cittas que experienciam objetos pelas seis portas, não podemos desenvolver a compreensão deste momento. Uma vez após outra aparecem objetos como o objeto visível, o som ou o objeto tangível. Eles só podem aparecer porque há um citta que os experiencia. Já consideramos isso suficientemente? Pode haver som, mas, se o ouvir-consciência não surge, o som não é um objeto experienciado; o som não aparece. Acreditamos que vemos o mundo das pessoas e de coisas diferentes, mas há apenas o citta que pensa sobre o que apareceu ao ver. O ver não ocorre ao mesmo tempo que o pensar. O ver experiencia o objeto visível que impingiu no órgão da visão; ele não presta atenção à forma e à figura. No entanto, o ver condiciona o pensar sobre a forma e a figura, definindo-as como pessoas e diferentes coisas. Acharn Sujin escreve em seu livro “A Survey of Paramattha Dhammas”:",
+  "en": "",
+  "es": "Si no sabemos que hay cittas que experimentan objetos a través de las seis puertas, no podemos desarrollar la comprensión de este momento. Una y otra vez aparecen objetos como el objeto visible, el sonido o el objeto tangible. Solo pueden aparecer porque hay un citta que los experimenta. ¿Lo hemos considerado lo suficiente? Puede haber sonido, pero si el oír-consciencia no surge, el sonido no es un objeto experimentado; el sonido no aparece. Creemos que vemos el mundo de las personas y de cosas diferentes, pero solo hay un citta que piensa sobre lo que ha aparecido al ver. El ver no ocurre al mismo tiempo que el pensar. El ver experimenta el objeto visible que ha impactado en el órgano de la vista; no presta atención a la forma y a la figura. Sin embargo, el ver condiciona el pensar sobre la forma y la figura, definiéndolas como personas y distintas cosas. Acharn Sujin escribe en su libro “A Survey of Paramattha Dhammas”:"
+ },
+ {
+  "id": 31,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "“Since cittas succeed one another very rapidly, it seems that there is the world which does not disintegrate, the world which is lasting and which is full of beings and many different things. In reality the world lasts just for one moment and then it falls away.”",
+  "pt": "“Como os cittas se sucedem muito rapidamente, parece que existe o mundo que não se desfaz, o mundo que dura e que está cheio de seres e de muitas coisas diferentes. Na realidade, o mundo dura apenas por um momento e depois desaparece.”",
+  "en": "",
+  "es": "“Como los cittas se suceden muy rápidamente, parece que existe el mundo que no se desintegra, el mundo que dura y que está lleno de seres y de muchas cosas diferentes. En realidad, el mundo dura solo un momento y luego desaparece.”"
+ },
+ {
+  "id": 32,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "If we have a bowl of fruits on the table we can look at them and they do not seem to fall away. It is helpful to know the reason. Realities, paramattha dhammas, such as visible object which is a kind of rūpa, fall away. However, we keep on thinking about the stories we create. The concepts such as fruit we can think of are not paramattha dhammas, they are not realities; thus, they do not arise and fall away. They are merely made up by our thinking. Acharn Sujin said:",
+  "pt": "Se temos uma cesta de frutas sobre a mesa, podemos olhá-las e elas não parecem desaparecer. Vale a pena conhecer o motivo. As realidades, os paramattha dhammas, como o objeto visível, que é um tipo de rūpa, desaparecem. No entanto, continuamos pensando nas histórias que criamos. Os conceitos, como fruta, sobre os quais podemos pensar, não são paramattha dhammas, não são realidades; portanto, não surgem nem desaparecem. São apenas criados pelo nosso pensar. Acharn Sujin disse:",
+  "en": "",
+  "es": "Si tenemos un cesto de frutas sobre la mesa, podemos mirarlas y no parecen desaparecer. Vale la pena conocer el motivo. Las realidades, los paramattha dhammas, como el objeto visible, que es un tipo de rūpa, desaparecen. Sin embargo, seguimos pensando en las historias que creamos. Los conceptos, como fruta, en los que podemos pensar, no son paramattha dhammas, no son realidades; por lo tanto, no surgen ni desaparecen. Son meramente creados por nuestro pensar. Acharn Sujin dijo:"
+ },
+ {
+  "id": 33,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "“When one is busy with one’s work, when there is nonforgetfulness, one can begin to have some understanding, even though it be very little, of what is real. Citta is real, it experiences an object. A dead body, even if there are still eyes and ears, cannot experience anything. Citta experiences. The experience is a reality. We should not be attached to the idea of, ‘how can I have more sati’. It can grow in a few lifetimes. Let us talk about seeing and visible object. If there is no understanding of this moment how can understanding grow? Considering visible object in the office is not different from considering visible object at this moment. There is no need to change the situation or to do anything else in order to develop right understanding.”",
+  "pt": "“Quando alguém está ocupado com o próprio trabalho, quando há não-esquecimento, pode começar a ter alguma compreensão, mesmo que muito pequena, do que é real. O citta é real; experiencia um objeto. Um corpo morto, mesmo que ainda tenha olhos e ouvidos, não pode experienciar nada. O citta experiencia. A experiência é uma realidade. Não devemos nos apegar à ideia de ‘como posso ter mais atenção’. Ela pode crescer em algumas vidas. Falemos sobre o ver e o objeto visível. Se não há compreensão deste momento, como a compreensão pode crescer? Considerar o objeto visível no escritório não é diferente de considerar o objeto visível neste momento. Não há necessidade de mudar a situação nem de fazer qualquer outra coisa para desenvolver a compreensão correta.”",
+  "en": "",
+  "es": "“Cuando uno está ocupado con su trabajo, cuando hay no-olvido, puede empezar a tener algo de comprensión, aunque sea muy poca, de lo que es real. El citta es real; experimenta un objeto. Un cuerpo muerto, aunque todavía tenga ojos y oídos, no puede experimentar nada. El citta experimenta. La experiencia es una realidad. No debemos apegarnos a la idea de ‘¿cómo puedo tener más atención?’. Puede crecer en algunas vidas. Hablemos del ver y del objeto visible. Si no hay comprensión de este momento, ¿cómo puede crecer la comprensión? Considerar el objeto visible en la oficina no es distinto de considerar el objeto visible en este momento. No hay necesidad de cambiar la situación ni de hacer ninguna otra cosa para desarrollar la comprensión correcta.”"
+ },
+ {
+  "id": 34,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "We read in the “Gradual Sayings” (Book of the Fours, First Fifty, Ch I, § 6) about four kinds of people: a person of small learning who doesn’t profit thereby, a person of small learning who profits thereby, a person of wide learning who doesn’t profit thereby and a person of wide learning who profits thereby. We read:",
+  "pt": "Lemos nos “Palavras Graduais” (Livro dos Quatros, Primeiros Cinquenta, Cap. I, § 6) sobre quatro tipos de pessoas: uma pessoa de pouco aprendizado que não se beneficia com isso, uma pessoa de pouco aprendizado que se beneficia com isso, uma pessoa de vasto aprendizado que não se beneficia com isso e uma pessoa de vasto aprendizado que se beneficia com isso. Lemos:",
+  "en": "",
+  "es": "Leemos en las “Palabras Graduales” (Libro de los Cuatros, Primeros Cincuenta, Cap. I, § 6) sobre cuatro tipos de personas: una persona de poco aprendizaje que no se beneficia con ello, una persona de poco aprendizaje que se beneficia con ello, una persona de amplio aprendizaje que no se beneficia con ello y una persona de amplio aprendizaje que se beneficia con ello. Leemos:"
+ },
+ {
+  "id": 35,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "In this case, monks, a certain person has small learning in Sutta, Geyya, Veyyākaraṇa, Gāthā, Udāna, Itivuttaka, Jātaka, Abbhutadhammā and Vedalla<sup class=\"var-note\" data-note=\"0\">1</sup>; yet, as of that small learning he knows not the letter, knows not the meaning, he does not live in accordance with Dhamma. That, monks, is how a person with small learning profits not thereby. And in what way, monks, is a person of small learning profited thereby? In this case, monks, a certain person has small learning in Sutta...; but, as of that small learning he knows both the letter and the meaning, he lives in accordance with Dhamma. That, monks, is how a person of small learning profits thereby.",
+  "pt": "Neste caso, monges, certa pessoa tem pouco aprendizado em Sutta, Geyya, Veyyākaraṇa, Gāthā, Udāna, Itivuttaka, Jātaka, Abbhutadhammā e Vedalla; contudo, por causa desse pouco aprendizado, não conhece a letra, não conhece o significado, e não vive de acordo com o Dhamma. Assim, monges, é como a pessoa de pouco aprendizado não se beneficia com isso. E de que modo, monges, a pessoa de pouco aprendizado se beneficia com isso? Neste caso, monges, certa pessoa tem pouco aprendizado em Sutta...; mas, por causa desse pouco aprendizado, conhece tanto a letra quanto o significado, e vive de acordo com o Dhamma. Assim, monges, é como a pessoa de pouco aprendizado se beneficia com isso.",
+  "en": "",
+  "es": "En este caso, monjes, cierta persona tiene poco aprendizaje en Sutta, Geyya, Veyyākaraṇa, Gāthā, Udāna, Itivuttaka, Jātaka, Abbhutadhammā y Vedalla; sin embargo, a causa de ese poco aprendizaje, no conoce la letra, no conoce el significado, y no vive de acuerdo con el Dhamma. Así, monjes, es como la persona de poco aprendizaje no se beneficia con ello. ¿Y de qué manera, monjes, se beneficia la persona de poco aprendizaje? En este caso, monjes, cierta persona tiene poco aprendizaje en Sutta...; pero, a causa de ese poco aprendizaje, conoce tanto la letra como el significado, y vive de acuerdo con el Dhamma. Así, monjes, es como la persona de poco aprendizaje se beneficia con ello.",
+  "notes": [
+   "Uma classificação do Dhamma como suttas sem versos e com versos, matéria expositiva, incluindo o Abhidhamma, histórias de nascimentos (Jātakas), maravilhas, etc."
+  ],
+  "notes_es": [
+   "Una clasificación del Dhamma en suttas sin versos y con versos, materia expositiva, incluido el Abhidhamma, relatos de nacimientos (Jātakas), maravillas, etc."
+  ]
+ },
+ {
+  "id": 36,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "We then read about the person with wide learning who does not profit thereby and the person of wide learning who profits thereby. Of these two kinds of persons the same is said as in the case of the person with small learning who does not profit thereby and the person with small learning who profits thereby.",
+  "pt": "Lemos, então, sobre a pessoa de vasto aprendizado que não se beneficia com isso e a pessoa de vasto aprendizado que se beneficia com isso. Sobre esses dois tipos de pessoa diz-se o mesmo que no caso da pessoa de pouco aprendizado que não se beneficia com isso e da pessoa de pouco aprendizado que se beneficia com isso.",
+  "en": "",
+  "es": "Leemos luego sobre la persona de amplio aprendizaje que no se beneficia con ello y la persona de amplio aprendizaje que se beneficia con ello. Sobre esos dos tipos de persona se dice lo mismo que en el caso de la persona de poco aprendizaje que no se beneficia con ello y la persona de poco aprendizaje que se beneficia con ello."
+ },
+ {
+  "id": 37,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "According to the commentary, the “Manorathapūraṇī”, the person with small learning who lives in accordance with the Dhamma",
+  "pt": "Segundo o comentário, o “Manorathapūraṇī”, a pessoa de pouco aprendizado que vive de acordo com o Dhamma",
+  "en": "",
+  "es": "Según el comentario, el “Manorathapūraṇī”, la persona de poco aprendizaje que vive de acuerdo con el Dhamma"
+ },
+ {
+  "id": 38,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "who profits thereby, has eradicated the āsavas<sup class=\"var-note\" data-note=\"0\">1</sup>. The same is true for the person with wide learning who profits thereby.",
+  "pt": "que, ao se beneficiar dele, eliminou os āsavas. O mesmo vale para a pessoa de vasto aprendizado que se beneficia com isso.",
+  "en": "",
+  "es": "que, al beneficiarse de ello, ha erradicado los āsavas. Lo mismo vale para la persona de amplio aprendizaje que se beneficia con ello.",
+  "notes": [
+   "Os “intoxicantes” (āsavas), um grupo de kilesas."
+  ],
+  "notes_es": [
+   "Los “intoxicantes” (āsavas), un grupo de kilesas."
+  ]
+ },
+ {
+  "id": 39,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Alan Weller wrote: “The last few weeks I have been very busy and have had little time for reading or writing. The sutta about profiting even from small learning is very useful. I often find myself wanting to read or study and I am forgetful of the reality which is there at that moment. We all need lots of details because defilements are so crafty to move us away from the present moment.”",
+  "pt": "Alan Weller escreveu: “Nas últimas semanas estive muito ocupado e tive pouco tempo para ler ou escrever. O sutta sobre beneficiar-se mesmo do pouco aprendizado é muito útil. Muitas vezes me vejo querendo ler ou estudar, e me esqueço da realidade que está presente naquele momento. Todos precisamos de muitos detalhes, porque as kilesas são tão astutas em nos afastar do momento presente.”",
+  "en": "",
+  "es": "Alan Weller escribió: “Durante las últimas semanas he estado muy ocupado y he tenido poco tiempo para leer o escribir. El sutta sobre beneficiarse incluso del poco aprendizaje es muy útil. A menudo me encuentro queriendo leer o estudiar, y me olvido de la realidad que está presente en ese momento. Todos necesitamos muchos detalles, porque las kilesas son tan astutas para alejarnos del momento presente.”"
+ },
+ {
+  "id": 40,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "People may have misunderstandings about the development of understanding of realities, they doubt whether it can be developed also during the time they are working. These misunderstandings arise because they believe that they should concentrate on realities in order to have right understanding of them. We should know that there can be wrong concentration, arising with akusala citta. Concentration is a cetasika, a mental factor<sup class=\"var-note\" data-note=\"0\">1</sup>, which arises with each citta. Its function is to focus on one object at a time. Concentration does not last, it falls away immediately together with the citta it accompanies. If one thinks that one has to concentrate on nāma and rūpa there is thinking with attachment. One tries to control sati but that is impossible. When there are conditions for the arising of right mindfulness and right understanding, there is also right concentration without the need to think of concentration.",
+  "pt": "As pessoas podem ter mal-entendidos sobre o desenvolvimento da compreensão das realidades; duvidam que ele possa ser desenvolvido também enquanto trabalham. Esses mal-entendidos surgem porque acreditam que devem concentrar-se nas realidades para ter a compreensão correta delas. Devemos saber que pode haver concentração errada, surgindo com o citta akusala. A concentração é um cetasika, um fator mental, que surge com cada citta. Sua função é focar-se em um objeto de cada vez. A concentração não dura; desaparece imediatamente junto com o citta que acompanha. Se alguém pensa que tem de concentrar-se em nāma e rūpa, há pensar com apego. Tenta-se controlar a sati, mas isso é impossível. Quando há condições para o surgimento da atenção correta e da compreensão correta, há também a concentração correta, sem a necessidade de pensar na concentração.",
+  "en": "",
+  "es": "Las personas pueden tener malentendidos sobre el desarrollo de la comprensión de las realidades; dudan de que pueda desarrollarse también mientras trabajan. Estos malentendidos surgen porque creen que deben concentrarse en las realidades para tener la comprensión correcta de ellas. Debemos saber que puede haber concentración errónea, que surge con el citta akusala. La concentración es un cetasika, un factor mental, que surge con cada citta. Su función es enfocarse en un objeto a la vez. La concentración no dura; desaparece inmediatamente junto con el citta que acompaña. Si uno piensa que tiene que concentrarse en nāma y rūpa, hay pensar con apego. Uno intenta controlar la sati, pero eso es imposible. Cuando hay condiciones para el surgimiento de la atención correcta y de la comprensión correcta, también hay concentración correcta, sin necesidad de pensar en la concentración.",
+  "notes": [
+   "Ver a Introdução."
+  ],
+  "notes_es": [
+   "Véase la Introducción."
+  ]
+ },
+ {
+  "id": 41,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Citta and cetasika are conditioned nāmas. There is one citta at a time and each citta is accompanied by several cetasikas which each perform their own function while they assist the citta in knowing an object. If we do not know that understanding, mindfulness and right concentration are cetasikas which accompany kusala citta, we shall cling to them and have wrong view about them. We need to know many details because defilements are deeply rooted.",
+  "pt": "Citta e cetasika são nāmas condicionados. Há um citta de cada vez, e cada citta é acompanhado por vários cetasikas, cada um dos quais desempenha sua própria função enquanto auxilia o citta a conhecer um objeto. Se não sabemos que a compreensão, a atenção e a concentração correta são cetasikas que acompanham o kusala citta, nos apegaremos a elas e teremos uma visão errada a respeito delas. Precisamos conhecer muitos detalhes, porque as kilesas estão profundamente enraizadas.",
+  "en": "",
+  "es": "El citta y el cetasika son nāmas condicionados. Hay un citta a la vez, y cada citta está acompañado por varios cetasikas, cada uno de los cuales cumple su propia función mientras ayuda al citta a conocer un objeto. Si no sabemos que la comprensión, la atención y la concentración correcta son cetasikas que acompañan al kusala citta, nos aferraremos a ellos y tendremos una visión errónea sobre ellos. Necesitamos conocer muchos detalles, porque las kilesas están profundamente arraigadas."
+ },
+ {
+  "id": 42,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "If one develops understanding naturally one does not try to exert control over understanding or over its objects. A moment of right understanding may arise and after that moments of forgetfulness. One can learn to notice the difference between such moments. Does at this moment a paramattha dhamma appear, or does one think of a concept?",
+  "pt": "Se alguém desenvolve a compreensão naturalmente, não tenta exercer controle sobre a compreensão nem sobre seus objetos. Pode surgir um momento de compreensão correta, e depois momentos de esquecimento. Pode-se aprender a notar a diferença entre esses momentos. Neste momento, surge um paramattha dhamma, ou pensa-se em um conceito?",
+  "en": "",
+  "es": "Si uno desarrolla la comprensión naturalmente, no trata de ejercer control sobre la comprensión ni sobre sus objetos. Puede surgir un momento de comprensión correcta, y después momentos de olvido. Uno puede aprender a notar la diferencia entre esos momentos. ¿En este momento aparece un paramattha dhamma, o se piensa en un concepto?"
+ },
+ {
+  "id": 43,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Jonothan remarked that visible object is different from what we think it is. We tend to speculate about it, but in reality it is just that which is seen. All that appears through the eyesense is visible object. If one were blind it could not appear. Acharn Sujin asked whether visible object can move. When we notice a change of position of what we perceive it is only thinking. Because of remembrance of past experiences one believes that one sees people move. If there can be a moment of awareness of one reality there will be less clinging to a concept of a “whole” to an image of a person walking.",
+  "pt": "Jonothan observou que o objeto visível é diferente do que pensamos que é. Tendemos a especular sobre ele, mas na realidade é apenas aquilo que é visto. Tudo o que aparece pela porta do olho é objeto visível. Se alguém fosse cego, ele não poderia aparecer. Acharn Sujin perguntou se o objeto visível pode se mover. Quando notamos uma mudança de posição do que percebemos, isso é apenas pensar. Por causa da lembrança de experiências passadas, acredita-se que se vê pessoas se movendo. Se pode haver um momento de consciência de uma realidade, haverá menos apego ao conceito de um “todo”, a uma imagem de uma pessoa caminhando.",
+  "en": "",
+  "es": "Jonothan observó que el objeto visible es diferente de lo que pensamos que es. Tendemos a especular sobre él, pero en realidad es solo aquello que se ve. Todo lo que aparece a través de la puerta del ojo es objeto visible. Si alguien fuera ciego, no podría aparecer. Acharn Sujin preguntó si el objeto visible puede moverse. Cuando notamos un cambio de posición de lo que percibimos, eso es solo pensar. Debido al recuerdo de experiencias pasadas, uno cree que ve a personas moverse. Si puede haber un momento de conciencia de una realidad, habrá menos apego al concepto de un “todo”, a una imagen de una persona caminando."
+ },
+ {
+  "id": 44,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "When we hear a dog barking, different moments of experience arise. Hearing hears that particular sound and then we remember that it is the sound of a dog. We can remind ourselves that it is not “I”who remembers but saññā, remembrance or perception, a cetasika which remembers an object or “marks”it so that it can be recognized later on. Saññā accompanies each citta, be it seeing or hearing or the citta which thinks of concepts. We recognize people and things because of saññā. Previous experiences are remembered because of saññā. Also in the past the sound of a dog was heard, we learnt what a dog is and the way it barks. Because of saññā we can imitate its barking, or, when other people imitate its barking we can know that it is not the barking of a dog. “Sound does not know that you are thinking about it” Acharn Sujin said, reminding us that there is no being, no dog in the sound. It is only rūpa which impinges on the earsense; when there are the right conditions a particular sound, pleasant or unpleasant, can be heard. The sound only appears when it is the right time for vīthi-cittas<sup class=\"var-note\" data-note=\"0\">1</sup> arising in the ear-door process. When we are fast asleep there may be sound, but it is not heard.",
+  "pt": "Quando ouvimos o latido de um cachorro, surgem diferentes momentos de experiência. O ouvir ouve aquele som particular, e depois lembramos que é o som de um cachorro. Podemos lembrar a nós mesmos de que não é “eu” quem lembra, mas a saññā, a lembrança ou percepção, um cetasika que lembra um objeto ou o “marca”, para que possa ser reconhecido mais tarde. A saññā acompanha cada citta, seja o ver, o ouvir ou o citta que pensa em conceitos. Reconhecemos pessoas e coisas por causa da saññā. Experiências anteriores são lembradas por causa da saññā. Também no passado se ouviu o som de um cachorro; aprendemos o que é um cachorro e a maneira como ele late. Por causa da saññā podemos imitar seu latido, ou, quando outras pessoas imitam o latido, podemos saber que não é o latido de um cachorro. “O som não sabe que você está pensando nele”, disse Acharn Sujin, lembrando-nos de que não há ser, nem cachorro, no som. Apenas o rūpa que impinge na porta do ouvido; quando há as condições certas, um determinado som, agradável ou desagradável, pode ser ouvido. O som só aparece quando é o momento certo para que os vīthi-cittas surjam no processo da porta do ouvido. Quando estamos profundamente adormecidos pode haver som, mas ele não é ouvido.",
+  "en": "",
+  "es": "Cuando oímos ladrar a un perro, surgen distintos momentos de experiencia. El oír oye ese sonido particular, y luego recordamos que es el sonido de un perro. Podemos recordarnos que no es “yo” quien recuerda, sino la saññā, la memoria o percepción, un cetasika que recuerda un objeto o lo “marca” para que pueda reconocerse más tarde. La saññā acompaña a cada citta, ya sea el ver, el oír o el citta que piensa en conceptos. Reconocemos a las personas y las cosas gracias a la saññā. Las experiencias anteriores se recuerdan gracias a la saññā. También en el pasado se oyó el ladrido de un perro; aprendimos qué es un perro y cómo ladra. Gracias a la saññā podemos imitar su ladrido, o, cuando otras personas imitan el ladrido, podemos saber que no es el ladrido de un perro. “El sonido no sabe que estás pensando en él”, dijo Acharn Sujin, recordándonos que no hay ser, ni perro, en el sonido. Solo es rūpa que impacta en el órgano del oído; cuando hay las condiciones adecuadas, puede oírse un sonido particular, agradable o desagradable. El sonido solo aparece cuando es el momento adecuado para que los vīthi-cittas surjan en el proceso de la puerta del oído. Cuando estamos profundamente dormidos puede haber sonido, pero no se oye.",
+  "notes": [
+   "Cittas que surgem em um processo; ver a Introdução."
+  ],
+  "notes_es": [
+   "Cittas que surgen en un proceso; véase la Introducción."
+  ]
+ },
+ {
+  "id": 45,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Seeing, hearing and the other sense-cognitions are followed by thinking which thinks about what was experienced. We are absorbed in the concepts we are thinking of. Acharn Sujin said that it takes time to realize that one lives with one’s own thoughts, in one’s own world of thinking. It is useful to know about the function of the cetasika vitakka, which can be translated as thinking. It accompanies many cittas, though not every citta. It “touches”the object which is experienced, or it leads citta to the object, so that citta can experience it. We read in the suttas about vitakka which is akusala: thinking with desire, with hatred and with cruelty. We also read about vitakka which is sobhana (beautiful): thinking with detachment (nekkhamma), with non-aversion or kindness, and with non-violence. There is right thinking, sammā-saṅkappa, of the eightfold Path. It “touches”the object of awareness, a nāma or a rūpa, so that paññā can know it as it is.",
+  "pt": "Ver, ouvir e as demais cognições sensoriais são seguidos de pensar, que pensa sobre o que foi experienciado. Estamos absorvidos nos conceitos em que pensamos. Acharn Sujin disse que leva tempo perceber que se vive com os próprios pensamentos, no próprio mundo do pensar. É útil conhecer a função do cetasika vitakka, que pode ser traduzido como pensamento dirigido. Ele acompanha muitos cittas, embora não todos. Ele “toca” o objeto que é experienciado, ou conduz o citta ao objeto, para que o citta possa experienciá-lo. Lemos nos suttas sobre o vitakka que é akusala: pensar com desejo, com ódio e com crueldade. Lemos também sobre o vitakka que é sobhana (belo): pensar com desapego (nekkhamma), com não-aversão ou bondade, e com não-violência. Há o pensamento correto, sammā-saṅkappa, do Caminho Óctuplo. Ele “toca” o objeto da consciência, um nāma ou um rūpa, para que a paññā possa conhecê-lo como ele é.",
+  "en": "",
+  "es": "Ver, oír y las demás cognición sensoriales van seguidos de pensar, que piensa sobre lo que se ha experimentado. Estamos absortos en los conceptos en los que pensamos. Acharn Sujin dijo que se tarda en darse cuenta de que uno vive con sus propios pensamientos, en su propio mundo de pensar. Es útil conocer la función del cetasika vitakka, que puede traducirse como pensamiento dirigido. Acompaña a muchos cittas, aunque no a todos. “Toca” el objeto que se experimenta, o conduce al citta hacia el objeto, para que el citta pueda experimentarlo. Leemos en los suttas sobre el vitakka que es akusala: pensar con deseo, con odio y con crueldad. También leemos sobre el vitakka que es sobhana (bello): pensar con desapego (nekkhamma), con no-aversión o bondad, y con no-violencia. Está el pensamiento correcto, sammā-saṅkappa, del Camino Óctuple. “Toca” el objeto de la conciencia, un nāma o un rūpa, para que la paññā pueda conocerlo tal como es."
+ },
+ {
+  "id": 46,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "If we do not know that thinking is due to the activity of vitakka we are bound to take it for self. We think most of the time with akusala citta, we can become confused by the stories we create ourselves.",
+  "pt": "Se não sabemos que o pensar se deve à atividade do vitakka, estamos fadados a tomá-lo por um eu. Pensamos a maior parte do tempo com citta akusala; podemos nos confundir com as histórias que nós mesmos criamos.",
+  "en": "",
+  "es": "Si no sabemos que el pensar se debe a la actividad del vitakka, estamos destinados a tomarlo por un yo. Pensamos la mayor parte del tiempo con citta akusala; podemos confundirnos con las historias que nosotros mismos creamos."
+ },
+ {
+  "id": 47,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Someone wrote to me that he was infatuated with his own fantasies which went on for a long time. He found himself a mean person because of that. If one thinks of oneself as a mean person one takes one’s akusala for “self” One can learn from such experiences that thinking is beyond control, anattā. Defilements arise because there are conditions for their arising. The writer of the letter thought that his fantasies were the consequence of the education he had had. However, this is merely a “story”one may think of but which does not explain the deepest cause. It can happen to all of us that we suddenly, for no apparent reason, have very ugly thoughts, thoughts of jealousy or even thoughts of hatred, and we may wonder where these come from. There were countless lives before this life, and during these lives we accumulated many defilements. We do not know what our past lives were like, but during the cycle there must have been unhappy rebirths, such as birth as an animal. The defilements of all past lives have been accumulated from moment to moment and they can arise at any time with akusala citta, they can even motivate bad deeds. We experience sense objects usually with akusala cittas because we accumulated such an amount of akusala. When we notice our defilements it is of no use to keep on thinking about them with aversion; then we will only accumulate more akusala. We can learn to develop right understanding also of akusala which arises, in order to see it as not self, only a conditioned reality. Acharn Sujin explained:",
+  "pt": "Alguém me escreveu que estava infatuado com as próprias fantasias, que duraram muito tempo. Ele se achava uma pessoa mesquinha por causa disso. Se alguém pensa em si mesmo como uma pessoa mesquinha, toma seu akusala pelo “eu”. Pode-se aprender com essas experiências que o pensar está além do controle, anattā. As kilesas surgem porque há condições para o seu surgimento. O autor da carta achava que suas fantasias eram consequência da educação que recebera. Contudo, isso é apenas uma “história” em que se pode pensar, mas que não explica a causa mais profunda. Pode acontecer com todos nós que, de repente, sem motivo aparente, tenhamos pensamentos muito feios, pensamentos de inveja ou até de ódio, e nos perguntemos de onde vêm. Houve inúmeras vidas antes desta, e durante essas vidas acumulamos muitas kilesas. Não sabemos como foram nossas vidas passadas, mas no curso do saṃsāra deve ter havido renascimentos desafortunados, como o nascimento como animal. As kilesas de todas as vidas passadas foram acumuladas momento a momento, e podem surgir a qualquer momento com o citta akusala; podem até motivar más ações. Geralmente experienciamos os objetos dos sentidos com cittas akusala, porque acumulamos tanto akusala. Quando notamos nossas kilesas, não adianta continuar pensando nelas com aversão; então só acumularemos mais akusala. Podemos aprender a desenvolver também a compreensão correta do akusala que surge, para vê-lo como não-eu, apenas uma realidade condicionada. Acharn Sujin explicou:",
+  "en": "",
+  "es": "Alguien me escribió que estaba obsesionado con sus propias fantasías, que duraron mucho tiempo. Se consideró una persona mezquina por eso. Si uno se piensa a sí mismo como una persona mezquina, toma su akusala por “yo”. Se puede aprender de esas experiencias que el pensar está más allá del control, anattā. Las kilesas surgen porque hay condiciones para su surgimiento. El autor de la carta pensaba que sus fantasías eran consecuencia de la educación que había recibido. Sin embargo, eso es solo una “historia” en la que uno puede pensar, pero que no explica la causa más profunda. A todos nos puede ocurrir que, de repente, sin motivo aparente, tengamos pensamientos muy feos, pensamientos de celos o incluso de odio, y nos preguntemos de dónde vienen. Hubo innumerables vidas antes de esta, y durante esas vidas acumulamos muchas kilesas. No sabemos cómo fueron nuestras vidas pasadas, pero durante el saṃsāra debe haber habido renacimientos desafortunados, como el nacimiento como animal. Las kilesas de todas las vidas pasadas se han acumulado momento a momento, y pueden surgir en cualquier momento con el citta akusala; incluso pueden motivar malas acciones. Usualmente experimentamos los objetos de los sentidos con cittas akusala, porque hemos acumulado tanto akusala. Cuando notamos nuestras kilesas, no sirve de nada seguir pensando en ellas con aversión; entonces solo acumularemos más akusala. Podemos aprender a desarrollar también la comprensión correcta del akusala que surge, para verlo como no-yo, solo una realidad condicionada. Acharn Sujin explicó:"
+ },
+ {
+  "id": 48,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "“We should be brave and encounter the reality at that very moment with right understanding, then there is right effort. It is difficult to follow the Middle Way, that is, to follow all realities naturally. Through right understanding one will see more clearly one’s own akusala, also the more subtle attachment to sense objects.”",
+  "pt": "“Devemos ser corajosos e encontrar a realidade naquele exato momento com a compreensão correta; então há o esforço correto. É difícil seguir o Caminho do Meio, isto é, seguir todas as realidades naturalmente. Por meio da compreensão correta, veremos mais claramente o próprio akusala, também o apego mais sutil aos objetos dos sentidos.”",
+  "en": "",
+  "es": "“Debemos ser valientes y encontrar la realidad en ese mismo momento con la comprensión correcta; entonces hay esfuerzo correcto. Es difícil seguir el Camino del Medio, es decir, seguir todas las realidades naturalmente. Mediante la comprensión correcta veremos más claramente el propio akusala, también el apego más sutil a los objetos de los sentidos.”"
+ },
+ {
+  "id": 49,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "The study of the Abhidhamma can remind us that the different cittas which are accompanied by cetasikas<sup class=\"var-note\" data-note=\"0\">1</sup> arise because of their own conditions and fall away immediately. When one, for example, has the intention to abstain from akusala but one cannot do so in a particular situation, one should remember that it is not self who can abstain but that there are cetasikas, “virati cetasikas” which have the function of abstaining. They are: abstention from wrong speech, from wrong action and from wrong livelihood. When virati cetasika does not arise we cannot possibly abstain from akusala. The development of right understanding of whatever reality appears now can condition abstention from akusala.",
+  "pt": "O estudo do Abhidhamma pode nos lembrar de que os diferentes cittas, acompanhados por cetasikas, surgem por suas próprias condições e desaparecem imediatamente. Quando alguém, por exemplo, tem a intenção de se abster do akusala, mas não consegue fazê-lo numa determinada situação, deve lembrar que não é o eu quem pode se abster, mas que há cetasikas, “virati cetasikas”, que têm a função de abster-se. São elas: a abstenção da fala errada, da ação errada e do modo de vida errado. Quando o virati cetasika não surge, é impossível abster-se do akusala. O desenvolvimento da compreensão correta de qualquer realidade que apareça agora pode condicionar a abstenção do akusala.",
+  "en": "",
+  "es": "El estudio del Abhidhamma puede recordarnos que los distintos cittas, acompañados por cetasikas, surgen por sus propias condiciones y desaparecen inmediatamente. Cuando uno, por ejemplo, tiene la intención de abstenerse del akusala pero no puede hacerlo en una situación particular, debe recordar que no es el yo quien puede abstenerse, sino que hay cetasikas, “virati cetasikas”, que tienen la función de abstenerse. Son: la abstención del habla errónea, de la acción errónea y del modo de vida erróneo. Cuando el virati cetasika no surge, no es posible abstenerse del akusala. El desarrollo de la comprensión correcta de cualquier realidad que aparezca ahora puede condicionar la abstención del akusala.",
+  "notes": [
+   "Virati significa abstinência."
+  ],
+  "notes_es": [
+   "Virati significa abstinencia."
+  ]
+ },
+ {
+  "id": 50,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "We read in the “Stories of the Mansions”(Khuddaka Nikāya, Vimānavatthu, V, Great Chariot, 53, the Mansion of Chatta) that the brahman youth Chatta was on his way to pay his teacher. Thieves were waiting for him in order to kill and rob him. The Buddha sat under a tree on the road Chatta was taking and he taught him out of compassion the three refuges and the five precepts. Chatta continued on his way, reflecting on the Buddha’s teaching, and then he was killed by the robbers. He was reborn a deva and showed himself with his luminous mansion. The Buddha asked him of which deed his rebirth was the result so that many people would know the deed of merit Chatta had done. Chatta explained that he first did not want to take the three refuges and that he afterwards did so. Evenso he did not want to take the five precepts but afterwards he did so. We read that he said:",
+  "pt": "Lemos nas “Histórias das Mansões” (Khuddaka Nikāya, Vimānavatthu, V, Grande Carruagem, 53, a Mansão de Chatta) que o jovem brâmane Chatta estava a caminho de pagar a seu mestre. Ladrões o esperavam para matá-lo e roubá-lo. O Buda estava sentado sob uma árvore na estrada que Chatta percorria, e, por compaixão, ensinou-lhe os três refúgios e os cinco preceitos. Chatta seguiu seu caminho, refletindo sobre o ensinamento do Buda, e então foi morto pelos ladrões. Renasceu como deva e apareceu em sua mansão luminosa. O Buda lhe perguntou de qual ação era resultado o seu renascimento, para que muitas pessoas conhecessem o ato de mérito que Chatta havia praticado. Chatta explicou que, a princípio, não quisera tomar os três refúgios e que depois o fizera. Também não quisera tomar os cinco preceitos, mas depois o fizera. Lemos que ele disse:",
+  "en": "",
+  "es": "Leemos en las “Historias de las Mansiones” (Khuddaka Nikāya, Vimānavatthu, V, Gran Carro, 53, la Mansión de Chatta) que el joven brahmán Chatta iba de camino a pagar a su maestro. Unos ladrones lo esperaban para matarlo y robarlo. El Buda estaba sentado bajo un árbol en el camino que Chatta seguía, y, por compasión, le enseñó los tres refugios y los cinco preceptos. Chatta siguió su camino, reflexionando sobre la enseñanza del Buda, y luego fue asesinado por los ladrones. Renació como deva y se presentó con su mansión luminosa. El Buda le preguntó de qué acción era resultado su renacimiento, para que muchas personas conocieran el acto de mérito que Chatta había realizado. Chatta explicó que al principio no había querido tomar los tres refugios y que después los tomó. También no había querido tomar los cinco preceptos, pero después los tomó. Leemos que dijo:"
+ },
+ {
+  "id": 51,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "I approached the glorious Conquerer for refuge, and Dhamma too, likewise the Order of monks. First I said “No” revered sir; afterwards I did your bidding faithfully. Live not in any way impurely, hurting any breathing thing, for wise men do not praise lack of restraint towards breathing things. First I said “No” revered sir; afterwards I did your bidding faithfully...",
+  "pt": "“Busquei refúgio no glorioso Conquistador, e também no Dhamma, do mesmo modo na Ordem dos monges. A princípio disse ‘Não’, venerável senhor; depois cumpri fielmente a sua vontade. Não vivas de modo algum impuramente, ferindo qualquer ser que respire, pois os sábios não louvam a falta de controle em relação aos seres que respiram. A princípio disse ‘Não’, venerável senhor; depois cumpri fielmente a sua vontade...”",
+  "en": "",
+  "es": "“Busqué refugio en el glorioso Conquistador, y también en el Dhamma, asimismo en la Orden de monjes. Al principio dije ‘No’, venerable señor; después cumplí fielmente vuestra voluntad. No vivas de ninguna manera impuramente, hiriendo a ningún ser que respire, pues los sabios no alaban la falta de control hacia los seres que respiran. Al principio dije ‘No’, venerable señor; después cumplí fielmente vuestra voluntad...”"
+ },
+ {
+  "id": 52,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "We read that, after the teaching of each of the five precepts, he first said “No” and then afterwards, took the precept. We read further on:",
+  "pt": "Lemos que, após o ensinamento de cada um dos cinco preceitos, ele primeiro disse “Não” e depois, mais tarde, tomou o preceito. Lemos ainda:",
+  "en": "",
+  "es": "Leemos que, tras la enseñanza de cada uno de los cinco preceptos, primero dijo “No” y luego, después, tomó el precepto. Leemos además:"
+ },
+ {
+  "id": 53,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Even a little done in the Tathāgata’s Dhamma is of great fruition, a wide-spread fruit. Behold how Chatta, through merit done, illumines the earth even as does the sun... It can happen to all of us that we first say “No” when we think that we cannot abstain from akusala. When we learn that understanding of realities should be developed naturally, in daily life, also in the situation of our work, we may at first say, “No, I cannot do it.”But when there are conditions for kusala citta with right understanding we see that it can be done. However, we should remember that it cannot be done by a “self”. We may think, “No, I cannot be aware of akusala, I must make it disappear first.”When there is more understanding of citta and cetasika which arise because of their own conditions we can learn that whatever arises cannot be changed, but that understanding of it can be developed.",
+  "pt": "“Mesmo um pouco feito no Dhamma do Tathāgata tem grande fruto, um fruto que se espalha amplamente. Vede como Chatta, por meio do mérito praticado, ilumina a terra assim como o sol…” Pode acontecer com todos nós dizer primeiro “Não” quando pensamos que não podemos nos abster do akusala. Quando aprendemos que a compreensão das realidades deve ser desenvolvida naturalmente, na vida diária, também na situação do trabalho, podemos dizer, no início: “Não, não consigo fazer isso.” Mas quando há condições para o kusala citta com a compreensão correta, vemos que pode ser feito. No entanto, devemos lembrar que não pode ser feito por um “eu”. Podemos pensar: “Não, não consigo estar atento ao akusala, preciso fazê-lo desaparecer primeiro.” Quando há mais compreensão de citta e cetasika, que surgem por suas próprias condições, podemos aprender que aquilo que surge não pode ser mudado, mas que a compreensão dele pode ser desenvolvida.",
+  "en": "",
+  "es": "“Incluso un poco hecho en el Dhamma del Tathāgata tiene gran fruto, un fruto que se extiende ampliamente. Mirad cómo Chatta, por medio del mérito realizado, ilumina la tierra como lo hace el sol…” Puede ocurrirnos a todos decir primero “No” cuando pensamos que no podemos abstenernos del akusala. Cuando aprendemos que la comprensión de las realidades debe desarrollarse naturalmente, en la vida diaria, también en la situación del trabajo, al principio podemos decir: “No, no puedo hacerlo.” Pero cuando hay condiciones para el kusala citta con la comprensión correcta, vemos que puede hacerse. Sin embargo, debemos recordar que no puede hacerlo un “yo”. Podemos pensar: “No, no puedo ser consciente del akusala, primero tengo que hacerlo desaparecer.” Cuando hay más comprensión del citta y del cetasika, que surgen por sus propias condiciones, podemos aprender que lo que surge no puede cambiarse, pero que la comprensión de ello puede desarrollarse."
+ },
+ {
+  "id": 54,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Someone was wondering why it is necessary to learn so many details about citta, cetasika and rūpa. Is it not enough to read just one page of the scriptures one’s whole life? Acharn Sujin answered that the Buddha did not have to teach for a long time to those who had conditions to attain enlightenment soon. However, for us it is different. We may read, “Seeing is impermanent” but this is not enough for us. We need to listen much, read and study much and consider the present reality often. We have to learn to develop right understanding of the characteristics of the realities which appear now. Kusala citta and akusala citta can arise shortly one after the other and there has to be more understanding so that their different characteristics can be known. Kusala citta with pleasant feeling may arise and after that akusala citta with pleasant feeling and attachment to the idea of “my kusala”may arise. Do we know the difference between such moments?",
+  "pt": "Alguém se perguntava por que é necessário aprender tantos detalhes sobre citta, cetasika e rūpa. Não bastaria ler uma única página das escrituras por toda a vida? Acharn Sujin respondeu que o Buda não precisou ensinar por muito tempo àqueles que tinham condições para alcançar a iluminação logo. Para nós, porém, é diferente. Podemos ler “O ver é impermanente”, mas isso não basta para nós. Precisamos ouvir muito, ler e estudar muito, e considerar com frequência a realidade presente. Temos de aprender a desenvolver a compreensão correta das características das realidades que aparecem agora. O kusala citta e o akusala citta podem surgir um logo após o outro, e é preciso haver mais compreensão para que suas diferentes características possam ser conhecidas. Pode surgir um kusala citta com sentimento agradável, e depois um akusala citta com sentimento agradável e apego à ideia de “meu kusala”. Conhecemos a diferença entre esses momentos?",
+  "en": "",
+  "es": "Alguien se preguntaba por qué es necesario aprender tantos detalles sobre citta, cetasika y rūpa. ¿No bastaría con leer una sola página de las escrituras durante toda la vida? Acharn Sujin respondió que el Buda no tuvo que enseñar durante mucho tiempo a quienes tenían condiciones para alcanzar pronto la iluminación. Para nosotros, sin embargo, es distinto. Podemos leer “El ver es impermanente”, pero eso no basta para nosotros. Necesitamos escuchar mucho, leer y estudiar mucho, y considerar la realidad presente con frecuencia. Tenemos que aprender a desarrollar la comprensión correcta de las características de las realidades que aparecen ahora. El kusala citta y el akusala citta pueden surgir uno tras otro, y debe haber más comprensión para que sus distintas características puedan conocerse. Puede surgir un kusala citta con sentimiento agradable, y luego un akusala citta con sentimiento agradable y apego a la idea de “mi kusala”. ¿Conocemos la diferencia entre esos momentos?"
+ },
+ {
+  "id": 55,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "A friend said that she likes to earn money with her work since that gives her an opportunity to travel to Bangkok or to her home country. But she finds that the Dhamma makes one feel ashamed of liking to earn money. Acharn Sujin said: “You don’t understand yourself completely, you are not honest with yourself. One should understand one’s own accumulations.”",
+  "pt": "Uma amiga disse que gosta de ganhar dinheiro com o próprio trabalho, pois isso lhe dá a oportunidade de viajar para Bangkok ou para o seu país. Mas ela acha que o Dhamma faz a pessoa sentir-se envergonhada de gostar de ganhar dinheiro. Acharn Sujin disse: “Você não se compreende completamente, você não é honesta consigo mesma. Deve-se compreender os próprios acúmulos.”",
+  "en": "",
+  "es": "Una amiga dijo que le gusta ganar dinero con su trabajo, pues eso le da la oportunidad de viajar a Bangkok o a su país. Pero ella siente que el Dhamma hace que uno se avergüence de gustarle ganar dinero. Acharn Sujin dijo: “No te comprendes completamente, no eres honesta contigo misma. Uno debe comprender sus propias acumulaciones.”"
+ },
+ {
+  "id": 56,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Those who have attained enlightenment are “people who walk straight” (in Pāli: “ujupaṭipanno”). They know their accumulations, they are honest to themselves. Sometimes I feel ashamed about liking to read magazines and novels. However, understanding should be developed naturally, so that one realizes one’s accumulated inclinations as not self. Next to my bed I have suttas as well as magazines and novels. At times I take up a sutta, at times a magazine or novel. I cannot tell beforehand what I will do, it is dependent on conditions. Also while reading a magazine there can be a few moments of considering visible object and then one is absorbed again in the story, which is a different moment.",
+  "pt": "Aqueles que alcançaram a iluminação são “pessoas que caminham em linha reta” (em pāli: “ujupaṭipanno”). Eles conhecem os próprios acúmulos, são honestos consigo mesmos. Às vezes sinto vergonha de gostar de ler revistas e romances. No entanto, a compreensão deve ser desenvolvida naturalmente, de modo que se perceba as inclinações acumuladas como não-eu. Ao lado da minha cama há suttas, bem como revistas e romances. Às vezes pego um sutta, às vezes uma revista ou um romance. Não consigo dizer de antemão o que farei; depende das condições. Também ao ler uma revista pode haver alguns momentos de consideração do objeto visível, e depois se está absorvido novamente na história, o que é outro momento.",
+  "en": "",
+  "es": "Quienes han alcanzado la iluminación son “personas que caminan en línea recta” (en pāli: “ujupaṭipanno”). Conocen sus propias acumulaciones, son honestos consigo mismos. A veces me avergüenzo de gustarme leer revistas y novelas. Sin embargo, la comprensión debe desarrollarse naturalmente, de modo que uno perciba sus inclinaciones acumuladas como no-yo. Junto a mi cama tengo suttas, así como revistas y novelas. A veces tomo un sutta, a veces una revista o una novela. No puedo decir de antemano qué haré; depende de las condiciones. También al leer una revista puede haber algunos momentos de consideración del objeto visible, y luego uno vuelve a estar absorto en la historia, que es otro momento."
+ },
+ {
+  "id": 57,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "When we look at other people understanding of realities can be developed naturally. When we see colours of hair, lips, eyebrows or skin, we think of them as belonging to the body, but we should remember that all these colours are just visible object, they appear through the eyesense. They could not appear if we close our eyes. Colour which appears is not the same colour all over, it is not all grey or black. Many different colours appear but they are just visible object, they are experienced by seeing.",
+  "pt": "Quando olhamos para outras pessoas, a compreensão das realidades pode se desenvolver naturalmente. Quando vemos as cores do cabelo, dos lábios, das sobrancelhas ou da pele, pensamos que pertencem ao corpo, mas devemos lembrar que todas essas cores são apenas objeto visível; aparecem pela porta do olho. Elas não poderiam aparecer se fechássemos os olhos. A cor que aparece não é a mesma em toda parte; não é toda cinza ou preta. Aparecem muitas cores diferentes, mas são apenas objeto visível, experienciado pelo ver.",
+  "en": "",
+  "es": "Cuando miramos a otras personas, la comprensión de las realidades puede desarrollarse naturalmente. Cuando vemos los colores del cabello, de los labios, de las cejas o de la piel, pensamos que pertenecen al cuerpo, pero debemos recordar que todos esos colores son solo objeto visible; aparecen a través de la puerta del ojo. No podrían aparecer si cerráramos los ojos. El color que aparece no es el mismo en todas partes; no es todo gris o negro. Aparecen muchos colores diferentes, pero son solo objeto visible, experimentados por el ver."
+ },
+ {
+  "id": 58,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "There is such a great variety of colours, sounds, odours, flavours and tangible objects which appear and are experienced by the appropriate sense-cognitions through the corresponding sense-doors. After the sense-door process has been completed, the object is experienced through the mind-door, and then there are other mind-door processes of cittas which define the object and think about it.",
+  "pt": "Há uma variedade tão grande de cores, sons, odores, sabores e objetos tangíveis que aparecem e são experienciados pelas cognições sensoriais apropriadas, através das portas dos sentidos correspondentes. Depois que o processo da porta dos sentidos se completa, o objeto é experienciado pela porta da mente, e então há outros processos da porta da mente, de cittas que definem o objeto e pensam sobre ele.",
+  "en": "",
+  "es": "Hay una variedad tan grande de colores, sonidos, olores, sabores y objetos tangibles que aparecen y son experimentados por las cogniciones sensoriales apropiadas a través de las puertas de los sentidos correspondientes. Después de que se completa el proceso de la puerta de los sentidos, el objeto es experimentado a través de la puerta de la mente, y luego hay otros procesos de la puerta de la mente, de cittas que definen el objeto y piensan en él."
+ },
+ {
+  "id": 59,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Acharn Sujin reminds us time and again that we should always be humble, a “nobody” instead of somebody. A wise person who understands realities which arise because of their own conditions will be less attracted by honour, praise or gain. Do we think of “my development” is there an idea of “I did it” Then we want to be somebody, and that is not the right way.",
+  "pt": "Acharn Sujin nos lembra repetidas vezes que devemos ser sempre humildes, “ninguém”, em vez de “alguém”. Uma pessoa sábia, que compreende as realidades que surgem por suas próprias condições, se sentirá menos atraída pela honra, pelo elogio ou pelo ganho. Pensamos em “meu desenvolvimento”? Há a ideia de “eu fiz isso”? Então queremos ser alguém, e esse não é o caminho certo.",
+  "en": "",
+  "es": "Acharn Sujin nos recuerda una y otra vez que debemos ser siempre humildes, “nadie”, en lugar de “alguien”. Una persona sabia, que comprende las realidades que surgen por sus propias condiciones, se sentirá menos atraída por el honor, la alabanza o la ganancia. ¿Pensamos en “mi desarrollo”? ¿Hay la idea de “yo lo hice”? Entonces queremos ser alguien, y ese no es el camino correcto."
+ },
+ {
+  "id": 60,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "A friend remarked that it is very hard to see the danger and disadvantage of the impermanence of nāma and rūpa, of their arising and falling away. Acharn Sujin answered:",
+  "pt": "Uma amiga comentou que é muito difícil ver o perigo e a desvantagem da impermanência de nāma e rūpa, de seu surgimento e desaparecimento. Acharn Sujin respondeu:",
+  "en": "",
+  "es": "Una amiga comentó que es muy difícil ver el peligro y la desventaja de la impermanencia de nāma y rūpa, de su surgimiento y desaparición. Acharn Sujin respondió:"
+ },
+ {
+  "id": 61,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "“Even when the arising and falling away of realities is experienced it is not enough. Attachment and the other defilements are so deeply rooted. It needs higher and higher understanding to see the danger of the arising and falling away of nāma and rūpa. They appear and then disappear immediately, but the succeeding ones arise and thus there will be attachment again. Attachment is so attached to any object which arises. We can talk a great deal about the impermanence of realities, but this does not mean anything if the reality of this moment is not directly experienced as impermanent.”",
+  "pt": "“Mesmo quando o surgimento e o desaparecimento das realidades é experienciado, isso não basta. O apego e as demais kilesas estão profundamente enraizados. É preciso uma compreensão cada vez mais elevada para ver o perigo do surgimento e do desaparecimento de nāma e rūpa. Eles aparecem e depois desaparecem imediatamente, mas os seguintes surgem e, assim, haverá apego outra vez. O apego se apega a qualquer objeto que surge. Podemos falar muito sobre a impermanência das realidades, mas isso não significa nada se a realidade deste momento não for diretamente experienciada como impermanente.”",
+  "en": "",
+  "es": "“Incluso cuando se experimenta el surgimiento y la desaparición de las realidades, no basta. El apego y las demás kilesas están profundamente arraigados. Se necesita una comprensión cada vez más elevada para ver el peligro del surgimiento y la desaparición de nāma y rūpa. Aparecen y luego desaparecen inmediatamente, pero los siguientes surgen y así habrá apego otra vez. El apego se aferra a cualquier objeto que surge. Podemos hablar mucho sobre la impermanencia de las realidades, pero esto no significa nada si la realidad de este momento no se experimenta directamente como impermanente.”"
+ },
+ {
+  "id": 62,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "The friend asked: “Is it of any use at all to think of the impermanence of realities if it is not directly experienced?”",
+  "pt": "A amiga perguntou: “Serve de alguma coisa pensar na impermanência das realidades se elas não são diretamente experienciadas?”",
+  "en": "",
+  "es": "La amiga preguntó: “¿Sirve de algo pensar en la impermanencia de las realidades si no se experimentan directamente?”"
+ },
+ {
+  "id": 63,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Acharn Sujin answered: “It is right thinking which is wholesome, but it cannot eradicate akusala. That is why the Buddha told us to develop more understanding. One may read the scriptures but if there is no understanding of the present moment we shall remain ignorant of what has been taught in the scriptures.”",
+  "pt": "Acharn Sujin respondeu: “É pensamento correto, que é kusala, mas não pode erradicar o akusala. Por isso o Buda nos disse para desenvolver mais compreensão. Pode-se ler as escrituras, mas, se não há compreensão do momento presente, continuaremos ignorantes do que foi ensinado nas escrituras.”",
+  "en": "",
+  "es": "Acharn Sujin respondió: “Es pensamiento correcto, que es beneficioso, pero no puede erradicar el akusala. Por eso el Buda nos dijo que desarrolláramos más comprensión. Se pueden leer las escrituras, pero si no hay comprensión del momento presente, seguiremos ignorantes de lo que se enseñó en las escrituras.”"
+ },
+ {
+  "id": 64,
+  "rend": "chapter",
+  "paranum": null,
+  "pali": "Letter 2",
+  "pt": "Carta 2",
+  "en": "",
+  "es": "Carta 2"
+ },
+ {
+  "id": 65,
+  "rend": "subhead",
+  "paranum": null,
+  "pali": "The Middle Way",
+  "pt": "O Caminho do Meio",
+  "en": "",
+  "es": "El Camino del Medio"
+ },
+ {
+  "id": 66,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "When Acharn Sujin was in England Alan Weller recorded the discussions he had with her. These recordings contain many precious reminders about understanding of realities in daily life and, therefore, I would like to share these. The discussions were about citta (consciousness), cetasika (mental factors arising with the citta) and rūpa (physical phenomena). They were about cittas which experience objects through the six doors of eyes, ears, nose, tongue, bodysense and mind.",
+  "pt": "Quando Acharn Sujin estava na Inglaterra, Alan Weller gravou as conversas que teve com ela. Essas gravações contêm muitos lembretes preciosos sobre a compreensão das realidades na vida diária e, por isso, gostaria de compartilhá-los. As conversas tratavam de citta (consciência), cetasika (fatores mentais que surgem com o citta) e rūpa (realidades físicas). Tratavam dos cittas que experienciam objetos pelas seis portas: os olhos, os ouvidos, o nariz, a língua, o corpo e a mente.",
+  "en": "",
+  "es": "Cuando Acharn Sujin estaba en Inglaterra, Alan Weller grabó las conversaciones que mantuvo con ella. Esas grabaciones contienen muchos recordatorios preciosos sobre la comprensión de las realidades en la vida diaria y, por eso, quisiera compartirlos. Las conversaciones trataban sobre citta (consciencia), cetasika (factores mentales que surgen con el citta) y rūpa (realidades físicas). Trataban sobre los cittas que experimentan objetos a través de las seis puertas: los ojos, los oídos, la nariz, la lengua, el cuerpo y la mente."
+ },
+ {
+  "id": 67,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Many different types of citta arise in daily life. There is seeing of visible object and there is the interpretation of what was seen and this is not seeing but thinking. When there are conditions for understanding it can arise and know any object which appears, be it visible object, seeing, feeling or thinking. We do not have to name or label any reality. Seeing is just the experience of what is visible, it has its own characteristic, we do not have to name it. Thinking is just thinking, it has its own characteristic, we do not have to name it.",
+  "pt": "Muitos tipos diferentes de citta surgem na vida diária. Há o ver do objeto visível, e há a interpretação do que foi visto, que não é ver, mas pensar. Quando há condições para a compreensão, ela pode surgir e conhecer qualquer objeto que apareça, seja o objeto visível, o ver, o sentir ou o pensar. Não precisamos nomear nem rotular nenhuma realidade. O ver é apenas a experiência do que é visível; tem sua própria característica, não precisamos nomeá-la. O pensar é apenas pensar; tem sua própria característica, não precisamos nomeá-la.",
+  "en": "",
+  "es": "Muchos tipos diferentes de citta surgen en la vida diaria. Está el ver del objeto visible, y está la interpretación de lo que se vio, que no es ver, sino pensar. Cuando hay condiciones para la comprensión, esta puede surgir y conocer cualquier objeto que aparezca, ya sea el objeto visible, el ver, el sentir o el pensar. No necesitamos nombrar ni etiquetar ninguna realidad. El ver es solo la experiencia de lo visible; tiene su propia característica, no necesitamos nombrarla. El pensar es solo pensar; tiene su propia característica, no necesitamos nombrarla."
+ },
+ {
+  "id": 68,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Seeing sees visible object, but it lasts only for an extremely short moment and then it is gone. Visible object does not last either, it falls away. Seeing can only see, it cannot think of visible object. If one wants to concentrate on seeing or visible object, if one has any idea of fixing one’s attention on them with the purpose of knowing them, it prevents right understanding of realities. We cannot stare at visible object, since it is seen just for a moment, and then it falls away. We may think about it, but that is not understanding of its characteristic. I would like to transcribe a dialogue between Acharn Sujin and Alan about this subject:",
+  "pt": "O ver vê o objeto visível, mas dura apenas um momento extremamente curto, e então desaparece. O objeto visível também não dura; ele desaparece. O ver só pode ver; não pode pensar no objeto visível. Se alguém quer concentrar-se no ver ou no objeto visível, se tem qualquer ideia de fixar a atenção neles com o propósito de conhecê-los, isso impede a compreensão correta das realidades. Não podemos fitar o objeto visível, pois ele é visto apenas por um momento, e depois desaparece. Podemos pensar sobre ele, mas isso não é a compreensão de sua característica. Gostaria de transcrever um diálogo entre Acharn Sujin e Alan sobre esse assunto:",
+  "en": "",
+  "es": "El ver ve el objeto visible, pero dura solo un momento extremadamente corto, y luego desaparece. El objeto visible tampoco dura; desaparece. El ver solo puede ver; no puede pensar en el objeto visible. Si uno quiere concentrarse en el ver o en el objeto visible, si tiene alguna idea de fijar la atención en ellos con el propósito de conocerlos, eso impide la comprensión correcta de las realidades. No podemos fijar la mirada en el objeto visible, pues se ve solo por un momento, y luego desaparece. Podemos pensar en él, pero eso no es comprender su característica. Quisiera transcribir un diálogo entre Acharn Sujin y Alan sobre este tema:"
+ },
+ {
+  "id": 69,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Acharn Sujin: “The more one understands that thinking thinks, the more visible object will appear as visible object. It does not matter at all if thinking arises; there are conditions for thinking almost all the time. There is the experience of objects through the sense-doors and then thinking.”",
+  "pt": "Acharn Sujin: “Quanto mais se comprende que o pensar pensa, mais o objeto visível aparecerá como objeto visível. Não importa nada se o pensar surge; há condições para o pensar quase o tempo todo. Há a experiência dos objetos pelas portas dos sentidos e depois o pensar.”",
+  "en": "",
+  "es": "Acharn Sujin: “Cuanto más se comprende que el pensar piensa, más aparecerá el objeto visible como objeto visible. No importa en absoluto si surge el pensar; hay condiciones para el pensar casi todo el tiempo. Hay experiencia de objetos a través de las puertas de los sentidos y luego pensar.”"
+ },
+ {
+  "id": 70,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Alan: “We have to know, not through thinking, but through direct experience.”",
+  "pt": "Alan: “Temos de saber, não através do pensar, mas através da experiência direta.”",
+  "en": "",
+  "es": "Alan: “Tenemos que saber, no a través del pensar, sino a través de la experiencia directa.”"
+ },
+ {
+  "id": 71,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Acharn: “That is why there should be understanding of thinking as just a reality. Many people do not want to think, they try to stop thinking. They believe that in that way they can understand realities.”",
+  "pt": "Acharn: “Por isso deve haver compreensão do pensar como apenas uma realidade. Muitas pessoas não querem pensar; tentam parar de pensar. Acreditam que, dessa maneira, podem compreender as realidades.”",
+  "en": "",
+  "es": "Acharn: “Por eso debe haber comprensión del pensar como solo una realidad. Mucha gente no quiere pensar; intenta dejar de pensar. Creen que de esa manera pueden comprender las realidades.”"
+ },
+ {
+  "id": 72,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Alan: “The thinking is very fast. Seeing sees visible object and then thinking arises.” Acharn: “Visible object appears very shortly and then there is thinking. One thinks about a particular thing.”",
+  "pt": "Alan: “O pensar é muito rápido. O ver vê o objeto visível, e depois surge o pensar.” Acharn: “O objeto visível aparece muito brevemente, e depois há o pensar. Pensa-se em uma coisa em particular.”",
+  "en": "",
+  "es": "Alan: “El pensar es muy rápido. El ver ve el objeto visible, y luego surge el pensar.” Acharn: “El objeto visible aparece muy brevemente, y luego hay pensar. Se piensa en una cosa en particular.”"
+ },
+ {
+  "id": 73,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Alan: “We are picking out one thing from the visible object by our thinking. Just one idea.”",
+  "pt": "Alan: “Estamos escolhendo uma coisa do objeto visível por meio do nosso pensar. Apenas uma ideia.”",
+  "en": "",
+  "es": "Alan: “Estamos seleccionando una cosa del objeto visible mediante nuestro pensar. Solo una idea.”"
+ },
+ {
+  "id": 74,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Acharn: “Then some ‘thing’ is there, even if we do not name it. When we point at something there is thinking, not seeing. For the experience of visible object you don’t have to point.”",
+  "pt": "Acharn: “Então há alguma ‘coisa’, mesmo que não a nomeemos. Quando apontamos para algo, há pensar, não ver. Para a experiência do objeto visível não é preciso apontar.”",
+  "en": "",
+  "es": "Acharn: “Entonces hay alguna ‘cosa’, aunque no la nombremos. Cuando señalamos algo, hay pensar, no ver. Para la experiencia del objeto visible no hace falta señalar.”"
+ },
+ {
+  "id": 75,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Alan: “I was looking at curtains but I did not notice the pattern of pine-apples, because I was not thinking of it. Only when someone said that there were pine-apples I recognized the pine-apples.”",
+  "pt": "Alan: “Eu estava olhando para umas cortinas, mas não percebi o padrão de abacaxis, porque não estava pensando nisso. Só quando alguém disse que havia abacaxis é que reconheci os abacaxis.”",
+  "en": "",
+  "es": "Alan: “Estaba mirando unas cortinas, pero no noté el dibujo de piñas, porque no estaba pensando en ello. Solo cuando alguien dijo que había piñas las reconocí.”"
+ },
+ {
+  "id": 76,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Acharn: “Because then you were thinking about it. What is seen now is just a reality and then the thinking thinks a lot. This happens all the time, no matter whether you read a book, watch T.V., look at paintings or look while you walk in the street. Understanding can come to know the true nature of realities at such moments.”",
+  "pt": "Acharn: “Porque então você estava pensando nisso. O que é visto agora é apenas uma realidade, e depois o pensar pensa muito. Isso acontece o tempo todo, quer você leia um livro, assista à TV, olhe pinturas ou olhe enquanto caminha na rua. Nesses momentos, a compreensão pode vir a conhecer a verdadeira natureza das realidades.”",
+  "en": "",
+  "es": "Acharn: “Porque entonces estabas pensando en ello. Lo que se ve ahora es solo una realidad, y luego el pensar piensa mucho. Esto ocurre todo el tiempo, ya sea que leas un libro, veas la televisión, mires pinturas o mires mientras caminas por la calle. En esos momentos, la comprensión puede llegar a conocer la verdadera naturaleza de las realidades.”"
+ },
+ {
+  "id": 77,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Alan: “There are just different types of thinking when one selects things from the visible object. “",
+  "pt": "Alan: “Há apenas diferentes tipos de pensar quando se seleciona coisas do objeto visível.”",
+  "en": "",
+  "es": "Alan: “Solo hay distintos tipos de pensar cuando se seleccionan cosas del objeto visible.”"
+ },
+ {
+  "id": 78,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Acharn: “One begins to understand that there is nobody, thinking thinks only.”",
+  "pt": "Acharn: “Começa-se a compreender que não há ninguém; apenas o pensar pensa.”",
+  "en": "",
+  "es": "Acharn: “Uno empieza a comprender que no hay nadie; solo el pensar piensa.”"
+ },
+ {
+  "id": 79,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Alan: “Thinking is just a reality which thinks. There is no one, just realities. That is the meaning of being alone.”",
+  "pt": "Alan: “O pensar é apenas uma realidade que pensa. Não há ninguém, apenas realidades. Esse é o significado de estar só.”",
+  "en": "",
+  "es": "Alan: “El pensar es solo una realidad que piensa. No hay nadie, solo realidades. Ese es el significado de estar solo.”"
+ },
+ {
+  "id": 80,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Acharn: “This is the way to become detached from realities we used to take for ‘I’. There is all the time the idea of ‘I think’, ‘I see’; ‘I,I,I’, all the time. There is not only visible object, there is also sound. There is sound which appears, then visible object, then sound again, all such moments are extremely short.”",
+  "pt": "Acharn: “Este é o caminho para desprender-se das realidades que costumávamos tomar por ‘eu’. Há o tempo todo a ideia de ‘eu penso’, ‘eu vejo’; ‘eu, eu, eu’, o tempo todo. Não há apenas objeto visível; há também som. Há o som que aparece, depois o objeto visível, depois o som outra vez; todos esses momentos são extremamente curtos.”",
+  "en": "",
+  "es": "Acharn: “Este es el camino para desprenderse de las realidades que solíamos tomar por ‘yo’. Hay todo el tiempo la idea de ‘yo pienso’, ‘yo veo’; ‘yo, yo, yo’, todo el tiempo. No hay solo objeto visible; también hay sonido. Hay el sonido que aparece, luego el objeto visible, luego el sonido otra vez; todos esos momentos son extremadamente cortos.”"
+ },
+ {
+  "id": 81,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Alan: “When we pay attention to shape and form is there usually lobha (attachment)?”",
+  "pt": "Alan: “Quando prestamos atenção à forma e à figura, geralmente há lobha (apego)?”",
+  "en": "",
+  "es": "Alan: “Cuando prestamos atención a la forma y a la figura, ¿generalmente hay lobha (apego)?”"
+ },
+ {
+  "id": 82,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Acharn: “When the feeling is not unpleasant, thus, pleasant or indifferent, there is usually lobha. Lobha arises when we read a newspaper or look at a picture, but realities of daily life can be understood.”",
+  "pt": "Acharn: “Quando o sentimento não é desagradável, ou seja, agradável ou indiferente, geralmente há lobha. O lobha surge quando lemos um jornal ou olhamos uma imagem, mas as realidades da vida diária podem ser compreendidas.”",
+  "en": "",
+  "es": "Acharn: “Cuando el sentimiento no es desagradable, es decir, agradable o indiferente, generalmente hay lobha. El lobha surge cuando leemos un periódico o miramos una imagen, pero las realidades de la vida diaria pueden comprenderse.”"
+ },
+ {
+  "id": 83,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Alan: “I think that there is no difference between this or that particular situation.”",
+  "pt": "Alan: “Penso que não há diferença entre esta ou aquela situação particular.”",
+  "en": "",
+  "es": "Alan: “Creo que no hay diferencia entre esta o aquella situación particular.”"
+ },
+ {
+  "id": 84,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Acharn: “There is no difference at all. The six doorways are the same, everywhere. No matter one moves around or looks at something, right understanding of realities can arise. We may think about other people and wonder why they behave like that, but what about our own citta?”",
+  "pt": "Acharn: “Não há nenhuma diferença. As seis portas são as mesmas, em toda parte. Não importa se nos movemos ou olhamos para algo; a compreensão correta das realidades pode surgir. Podemos pensar em outras pessoas e nos perguntar por que se comportam assim, mas e quanto ao nosso próprio citta?”",
+  "en": "",
+  "es": "Acharn: “No hay ninguna diferencia en absoluto. Las seis puertas son las mismas, en todas partes. No importa si uno se mueve o mira algo; la comprensión correcta de las realidades puede surgir. Podemos pensar en otras personas y preguntarnos por qué se comportan así, pero ¿qué pasa con nuestro propio citta?”"
+ },
+ {
+  "id": 85,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "We may have aversion about someone else’s behaviour, but aversion falls away and instead of thinking for a long time about it there can be understanding of whatever reality appears.",
+  "pt": "Podemos sentir aversão pelo comportamento de outra pessoa, mas a aversão desaparece, e em vez de pensar durante muito tempo sobre isso, pode haver compreensão de qualquer realidade que apareça.",
+  "en": "",
+  "es": "Podemos sentir aversión por el comportamiento de otra persona, pero la aversión desaparece, y en lugar de pensar durante mucho tiempo en ello, puede haber comprensión de cualquier realidad que aparezca."
+ },
+ {
+  "id": 86,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Some people, when they hear about citta, cetasika and rūpa, say that they do not like the Abhidhamma, that they prefer the suttas. They think that the Abhidhamma is too theoretical. It depends on one’s personal inclination to what extent one will study the Abhidhamma, but if there is no knowledge at all about nāma, the reality which experiences something, and rūpa, the reality which does not experience anything, one cannot develop the eightfold path. One does not know what the object of understanding is. One does not know that a concept such as the whole body or a person cannot be object of understanding; it is only an object of thinking. One nāma or rūpa at a time as it appears through one of the six doors can be the object of understanding. If one begins to understand the characteristic of seeing which appears, or the characteristic of visible object, or the characteristic of any other reality which appears, one will know that the Abhidhamma explains the realities of our daily life. Also the suttas are full of Abhidhamma, one cannot really understand them without any knowledge of paramattha dhammas. Time and again we read in the suttas about the objects which are experienced through the six doors, we read about seeing, hearing, smelling, tasting, the experience of tangible object and the experience of objects through the mind-door. If we do not know that the experiences of the objects through the six doorways are different cittas, we take all experiences for self.",
+  "pt": "Algumas pessoas, quando ouvem falar de citta, cetasika e rūpa, dizem que não gostam do Abhidhamma, que preferem os suttas. Acham que o Abhidhamma é teórico demais. Depende da inclinação pessoal de cada um até que ponto estudará o Abhidhamma, mas, se não há nenhum conhecimento sobre nāma, a realidade que experiencia algo, e rūpa, a realidade que não experiencia nada, não se pode desenvolver o Caminho Óctuplo. Não se sabe qual é o objeto da compreensão. Não se sabe que um conceito como o corpo inteiro ou uma pessoa não pode ser objeto da compreensão; é apenas objeto do pensar. Um nāma ou rūpa de cada vez, como aparece por uma das seis portas, pode ser o objeto da compreensão. Se alguém começa a compreender a característica do ver que aparece, ou a característica do objeto visível, ou a característica de qualquer outra realidade que aparece, saberá que o Abhidhamma explica as realidades de nossa vida diária. Também os suttas estão cheios de Abhidhamma; não se pode realmente compreendê-los sem algum conhecimento dos paramattha dhammas. Repetidas vezes lemos nos suttas sobre os objetos experienciados pelas seis portas; lemos sobre o ver, o ouvir, o cheirar, o saborear, a experiência do objeto tangível e a experiência de objetos pela porta da mente. Se não sabemos que as experiências dos objetos pelas seis portas são cittas diferentes, tomamos todas as experiências por eu.",
+  "en": "",
+  "es": "Algunas personas, cuando oyen hablar de citta, cetasika y rūpa, dicen que no les gusta el Abhidhamma, que prefieren los suttas. Piensan que el Abhidhamma es demasiado teórico. Depende de la inclinación personal de cada uno hasta qué punto estudiará el Abhidhamma, pero si no hay ningún conocimiento sobre nāma, la realidad que experimenta algo, y rūpa, la realidad que no experimenta nada, no se puede desarrollar el Camino Óctuple. No se sabe cuál es el objeto de la comprensión. No se sabe que un concepto como el cuerpo entero o una persona no puede ser objeto de comprensión; es solo objeto del pensar. Un nāma o rūpa a la vez, tal como aparece a través de una de las seis puertas, puede ser el objeto de la comprensión. Si uno empieza a comprender la característica del ver que aparece, o la característica del objeto visible, o la característica de cualquier otra realidad que aparece, sabrá que el Abhidhamma explica las realidades de nuestra vida diaria. Además, los suttas están llenos de Abhidhamma; no se pueden comprender realmente sin algún conocimiento de los paramattha dhammas. Una y otra vez leemos en los suttas sobre los objetos experimentados a través de las seis puertas; leemos sobre el ver, el oír, el oler, el saborear, la experiencia del objeto tangible y la experiencia de objetos a través de la puerta de la mente. Si no sabemos que las experiencias de los objetos a través de las seis puertas son cittas distintos, tomamos todas las experiencias por yo."
+ },
+ {
+  "id": 87,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "We learn through the Abhidhamma and also through the suttas that cittas are accompanied by different cetasikas, mental factors. Not everybody is inclined to study cetasikas in detail, but if one does not know anything about them one does not see that akusala citta is different from kusala citta because they are accompanied by different types of cetasikas. Defilements as well as wholesome qualities are cetasikas which accompany citta. The factors of the eightfold Path, such as right understanding and right mindfulness, are cetasikas. When these factors which accompany kusala citta arise, the eightfold Path is being developed, just for a moment, and then citta and the accompanying cetasikas fall away. Sati and paññā can be accumulated and then there are conditions for another moment of developing the eightfold Path, later on. Understanding develops from moment to moment. If we understand that life exists only in one moment, we shall be less inclined to believe that there is a self who could develop the eightfold Path continuously. This would not be according to the truth, because the next moment is likely to be akusala. If we know that right effort is a cetasika which arises just for a moment we shall cling less to an idea of self who exerts effort in the development of the eightfold Path.",
+  "pt": "Aprendemos pelo Abhidhamma, e também pelos suttas, que os cittas são acompanhados por diferentes cetasikas, fatores mentais. Nem todos se inclinam a estudar os cetasikas em detalhe, mas, se não sabemos nada sobre eles, não percebemos que o akusala citta é diferente do kusala citta, porque são acompanhados por tipos diferentes de cetasikas. As kilesas, bem como as qualidades kusala, são cetasikas que acompanham o citta. Os fatores do Caminho Óctuplo, como a compreensão correta e a atenção correta, são cetasikas. Quando esses fatores que acompanham o kusala citta surgem, o Caminho Óctuplo está sendo desenvolvido, apenas por um momento, e depois o citta e os cetasikas que o acompanham desaparecem. A sati e a paññā podem ser acumuladas, e então há condições para outro momento de desenvolvimento do Caminho Óctuplo, mais tarde. A compreensão se desenvolve de momento a momento. Se compreendemos que a vida existe apenas em um momento, estaremos menos inclinados a acreditar que há um eu que poderia desenvolver o Caminho Óctuplo continuamente. Isso não corresponderia à verdade, porque o próximo momento provavelmente será akusala. Se sabemos que o esforço correto é um cetasika que surge apenas por um momento, nos apegaremos menos à ideia de um eu que faz esforço no desenvolvimento do Caminho Óctuplo.",
+  "en": "",
+  "es": "Aprendemos por medio del Abhidhamma, y también por los suttas, que los cittas están acompañados por distintos cetasikas, factores mentales. No todos se inclinan a estudiar los cetasikas en detalle, pero si no sabemos nada de ellos, no vemos que el akusala citta es distinto del kusala citta, porque están acompañados por distintos tipos de cetasikas. Las kilesas, así como las cualidades beneficiosas, son cetasikas que acompañan al citta. Los factores del Camino Óctuple, como la comprensión correcta y la atención correcta, son cetasikas. Cuando estos factores que acompañan al kusala citta surgen, el Camino Óctuple se está desarrollando, solo por un momento, y luego el citta y los cetasikas que lo acompañan desaparecen. La sati y la paññā pueden acumularse, y entonces hay condiciones para otro momento de desarrollo del Camino Óctuple, más adelante. La comprensión se desarrolla de momento a momento. Si comprendemos que la vida existe solo en un momento, estaremos menos inclinados a creer que hay un yo que podría desarrollar el Camino Óctuple continuamente. Eso no estaría de acuerdo con la verdad, porque el siguiente momento probablemente será akusala. Si sabemos que el esfuerzo correcto es un cetasika que surge solo por un momento, nos aferraremos menos a la idea de un yo que hace esfuerzo en el desarrollo del Camino Óctuple."
+ },
+ {
+  "id": 88,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "We think that we should develop understanding, but actually it is understanding, paññā, which develops. There is nobody who develops understanding. Acharn Sujin remarked:",
+  "pt": "Pensamos que devemos desenvolver a compreensão, mas, na realidade, é a compreensão, a paññā, que se desenvolve. Não há ninguém que desenvolva a compreensão. Acharn Sujin observou:",
+  "en": "",
+  "es": "Pensamos que debemos desarrollar la comprensión, pero en realidad es la comprensión, la paññā, la que se desarrolla. No hay nadie que desarrolle la comprensión. Acharn Sujin observó:"
+ },
+ {
+  "id": 89,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "“In the beginning it seems that ‘I’ am developing, but later on one realizes that it is right understanding, paññā, which grows. One comes to the conclusion that nobody can do anything.”",
+  "pt": "“No começo parece que ‘eu’ estou desenvolvendo, mas, mais tarde, percebe-se que é a compreensão correta, a paññā, que cresce. Chega-se à conclusão de que ninguém pode fazer nada.”",
+  "en": "",
+  "es": "“Al principio parece que ‘yo’ estoy desarrollando, pero más tarde uno se da cuenta de que es la comprensión correcta, la paññā, la que crece. Se llega a la conclusión de que nadie puede hacer nada.”"
+ },
+ {
+  "id": 90,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Alan said: “Because each moment is conditioned, one can’t do anything or control anything, not even the development of right understanding. It is conditioned by what one has learnt or considered.”",
+  "pt": "Alan disse: “Como cada momento é condicionado, não se pode fazer nada nem controlar nada, nem mesmo o desenvolvimento da compreensão correta. Ela é condicionada pelo que se aprendeu ou considerou.”",
+  "en": "",
+  "es": "Alan dijo: “Como cada momento está condicionado, no se puede hacer nada ni controlar nada, ni siquiera el desarrollo de la comprensión correcta. Está condicionada por lo que uno ha aprendido o considerado.”"
+ },
+ {
+  "id": 91,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Acharn Sujin remarked: “Even if one considers oneself a Buddhist, it depends on conditions whether one can read wisely or consider wisely. Or does one just want to be ‘somebody’ instead of developing right understanding?",
+  "pt": "Acharn Sujin observou: “Mesmo que alguém se considere budista, depende das condições que se possa ler com sabedoria ou considerar com sabedoria. Ou será que apenas se quer ser ‘alguém’, em vez de desenvolver a compreensão correta?”",
+  "en": "",
+  "es": "Acharn Sujin observó: “Aunque uno se considere budista, depende de las condiciones que pueda leer con sabiduría o considerar con sabiduría. ¿O será que solo se quiere ser ‘alguien’, en lugar de desarrollar la comprensión correcta?”"
+ },
+ {
+  "id": 92,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "It is quite difficult to develop understanding of visible object at this moment, to realize that there is not anybody in the visible object which is seen. It takes time to listen again and again, to consider realities again and again. Without understanding of this moment there is no way to eliminate desire. There is desire if one wants to have a special experience instead of developing understanding. I do not tell anybody to do this or that first in order to develop understanding, there is no technique which should be applied. One thinks too much and tries too much. When can there be satipaṭṭhāna? When there is enough understanding to condition it.”",
+  "pt": "É bastante difícil desenvolver a compreensão do objeto visível neste momento, perceber que não há ninguém no objeto visível que é visto. Leva tempo para ouvir repetidas vezes, para considerar as realidades repetidas vezes. Sem compreensão deste momento não há como eliminar o desejo. Há desejo se alguém quer ter uma experiência especial em vez de desenvolver a compreensão. Eu não digo a ninguém que faça isto ou aquilo primeiro para desenvolver a compreensão; não há técnica alguma que deva ser aplicada. Pensa-se demais e tenta-se demais. Quando poderá haver satipaṭṭhāna? Quando houver compreensão suficiente para condicioná-lo.”",
+  "en": "",
+  "es": "Es bastante difícil desarrollar la comprensión del objeto visible en este momento, darse cuenta de que no hay nadie en el objeto visible que se ve. Se necesita tiempo para escuchar una y otra vez, para considerar las realidades una y otra vez. Sin comprensión de este momento no hay manera de eliminar el deseo. Hay deseo si uno quiere tener una experiencia especial en lugar de desarrollar la comprensión. Yo no le digo a nadie que haga esto o aquello primero para desarrollar la comprensión; no hay ninguna técnica que deba aplicarse. Se piensa demasiado y se intenta demasiado. ¿Cuándo puede haber satipaṭṭhāna? Cuando hay comprensión suficiente para condicionarlo.”"
+ },
+ {
+  "id": 93,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Direct understanding cannot occur if pariyatti, intellectual understanding of what appears now, has not been developed sufficiently. One wishes for satipaṭṭhāna, for stages of insight, vipassanā, but if there is such a wish, is there not an idea of self? We should not force ourselves to reach something for which we are not ready yet. Acharn Sujin said:",
+  "pt": "A compreensão direta não pode ocorrer se o pariyatti, a compreensão intelectual do que aparece agora, não foi desenvolvido suficientemente. Deseja-se o satipaṭṭhāna, os estágios de percepção profunda, vipassanā, mas, se há esse desejo, não há a ideia de um eu? Não devemos forçar-nos a alcançar algo para o qual ainda não estamos prontos. Acharn Sujin disse:",
+  "en": "",
+  "es": "La comprensión directa no puede ocurrir si no se ha desarrollado suficientemente el pariyatti, la comprensión intelectual de lo que aparece ahora. Se desea el satipaṭṭhāna, los estadios de percepción profunda, vipassanā, pero si hay ese deseo, ¿no hay la idea de un yo? No debemos forzarnos a alcanzar algo para lo que todavía no estamos preparados. Acharn Sujin dijo:"
+ },
+ {
+  "id": 94,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "“This moment of gaining understanding is enough for this moment, and, thus, the development can continue naturally. There should be contentedness with one’s own ability.",
+  "pt": "“Este momento de ganho de compreensão é suficiente para este momento, e, assim, o desenvolvimento pode continuar naturalmente. Deve haver contentamento com a própria capacidade.”",
+  "en": "",
+  "es": "“Este momento de adquirir comprensión es suficiente para este momento, y así el desarrollo puede continuar naturalmente. Debe haber contentamiento con la propia capacidad.”"
+ },
+ {
+  "id": 95,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "We should be grateful to the Buddha for the understanding we have gained already, even if it is not a great deal yet. If there is not much understanding now, it is because it was not developed much in the past. It takes aeons to develop it. We should remember that right understanding is a conditioned reality, we cannot hasten its development. If we try to do so, we are clinging to the idea of self. However, understanding is developed in order to get rid of the idea of self.”",
+  "pt": "Devemos ser gratos ao Buda pela compreensão que já ganhamos, mesmo que ainda não seja muita. Se não há muita compreensão agora, é porque ela não foi muito desenvolvida no passado. Leva eons para desenvolvê-la. Devemos lembrar que a compreensão correta é uma realidade condicionada; não podemos apressar seu desenvolvimento. Se tentamos fazê-lo, estamos nos apegando à ideia de eu. No entanto, a compreensão é desenvolvida para se livrar da ideia de eu.”",
+  "en": "",
+  "es": "Debemos estar agradecidos al Buda por la comprensión que ya hemos adquirido, aunque todavía no sea mucha. Si ahora no hay mucha comprensión, es porque no se desarrolló mucho en el pasado. Se necesitan eones para desarrollarla. Debemos recordar que la comprensión correcta es una realidad condicionada; no podemos apresurar su desarrollo. Si intentamos hacerlo, nos estamos aferrando a la idea de yo. Sin embargo, la comprensión se desarrolla para deshacerse de la idea de yo.”"
+ },
+ {
+  "id": 96,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "A friend wrote to me about a meditation technique he applies in order to experience the impermanence of rūpas of the body. Through concentration on rūpas of the body he thinks that he can experience the change of rūpas such as heat of the body. He finds it such an intellectual struggle to grasp the truth of anattā (non-self) and through the experience of impermanence he believes that he can realize the truth of anattā more easily. He thinks that by this method all the stages of insight, vipassanā ñāṇas, can be reached.",
+  "pt": "Um amigo me escreveu sobre uma técnica de meditação que pratica para experienciar a impermanência dos rūpas do corpo. Por meio da concentração nos rūpas do corpo, ele pensa que pode experienciar a mudança dos rūpas, como o calor do corpo. Ele acha uma luta intelectual compreender a verdade do anattā (não-eu) e, por meio da experiência da impermanência, acredita que pode realizar mais facilmente a verdade do anattā. Pensa que, por esse método, é possível alcançar todos os estágios da percepção profunda, os vipassanā ñāṇas.",
+  "en": "",
+  "es": "Un amigo me escribió sobre una técnica de meditación que aplica para experimentar la impermanencia de los rūpas del cuerpo. Mediante la concentración en los rūpas del cuerpo, cree que puede experimentar el cambio de los rūpas, como el calor del cuerpo. Le resulta una lucha intelectual comprender la verdad del anattā (no-yo) y, mediante la experiencia de la impermanencia, cree que puede realizar más fácilmente la verdad del anattā. Piensa que con este método se pueden alcanzar todos los estadios de la percepción profunda, los vipassanā ñāṇas."
+ },
+ {
+  "id": 97,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "When the rūpa which is heat appears, there must also be nāma which experiences heat. In order to know the truth there should not only be understanding of rūpa but also of nāma, the element which experiences something. If there is no right understanding which realizes nāma as nāma and rūpa as rūpa, there is an idea of self who feels hot or “my body” which is hot. There is “somebody” or “something” there, thus, one clings to a “self”. There is the deeply rooted idea of self, even when we do not think, “I feel”, or “This is my body”.",
+  "pt": "Quando o rūpa que é calor aparece, também deve haver um nāma que experiencia o calor. Para conhecer a verdade, deve haver compreensão não apenas do rūpa, mas também do nāma, o elemento que experiencia algo. Se não há compreensão correta que perceba o nāma como nāma e o rūpa como rūpa, há a ideia de um eu que sente calor ou de “meu corpo” que está quente. Há “alguém” ou “algo” ali, e assim se apega a um “eu”. Há a ideia profundamente enraizada de eu, mesmo quando não pensamos “eu sinto” ou “este é meu corpo”.",
+  "en": "",
+  "es": "Cuando aparece el rūpa que es calor, también debe haber un nāma que experimenta el calor. Para conocer la verdad no solo debe haber comprensión del rūpa, sino también del nāma, el elemento que experimenta algo. Si no hay comprensión correcta que perciba el nāma como nāma y el rūpa como rūpa, hay la idea de un yo que siente calor o de “mi cuerpo” que está caliente. Hay “alguien” o “algo” allí, y así uno se aferra a un “yo”. Está la idea profundamente arraigada de yo, incluso cuando no pensamos “yo siento” o “este es mi cuerpo”."
+ },
+ {
+  "id": 98,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "It is not easy to understand the meaning of anattā, as the writer of the letter remarks. We should consider what the Buddha taught about anattā. He clearly showed the conditions for each reality which arises. Since there are conditions for the nāmas and rūpas which arise we cannot exert control over their arising. “Beyond control” is one way to describe the nature of anattā. When the right conditions are present, a rūpa such as heat may impinge on the bodysense. Bodysense is a kind of rūpa which is produced by kamma. Nobody can create his own bodysense. The bodysense is all over the body, it can be outside or inside. When heat impinges on the bodysense there are conditions for the arising of body-consciousness which experiences the heat just for a short moment and then it falls away. It merely experiences the heat and it does not know anything else.",
+  "pt": "Não é fácil compreender o significado do anattā, como observa o autor da carta. Devemos considerar o que o Buda ensinou sobre o anattā. Ele mostrou claramente as condições de cada realidade que surge. Como há condições para os nāmas e rūpas que surgem, não podemos exercer controle sobre o seu surgimento. “Além do controle” é uma forma de descrever a natureza do anattā. Quando as condições certas estão presentes, um rūpa como o calor pode impingir no sentido do corpo. O sentido do corpo é um tipo de rūpa produzido pelo kamma. Ninguém pode criar o próprio sentido do corpo. O sentido do corpo está por todo o corpo; pode estar do lado de fora ou do lado de dentro. Quando o calor impinge no sentido do corpo, há condições para o surgimento do corpo-consciência, que experiencia o calor por um breve momento e depois desaparece. Ele apenas experiencia o calor e não sabe nada além disso.",
+  "en": "",
+  "es": "No es fácil comprender el significado del anattā, como observa el autor de la carta. Debemos considerar lo que el Buda enseñó sobre el anattā. Él mostró claramente las condiciones de cada realidad que surge. Como hay condiciones para los nāmas y rūpas que surgen, no podemos ejercer control sobre su surgimiento. “Más allá del control” es una forma de describir la naturaleza del anattā. Cuando están presentes las condiciones adecuadas, un rūpa como el calor puede impactar en el órgano del cuerpo. El órgano del cuerpo es un tipo de rūpa producido por el kamma. Nadie puede crear su propio órgano del cuerpo. El órgano del cuerpo está por todo el cuerpo; puede estar por fuera o por dentro. Cuando el calor impacta en el órgano del cuerpo, hay condiciones para el surgimiento de la cuerpo-consciencia, que experimenta el calor por un breve momento y luego desaparece. Solo experimenta el calor y no sabe nada más."
+ },
+ {
+  "id": 99,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "Feeling accompanies the body-consciousness, it is a cetasika which feels on account of the tangible object which is experienced. When tangible object is pleasant, pleasant bodily feeling accompanies body-consciousness, and when it is unpleasant, painful bodily feeling accompanies body-consciousness. Shortly afterwards there are likely to be akusala cittas which may be akusala cittas rooted in attachment, accompanied by pleasant or by indifferent feeling, or akusala cittas rooted in aversion, accompanied by unpleasant feeling, or akusala cittas rooted in ignorance, accompanied by indifferent feeling. Sometimes there can be kusala cittas accompanied by pleasant feeling or by indifferent feeling. We can learn that when the feeling is not unpleasant there is usually attachment to objects.",
+  "pt": "O sentimento acompanha a corpo-consciência; é um cetasika que sente em razão do objeto tangível que é experienciado. Quando o objeto tangível é agradável, o sentimento corporal agradável acompanha a corpo-consciência, e quando é desagradável, o sentimento corporal doloroso acompanha a corpo-consciência. Logo depois, é provável que surjam cittas akusala, que podem ser cittas akusala enraizados no apego, acompanhados de sentimento agradável ou indiferente, ou cittas akusala enraizados na aversão, acompanhados de sentimento desagradável, ou cittas akusala enraizados na ignorância, acompanhados de sentimento indiferente. Às vezes podem surgir cittas kusala acompanhados de sentimento agradável ou indiferente. Podemos aprender que, quando o sentimento não é desagradável, geralmente há apego aos objetos.",
+  "en": "",
+  "es": "El sentimiento acompaña a la cuerpo-consciencia; es un cetasika que siente a causa del objeto tangible que se experimenta. Cuando el objeto tangible es agradable, el sentimiento corporal agradable acompaña a la cuerpo-consciencia, y cuando es desagradable, el sentimiento corporal doloroso acompaña a la cuerpo-consciencia. Poco después es probable que surjan cittas akusala, que pueden ser cittas akusala arraigados en el apego, acompañados de sentimiento agradable o indiferente, o cittas akusala arraigados en la aversión, acompañados de sentimiento desagradable, o cittas akusala arraigados en la ignorancia, acompañados de sentimiento indiferente. A veces pueden surgir cittas kusala acompañados de sentimiento agradable o indiferente. Podemos aprender que, cuando el sentimiento no es desagradable, normalmente hay apego a los objetos."
+ },
+ {
+  "id": 100,
+  "rend": "bodytext",
+  "paranum": null,
+  "pali": "At first it may seem easy to have understanding only of rūpas of the body. When we learn more about different types of nāma and rūpa we can see that it is not easy to have precise knowledge of any of them.",
+  "pt": "A princípio pode parecer fácil ter compreensão apenas dos rūpas do corpo. Quando aprendemos mais sobre os diferentes tipos de nāma e rūpa, vemos que não é fácil ter conhecimento preciso de nenhum deles.",
+  "en": "",
+  "es": "Al principio puede parecer fácil tener comprensión solo de los rūpas del cuerpo. Cuando aprendemos más sobre los distintos tipos de nāma y rūpa, vemos que no es fácil tener un conocimiento preciso de ninguno de ellos."
+ }
+]
