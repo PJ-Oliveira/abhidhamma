@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "work": "abhidhammavatara",
+  "lang": "en",
+  "status": "draft-unreviewed",
+  "rules": {
+    "density": "about 1 in 3 content words hinted",
+    "noHintFirstWordOfPada": true,
+    "noHintFunctionWords": true,
+    "untranslatableExcluded": ["Buddha", "Dhamma", "Tathāgata", "Abhidhamma", "Piṭaka", "bhikkhu", "deva", "Saṅgha", "citta", "cetasika"],
+    "hintsAreOptional": true
+  },
+  "verses": [
+    {
+      "n": 1,
+      "hints": [
+        { "line": 0, "word": "anuttaraṃ", "gloss": "unsurpassed" },
+        { "line": 1, "word": "sirasā", "gloss": "with the head" }
+      ]
+    },
+    {
+      "n": 2,
+      "hints": [
+        { "line": 1, "word": "vimale", "gloss": "spotless" },
+        { "line": 1, "word": "tale", "gloss": "surface" }
+      ]
+    },
+    {
+      "n": 3,
+      "hints": [
+        { "line": 0, "word": "pūjito", "gloss": "worshipped" },
+        { "line": 1, "word": "Desesi", "gloss": "taught" }
+      ]
+    },
+    {
+      "n": 4,
+      "hints": [
+        { "line": 0, "word": "pāṭavatthāya", "gloss": "for proficiency" },
+        { "line": 1, "word": "madhuraṃ", "gloss": "sweet" }
+      ]
+    },
+    {
+      "n": 5,
+      "hints": [
+        { "line": 0, "word": "mohakavāṭassa", "gloss": "door" },
+        { "line": 1, "word": "pavisantānaṃ", "gloss": "entering" }
+      ]
+    },
+    {
+      "n": 6,
+      "hints": [
+        { "line": 0, "word": "tarantānaṃ", "gloss": "crossing" },
+        { "line": 1, "word": "makarākaraṃ", "gloss": "ocean" }
+      ]
+    },
+    {
+      "n": 7,
+      "hints": [
+        { "line": 0, "word": "hatthasāramanuttaraṃ", "gloss": "handbook" },
+        { "line": 1, "word": "samāsena", "gloss": "in brief" },
+        { "line": 1, "word": "samāhitā", "gloss": "with concentrated minds" }
+      ]
+    }
+  ]
+}
