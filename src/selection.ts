@@ -47,6 +47,11 @@ function highlightPaliWords(words: HTMLElement[]): void {
   }
 }
 
+/** Opens the dictionary panel and searches one Pāli word. Used by the reader and the Anki cards. */
+export function lookupPaliWordInDictionary(word: string): void {
+  activateDictionaryTabWithWord(word);
+}
+
 function activateDictionaryTabWithWord(word: string): void {
   const cleaned = word
     .normalize("NFC")

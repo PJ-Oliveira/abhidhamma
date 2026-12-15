@@ -187,4 +187,53 @@ describe("AvataraAnkiView", () => {
     const first = deck.byChapter.get(1)![0]!;
     expect(host.querySelector(".av-anki-translation")?.textContent).toBe(first.tr.es);
   });
+
+  it("wraps every Pāli word of the card in its own lookup span, keeping the text intact", () => {
+    const host = document.createElement("div");
+    new AvataraAnkiView().render(host, viewData(), { onUpdate: vi.fn() });
+    host.querySelector<HTMLButtonElement>('[data-anki-start="1"]')!.click();
+    const first = deck.byChapter.get(1)![0]!;
+    const pali = host.querySelector<HTMLElement>(".av-anki-pali")!;
+    const words = Array.from(pali.querySelectorAll<HTMLElement>(".pali-word"));
+    expect(words.length).toBeGreaterThan(3);
+    expect(words.map((w) => w.dataset.word)).toEqual(words.map((w) => w.textContent));
+    expect(pali.textContent).toBe(first.lines.join(""));
+  });
+
+  it("looks up a single Pāli word in the dictionary when it is clicked", () => {
+    const host = document.createElement("div");
+    document.body.appendChild(host);
+    new AvataraAnkiView().render(host, viewData(), { onUpdate: vi.fn() });
+    host.querySelector<HTMLButtonElement>('[data-anki-start="1"]')!.click();
+    const word = host.querySelector<HTMLElement>(".av-anki-pali .pali-word")!;
+    const seen: string[] = [];
+    const listener = (e: Event) => seen.push((e as CustomEvent<{ word: string }>).detail.word);
+    window.addEventListener("paliWordSelected", listener);
+    word.click();
+    window.removeEventListener("paliWordSelected", listener);
+    expect(seen).toEqual([word.dataset.word]);
+    host.remove();
+  });
+
+  it("does not look up a phrase: a multi-word selection on the card is ignored", () => {
+    const host = document.createElement("div");
+    document.body.appendChild(host);
+    new AvataraAnkiView().render(host, viewData(), { onUpdate: vi.fn() });
+    host.querySelector<HTMLButtonElement>('[data-anki-start="1"]')!.click();
+    const pali = host.querySelector<HTMLElement>(".av-anki-pali")!;
+    const words = pali.querySelectorAll<HTMLElement>(".pali-word");
+    const range = document.createRange();
+    range.setStart(words[0]!.firstChild!, 0);
+    range.setEnd(words[2]!.firstChild!, words[2]!.textContent!.length);
+    window.getSelection()!.removeAllRanges();
+    window.getSelection()!.addRange(range);
+    const seen: string[] = [];
+    const listener = (e: Event) => seen.push((e as CustomEvent<{ word: string }>).detail.word);
+    window.addEventListener("paliWordSelected", listener);
+    words[1]!.click();
+    window.removeEventListener("paliWordSelected", listener);
+    window.getSelection()!.removeAllRanges();
+    expect(seen).toEqual([]);
+    host.remove();
+  });
 });
