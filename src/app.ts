@@ -1119,7 +1119,11 @@ function applyStaticI18n(): void {
   document.documentElement.lang = settings.uiLang;
   document.querySelectorAll<HTMLElement>("[data-i18n]").forEach((node) => {
     const key = node.dataset.i18n;
-    if (key) node.textContent = t(key, settings.uiLang);
+    if (key) {
+      const value = t(key, settings.uiLang);
+      if (node.hasAttribute("data-i18n-html")) node.innerHTML = value;
+      else node.textContent = value;
+    }
   });
   document.querySelectorAll<HTMLInputElement>("[data-i18n-placeholder]").forEach((node) => {
     const key = node.dataset.i18nPlaceholder;
