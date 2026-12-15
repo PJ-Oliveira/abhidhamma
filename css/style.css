@@ -4966,6 +4966,11 @@ progress.mnem-progress-bar::-moz-progress-bar {
 .dossier-stratum-section[hidden] {
   display: none;
 }
+/* Language variants inside a passage: hidden ones must not be re-shown by
+   component display rules (e.g. .dossier-col-label is display:block). */
+.dossier-root [data-dossier-lang][hidden] {
+  display: none !important;
+}
 .dossier-stratum-header {
   margin-bottom: 1.5rem;
   padding-bottom: 0.7rem;

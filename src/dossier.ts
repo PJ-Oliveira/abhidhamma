@@ -41,7 +41,40 @@ export function clearDossierCache(): void {
   htmlCache.clear();
 }
 
+const LANG_BLOCK_FALLBACK: UiLang = "en";
+
+/**
+ * Shows, within each group of `[data-dossier-lang]` variants, only the one matching
+ * the UI language. A group is the set of siblings sharing the same parent and the
+ * same `data-dossier-lang-group` (so a label and a text block that sit side by side
+ * are switched independently). If the UI language has no variant in a group, the
+ * English variant (the fallback) is shown instead.
+ */
+export function localizeDossierLangBlocks(root: HTMLElement, uiLang: UiLang): void {
+  const groups = new Map<Element, Map<string, HTMLElement[]>>();
+  root.querySelectorAll<HTMLElement>("[data-dossier-lang]").forEach((node) => {
+    const parent = node.parentElement ?? root;
+    const name = node.dataset.dossierLangGroup ?? "";
+    const byName = groups.get(parent) ?? new Map<string, HTMLElement[]>();
+    const group = byName.get(name) ?? [];
+    group.push(node);
+    byName.set(name, group);
+    groups.set(parent, byName);
+  });
+  groups.forEach((byName) => {
+    byName.forEach((group) => {
+      const match =
+        group.find((node) => node.dataset.dossierLang === uiLang) ??
+        group.find((node) => node.dataset.dossierLang === LANG_BLOCK_FALLBACK);
+      group.forEach((node) => {
+        node.hidden = node !== match;
+      });
+    });
+  });
+}
+
 export function localizeDossierChrome(root: HTMLElement, uiLang: UiLang): void {
+  localizeDossierLangBlocks(root, uiLang);
   root.querySelectorAll<HTMLElement>("[data-dossier-i18n]").forEach((node) => {
     const key = node.dataset.dossierI18n;
     if (key) node.textContent = t(key, uiLang);

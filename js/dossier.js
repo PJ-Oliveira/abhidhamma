@@ -1,4 +1,4 @@
-import { t } from "./i18n.js?v=83881182";
+import { t } from "./i18n.js?v=3392e0e9";
 export const DOSSIERS = [
     {
         id: "sukkhavipassaka",
@@ -14,7 +14,30 @@ export function findDossier(id) {
 export function clearDossierCache() {
     htmlCache.clear();
 }
+const LANG_BLOCK_FALLBACK = "en";
+export function localizeDossierLangBlocks(root, uiLang) {
+    const groups = new Map();
+    root.querySelectorAll("[data-dossier-lang]").forEach((node) => {
+        const parent = node.parentElement ?? root;
+        const name = node.dataset.dossierLangGroup ?? "";
+        const byName = groups.get(parent) ?? new Map();
+        const group = byName.get(name) ?? [];
+        group.push(node);
+        byName.set(name, group);
+        groups.set(parent, byName);
+    });
+    groups.forEach((byName) => {
+        byName.forEach((group) => {
+            const match = group.find((node) => node.dataset.dossierLang === uiLang) ??
+                group.find((node) => node.dataset.dossierLang === LANG_BLOCK_FALLBACK);
+            group.forEach((node) => {
+                node.hidden = node !== match;
+            });
+        });
+    });
+}
 export function localizeDossierChrome(root, uiLang) {
+    localizeDossierLangBlocks(root, uiLang);
     root.querySelectorAll("[data-dossier-i18n]").forEach((node) => {
         const key = node.dataset.dossierI18n;
         if (key)
