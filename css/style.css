@@ -1675,41 +1675,45 @@ details[open] > summary::before { transform: rotate(90deg); }
 
 /* ── Donation card (Ko-fi) in the reader's right gutter ─────────────── */
 #donate-card {
-  position: fixed;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
   bottom: 84px;
-  right: clamp(160px, 10vw, 200px);
-  z-index: 9000;
-  width: clamp(200px, 22vw, 260px);
+  z-index: 50;
+  width: clamp(260px, 23vw, 360px);
   box-sizing: border-box;
-  padding: 14px 12px;
+  padding: 16px 18px;
   background: var(--bg-panel, #f5ece0);
   border: 1px solid var(--border, #d9c3a6);
   border-radius: 10px;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
   text-align: center;
+  font-size: var(--base-font);
 }
 
 #donate-card h2 {
   margin: 0 0 8px;
-  font-size: 15px;
+  font-size: inherit;
+  font-weight: 700;
   line-height: 1.25;
   color: var(--accent, #b3663f);
 }
 
 #donate-card p {
   margin: 0 0 12px;
-  font-size: 12.5px;
+  font-size: inherit;
   line-height: 1.45;
 }
 
 .donate-kofi {
   display: block;
-  padding: 8px 10px;
+  white-space: nowrap;
+  padding: 8px 16px;
   background: #ff5e5b;
   color: #ffffff;
   border-radius: 20px;
   font-weight: 700;
-  font-size: 13px;
+  font-size: inherit;
   text-decoration: none;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
 }
