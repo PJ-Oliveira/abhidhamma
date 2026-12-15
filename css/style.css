@@ -1676,10 +1676,10 @@ details[open] > summary::before { transform: rotate(90deg); }
 /* ── Donation card (Ko-fi) in the reader's right gutter ─────────────── */
 #donate-card {
   position: fixed;
-  top: 145px;
-  right: 14px;
+  bottom: 84px;
+  right: clamp(160px, 10vw, 200px);
   z-index: 9000;
-  width: clamp(128px, 13vw, 152px);
+  width: clamp(200px, 22vw, 260px);
   box-sizing: border-box;
   padding: 14px 12px;
   background: var(--bg-panel, #f5ece0);
