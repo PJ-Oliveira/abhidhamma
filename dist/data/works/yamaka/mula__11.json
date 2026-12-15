@@ -104,8 +104,8 @@
     "paranum": null,
     "pali": "(Ka) mano indriyaṃ?",
     "en": "(Ka) Is the mind a faculty?",
-    "pt": "(a) A mente é uma faculdade?",
-    "es": "(Ka) ¿La mente es una facultad?"
+    "pt": "(a) O manas é uma faculdade?",
+    "es": "(Ka) ¿El manas es una facultad?"
   },
   {
     "id": 1423,
@@ -113,8 +113,8 @@
     "paranum": null,
     "pali": "(Kha) indriyā mano?",
     "en": "(Kha) Are the faculties the mind?",
-    "pt": "(b) As faculdades são a faculdade da mente?",
-    "es": "(Kha) ¿Las facultades son la mente?"
+    "pt": "(b) As faculdades são a faculdade do manas?",
+    "es": "(Kha) ¿Las facultades son el manas?"
   },
   {
     "id": 1424,
@@ -122,7 +122,7 @@
     "paranum": null,
     "pali": "(Ka) itthī indriyaṃ?",
     "en": "(Ka) Is femininity a faculty?",
-    "pt": "(a) mulhendo é uma faculdade?",
+    "pt": "(a) A mulher é uma faculdade?",
     "es": "(Ka) ¿Lo femenino es una facultad?"
   },
   {
@@ -303,7 +303,7 @@
     "pali": "(Ka) sati indriyaṃ?",
     "en": "(A) Is mindfulness a faculty?",
     "pt": "(a) A atenção é uma faculdade?",
-    "es": "(Ka) ¿Es la atención plena una facultad?"
+    "es": "(Ka) ¿Es la sati una facultad?"
   },
   {
     "id": 1445,
@@ -312,7 +312,7 @@
     "pali": "(Kha) indriyā sati?",
     "en": "(B) Are the faculties the mindfulness faculty?",
     "pt": "(b) As faculdades são a faculdade da atenção?",
-    "es": "(Kha) ¿Son las facultades la facultad de la atención plena?"
+    "es": "(Kha) ¿Son las facultades la facultad de la sati?"
   },
   {
     "id": 1446,
@@ -320,8 +320,8 @@
     "paranum": null,
     "pali": "(Ka) samādhi indriyaṃ?",
     "en": "(A) Is concentration a faculty?",
-    "pt": "(a) A concentração é uma faculdade?",
-    "es": "(Ka) ¿Es la concentración una facultad?"
+    "pt": "(a) O samādhi é uma faculdade?",
+    "es": "(Ka) ¿Es el samādhi una facultad?"
   },
   {
     "id": 1447,
@@ -329,8 +329,8 @@
     "paranum": null,
     "pali": "(Kha) indriyā samādhi?",
     "en": "(B) Are the faculties the concentration faculty?",
-    "pt": "(b) As faculdades são a faculdade da concentração?",
-    "es": "(Kha) ¿Son las facultades la facultad de la concentración?"
+    "pt": "(b) As faculdades são a faculdade do samādhi?",
+    "es": "(Kha) ¿Son las facultades la facultad del samādhi?"
   },
   {
     "id": 1448,
@@ -338,8 +338,8 @@
     "paranum": null,
     "pali": "(Ka) paññā indriyaṃ?",
     "en": "(A) Is wisdom a faculty?",
-    "pt": "(a) A sabedoria é uma faculdade?",
-    "es": "(Ka) ¿Es la sabiduría una facultad?"
+    "pt": "(a) A paññā é uma faculdade?",
+    "es": "(Ka) ¿Es la paññā una facultad?"
   },
   {
     "id": 1449,
@@ -347,8 +347,8 @@
     "paranum": null,
     "pali": "(Kha) indriyā paññā?",
     "en": "(B) Are the faculties the wisdom faculty?",
-    "pt": "(b) As faculdades são a faculdade da sabedoria?",
-    "es": "(Kha) ¿Son las facultades la facultad de la sabiduría?"
+    "pt": "(b) As faculdades são a faculdade da paññā?",
+    "es": "(Kha) ¿Son las facultades la facultad de la paññā?"
   },
   {
     "id": 1450,
@@ -509,8 +509,8 @@
     "paranum": null,
     "pali": "(Ka) na mano na indriyaṃ?",
     "en": "Is that which is not the mind, not a faculty?",
-    "pt": "(a) O que não é a mente não é uma faculdade?",
-    "es": "(Ka) ¿Lo que no es la mente no es una facultad?"
+    "pt": "(a) O que não é o manas não é uma faculdade?",
+    "es": "(Ka) ¿Lo que no es el manas no es una facultad?"
   },
   {
     "id": 1468,
@@ -518,8 +518,8 @@
     "paranum": null,
     "pali": "(Kha) na indriyā na mano?",
     "en": "Are those which are not faculties, not the mind-faculty?",
-    "pt": "(b) O que não são as faculdades não é a faculdade da mente?",
-    "es": "(Kha) ¿Lo que no son facultades no es la mente?"
+    "pt": "(b) O que não são as faculdades não é a faculdade do manas?",
+    "es": "(Kha) ¿Lo que no son facultades no es el manas?"
   },
   {
     "id": 1469,
@@ -527,7 +527,7 @@
     "paranum": null,
     "pali": "(Ka) na itthī na indriyaṃ?",
     "en": "Is that which is not femininity, not a faculty?",
-    "pt": "(a) O que não é mulhendo não é uma faculdade?",
+    "pt": "(a) O que não é a mulher não é uma faculdade?",
     "es": "(Ka) ¿Lo que no es la mujer no es una facultad?"
   },
   {
@@ -707,7 +707,7 @@
     "paranum": null,
     "pali": "(Ka) na sati na indriyaṃ?",
     "en": "Is that which is not mindfulness, not a faculty?",
-    "pt": "(a) O que não é a atenção plena não é uma faculdade?",
+    "pt": "(a) O que não é a sati não é uma faculdade?",
     "es": "(Ka) ¿Lo que no es la atención no es una facultad?"
   },
   {
@@ -716,7 +716,7 @@
     "paranum": null,
     "pali": "(Kha) na indriyā na sati?",
     "en": "Are those which are not faculties, not the mindfulness-faculty?",
-    "pt": "(b) Aqueles que não são faculdades não são a faculdade da atenção plena?",
+    "pt": "(b) Aqueles que não são faculdades não são a faculdade da sati?",
     "es": "(Kha) ¿Lo que no son facultades no es la atención?"
   },
   {
@@ -725,8 +725,8 @@
     "paranum": null,
     "pali": "(Ka) na samādhi na indriyaṃ?",
     "en": "Is that which is not concentration, not a faculty?",
-    "pt": "(a) O que não é a concentração não é uma faculdade?",
-    "es": "(Ka) ¿Lo que no es la concentración no es una facultad?"
+    "pt": "(a) O que não é o samādhi não é uma faculdade?",
+    "es": "(Ka) ¿Lo que no es el samādhi no es una facultad?"
   },
   {
     "id": 1492,
@@ -734,8 +734,8 @@
     "paranum": null,
     "pali": "(Kha) na indriyā na samādhi?",
     "en": "Are those which are not faculties, not the concentration-faculty?",
-    "pt": "(b) Aqueles que não são faculdades não são a faculdade da concentração?",
-    "es": "(Kha) ¿Lo que no son facultades no es la concentración?"
+    "pt": "(b) Aqueles que não são faculdades não são a faculdade do samādhi?",
+    "es": "(Kha) ¿Lo que no son facultades no es el samādhi?"
   },
   {
     "id": 1493,
@@ -743,8 +743,8 @@
     "paranum": null,
     "pali": "(Ka) na paññā na indriyaṃ?",
     "en": "Is that which is not wisdom, not a faculty?",
-    "pt": "(a) O que não é a sabedoria não é uma faculdade?",
-    "es": "(Ka) ¿Lo que no es sabiduría no es una facultad?"
+    "pt": "(a) O que não é a paññā não é uma faculdade?",
+    "es": "(Ka) ¿Lo que no es paññā no es una facultad?"
   },
   {
     "id": 1494,
@@ -752,8 +752,8 @@
     "paranum": null,
     "pali": "(Kha) na indriyā na paññā?",
     "en": "Are those which are not faculties, not the wisdom-faculty?",
-    "pt": "(b) Aqueles que não são faculdades não são a faculdade da sabedoria?",
-    "es": "(Kha) ¿Lo que no son facultades no es la facultad de la sabiduría?"
+    "pt": "(b) Aqueles que não são faculdades não são a faculdade da paññā?",
+    "es": "(Kha) ¿Lo que no son facultades no es la facultad de la paññā?"
   },
   {
     "id": 1495,
@@ -914,8 +914,8 @@
     "paranum": null,
     "pali": "(Kha) indriyā mano?",
     "en": "(B) Are the faculties the mind faculty?",
-    "pt": "(b) As faculdades são a faculdade da mente?",
-    "es": "(Kha) ¿Son las facultades la facultad de la mente?"
+    "pt": "(b) As faculdades são a faculdade do manas?",
+    "es": "(Kha) ¿Son las facultades la facultad del manas?"
   },
   {
     "id": 1513,
@@ -1112,8 +1112,8 @@
     "paranum": null,
     "pali": "(Kha) indriyā sati?",
     "en": "(B) Are the faculties the mindfulness faculty?",
-    "pt": "(b) As faculdades são a faculdade da atenção plena?",
-    "es": "(Kha) ¿Son las facultades la atención plena?"
+    "pt": "(b) As faculdades são a faculdade da sati?",
+    "es": "(Kha) ¿Son las facultades la sati?"
   },
   {
     "id": 1535,
@@ -1130,8 +1130,8 @@
     "paranum": null,
     "pali": "(Kha) indriyā samādhi?",
     "en": "(B) Are the faculties the concentration faculty?",
-    "pt": "(b) As faculdades são a faculdade da concentração?",
-    "es": "(Kha) ¿Son las facultades la concentración?"
+    "pt": "(b) As faculdades são a faculdade do samādhi?",
+    "es": "(Kha) ¿Son las facultades el samādhi?"
   },
   {
     "id": 1537,
@@ -1148,8 +1148,8 @@
     "paranum": null,
     "pali": "(Kha) indriyā paññā?",
     "en": "(B) Are the faculties the wisdom faculty?",
-    "pt": "(b) As faculdades são a faculdade da sabedoria?",
-    "es": "(Kha) ¿Son las facultades la sabiduría?"
+    "pt": "(b) As faculdades são a faculdade da paññā?",
+    "es": "(Kha) ¿Son las facultades la paññā?"
   },
   {
     "id": 1539,
@@ -1283,8 +1283,8 @@
     "paranum": "55",
     "pali": "(Ka) mano indriyaṃ?",
     "en": "55. (A) Is the mind a faculty?",
-    "pt": "55. (Ka) A mente é uma faculdade?",
-    "es": "55. (Ka) ¿Es la mente una facultad?"
+    "pt": "55. (Ka) O manas é uma faculdade?",
+    "es": "55. (Ka) ¿Es el manas una facultad?"
   },
   {
     "id": 1554,
@@ -1481,8 +1481,8 @@
     "paranum": "66",
     "pali": "(Ka) sati indriyaṃ?",
     "en": "66. (A) Is mindfulness a faculty?",
-    "pt": "66. (Ka) A atenção plena é uma faculdade?",
-    "es": "66. (Ka) ¿Es la atención plena una facultad?"
+    "pt": "66. (Ka) A sati é uma faculdade?",
+    "es": "66. (Ka) ¿Es la sati una facultad?"
   },
   {
     "id": 1576,
@@ -1499,8 +1499,8 @@
     "paranum": "67",
     "pali": "(Ka) samādhi indriyaṃ?",
     "en": "67. (A) Is concentration a faculty?",
-    "pt": "67. (Ka) A concentração é uma faculdade?",
-    "es": "67. (Ka) ¿Es la concentración una facultad?"
+    "pt": "67. (Ka) O samādhi é uma faculdade?",
+    "es": "67. (Ka) ¿Es el samādhi una facultad?"
   },
   {
     "id": 1578,
@@ -1517,8 +1517,8 @@
     "paranum": "68",
     "pali": "(Ka) paññā indriyaṃ?",
     "en": "68. (A) Is wisdom a faculty?",
-    "pt": "68. (Ka) A sabedoria é uma faculdade?",
-    "es": "68. (Ka) ¿Es la sabiduría una facultad?"
+    "pt": "68. (Ka) A paññā é uma faculdade?",
+    "es": "68. (Ka) ¿Es la paññā una facultad?"
   },
   {
     "id": 1580,
@@ -1679,8 +1679,8 @@
     "paranum": null,
     "pali": "(Kha) na indriyā na mano?",
     "en": "(B) Are those which are not faculties, not the mind faculty?",
-    "pt": "(Kha) O que não são faculdades não é a mente?",
-    "es": "(Kha) ¿Lo que no son facultades no es la mente?"
+    "pt": "(Kha) O que não são faculdades não é o manas?",
+    "es": "(Kha) ¿Lo que no son facultades no es el manas?"
   },
   {
     "id": 1598,
@@ -1877,8 +1877,8 @@
     "paranum": null,
     "pali": "(Kha) na indriyā na sati?",
     "en": "(B) Are those which are not faculties, not the faculty of mindfulness?",
-    "pt": "(b) Aquilo que não são faculdades não é a atenção plena?",
-    "es": "(Kha) ¿Lo que no son facultades no es la [facultad de] atención plena?"
+    "pt": "(b) Aquilo que não são faculdades não é a sati?",
+    "es": "(Kha) ¿Lo que no son facultades no es la [facultad de] sati?"
   },
   {
     "id": 1620,
@@ -1895,8 +1895,8 @@
     "paranum": null,
     "pali": "(Kha) na indriyā na samādhi?",
     "en": "(B) Are those which are not faculties, not the faculty of concentration?",
-    "pt": "(b) Aquilo que não são faculdades não é a concentração?",
-    "es": "(Kha) ¿Lo que no son facultades no es la [facultad de] concentración?"
+    "pt": "(b) Aquilo que não são faculdades não é o samādhi?",
+    "es": "(Kha) ¿Lo que no son facultades no es la [facultad de] samādhi?"
   },
   {
     "id": 1622,
@@ -1913,8 +1913,8 @@
     "paranum": null,
     "pali": "(Kha) na indriyā na paññā?",
     "en": "(B) Are those which are not faculties, not the faculty of wisdom?",
-    "pt": "(b) Aquilo que não são faculdades não é a sabedoria?",
-    "es": "(Kha) ¿Lo que no son facultades no es la [facultad de] sabiduría?"
+    "pt": "(b) Aquilo que não são faculdades não é a paññā?",
+    "es": "(Kha) ¿Lo que no son facultades no es la [facultad de] paññā?"
   },
   {
     "id": 1624,
@@ -2048,8 +2048,8 @@
     "paranum": "77",
     "pali": "(Ka) na mano na indriyaṃ?",
     "en": "77. (a) Is what is not the mind, not a faculty?",
-    "pt": "77. (a) Aquilo que não é a mente não é uma faculdade?",
-    "es": "77. (Ka) ¿Lo que no es la mente no es una facultad?"
+    "pt": "77. (a) Aquilo que não é o manas não é uma faculdade?",
+    "es": "77. (Ka) ¿Lo que no es el manas no es una facultad?"
   },
   {
     "id": 1639,
@@ -2246,8 +2246,8 @@
     "paranum": "88",
     "pali": "(Ka) na sati na indriyaṃ?",
     "en": "88. (a) Is what is not mindfulness, not a faculty?",
-    "pt": "88. (Ka) O que não é atenção plena não é faculdade?",
-    "es": "88. (Ka) ¿Lo que no es la atención plena no es una facultad?"
+    "pt": "88. (Ka) O que não é sati não é faculdade?",
+    "es": "88. (Ka) ¿Lo que no es la sati no es una facultad?"
   },
   {
     "id": 1661,
@@ -2264,8 +2264,8 @@
     "paranum": "89",
     "pali": "(Ka) na samādhi na indriyaṃ?",
     "en": "89. (a) Is what is not concentration, not a faculty?",
-    "pt": "89. (Ka) O que não é concentração não é faculdade?",
-    "es": "89. (Ka) ¿Lo que no es la concentración no es una facultad?"
+    "pt": "89. (Ka) O que não é samādhi não é faculdade?",
+    "es": "89. (Ka) ¿Lo que no es el samādhi no es una facultad?"
   },
   {
     "id": 1663,
@@ -2282,8 +2282,8 @@
     "paranum": "90",
     "pali": "(Ka) na paññā na indriyaṃ?",
     "en": "90. (a) Is what is not wisdom, not a faculty?",
-    "pt": "90. (Ka) O que não é sabedoria não é faculdade?",
-    "es": "90. (Ka) ¿Lo que no es la sabiduría no es una facultad?"
+    "pt": "90. (Ka) O que não é paññā não é faculdade?",
+    "es": "90. (Ka) ¿Lo que no es la paññā no es una facultad?"
   },
   {
     "id": 1665,
@@ -2399,8 +2399,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are the eye, but not the eye-faculty. The eye-faculty is both the eye and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são olho, mas não são a faculdade do olho. A faculdade do olho é tanto olho quanto a faculdade do olho.",
-    "es": "El ojo divino y el ojo de la sabiduría son el ojo, pero no son la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
+    "pt": "O olho divino e o olho da paññā são olho, mas não são a faculdade do olho. A faculdade do olho é tanto olho quanto a faculdade do olho.",
+    "es": "El ojo divino y el ojo de la paññā son el ojo, pero no son la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
   },
   {
     "id": 1678,
@@ -2426,8 +2426,8 @@
     "paranum": null,
     "pali": "Dibbasotaṃ taṇhāsotaṃ sotaṃ, na sotindriyaṃ. Sotindriyaṃ sotañceva sotindriyañca.",
     "en": "The divine ear and the stream of craving are the ear, but not the ear-faculty. The ear-faculty is both the ear and the ear-faculty.",
-    "pt": "O ouvido divino e a corrente do desejo são ouvido, mas não são a faculdade do ouvido. A faculdade do ouvido é tanto ouvido quanto a faculdade do ouvido.",
-    "es": "El oído divino y la corriente del deseo son el oído, pero no son la facultad del oído. La facultad del oído es tanto el oído como la facultad del oído."
+    "pt": "O ouvido divino e a corrente da taṇhā são ouvido, mas não são a faculdade do ouvido. A faculdade do ouvido é tanto ouvido quanto a faculdade do ouvido.",
+    "es": "El oído divino y la corriente de la taṇhā son el oído, pero no son la facultad del oído. La facultad del oído es tanto el oído como la facultad del oído."
   },
   {
     "id": 1681,
@@ -2510,8 +2510,8 @@
     "paranum": null,
     "pali": "(Ka) mano manindriyanti? Āmantā.",
     "en": "(a) Is the mind the mind-faculty? Yes.",
-    "pt": "(Ka) A mente é a faculdade da mente? Sim.",
-    "es": "(A) ¿Es la mente la facultad de la mente? Sí."
+    "pt": "(Ka) O manas é a faculdade do manas? Sim.",
+    "es": "(A) ¿Es el manas la facultad del manas? Sí."
   },
   {
     "id": 1690,
@@ -2519,7 +2519,7 @@
     "paranum": null,
     "pali": "(Kha) manindriyaṃ manoti? Āmantā.",
     "en": "(b) Is the mind-faculty the mind? Yes.",
-    "pt": "(Kha) A faculdade da mente é a mente? Sim.",
+    "pt": "(Kha) A faculdade do manas é o manas? Sim.",
     "es": "(B) ¿Es la facultad de la mente la mente? Sí."
   },
   {
@@ -2528,7 +2528,7 @@
     "paranum": null,
     "pali": "(Ka) itthī itthindriyanti? No.",
     "en": "(a) Is the female the female-faculty? No.",
-    "pt": "(Ka) mulhendo é a faculdade feminina? Não.",
+    "pt": "(Ka) A mulher é a faculdade feminina? Não.",
     "es": "(A) ¿Es la mujer la facultad de la feminidad? No."
   },
   {
@@ -2537,7 +2537,7 @@
     "paranum": null,
     "pali": "(Kha) itthindriyaṃ itthīti? No.",
     "en": "(b) Is the female-faculty the female? No.",
-    "pt": "(Kha) A faculdade feminina é mulhendo? Não.",
+    "pt": "(Kha) A faculdade feminina é a mulher? Não.",
     "es": "(B) ¿Es la facultad de la feminidad la mujer? No."
   },
   {
@@ -2717,8 +2717,8 @@
     "paranum": null,
     "pali": "(Ka) sati satindriyanti? Āmantā.",
     "en": "(a) Is mindfulness the mindfulness-faculty? Yes.",
-    "pt": "(Ka) A atenção plena é a faculdade da atenção plena? Sim.",
-    "es": "(a) ¿Es la atención plena la facultad de la atención plena? Sí."
+    "pt": "(Ka) A sati é a faculdade da sati? Sim.",
+    "es": "(a) ¿Es la sati la facultad de la sati? Sí."
   },
   {
     "id": 1713,
@@ -2726,8 +2726,8 @@
     "paranum": null,
     "pali": "(Kha) satindriyaṃ satīti? Āmantā.",
     "en": "(b) Is the mindfulness-faculty mindfulness? Yes.",
-    "pt": "(Kha) A faculdade da atenção plena é a atenção plena? Sim.",
-    "es": "(b) ¿Es la facultad de la atención plena la atención plena? Sí."
+    "pt": "(Kha) A faculdade da sati é a sati? Sim.",
+    "es": "(b) ¿Es la facultad de la sati la sati? Sí."
   },
   {
     "id": 1714,
@@ -2735,8 +2735,8 @@
     "paranum": null,
     "pali": "(Ka) samādhi samādhindriyanti? Āmantā.",
     "en": "(a) Is concentration the concentration-faculty? Yes.",
-    "pt": "(Ka) A concentração é a faculdade da concentração? Sim.",
-    "es": "(a) ¿Es la concentración la facultad de la concentración? Sí."
+    "pt": "(Ka) O samādhi é a faculdade do samādhi? Sim.",
+    "es": "(a) ¿Es el samādhi la facultad del samādhi? Sí."
   },
   {
     "id": 1715,
@@ -2744,8 +2744,8 @@
     "paranum": null,
     "pali": "(Kha) samādhindriyaṃ samādhīti? Āmantā.",
     "en": "(b) Is the concentration-faculty concentration? Yes.",
-    "pt": "(Kha) A faculdade da concentração é a concentração? Sim.",
-    "es": "(b) ¿Es la facultad de la concentración la concentración? Sí."
+    "pt": "(Kha) A faculdade do samādhi é o samādhi? Sim.",
+    "es": "(b) ¿Es la facultad del samādhi el samādhi? Sí."
   },
   {
     "id": 1716,
@@ -2753,8 +2753,8 @@
     "paranum": null,
     "pali": "(Ka) paññā paññindriyanti? Āmantā.",
     "en": "(a) Is wisdom the wisdom-faculty? Yes.",
-    "pt": "(Ka) A sabedoria é a faculdade da sabedoria? Sim.",
-    "es": "(a) ¿Es la sabiduría la facultad de la sabiduría? Sí."
+    "pt": "(Ka) A paññā é a faculdade da paññā? Sim.",
+    "es": "(a) ¿Es la paññā la facultad de la paññā? Sí."
   },
   {
     "id": 1717,
@@ -2762,8 +2762,8 @@
     "paranum": null,
     "pali": "(Kha) paññindriyaṃ paññāti? Āmantā.",
     "en": "(b) Is the wisdom-faculty wisdom? Yes.",
-    "pt": "(Kha) A faculdade da sabedoria é a sabedoria? Sim.",
-    "es": "(b) ¿Es la facultad de la sabiduría la sabiduría? Sí."
+    "pt": "(Kha) A faculdade da paññā é a paññā? Sim.",
+    "es": "(b) ¿Es la facultad de la paññā la paññā? Sí."
   },
   {
     "id": 1718,
@@ -2852,8 +2852,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu na cakkhundriyaṃ, cakkhu. Cakkhuñca cakkhundriyañca ṭhapetvā avasesā na ceva cakkhu na ca cakkhundriyaṃ.",
     "en": "The divine eye and the wisdom eye are not the eye-faculty, but are the eye. Excluding the eye and the eye-faculty, the remaining are neither the eye nor the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria não são a faculdade do olho, mas são o olho. Excluindo o olho e a faculdade do olho, os demais não são nem o olho nem a faculdade do olho.",
-    "es": "El ojo divino y el ojo de la sabiduría no son la facultad del ojo, pero son ojo. Exceptuando el ojo y la facultad del ojo, lo restante no es ni ojo ni la facultad del ojo."
+    "pt": "O olho divino e o olho da paññā não são a faculdade do olho, mas são o olho. Excluindo o olho e a faculdade do olho, os demais não são nem o olho nem a faculdade do olho.",
+    "es": "El ojo divino y el ojo de la paññā no son la facultad del ojo, pero son ojo. Exceptuando el ojo y la facultad del ojo, lo restante no es ni ojo ni la facultad del ojo."
   },
   {
     "id": 1728,
@@ -2879,8 +2879,8 @@
     "paranum": null,
     "pali": "Dibbasotaṃ taṇhāsotaṃ na sotindriyaṃ, sotaṃ. Sotañca sotindriyañca ṭhapetvā avasesā na ceva sotaṃ na ca sotindriyaṃ.",
     "en": "The divine ear and the stream of craving are not the ear-faculty, but are the ear. Excluding the ear and the ear-faculty, the remaining are neither the ear nor the ear-faculty.",
-    "pt": "O ouvido divino e a corrente do desejo não são a faculdade do ouvido, mas são o ouvido. Excluindo o ouvido e a faculdade do ouvido, os demais não são nem o ouvido nem a faculdade do ouvido.",
-    "es": "El oído divino y la corriente del deseo no son la facultad del oído, pero son oído. Exceptuando el oído y la facultad del oído, lo restante no es ni oído ni la facultad del oído."
+    "pt": "O ouvido divino e a corrente da taṇhā não são a faculdade do ouvido, mas são o ouvido. Excluindo o ouvido e a faculdade do ouvido, os demais não são nem o ouvido nem a faculdade do ouvido.",
+    "es": "El oído divino y la corriente de la taṇhā no son la facultad del oído, pero son oído. Exceptuando el oído y la facultad del oído, lo restante no es ni oído ni la facultad del oído."
   },
   {
     "id": 1731,
@@ -2951,8 +2951,8 @@
     "paranum": null,
     "pali": "(Ka) na mano na manindriyanti? Āmantā.",
     "en": "(a) Is that which is not the mind not the mind-faculty? Yes.",
-    "pt": "(Ka) O que não é a mente não é a faculdade da mente? Sim.",
-    "es": "(Ka) ¿Lo que no es mente no es la facultad de la mente? Sí."
+    "pt": "(Ka) O que não é o manas não é a faculdade do manas? Sim.",
+    "es": "(Ka) ¿Lo que no es manas no es la facultad del manas? Sí."
   },
   {
     "id": 1739,
@@ -2960,7 +2960,7 @@
     "paranum": null,
     "pali": "(Kha) na manindriyaṃ na manoti? Āmantā.",
     "en": "(b) Is that which is not the mind-faculty not the mind? Yes.",
-    "pt": "(Kha) O que não é a faculdade da mente não é a mente? Sim.",
+    "pt": "(Kha) O que não é a faculdade do manas não é o manas? Sim.",
     "es": "(Kha) ¿Lo que no es la facultad de la mente no es mente? Sí."
   },
   {
@@ -2978,7 +2978,7 @@
     "paranum": null,
     "pali": "Itthindriyaṃ na itthī, itthindriyaṃ. Itthiñca itthindriyañca ṭhapetvā avasesā na ceva itthī na ca itthindriyaṃ.",
     "en": "The female faculty is not a woman, but it is the female faculty. Excluding a woman and the female faculty, the remaining are neither a woman nor the female faculty.",
-    "pt": "A faculdade feminina não é mulher, mas é a faculdade feminina. Excluindo mulhendo e a faculdade feminina, os demais não são nem mulher nem a faculdade feminina.",
+    "pt": "A faculdade feminina não é mulher, mas é a faculdade feminina. Excluindo a mulher e a faculdade feminina, os demais não são nem mulher nem a faculdade feminina.",
     "es": "La facultad de la feminidad no es \"mujer\", [sino que] es la facultad de la feminidad. Exceptuando la mujer y la facultad de la feminidad, los restantes ni son mujer ni son la facultad de la feminidad."
   },
   {
@@ -2996,7 +2996,7 @@
     "paranum": null,
     "pali": "Itthī na itthindriyaṃ, itthī. Itthiñca itthindriyañca ṭhapetvā avasesā na ceva itthī na ca itthindriyaṃ.",
     "en": "A woman is not the female faculty, but she is a woman. Excluding a woman and the female faculty, the remaining are neither a woman nor the female faculty.",
-    "pt": "mulhendo não é a faculdade feminina, mas é mulher. Excluindo mulhendo e a faculdade feminina, os demais não são nem mulher nem a faculdade feminina.",
+    "pt": "A mulher não é a faculdade feminina, mas é mulher. Excluindo a mulher e a faculdade feminina, os demais não são nem mulher nem a faculdade feminina.",
     "es": "La mujer no es la facultad de la feminidad, [sino que] es mujer. Exceptuando la mujer y la facultad de la feminidad, los restantes ni son mujer ni son la facultad de la feminidad."
   },
   {
@@ -3195,7 +3195,7 @@
     "pali": "(Ka) na sati na satindriyanti? Āmantā.",
     "en": "(a) Is that which is not mindfulness not the mindfulness-faculty? Yes.",
     "pt": "(Ka) O que não é a atenção não é a faculdade da atenção? Sim.",
-    "es": "¿Lo que no es atención plena, no es la facultad de la atención plena? Sí."
+    "es": "¿Lo que no es sati, no es la facultad de la sati? Sí."
   },
   {
     "id": 1766,
@@ -3204,7 +3204,7 @@
     "pali": "(Kha) na satindriyaṃ na satīti? Āmantā.",
     "en": "(b) Is that which is not the mindfulness-faculty not mindfulness? Yes.",
     "pt": "(Kha) O que não é a faculdade da atenção não é a atenção? Sim.",
-    "es": "¿Lo que no es la facultad de la atención plena, no es atención plena? Sí."
+    "es": "¿Lo que no es la facultad de la sati, no es sati? Sí."
   },
   {
     "id": 1767,
@@ -3212,8 +3212,8 @@
     "paranum": null,
     "pali": "(Ka) na samādhi na samādhindriyanti? Āmantā.",
     "en": "(a) Is that which is not concentration not the concentration-faculty? Yes.",
-    "pt": "(Ka) O que não é a concentração não é a faculdade da concentração? Sim.",
-    "es": "¿Lo que no es concentración, no es la facultad de la concentración? Sí."
+    "pt": "(Ka) O que não é o samādhi não é a faculdade do samādhi? Sim.",
+    "es": "¿Lo que no es samādhi, no es la facultad del samādhi? Sí."
   },
   {
     "id": 1768,
@@ -3221,8 +3221,8 @@
     "paranum": null,
     "pali": "(Kha) na samādhindriyaṃ na samādhīti? Āmantā.",
     "en": "(b) Is that which is not the concentration-faculty not concentration? Yes.",
-    "pt": "(Kha) O que não é a faculdade da concentração não é a concentração? Sim.",
-    "es": "¿Lo que no es la facultad de la concentración, no es concentración? Sí."
+    "pt": "(Kha) O que não é a faculdade do samādhi não é o samādhi? Sim.",
+    "es": "¿Lo que no es la facultad del samādhi, no es samādhi? Sí."
   },
   {
     "id": 1769,
@@ -3230,8 +3230,8 @@
     "paranum": null,
     "pali": "(Ka) na paññā na paññindriyanti? Āmantā.",
     "en": "(a) Is that which is not wisdom not the wisdom-faculty? Yes.",
-    "pt": "(Ka) O que não é a sabedoria não é a faculdade da sabedoria? Sim.",
-    "es": "¿Lo que no es sabiduría, no es la facultad de la sabiduría? Sí."
+    "pt": "(Ka) O que não é a paññā não é a faculdade da paññā? Sim.",
+    "es": "¿Lo que no es paññā, no es la facultad de la paññā? Sí."
   },
   {
     "id": 1770,
@@ -3239,8 +3239,8 @@
     "paranum": null,
     "pali": "(Kha) na paññindriyaṃ na paññāti? Āmantā.",
     "en": "(b) Is that which is not the wisdom-faculty not wisdom? Yes.",
-    "pt": "(Kha) O que não é a faculdade da sabedoria não é a sabedoria? Sim.",
-    "es": "¿Lo que no es la facultad de la sabiduría, no es sabiduría? Sí."
+    "pt": "(Kha) O que não é a faculdade da paññā não é a paññā? Sim.",
+    "es": "¿Lo que no es la facultad de la paññā, no es paññā? Sí."
   },
   {
     "id": 1771,
@@ -3329,8 +3329,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are the eye, but not the eye-faculty. The eye-faculty is both the eye and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría son el ojo, pero no la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā son el ojo, pero no la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
   },
   {
     "id": 1781,
@@ -3365,8 +3365,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are the eye, but not the eye-faculty. The eye-faculty is both the eye and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría son el ojo, pero no la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā son el ojo, pero no la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
   },
   {
     "id": 1785,
@@ -3401,8 +3401,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are the eye, but not the eye-faculty. The eye-faculty is both the eye and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría son el ojo, pero no la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā son el ojo, pero no la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
   },
   {
     "id": 1789,
@@ -3437,8 +3437,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are the eye, but not the eye-faculty. The eye-faculty is both the eye and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría son el ojo, pero no la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā son el ojo, pero no la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
   },
   {
     "id": 1793,
@@ -3473,8 +3473,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are the eye, but not the eye-faculty. The eye-faculty is both the eye and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría se llaman ojo, pero no son la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā se llaman ojo, pero no son la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
   },
   {
     "id": 1797,
@@ -3482,7 +3482,7 @@
     "paranum": null,
     "pali": "(Kha) indriyā manindriyanti?",
     "en": "Are faculties the mind-faculty?",
-    "pt": "(b) As faculdades são a faculdade da mente?",
+    "pt": "(b) As faculdades são a faculdade do manas?",
     "es": "(Kha) ¿Son las facultades la facultad de la mente?"
   },
   {
@@ -3491,7 +3491,7 @@
     "paranum": null,
     "pali": "Manindriyaṃ indriyañceva manindriyañca. Avasesā indriyā na manindriyaṃ.",
     "en": "The mind-faculty is both a faculty and the mind-faculty. The remaining faculties are not the mind-faculty.",
-    "pt": "A faculdade da mente é tanto faculdade quanto faculdade da mente. As faculdades restantes não são a faculdade da mente.",
+    "pt": "A faculdade do manas é tanto faculdade quanto faculdade do manas. As faculdades restantes não são a faculdade do manas.",
     "es": "La facultad de la mente es tanto una facultad como la facultad de la mente. Las facultades restantes no son la facultad de la mente."
   },
   {
@@ -3509,8 +3509,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are the eye, but not the eye-faculty. The eye-faculty is both the eye and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría se llaman ojo, pero no son la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā se llaman ojo, pero no son la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
   },
   {
     "id": 1801,
@@ -3545,8 +3545,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are the eye, but not the eye-faculty. The eye-faculty is both the eye and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría se llaman ojo, pero no son la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā se llaman ojo, pero no son la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
   },
   {
     "id": 1805,
@@ -3581,8 +3581,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are the eye, but not the eye-faculty. The eye-faculty is both the eye and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría se llaman ojo, pero no son la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā se llaman ojo, pero no son la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
   },
   {
     "id": 1809,
@@ -3617,8 +3617,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are the eye, but not the eye-faculty. The eye-faculty is both the eye and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría se llaman ojo, pero no son la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā se llaman ojo, pero no son la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
   },
   {
     "id": 1813,
@@ -3653,8 +3653,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are the eye, but not the eye-faculty. The eye-faculty is both the eye and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho'amp; quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría se llaman ojo, pero no son la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā se llaman ojo, pero no son la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
   },
   {
     "id": 1817,
@@ -3689,8 +3689,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are the eye, but not the eye-faculty. The eye-faculty is both the eye and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría se llaman ojo, pero no son la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā se llaman ojo, pero no son la facultad del ojo. La facultad del ojo es tanto el ojo como la facultad del ojo."
   },
   {
     "id": 1821,
@@ -3725,8 +3725,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are the eye, but not the eye-faculty. The eye-faculty is both the eye and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría son 'ojo', pero no son la 'facultad del ojo'. La facultad del ojo es tanto 'ojo' como 'facultad del ojo'."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā son 'ojo', pero no son la 'facultad del ojo'. La facultad del ojo es tanto 'ojo' como 'facultad del ojo'."
   },
   {
     "id": 1825,
@@ -3761,8 +3761,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are 'eye', but not the eye-faculty. The eye-faculty is both 'eye' and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría son 'ojo', pero no son la 'facultad del ojo'. La facultad del ojo es tanto 'ojo' como 'facultad del ojo'."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā son 'ojo', pero no son la 'facultad del ojo'. La facultad del ojo es tanto 'ojo' como 'facultad del ojo'."
   },
   {
     "id": 1829,
@@ -3797,8 +3797,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are 'eye', but not the eye-faculty. The eye-faculty is both 'eye' and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría son 'ojo', pero no son la 'facultad del ojo'. La facultad del ojo es tanto 'ojo' como 'facultad del ojo'."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā son 'ojo', pero no son la 'facultad del ojo'. La facultad del ojo es tanto 'ojo' como 'facultad del ojo'."
   },
   {
     "id": 1833,
@@ -3834,7 +3834,7 @@
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are 'eye', but not the eye-faculty. The eye-faculty is both 'eye' and the eye-faculty.",
     "pt": "O olho divino e o olho da sabonete são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría son 'ojo', pero no son la 'facultad del ojo'. La facultad del ojo es tanto 'ojo' como 'facultad del ojo'."
+    "es": "El ojo divino y el ojo de la paññā son 'ojo', pero no son la 'facultad del ojo'. La facultad del ojo es tanto 'ojo' como 'facultad del ojo'."
   },
   {
     "id": 1837,
@@ -3869,8 +3869,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are 'eye', but not the eye-faculty. The eye-faculty is both 'eye' and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría son 'ojo', pero no son la 'facultad del ojo'. La facultad del ojo es tanto 'ojo' como 'facultad del ojo'."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā son 'ojo', pero no son la 'facultad del ojo'. La facultad del ojo es tanto 'ojo' como 'facultad del ojo'."
   },
   {
     "id": 1841,
@@ -3879,7 +3879,7 @@
     "pali": "(Kha) indriyā satindriyanti?",
     "en": "(b) Are faculties the mindfulness-faculty?",
     "pt": "(b) As faculdades são a faculdade da atenção?",
-    "es": "(Kha) ¿Son las facultades la facultad de la atención plena (satindriya)?"
+    "es": "(Kha) ¿Son las facultades la facultad de la sati?"
   },
   {
     "id": 1842,
@@ -3888,7 +3888,7 @@
     "pali": "Satindriyaṃ indriyañceva satindriyañca. Avasesā indriyā na satindriyaṃ.",
     "en": "The mindfulness-faculty is both a faculty and the mindfulness-faculty. The remaining faculties are not the mindfulness-faculty.",
     "pt": "A faculdade da atenção é tanto faculdade quanto faculdade da atenção. As faculdades restantes não são a faculdade da atenção.",
-    "es": "La facultad de la atención plena es tanto una 'facultad' como la 'facultad de la atención plena'. Las facultades restantes no son la 'facultad de la atención plena'."
+    "es": "La facultad de la sati es tanto una 'facultad' como la 'facultad de la sati'. Las facultades restantes no son la 'facultad de la sati'."
   },
   {
     "id": 1843,
@@ -3905,8 +3905,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are 'eye', but not the eye-faculty. The eye-faculty is both 'eye' and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría son 'ojo', pero no son la 'facultad del ojo'. La facultad del ojo es tanto 'ojo' como 'facultad del ojo'."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā son 'ojo', pero no son la 'facultad del ojo'. La facultad del ojo es tanto 'ojo' como 'facultad del ojo'."
   },
   {
     "id": 1845,
@@ -3914,8 +3914,8 @@
     "paranum": null,
     "pali": "(Kha) indriyā samādhindriyanti?",
     "en": "(b) Are faculties the concentration-faculty?",
-    "pt": "(b) As faculdades são a faculdade da concentração?",
-    "es": "(Kha) ¿Son las facultades la facultad de la concentración (samādhindriya)?"
+    "pt": "(b) As faculdades são a faculdade do samādhi?",
+    "es": "(Kha) ¿Son las facultades la facultad del samādhi?"
   },
   {
     "id": 1846,
@@ -3923,8 +3923,8 @@
     "paranum": null,
     "pali": "Samādhindriyaṃ indriyañceva samādhindriyañca. Avasesā indriyā na samādhindriyaṃ.",
     "en": "The concentration-faculty is both a faculty and the concentration-faculty. The remaining faculties are not the concentration-faculty.",
-    "pt": "A faculdade da concentração é tanto faculdade quanto faculdade da concentração. As faculdades restantes não são a faculdade da concentração.",
-    "es": "La facultad de la concentración es tanto una 'facultad' como la 'facultad de la concentración'. Las facultades restantes no son la 'facultad de la concentración'."
+    "pt": "A faculdade do samādhi é tanto faculdade quanto faculdade do samādhi. As faculdades restantes não são a faculdade do samādhi.",
+    "es": "La facultad del samādhi es tanto una 'facultad' como la 'facultad del samādhi'. Las facultades restantes no son la 'facultad del samādhi'."
   },
   {
     "id": 1847,
@@ -3941,8 +3941,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are 'eye', but not the eye-faculty. The eye-faculty is both 'eye' and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría son 'ojo', pero no son la 'facultad del ojo'. La facultad del ojo es tanto 'ojo' como 'facultad del ojo'."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā son 'ojo', pero no son la 'facultad del ojo'. La facultad del ojo es tanto 'ojo' como 'facultad del ojo'."
   },
   {
     "id": 1849,
@@ -3950,8 +3950,8 @@
     "paranum": null,
     "pali": "(Kha) indriyā paññindriyanti?",
     "en": "(b) Are faculties the wisdom-faculty?",
-    "pt": "(b) As faculdades são a faculdade da sabedoria?",
-    "es": "(Kha) ¿Son las facultades la facultad de la sabiduría (paññindriya)?"
+    "pt": "(b) As faculdades são a faculdade da paññā?",
+    "es": "(Kha) ¿Son las facultades la facultad de la paññā?"
   },
   {
     "id": 1850,
@@ -3959,8 +3959,8 @@
     "paranum": null,
     "pali": "Paññindriyaṃ indriyañceva paññindriyañca. Avasesā indriyā na paññindriyaṃ.",
     "en": "The wisdom-faculty is both a faculty and the wisdom-faculty. The remaining faculties are not the wisdom-faculty.",
-    "pt": "A faculdade da sabedoria é tanto faculdade quanto faculdade da sabedoria. As faculdades restantes não são a faculdade da sabedoria.",
-    "es": "La facultad de la sabiduría es tanto una 'facultad' como la 'facultad de la sabiduría'. Las facultades restantes no son la 'facultad de la sabiduría'."
+    "pt": "A faculdade da paññā é tanto faculdade quanto faculdade da paññā. As faculdades restantes não são a faculdade da paññā.",
+    "es": "La facultad de la paññā es tanto una 'facultad' como la 'facultad de la paññā'. Las facultades restantes no son la 'facultad de la paññā'."
   },
   {
     "id": 1851,
@@ -3977,8 +3977,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are 'eye', but not the eye-faculty. The eye-faculty is both 'eye' and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría son 'ojo', pero no son la 'facultad del ojo'. La facultad del ojo es tanto 'ojo' como 'facultad del ojo'."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā son 'ojo', pero no son la 'facultad del ojo'. La facultad del ojo es tanto 'ojo' como 'facultad del ojo'."
   },
   {
     "id": 1853,
@@ -4013,8 +4013,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are 'eye', but not the eye-faculty. The eye-faculty is both 'eye' and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría son ojos, pero no son la facultad del ojo. La facultad del ojo es tanto un ojo como la facultad del ojo."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā son ojos, pero no son la facultad del ojo. La facultad del ojo es tanto un ojo como la facultad del ojo."
   },
   {
     "id": 1857,
@@ -4049,8 +4049,8 @@
     "paranum": null,
     "pali": "Dibbacakkhu paññācakkhu cakkhu, na cakkhundriyaṃ. Cakkhundriyaṃ cakkhu ceva cakkhundriyañca.",
     "en": "The divine eye and the wisdom eye are 'eye', but not the eye-faculty. The eye-faculty is both 'eye' and the eye-faculty.",
-    "pt": "O olho divino e o olho da sabedoria são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
-    "es": "El ojo divino y el ojo de la sabiduría son ojos, pero no son la facultad del ojo. La facultad del ojo es tanto un ojo como la facultad del ojo."
+    "pt": "O olho divino e o olho da paññā são 'olho', mas não são a 'faculdade do olho'. A faculdade do olho é tanto 'olho' quanto 'faculdade do olho'.",
+    "es": "El ojo divino y el ojo de la paññā son ojos, pero no son la facultad del ojo. La facultad del ojo es tanto un ojo como la facultad del ojo."
   },
   {
     "id": 1861,
@@ -4085,7 +4085,7 @@
     "paranum": null,
     "pali": "Dibbasotaṃ taṇhāsotaṃ sotaṃ, na sotindriyaṃ. Sotindriyaṃ sotañceva sotindriyañca.",
     "en": "The divine ear and the stream of craving are 'ear', but not the ear-faculty. The ear-faculty is both 'ear' and the ear-faculty.",
-    "pt": "O ouvido divino e a corrente do desejo são 'ouvido', mas não são a 'faculdade do ouvido'. A faculdade do ouvido é tanto 'ouvido' quanto 'faculdade do ouvido'.",
+    "pt": "O ouvido divino e a corrente da taṇhā são 'ouvido', mas não são a 'faculdade do ouvido'. A faculdade do ouvido é tanto 'ouvido' quanto 'faculdade do ouvido'.",
     "es": "El oído divino y la corriente de la avidez son oídos, pero no son la facultad del oído. La facultad del oído es tanto un oído como la facultad del oído."
   },
   {
@@ -4121,7 +4121,7 @@
     "paranum": null,
     "pali": "Dibbasotaṃ taṇhāsotaṃ sotaṃ, na sotindriyaṃ. Sotindriyaṃ sotañceva sotindriyañca.",
     "en": "The divine ear and the stream of craving are 'sota', but not the ear-faculty. The ear-faculty is both 'sota' and the ear-faculty.",
-    "pt": "O ouvido divino e a corrente do desejo são 'ouvido', mas não são a 'faculdade do ouvido'. A faculdade do ouvido é tanto 'ouvido' quanto 'faculdade do ouvido'.",
+    "pt": "O ouvido divino e a corrente da taṇhā são 'ouvido', mas não são a 'faculdade do ouvido'. A faculdade do ouvido é tanto 'ouvido' quanto 'faculdade do ouvido'.",
     "es": "El oído divino y la corriente de la avidez son oídos, pero no son la facultad del oído. La facultad del oído es tanto un oído como la facultad del oído."
   },
   {
@@ -4319,8 +4319,8 @@
     "paranum": "101",
     "pali": "(Ka) mano manindriyanti? Āmantā.",
     "en": "101. (a) Is the mind the mind-faculty? Yes.",
-    "pt": "101. (a) A mente é a faculdade da mente? Sim.",
-    "es": "101. (a) ¿Es la mente la facultad de la mente? Sí."
+    "pt": "101. (a) O manas é a faculdade do manas? Sim.",
+    "es": "101. (a) ¿Es el manas la facultad del manas? Sí."
   },
   {
     "id": 1891,
@@ -4346,8 +4346,8 @@
     "paranum": null,
     "pali": "(Ka) mano manindriyanti? Āmantā.",
     "en": "(a) Is the mind the mind-faculty? Yes.",
-    "pt": "(a) A mente é a faculdade da mente? Sim.",
-    "es": "(a) ¿Es la mente la facultad de la mente? Sí."
+    "pt": "(a) O manas é a faculdade do manas? Sim.",
+    "es": "(a) ¿Es el manas la facultad del manas? Sí."
   },
   {
     "id": 1894,
@@ -4373,7 +4373,7 @@
     "paranum": "102",
     "pali": "(Ka) itthī itthindriyanti? No.",
     "en": "102. (a) Is a woman the female faculty? No.",
-    "pt": "102. (a) mulhendo é a faculdade feminina? Não.",
+    "pt": "102. (a) A mulher é a faculdade feminina? Não.",
     "es": "102. (a) ¿Es la mujer la facultad femenina? No."
   },
   {
@@ -4400,7 +4400,7 @@
     "paranum": null,
     "pali": "(Ka) itthī itthindriyanti? No.",
     "en": "(a) Is a woman the female faculty? No.",
-    "pt": "(a) mulhendo é a faculdade feminina? Não.",
+    "pt": "(a) A mulher é a faculdade feminina? Não.",
     "es": "(a) ¿Es la mujer la facultad femenina? No."
   },
   {
@@ -4544,7 +4544,7 @@
     "paranum": "106",
     "pali": "Dukkhaṃ dukkhindriyanti? Āmantā …pe….",
     "en": "106. Is pain the faculty of pain? Yes. …pe…",
-    "pt": "106. O sofrimento (dukkha) é a faculdade do sofrimento (dukkhindriya)? Sim... e assim por diante...",
+    "pt": "106. O dukkha é a faculdade do dukkha? Sim... e assim por diante...",
     "es": "106.  ¿Es el dolor la facultad del dolor? Sí. [etc.]"
   },
   {
@@ -4661,8 +4661,8 @@
     "paranum": "112",
     "pali": "Sati satindriyanti? Āmantā …pe….",
     "en": "112. Is mindfulness the faculty of mindfulness? Yes. …pe…",
-    "pt": "112. A atenção plena (sati) é a faculdade da atenção plena (satindriya)? Sim... e assim por diante...",
-    "es": "112.  ¿Es la atención plena la facultad de la atención plena? Sí. [etc.]"
+    "pt": "112. A sati é a faculdade da sati? Sim... e assim por diante...",
+    "es": "112.  ¿Es la sati la facultad de la sati? Sí. [etc.]"
   },
   {
     "id": 1929,
@@ -4670,8 +4670,8 @@
     "paranum": "113",
     "pali": "Samādhi samādhindriyanti? Āmantā …pe….",
     "en": "113. Is concentration the faculty of concentration? Yes. …pe…",
-    "pt": "113. A concentração (samādhi) é a faculdade da concentração (samādhindriya)? Sim... e assim por diante...",
-    "es": "113.  ¿Es la concentración la facultad de la concentración? Sí. [etc.]"
+    "pt": "113. O samādhi é a faculdade do samādhi? Sim... e assim por diante...",
+    "es": "113.  ¿Es el samādhi la facultad del samādhi? Sí. [etc.]"
   },
   {
     "id": 1930,
@@ -4679,8 +4679,8 @@
     "paranum": "114",
     "pali": "Paññā paññindriyanti? Āmantā …pe….",
     "en": "114. Is wisdom the faculty of wisdom? Yes. …pe…",
-    "pt": "114. A sabedoria (paññā) é a faculdade da sabedoria (paññindriya)? Sim... e assim por diante...",
-    "es": "114.  ¿Es la sabiduría la facultad de la sabiduría? Sí. [etc.]"
+    "pt": "114. A paññā é a faculdade da paññā? Sim... e assim por diante...",
+    "es": "114.  ¿Es la paññā la facultad de la paññā? Sí. [etc.]"
   },
   {
     "id": 1931,
@@ -4841,7 +4841,7 @@
     "paranum": null,
     "pali": "(Kha) na indriyā na manindriyanti? Āmantā.",
     "en": "(b) Is that which is not a faculty not the mind-faculty? Yes.",
-    "pt": "(b) O que não é faculdade não é a faculdade da mente (manindriya)? Sim.",
+    "pt": "(b) O que não é faculdade não é a faculdade do manas (manindriya)? Sim.",
     "es": "(Kha) ¿Lo que no son facultades, no es la facultad de la mente? Sí."
   },
   {
@@ -4931,7 +4931,7 @@
     "paranum": null,
     "pali": "(Kha) na indriyā na dukkhindriyanti? Āmantā.",
     "en": "(b) Is that which is not a faculty not the pain-faculty? Yes.",
-    "pt": "(b) O que não é faculdade não é a faculdade do sofrimento (dukkhindriya)? Sim.",
+    "pt": "(b) O que não é faculdade não é a faculdade do dukkha? Sim.",
     "es": "(Kha) ¿Lo que no son facultades, no es la facultad del dolor? Sí."
   },
   {
@@ -5039,7 +5039,7 @@
     "paranum": null,
     "pali": "(Kha) na indriyā na satindriyanti? Āmantā.",
     "en": "(b) Is that which is not a faculty not the mindfulness-faculty? Yes.",
-    "pt": "(Kha) Aquilo que não é faculdade não é a faculdade da atenção plena? Sim.",
+    "pt": "(Kha) Aquilo que não é faculdade não é a faculdade da sati? Sim.",
     "es": "(Kha) ¿Lo que no son facultades, no es la facultad de la atención? Sí."
   },
   {
@@ -5057,8 +5057,8 @@
     "paranum": null,
     "pali": "(Kha) na indriyā na samādhindriyanti? Āmantā.",
     "en": "(b) Is that which is not a faculty not the concentration-faculty? Yes.",
-    "pt": "(Kha) Aquilo que não é faculdade não é a faculdade da concentração? Sim.",
-    "es": "(Kha) ¿Lo que no son facultades, no es la facultad de la concentración? Sí."
+    "pt": "(Kha) Aquilo que não é faculdade não é a faculdade do samādhi? Sim.",
+    "es": "(Kha) ¿Lo que no son facultades, no es la facultad del samādhi? Sí."
   },
   {
     "id": 1973,
@@ -5075,8 +5075,8 @@
     "paranum": null,
     "pali": "(Kha) na indriyā na paññindriyanti? Āmantā.",
     "en": "(b) Is that which is not a faculty not the wisdom-faculty? Yes.",
-    "pt": "(Kha) Aquilo que não é faculdade não é a faculdade da sabedoria? Sim.",
-    "es": "(Kha) ¿Lo que no son las facultades no es la facultad de la sabiduría? Sí."
+    "pt": "(Kha) Aquilo que não é faculdade não é a faculdade da paññā? Sim.",
+    "es": "(Kha) ¿Lo que no son las facultades no es la facultad de la paññā? Sí."
   },
   {
     "id": 1975,
@@ -5282,8 +5282,8 @@
     "paranum": "123",
     "pali": "(Ka) na mano na manindriyanti? Āmantā.",
     "en": "123. (a) Is that which is not the mind not the mind-faculty? Yes.",
-    "pt": "123. (Ka) Aquilo que não é a mente não é a faculdade da mente? Sim.",
-    "es": "123. (Ka) ¿Lo que no es la mente no es la facultad de la mente? Sí."
+    "pt": "123. (Ka) Aquilo que não é o manas não é a faculdade do manas? Sim.",
+    "es": "123. (Ka) ¿Lo que no es el manas no es la facultad del manas? Sí."
   },
   {
     "id": 1998,
@@ -5300,8 +5300,8 @@
     "paranum": null,
     "pali": "(Ka) na mano na manindriyanti? Āmantā.",
     "en": "(a) Is that which is not the mind not the mind-faculty? Yes.",
-    "pt": "(Ka) Aquilo que não é a mente não é a faculdade da mente? Sim.",
-    "es": "(Ka) ¿Lo que no es la mente no es la facultad de la mente? Sí."
+    "pt": "(Ka) Aquilo que não é o manas não é a faculdade do manas? Sim.",
+    "es": "(Ka) ¿Lo que no es el manas no es la facultad del manas? Sí."
   },
   {
     "id": 2000,
@@ -5714,8 +5714,8 @@
     "paranum": "134",
     "pali": "(Ka) na sati na satindriyanti? Āmantā.",
     "en": "134. (a) Is what is not mindfulness not the mindfulness-faculty? Yes.",
-    "pt": "134. (a) Aquilo que não é atenção plena, não é a faculdade da atenção plena? Sim.",
-    "es": "134. (Ka) ¿Lo que no es atención plena no es la facultad de la atención plena? Sí."
+    "pt": "134. (a) Aquilo que não é sati, não é a faculdade da sati? Sim.",
+    "es": "134. (Ka) ¿Lo que no es sati no es la facultad de la sati? Sí."
   },
   {
     "id": 2046,
@@ -5732,8 +5732,8 @@
     "paranum": null,
     "pali": "(Ka) na sati na satindriyanti? Āmantā.",
     "en": "(a) Is what is not mindfulness not the mindfulness-faculty? Yes.",
-    "pt": "(a) Aquilo que não é atenção plena, não é a faculdade da atenção plena? Sim.",
-    "es": "(Ka) ¿Lo que no es atención plena no es la facultad de la atención plena? Sí."
+    "pt": "(a) Aquilo que não é sati, não é a faculdade da sati? Sim.",
+    "es": "(Ka) ¿Lo que no es sati no es la facultad de la sati? Sí."
   },
   {
     "id": 2048,
@@ -5750,8 +5750,8 @@
     "paranum": "135",
     "pali": "(Ka) na samādhi na samādhindriyanti? Āmantā.",
     "en": "135. (a) Is what is not concentration not the concentration-faculty? Yes.",
-    "pt": "135. (a) Aquilo que não é concentração, não é a faculdade da concentração? Sim.",
-    "es": "135. (Ka) ¿Lo que no es concentración no es la facultad de la concentración? Sí."
+    "pt": "135. (a) Aquilo que não é samādhi, não é a faculdade do samādhi? Sim.",
+    "es": "135. (Ka) ¿Lo que no es samādhi no es la facultad del samādhi? Sí."
   },
   {
     "id": 2050,
@@ -5768,8 +5768,8 @@
     "paranum": null,
     "pali": "(Ka) na samādhi na samādhindriyanti? Āmantā.",
     "en": "(a) Is what is not concentration not the concentration-faculty? Yes.",
-    "pt": "(a) Aquilo que não é concentração, não é a faculdade da concentração? Sim.",
-    "es": "(Ka) ¿Lo que no es concentración no es la facultad de la concentración? Sí."
+    "pt": "(a) Aquilo que não é samādhi, não é a faculdade do samādhi? Sim.",
+    "es": "(Ka) ¿Lo que no es samādhi no es la facultad del samādhi? Sí."
   },
   {
     "id": 2052,
@@ -5786,8 +5786,8 @@
     "paranum": "136",
     "pali": "(Ka) na paññā na paññindriyanti? Āmantā.",
     "en": "136. (a) Is what is not wisdom not the wisdom-faculty? Yes.",
-    "pt": "136. (a) Aquilo que não é sabedoria, não é a faculdade da sabedoria? Sim.",
-    "es": "136. (Ka) ¿Lo que no es sabiduría no es la facultad de la sabiduría? Sí."
+    "pt": "136. (a) Aquilo que não é paññā, não é a faculdade da paññā? Sim.",
+    "es": "136. (Ka) ¿Lo que no es paññā no es la facultad de la paññā? Sí."
   },
   {
     "id": 2054,
@@ -5804,8 +5804,8 @@
     "paranum": null,
     "pali": "(Ka) na paññā na paññindriyanti? Āmantā.",
     "en": "(a) Is what is not wisdom not the wisdom-faculty? Yes.",
-    "pt": "(a) Aquilo que não é sabedoria, não é a faculdade da sabedoria? Sim.",
-    "es": "(Ka) ¿Lo que no es sabiduría no es la facultad de la sabiduría? Sí."
+    "pt": "(a) Aquilo que não é paññā, não é a faculdade da paññā? Sim.",
+    "es": "(Ka) ¿Lo que no es paññā no es la facultad de la paññā? Sí."
   },
   {
     "id": 2056,
@@ -6092,8 +6092,8 @@
     "paranum": null,
     "pali": "(Ka) mano indriyanti? Āmantā.",
     "en": "(a) Is the mind a faculty? Yes.",
-    "pt": "(a) A mente é uma faculdade? Sim.",
-    "es": "(Ka) ¿Es la mente una facultad? Sí."
+    "pt": "(a) O manas é uma faculdade? Sim.",
+    "es": "(Ka) ¿Es el manas una facultad? Sí."
   },
   {
     "id": 2088,
@@ -6101,7 +6101,7 @@
     "paranum": null,
     "pali": "(Kha) indriyā manindriyanti?",
     "en": "(b) Are faculties the mind-faculty?",
-    "pt": "(b) As faculdades são a faculdade da mente?",
+    "pt": "(b) As faculdades são a faculdade do manas?",
     "es": "(Kha) ¿Son las facultades la facultad de la mente?"
   },
   {
@@ -6110,7 +6110,7 @@
     "paranum": null,
     "pali": "Manindriyaṃ indriyañceva manindriyañca. Avasesā indriyā na manindriyaṃ.",
     "en": "The mind-faculty is both a faculty and the mind-faculty. The remaining faculties are not the mind-faculty.",
-    "pt": "A faculdade da mente é tanto uma faculdade quanto a faculdade da mente. As faculdades restantes não são a faculdade da mente.",
+    "pt": "A faculdade do manas é tanto uma faculdade quanto a faculdade do manas. As faculdades restantes não são a faculdade do manas.",
     "es": "La facultad de la mente es tanto una facultad como la facultad de la mente. Las facultades restantes no son la facultad de la mente."
   },
   {
@@ -6119,7 +6119,7 @@
     "paranum": null,
     "pali": "(Ka) itthī indriyanti? No.",
     "en": "(a) Is femininity a faculty? No.",
-    "pt": "(a) mulhendo é uma faculdade? Não.",
+    "pt": "(a) A mulher é uma faculdade? Não.",
     "es": "(Ka) ¿Es la mujer una facultad? No."
   },
   {
@@ -6398,8 +6398,8 @@
     "paranum": null,
     "pali": "(Ka) sati indriyanti? Āmantā.",
     "en": "(a) Is mindfulness a faculty? Yes.",
-    "pt": "(a) A atenção plena é uma faculdade? Sim.",
-    "es": "(Ka) ¿Es la atención plena una facultad? Sí."
+    "pt": "(a) A sati é uma faculdade? Sim.",
+    "es": "(Ka) ¿Es la sati una facultad? Sí."
   },
   {
     "id": 2122,
@@ -6407,8 +6407,8 @@
     "paranum": null,
     "pali": "(Kha) indriyā satindriyanti?",
     "en": "(b) Are faculties the mindfulness-faculty?",
-    "pt": "(b) As faculdades são a faculdade da atenção plena?",
-    "es": "(Kha) ¿Son las facultades la facultad de la atención plena?"
+    "pt": "(b) As faculdades são a faculdade da sati?",
+    "es": "(Kha) ¿Son las facultades la facultad de la sati?"
   },
   {
     "id": 2123,
@@ -6416,7 +6416,7 @@
     "paranum": null,
     "pali": "Satindriyaṃ indriyañceva satindriyañca. Avasesā indriyā na satindriyaṃ.",
     "en": "The mindfulness-faculty is both a faculty and the mindfulness-faculty. The remaining faculties are not the mindfulness-faculty.",
-    "pt": "A faculdade da atenção plena é tanto uma faculdade quanto a faculdade da atenção plena. As faculdades restantes não são a faculdade da atenção plena.",
+    "pt": "A faculdade da sati é tanto uma faculdade quanto a faculdade da sati. As faculdades restantes não são a faculdade da sati.",
     "es": "La facultad de la atención es tanto una facultad como la facultad de la atención. Las facultades restantes no son la facultad de la atención."
   },
   {
@@ -6425,8 +6425,8 @@
     "paranum": null,
     "pali": "(Ka) samādhi indriyanti? Āmantā.",
     "en": "(a) Is concentration a faculty? Yes.",
-    "pt": "(a) A concentração é uma faculdade? Sim.",
-    "es": "(a) ¿Es la concentración una facultad? Sí."
+    "pt": "(a) O samādhi é uma faculdade? Sim.",
+    "es": "(a) ¿Es el samādhi una facultad? Sí."
   },
   {
     "id": 2125,
@@ -6434,8 +6434,8 @@
     "paranum": null,
     "pali": "(Kha) indriyā samādhindriyanti?",
     "en": "(b) Are faculties the concentration-faculty?",
-    "pt": "(b) As faculdades são a faculdade da concentração?",
-    "es": "(b) ¿Son las facultades la facultad de la concentración?"
+    "pt": "(b) As faculdades são a faculdade do samādhi?",
+    "es": "(b) ¿Son las facultades la facultad del samādhi?"
   },
   {
     "id": 2126,
@@ -6443,8 +6443,8 @@
     "paranum": null,
     "pali": "Samādhindriyaṃ indriyañceva samādhindriyañca. Avasesā indriyā na samādhindriyaṃ.",
     "en": "The concentration-faculty is both a faculty and the concentration-faculty. The remaining faculties are not the concentration-faculty.",
-    "pt": "A faculdade da concentração é tanto uma faculdade quanto a faculdade da concentração. As faculdades restantes não são a faculdade da concentração.",
-    "es": "La facultad de la concentración es tanto una facultad como la facultad de la concentración. Las facultades restantes no son la facultad de la concentración."
+    "pt": "A faculdade do samādhi é tanto uma faculdade quanto a faculdade do samādhi. As faculdades restantes não são a faculdade do samādhi.",
+    "es": "La facultad del samādhi es tanto una facultad como la facultad del samādhi. Las facultades restantes no son la facultad del samādhi."
   },
   {
     "id": 2127,
@@ -6452,8 +6452,8 @@
     "paranum": null,
     "pali": "(Ka) paññā indriyanti? Āmantā.",
     "en": "(a) Is wisdom a faculty? Yes.",
-    "pt": "(a) A sabedoria é uma faculdade? Sim.",
-    "es": "(a) ¿Es la sabiduría una facultad? Sí."
+    "pt": "(a) A paññā é uma faculdade? Sim.",
+    "es": "(a) ¿Es la paññā una facultad? Sí."
   },
   {
     "id": 2128,
@@ -6461,8 +6461,8 @@
     "paranum": null,
     "pali": "(Kha) indriyā paññindriyanti?",
     "en": "(b) Are faculties the wisdom-faculty?",
-    "pt": "(b) As faculdades são a faculdade da sabedoria?",
-    "es": "(b) ¿Son las facultades la facultad de la sabiduría?"
+    "pt": "(b) As faculdades são a faculdade da paññā?",
+    "es": "(b) ¿Son las facultades la facultad de la paññā?"
   },
   {
     "id": 2129,
@@ -6470,8 +6470,8 @@
     "paranum": null,
     "pali": "Paññindriyaṃ indriyañceva paññindriyañca. Avasesā indriyā na paññindriyaṃ.",
     "en": "The wisdom-faculty is both a faculty and the wisdom-faculty. The remaining faculties are not the wisdom-faculty.",
-    "pt": "A faculdade da sabedoria é tanto uma faculdade quanto a faculdade da sabedoria. As faculdades restantes não são a faculdade da sabedoria.",
-    "es": "La facultad de la sabiduría es tanto una facultad como la facultad de la sabiduría. Las facultades restantes no son la facultad de la sabiduría."
+    "pt": "A faculdade da paññā é tanto uma faculdade quanto a faculdade da paññā. As faculdades restantes não são a faculdade da paññā.",
+    "es": "La facultad de la paññā es tanto una facultad como la facultad de la paññā. Las facultades restantes no son la facultad de la paññā."
   },
   {
     "id": 2130,
@@ -6695,8 +6695,8 @@
     "paranum": null,
     "pali": "(Ka) na mano na indriyanti?",
     "en": "(a) Is that which is not the mind not a faculty?",
-    "pt": "(a) O que não é a mente, não é uma faculdade?",
-    "es": "(A) ¿Aquello que no es la mente, no es una facultad?"
+    "pt": "(a) O que não é o manas, não é uma faculdade?",
+    "es": "(A) ¿Aquello que no es el manas, no es una facultad?"
   },
   {
     "id": 2155,
@@ -6705,7 +6705,7 @@
     "pali": "Manaṃ ṭhapetvā avasesā indriyā na mano, indriyā. Manañca indriye ca ṭhapetvā avasesā na ceva mano na ca indriyā.",
     "en": "Except for the mind-faculty, the remaining faculties are not the mind-faculty, but they are faculties. Except for the mind-faculty and the faculties, the remaining things are neither the mind-faculty nor faculties.",
     "pt": "Excetuando a mente, as faculdades restantes não são a mente, são faculdades. Excetuando a mente e as faculdades, o restante não é nem a mente nem uma faculdade.",
-    "es": "Exceptuando la mente, las facultades restantes no son la mente, pero son facultades. Exceptuando tanto la mente como las facultades, el resto no es ni la mente ni una facultad."
+    "es": "Exceptuando el manas, las facultades restantes no son el manas, pero son facultades. Exceptuando tanto el manas como las facultades, el resto no es ni el manas ni una facultad."
   },
   {
     "id": 2156,
@@ -6713,7 +6713,7 @@
     "paranum": null,
     "pali": "(Kha) na indriyā na manindriyanti? Āmantā.",
     "en": "(b) Are things that are not faculties not the mind-faculty? Yes.",
-    "pt": "(b) O que não é uma faculdade, não é a faculdade da mente? Sim.",
+    "pt": "(b) O que não é uma faculdade, não é a faculdade do manas? Sim.",
     "es": "(B) ¿Aquellos que no son facultades, no son la facultad de la mente? Sí."
   },
   {
@@ -6722,7 +6722,7 @@
     "paranum": null,
     "pali": "(Ka) na itthī na indriyanti?",
     "en": "(a) Is that which is not the female faculty not a faculty?",
-    "pt": "(a) O que não é mulhendo, não é uma faculdade?",
+    "pt": "(a) O que não é a mulher, não é uma faculdade?",
     "es": "(A) ¿Aquello que no es lo femenino, no es una facultad?"
   },
   {
@@ -6731,7 +6731,7 @@
     "paranum": null,
     "pali": "Itthiṃ ṭhapetvā avasesā indriyā na itthī, indriyā. Itthiñca indriye ca ṭhapetvā avasesā na ceva itthī na ca indriyā.",
     "en": "Except for the female faculty, the remaining faculties are not the female faculty, but they are faculties. Except for the female faculty and the faculties, the remaining things are neither the female faculty nor faculties.",
-    "pt": "Excetuando mulhendo, as faculdades restantes não são mulhendo, são faculdades. Excetuando mulhendo e as faculdades, o restante não é nem mulhendo nem uma faculdade.",
+    "pt": "Excetuando a mulher, as faculdades restantes não são a mulher, são faculdades. Excetuando a mulher e as faculdades, o restante não é nem a mulher nem uma faculdade.",
     "es": "Exceptuando lo femenino, las facultades restantes no son lo femenino, pero son facultades. Exceptuando tanto lo femenino como las facultades, el resto no es ni lo femenino ni una facultad."
   },
   {
@@ -6992,8 +6992,8 @@
     "paranum": null,
     "pali": "(Ka) na sati na indriyanti?",
     "en": "(a) Is it neither mindfulness nor a faculty?",
-    "pt": "(a) O que não é a atenção plena, não é uma faculdade?",
-    "es": "(Ka) ¿Lo que no es atención plena (sati), no es una facultad?"
+    "pt": "(a) O que não é a sati, não é uma faculdade?",
+    "es": "(Ka) ¿Lo que no es sati, no es una facultad?"
   },
   {
     "id": 2188,
@@ -7001,8 +7001,8 @@
     "paranum": null,
     "pali": "Satiṃ ṭhapetvā avasesā indriyā na sati, indriyā. Satiñca indriye ca ṭhapetvā avasesā na ceva sati na ca indriyā.",
     "en": "Except for mindfulness, the remaining faculties are not mindfulness, but they are faculties. And except for mindfulness and the faculties, the remaining things are neither mindfulness nor faculties.",
-    "pt": "Excetuando a atenção plena, as faculdades restantes não são a atenção plena, são faculdades. Excetuando a atenção plena e as faculdades, o restante não é nem a atenção plena nem uma faculdade.",
-    "es": "Excluyendo la atención plena, las facultades restantes no son atención plena, [pero] son facultades. Excluyendo la atención plena y las facultades, los [realidades] restantes ni son atención plena ni son facultades."
+    "pt": "Excetuando a sati, as faculdades restantes não são a sati, são faculdades. Excetuando a sati e as faculdades, o restante não é nem a sati nem uma faculdade.",
+    "es": "Excluyendo la sati, las facultades restantes no son sati, [pero] son facultades. Excluyendo la sati y las facultades, los [realidades] restantes ni son sati ni son facultades."
   },
   {
     "id": 2189,
@@ -7010,8 +7010,8 @@
     "paranum": null,
     "pali": "(Kha) na indriyā na satindriyanti? Āmantā.",
     "en": "(b) Are things that are not faculties not the faculty of mindfulness? Yes.",
-    "pt": "(b) O que não é uma faculdade, não é a faculdade da atenção plena? Sim.",
-    "es": "(Kha) ¿Aquellos que no son facultades, no son la facultad de la atención plena? Sí."
+    "pt": "(b) O que não é uma faculdade, não é a faculdade da sati? Sim.",
+    "es": "(Kha) ¿Aquellos que no son facultades, no son la facultad de la sati? Sí."
   },
   {
     "id": 2190,
@@ -7019,8 +7019,8 @@
     "paranum": null,
     "pali": "(Ka) na samādhi na indriyanti?",
     "en": "(a) Is it neither concentration nor a faculty?",
-    "pt": "(a) O que não é a concentração, não é uma faculdade?",
-    "es": "(Ka) ¿Lo que no es concentración (samādhi), no es una facultad?"
+    "pt": "(a) O que não é o samādhi, não é uma faculdade?",
+    "es": "(Ka) ¿Lo que no es samādhi, no es una facultad?"
   },
   {
     "id": 2191,
@@ -7028,8 +7028,8 @@
     "paranum": null,
     "pali": "Samādhiṃ ṭhapetvā avasesā indriyā na samādhi, indriyā. Samādhiñca indriye ca ṭhapetvā avasesā na ceva samādhi na ca indriyā.",
     "en": "Except for concentration, the remaining faculties are not concentration, but they are faculties. And except for concentration and the faculties, the remaining things are neither concentration nor faculties.",
-    "pt": "Excetuando a concentração, as faculdades restantes não são a concentração, são faculdades. Excetuando a concentração e as faculdades, o restante não é nem a concentração nem uma faculdade.",
-    "es": "Excluyendo la concentración, las facultades restantes no son concentración, [pero] son facultades. Excluyendo la concentración y las facultades, los [realidades] restantes ni son concentración ni son facultades."
+    "pt": "Excetuando o samādhi, as faculdades restantes não são o samādhi, são faculdades. Excetuando o samādhi e as faculdades, o restante não é nem o samādhi nem uma faculdade.",
+    "es": "Excluyendo el samādhi, las facultades restantes no son samādhi, [pero] son facultades. Excluyendo el samādhi y las facultades, los [realidades] restantes ni son samādhi ni son facultades."
   },
   {
     "id": 2192,
@@ -7037,8 +7037,8 @@
     "paranum": null,
     "pali": "(Kha) na indriyā na samādhindriyanti? Āmantā.",
     "en": "(b) Are things that are not faculties not the concentration faculty? Yes.",
-    "pt": "(b) O que não é uma faculdade, não é a faculdade da concentração? Sim.",
-    "es": "(Kha) ¿Aquellos que no son facultades, no son la facultad de la concentración? Sí."
+    "pt": "(b) O que não é uma faculdade, não é a faculdade do samādhi? Sim.",
+    "es": "(Kha) ¿Aquellos que no son facultades, no son la facultad del samādhi? Sí."
   },
   {
     "id": 2193,
@@ -7046,8 +7046,8 @@
     "paranum": null,
     "pali": "(Ka) na paññā na indriyanti?",
     "en": "(a) Is it neither wisdom nor a faculty?",
-    "pt": "(a) O que não é a sabedoria, não é uma faculdade?",
-    "es": "(Ka) ¿Lo que no es sabiduría (paññā), no es una facultad?"
+    "pt": "(a) O que não é a paññā, não é uma faculdade?",
+    "es": "(Ka) ¿Lo que no es paññā, no es una facultad?"
   },
   {
     "id": 2194,
@@ -7055,8 +7055,8 @@
     "paranum": null,
     "pali": "Paññaṃ ṭhapetvā avasesā indriyā na paññā, indriyā. Paññañca indriye ca ṭhapetvā avasesā na ceva paññā na ca indriyā.",
     "en": "Except for wisdom, the remaining faculties are not wisdom, but they are faculties. And except for wisdom and the faculties, the remaining things are neither wisdom nor faculties.",
-    "pt": "Excetuando a sabedoria, as faculdades restantes não são a sabedoria, são faculdades. Excetuando a sabedoria e as faculdades, o restante não é nem a sabedoria nem uma faculdade.",
-    "es": "Excluyendo la sabiduría, las facultades restantes no son sabiduría, [pero] son facultades. Excluyendo la sabiduría y las facultades, los [realidades] restantes ni son sabiduría ni son facultades."
+    "pt": "Excetuando a paññā, as faculdades restantes não são a paññā, são faculdades. Excetuando a paññā e as faculdades, o restante não é nem a paññā nem uma faculdade.",
+    "es": "Excluyendo la paññā, las facultades restantes no son paññā, [pero] son facultades. Excluyendo la paññā y las facultades, los [realidades] restantes ni son paññā ni son facultades."
   },
   {
     "id": 2195,
@@ -7064,8 +7064,8 @@
     "paranum": null,
     "pali": "(Kha) na indriyā na paññindriyanti? Āmantā.",
     "en": "(b) Are things that are not faculties not the wisdom faculty? Yes.",
-    "pt": "(b) O que não é uma faculdade, não é a faculdade da sabedoria? Sim.",
-    "es": "(Kha) ¿Aquellos que no son facultades, no son la facultad de la sabiduría? Sí."
+    "pt": "(b) O que não é uma faculdade, não é a faculdade da paññā? Sim.",
+    "es": "(Kha) ¿Aquellos que no son facultades, no son la facultad de la paññā? Sí."
   },
   {
     "id": 2196,
@@ -7289,7 +7289,7 @@
     "paranum": null,
     "pali": "(Kha) indriyā manindriyanti?",
     "en": "(b) Are faculties the mind faculty?",
-    "pt": "(b) As faculdades são a faculdade da mente?",
+    "pt": "(b) As faculdades são a faculdade do manas?",
     "es": "(b) ¿Son las facultades la facultad de la mente?"
   },
   {
@@ -7298,7 +7298,7 @@
     "paranum": null,
     "pali": "Manindriyaṃ indriyañceva manindriyañca. Avasesā indriyā na manindriyaṃ.",
     "en": "The mind faculty is both a faculty and the mind faculty. The remaining faculties are not the mind faculty.",
-    "pt": "A faculdade da mente é tanto faculdade quanto faculdade da mente. As faculdades restantes não são a faculdade da mente.",
+    "pt": "A faculdade do manas é tanto faculdade quanto faculdade do manas. As faculdades restantes não são a faculdade do manas.",
     "es": "La facultad de la mente es tanto una facultad como la facultad de la mente. Las facultades restantes no son la facultad de la mente."
   },
   {
@@ -7586,8 +7586,8 @@
     "paranum": null,
     "pali": "(Kha) indriyā satindriyanti?",
     "en": "(b) Are faculties the mindfulness faculty?",
-    "pt": "(b) As faculdades são a faculdade da atenção plena?",
-    "es": "¿Son las facultades la facultad de la atención plena?"
+    "pt": "(b) As faculdades são a faculdade da sati?",
+    "es": "¿Son las facultades la facultad de la sati?"
   },
   {
     "id": 2254,
@@ -7595,8 +7595,8 @@
     "paranum": null,
     "pali": "Satindriyaṃ indriyañceva satindriyañca. Avasesā indriyā na satindriyaṃ.",
     "en": "The mindfulness faculty is a faculty and it is the mindfulness faculty. The remaining faculties are not the mindfulness faculty.",
-    "pt": "A faculdade da atenção plena é tanto faculdade quanto faculdade da atenção plena. As faculdades restantes não são a faculdade da atenção plena.",
-    "es": "La facultad de la atención plena es tanto una facultad como la facultad de la atención plena. Las facultades restantes no son la facultad de la atención plena."
+    "pt": "A faculdade da sati é tanto faculdade quanto faculdade da sati. As faculdades restantes não são a faculdade da sati.",
+    "es": "La facultad de la sati es tanto una facultad como la facultad de la sati. Las facultades restantes no son la facultad de la sati."
   },
   {
     "id": 2255,
@@ -7613,8 +7613,8 @@
     "paranum": null,
     "pali": "(Kha) indriyā samādhindriyanti?",
     "en": "(b) Are faculties the concentration faculty?",
-    "pt": "(b) As faculdades são a faculdade da concentração?",
-    "es": "¿Son las facultades la facultad de la concentración?"
+    "pt": "(b) As faculdades são a faculdade do samādhi?",
+    "es": "¿Son las facultades la facultad del samādhi?"
   },
   {
     "id": 2257,
@@ -7622,8 +7622,8 @@
     "paranum": null,
     "pali": "Samādhindriyaṃ indriyañceva samādhindriyañca. Avasesā indriyā na samādhindriyaṃ.",
     "en": "The concentration faculty is a faculty and it is the concentration faculty. The remaining faculties are not the concentration faculty.",
-    "pt": "A faculdade da concentração é tanto faculdade quanto faculdade da concentração. As faculdades restantes não são a faculdade da concentração.",
-    "es": "La facultad de la concentración es tanto una facultad como la facultad de la concentración. Las facultades restantes no son la facultad de la concentración."
+    "pt": "A faculdade do samādhi é tanto faculdade quanto faculdade do samādhi. As faculdades restantes não são a faculdade do samādhi.",
+    "es": "La facultad del samādhi es tanto una facultad como la facultad del samādhi. Las facultades restantes no son la facultad del samādhi."
   },
   {
     "id": 2258,
@@ -7640,8 +7640,8 @@
     "paranum": null,
     "pali": "(Kha) indriyā paññindriyanti?",
     "en": "(b) Are faculties the wisdom faculty?",
-    "pt": "(b) As faculdades são a faculdade da sabedoria?",
-    "es": "¿Son las facultades la facultad de la sabiduría?"
+    "pt": "(b) As faculdades são a faculdade da paññā?",
+    "es": "¿Son las facultades la facultad de la paññā?"
   },
   {
     "id": 2260,
@@ -7649,8 +7649,8 @@
     "paranum": null,
     "pali": "Paññindriyaṃ indriyañceva paññindriyañca. Avasesā indriyā na paññindriyaṃ.",
     "en": "The wisdom faculty is a faculty and it is the wisdom faculty. The remaining faculties are not the wisdom faculty.",
-    "pt": "A faculdade da sabedoria é tanto uma faculdade quanto a faculdade da sabedoria. As faculdades restantes não são a faculdade da sabedoria.",
-    "es": "La facultad de la sabiduría es tanto una facultad como la facultad de la sabiduría. Las facultades restantes no son la facultad de la sabiduría."
+    "pt": "A faculdade da paññā é tanto uma faculdade quanto a faculdade da paññā. As faculdades restantes não são a faculdade da paññā.",
+    "es": "La facultad de la paññā es tanto una facultad como la facultad de la paññā. Las facultades restantes no son la facultad de la paññā."
   },
   {
     "id": 2261,
@@ -8000,8 +8000,8 @@
     "paranum": "147",
     "pali": "(Ka) mano indriyanti? Āmantā.",
     "en": "147. (a) Is the mind a faculty? Yes.",
-    "pt": "147. (a) A mente é uma faculdade? Sim.",
-    "es": "147. (a) ¿Es la mente una facultad? Sí."
+    "pt": "147. (a) O manas é uma faculdade? Sim.",
+    "es": "147. (a) ¿Es el manas una facultad? Sí."
   },
   {
     "id": 2300,
@@ -8027,8 +8027,8 @@
     "paranum": null,
     "pali": "(Ka) mano indriyanti? Āmantā.",
     "en": "(a) Is the mind a faculty? Yes.",
-    "pt": "(a) A mente é uma faculdade? Sim.",
-    "es": "(a) ¿Es la mente una facultad? Sí."
+    "pt": "(a) O manas é uma faculdade? Sim.",
+    "es": "(a) ¿Es el manas una facultad? Sí."
   },
   {
     "id": 2303,
@@ -8054,7 +8054,7 @@
     "paranum": "148",
     "pali": "(Ka) itthī indriyanti? No.",
     "en": "148. (a) Is femininity a faculty? No.",
-    "pt": "148. (a) mulhendo é uma faculdade? Não.",
+    "pt": "148. (a) A mulher é uma faculdade? Não.",
     "es": "148. (A) ¿Es lo femenino una facultad? No."
   },
   {
@@ -8081,7 +8081,7 @@
     "paranum": null,
     "pali": "(Ka) itthī indriyanti? No.",
     "en": "(a) Is woman a faculty? No.",
-    "pt": "(a) mulhendo é uma faculdade? Não.",
+    "pt": "(a) A mulher é uma faculdade? Não.",
     "es": "(A) ¿Es lo femenino una facultad? No."
   },
   {
@@ -8387,8 +8387,8 @@
     "paranum": "158",
     "pali": "Sati indriyanti? Āmantā …pe….",
     "en": "156. Is mindfulness a faculty? Yes. …pe….",
-    "pt": "158. A atenção plena é uma faculdade? Sim...pe...",
-    "es": "158.  ¿Es la atención plena una facultad? Sí... etc."
+    "pt": "158. A sati é uma faculdade? Sim...pe...",
+    "es": "158.  ¿Es la sati una facultad? Sí... etc."
   },
   {
     "id": 2343,
@@ -8396,8 +8396,8 @@
     "paranum": "159",
     "pali": "Samādhi indriyanti? Āmantā …pe….",
     "en": "157. Is concentration a faculty? Yes. …pe….",
-    "pt": "159. A concentração é uma faculdade? Sim...pe...",
-    "es": "159.  ¿Es la concentración una facultad? Sí... etc."
+    "pt": "159. O samādhi é uma faculdade? Sim...pe...",
+    "es": "159.  ¿Es el samādhi una facultad? Sí... etc."
   },
   {
     "id": 2344,
@@ -8405,8 +8405,8 @@
     "paranum": "160",
     "pali": "Paññā indriyanti? Āmantā …pe….",
     "en": "158. Is wisdom a faculty? Yes. …pe….",
-    "pt": "160. A sabedoria é uma faculdade? Sim...pe...",
-    "es": "160.  ¿Es la sabiduría una facultad? Sí... etc."
+    "pt": "160. A paññā é uma faculdade? Sim...pe...",
+    "es": "160.  ¿Es la paññā una facultad? Sí... etc."
   },
   {
     "id": 2345,

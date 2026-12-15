@@ -1,6 +1,7 @@
-import { t } from "./i18n.js?v=36b7ca77";
-import { settings } from "./state.js?v=36b7ca77";
-import { DOSSIERS } from "./dossier.js?v=36b7ca77";
+import { t } from "./i18n.js?v=82bceae5";
+import { settings } from "./state.js?v=82bceae5";
+import { DOSSIERS } from "./dossier.js?v=82bceae5";
+import { makeActivatable } from "./a11y.js?v=82bceae5";
 const GROUP_ORDER = ["abhidhamma", "outros", "visuddhimagga", "comentarios"];
 export function renderTree(manifest, container, onSelect, onSelectDossier) {
     container.innerHTML = "";
@@ -15,8 +16,14 @@ export function renderTree(manifest, container, onSelect, onSelectDossier) {
         groupTitle.textContent = t(`groupTitle_${group}`, settings.uiLang);
         groupLi.appendChild(groupTitle);
         const workUl = document.createElement("ul");
-        for (const work of works) {
-            workUl.appendChild(buildWorkNode(work, onSelect));
+        if (group === "comentarios") {
+            for (const li of buildCommentaryNodes(works, onSelect))
+                workUl.appendChild(li);
+        }
+        else {
+            for (const work of works) {
+                workUl.appendChild(buildWorkNode(work, onSelect));
+            }
         }
         groupLi.appendChild(workUl);
         root.appendChild(groupLi);
@@ -32,6 +39,7 @@ export function renderTree(manifest, container, onSelect, onSelectDossier) {
             const li = document.createElement("li");
             const leaf = document.createElement("div");
             leaf.className = "node-label leaf dossier-leaf";
+            makeActivatable(leaf);
             leaf.dataset.dossierId = dossier.id;
             leaf.textContent = dossier.title;
             leaf.addEventListener("click", () => onSelectDossier(dossier.id));
@@ -43,10 +51,65 @@ export function renderTree(manifest, container, onSelect, onSelectDossier) {
     }
     container.appendChild(root);
 }
+const EMPHASIS_ORDER = ["vipassana", "abhidhamma"];
+function buildCommentaryNodes(works, onSelect) {
+    const authors = [];
+    for (const w of works) {
+        if (w.author && !authors.includes(w.author))
+            authors.push(w.author);
+    }
+    const nodes = [];
+    for (const author of authors) {
+        const authorWorks = works.filter((w) => w.author === author);
+        const children = [];
+        for (const emphasis of EMPHASIS_ORDER) {
+            const subset = authorWorks.filter((w) => w.emphasis === emphasis);
+            if (!subset.length)
+                continue;
+            children.push(buildCollapsibleNode(t(`emphasis_${emphasis}`, settings.uiLang), subset.map((w) => buildWorkNode(w, onSelect))));
+        }
+        for (const w of authorWorks) {
+            if (!w.emphasis)
+                children.push(buildWorkNode(w, onSelect));
+        }
+        nodes.push(buildCollapsibleNode(author, children));
+    }
+    for (const w of works) {
+        if (!w.author)
+            nodes.push(buildWorkNode(w, onSelect));
+    }
+    return nodes;
+}
+function buildCollapsibleNode(title, children) {
+    const li = document.createElement("li");
+    const label = document.createElement("div");
+    label.className = "node-label";
+    makeActivatable(label);
+    const caret = document.createElement("span");
+    caret.className = "caret";
+    caret.textContent = "▸";
+    label.appendChild(caret);
+    const text = document.createElement("span");
+    text.textContent = title;
+    label.appendChild(text);
+    const childUl = document.createElement("ul");
+    childUl.style.display = "none";
+    for (const child of children)
+        childUl.appendChild(child);
+    label.addEventListener("click", () => {
+        const open = childUl.style.display !== "none";
+        childUl.style.display = open ? "none" : "block";
+        caret.classList.toggle("open", !open);
+    });
+    li.appendChild(label);
+    li.appendChild(childUl);
+    return li;
+}
 function buildWorkNode(work, onSelect) {
     const li = document.createElement("li");
     const label = document.createElement("div");
     label.className = "node-label";
+    makeActivatable(label);
     const caret = document.createElement("span");
     caret.className = "caret";
     caret.textContent = "▸";
@@ -64,6 +127,7 @@ function buildWorkNode(work, onSelect) {
         const partLi = document.createElement("li");
         const partLabel = document.createElement("div");
         partLabel.className = "node-label leaf";
+        makeActivatable(partLabel);
         partLabel.dataset.workId = work.id;
         partLabel.dataset.partKey = partKey;
         partLabel.textContent = t(`part_${partKey}`, settings.uiLang) || part.label;

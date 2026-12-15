@@ -1,17 +1,16 @@
-import { settings } from "../state.js?v=36b7ca77";
-import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, PHALANX_MAPS, } from "./data.js?v=36b7ca77";
-import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=36b7ca77";
-import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=36b7ca77";
-import { buildReverseChoices, computeChapterScopeProgress, computeMnemonicProgressSummary, computePhalanxMapProgress, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getPhalanxMapById, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, pickNextBinaryChallenge, pickNextPeriodicChallenge, pickNextPhalanxSlot, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=36b7ca77";
-import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=36b7ca77";
+import { settings } from "../state.js?v=82bceae5";
+import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, } from "./data.js?v=82bceae5";
+import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=82bceae5";
+import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=82bceae5";
+import { buildReverseChoices, computeChapterScopeProgress, computeMnemonicProgressSummary, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, pickNextBinaryChallenge, pickNextPeriodicChallenge, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=82bceae5";
+import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=82bceae5";
 const LAB_STRINGS = {
     pt: {
-        title: "🧮 Laboratório Mnêmico do Abhidhammatthasaṅgaha",
-        subtitle: "1. Descompactação N-ária (9 Capítulos · 89/121) · 2. Tabela Periódica (72 Sabhāva + 10 Anipphanna = 82) · 3. Ábaco Tátil nas Falanges",
+        title: "🧮 Abhi-Saṅgaha Mnemonic Lab",
+        subtitle: "1. Descompactação N-ária (9 Capítulos · 89/121) · 2. Tabela Periódica (72 Sabhāva + 10 Anipphanna = 82)",
         memoryAidNotice: "Isto não é o Abhidhamma em si, mas apenas um auxílio de memorização.",
         binAidNotice: "Auxílio de memorização (não o Abhidhamma em si): matrizes combinatórias para reconstruir as 89/121 Cittas e os 9 Capítulos.",
         perAidNotice: "Auxílio de memorização (não o Abhidhamma em si): atlas visual das 82 realidades (72 Sabhāva + 10 Anipphanna) e síntese do Saṅgaha-naya.",
-        phaAidNotice: "Auxílio de memorização (não o Abhidhamma em si): ábaco espacial nas falanges para recordar listas canônicas em ordem.",
         streak: "Sequência",
         bestStreak: "Recorde",
         mastered: "Dominados",
@@ -19,15 +18,14 @@ const LAB_STRINGS = {
         rigorLevel: "Nível de Rigor:",
         lvl1: "1 · Guiado (Fórmulas & Pistas)",
         lvl2: "2 · Canônico (Tradução ↔ Estrutura)",
-        lvl3: "3 · Rigor Pāli (Sem Dicas / Mão Cega)",
+        lvl3: "3 · Rigor Pāli (Sem Dicas)",
         tabBinary: "⚡ 1. Descompactador N-ário (Nava Paricchedā · 89/121)",
         tabPeriodic: "🧪 2. Tabela Periódica (72 / 82 Realidades)",
-        tabPhalanx: "🖐 3. Ábaco das Falanges (5 Mapas)",
         binModeExplore: "🔬 Explorador de Matrizes & Gerador",
         binModeChallenge: "🎯 Desafio: Decodificador N-ário",
         binFamilyLabel: "Família Geradora (Matriz):",
         binJatiLabel: "Natureza (Jāti ×3):",
-        binBit1Label: "Bit 1 — Sensação (Vedanā):",
+        binBit1Label: "Bit 1 — Vedanā:",
         binBit2Label: "Bit 2 — Conexão Cognitiva:",
         binBit3Label: "Bit 3 — Instigação (Saṅkhāra):",
         binJhanaLabel: "Escada dos 5 Jhānas (Subtração de Fatores):",
@@ -49,7 +47,7 @@ const LAB_STRINGS = {
         binJhanaLokuttaraLabel: "Fatores dos 5 Jhānas em Lokuttara (Vitthāra):",
         binRelBhumi: "Plano (Bhūmi)",
         binRelJati: "Natureza (Jāti)",
-        binRelVedana: "Sensação (Vedanā)",
+        binRelVedana: "Vedanā",
         binRelHetu: "Raízes (Hetu)",
         binRelKicca: "Função (Kicca)",
         binRelDvara: "Porta (Dvāra)",
@@ -62,56 +60,35 @@ const LAB_STRINGS = {
         perFilterAll: "Todas as 82 (72 Sabhāva + 10 Anipphanna)",
         perFilterCitta: "1 Citta",
         perFilterNeutral: "13 Cetasikas Neutros (7+6)",
-        perFilterAkusala: "14 Cetasikas Insalubres (4+3+4+2+1)",
+        perFilterAkusala: "14 Cetasikas Akusala (4+3+4+2+1)",
         perFilterSobhana: "25 Cetasikas Belos (19+3+2+1)",
         perFilterRupa: "18 Nipphanna-Rūpas Concretos (Octeto ★)",
         perFilterAnipphanna: "10 Anipphanna-Rūpas Não-Concretos (1+2+3+4)",
         perFilterNibbana: "1 Nibbāna",
         perWhy72Title: "Por que 72 Realidades (Sabhāva-dhammas) e 82 Subdivisões Totais? (AS VI.2–5 / VII.41)",
         perWhy72Body: "1 Citta (#1) + 52 Cetasikas (#2–#53) + 18 Nipphanna-Rūpas concretos (#54–#71) + 1 Nibbāna (#72) = 72 realidades com natureza própria (sabhāva-dhammas / vatthu-dhammas). Somando os 10 Anipphanna-rūpas (#73–#82: 1 espaço delimitante [Pariccheda] + 2 intimações [Viññatti] + 3 mutabilidades [Vikāra] + 4 fases temporais [Lakkhaṇa]), completam-se todas as 82 subdivisões dos 4 Paramatthas (1 + 52 + 28 + 1 = 82)!",
-        perTargetTitle: "Sintetize os Cetasikas desta Citta (Saṅgaha-naya):",
+        perTargetTitle: "Sintetize os Cetasikas deste Citta (Saṅgaha-naya):",
         perMacroBlocks: "Atalhos de Blocos Químicos (Liga/Desliga família inteira):",
         perBlockUniv7: "+7 Universais (Sabbacitta)",
         perBlockPak6: "+6 Particulares (Pakiṇṇaka)",
-        perBlockAkuUniv4: "+4 Insalubres Universais (Moha-catukka)",
+        perBlockAkuUniv4: "+4 Akusala Universais (Moha-catukka)",
         perBlockSobUniv19: "+19 Belos Universais (Sobhana)",
         perBlockVirati3: "+3 Abstinências (Virati)",
         perClearMix: "🗑 Limpar Mistura",
         perFillFixedHint: "💡 Revelar Base Fixa",
         perVerifyMix: "⚗️ Validar Síntese (Saṅgaha-naya)",
-        perNextChallenge: "Próxima Citta →",
+        perNextChallenge: "Próximo Citta →",
         perActiveCount: "Cetasikas na mistura:",
         perCollisionsTitle: "⚠️ Detector de Curto-Circuito Ontológico (Leis de Exclusão do Cap. 2):",
-        perNoCollisions: "✓ Nenhuma colisão ontológica entre os fatores selecionados.",
-        perSuccessFixed: "✅ Síntese Perfeita (Núcleo Fixo / Niyata)! Todos os fatores obrigatórios estão presentes sem nenhuma colisão.",
-        perSuccessFull: "✅ Síntese Perfeita (Saṅgaha-naya Completo)! Todos os fatores fixos e ocasionais desta Citta foram reunidos.",
-        perMissingFixed: "Faltam fatores obrigatórios (fixos):",
-        perExtraForbidden: "Fatores incompatíveis com esta Citta:",
-        perOptionalNote: "Nota Canônica (Aniyata / Ekekavavasena): Esta Citta admite fatores ocasionais (como Issā/Macchariya/Kukkucca, Karuṇā/Muditā ou as 3 Viratis no plano sensual) que entram no total do Saṅgaha-naya, mas só surgem um de cada vez num único instante mental!",
-        phaMapSelectLabel: "Mapa Canônico nas Falanges:",
-        phaModeOpen: "👁 Mapa Aberto (Estudo Tátil)",
-        phaModeBlind: "🎯 Mão Cega (Desafio Espacial)",
-        phaModeSequence: "🔢 Percurso Sequencial (1 → N)",
-        phaLeftHand: "🤚 Mão Esquerda",
-        phaRightHand: "✋ Mão Direita",
-        phaFingerIndex: "Indicador",
-        phaFingerMiddle: "Médio",
-        phaFingerRing: "Anelar",
-        phaFingerLittle: "Mindinho",
-        phaJointCrease: "Dobra",
-        phaJointBase: "1ª (Base)",
-        phaJointMiddle: "2ª (Meio)",
-        phaJointTip: "3ª (Ponta)",
-        phaPromptFind: "Toque na falange exata onde mora:",
-        phaPromptSeq: "Toque na próxima falange da sequência canônica:",
-        phaTapHint: "Toque em qualquer falange (ou use os números/setas) para ver sua âncora mnêmica.",
-        phaCorrectTap: "✅ Memória Espacial Exata!",
-        phaWrongTap: "❌ Posição incorreta. Veja a falange destacada em dourado:",
-        phaSeqComplete: "🎉 Percurso completo! Você percorreu todas as falanges na ordem canônica exata.",
-        phaRestartSeq: "🔄 Reiniciar Percurso",
+        perNoCollisions: "✓ Nenhuma colisão ontológica entre os cetasikas selecionados.",
+        perSuccessFixed: "✅ Síntese Perfeita (Núcleo Fixo / Niyata)! Todos os cetasikas obrigatórios estão presentes sem nenhuma colisão.",
+        perSuccessFull: "✅ Síntese Perfeita (Saṅgaha-naya Completo)! Todos os cetasikas fixos e ocasionais deste Citta foram reunidos.",
+        perMissingFixed: "Faltam cetasikas obrigatórios (fixos):",
+        perExtraForbidden: "Cetasikas incompatíveis com este Citta:",
+        perOptionalNote: "Nota Canônica (Aniyata / Ekekavavasena): Este Citta admite cetasikas ocasionais (como Issā/Macchariya/Kukkucca, Karuṇā/Muditā ou as 3 Viratis no plano sensual) que entram no total do Saṅgaha-naya, mas só surgem um de cada vez num único instante mental!",
         targetLabel: "Alvo:",
         currentLabel: "Atual:",
-        jatiKusala: "1 · Kusala (Salubre)",
+        jatiKusala: "1 · Kusala",
         jatiVipaka: "2 · Vipāka (Resultante)",
         jatiKiriya: "3 · Kiriya (Funcional)",
         dosaFixedNote: "(Vedanā = Domanassa · Conexão = Paṭigha fixos)",
@@ -128,7 +105,6 @@ const LAB_STRINGS = {
         valenceLabel: "Sampayoga / Valência:",
         fixedCoreLabel: "Base Fixa:",
         totalSangahaLabel: "Total Saṅgaha:",
-        anchorLabel: "Âncora Mnêmica:",
         vaultPillLabel: "Cofre Local",
         vaultPillTitle: "Respostas salvas em 4 camadas locais (localStorage, IndexedDB, Cache Storage e OPFS)",
         binScopeLabel: "Filtrar Família do Desafio:",
@@ -163,7 +139,6 @@ const LAB_STRINGS = {
         globalProgressLabel: "Progresso Global do Laboratório",
         pillarShortNary: "Decodificador N-ário",
         pillarShortAlchemy: "Alquimia",
-        pillarShortPhalanx: "Falanges",
         naryGlobalProgressLabel: "Avanço Global — Decodificador N-ário (9 Capítulos)",
         naryChaptersCompleted: (done, total) => `${done}/${total} capítulos concluídos`,
         naryChapterProgressLabel: (ch) => `Avanço do Cap. ${ch}`,
@@ -171,8 +146,6 @@ const LAB_STRINGS = {
         naryGlobalShortLabel: "Global (9 Cap.)",
         naryChallengesMastered: (mastered, total) => `${mastered} de ${total} desafios dominados`,
         perAlchemyProgressLabel: "Avanço da Alquimia (Saṅgaha-naya)",
-        phaMapProgressLabel: "Avanço deste Mapa",
-        phaAllMapsProgressLabel: "Global dos 5 Mapas",
         sealEasy: "Fácil",
         sealMedium: "Médio",
         sealHard: "Difícil",
@@ -196,12 +169,11 @@ const LAB_STRINGS = {
         srsReviewBadge: "🔁 Revisão Adaptativa",
     },
     en: {
-        title: "🧮 Abhidhammatthasaṅgaha Mnemonic Lab",
-        subtitle: "1. N-ary Decompression (9 Chapters · 89/121) · 2. Periodic Table (72 Sabhāva + 10 Anipphanna = 82) · 3. Phalanx Tactile Abacus",
+        title: "🧮 Abhi-Saṅgaha Mnemonic Lab",
+        subtitle: "1. N-ary Decompression (9 Chapters · 89/121) · 2. Periodic Table (72 Sabhāva + 10 Anipphanna = 82)",
         memoryAidNotice: "This is not the Abhidhamma itself, but memory aids only.",
         binAidNotice: "Memory aid only (not the Abhidhamma itself): combinatorial matrices to reconstruct all 89/121 Cittas and all 9 Chapters.",
         perAidNotice: "Memory aid only (not the Abhidhamma itself): visual atlas of the 82 realities (72 Sabhāva + 10 Anipphanna) and Saṅgaha-naya synthesis.",
-        phaAidNotice: "Memory aid only (not the Abhidhamma itself): finger-phalanx spatial abacus for recalling canonical lists in order.",
         streak: "Streak",
         bestStreak: "Best",
         mastered: "Mastered",
@@ -209,10 +181,9 @@ const LAB_STRINGS = {
         rigorLevel: "Rigor Level:",
         lvl1: "1 · Guided (Formulas & Cues)",
         lvl2: "2 · Canonical (Translation ↔ Structure)",
-        lvl3: "3 · Pāli Rigor (No Hints / Blind Hand)",
+        lvl3: "3 · Pāli Rigor (No Hints)",
         tabBinary: "⚡ 1. N-ary Decompressor (Nava Paricchedā · 89/121)",
         tabPeriodic: "🧪 2. Periodic Table (72 / 82 Realities)",
-        tabPhalanx: "🖐 3. Phalanx Abacus (5 Maps)",
         binModeExplore: "🔬 Matrix Explorer & Live Generator",
         binModeChallenge: "🎯 Challenge: N-ary Decoder",
         binFamilyLabel: "Generator Family (Matrix):",
@@ -278,27 +249,6 @@ const LAB_STRINGS = {
         perMissingFixed: "Missing mandatory (fixed) factors:",
         perExtraForbidden: "Factors incompatible with this Citta:",
         perOptionalNote: "Canonical Note (Aniyata / Ekekavavasena): This Citta admits occasional factors (such as Issā/Macchariya/Kukkucca, Karuṇā/Muditā, or the 3 Viratis in the sense sphere) counted in the Saṅgaha-naya total, though they arise only one at a time in any single mental moment!",
-        phaMapSelectLabel: "Canonical Phalanx Map:",
-        phaModeOpen: "👁 Open Map (Tactile Study)",
-        phaModeBlind: "🎯 Blind Hand (Spatial Recall)",
-        phaModeSequence: "🔢 Sequential Path (1 → N)",
-        phaLeftHand: "🤚 Left Hand",
-        phaRightHand: "✋ Right Hand",
-        phaFingerIndex: "Index",
-        phaFingerMiddle: "Middle",
-        phaFingerRing: "Ring",
-        phaFingerLittle: "Little",
-        phaJointCrease: "Crease",
-        phaJointBase: "1st (Base)",
-        phaJointMiddle: "2nd (Mid)",
-        phaJointTip: "3rd (Tip)",
-        phaPromptFind: "Tap the exact phalanx where this resides:",
-        phaPromptSeq: "Tap the next phalanx in the canonical sequence:",
-        phaTapHint: "Tap any phalanx to inspect its mnemonic anchor and canonical formula.",
-        phaCorrectTap: "✅ Exact Spatial Memory!",
-        phaWrongTap: "❌ Incorrect joint. See the phalanx highlighted in gold:",
-        phaSeqComplete: "🎉 Full path completed! You traversed all phalanges in exact canonical order.",
-        phaRestartSeq: "🔄 Restart Path",
         targetLabel: "Target:",
         currentLabel: "Current:",
         jatiKusala: "1 · Kusala (Wholesome)",
@@ -318,7 +268,6 @@ const LAB_STRINGS = {
         valenceLabel: "Sampayoga / Valence:",
         fixedCoreLabel: "Fixed Core:",
         totalSangahaLabel: "Total Saṅgaha:",
-        anchorLabel: "Mnemonic Anchor:",
         vaultPillLabel: "Offline Vault",
         vaultPillTitle: "Answers cached across 4 layers (localStorage, IndexedDB, Cache Storage & OPFS)",
         binScopeLabel: "Filter Challenge Family:",
@@ -353,7 +302,6 @@ const LAB_STRINGS = {
         globalProgressLabel: "Global Lab Progress",
         pillarShortNary: "N-ary Decoder",
         pillarShortAlchemy: "Alchemy",
-        pillarShortPhalanx: "Phalanges",
         naryGlobalProgressLabel: "Global Progress — N-ary Decoder (9 Chapters)",
         naryChaptersCompleted: (done, total) => `${done}/${total} chapters completed`,
         naryChapterProgressLabel: (ch) => `Ch. ${ch} Progress`,
@@ -361,8 +309,6 @@ const LAB_STRINGS = {
         naryGlobalShortLabel: "Global (9 Ch.)",
         naryChallengesMastered: (mastered, total) => `${mastered} of ${total} challenges mastered`,
         perAlchemyProgressLabel: "Alchemy Progress (Saṅgaha-naya)",
-        phaMapProgressLabel: "Current Map Progress",
-        phaAllMapsProgressLabel: "All 5 Maps Global",
         sealEasy: "Easy",
         sealMedium: "Medium",
         sealHard: "Hard",
@@ -386,12 +332,11 @@ const LAB_STRINGS = {
         srsReviewBadge: "🔁 Adaptive Review",
     },
     es: {
-        title: "🧮 Laboratorio Mnemónico del Abhidhammatthasaṅgaha",
-        subtitle: "1. Descompresión N-aria (9 Capítulos · 89/121) · 2. Tabla Periódica (72 Sabhāva + 10 Anipphanna = 82) · 3. Ábaco Táctil en las Falanges",
+        title: "🧮 Abhi-Saṅgaha Mnemonic Lab",
+        subtitle: "1. Descompresión N-aria (9 Capítulos · 89/121) · 2. Tabla Periódica (72 Sabhāva + 10 Anipphanna = 82)",
         memoryAidNotice: "Esto no es el Abhidhamma en sí, sino solo una ayuda de memorización.",
-        binAidNotice: "Solo ayuda de memorización (no el Abhidhamma en sí): matrices combinatorias para reconstruir las 89/121 Cittas y los 9 Capítulos.",
+        binAidNotice: "Solo ayuda de memorización (no el Abhidhamma en sí): matrices combinatorias para reconstruir los 89/121 Cittas y los 9 Capítulos.",
         perAidNotice: "Solo ayuda de memorización (no el Abhidhamma en sí): atlas visual de las 82 realidades (72 Sabhāva + 10 Anipphanna) y síntesis del Saṅgaha-naya.",
-        phaAidNotice: "Solo ayuda de memorización (no el Abhidhamma en sí): ábaco espacial en las falanges para recordar listas canónicas en orden.",
         streak: "Racha",
         bestStreak: "Récord",
         mastered: "Dominados",
@@ -399,21 +344,20 @@ const LAB_STRINGS = {
         rigorLevel: "Nivel de Rigor:",
         lvl1: "1 · Guiado (Fórmulas y Pistas)",
         lvl2: "2 · Canónico (Traducción ↔ Estructura)",
-        lvl3: "3 · Rigor Pāli (Sin Pistas / Mano Ciega)",
+        lvl3: "3 · Rigor Pāli (Sin Pistas)",
         tabBinary: "⚡ 1. Descompresor N-ario (Nava Paricchedā · 89/121)",
         tabPeriodic: "🧪 2. Tabla Periódica (72 / 82 Realidades)",
-        tabPhalanx: "🖐 3. Ábaco de Falanges (5 Mapas)",
         binModeExplore: "🔬 Explorador de Matrices y Generador",
         binModeChallenge: "🎯 Desafío: Decodificador N-ario",
         binFamilyLabel: "Familia Generadora (Matriz):",
         binJatiLabel: "Naturaleza (Jāti ×3):",
-        binBit1Label: "Bit 1 — Sensación (Vedanā):",
+        binBit1Label: "Bit 1 — Vedanā:",
         binBit2Label: "Bit 2 — Conexión Cognitiva:",
         binBit3Label: "Bit 3 — Instigación (Saṅkhāra):",
         binJhanaLabel: "Escalera de los 5 Jhānas (Sustracción de Factores):",
         binArupaLabel: "4 Bases Inmateriales (Arūpa — 5.º Jhāna):",
         binMaggaLabel: "4 Grados Supramundanos (Lokuttara):",
-        binSynthesizedTitle: "Citta Generada por los Interruptores Actuales:",
+        binSynthesizedTitle: "Citta Generado por los Interruptores Actuales:",
         binChallengeTitle: "Misión de Codificación Combinatoria:",
         binVerifyBtn: "⚡ Verificar Codificación",
         binNextBtn: "Siguiente Desafío →",
@@ -424,36 +368,36 @@ const LAB_STRINGS = {
         binEquationBoxTitle: "Ecuación de Descompresión Canónica (54 + 15 + 12 + 8 [40] = 89 [121]):",
         binMode121Label: "Modo: 121 Cittas (Vitthāra · 40 Lokuttara)",
         binMode89Label: "Modo: 89 Cittas (Saṅkhepa · 8 Lokuttara)",
-        binScopeAll121: "🌐 Todas 121 (Vitthāra)",
-        binScopeAll89: "🌐 Todas 89 (Saṅkhepa)",
+        binScopeAll121: "🌐 Todos los 121 (Vitthāra)",
+        binScopeAll89: "🌐 Todos los 89 (Saṅkhepa)",
         binJhanaLokuttaraLabel: "Factores de los 5 Jhānas en Lokuttara (Vitthāra):",
         binRelBhumi: "Plano (Bhūmi)",
         binRelJati: "Naturaleza (Jāti)",
-        binRelVedana: "Sensación (Vedanā)",
+        binRelVedana: "Vedanā",
         binRelHetu: "Raíces (Hetu)",
         binRelKicca: "Función (Kicca)",
         binRelDvara: "Puerta (Dvāra)",
         binRelArammana: "Objeto (Ālambaṇa)",
         binRelVatthu: "Base Física (Vatthu)",
         binRelEradication: "Erradicación Canónica (Samuccheda)",
-        binRelSangaha: "Factores Mentales (Saṅgaha)",
+        binRelSangaha: "Cetasikas (Saṅgaha)",
         perModeAtlas: "🗺 Atlas Interactivo de las 82 Realidades (72 Sabhāva + 10 Anipphanna)",
         perModeAlchemy: "⚗️ Juego: Alquimia del Saṅgaha-naya y Colisiones",
         perFilterAll: "Todas las 82 (72 Sabhāva + 10 Anipphanna)",
         perFilterCitta: "1 Citta",
         perFilterNeutral: "13 Cetasikas Neutros (7+6)",
-        perFilterAkusala: "14 Cetasikas Insaludables (4+3+4+2+1)",
+        perFilterAkusala: "14 Cetasikas Akusala (4+3+4+2+1)",
         perFilterSobhana: "25 Cetasikas Bellos (19+3+2+1)",
         perFilterRupa: "18 Nipphanna-Rūpas Concretos (Octeto ★)",
         perFilterAnipphanna: "10 Anipphanna-Rūpas No Concretos (1+2+3+4)",
         perFilterNibbana: "1 Nibbāna",
         perWhy72Title: "¿Por qué 72 Realidades (Sabhāva-dhammas) y 82 Subdivisiones Totales? (AS VI.2–5 / VII.41)",
         perWhy72Body: "1 Citta (#1) + 52 Cetasikas (#2–#53) + 18 Nipphanna-Rūpas concretos (#54–#71) + 1 Nibbāna (#72) = 72 realidades con naturaleza propia (sabhāva-dhammas / vatthu-dhammas). Sumando los 10 Anipphanna-rūpas (#73–#82: 1 espacio delimitante [Pariccheda] + 2 intimaciones [Viññatti] + 3 mutabilidades [Vikāra] + 4 fases temporales [Lakkhaṇa]), se completan todas las 82 subdivisiones de los 4 Paramatthas (1 + 52 + 28 + 1 = 82)!",
-        perTargetTitle: "Sintetiza los Cetasikas de esta Citta (Saṅgaha-naya):",
+        perTargetTitle: "Sintetiza los Cetasikas de este Citta (Saṅgaha-naya):",
         perMacroBlocks: "Atajos de Bloques Químicos (Activa/Desactiva familia entera):",
         perBlockUniv7: "+7 Universales (Sabbacitta)",
         perBlockPak6: "+6 Particulares (Pakiṇṇaka)",
-        perBlockAkuUniv4: "+4 Insaludables Universales (Moha-catukka)",
+        perBlockAkuUniv4: "+4 Akusala Universales (Moha-catukka)",
         perBlockSobUniv19: "+19 Bellos Universales (Sobhana)",
         perBlockVirati3: "+3 Abstinencias (Virati)",
         perClearMix: "🗑 Limpiar Mezcla",
@@ -464,34 +408,13 @@ const LAB_STRINGS = {
         perCollisionsTitle: "⚠️ Detector de Cortocircuito Ontológico (Leyes de Exclusión del Cap. 2):",
         perNoCollisions: "✓ Ninguna colisión ontológica entre los factores seleccionados.",
         perSuccessFixed: "✅ ¡Síntesis Perfecta (Núcleo Fijo / Niyata)! Todos los factores obligatorios están presentes sin colisiones.",
-        perSuccessFull: "✅ ¡Síntesis Perfecta (Saṅgaha-naya Completo)! Todos los factores fijos y ocasionales de esta Citta fueron reunidos.",
+        perSuccessFull: "✅ ¡Síntesis Perfecta (Saṅgaha-naya Completo)! Todos los factores fijos y ocasionales de este Citta fueron reunidos.",
         perMissingFixed: "Faltan factores obligatorios (fijos):",
-        perExtraForbidden: "Factores incompatibles con esta Citta:",
-        perOptionalNote: "Nota Canónica (Aniyata / Ekekavavasena): Esta Citta admite factores ocasionales (como Issā/Macchariya/Kukkucca, Karuṇā/Muditā o las 3 Viratis en el plano sensorial) que entran en el total del Saṅgaha-naya, ¡pero solo surgen uno a la vez en un único instante mental!",
-        phaMapSelectLabel: "Mapa Canónico en las Falanges:",
-        phaModeOpen: "👁 Mapa Abierto (Estudio Táctil)",
-        phaModeBlind: "🎯 Mano Ciega (Desafío Espacial)",
-        phaModeSequence: "🔢 Recorrido Secuencial (1 → N)",
-        phaLeftHand: "🤚 Mano Izquierda",
-        phaRightHand: "✋ Mano Derecha",
-        phaFingerIndex: "Índice",
-        phaFingerMiddle: "Medio",
-        phaFingerRing: "Anular",
-        phaFingerLittle: "Meñique",
-        phaJointCrease: "Pliegue",
-        phaJointBase: "1.ª (Base)",
-        phaJointMiddle: "2.ª (Medio)",
-        phaJointTip: "3.ª (Punta)",
-        phaPromptFind: "Toca la falange exacta donde reside:",
-        phaPromptSeq: "Toca la siguiente falange en la secuencia canónica:",
-        phaTapHint: "Toca cualquier falange para inspeccionar su ancla mnemónica y fórmula canónica.",
-        phaCorrectTap: "✅ ¡Memoria Espacial Exacta!",
-        phaWrongTap: "❌ Posición incorrecta. Observa la falange destacada en dorado:",
-        phaSeqComplete: "🎉 ¡Recorrido completo! Recorriste todas las falanges en el orden canónico exacto.",
-        phaRestartSeq: "🔄 Reiniciar Recorrido",
+        perExtraForbidden: "Factores incompatibles con este Citta:",
+        perOptionalNote: "Nota Canónica (Aniyata / Ekekavavasena): Este Citta admite factores ocasionales (como Issā/Macchariya/Kukkucca, Karuṇā/Muditā o las 3 Viratis en el plano sensorial) que entran en el total del Saṅgaha-naya, ¡pero solo surgen uno a la vez en un único instante mental!",
         targetLabel: "Objetivo:",
         currentLabel: "Actual:",
-        jatiKusala: "1 · Kusala (Saludable)",
+        jatiKusala: "1 · Kusala",
         jatiVipaka: "2 · Vipāka (Resultante)",
         jatiKiriya: "3 · Kiriya (Funcional)",
         dosaFixedNote: "(Vedanā = Domanassa · Conexión = Paṭigha fijos)",
@@ -508,14 +431,13 @@ const LAB_STRINGS = {
         valenceLabel: "Sampayoga / Valencia:",
         fixedCoreLabel: "Base Fija:",
         totalSangahaLabel: "Total Saṅgaha:",
-        anchorLabel: "Ancla Mnemónica:",
         vaultPillLabel: "Bóveda Local",
         vaultPillTitle: "Respuestas guardadas en 4 capas locales (localStorage, IndexedDB, Cache Storage y OPFS)",
         binScopeLabel: "Filtrar Familia del Desafío:",
-        binScopeAll: "🌐 Todas las 89",
+        binScopeAll: "🌐 Todos los 89",
         familyMismatchNotice: "Aviso: el objetivo pertenece a la matriz",
         alignFamilyBtn: "Alinear Controles con Objetivo",
-        autoAlignToggleLabel: "Auto-sincronizar matriz al avanzar",
+        autoAlignToggleLabel: "Autosincronizar matriz al avanzar",
         exportVaultBtn: "Exportar",
         exportVaultTitle: "Exportar copia completa en JSON (Bóveda Local de 4 capas)",
         importVaultBtn: "Restaurar",
@@ -543,7 +465,6 @@ const LAB_STRINGS = {
         globalProgressLabel: "Progreso Global del Laboratorio",
         pillarShortNary: "Decodificador N-ario",
         pillarShortAlchemy: "Alquimia",
-        pillarShortPhalanx: "Falanges",
         naryGlobalProgressLabel: "Avance Global — Decodificador N-ario (9 Capítulos)",
         naryChaptersCompleted: (done, total) => `${done}/${total} capítulos completados`,
         naryChapterProgressLabel: (ch) => `Avance del Cap. ${ch}`,
@@ -551,8 +472,6 @@ const LAB_STRINGS = {
         naryGlobalShortLabel: "Global (9 Cap.)",
         naryChallengesMastered: (mastered, total) => `${mastered} de ${total} desafíos dominados`,
         perAlchemyProgressLabel: "Avance de la Alquimia (Saṅgaha-naya)",
-        phaMapProgressLabel: "Avance de este Mapa",
-        phaAllMapsProgressLabel: "Global de los 5 Mapas",
         sealEasy: "Fácil",
         sealMedium: "Medio",
         sealHard: "Difícil",
@@ -567,7 +486,7 @@ const LAB_STRINGS = {
         reverseInstruction: "Dado este vector canónico de interruptores, identifica exactamente qué dhamma del Mūla codifica:",
         reverseCorrectMsg: "✅ ¡Decodificación Reversa Exacta! Reconociste el dhamma por su firma estructural.",
         reverseWrongMsg: "❌ Dhamma distinto. Revisa la correspondencia canónica abajo:",
-        synthesisTitle: "Prólogo (4 Paramatthas), Sumas del Cap. 1 y Análogos Inter-Capítulos:",
+        synthesisTitle: "Prólogo (4 Paramatthas), Sumas del Cap. 1 y Análogos Intercapítulos:",
         synthesisAllAxes: (count) => `🌐 Todos (${count})`,
         synthesisProgressLabel: "Avance en Prólogo y Síntesis",
         synthesisChaptersLinked: "Capítulos conectados:",
@@ -609,12 +528,6 @@ export class MnemonicLabUI {
     chemTargetCitta;
     activeChemSet = new Set([1, 2, 3, 4, 5, 6, 7]);
     chemVerified = false;
-    phaMapId = "akusala12";
-    phaMode = "open";
-    selectedSlotIndex = 1;
-    blindTargetSlot;
-    blindFeedback = null;
-    sequenceStep = 1;
     static activeVaultChannel = null;
     vaultChannel = null;
     constructor(container, lang = settings.uiLang) {
@@ -624,7 +537,6 @@ export class MnemonicLabUI {
         this.binTargetCitta = pickNextBinaryChallenge(this.progress, this.binFamilyScope, undefined, this.binEnumMode);
         this.switches = defaultSwitchStateForFamily(this.binTargetCitta.family);
         this.chemTargetCitta = pickNextPeriodicChallenge(this.progress);
-        this.blindTargetSlot = pickNextPhalanxSlot(this.progress, getPhalanxMapById(this.phaMapId));
         this.binTargetNaryItem = pickNextNaryChapterChallenge(2, this.progress);
         this.narySwitches = defaultNarySwitchesForChapter(2);
     }
@@ -1378,7 +1290,7 @@ export class MnemonicLabUI {
             past_mind_only: ["Passado · Só Porta Mental", "Past · Mind-Door Only", "Pasado · Solo Puerta Mental"],
             six_doors_any: ["6 Portas · Qualquer Tempo", "6 Doors · Any Time", "6 Puertas · Cualquier Tiempo"],
             present_kama_only: ["Presente · Só Kāmaloka", "Present · Kāmaloka Only", "Presente · Solo Kāmaloka"],
-            dest_arupa_kama3: ["Arūpa Sup./Igual ou Kāma 3r", "Same/Higher Arūpa or 3-Root Kāma", "Arūpa Igual/Sup. o Kāma 3r"],
+            dest_arupa_kama3: ["Arūpa Sup./Igual ou Kāma 3r", "Same/Higher Arūpa or 3-Root Kāma", "Arūpa Igual/Sup. o Kāma de 3 Raíces"],
             dest_no_ahetuka: ["Qualquer exceto Ahetuka", "Any except Rootless", "Cualquiera excepto Ahetuka"],
             dest_all_4: ["Todos os 4 Planos", "All 4 Planes", "Los 4 Planos"],
             dest_kama_only: ["Somente Kāmaloka", "Kāmaloka Only", "Solo Kāmaloka"],
@@ -1476,7 +1388,7 @@ export class MnemonicLabUI {
             cut_ditthi_vicikiccha: ["Corta Diṭṭhi + Vicikicchā", "Cuts Diṭṭhi + Vicikicchā", "Corta Diṭṭhi + Vicikicchā"],
             attenuate_3: ["Atenua Rāga·Dosa·Moha", "Attenuates Rāga·Dosa·Moha", "Atenúa Rāga·Dosa·Moha"],
             cut_kamaraga_byapada: ["Corta Kāmarāga + Byāpāda", "Cuts Kāmarāga + Byāpāda", "Corta Kāmarāga + Byāpāda"],
-            cut_all_remaining: ["Corta Todas as Impurezas", "Cuts All Remaining Defilements", "Corta Todas las Impurezas"],
+            cut_all_remaining: ["Corta Todos os Kilesas", "Cuts All Remaining Defilements", "Corta Todas las Kilesas"],
             access_4_ariyas: ["Todos os 4 Ariyas", "All 4 Noble Ones", "Los 4 Ariyas"],
             access_anagami_arahant: ["Só Anāgāmī & Arahant (8 Jhānas)", "Anāgāmī & Arahant Only (8 Jhānas)", "Solo Anāgāmī y Arahant (8 Jhānas)"],
             all_40: ["Todos os 40 Objetos", "All 40 Subjects", "Los 40 Objetos"],
@@ -1978,9 +1890,6 @@ export class MnemonicLabUI {
               <span class="mnem-pillar-prog-chip ${summary.periodic.percent >= 100 ? "is-complete" : ""}">
                 🧪 ${esc(s.pillarShortAlchemy)}: <strong>${esc(this.formatPercent(summary.periodic.percent))}</strong> (${summary.periodic.mastered}/${summary.periodic.total})
               </span>
-              <span class="mnem-pillar-prog-chip ${summary.phalanx.percent >= 100 ? "is-complete" : ""}">
-                🖐 ${esc(s.pillarShortPhalanx)}: <strong>${esc(this.formatPercent(summary.phalanx.percent))}</strong> (${summary.phalanx.mastered}/${summary.phalanx.total})
-              </span>
             </div>
           </div>
         </header>
@@ -1992,9 +1901,6 @@ export class MnemonicLabUI {
           <button type="button" role="tab" id="mnem-tab-periodic" class="mnem-pillar-tab" data-pillar="periodic" aria-selected="${this.activePillar === "periodic"}">
             ${esc(s.tabPeriodic)}
           </button>
-          <button type="button" role="tab" id="mnem-tab-phalanx" class="mnem-pillar-tab" data-pillar="phalanx" aria-selected="${this.activePillar === "phalanx"}">
-            ${esc(s.tabPhalanx)}
-          </button>
         </div>
 
         <div class="mnem-panel-host">
@@ -2003,9 +1909,6 @@ export class MnemonicLabUI {
           </div>
           <div role="tabpanel" aria-labelledby="mnem-tab-periodic" class="mnem-tabpanel" ${this.activePillar === "periodic" ? "" : "hidden"}>
             <div class="mnem-tabpanel-inner">${this.activePillar === "periodic" ? this.renderPeriodicPillar(s, summary) : ""}</div>
-          </div>
-          <div role="tabpanel" aria-labelledby="mnem-tab-phalanx" class="mnem-tabpanel" ${this.activePillar === "phalanx" ? "" : "hidden"}>
-            <div class="mnem-tabpanel-inner">${this.activePillar === "phalanx" ? this.renderPhalanxPillar(s, summary) : ""}</div>
           </div>
         </div>
       </div>
@@ -3139,12 +3042,12 @@ export class MnemonicLabUI {
                     }
                     else if (currentSphere === "akusala") {
                         slotOptions = [
-                            { val: 1, label: this.loc("1. Lobha Som. Asaṅkhārika (#1,#3)", "1. Lobha Som. Unprompted (#1,#3)", "1. Lobha Som. No Instigada (#1,#3)") },
-                            { val: 2, label: this.loc("2. Lobha Up. Asaṅkhārika (#5,#7)", "2. Lobha Up. Unprompted (#5,#7)", "2. Lobha Up. No Instigada (#5,#7)") },
-                            { val: 3, label: this.loc("3. Dosa Asaṅkhārika (#9)", "3. Dosa Unprompted (#9)", "3. Dosa No Instigada (#9)") },
-                            { val: 4, label: this.loc("4. Lobha Som. Sasaṅkhārika (#2,#4)", "4. Lobha Som. Prompted (#2,#4)", "4. Lobha Som. Instigada (#2,#4)") },
-                            { val: 5, label: this.loc("5. Lobha Up. Sasaṅkhārika (#6,#8)", "5. Lobha Up. Prompted (#6,#8)", "5. Lobha Up. Instigada (#6,#8)") },
-                            { val: 6, label: this.loc("6. Dosa Sasaṅkhārika (#10)", "6. Dosa Prompted (#10)", "6. Dosa Instigada (#10)") },
+                            { val: 1, label: this.loc("1. Lobha Som. Asaṅkhārika (#1,#3)", "1. Lobha Som. Unprompted (#1,#3)", "1. Lobha Som. No Instigado (#1,#3)") },
+                            { val: 2, label: this.loc("2. Lobha Up. Asaṅkhārika (#5,#7)", "2. Lobha Up. Unprompted (#5,#7)", "2. Lobha Up. No Instigado (#5,#7)") },
+                            { val: 3, label: this.loc("3. Dosa Asaṅkhārika (#9)", "3. Dosa Unprompted (#9)", "3. Dosa No Instigado (#9)") },
+                            { val: 4, label: this.loc("4. Lobha Som. Sasaṅkhārika (#2,#4)", "4. Lobha Som. Prompted (#2,#4)", "4. Lobha Som. Instigado (#2,#4)") },
+                            { val: 5, label: this.loc("5. Lobha Up. Sasaṅkhārika (#6,#8)", "5. Lobha Up. Prompted (#6,#8)", "5. Lobha Up. Instigado (#6,#8)") },
+                            { val: 6, label: this.loc("6. Dosa Sasaṅkhārika (#10)", "6. Dosa Prompted (#10)", "6. Dosa Instigado (#10)") },
                             { val: 7, label: this.loc("7. Mohamūla (#11,#12)", "7. Mohamūla (#11,#12)", "7. Mohamūla (#11,#12)") },
                         ];
                         cetCountVals = [19, 18, 20, 21, 22, 15];
@@ -3171,7 +3074,7 @@ export class MnemonicLabUI {
                 }
                 const groupOptions = [
                     { val: "aññasamana", label: clean ? "Aññasamāna" : this.loc("Aññasamāna (13 Neutros: 7+6)", "Aññasamāna (13 Ethically Variable: 7+6)", "Aññasamāna (13 Neutros: 7+6)") },
-                    { val: "akusala", label: clean ? "Akusala" : this.loc("Akusala (14 Insalubres: 4+3+4+2+1)", "Akusala (14 Unwholesome: 4+3+4+2+1)", "Akusala (14 Inhábiles: 4+3+4+2+1)") },
+                    { val: "akusala", label: clean ? "Akusala" : this.loc("Akusala (14: 4+3+4+2+1)", "Akusala (14 Unwholesome: 4+3+4+2+1)", "Akusala (14: 4+3+4+2+1)") },
                     { val: "sobhana", label: clean ? "Sobhana" : this.loc("Sobhana (25 Belos: 19+3+2+1)", "Sobhana (25 Beautiful: 19+3+2+1)", "Sobhana (25 Hermosos: 19+3+2+1)") },
                 ];
                 const currentGroup = String(sw.group ?? "aññasamana");
@@ -3184,7 +3087,7 @@ export class MnemonicLabUI {
                 }
                 else if (currentGroup === "akusala") {
                     subOptions = [
-                        { val: "moha", label: clean ? "Moha-catukka" : this.loc("Moha-catukka (4 Universais Insalubres)", "Moha-catukka (4 Unwholesome Universals)", "Moha-catukka (4 Universales Inhábiles)") },
+                        { val: "moha", label: clean ? "Moha-catukka" : this.loc("Moha-catukka (4 Universais Akusala)", "Moha-catukka (4 Unwholesome Universals)", "Moha-catukka (4 Universales Akusala)") },
                         { val: "lobha", label: clean ? "Lobha-tika" : this.loc("Lobha-tríade (3 Raiz Apego)", "Lobha-triad (3 Greed Root)", "Tríada de Lobha (3 Raíz Apego)") },
                         { val: "dosa", label: clean ? "Dosa-catukka" : this.loc("Dosa-catukka (4 Raiz Aversão)", "Dosa-catukka (4 Hatred Root)", "Dosa-catukka (4 Raíz Aversión)") },
                         { val: "thina", label: clean ? "Thīna-duka" : this.loc("Thīna-duka (2 Torpor/Lentidão)", "Thīna-duka (2 Sloth & Torpor)", "Thīna-duka (2 Pereza/Torpor)") },
@@ -3196,7 +3099,7 @@ export class MnemonicLabUI {
                         { val: "sadharana", label: clean ? "Sobhanasādhāraṇa" : this.loc("Sobhanasādhāraṇa (19 Universais Belos)", "Sobhanasādhāraṇa (19 Beautiful Universals)", "Sobhanasādhāraṇa (19 Universales Hermosos)") },
                         { val: "virati", label: clean ? "Virati" : this.loc("Virati (3 Abstenções Éticas)", "Virati (3 Ethical Abstinences)", "Virati (3 Abstenciones Éticas)") },
                         { val: "appamanna", label: clean ? "Appamaññā" : this.loc("Appamaññā (2 Ilimitados: Compaixão/Alegria)", "Appamaññā (2 Illimitables: Compassion/Joy)", "Appamaññā (2 Ilimitables: Compasión/Alegría)") },
-                        { val: "panna", label: clean ? "Paññindriya" : this.loc("Paññindriya (1 Faculdade da Sabedoria)", "Paññindriya (1 Wisdom Faculty)", "Paññindriya (1 Facultad de Sabiduría)") },
+                        { val: "panna", label: clean ? "Paññindriya" : this.loc("Paññindriya (1 Faculdade da Paññā)", "Paññindriya (1 Wisdom Faculty)", "Paññindriya (1 Facultad de Paññā)") },
                     ];
                 }
                 const currentSub = String(sw.sub ?? (subOptions[0]?.val ?? "sabbacitta"));
@@ -3262,7 +3165,7 @@ export class MnemonicLabUI {
             }
             case 3: {
                 const catOptions = [
-                    { val: "vedana", label: clean ? "1. Vedanā" : this.loc("1. Vedanā (5 Sensações + Tríade)", "1. Vedanā (5 Feelings + Triad)", "1. Vedanā (5 Sensaciones + Tríada)") },
+                    { val: "vedana", label: clean ? "1. Vedanā" : this.loc("1. Vedanā (5 Vedanās + Tríade)", "1. Vedanā (5 Feelings + Triad)", "1. Vedanā (5 Vedanās + Tríada)") },
                     { val: "hetu", label: clean ? "2. Hetu" : this.loc("2. Hetu (6 Raízes & Partição 89)", "2. Hetu (6 Roots & 89-Partition)", "2. Hetu (6 Raíces y Partición 89)") },
                     { val: "kicca", label: clean ? "3. Kicca" : this.loc("3. Kicca (14 Funções · 10 Ṭhānas)", "3. Kicca (14 Functions · 10 Ṭhānas)", "3. Kicca (14 Funciones · 10 Ṭhānas)") },
                     { val: "dvara", label: clean ? "4. Dvāra" : this.loc("4. Dvāra (6 Portas · 46/porta)", "4. Dvāra (6 Doors · 46/door)", "4. Dvāra (6 Puertas · 46/puerta)") },
@@ -3296,7 +3199,7 @@ export class MnemonicLabUI {
                         { val: "hetu_moha", label: this.loc("Raiz: Moha (Ilusão)", "Root: Moha (Delusion)", "Raíz: Moha (Ilusión)") },
                         { val: "hetu_alobha", label: this.loc("Raiz: Alobha (Não-Apego)", "Root: Alobha (Non-Greed)", "Raíz: Alobha (No-Apego)") },
                         { val: "hetu_adosa", label: this.loc("Raiz: Adosa (Não-Aversão)", "Root: Adosa (Non-Hatred)", "Raíz: Adosa (No-Aversión)") },
-                        { val: "hetu_amoha", label: this.loc("Raiz: Amoha (Sabedoria)", "Root: Amoha (Wisdom)", "Raíz: Amoha (Sabiduría)") },
+                        { val: "hetu_amoha", label: this.loc("Raiz: Amoha (Paññā)", "Root: Amoha (Wisdom)", "Raíz: Amoha (Paññā)") },
                     ];
                     countVals = [2, 8, 12, 18, 22, 47, 59];
                 }
@@ -3751,7 +3654,7 @@ export class MnemonicLabUI {
                             { val: "present_kama_only", label: this.loc("Presente · Só Kāmaloka", "Present · Kāmaloka Only", "Presente · Solo Kāmaloka") },
                         ]
                         : [
-                            { val: "dest_arupa_kama3", label: this.loc("→ Arūpa Igual/Sup. ou Kāma 3r", "→ Same/Higher Arūpa or 3-Root Kāma", "→ Arūpa Igual/Sup. o Kāma 3r") },
+                            { val: "dest_arupa_kama3", label: this.loc("→ Arūpa Igual/Sup. ou Kāma 3r", "→ Same/Higher Arūpa or 3-Root Kāma", "→ Arūpa Igual/Sup. o Kāma de 3 Raíces") },
                             { val: "dest_no_ahetuka", label: this.loc("→ Qualquer exceto Ahetuka", "→ Any except Rootless", "→ Cualquiera excepto Ahetuka") },
                             { val: "dest_all_4", label: this.loc("→ Todos os 4 Planos", "→ All 4 Planes", "→ Los 4 Planos") },
                             { val: "dest_kama_only", label: this.loc("→ Somente Kāmaloka", "→ Kāmaloka Only", "→ Solo Kāmaloka") },
@@ -3899,7 +3802,7 @@ export class MnemonicLabUI {
                     { val: "pav_absent4", label: this.loc("Ausentes em Paṭisandhi (AS VI.61)", "Absent at Rebirth (AS VI.61)", "Ausentes en Paṭisandhi (AS VI.61)") },
                     { val: "nib_one", label: this.loc("Nibbāna: Natureza Única (Asaṅkhata)", "Nibbāna: Single Nature (Unconditioned)", "Nibbāna: Naturaleza Única (Asaṅkhata)") },
                     { val: "nib_two", label: this.loc("Nibbāna: Modos (Sa/Anupādisesa)", "Nibbāna: Modes (Sa/Anupādisesa)", "Nibbāna: Modos (Sa/Anupādisesa)") },
-                    { val: "nib_three", label: this.loc("Nibbāna: Aspectos (Suññata/Animitta/Appaṇihita)", "Nibbāna: Aspects (Empty/Signless/Undirected)", "Nibbāna: Aspectos (Vacío/Sin-Signo/Sin-Deseo)") },
+                    { val: "nib_three", label: this.loc("Nibbāna: Aspectos (Suññata/Animitta/Appaṇihita)", "Nibbāna: Aspects (Empty/Signless/Undirected)", "Nibbāna: Aspectos (Vacío/Sin Signo/Sin Deseo)") },
                 ];
                 const valueOptions = [0, 1, 2, 3, 4, 17, 23, 28].map((n) => ({
                     val: n,
@@ -3959,7 +3862,7 @@ export class MnemonicLabUI {
                     ];
                     return `
             ${renderRow(this.loc("1. Compêndio (Samuccaya):", "1. Compendium (Samuccaya):", "1. Compendio (Samuccaya):"), "compendium", compOptions)}
-            ${renderRow(this.loc("2. Conjunto Insalubre:", "2. Unwholesome Set:", "2. Conjunto Akusala:"), "akSet", akSetOpts)}
+            ${renderRow(this.loc("2. Conjunto Akusala:", "2. Unwholesome Set:", "2. Conjunto Akusala:"), "akSet", akSetOpts)}
             ${renderRow(this.loc("3. Posição do Membro:", "3. Member Position:", "3. Posición del Miembro:"), "slot", slotOpts)}
             ${renderRow(this.loc("4. Dhamma Real (Vatthuto — AS VII.13–14):", "4. Real Dhamma (Vatthuto — AS VII.13–14):", "4. Dhamma Real (Vatthuto — AS VII.13–14):"), "realDhamma", realOpts)}
           `;
@@ -4127,12 +4030,12 @@ export class MnemonicLabUI {
                         { val: "ogha", label: this.loc("2. 4 Oghā (Inundações)", "2. 4 Oghā (Floods)", "2. 4 Oghā (Torrentes)") },
                         { val: "yoga", label: this.loc("3. 4 Yogā (Jugos)", "3. 4 Yogā (Yokes)", "3. 4 Yogā (Yugos)") },
                         { val: "gantha", label: this.loc("4. 4 Ganthā (Nós)", "4. 4 Ganthā (Knots)", "4. 4 Ganthā (Nudos)") },
-                        { val: "upadana", label: this.loc("5. 4 Upādānā (Apegos)", "5. 4 Upādānā (Clingings)", "5. 4 Upādānā (Aferramientos)") },
+                        { val: "upadana", label: this.loc("5. 4 Upādānā", "5. 4 Upādānā (Clingings)", "5. 4 Upādānā") },
                         { val: "nivarana", label: this.loc("6. 6 Nīvaraṇāni (Obstáculos)", "6. 6 Nīvaraṇāni (Hindrances)", "6. 6 Nīvaraṇāni (Obstáculos)") },
                         { val: "anusaya", label: this.loc("7. 7 Anusayā (Tendências)", "7. 7 Anusayā (Underlying Tendencies)", "7. 7 Anusayā (Tendencias)") },
                         { val: "samyojana_sutta", label: this.loc("8a. 10 Saṃyojanāni (Suttanta)", "8a. 10 Saṃyojanāni (Suttanta)", "8a. 10 Saṃyojanāni (Suttanta)") },
                         { val: "samyojana_abhi", label: this.loc("8b. 10 Saṃyojanāni (Abhidhamma · União)", "8b. 10 Saṃyojanāni (Abhidhamma · Union)", "8b. 10 Saṃyojanāni (Abhidhamma · Unión)") },
-                        { val: "kilesa", label: this.loc("9. 10 Kilesā (Impurezas)", "9. 10 Kilesā (Defilements)", "9. 10 Kilesā (Impurezas)") },
+                        { val: "kilesa", label: this.loc("9. 10 Kilesas", "9. 10 Kilesā (Defilements)", "9. 10 Kilesas") },
                     ];
                     const vatOpts = [2, 3, 6, 7, 8, 9, 10].map((n) => ({
                         val: n,
@@ -4140,7 +4043,7 @@ export class MnemonicLabUI {
                     }));
                     return `
             ${renderRow(this.loc("1. Compêndio (Samuccaya):", "1. Compendium (Samuccaya):", "1. Compendio (Samuccaya):"), "compendium", compOptions)}
-            ${renderRow(this.loc("2. Grupo Insalubre (9 Grupos):", "2. Unwholesome Group (9 Groups):", "2. Grupo Inhábil (9 Grupos):"), "group", groupOptions)}
+            ${renderRow(this.loc("2. Grupo Akusala (9 Grupos):", "2. Unwholesome Group (9 Groups):", "2. Grupo Akusala (9 Grupos):"), "group", groupOptions)}
             ${renderRow(this.loc("3. Redução Real (Vatthuto — AS VII.14):", "3. Real Reduction (Vatthuto — AS VII.14):", "3. Reducción Real (Vatthuto — AS VII.14):"), "vatthuto", vatOpts)}
           `;
                 }
@@ -4175,7 +4078,7 @@ export class MnemonicLabUI {
                     let cVals = [];
                     if (curMode === "groups") {
                         itemOpts = [
-                            { val: "satipatthana", label: clean ? "1. Satipaṭṭhāna" : this.loc("1. 4 Satipaṭṭhānā (Atenção Plena)", "1. 4 Satipaṭṭhānā (Mindfulness)", "1. 4 Satipaṭṭhānā (Atención Plena)") },
+                            { val: "satipatthana", label: clean ? "1. Satipaṭṭhāna" : this.loc("1. 4 Satipaṭṭhānā (Sati)", "1. 4 Satipaṭṭhānā (Mindfulness)", "1. 4 Satipaṭṭhānā (Sati)") },
                             { val: "sammappadhana", label: clean ? "2. Sammappadhāna" : this.loc("2. 4 Sammappadhānā (Esforços)", "2. 4 Sammappadhānā (Right Strivings)", "2. 4 Sammappadhānā (Esfuerzos)") },
                             { val: "iddhipada", label: clean ? "3. Iddhipāda" : this.loc("3. 4 Iddhipādā (Bases do Poder)", "3. 4 Iddhipādā (Bases of Power)", "3. 4 Iddhipādā (Bases del Poder)") },
                             { val: "indriya5", label: clean ? "4. Indriya" : this.loc("4. 5 Indriyāni (Faculdades)", "4. 5 Indriyāni (Faculties)", "4. 5 Indriyāni (Facultades)") },
@@ -4217,7 +4120,7 @@ export class MnemonicLabUI {
                 }
                 const sabbaOpts = [
                     { val: "khandha", label: clean ? "1. Khandhā" : this.loc("1. 5 Khandhā (Agregados)", "1. 5 Khandhā (Aggregates)", "1. 5 Khandhā (Agregados)") },
-                    { val: "upadanakkhandha", label: clean ? "2. Upādānakkhandhā" : this.loc("2. 5 Upādānakkhandhā (De Apego)", "2. 5 Upādānakkhandhā (Of Clinging)", "2. 5 Upādānakkhandhā (De Apego)") },
+                    { val: "upadanakkhandha", label: clean ? "2. Upādānakkhandhā" : this.loc("2. 5 Upādānakkhandhā (De Upādāna)", "2. 5 Upādānakkhandhā (Of Clinging)", "2. 5 Upādānakkhandhā (De Upādāna)") },
                     { val: "ayatana", label: clean ? "3. Āyatanāni" : this.loc("3. 12 Āyatanāni (Bases)", "3. 12 Āyatanāni (Sense Bases)", "3. 12 Āyatanāni (Bases)") },
                     { val: "dhatu", label: clean ? "4. Dhātuyo" : this.loc("4. 18 Dhātuyo (Elementos)", "4. 18 Dhātuyo (Elements)", "4. 18 Dhātuyo (Elementos)") },
                     { val: "ariyasacca", label: clean ? "5. Ariyasaccāni" : this.loc("5. 4 Ariyasaccāni (Nobres Verdades)", "5. 4 Ariyasaccāni (Noble Truths)", "5. 4 Ariyasaccāni (Nobles Verdades)") },
@@ -4298,7 +4201,7 @@ export class MnemonicLabUI {
                             { val: "anagata", label: this.loc("Anāgata (Futuro · 2)", "Anāgata (Future · 2)", "Anāgata (Futuro · 2)") },
                         ];
                         const vattaOpts = [
-                            { val: "kilesavatta", label: this.loc("Kilesavaṭṭa (Impurezas)", "Kilesavaṭṭa (Defilements)", "Kilesavaṭṭa (Impurezas)") },
+                            { val: "kilesavatta", label: this.loc("Kilesavaṭṭa (Roda dos Kilesas)", "Kilesavaṭṭa (Defilements)", "Kilesavaṭṭa (Rueda de Kilesas)") },
                             { val: "kammavatta", label: this.loc("Kammavaṭṭa (Ação)", "Kammavaṭṭa (Kamma)", "Kammavaṭṭa (Acción)") },
                             { val: "vipakavatta", label: this.loc("Vipākavaṭṭa (Resultados)", "Vipākavaṭṭa (Results)", "Vipākavaṭṭa (Resultados)") },
                             { val: "kamma_vipaka", label: this.loc("Kamma + Vipāka (Bhava duplo)", "Kamma + Vipāka (Dual Bhava)", "Kamma + Vipāka (Bhava doble)") },
@@ -4607,7 +4510,7 @@ export class MnemonicLabUI {
                         { val: "cut_ditthi_vicikiccha", label: this.loc("Corta Diṭṭhi + Vicikicchā", "Cuts Diṭṭhi + Vicikicchā", "Corta Diṭṭhi + Vicikicchā") },
                         { val: "attenuate_3", label: this.loc("Atenua Rāga·Dosa·Moha", "Attenuates Rāga·Dosa·Moha", "Atenúa Rāga·Dosa·Moha") },
                         { val: "cut_kamaraga_byapada", label: this.loc("Corta Kāmarāga + Byāpāda", "Cuts Kāmarāga + Byāpāda", "Corta Kāmarāga + Byāpāda") },
-                        { val: "cut_all_remaining", label: this.loc("Corta Todas as Impurezas", "Cuts All Remaining Defilements", "Corta Todas las Impurezas") },
+                        { val: "cut_all_remaining", label: this.loc("Corta Todos os Kilesas", "Cuts All Remaining Defilements", "Corta Todas las Kilesas") },
                     ]
                     : [
                         { val: "access_4_ariyas", label: this.loc("Todos os 4 Ariyas", "All 4 Noble Ones", "Los 4 Ariyas") },
@@ -4824,188 +4727,6 @@ export class MnemonicLabUI {
             `;
         })
             .join("")}
-      </div>
-    `;
-    }
-    renderPhalanxPillar(s, summary) {
-        const mapSpec = getPhalanxMapById(this.phaMapId);
-        const mapProg = computePhalanxMapProgress(this.progress, this.phaMapId);
-        const activeSlot = mapSpec.slots.find((sl) => sl.index === this.selectedSlotIndex) ?? mapSpec.slots[0];
-        let challengeBannerHtml = "";
-        if (this.phaMode === "blind") {
-            const target = this.blindTargetSlot;
-            const lvl = this.progress.level;
-            const promptText = lvl === 3
-                ? `<strong lang="pi">${esc(target.pali)}</strong>`
-                : `<strong>${esc(target.label[this.lang])}</strong> (<span lang="pi">${esc(target.pali)}</span>)`;
-            let fbHtml = "";
-            if (this.blindFeedback) {
-                const hitSlot = mapSpec.slots.find((sl) => sl.index === this.blindFeedback.targetIndex);
-                fbHtml = this.blindFeedback.isCorrect
-                    ? `<div class="mnem-feedback mnem-feedback-ok" aria-live="polite">
-              <strong>${esc(s.phaCorrectTap)}</strong>
-              ${hitSlot ? `<div>⚓ ${esc(hitSlot.mnemonicAnchor[this.lang])}</div>` : ""}
-            </div>`
-                    : `<div class="mnem-feedback mnem-feedback-err" aria-live="polite">
-              <strong>${esc(s.phaWrongTap)} #${this.blindFeedback.targetIndex}</strong>
-              ${hitSlot ? `<div>⚓ ${esc(hitSlot.mnemonicAnchor[this.lang])}</div>` : ""}
-            </div>`;
-            }
-            challengeBannerHtml = `
-        <div class="mnem-challenge-box">
-          <div class="mnem-challenge-head">
-            <span class="mnem-challenge-kicker">🎯 ${esc(s.phaPromptFind)}</span>
-            <div class="mnem-challenge-prompt">${promptText}</div>
-          </div>
-          ${fbHtml}
-        </div>
-      `;
-        }
-        else if (this.phaMode === "sequence") {
-            const total = mapSpec.slots.length;
-            const isDone = this.sequenceStep > total;
-            const nextSlot = mapSpec.slots.find((sl) => sl.index === this.sequenceStep);
-            challengeBannerHtml = `
-        <div class="mnem-challenge-box">
-          ${isDone
-                ? `<div class="mnem-feedback mnem-feedback-ok" aria-live="polite">
-                  <strong>${esc(s.phaSeqComplete)}</strong>
-                  <button type="button" class="mnem-btn mnem-btn-primary" id="mnem-pha-restart-seq" style="margin-left:12px;">${esc(s.phaRestartSeq)}</button>
-                </div>`
-                : `<div class="mnem-challenge-head">
-                  <span class="mnem-challenge-kicker">🔢 ${esc(s.phaPromptSeq)} (${this.sequenceStep} / ${total})</span>
-                  <div class="mnem-challenge-prompt">
-                    <strong>#${nextSlot?.index}</strong> — <span lang="pi">${esc(nextSlot?.pali ?? "")}</span>
-                    ${this.progress.level < 3 ? ` · <span>${esc(nextSlot?.label[this.lang] ?? "")}</span>` : ""}
-                  </div>
-                </div>`}
-        </div>
-      `;
-        }
-        return `
-      <div class="mnem-phalanx-controls">
-        <div class="mnem-map-select-wrap">
-          <label for="mnem-pha-map-sel" class="mnem-switch-label">${esc(s.phaMapSelectLabel)}</label>
-          <select id="mnem-pha-map-sel" class="mnem-map-select">
-            ${PHALANX_MAPS.map((m) => `<option value="${m.id}" ${m.id === this.phaMapId ? "selected" : ""}>${esc(m.title[this.lang])}</option>`).join("")}
-          </select>
-        </div>
-
-        <div class="mnem-submode-bar">
-          <button type="button" class="mnem-submode-btn ${this.phaMode === "open" ? "active" : ""}" data-pha-mode="open" aria-pressed="${this.phaMode === "open"}">
-            ${esc(s.phaModeOpen)}
-          </button>
-          <button type="button" class="mnem-submode-btn ${this.phaMode === "blind" ? "active" : ""}" data-pha-mode="blind" aria-pressed="${this.phaMode === "blind"}">
-            ${esc(s.phaModeBlind)}
-          </button>
-          <button type="button" class="mnem-submode-btn ${this.phaMode === "sequence" ? "active" : ""}" data-pha-mode="sequence" aria-pressed="${this.phaMode === "sequence"}">
-            ${esc(s.phaModeSequence)}
-          </button>
-        </div>
-      </div>
-
-      <div class="mnem-aid-note"><strong>ℹ️ ${esc(s.phaAidNotice)}</strong></div>
-
-      <div class="mnem-map-summary-banner">
-        <strong>${esc(mapSpec.title[this.lang])} (${esc(mapSpec.asRef)}):</strong>
-        <span>${esc(mapSpec.formulaSummary[this.lang])}</span>
-        <div class="mnem-challenge-progress-strip" style="margin-top:10px;">
-          ${this.renderProgressMeter("phalanx-map", "phalanx-map", s.phaMapProgressLabel, mapProg, undefined, true)}
-          ${this.renderProgressMeter("phalanx-global", "phalanx-global", s.phaAllMapsProgressLabel, summary.phalanx, undefined, true)}
-        </div>
-      </div>
-
-      ${challengeBannerHtml}
-
-      <div class="mnem-hands-stage">
-        ${this.renderHandAnatomy(mapSpec, "left", s)}
-        ${mapSpec.handsUsed === 2 ? this.renderHandAnatomy(mapSpec, "right", s) : ""}
-      </div>
-
-      <div class="mnem-slot-inspector" aria-live="polite">
-        <div class="mnem-slot-badge">#${activeSlot.index} · ${esc(activeSlot.code)}</div>
-        <div class="mnem-slot-body">
-          <div class="mnem-slot-title">
-            <strong lang="pi">${esc(activeSlot.pali)}</strong> — <span>${esc(activeSlot.label[this.lang])}</span>
-          </div>
-          <div class="mnem-slot-anchor">⚓ <strong>${esc(s.anchorLabel)}</strong> ${esc(activeSlot.mnemonicAnchor[this.lang])}</div>
-          ${activeSlot.sandhiAfter
-            ? `<div class="mnem-slot-sandhi">${esc(activeSlot.sandhiAfter[this.lang])}</div>`
-            : ""}
-        </div>
-      </div>
-    `;
-    }
-    renderHandAnatomy(mapSpec, hand, s) {
-        const fingers = [
-            { id: "index", label: s.phaFingerIndex },
-            { id: "middle", label: s.phaFingerMiddle },
-            { id: "ring", label: s.phaFingerRing },
-            { id: "little", label: s.phaFingerLittle },
-        ];
-        const jointsOrder = [
-            { id: "tip", label: s.phaJointTip },
-            { id: "middle", label: s.phaJointMiddle },
-            { id: "base", label: s.phaJointBase },
-            ...(mapSpec.usesPalmCrease ? [{ id: "crease", label: s.phaJointCrease }] : []),
-        ];
-        const handSlots = mapSpec.slots.filter((sl) => sl.hand === hand);
-        return `
-      <div class="mnem-hand-card" data-hand="${hand}">
-        <div class="mnem-hand-title">${esc(hand === "left" ? s.phaLeftHand : s.phaRightHand)}</div>
-        <div class="mnem-fingers-grid">
-          ${fingers
-            .map((fg) => {
-            const fSlots = handSlots.filter((sl) => sl.finger === fg.id);
-            return `
-                <div class="mnem-finger-col mnem-finger-${fg.id}">
-                  <div class="mnem-fingernail" aria-hidden="true"></div>
-                  <div class="mnem-finger-name">${esc(fg.label)}</div>
-                  <div class="mnem-joints-stack">
-                    ${jointsOrder
-                .map((jt) => {
-                const slot = fSlots.find((sl) => sl.joint === jt.id);
-                if (!slot) {
-                    return `<div class="mnem-joint-empty" aria-hidden="true"></div>`;
-                }
-                const isSelected = this.selectedSlotIndex === slot.index;
-                const isMastered = (this.progress.masteredPhalanx[`${mapSpec.id}:${slot.index}`] ?? 0) >= 1;
-                const isBlindRevealed = this.phaMode === "open" ||
-                    (this.phaMode === "sequence" && slot.index < this.sequenceStep) ||
-                    (this.phaMode === "blind" &&
-                        this.blindFeedback != null &&
-                        this.blindFeedback.targetIndex === slot.index);
-                const isGoldHighlight = this.phaMode === "blind" &&
-                    this.blindFeedback != null &&
-                    !this.blindFeedback.isCorrect &&
-                    this.blindFeedback.targetIndex === slot.index;
-                return `
-                          <button
-                            type="button"
-                            class="mnem-phalanx-btn ${isSelected ? "selected" : ""} ${isMastered ? "mastered" : ""} ${isGoldHighlight ? "gold-target" : ""}"
-                            data-phalanx-idx="${slot.index}"
-                            aria-pressed="${isSelected}"
-                            aria-label="${esc(fg.label)} ${esc(jt.label)} (#${slot.index})"
-                          >
-                            <span class="mnem-phalanx-top">
-                              <span class="mnem-phalanx-num">#${slot.index}</span>
-                              <span class="mnem-phalanx-jname">${esc(jt.label)}</span>
-                            </span>
-                            ${isBlindRevealed
-                    ? `<strong class="mnem-phalanx-code">${esc(slot.code)}</strong>
-                                   <span class="mnem-phalanx-pali" lang="pi">${esc(slot.pali.split(" ")[0])}</span>`
-                    : `<strong class="mnem-phalanx-hidden">?</strong>`}
-                            ${slot.sandhiAfter ? `<span class="mnem-sandhi-dot" title="${esc(slot.sandhiAfter[this.lang])}">⚡ Sandhi</span>` : ""}
-                          </button>
-                        `;
-            })
-                .join("")}
-                  </div>
-                </div>
-              `;
-        })
-            .join("")}
-        </div>
       </div>
     `;
     }
@@ -5509,62 +5230,6 @@ export class MnemonicLabUI {
             this.chemTargetCitta = pickNextPeriodicChallenge(this.progress, this.chemTargetCitta.id);
             this.activeChemSet = new Set([1, 2, 3, 4, 5, 6, 7]);
             this.chemVerified = false;
-            this.render();
-        });
-        const mapSel = this.container.querySelector("#mnem-pha-map-sel");
-        mapSel?.addEventListener("change", () => {
-            const nextId = mapSel.value;
-            this.phaMapId = nextId;
-            this.selectedSlotIndex = 1;
-            this.sequenceStep = 1;
-            this.blindFeedback = null;
-            this.blindTargetSlot = pickNextPhalanxSlot(this.progress, getPhalanxMapById(nextId));
-            this.render();
-        });
-        this.container.querySelectorAll("[data-pha-mode]").forEach((btn) => {
-            btn.addEventListener("click", () => {
-                const m = btn.dataset.phaMode;
-                if (m) {
-                    this.phaMode = m;
-                    this.sequenceStep = 1;
-                    this.blindFeedback = null;
-                    this.blindTargetSlot = pickNextPhalanxSlot(this.progress, getPhalanxMapById(this.phaMapId));
-                    this.render();
-                }
-            });
-        });
-        this.container.querySelectorAll("[data-phalanx-idx]").forEach((btn) => {
-            btn.addEventListener("click", () => {
-                const idx = Number(btn.dataset.phalanxIdx);
-                this.selectedSlotIndex = idx;
-                const mapSpec = getPhalanxMapById(this.phaMapId);
-                if (this.phaMode === "blind") {
-                    const targetIdx = this.blindTargetSlot.index;
-                    const isCorrect = idx === targetIdx;
-                    this.blindFeedback = { isCorrect, tappedIndex: idx, targetIndex: targetIdx };
-                    this.progress = recordMnemonicAttempt(this.progress, "phalanx", `${mapSpec.id}:${targetIdx}`, isCorrect);
-                    if (isCorrect) {
-                        this.blindTargetSlot = pickNextPhalanxSlot(this.progress, mapSpec, targetIdx);
-                    }
-                    this.syncVault();
-                }
-                else if (this.phaMode === "sequence") {
-                    if (this.sequenceStep <= mapSpec.slots.length) {
-                        if (idx === this.sequenceStep) {
-                            this.progress = recordMnemonicAttempt(this.progress, "phalanx", `${mapSpec.id}:${idx}`, true);
-                            this.sequenceStep += 1;
-                        }
-                        else {
-                            this.progress = recordMnemonicAttempt(this.progress, "phalanx", `${mapSpec.id}:${this.sequenceStep}`, false);
-                        }
-                        this.syncVault();
-                    }
-                }
-                this.render();
-            });
-        });
-        this.container.querySelector("#mnem-pha-restart-seq")?.addEventListener("click", () => {
-            this.sequenceStep = 1;
             this.render();
         });
     }

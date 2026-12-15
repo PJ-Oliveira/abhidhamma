@@ -1,0 +1,60 @@
+{
+  "id": "buddhism-learning-to-understand-life",
+  "title": "Buddhism: Learning to Understand Life",
+  "parts": {
+    "texto": {
+      "label": "Text",
+      "files": [
+        "texto__0.json",
+        "texto__1.json"
+      ],
+      "toc": [
+        {
+          "id": 2,
+          "rend": "subhead",
+          "text": "Nina van Gorkom"
+        },
+        {
+          "id": 20,
+          "rend": "chapter",
+          "text": "Chapter 1 — Preface"
+        },
+        {
+          "id": 26,
+          "rend": "chapter",
+          "text": "Chapter 2 — What is life?"
+        },
+        {
+          "id": 54,
+          "rend": "chapter",
+          "text": "Chapter 3 — What is suffering?"
+        },
+        {
+          "id": 85,
+          "rend": "chapter",
+          "text": "Chapter 4 — Processes of citta"
+        },
+        {
+          "id": 111,
+          "rend": "chapter",
+          "text": "Chapter 5 — Life is citta, cetasika and rūpa"
+        },
+        {
+          "id": 146,
+          "rend": "chapter",
+          "text": "Interview about Abhidhamma"
+        },
+        {
+          "id": 178,
+          "rend": "chapter",
+          "text": "Books by Nina van Gorkom"
+        }
+      ],
+      "count": 189,
+      "chunkStarts": [
+        1,
+        101
+      ]
+    }
+  }
+}
