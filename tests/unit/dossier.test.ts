@@ -6,6 +6,7 @@ import {
   findDossier,
   clearDossierCache,
   loadAndRenderDossier,
+  localizeDossierLangBlocks,
 } from "../../src/dossier.js";
 import { renderTree, markActiveDossierLeaf } from "../../src/tree.js";
 import { t } from "../../src/i18n.js";
@@ -28,7 +29,7 @@ describe("Sukkhavipassaka & Paññāvimutta Thematic Dossier", () => {
     }) as any;
   });
 
-  it("registers Sukkhavipassaka & Paññāvimutta and contains all 54 passages, 2 epigraphs, 12 table rows, and 170+ verified links", async () => {
+  it("registers Sukkhavipassaka & Paññāvimutta and contains all 55 passages, 2 epigraphs, 12 table rows, and 170+ verified links", async () => {
     expect(DOSSIERS.length).toBeGreaterThanOrEqual(1);
     expect(findDossier("sukkhavipassaka")?.title).toBe("Sukkhavipassaka & Paññāvimutta");
     expect(findDossier("nonexistent")).toBeNull();
@@ -36,9 +37,9 @@ describe("Sukkhavipassaka & Paññāvimutta Thematic Dossier", () => {
     const container = document.createElement("div");
     const ctrl = await loadAndRenderDossier("sukkhavipassaka", container, "pt");
     expect(ctrl).not.toBeNull();
-    expect(ctrl!.passages).toHaveLength(54);
+    expect(ctrl!.passages).toHaveLength(55);
     expect(ctrl!.passages.map((p) => p.num)).toEqual(
-      Array.from({ length: 54 }, (_, i) => i + 1)
+      Array.from({ length: 55 }, (_, i) => i + 1)
     );
 
     // Verify key passages, epigraphs, table rows, and external links
@@ -54,11 +55,13 @@ describe("Sukkhavipassaka & Paññāvimutta Thematic Dossier", () => {
 
     // Verify every card has Pāli, English, title, reference, and at least one source link
     const cards = Array.from(container.querySelectorAll<HTMLElement>(".dossier-passage-card"));
-    expect(cards).toHaveLength(54);
+    expect(cards).toHaveLength(55);
     for (const card of cards) {
       expect(card.querySelector("h3")?.textContent?.trim().length).toBeGreaterThan(3);
       expect(card.querySelector(".dossier-pali-text")?.textContent?.trim().length).toBeGreaterThan(20);
       expect(card.querySelector(".dossier-eng-text")?.textContent?.trim().length).toBeGreaterThan(20);
+      // Passage 30 has no verified source link yet (no TPR URL confirmed); its reference is shown as text.
+      if (card.id === "dossier-passage-30") continue;
       expect(card.querySelectorAll(".dossier-ref-link").length).toBeGreaterThanOrEqual(1);
     }
   });
@@ -85,10 +88,10 @@ describe("Sukkhavipassaka & Paññāvimutta Thematic Dossier", () => {
     expect(status.textContent).toBe(t("dossierFilterAbhidhamma", "pt"));
 
     // Jumping to a passage in a hidden stratum restores all strata and flashes card
-    ctrl!.scrollToPassage(54);
+    ctrl!.scrollToPassage(55);
     expect(container.querySelector<HTMLElement>('[data-stratum="counter"]')?.hidden).toBe(false);
     expect(container.querySelector('[data-filter="all"]')?.getAttribute("aria-pressed")).toBe("true");
-    expect(container.querySelector("#dossier-passage-54")?.classList.contains("seg-flash")).toBe(true);
+    expect(container.querySelector("#dossier-passage-55")?.classList.contains("seg-flash")).toBe(true);
 
     // Font controls clamp between 15px and 24px
     const incBtn = container.querySelector<HTMLButtonElement>("#dossier-font-inc")!;
@@ -157,5 +160,60 @@ describe("Sukkhavipassaka & Paññāvimutta Thematic Dossier", () => {
 
     global.fetch = vi.fn(async () => new Response("Err", { status: 500 })) as any;
     await expect(loadAndRenderDossier("sukkhavipassaka", container, "en")).rejects.toThrow("HTTP 500");
+  });
+
+  it("shows the passage 30 (Abhidhammāvatāra-abhinavaṭīkā §1184:3) translation in the selected UI language", async () => {
+    const container = document.createElement("div");
+    const ctrl = await loadAndRenderDossier("sukkhavipassaka", container, "pt");
+    expect(ctrl).not.toBeNull();
+
+    const card = container.querySelector<HTMLElement>("#dossier-passage-30")!;
+    expect(card.dataset.passageNum).toBe("30");
+    expect(card.querySelector(".dossier-pali-text")?.textContent).toContain("Kāmāvacaradhamme tāva sammasitvā");
+
+    const variants = Array.from(card.querySelectorAll<HTMLElement>(".dossier-eng-text"));
+    expect(variants.map((v) => v.lang)).toEqual(["en-GB", "pt-BR", "es"]);
+    const visibleText = () =>
+      variants.filter((v) => !v.hidden).map((v) => v.textContent?.trim() ?? "");
+
+    // pt is the active UI language: only the Portuguese block is visible
+    expect(visibleText()).toHaveLength(1);
+    expect(visibleText()[0]).toContain("Em primeiro lugar");
+    expect(card.querySelector<HTMLElement>('.dossier-col-label[data-dossier-lang="pt"]')!.hidden).toBe(false);
+    expect(card.querySelector<HTMLElement>('.dossier-col-label[data-dossier-lang="en"]')!.hidden).toBe(true);
+
+    ctrl!.localize("es");
+    expect(visibleText()).toHaveLength(1);
+    expect(visibleText()[0]).toContain("En primer lugar");
+
+    ctrl!.localize("en");
+    expect(visibleText()).toHaveLength(1);
+    expect(visibleText()[0]).toContain("Firstly, having contemplated");
+    expect(card.querySelector<HTMLElement>('.dossier-col-label[data-dossier-lang="en"]')!.hidden).toBe(false);
+
+    // Other passages are unaffected: they have no language variants and stay visible
+    const other = container.querySelector<HTMLElement>("#dossier-passage-29 .dossier-eng-text")!;
+    expect(other.hidden).toBe(false);
+    container.remove();
+  });
+
+  it("falls back to the English variant when the UI language has none in a group", () => {
+    const host = document.createElement("div");
+    host.innerHTML = `
+      <div class="dossier-root">
+        <div class="g"><p data-dossier-lang="en">EN</p><p data-dossier-lang="pt">PT</p></div>
+        <div class="g"><p data-dossier-lang="en">EN only</p></div>
+      </div>`;
+    const root = host.querySelector<HTMLElement>(".dossier-root")!;
+    localizeDossierLangBlocks(root, "es");
+    const [enA, ptA] = Array.from(root.querySelectorAll<HTMLElement>(".g")[0]!.children) as HTMLElement[];
+    const enB = root.querySelectorAll<HTMLElement>(".g")[1]!.children[0] as HTMLElement;
+    expect(enA!.hidden).toBe(false);
+    expect(ptA!.hidden).toBe(true);
+    expect(enB.hidden).toBe(false);
+
+    localizeDossierLangBlocks(root, "pt");
+    expect(enA!.hidden).toBe(true);
+    expect(ptA!.hidden).toBe(false);
   });
 });

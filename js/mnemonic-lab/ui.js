@@ -1,9 +1,9 @@
-import { settings } from "../state.js?v=83881182";
-import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, } from "./data.js?v=83881182";
-import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=83881182";
-import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=83881182";
-import { buildReverseChoices, computeChapterScopeProgress, computeMnemonicProgressSummary, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, pickNextBinaryChallenge, pickNextPeriodicChallenge, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=83881182";
-import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=83881182";
+import { settings } from "../state.js?v=3392e0e9";
+import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, } from "./data.js?v=3392e0e9";
+import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=3392e0e9";
+import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=3392e0e9";
+import { buildReverseChoices, computeChapterScopeProgress, computeMnemonicProgressSummary, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, pickNextBinaryChallenge, pickNextPeriodicChallenge, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=3392e0e9";
+import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=3392e0e9";
 const LAB_STRINGS = {
     pt: {
         title: "🧮 Abhi-Saṅgaha Mnemonic Lab",

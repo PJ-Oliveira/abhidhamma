@@ -56,8 +56,8 @@ describe('dossier.ts full-branch coverage', () => {
       host.innerHTML = RICH;
       const root = host.querySelector<HTMLElement>('.dossier-root')!;
       localizeDossierChrome(root, 'pt');
-      expect(root.querySelector('#chrome-text')!.textContent).toBe('Todos os Estratos (54)');
-      expect(root.querySelector('#chrome-html')!.innerHTML).toBe('Todos os Estratos (54)');
+      expect(root.querySelector('#chrome-text')!.textContent).toBe('Todos os Estratos (55)');
+      expect(root.querySelector('#chrome-html')!.innerHTML).toBe('Todos os Estratos (55)');
       expect(root.querySelector('#chrome-aria')!.getAttribute('aria-label')).toBe('Filtrar passagens e ajustar tipografia');
       expect((root.querySelector('#chrome-title') as HTMLElement).title).toBe('Aumentar tamanho da fonte');
       // empty keys: nothing overwritten
@@ -70,10 +70,10 @@ describe('dossier.ts full-branch coverage', () => {
       expect(table.style.getPropertyValue('--label-eng')).toBe('"Inglês"');
       localizeDossierChrome(root, 'es');
       expect(table.style.getPropertyValue('--label-eng')).toBe('"Inglés"');
-      expect(root.querySelector('#chrome-text')!.textContent).toBe('Todos los Estratos (54)');
+      expect(root.querySelector('#chrome-text')!.textContent).toBe('Todos los Estratos (55)');
       localizeDossierChrome(root, 'en');
       expect(table.style.getPropertyValue('--label-eng')).toBe('"English"');
-      expect(root.querySelector('#chrome-text')!.textContent).toBe('All Strata (54)');
+      expect(root.querySelector('#chrome-text')!.textContent).toBe('All Strata (55)');
     });
 
     it('works when there is no .dossier-table (no CSS vars, no throw)', () => {
@@ -227,7 +227,7 @@ describe('dossier.ts full-branch coverage', () => {
       const c = document.createElement('div');
       const ctrl = (await loadAndRenderDossier(ID, c, 'en'))!;
       ctrl.localize('pt');
-      expect(c.querySelector('#chrome-text')!.textContent).toBe('Todos os Estratos (54)');
+      expect(c.querySelector('#chrome-text')!.textContent).toBe('Todos os Estratos (55)');
       c.querySelector<HTMLButtonElement>('#dossier-font-inc')!.click();
       expect(c.querySelector('#dossier-status')!.textContent).toBe('Tamanho do texto: 19px');
     });

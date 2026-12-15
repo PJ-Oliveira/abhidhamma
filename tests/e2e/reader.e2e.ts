@@ -407,7 +407,7 @@ describe('3. Tree (#tree)', () => {
       }));
       const html = fs.readFileSync(REPO + 'data/dossiers/sukkhavipassaka.html', 'utf8');
       const expectedCards = (html.match(/class="dossier-passage-card"[^>]*data-passage-num="\d+"/g) ?? []).length;
-      expect(expectedCards).toBe(54);
+      expect(expectedCards).toBe(55);
       expect(r).toEqual({
         hash: '#/dossier/sukkhavipassaka',
         crumb: `${t('groupTitle_dossiers', 'en')} › Sukkhavipassaka & Paññāvimutta`,
@@ -428,10 +428,10 @@ describe('3. Tree (#tree)', () => {
     try {
       await s.page.waitForSelector('#chapter-nav .chapter-nav-btn');
       expect(await s.page.$eval('#chapter-nav', (n) => (n as HTMLElement).hidden)).toBe(false);
-      expect(await s.page.$eval('.chapter-nav-btn', (b) => b.textContent)).toContain('54');
+      expect(await s.page.$eval('.chapter-nav-btn', (b) => b.textContent)).toContain('55');
       await s.page.click('.chapter-nav-btn');
       const items = await s.page.$$eval('.chapter-nav-list li .chap-num', (ns) => ns.map((n) => n.textContent));
-      expect(items).toEqual(Array.from({ length: 54 }, (_, i) => `${i + 1}.`));
+      expect(items).toEqual(Array.from({ length: 55 }, (_, i) => `${i + 1}.`));
       await s.page.click('.chapter-nav-list li:nth-child(10)');
       await s.page.waitForSelector('.dossier-passage-card[data-passage-num="10"].seg-flash');
       expect(await s.page.$eval('.chapter-nav-list', (n) => (n as HTMLElement).hidden)).toBe(true);
