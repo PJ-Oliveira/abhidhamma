@@ -1,5 +1,5 @@
-import { computeModeSummary, evaluateCodanaArena, evaluateEkavidhadiMatrix, evaluateGathaForge, evaluateLakkhanaUpama, selectGameQueue, } from "./game-engine.js?v=2592b205";
-import { getAvataraStrings } from "./i18n.js?v=2592b205";
+import { computeModeSummary, evaluateCodanaArena, evaluateEkavidhadiMatrix, evaluateGathaForge, evaluateLakkhanaUpama, selectGameQueue, } from "./game-engine.js?v=5666c1ce";
+import { getAvataraStrings } from "./i18n.js?v=5666c1ce";
 const MODES = [
     "gatha_forge",
     "ekavidhadi_matrix",
@@ -75,6 +75,7 @@ export class AvataraGameView {
         this.screen = "playing";
     }
     render(container, dataset, progress, lang, callbacks) {
+        progress = callbacks.getProgress?.() ?? progress;
         if (this.screen === "playing") {
             this.renderPlaying(container, dataset, progress, lang, callbacks);
         }
