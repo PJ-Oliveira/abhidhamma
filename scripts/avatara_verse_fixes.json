@@ -2173,5 +2173,362 @@
  "1076": {
   "pt": "Essa recordação deve ser feita pelo conhecimento das existências passadas. O bhikkhu iniciante que deseja realizá-lo deve alcançar os quatro jhānas sucessivamente.",
   "why": "jhāna is masculine"
+ },
+ "1081": {
+  "pt": "[adverte] cuidadosamente também ao nome-e-forma surgido no momento da morte; e quando esse nome-e-forma tiver sido assim advertido...",
+  "en": "[he adverts] carefully also to the name-and-form arisen at the moment of death; and when that name-and-form has thus been adverted to...",
+  "why": "āvajjite = adverted to, not 'recordado'; sādhukaṃ modifies the adverting"
+ },
+ "1082": {
+  "pt": "...então, tomando como objeto aquele mesmo nome-e-forma do momento da morte, surge a atenção na porta da mente.",
+  "why": "manodvāra = porta da mente"
+ },
+ "1083": {
+  "pt": "Cessada a advertência, tomando aquele mesmo objeto, surgem quatro ou cinco cittas de impulsão; o restante deve ser compreendido pelo sábio do modo já descrito.",
+  "en": "When the adverting has ceased, taking that same object, four or five javana cittas arise; the rest should be understood by the discerning one in the way already described.",
+  "why": "spurious 'do citta'; incomplete clause"
+ },
+ "1084": {
+  "pt": "Os cittas anteriores recebem os nomes de preparação etc.; o último, o citta de absorção, pertence à esfera da matéria sutil.",
+  "en": "The earlier cittas bear the names 'preparation' and so on; the last, the absorption citta, belongs to the fine-material sphere.",
+  "why": "citta is masculine; rūpāvacara term"
+ },
+ "1086": {
+  "pt": "Pelo bhikkhu que deseja ver formas com o olho divino, o jhāna que tem um kasiṇa como objeto e serve de base para o conhecimento direto...",
+  "en": "By a bhikkhu who wishes to see forms with the divine eye, the jhāna that has a kasiṇa as its object and is the basis for direct knowledge...",
+  "why": "'should develop' is not in the Pāli; sentence continues in 1087; kasiṇa spelling"
+ },
+ "1087": {
+  "pt": "...deve ser tornado apto a ser direcionado — seja o kasiṇa de fogo, o kasiṇa branco ou o kasiṇa de luz.",
+  "en": "...must be made fit to be directed — whether the fire kasiṇa, the white kasiṇa or the light kasiṇa.",
+  "why": "abhinīhārakkhamaṃ refers to the jhāna; kasiṇa spelling"
+ },
+ "1088": {
+  "pt": "Dentre estes três kasiṇas, o kasiṇa de luz é aqui declarado o melhor por aqueles que fizeram mérito.",
+  "en": "Among these three kasiṇas, the light kasiṇa is here declared the best by those who have made merit.",
+  "why": "katapuññehi is the agent of paridīpitaṃ"
+ },
+ "1089": {
+  "pt": "Portanto, o sábio, tendo produzido esse ou o outro na devida ordem e permanecendo apenas no plano de acesso...",
+  "en": "Therefore the wise one, having produced that or another in due order and standing only on the plane of access...",
+  "why": "upacārabhūmi = plane of access; 'himself' removed"
+ },
+ "1091": {
+  "pt": "A forma que está dentro do [âmbito do] jhāna expandido deve ser vista pelo yogī. Mas, enquanto ele vê essa forma...",
+  "en": "The form lying within the [range of the] extended jhāna is to be seen by the yogī. But while he is seeing that form...",
+  "why": "EN invented 'merely a visible object'; yogī term"
+ },
+ "1094": {
+  "en": "But having emerged, the bhikkhu should pervade [the space] with the light; in this way, step by step, the light becomes strong.",
+  "why": "bhikkhu policy; passive rendered actively"
+ },
+ "1097": {
+  "pt": "E esta é a ordem de produção deste olho divino: tomando como objeto aquela forma do tipo descrito...",
+  "en": "This is the order of producing this divine eye: taking as object that form of the kind described...",
+  "why": "uppādanakkama = order of producing"
+ },
+ "1098": {
+  "pt": "...quando a atenção surge na porta da mente, surgem as impulsões que tomam aquela mesma forma como objeto.",
+  "why": "manodvāra = porta da mente; yāni...javanāni are the ones taking the form"
+ },
+ "1100": {
+  "pt": "Aquele citta que realiza o propósito é considerado pertencente ao quarto jhāna; o conhecimento associado a esse citta é chamado de olho divino.",
+  "why": "citta is masculine; 'mente' for citta"
+ },
+ "1101": {
+  "pt": "Para o conhecimento do futuro e o conhecimento de [como os seres] vão conforme o kamma, não há preparação separada; eles se realizam por meio do olho divino.",
+  "why": "yathākammupaga = faring according to kamma, not 'renascer conforme as ações'"
+ },
+ "1103": {
+  "pt": "O bhikkhu que aqui ouve este livro supremo e o toma a peito, tendo atravessado por meio desta balsa, chega à outra margem do grande oceano do Abhidhamma.",
+  "en": "Whatever bhikkhu here hears this supreme treatise and takes it to heart, he goes to the far shore of the great ocean of the Abhidhamma, having crossed by means of this raft.",
+  "why": "bhikkhu policy; EN garbled"
+ },
+ "1104": {
+  "pt": "O conhecimento do futuro, o conhecimento de [como os seres] vão conforme o kamma e os cinco que começam pelos tipos de poder supranormal — estes são os sete conhecimentos diretos.",
+  "why": "yathākammupaga as in 1101"
+ },
+ "1108": {
+  "en": "When he wishes to go with an invisible body, having made the body dependent on the mind, [transforming] that body by means of the mind,",
+  "why": "EN invented 'one directs'; sentence continues in 1109"
+ },
+ "1109": {
+  "pt": "...ele então o eleva ao citta sublime; por ter o corpo como objeto, o conhecimento tem um objeto limitado.",
+  "en": "he then mounts it upon the exalted mind; since the body is its object, the knowledge has a limited object.",
+  "why": "EN 'when the mind is exalted' misreads the locative"
+ },
+ "1110": {
+  "en": "When he wishes to go with a visible body, having made the mind dependent on the body, [transforming] that mind by means of the body,",
+  "why": "EN invented 'one directs'"
+ },
+ "1112": {
+  "en": "When it makes the future or the past its domain, it then has a past object or a future range.",
+  "why": "the two cases are alternatives"
+ },
+ "1113": {
+  "en": "But when the bhikkhu goes with a visible body, its range should be declared to be the present.",
+  "why": "bhikkhu policy"
+ },
+ "1114": {
+  "en": "At the time of transforming the body by means of the mind, or the mind by means of the body, it has an internal object.",
+  "why": "EN garbled"
+ },
+ "1120": {
+  "pt": "Tem um objeto limitado ao conhecer os [cittas] limitados; mas, ao conhecer os médios, seu domínio é o sublime.",
+  "en": "It has a limited object when knowing limited [cittas]; but when knowing the middling ones, it has the exalted as its range.",
+  "why": "the objects are cittas, not 'dhammas'; EN 'is a limited object'"
+ },
+ "1122": {
+  "en": "It has the path as object when knowing the path citta; but its having the path as object is held to be only figurative.",
+  "why": "pariyāyena = figuratively"
+ },
+ "1124": {
+  "en": "in knowing the minds of others, it is declared to have a past object, and likewise a future range.",
+  "why": "EN 'is a past object'"
+ },
+ "1126": {
+  "en": "Therein, what has reached the three moments is the momentary present; but this, included within one or two runs of continuity,",
+  "why": "EN garbled"
+ },
+ "1127": {
+  "en": "the experts in continuity call the continuity-present; the last, delimited by a single existence, is called the period-present.",
+  "why": "sentence continues from 1126; addhā = period, as in PT"
+ },
+ "1129": {
+  "en": "And just as, when a handful of flowers is thrown into the sky, one stalk inevitably strikes another stalk,",
+  "why": "EN redundant 'with its stalk'"
+ },
+ "1130": {
+  "pt": "assim também, quando se adverte aos cittas de uma grande multidão, o citta de um inevitavelmente atinge o de outro.",
+  "en": "so too, when the minds of a great multitude are adverted to, one person's mind inevitably strikes another's.",
+  "why": "citta is masculine; simile of striking"
+ },
+ "1131": {
+  "pt": "O citta com o qual se adverte e o citta com o qual se conhece — por esses dois não poderem coexistir, isso não é correto.",
+  "why": "citta is masculine"
+ },
+ "1132": {
+  "pt": "E porque o javana e a advertência teriam objetos diferentes — posição inaceitável —, declara-se que isso não é correto.",
+  "en": "And because the javana and the adverting would come to have different objects — an untenable position — it is declared not to be correct.",
+  "why": "aniṭṭhe ṭhāne = untenable position (logical), not 'undesirable case'"
+ },
+ "1134": {
+  "en": "Even the present called 'period' is to be explained by way of the javana run, it is stated; here is the method of explanation.",
+  "why": "EN garbled"
+ },
+ "1135": {
+  "pt": "Pois quando aquele que tem poder supranormal adverte para conhecer o citta de outro, o seu citta de advertência, [tomando] o que se chama presente momentâneo...",
+  "en": "For when the one with psychic power adverts in order to know another's mind, his adverting mind, [taking] what is called the momentary present...",
+  "why": "EN 'is called the present moment' misreads; iddhi term"
+ },
+ "1136": {
+  "pt": "...e fazendo-o então seu objeto, cessa junto com ele; e surgem para ele quatro ou cinco impulsões.",
+  "why": "gender agreement with citta"
+ },
+ "1137": {
+  "pt": "O último desses cittas é chamado de citta de poder supranormal; deve-se declarar que os restantes são cittas da esfera dos sentidos.",
+  "why": "citta is masculine; iddhi term"
+ },
+ "1138": {
+  "pt": "Mas, para todos eles, aquele mesmo citta que cessou é o objeto; portanto, todos eles também...",
+  "why": "gender agreement"
+ },
+ "1139": {
+  "pt": "...têm um único objeto, pois não têm objetos diferentes; e é em virtude do período que têm um objeto presente.",
+  "en": "...have a single object, for they do not have different objects; and it is by way of the period that they have a present object.",
+  "why": "EN garbled; PT clarified"
+ },
+ "1140": {
+  "pt": "Mesmo havendo um único objeto, só o citta de poder supranormal conhece o citta de outro, e não os outros, assim como...",
+  "why": "gender agreement; iddhi term"
+ },
+ "1141": {
+  "pt": "...na porta do olho, a consciência vê a forma e não outra coisa; exatamente assim, só aquele citta de poder supranormal conhece.",
+  "why": "'mente' for citta; iddhi term"
+ },
+ "1142": {
+  "pt": "Por ter o citta alheio como objeto, tem um objeto externo; o conhecimento que penetra o citta alheio também ocorre apenas nessas oito [divisões].",
+  "en": "Because it has another's mind as its object, it has an external object; the knowledge of others' minds also operates only in these eight [divisions].",
+  "why": "aṭṭhasu = the eight object divisions, not 'eight types of citta'"
+ },
+ "1144": {
+  "en": "When recollecting the aggregates of the sense sphere, it should be explained that it has only a limited object.",
+  "why": "EN 'is a limited object'"
+ },
+ "1148": {
+  "pt": "Embora o conhecimento que penetra o citta alheio e o conhecimento de [como os seres] vão conforme o kamma tenham objetos passados, no entanto...",
+  "why": "yathākammupaga term"
+ },
+ "1150": {
+  "pt": "Para o conhecimento de [como os seres] vão conforme o kamma, [o objeto é] apenas a volição passada; para o conhecimento das vidas passadas, não há nada que esteja fora de seu domínio.",
+  "en": "For the knowledge of faring according to kamma, too, [the object is] only past volition; for the knowledge of past lives there is nothing outside its range.",
+  "why": "EN merged the two knowledges and inverted the sense"
+ },
+ "1152": {
+  "pt": "Ao recordar o nome e a linhagem, seu domínio é não classificável; o conhecimento das vidas passadas também ocorre apenas nessas oito [divisões].",
+  "en": "When recollecting a name and clan, it has a non-classifiable range; the knowledge of past lives also operates only in these eight [divisions].",
+  "why": "navattabba = not classifiable; aṭṭhasu = eight object divisions"
+ },
+ "1154": {
+  "pt": "Na ordem dos objetos, o olho divino é semelhante ao ouvido divino; a forma e o som — esta é a única diferença entre os dois.",
+  "why": "PT reversed the comparison"
+ },
+ "1156": {
+  "pt": "Para quem compreende: 'o que renascerá na esfera dos sentidos', tem um objeto limitado; [e ao compreender] o que renascerá no futuro nas esferas da matéria sutil e imaterial...",
+  "en": "When one knows, 'what will be reborn in the sense sphere', it has a limited object; [and knowing] what will be reborn in the future in the fine-material and immaterial spheres...",
+  "why": "EN 'is a limited object'; nibbattissati = will be reborn"
+ },
+ "1163": {
+  "pt": "Ao compreender o nome e a linhagem de qualquer pessoa no futuro, assim como no conhecimento das vidas passadas, seu domínio é não classificável.",
+  "en": "In knowing the name and clan of anyone in the future, as with the knowledge of past lives, it has a non-classifiable range.",
+  "why": "navattabba = not classifiable"
+ },
+ "1164": {
+  "pt": "E como o conhecimento de [como os seres] vão conforme o kamma ocorre nas cinco divisões de objetos, como o limitado etc.?",
+  "why": "yathākammupaga term"
+ },
+ "1167": {
+  "pt": "Tem um objeto externo ao compreender o kamma de outros; assim deve ser conhecida a ocorrência também do conhecimento de [como os seres] vão conforme o kamma.",
+  "why": "yathākammupaga term"
+ },
+ "1169": {
+  "pt": "Que todo homem sensato ouça este livro, rico em palavras de sentidos e sílabas variados, que extrai significado doce e entendimento e traz alegria ao coração dos ouvintes.",
+  "en": "May any thoughtful person listen to this book, rich in words of varied meanings and syllables, which draws forth sweet meaning and understanding and brings joy to the hearts of its hearers.",
+  "why": "vaṇṇa = syllables, not 'cores'"
+ },
+ "1170": {
+  "en": "Since, having developed concentration together with the direct knowledges, paññā is to be developed immediately afterwards by that wise bhikkhu,",
+  "why": "bhikkhu policy"
+ },
+ "1171": {
+  "en": "therefore I shall now explain briefly, for the bhikkhus, the supreme development of wisdom, which brings supreme joy and happiness.",
+  "why": "bhikkhu policy"
+ },
+ "1173": {
+  "pt": "A paññā [aqui] é a paññā de visão profunda associada ao citta meritório; ela compreende, por isso é paññā — ou é o conhecer de modo distinto.",
+  "why": "'mente meritória' for puññacitta"
+ },
+ "1176": {
+  "en": "Consciousness, however, knows objects such as blue and yellow, and it is also able to penetrate characteristics such as impermanence.",
+  "why": "EN inverted 'sakkoti' (able) into 'unable'"
+ },
+ "1178": {
+  "pt": "A distinção entre esses três foi assim declarada. A penetração da natureza própria de todos os dhammas...",
+  "en": "The distinction among these three has thus been declared. The penetration of the intrinsic nature of all dhammas...",
+  "why": "this phrase is the characteristic named in 1179, not 'function' or 'meaning'"
+ },
+ "1179": {
+  "pt": "...é a característica da paññā, explicada pelos que conhecem as características; sua função é considerada a destruição da escuridão da ilusão.",
+  "en": "...is the characteristic of wisdom, explained by those who know characteristics; its function is held to be the destruction of the darkness of delusion.",
+  "why": "continues 1178"
+ },
+ "1187": {
+  "pt": "Tudo o que é originado por condições, os resultantes, os funcionais, o Nibbāna e o sentido do que é falado — estes cinco são designados 'significado'.",
+  "why": "kriyā = functional [cittas], not 'ações funcionais'"
+ },
+ "1188": {
+  "en": "The cause that produces a fruit, the noble path, what is spoken, and the wholesome and unwholesome—these five are designated 'dhamma'.",
+  "why": "'dhamma' here is a technical sense, not the Teaching"
+ },
+ "1192": {
+  "pt": "Tendo o yogī se familiarizado, por meio do aprendizado e assim por diante, com os dhammas como os agregados e outros, que são o solo [da paññā],",
+  "en": "Having become familiar, by way of learning and so on, with the dhammas such as the aggregates, which are its soil,",
+  "why": "uggaha = learning; yogī term; EN invented 'should first'"
+ },
+ "1193": {
+  "en": "and having perfected virtue and purification of mind, then, while accomplishing the five purifications beginning with purification of view,",
+  "why": "one sentence 1192–1194"
+ },
+ "1194": {
+  "en": "it should be developed by the bhikkhu endowed with that wisdom, fearful of birth and the rest, longing for the end of becoming.",
+  "why": "bhikkhu policy; bhavābhāva = end of becoming"
+ },
+ "1199": {
+  "en": "Whatever mind-born thing has the characteristic of perceiving, gathering all of that together, it is called the aggregate of perception.",
+  "why": "EN made a general claim of all mind-born things"
+ },
+ "1200": {
+  "en": "Whatever mind-produced thing has the characteristic of volitional forming, gathering all of that together, it is made the aggregate of formations.",
+  "why": "EN made a general claim of all mind-produced things"
+ },
+ "1201": {
+  "pt": "Ali, qualquer citta que tenha a característica de conhecer, reunindo tudo isso em um só grupo, constitui o agregado da consciência.",
+  "en": "Therein, whatever citta has the characteristic of cognizing, gathering all of that together, it is made the aggregate of consciousness.",
+  "why": "'mente' for citta; EN general claim"
+ },
+ "1202": {
+  "pt": "Os quatro grandes elementos e as vinte e quatro [formas] derivadas — ele apreende essa matéria, de vinte e oito tipos, como 'matéria'.",
+  "why": "gaṇhati has the meditator as subject"
+ },
+ "1203": {
+  "pt": "A vedanā e os demais, associados aos oitenta e um cittas [mundanos], são designados agregados da vedanā, da saññā, das formações e da consciência.",
+  "why": "saññā policy; 'consciência' for citta"
+ },
+ "1204": {
+  "pt": "Ele define os quatro agregados imateriais como 'mente' (nāma); o agregado da matéria é a 'matéria', e os agregados da mente são imateriais.",
+  "why": "agreement ('Define-se os'); subject is the meditator"
+ },
+ "1208": {
+  "en": "Having thus determined name-and-form according to its intrinsic nature, here, by means of many suttas, in order to strike down the delusion about a 'being',",
+  "why": "sattasammoha = delusion about a being"
+ },
+ "1210": {
+  "pt": "'Assim como, pela reunião das partes, surge a palavra 'carro', da mesma forma, existindo os agregados, há a convenção 'ser'.'",
+  "why": "ratha = carro; quotation marks"
+ },
+ "1216": {
+  "pt": "Dentre os dois, mente e matéria, a mente aqui é desprovida de força; ela não é capaz de prosseguir apenas por sua própria força.",
+  "en": "Of the two, name and form, name here is without power; by its own power alone it is not able to proceed.",
+  "why": "the pair (ubhinnaṃ), not 'arisen'"
+ },
+ "1223": {
+  "en": "Just as a boat, relying on men, goes on the ocean, so the material body proceeds, relying on name.",
+  "why": "manusse is plural"
+ },
+ "1225": {
+  "pt": "E o sábio, desejando libertar-se completamente do dukkha que começa com o nascimento, evitando os dois extremos, deve cultivar [esta purificação].",
+  "why": "PT invented 'a sabedoria'; the object is the purification of view of 1226"
+ },
+ "1227": {
+  "pt": "O [conhecimento] que se estabelece tendo conhecido as causas e condições deste nome-e-forma e superado a dúvida quanto aos três períodos de tempo...",
+  "en": "The [knowledge] that stands, having known the causes and conditions of this name-and-form and having crossed over doubt about the three periods of time,",
+  "why": "ṭhitaṃ qualifies the knowledge named in 1228"
+ },
+ "1228": {
+  "pt": "...é declarado o conhecimento chamado 'superação da dúvida'. Por um bhikkhu que deseja realizá-lo e busca o próprio bem...",
+  "en": "is declared to be the knowledge called the overcoming of doubt. By the bhikkhu who wishes to accomplish it and seeks his own welfare,",
+  "why": "continues 1227; sentence continues in 1229"
+ },
+ "1229": {
+  "en": "having adverted thus — 'What is the cause of name-and-form, or what could be its condition?' — first of all, with regard to the material body...",
+  "why": "continues 1228; EN invented 'should consider'"
+ },
+ "1231": {
+  "pt": "...assim, ele discerne mentalmente as causas e condições do corpo constituído das trinta e duas partes que começam desse modo.",
+  "why": "the 32 parts constitute the body; they are not 'conditions'"
+ },
+ "1232": {
+  "pt": "Ignorância, taṇhā, upādāna e kamma são a causa quádrupla; o alimento é considerado a condição deste corpo material.",
+  "why": "taṇhā and upādāna are never translated"
+ },
+ "1234": {
+  "pt": "Assim, estes cinco dhammas tornaram-se causa e condição; dentre eles, os três que começam com a ignorância são, como uma mãe, um forte apoio.",
+  "why": "dhammā, not 'fatores'"
+ },
+ "1241": {
+  "pt": "E também a dúvida de seis tipos declarada sobre o presente — todas elas, sem exceção, são abandonadas pelo yogī.",
+  "why": "yogī term"
+ },
+ "1246": {
+  "pt": "[Tudo] ocorre unicamente pela relação entre causa e fruto; ele contempla corretamente: 'há apenas nome-e-forma'.",
+  "why": "typo 'O ocorre'"
+ },
+ "1258": {
+  "pt": "Não há aqui deva ou Brahmā que seja o criador do saṃsāra; apenas dhammas puros fluem adiante, condicionados pelo conjunto de causas.'",
+  "why": "deva policy; Brahmā spelling"
+ },
+ "1260": {
+  "en": "is declared to be the knowledge called the overcoming of doubt; it is also called 'knowledge of the stability of dhammas', 'knowledge as it really is', and 'right seeing'.",
+  "why": "EN merged three alternative names into one"
  }
 }
