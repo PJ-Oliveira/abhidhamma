@@ -1,17 +1,17 @@
-import { t } from "./i18n.js?v=2592b205";
-import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, } from "./state.js?v=2592b205";
-import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=2592b205";
-import { loadChunk, renderSegments } from "./reader.js?v=2592b205";
-import { makeActivatable } from "./a11y.js?v=2592b205";
-import { findDossier, loadAndRenderDossier } from "./dossier.js?v=2592b205";
-import { initDictionaryPanel } from "./dictionary.js?v=2592b205";
-import { initSearchPanel } from "./search.js?v=2592b205";
-import { initExportPanel } from "./export.js?v=2592b205";
-import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=2592b205";
-import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=2592b205";
-import { AbhidhammavataraUI } from "./abhidhammavatara/ui.js?v=2592b205";
-import { initSelectionHandler, clearSelection } from "./selection.js?v=2592b205";
-import { createLogger } from "./logger.js?v=2592b205";
+import { t } from "./i18n.js?v=4bf6830b";
+import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, } from "./state.js?v=4bf6830b";
+import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=4bf6830b";
+import { loadChunk, renderSegments } from "./reader.js?v=4bf6830b";
+import { makeActivatable } from "./a11y.js?v=4bf6830b";
+import { findDossier, loadAndRenderDossier } from "./dossier.js?v=4bf6830b";
+import { initDictionaryPanel } from "./dictionary.js?v=4bf6830b";
+import { initSearchPanel } from "./search.js?v=4bf6830b";
+import { initExportPanel } from "./export.js?v=4bf6830b";
+import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=4bf6830b";
+import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=4bf6830b";
+import { AbhidhammavataraUI } from "./abhidhammavatara/ui.js?v=4bf6830b";
+import { initSelectionHandler, clearSelection } from "./selection.js?v=4bf6830b";
+import { createLogger } from "./logger.js?v=4bf6830b";
 const log = createLogger("app");
 function el(id) {
     const found = document.getElementById(id);
@@ -1390,7 +1390,7 @@ if (toggleInterlocutorBtn && interlocutorContainer) {
         if (!isInterlocutorLoaded) {
             toggleInterlocutorBtn.textContent = t('debate_btn_loading', settings.uiLang);
             try {
-                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=2592b205');
+                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=4bf6830b');
                 initInterlocutorPanel(interlocutorContainer);
                 isInterlocutorLoaded = true;
                 interlocutorContainer.addEventListener('interlocutor-submit', (e) => {

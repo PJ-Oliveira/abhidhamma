@@ -1,4 +1,4 @@
-import { DEFAULT_ANKI_CONFIG, DEFAULT_LEARN_AHEAD_MS, createInitialAnkiCardState, isCardMemorized, localDayString, normalizeAnkiConfig, scheduleAnkiCard, } from "../abhidhamma-srs/scheduler.js?v=2592b205";
+import { DEFAULT_ANKI_CONFIG, DEFAULT_LEARN_AHEAD_MS, createInitialAnkiCardState, isCardMemorized, localDayString, normalizeAnkiConfig, scheduleAnkiCard, } from "../abhidhamma-srs/scheduler.js?v=4bf6830b";
 export const AVATARA_ANKI_STORAGE_KEY = "abhidhammavatara.anki.v1";
 const WORD_RE = /[\p{L}\p{M}]+/gu;
 export function paliDifficulty(lines) {
@@ -39,6 +39,31 @@ export function buildAvataraAnkiDeck(verses) {
         cards.push(...sorted);
     }
     return { cards, byChapter, chapters, byId };
+}
+const HINT_LANGS = ["pt", "en", "es"];
+export function parseVerseHints(raw) {
+    if (!isRecord(raw) || !Array.isArray(raw.verses))
+        return null;
+    const out = new Map();
+    for (const item of raw.verses) {
+        if (!isRecord(item) || typeof item.n !== "number" || !Array.isArray(item.hints))
+            continue;
+        const hints = [];
+        for (const h of item.hints) {
+            if (!isRecord(h) || typeof h.word !== "string" || !h.word || !isRecord(h.gloss))
+                continue;
+            const gloss = h.gloss;
+            if (!HINT_LANGS.every((l) => typeof gloss[l] === "string" && gloss[l] !== ""))
+                continue;
+            hints.push({
+                word: h.word,
+                gloss: { pt: gloss.pt, en: gloss.en, es: gloss.es },
+            });
+        }
+        if (hints.length > 0)
+            out.set(item.n, hints);
+    }
+    return out;
 }
 export function createEmptyAvataraAnkiState(nowMs = Date.now()) {
     return {

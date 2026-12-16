@@ -183,7 +183,7 @@ afterEach(() => {
 
 describe('exported constants', () => {
   it('expose the documented vault identifiers', () => {
-    expect(APP_OFFLINE_CACHE_NAME).toBe('abhidhamma-cache-v35');
+    expect(APP_OFFLINE_CACHE_NAME).toBe('abhidhamma-cache-v36');
     expect(VAULT_CACHE_NAME).toBe('abhidhamma-anki-vault-v1');
     expect(VAULT_SNAPSHOT_PATH).toBe('/_offline_vault/abhidhamma-anki-progress.json');
     expect(VAULT_OPFS_FILENAME).toBe('abhidhamma-anki-progress.json');
