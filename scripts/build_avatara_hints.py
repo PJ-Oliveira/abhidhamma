@@ -131,7 +131,11 @@ def main() -> int:
             return True
         return any(part in {fold(term) for term in UNTRANSLATABLE} for part in parts)
 
-    overrides = {k: v for k, v in json.loads(OVERRIDES.read_text(encoding="utf-8")).items() if not k.startswith("_")}
+    override_doc = json.loads(OVERRIDES.read_text(encoding="utf-8"))
+    overrides = {k: v for k, v in override_doc.items() if not k.startswith("_")}
+    # Word-level corrections, checked before the lemma: the dictionary resolves some forms to the wrong lemma
+    # ("mato" -> "ma", "kato" -> "ka", "satto" -> "seven"). A null value means the word is never a hint.
+    word_overrides: dict[str, dict[str, str] | None] = override_doc.get("_words", {})
 
     def gloss_of(lemma: str) -> dict[str, str] | None:
         if lemma in overrides:
@@ -220,6 +224,10 @@ def main() -> int:
             if word[:1].isupper():
                 continue
             lem = lemma_of(word)
+            if word in word_overrides and word_overrides[word] is None:
+                continue
+            if word in word_overrides and not lem:
+                lem = word
             if not lem or is_known(word, lem):
                 # Known words are never glossed. A form containing a known stem ("bhikkhuno", "maggacittaṃ")
                 # or a compound with a known part is left out too.
@@ -227,7 +235,7 @@ def main() -> int:
             count = df[lem]
             if count > MAX_LEMMA_DF:
                 continue
-            gloss = gloss_of(lem)
+            gloss = dict(word_overrides[word]) if word in word_overrides else gloss_of(lem)
             if not gloss:
                 continue
             eligible += 1
@@ -239,7 +247,7 @@ def main() -> int:
         for _, li, wi, word, gloss in candidates:
             if len(picked) >= target:
                 break
-            lem = lemma_of(word)
+            lem = lemma_of(word) or word
             if lem in used_lemmas:
                 continue
             used_lemmas.add(lem)
