@@ -75,6 +75,7 @@ export class AvataraGameView {
         this.screen = "playing";
     }
     render(container, dataset, progress, lang, callbacks) {
+        progress = callbacks.getProgress?.() ?? progress;
         if (this.screen === "playing") {
             this.renderPlaying(container, dataset, progress, lang, callbacks);
         }

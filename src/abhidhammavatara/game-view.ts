@@ -34,6 +34,11 @@ export interface GameViewCallbacks {
     correct: number;
     total: number;
   }) => void;
+  /**
+   * Latest progress held by the parent. Attempts and finished matches are saved without redrawing the whole tab,
+   * so the snapshot passed to render() goes stale during a match; the lobby and the summary read this instead.
+   */
+  readonly getProgress?: () => AvataraProgressSnapshot;
 }
 
 type GameScreen = "lobby" | "playing" | "summary";
@@ -138,6 +143,7 @@ export class AvataraGameView {
     lang: AvataraLang,
     callbacks: GameViewCallbacks
   ): void {
+    progress = callbacks.getProgress?.() ?? progress;
     if (this.screen === "playing") {
       this.renderPlaying(container, dataset, progress, lang, callbacks);
     } else if (this.screen === "summary") {
