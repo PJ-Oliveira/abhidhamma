@@ -1,16 +1,16 @@
-import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=2592b205";
-import { AvataraGameView } from "./game-view.js?v=2592b205";
-import { getAvataraStrings } from "./i18n.js?v=2592b205";
-import { buildAvataraAnkiDeck, loadAvataraAnkiState, parseVerseHints, saveAvataraAnkiState, } from "./anki-engine.js?v=2592b205";
-import { AvataraAnkiView } from "./anki-view.js?v=2592b205";
-import { avataraDatasetLoader } from "./loader.js?v=2592b205";
-import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=2592b205";
-import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=2592b205";
-import { AvataraStudyView } from "./study-view.js?v=2592b205";
-import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=2592b205";
-import { AvataraSynthesisView } from "./synthesis-view.js?v=2592b205";
-import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js?v=2592b205";
-import { AvataraVerseQuestView } from "./verse-quest-view.js?v=2592b205";
+import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=f20905ec";
+import { AvataraGameView } from "./game-view.js?v=f20905ec";
+import { getAvataraStrings } from "./i18n.js?v=f20905ec";
+import { buildAvataraAnkiDeck, loadAvataraAnkiState, parseVerseHints, saveAvataraAnkiState, } from "./anki-engine.js?v=f20905ec";
+import { AvataraAnkiView } from "./anki-view.js?v=f20905ec";
+import { avataraDatasetLoader } from "./loader.js?v=f20905ec";
+import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=f20905ec";
+import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=f20905ec";
+import { AvataraStudyView } from "./study-view.js?v=f20905ec";
+import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=f20905ec";
+import { AvataraSynthesisView } from "./synthesis-view.js?v=f20905ec";
+import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js?v=f20905ec";
+import { AvataraVerseQuestView } from "./verse-quest-view.js?v=f20905ec";
 function esc(s) {
     if (!s)
         return "";
