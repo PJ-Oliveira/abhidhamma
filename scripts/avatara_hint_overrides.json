@@ -1,0 +1,108 @@
+{
+  "_comment": "Hand-reviewed glosses by dictionary lemma, used instead of the dictionary sense when the dictionary sense is a poor fit for the Abhidhammāvatāra's terminology.",
+  "kusala": {
+    "en": "wholesome",
+    "pt": "salutar",
+    "es": "saludable"
+  },
+  "akusala": {
+    "en": "unwholesome",
+    "pt": "insalutar",
+    "es": "insalubre"
+  },
+  "nāma": {
+    "en": "mentality (nāma)",
+    "pt": "mentalidade",
+    "es": "mentalidad"
+  },
+  "mahaggata": {
+    "en": "exalted (mahaggata)",
+    "pt": "sublime (mahaggata)",
+    "es": "sublime (mahaggata)"
+  },
+  "pasāda": {
+    "en": "sensitivity",
+    "pt": "sensibilidade",
+    "es": "sensibilidad"
+  },
+  "khandha": {
+    "en": "aggregate",
+    "pt": "agregado",
+    "es": "agregado"
+  },
+  "kicca": {
+    "en": "function",
+    "pt": "função",
+    "es": "función"
+  },
+  "pāka": {
+    "en": "resultant",
+    "pt": "resultante",
+    "es": "resultante"
+  },
+  "ārammaṇa": {
+    "en": "object",
+    "pt": "objeto",
+    "es": "objeto"
+  },
+  "nimitta": {
+    "en": "sign",
+    "pt": "sinal",
+    "es": "signo"
+  },
+  "bhāvanā": {
+    "en": "development (meditation)",
+    "pt": "desenvolvimento (meditação)",
+    "es": "desarrollo (meditación)"
+  },
+  "vutta": {
+    "en": "said",
+    "pt": "dito",
+    "es": "dicho"
+  },
+  "pavutta": {
+    "en": "occurred",
+    "pt": "ocorrido",
+    "es": "ocurrido"
+  },
+  "cuddasadhā": {
+    "en": "fourteen-fold",
+    "pt": "de catorze modos",
+    "es": "de catorce modos"
+  },
+  "nāmarūpa": {
+    "en": "mentality-materiality",
+    "pt": "mentalidade-materialidade",
+    "es": "mentalidad-materialidad"
+  },
+  "sesa": {
+    "en": "remaining",
+    "pt": "restante",
+    "es": "restante"
+  },
+  "satthu": {
+    "en": "teacher",
+    "pt": "mestre",
+    "es": "maestro"
+  },
+  "bhūma": {
+    "en": "plane",
+    "pt": "plano",
+    "es": "plano"
+  },
+  "vīthi": {
+    "en": "process (of cognition)",
+    "pt": "processo (cognitivo)",
+    "es": "proceso (cognitivo)"
+  },
+  "yoni": {
+    "en": "realm of birth",
+    "pt": "modo de nascimento",
+    "es": "modo de nacimiento"
+  },
+  "gotrabhū": {
+    "en": "change-of-lineage",
+    "pt": "mudança de linhagem",
+    "es": "cambio de linaje"
+  }
+}
