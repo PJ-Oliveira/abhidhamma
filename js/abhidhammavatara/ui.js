@@ -1,16 +1,17 @@
-import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=5666c1ce";
-import { AvataraGameView } from "./game-view.js?v=5666c1ce";
-import { getAvataraStrings } from "./i18n.js?v=5666c1ce";
-import { buildAvataraAnkiDeck, loadAvataraAnkiState, parseVerseHints, saveAvataraAnkiState, } from "./anki-engine.js?v=5666c1ce";
-import { AvataraAnkiView } from "./anki-view.js?v=5666c1ce";
-import { avataraDatasetLoader } from "./loader.js?v=5666c1ce";
-import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=5666c1ce";
-import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=5666c1ce";
-import { AvataraStudyView } from "./study-view.js?v=5666c1ce";
-import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=5666c1ce";
-import { AvataraSynthesisView } from "./synthesis-view.js?v=5666c1ce";
-import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js?v=5666c1ce";
-import { AvataraVerseQuestView } from "./verse-quest-view.js?v=5666c1ce";
+import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=700cdbfd";
+import { AvataraGameView } from "./game-view.js?v=700cdbfd";
+import { getAvataraStrings } from "./i18n.js?v=700cdbfd";
+import { buildAvataraAnkiDeck, loadAvataraAnkiState, parseVerseHints, saveAvataraAnkiState, } from "./anki-engine.js?v=700cdbfd";
+import { AvataraAnkiView } from "./anki-view.js?v=700cdbfd";
+import { avataraDatasetLoader } from "./loader.js?v=700cdbfd";
+import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=700cdbfd";
+import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=700cdbfd";
+import { AvataraStudyView } from "./study-view.js?v=700cdbfd";
+import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=700cdbfd";
+import { AvataraSynthesisView } from "./synthesis-view.js?v=700cdbfd";
+import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js?v=700cdbfd";
+import { AvataraVerseQuestView } from "./verse-quest-view.js?v=700cdbfd";
+import { parseSkeleton, parseWordGloss } from "./skeleton-engine.js?v=700cdbfd";
 function esc(s) {
     if (!s)
         return "";
@@ -35,6 +36,8 @@ export class AbhidhammavataraUI {
     verseBankState = "idle";
     verseHints = null;
     verseHintsRequested = false;
+    studyAids = { words: null, skeleton: null };
+    studyAidsRequested = false;
     onRouteTabChange;
     lang;
     activeTab = "study";
@@ -132,6 +135,22 @@ export class AbhidhammavataraUI {
             .finally(() => {
             if (this.activeTab === "quest" || this.activeTab === "anki")
                 this.render();
+        });
+    }
+    ensureStudyAids() {
+        if (this.studyAidsRequested)
+            return;
+        this.studyAidsRequested = true;
+        const get = (url) => fetch(url).then((r) => (r.ok ? r.json() : Promise.reject(new Error("http"))));
+        void Promise.allSettled([
+            get("./data/srs/abhidhammavatara_words.json"),
+            get("./data/srs/abhidhammavatara_skeleton.json"),
+        ]).then(([words, skeleton]) => {
+            this.studyAids = {
+                words: words.status === "fulfilled" ? parseWordGloss(words.value) : null,
+                skeleton: skeleton.status === "fulfilled" ? parseSkeleton(skeleton.value) : null,
+            };
+            this.verseQuestView.setAids(this.studyAids);
         });
     }
     ensureVerseHints() {
@@ -284,10 +303,11 @@ export class AbhidhammavataraUI {
         }
         else if (this.activeTab === "quest") {
             this.ensureVerseBank();
+            this.ensureStudyAids();
             const labels = {};
             for (const ch of dataset.chapters)
                 labels[ch.chapter] = `${ch.chapter}. ${ch.paliSubhead}`;
-            this.verseQuestView.render(bodyMount, this.progress.verseQuest ?? createEmptyVerseQuest(), this.lang, { onUpdate: (next) => this.persistQuiet({ ...this.progress, verseQuest: next }) }, { bank: this.verseBank, loadFailed: this.verseBankState === "failed", chapterLabels: labels });
+            this.verseQuestView.render(bodyMount, this.progress.verseQuest ?? createEmptyVerseQuest(), this.lang, { onUpdate: (next) => this.persistQuiet({ ...this.progress, verseQuest: next }) }, { bank: this.verseBank, loadFailed: this.verseBankState === "failed", chapterLabels: labels, aids: this.studyAids });
         }
         else if (this.activeTab === "anki") {
             this.ensureVerseBank();
