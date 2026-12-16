@@ -51,6 +51,9 @@ const byFile = new Map(); // relative path -> { text, ranges[] }
 for (const f of fs.readdirSync(rawDir).filter((n) => n.endsWith('.json'))) {
   for (const entry of JSON.parse(fs.readFileSync(path.join(rawDir, f), 'utf8'))) {
     const rel = decodeURIComponent(new URL(entry.url).pathname.replace(/^\//, ''));
+    // Offsets only make sense against the exact text they were measured on: skip runs of an older build.
+    const onDisk = path.join(ROOT, rel);
+    if (fs.existsSync(onDisk) && fs.readFileSync(onDisk, 'utf8') !== entry.text) continue;
     const cur = byFile.get(rel) ?? { text: entry.text, ranges: [] };
     // Same URL can be served with a different cache-busting query: it is the same file, so the text is the same.
     cur.ranges.push(...entry.ranges);

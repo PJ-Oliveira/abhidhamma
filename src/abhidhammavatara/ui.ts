@@ -333,6 +333,7 @@ export class AbhidhammavataraUI {
           this.progress = next;
           void this.store.save(next);
         },
+        getProgress: () => this.progress,
       });
     } else if (this.activeTab === "quest") {
       this.ensureVerseBank();
