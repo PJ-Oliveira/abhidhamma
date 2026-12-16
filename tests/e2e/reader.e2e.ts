@@ -6,6 +6,7 @@ import { t } from '../../src/i18n.js';
 import {
   assertSiteServed,
   BASE_URL,
+  expandTreeAncestors,
   launchBrowser,
   openSite,
   PHONE,
@@ -25,11 +26,15 @@ const readJson = <T>(rel: string): T => JSON.parse(fs.readFileSync(REPO + rel, '
 
 interface TocEntry { id: number | string; rend: string; text: string; chunk: number }
 interface PartEntry { label: string; files: string[]; toc: TocEntry[] }
-interface WorkEntry { id: string; title: string; languages?: string[]; parts: Record<string, PartEntry> }
+interface WorkEntry { id: string; title: string; author?: string; emphasis?: string; languages?: string[]; parts: Record<string, PartEntry> }
 interface Seg { id: number | string; rend: string; paranum: string | number | null; pali: string; en: string; pt: string; es: string; notes?: string[] }
 
 const manifest = readJson<{ groups: Record<string, WorkEntry[]> }>('data/manifest.json');
 const GROUP_ORDER = ['abhidhamma', 'outros', 'visuddhimagga', 'comentarios'];
+/** Emphasis levels under each author in Contemporary Commentaries, in the order src/tree.ts renders them. */
+const EMPHASIS_ORDER = ['vipassana', 'abhidhamma'];
+/** Authors of Contemporary Commentaries in order of first appearance in the manifest. */
+const COMMENTARY_AUTHORS = [...new Set((manifest.groups.comentarios ?? []).map((w) => w.author).filter((a): a is string => !!a))];
 const WORKS: Array<WorkEntry & { group: string }> = Object.entries(manifest.groups).flatMap(([g, ws]) => ws.map((w) => ({ ...w, group: g })));
 const work = (id: string): WorkEntry & { group: string } => {
   const w = WORKS.find((x) => x.id === id);
@@ -114,6 +119,8 @@ async function openLeaf(page: Page, workId: string, partKey: string): Promise<vo
     );
     const el = label.asElement();
     if (!el) throw new Error(`nó ${w.title} não encontrado`);
+    // Commentary works sit under collapsed Author → Emphasis nodes: open those first.
+    await expandTreeAncestors(page, el);
     await el.click();
     if (Object.keys(w.parts).length === 1) {
       await waitFirstSeg(page, firstId(workId, partKey));
@@ -205,10 +212,14 @@ describe('3. Tree (#tree)', () => {
       const expected = [
         ...GROUP_ORDER.map((g) => ({
           title: t(`groupTitle_${g}`, 'en'),
-          works: manifest.groups[g]!.map((w) => ({
-            label: w.title,
-            leaves: Object.keys(w.parts).map((k) => [w.id, k, t(`part_${k}`, 'en') || w.parts[k]!.label]),
-          })),
+          // Contemporary Commentaries lists authors at the top level (works nest below Author → Emphasis).
+          works:
+            g === 'comentarios'
+              ? COMMENTARY_AUTHORS.map((a) => ({ label: a, leaves: [] }))
+              : manifest.groups[g]!.map((w) => ({
+                  label: w.title,
+                  leaves: Object.keys(w.parts).map((k) => [w.id, k, t(`part_${k}`, 'en') || w.parts[k]!.label]),
+                })),
         })),
         { title: t('groupTitle_dossiers', 'en'), works: [{ label: 'Sukkhavipassaka & Paññāvimutta', leaves: [] }] },
       ];
@@ -216,8 +227,40 @@ describe('3. Tree (#tree)', () => {
       expect(dom.slice(0, 4)).toEqual(expected.slice(0, 4));
       expect(dom[4]!.title).toBe(expected[4]!.title);
       expect(dom[4]!.works.map((w) => w.label)).toEqual(['Sukkhavipassaka & Paññāvimutta']);
-      // 44 leaves in total
-      expect(dom.slice(0, 4).flatMap((g) => g.works.flatMap((w) => w.leaves)).length).toBe(WORKS.reduce((n, w) => n + Object.keys(w.parts).length, 0));
+      // Every part of every work is a leaf somewhere in the tree, including the ones nested under authors.
+      const leafCount = await s.page.$$eval('#tree .node-label.leaf[data-work-id]', (l) => l.length);
+      expect(leafCount).toBe(WORKS.reduce((n, w) => n + Object.keys(w.parts).length, 0));
+      noErrors(s);
+    } finally {
+      await s.dispose();
+    }
+  });
+
+  it('nests Contemporary Commentaries as Author → Emphasis → Work, every level collapsed until opened', async () => {
+    const s = await openEn();
+    try {
+      const authorNodes = await s.page.evaluate(() => {
+        const group = [...document.querySelectorAll('#tree > ul > li')].find((g) => g.querySelector(':scope > .group-title')?.textContent === 'Contemporary Commentaries')!;
+        return [...group.querySelectorAll(':scope > ul > li')].map((author) => ({
+          author: author.querySelector(':scope > .node-label span:not(.caret)')!.textContent,
+          open: (author.querySelector(':scope > ul') as HTMLElement).style.display !== 'none',
+          emphases: [...author.querySelectorAll(':scope > ul > li')].map((e) => ({
+            label: e.querySelector(':scope > .node-label span:not(.caret)')!.textContent,
+            works: [...e.querySelectorAll(':scope > ul > li')].map((w) => w.querySelector(':scope > .node-label span:not(.caret)')?.textContent ?? w.querySelector(':scope > .node-label')!.textContent),
+          })),
+        }));
+      });
+      const commentaries = manifest.groups.comentarios!;
+      expect(authorNodes.map((a) => a.author)).toEqual(COMMENTARY_AUTHORS);
+      expect(authorNodes.every((a) => a.open === false)).toBe(true);
+      authorNodes.forEach((node, i) => {
+        const mine = commentaries.filter((w) => w.author === COMMENTARY_AUTHORS[i]);
+        const expectedEmphases = EMPHASIS_ORDER.filter((e) => mine.some((w) => w.emphasis === e));
+        expect(node.emphases.map((e) => e.label)).toEqual(expectedEmphases.map((e) => t(`emphasis_${e}`, 'en')));
+        node.emphases.forEach((e, j) => {
+          expect(e.works).toEqual(mine.filter((w) => w.emphasis === expectedEmphases[j]).map((w) => w.title));
+        });
+      });
       noErrors(s);
     } finally {
       await s.dispose();
@@ -1070,8 +1113,9 @@ describe('6. Reading: Pāli / translation toggles, font size, language', () => {
             stored: JSON.parse(localStorage.getItem('atp.settings.v1')!),
           }));
           expect(r.select).toBe(lang);
-          expect(r.rail).toEqual(['navTipitaka', 'navDictionary', 'navHistory', 'navSearch', 'navSettingsTitle', 'navExport', 'navSrs'].map((k) => t(k, lang)));
-          expect(r.lbl).toEqual(['navTipitaka', 'navDictionary', 'navHistory', 'navSearch', 'navSettings', 'navExport', 'navSrs'].map((k) => t(k, lang)));
+          // The rail ends with the Abhi-Avatāra entry (its aria-label is the long title, its visible label the short one).
+          expect(r.rail).toEqual(['navTipitaka', 'navDictionary', 'navHistory', 'navSearch', 'navSettingsTitle', 'navExport', 'navSrs', 'navAvataraTitle'].map((k) => t(k, lang)));
+          expect(r.lbl).toEqual(['navTipitaka', 'navDictionary', 'navHistory', 'navSearch', 'navSettings', 'navExport', 'navSrs', 'navAvatara'].map((k) => t(k, lang)));
           expect(r.groups).toEqual([...GROUP_ORDER, 'dossiers'].map((g) => t(`groupTitle_${g}`, lang)));
           expect(r.crumb).toBe(`${t('groupTitle_abhidhamma', lang)} › Dhammasaṅgaṇī`);
           expect(r.active).toEqual(['dhammasangani/mula']);

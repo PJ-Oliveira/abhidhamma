@@ -171,3 +171,10 @@ Every bug listed below has been fixed in the source code/corpus and is guarded b
     - **Issue:** Self-closing XML tags `<p rend="..."/>` appeared in `pali`, some segments had empty `pt` or `es`, and untranslated English technical terms, psychologizations (`inconsciente` for *bhavaṅga*), and PT-PT infinitive constructions (`continua a...`) remained in the PT/ES corpus.
     - **Fix:** Sanitized all 93,252 segments across the 21 works in `data/works/**` and rebuilt all search shards in `data/search/**`.
     - **Preventive Test:** `BUG #019, #020 & #021` in [regressions.test.ts](file:///Users/pauloo/Desktop/abhidhamma/tests/unit/regressions.test.ts#L137-L164) and [corpus-integrity.test.ts](file:///Users/pauloo/Desktop/abhidhamma/tests/unit/corpus-integrity.test.ts).
+
+### E2E Suite Alignment (December 2026)
+25. **BUG #029 — Dictionary frequency badge overflows a 375px phone**:
+    - **Issue:** In the Dictionary panel, the inline badge `.dict-entry .pos` (e.g. `9297× · 0.49%`) kept its 6px left margin past the panel edge when the headword line was full, so the whole document scrolled horizontally on phones.
+    - **Fix:** `css/style.css` (mirrored in `dist/css/style.css`): `.dict-entry .headword` wraps with `overflow-wrap: anywhere`; `.dict-entry .pos` is `inline-block` with `max-width: 100%`.
+    - **Preventive Test:** `PHONE 375px: Dictionary panel with long results keeps the document within the viewport` in `tests/e2e/tools-dictionary-search.e2e.ts`.
+26. **Stale E2E expectations (not product bugs)** — tree nesting by author, 8-button rail, single-mode SRS area, renamed Mnemonic Lab, 25-work export list. Details and the per-file before/after in [09_e2e_suite.md](09_e2e_suite.md).

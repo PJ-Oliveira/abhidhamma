@@ -2,7 +2,7 @@ import { spawn, type ChildProcess } from 'node:child_process';
 import * as fs from 'node:fs';
 import * as os from 'node:os';
 import * as path from 'node:path';
-import puppeteer, { type Browser, type Page } from 'puppeteer';
+import puppeteer, { type Browser, type ElementHandle, type Page } from 'puppeteer';
 
 /**
  * Shared harness for the E2E suite.
@@ -61,6 +61,8 @@ export async function launchBrowser(): Promise<LaunchedBrowser> {
       '--no-first-run',
       '--no-default-browser-check',
       '--disable-gpu',
+      // Chrome refuses to start as root (containers, CI) unless the sandbox is disabled.
+      ...(process.getuid?.() === 0 ? ['--no-sandbox'] : []),
       `--user-data-dir=${profile}`,
       'about:blank',
     ],
@@ -151,6 +153,10 @@ export async function openSite(
     if (r.url().startsWith(BASE_URL)) httpErrors.push(`failed ${r.url()} ${r.failure()?.errorText ?? ''}`);
   });
 
+  // Optional browser-side JS coverage (see scripts/e2e_coverage.mjs): enabled by E2E_COVERAGE_DIR.
+  const coverageDir = process.env.E2E_COVERAGE_DIR;
+  if (coverageDir) await page.coverage.startJSCoverage({ resetOnNavigation: false });
+
   await page.goto(BASE_URL + (opts.hash ?? ''), { waitUntil: 'load' });
   if (opts.waitForTree !== false) {
     await page.waitForSelector('.node-label.leaf', { timeout: 30000 });
@@ -161,9 +167,39 @@ export async function openSite(
     consoleErrors,
     httpErrors,
     dispose: async () => {
+      if (coverageDir) await saveCoverage(page, coverageDir);
       await context.close();
     },
   };
+}
+
+/** Writes the page's V8 coverage as one JSON file (only scripts served by the site under test). */
+async function saveCoverage(page: Page, dir: string): Promise<void> {
+  try {
+    const entries = await page.coverage.stopJSCoverage();
+    const own = entries.filter((e) => e.url.startsWith(BASE_URL) && /\/js\//.test(e.url));
+    fs.mkdirSync(dir, { recursive: true });
+    const name = `cov-${process.pid}-${Date.now()}-${Math.random().toString(36).slice(2, 8)}.json`;
+    fs.writeFileSync(path.join(dir, name), JSON.stringify(own.map((e) => ({ url: e.url, text: e.text, ranges: e.ranges }))));
+  } catch {
+    /* coverage is best effort: a closed page must never fail a test */
+  }
+}
+
+/**
+ * Expands every collapsed ancestor list of a tree node (group → author → emphasis → work) so that the node
+ * becomes visible and clickable. The Tipiṭaka tree nests Contemporary Commentaries as
+ * Author → Emphasis → Work, and each level starts collapsed.
+ */
+export async function expandTreeAncestors(page: Page, node: ElementHandle<Element>): Promise<void> {
+  await page.evaluate((el) => {
+    const closed: HTMLElement[] = [];
+    for (let up = el.parentElement; up && up.id !== 'tree'; up = up.parentElement) {
+      if (up.tagName === 'UL' && (up as HTMLElement).style.display === 'none') closed.unshift(up as HTMLElement);
+    }
+    // Outermost first: each label toggles the list that follows it.
+    for (const ul of closed) (ul.previousElementSibling as HTMLElement | null)?.click();
+  }, node);
 }
 
 /** Plain delay for UI transitions that have no observable event. Keep it short. */
