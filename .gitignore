@@ -15,3 +15,6 @@ coverage/
 
 test-results/
 playwright-report/
+
+# Browser-side E2E coverage (scripts/e2e_coverage.mjs)
+coverage-e2e/

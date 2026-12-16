@@ -6,6 +6,7 @@ import { t } from '../../src/i18n.js';
 import {
   assertSiteServed,
   BASE_URL,
+  expandTreeAncestors,
   DESKTOP,
   launchBrowser,
   openSite,
@@ -151,6 +152,8 @@ async function openLeaf(page: Page, workId: string, partKey: string): Promise<vo
     );
     const el = label.asElement();
     if (!el) throw new Error(`nó da obra ${w.title} não encontrado`);
+    // Commentary works sit under collapsed Author → Emphasis nodes: open those first.
+    await expandTreeAncestors(page, el);
     await el.click();
     if (Object.keys(w.parts).length === 1) {
       // Single-part works open straight from the work label.
@@ -163,8 +166,8 @@ async function openLeaf(page: Page, workId: string, partKey: string): Promise<vo
 }
 
 // ---------------------------------------------------------------------------------------------
-describe('1. Rail: 7 buttons, panel switching, .active, aria-*, collapse by active click', () => {
-  it('renders exactly 7 rail buttons in order with data-panel, aria-label, title and visible label from i18n (en)', async () => {
+describe('1. Rail: 8 buttons, panel switching, .active, aria-*, collapse by active click', () => {
+  it('renders exactly 8 rail buttons in order with data-panel, aria-label, title and visible label from i18n (en)', async () => {
     const s = await openEn();
     try {
       const rows = await s.page.evaluate(() =>
@@ -185,6 +188,7 @@ describe('1. Rail: 7 buttons, panel switching, .active, aria-*, collapse by acti
         ['settings', 'navSettingsTitle', 'navSettings'],
         ['export', 'navExport', 'navExport'],
         ['srs', 'navSrs', 'navSrs'],
+        ['study-abhidhammavatara', 'navAvataraTitle', 'navAvatara'],
       ];
       expect(rows).toEqual(
         keys.map(([panel, ariaKey, lblKey]) => ({
@@ -794,33 +798,35 @@ describe('11. Hash routing', () => {
     }
   });
 
-  const SRS_ROUTES: Array<{ hash: string; mode: 'vocab' | 'abhidhamma' | 'mnemonic'; main: string }> = [
-    { hash: '#/srs', mode: 'vocab', main: 'srs-full-body' },
-    { hash: '#/srs/abhidhamma', mode: 'abhidhamma', main: 'srs-abhidhamma-main' },
-    { hash: '#/srs/mnemonic', mode: 'mnemonic', main: 'srs-mnemonic-main' },
-    { hash: '#/tools/mnemonic', mode: 'mnemonic', main: 'srs-mnemonic-main' },
+  // The SRS area now hosts a single mode, the Mnemonic Lab. The vocabulary and Abhidhamma-cards modes were retired
+  // when Study Abhidhammāvatāra was added, so their old deep links must still land on the Lab (hash preserved).
+  const SRS_ROUTES: Array<{ hash: string; note: string }> = [
+    { hash: '#/srs', note: 'bare SRS link' },
+    { hash: '#/srs/mnemonic', note: 'current Lab link' },
+    { hash: '#/tools/mnemonic', note: 'legacy alias' },
+    { hash: '#/srs/vocab', note: 'retired vocabulary mode' },
+    { hash: '#/srs/abhidhamma', note: 'retired Abhidhamma-cards mode' },
   ];
   for (const r of SRS_ROUTES) {
-    it(`deep link ${r.hash} opens the SRS overlay in "${r.mode}" mode, hides the reader and collapses the side panel`, async () => {
+    it(`deep link ${r.hash} (${r.note}) opens the SRS overlay on the Mnemonic Lab, hides the reader and collapses the side panel`, async () => {
       const s = await openEn({ hash: r.hash });
       try {
-        await s.page.waitForFunction((id) => getComputedStyle(document.getElementById(id)!).display === 'flex', {}, r.main);
+        await s.page.waitForFunction(() => getComputedStyle(document.getElementById('srs-mnemonic-main')!).display === 'flex');
         const v = await s.page.evaluate(() => ({
           overlay: getComputedStyle(document.getElementById('reader-srs')!).display,
           content: getComputedStyle(document.getElementById('content')!).display,
           header: getComputedStyle(document.getElementById('reader-header')!).display,
-          panels: ['srs-full-body', 'srs-abhidhamma-main', 'srs-mnemonic-main'].map((id) => getComputedStyle(document.getElementById(id)!).display),
+          retiredViews: ['srs-full-body', 'srs-abhidhamma-main'].map((id) => document.getElementById(id)),
           tabs: [...document.querySelectorAll<HTMLElement>('.srs-tab-btn')].map((b) => [b.dataset.srsMode, b.classList.contains('active'), b.getAttribute('aria-selected')]),
           menu: [...document.querySelectorAll<HTMLElement>('.srs-menu-item')].map((b) => [b.dataset.srsMode, b.classList.contains('active')]),
           hash: location.hash,
         }));
-        const order = ['vocab', 'abhidhamma', 'mnemonic'];
         expect(v.overlay).toBe('flex');
         expect(v.content).toBe('none');
         expect(v.header).toBe('none');
-        expect(v.panels).toEqual(order.map((m) => (m === r.mode ? 'flex' : 'none')));
-        expect(v.tabs).toEqual(order.map((m) => [m, m === r.mode, m === r.mode ? 'true' : 'false']));
-        expect(v.menu).toEqual(order.map((m) => [m, m === r.mode]));
+        expect(v.retiredViews).toEqual([null, null]);
+        expect(v.tabs).toEqual([['mnemonic', true, 'true']]);
+        expect(v.menu).toEqual([['mnemonic', true]]);
         expect(v.hash).toBe(r.hash);
         const st = await shellState(s.page);
         expect(st.active).toEqual(['srs']);
@@ -832,21 +838,14 @@ describe('11. Hash routing', () => {
     });
   }
 
-  it('clicking the SRS mode tabs rewrites the hash (#/srs/mnemonic, #/srs/abhidhamma, #/srs) and swaps the visible view', async () => {
+  it('the SRS tab bar has the Mnemonic Lab tab only; clicking it keeps the view and rewrites the hash to #/srs/mnemonic', async () => {
     const s = await openEn({ hash: '#/srs' });
     try {
       await s.page.click('.srs-tab-btn[data-srs-mode="mnemonic"]');
       await s.page.waitForFunction(() => getComputedStyle(document.getElementById('srs-mnemonic-main')!).display === 'flex');
       expect(await s.page.evaluate(() => location.hash)).toBe('#/srs/mnemonic');
-      expect(await disp(s.page, '#srs-full-body')).toBe('none');
-      await s.page.click('.srs-tab-btn[data-srs-mode="abhidhamma"]');
-      await s.page.waitForFunction(() => getComputedStyle(document.getElementById('srs-abhidhamma-main')!).display === 'flex');
-      expect(await s.page.evaluate(() => location.hash)).toBe('#/srs/abhidhamma');
-      expect(await disp(s.page, '#srs-mnemonic-main')).toBe('none');
-      await s.page.click('.srs-tab-btn[data-srs-mode="vocab"]');
-      await s.page.waitForFunction(() => getComputedStyle(document.getElementById('srs-full-body')!).display === 'flex');
-      expect(await s.page.evaluate(() => location.hash)).toBe('#/srs');
-      expect(await s.page.$$eval('.srs-tab-btn', (bs) => bs.map((b) => b.getAttribute('aria-selected')))).toEqual(['true', 'false', 'false']);
+      expect(await s.page.$$eval('.srs-tab-btn', (bs) => bs.map((b) => [b.getAttribute('data-srs-mode'), b.getAttribute('aria-selected')]))).toEqual([['mnemonic', 'true']]);
+      expect(await s.page.$('.srs-tab-btn[data-srs-mode="vocab"], .srs-tab-btn[data-srs-mode="abhidhamma"]')).toBeNull();
       noErrors(s);
     } finally {
       await s.dispose();
@@ -1247,9 +1246,9 @@ describe('13. Responsiveness (<= 860px drawer behaviour, no horizontal overflow)
     { name: 'commentary text with version tabs', setup: (p) => openLeaf(p, 'lessons-in-abhidhamma', 'texto') },
     { name: 'text with chapter dropdown open', setup: async (p) => { await openLeaf(p, 'dhammasangani', 'mula'); await p.click('.chapter-nav-btn'); await p.waitForSelector('.chapter-nav-list:not([hidden])'); } },
     { name: 'dossier', setup: async (p) => { await p.click('.node-label.leaf.dossier-leaf'); await p.waitForSelector('#content .dossier-root'); } },
-    { name: 'SRS vocab', setup: async (p) => { await p.goto(BASE_URL + '#/srs'); await p.waitForFunction(() => getComputedStyle(document.getElementById('reader-srs')!).display === 'flex'); } },
-    { name: 'SRS abhidhamma', setup: async (p) => { await p.goto(BASE_URL + '#/srs/abhidhamma'); await p.waitForFunction(() => getComputedStyle(document.getElementById('srs-abhidhamma-main')!).display === 'flex'); } },
     { name: 'SRS mnemonic', setup: async (p) => { await p.goto(BASE_URL + '#/srs/mnemonic'); await p.waitForFunction(() => getComputedStyle(document.getElementById('srs-mnemonic-main')!).display === 'flex'); } },
+    { name: 'Abhi-Avatāra Anki overview', setup: async (p) => { await p.goto(BASE_URL + '#/study-abhidhammavatara/anki'); await p.waitForSelector('.av-anki [data-anki-start]', { visible: true }); } },
+    { name: 'Abhi-Avatāra Anki card with key-word hints', setup: async (p) => { await p.goto(BASE_URL + '#/study-abhidhammavatara/anki'); await p.waitForSelector('.av-anki [data-anki-start="0"]', { visible: true }); await p.click('[data-anki-start="0"]'); await p.waitForSelector('.av-anki-hints', { visible: true }); } },
   ];
   const viewports: Array<[string, Viewport]> = [
     ['DESKTOP 1280', DESKTOP],

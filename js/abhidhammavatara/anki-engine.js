@@ -40,6 +40,31 @@ export function buildAvataraAnkiDeck(verses) {
     }
     return { cards, byChapter, chapters, byId };
 }
+const HINT_LANGS = ["pt", "en", "es"];
+export function parseVerseHints(raw) {
+    if (!isRecord(raw) || !Array.isArray(raw.verses))
+        return null;
+    const out = new Map();
+    for (const item of raw.verses) {
+        if (!isRecord(item) || typeof item.n !== "number" || !Array.isArray(item.hints))
+            continue;
+        const hints = [];
+        for (const h of item.hints) {
+            if (!isRecord(h) || typeof h.word !== "string" || !h.word || !isRecord(h.gloss))
+                continue;
+            const gloss = h.gloss;
+            if (!HINT_LANGS.every((l) => typeof gloss[l] === "string" && gloss[l] !== ""))
+                continue;
+            hints.push({
+                word: h.word,
+                gloss: { pt: gloss.pt, en: gloss.en, es: gloss.es },
+            });
+        }
+        if (hints.length > 0)
+            out.set(item.n, hints);
+    }
+    return out;
+}
 export function createEmptyAvataraAnkiState(nowMs = Date.now()) {
     return {
         version: 1,

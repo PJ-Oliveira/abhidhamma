@@ -2,8 +2,10 @@ import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js";
 import { AvataraGameView } from "./game-view.js";
 import { getAvataraStrings } from "./i18n.js";
 import {
+  type AvataraAnkiHint,
   buildAvataraAnkiDeck,
   loadAvataraAnkiState,
+  parseVerseHints,
   saveAvataraAnkiState,
   type AvataraAnkiDeck,
   type AvataraAnkiState,
@@ -60,6 +62,9 @@ export class AbhidhammavataraUI {
   private ankiDeck: AvataraAnkiDeck | null = null;
   private verseBank: readonly VerseItem[] | null = null;
   private verseBankState: "idle" | "loading" | "failed" = "idle";
+  /** Key-word hints for the Anki cards; optional, so a failure leaves the cards without hints. */
+  private verseHints: ReadonlyMap<number, readonly AvataraAnkiHint[]> | null = null;
+  private verseHintsRequested = false;
   private readonly onRouteTabChange: ((tab: AvataraSectionTab) => void) | undefined;
 
   private lang: AvataraLang;
@@ -170,6 +175,22 @@ export class AbhidhammavataraUI {
       })
       .finally(() => {
         if (this.activeTab === "quest" || this.activeTab === "anki") this.render();
+      });
+  }
+
+  private ensureVerseHints(): void {
+    if (this.verseHintsRequested) return;
+    this.verseHintsRequested = true;
+    void fetch("./data/srs/abhidhammavatara_hints.json")
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error("http"))))
+      .then((raw: unknown) => {
+        this.verseHints = parseVerseHints(raw);
+      })
+      .catch(() => {
+        this.verseHints = null;
+      })
+      .finally(() => {
+        if (this.activeTab === "anki") this.render();
       });
   }
 
@@ -326,6 +347,7 @@ export class AbhidhammavataraUI {
       );
     } else if (this.activeTab === "anki") {
       this.ensureVerseBank();
+      this.ensureVerseHints();
       if (this.verseBank && !this.ankiDeck) this.ankiDeck = buildAvataraAnkiDeck(this.verseBank);
       const chapterInfo = new Map<number, AnkiChapterInfo>();
       for (const ch of dataset.chapters) {
@@ -338,6 +360,7 @@ export class AbhidhammavataraUI {
           state: this.ankiState,
           lang: this.lang,
           chapterInfo,
+          hints: this.verseHints ?? undefined,
           loadFailed: this.verseBankState === "failed",
         },
         { onUpdate: (next) => this.persistAnki(next) }

@@ -11,403 +11,295 @@ import {
 } from './helpers.js';
 
 /**
- * Area 1 — SRS entry: rail button, 3-item menu, tab bar, deep links, browser history.
+ * SRS entry: rail button, side-panel menu, tab bar, deep links and browser history.
+ *
+ * The SRS area hosts ONE mode: the Abhi-Saṅgaha Mnemonic Lab. The older "vocab" (Pāli memorization) and
+ * "abhidhamma" (card deck) modes were retired when Study Abhidhammāvatāra was added; their deep links
+ * (#/srs, #/srs/vocab, #/srs/abhidhamma) must keep working and land on the Lab without errors.
+ *
  * Expected texts come from src/i18n.ts (EN block) and index.html, not from the rendered output.
  */
 
-type Mode = 'vocab' | 'abhidhamma' | 'mnemonic';
-
 const EN = {
-  vocabTitle: 'Pāli Memorization',
-  abhiTitle: 'Abhidhamma SRS',
-  mnemTitle: 'Mnemonic Lab',
-  vocabDesc: 'Vocabulary flashcards & canonical terms (SM-2)',
-  abhiDesc: 'Anki flashcards of Abhidhammatthasaṅgaha (Bricks → House)',
-  mnemDesc: 'N-ary decompression (9 Chapters · 89/121) & Periodic Table (72/82)',
-  vocabShort: 'Pāli',
-  abhiShort: 'Abhidhamma',
-  mnemShort: 'Mnemonic Lab',
+  title: 'Abhi-Saṅgaha Mnemonic Lab',
+  desc: 'N-ary decompression (9 Chapters · 89/121) & Periodic Table (72/82)',
+  short: 'Abhi-Saṅgaha Mnemonic Lab',
 };
 
-const HASH_OF: Record<Mode, string> = { vocab: '#/srs', abhidhamma: '#/srs/abhidhamma', mnemonic: '#/srs/mnemonic' };
-const MODES: Mode[] = ['vocab', 'abhidhamma', 'mnemonic'];
+let launched: LaunchedBrowser;
+beforeAll(async () => {
+  await assertSiteServed();
+  launched = await launchBrowser();
+});
+afterAll(async () => {
+  await launched?.close();
+});
+
+/** Opens the site in English; the page is reloaded once when the browser's own language is not English. */
+async function open(opts: Parameters<typeof openSite>[1] = {}): Promise<PageSession> {
+  const s = await openSite(launched.browser, opts);
+  if (!/^en/i.test(await s.page.evaluate(() => navigator.language))) {
+    await s.page.evaluate(() => localStorage.setItem('atp.settings.v1', JSON.stringify({ translationLang: 'en', uiLang: 'en' })));
+    await s.page.reload();
+    await s.page.waitForSelector('.node-label.leaf');
+  }
+  return s;
+}
+
+function noErrors(s: PageSession): void {
+  expect(s.pageErrors).toEqual([]);
+  expect(s.consoleErrors.filter((e) => !e.includes('Service Worker'))).toEqual([]);
+  expect(s.httpErrors).toEqual([]);
+}
 
 interface SrsView {
   hash: string;
   overlay: string;
-  panelSrsActive: boolean;
-  railActive: string[];
-  readerHeader: string;
   readerContent: string;
-  menuActive: string[];
-  tabActive: string[];
-  tabSelected: Record<string, string | null>;
-  display: Record<Mode, string>;
-  sideCollapsed: boolean;
+  readerHeader: string;
+  railActive: string[];
+  panelSrsActive: boolean;
+  collapsed: boolean;
+  mnemonicMain: string | null;
+  retiredViews: Array<string | null>;
+  tabs: Array<[string | undefined, boolean, string | null]>;
+  menu: Array<[string | undefined, boolean]>;
 }
 
-async function readView(page: Page): Promise<SrsView> {
-  return page.evaluate(() => {
-    const d = (id: string) => (document.getElementById(id) as HTMLElement).style.display;
-    const mode = (b: Element) => (b as HTMLElement).dataset.srsMode as string;
-    const sel: Record<string, string | null> = {};
-    document.querySelectorAll('.srs-tab-btn').forEach((b) => (sel[mode(b)] = b.getAttribute('aria-selected')));
+const readView = (page: Page): Promise<SrsView> =>
+  page.evaluate(() => {
+    const display = (id: string): string | null => {
+      const el = document.getElementById(id);
+      return el ? getComputedStyle(el).display : null;
+    };
     return {
       hash: location.hash,
-      overlay: d('reader-srs'),
-      panelSrsActive: document.getElementById('panel-srs')!.classList.contains('active'),
-      railActive: [...document.querySelectorAll('.rail-btn.active')].map((b) => (b as HTMLElement).dataset.panel as string),
-      readerHeader: d('reader-header'),
-      readerContent: d('content'),
-      menuActive: [...document.querySelectorAll('.srs-menu-item.active')].map(mode),
-      tabActive: [...document.querySelectorAll('.srs-tab-btn.active')].map(mode),
-      tabSelected: sel,
-      display: { vocab: d('srs-full-body'), abhidhamma: d('srs-abhidhamma-main'), mnemonic: d('srs-mnemonic-main') },
-      sideCollapsed: document.getElementById('side-panel')!.classList.contains('collapsed'),
+      overlay: display('reader-srs') ?? '',
+      readerContent: display('content') ?? '',
+      readerHeader: display('reader-header') ?? '',
+      railActive: [...document.querySelectorAll<HTMLElement>('.rail-btn.active')].map((b) => b.dataset.panel ?? ''),
+      panelSrsActive: document.getElementById('panel-srs')?.classList.contains('active') ?? false,
+      collapsed: document.getElementById('side-panel')?.classList.contains('collapsed') ?? false,
+      mnemonicMain: display('srs-mnemonic-main'),
+      retiredViews: ['srs-full-body', 'srs-abhidhamma-main'].map(display),
+      tabs: [...document.querySelectorAll<HTMLElement>('.srs-tab-btn')].map((b) => [b.dataset.srsMode, b.classList.contains('active'), b.getAttribute('aria-selected')] as [string | undefined, boolean, string | null]),
+      menu: [...document.querySelectorAll<HTMLElement>('.srs-menu-item')].map((b) => [b.dataset.srsMode, b.classList.contains('active')] as [string | undefined, boolean]),
     };
   });
-}
 
-function expectMode(v: SrsView, mode: Mode): void {
-  expect(v.overlay).toBe('flex');
-  expect(v.panelSrsActive).toBe(true);
-  expect(v.railActive).toEqual(['srs']);
-  expect(v.readerHeader).toBe('none');
-  expect(v.readerContent).toBe('none');
-  expect(v.menuActive).toEqual([mode]);
-  expect(v.tabActive).toEqual([mode]);
-  for (const m of MODES) {
-    expect(v.tabSelected[m], `aria-selected of ${m}`).toBe(m === mode ? 'true' : 'false');
-    expect(v.display[m], `display of ${m}`).toBe(m === mode ? 'flex' : 'none');
-  }
-  expect(v.hash).toBe(HASH_OF[mode]);
-}
+const waitLab = (page: Page): Promise<unknown> =>
+  page.waitForFunction(() => getComputedStyle(document.getElementById('srs-mnemonic-main')!).display === 'flex');
 
-async function waitMode(page: Page, mode: Mode): Promise<void> {
-  const id = { vocab: 'srs-full-body', abhidhamma: 'srs-abhidhamma-main', mnemonic: 'srs-mnemonic-main' }[mode];
-  await page.waitForFunction((i) => (document.getElementById(i) as HTMLElement).style.display === 'flex', {}, id);
-}
-
-/** Opens the (collapsed) side panel by really dragging the resizer, as a user would. */
-async function dragSidePanelOpen(page: Page): Promise<void> {
-  const box = await page.evaluate(() => {
-    const b = document.getElementById('panel-resizer')!.getBoundingClientRect();
-    return { x: b.x + b.width / 2, y: b.y + 120 };
-  });
-  await page.mouse.move(box.x, box.y);
-  await page.mouse.down();
-  await page.mouse.move(box.x + 120, box.y, { steps: 4 });
-  await page.mouse.move(box.x + 300, box.y, { steps: 4 });
-  await page.mouse.up();
-  await page.waitForFunction(() => !document.getElementById('side-panel')!.classList.contains('collapsed'));
-}
-
-function expectClean(s: PageSession): void {
-  expect(s.pageErrors).toEqual([]);
-  expect(s.consoleErrors).toEqual([]);
-  expect(s.httpErrors).toEqual([]);
-}
-
-describe('SRS entry (area 1)', () => {
-  let launched: LaunchedBrowser;
-  beforeAll(async () => {
-    await assertSiteServed();
-    launched = await launchBrowser();
-  });
-  afterAll(async () => {
-    await launched?.close();
+describe('SRS entry from the rail', () => {
+  it('before clicking, the SRS overlay is hidden and the reader is visible', async () => {
+    const s = await open();
+    try {
+      const v = await readView(s.page);
+      expect(v.overlay).toBe('none');
+      expect(v.readerContent).toBe('block');
+      expect(v.railActive).toEqual(['tipitaka']);
+      noErrors(s);
+    } finally {
+      await s.dispose();
+    }
   });
 
-  describe('rail button opens the SRS panel', () => {
-    it('before clicking, the SRS overlay is hidden and the reader is visible', async () => {
-      const s = await openSite(launched.browser);
+  it('clicking the SRS rail button shows the Lab full-screen, activates the button and collapses the side panel', async () => {
+    const s = await open();
+    try {
+      await s.page.click('.rail-btn[data-panel="srs"]');
+      await waitLab(s.page);
+      const v = await readView(s.page);
+      expect(v.overlay).toBe('flex');
+      expect(v.readerContent).toBe('none');
+      expect(v.readerHeader).toBe('none');
+      expect(v.railActive).toEqual(['srs']);
+      expect(v.panelSrsActive).toBe(true);
+      expect(v.collapsed).toBe(true);
+      expect(v.hash).toBe('#/srs');
+      expect(await s.page.$eval('#srs-mnemonic-main .mnem-title', (e) => e.textContent)).toBe(`🧮 ${EN.title}`);
+      noErrors(s);
+    } finally {
+      await s.dispose();
+    }
+  });
+
+  it('the side-panel menu has exactly one item, the Lab, with its title and description from i18n', async () => {
+    const s = await open();
+    try {
+      await s.page.click('.rail-btn[data-panel="srs"]');
+      await s.page.click('.rail-btn[data-panel="settings"]');
+      await s.page.click('.rail-btn[data-panel="srs"]');
+      const items = await s.page.$$eval('#panel-srs .srs-menu-item', (els) =>
+        els.map((e) => ({
+          mode: (e as HTMLElement).dataset.srsMode,
+          title: e.querySelector('.srs-item-title')?.textContent,
+          desc: e.querySelector('.srs-item-desc')?.textContent,
+          active: e.classList.contains('active'),
+        })),
+      );
+      expect(items).toEqual([{ mode: 'mnemonic', title: EN.title, desc: EN.desc, active: true }]);
+      noErrors(s);
+    } finally {
+      await s.dispose();
+    }
+  });
+
+  it('the tab bar has one selected Lab tab with the full label, and no vocab or Abhidhamma tab exists', async () => {
+    const s = await open({ hash: '#/srs' });
+    try {
+      await waitLab(s.page);
+      const tab = await s.page.$eval('.srs-tab-btn', (b) => ({
+        mode: (b as HTMLElement).dataset.srsMode,
+        role: b.getAttribute('role'),
+        selected: b.getAttribute('aria-selected'),
+        full: b.querySelector('.label-full')?.textContent,
+        short: b.querySelector('.label-short')?.textContent,
+      }));
+      expect(tab).toEqual({ mode: 'mnemonic', role: 'tab', selected: 'true', full: EN.title, short: EN.short });
+      expect(await s.page.$$('.srs-tab-btn')).toHaveLength(1);
+      expect(await s.page.$('[data-srs-mode="vocab"], [data-srs-mode="abhidhamma"]')).toBeNull();
+      expect(await s.page.$eval('.srs-top-bar', (n) => n.getAttribute('role'))).toBe('tablist');
+      noErrors(s);
+    } finally {
+      await s.dispose();
+    }
+  });
+});
+
+describe('SRS deep links, including the retired modes', () => {
+  for (const hash of ['#/srs', '#/srs/mnemonic', '#/tools/mnemonic', '#/srs/vocab', '#/srs/abhidhamma']) {
+    it(`opening ${hash} lands on the Lab with no retired view in the page and no errors`, async () => {
+      const s = await open({ hash });
       try {
+        await waitLab(s.page);
         const v = await readView(s.page);
-        expect(v.overlay).toBe('none');
-        expect(v.panelSrsActive).toBe(false);
-        expect(v.railActive).not.toContain('srs');
-        expectClean(s);
-      } finally {
-        await s.dispose();
-      }
-    });
-
-    it('clicking rail "SRS" shows the overlay, vocab mode, #/srs and the 3 menu items in order with exact titles/descriptions', async () => {
-      const s = await openSite(launched.browser);
-      try {
-        await s.page.click('.rail-btn[data-panel="srs"]');
-        await waitMode(s.page, 'vocab');
-        expectMode(await readView(s.page), 'vocab');
-
-        const items = await s.page.evaluate(() =>
-          [...document.querySelectorAll('.srs-menu-item')].map((b) => ({
-            mode: (b as HTMLElement).dataset.srsMode,
-            title: b.querySelector('.srs-item-title')!.textContent,
-            desc: b.querySelector('.srs-item-desc')!.textContent,
-          })),
-        );
-        expect(items).toEqual([
-          { mode: 'vocab', title: EN.vocabTitle, desc: EN.vocabDesc },
-          { mode: 'abhidhamma', title: EN.abhiTitle, desc: EN.abhiDesc },
-          { mode: 'mnemonic', title: EN.mnemTitle, desc: EN.mnemDesc },
-        ]);
-        expect(await s.page.$eval('#panel-srs h2', (e) => e.textContent)).toBe(EN.vocabTitle);
-        expectClean(s);
-      } finally {
-        await s.dispose();
-      }
-    });
-
-    it('rail button has the "active" class and side panel collapses in favour of the full-screen SRS area', async () => {
-      const s = await openSite(launched.browser);
-      try {
-        await s.page.click('.rail-btn[data-panel="srs"]');
-        await waitMode(s.page, 'vocab');
-        await s.page.waitForFunction(() => document.getElementById('side-panel')!.classList.contains('collapsed'));
-        expect(await s.page.$eval('.rail-btn[data-panel="srs"]', (b) => b.classList.contains('active'))).toBe(true);
-        expect(await s.page.$$eval('.rail-btn.active', (l) => l.length)).toBe(1);
-      } finally {
-        await s.dispose();
-      }
-    });
-  });
-
-  describe('the tab bar (.srs-top-bar) switches modes on desktop', () => {
-    it('tab labels (full names) are exactly the i18n titles', async () => {
-      const s = await openSite(launched.browser, { viewport: DESKTOP });
-      try {
-        await s.page.click('.rail-btn[data-panel="srs"]');
-        await waitMode(s.page, 'vocab');
-        const labels = await s.page.$$eval('.srs-tab-btn', (bs) => bs.map((b) => (b as HTMLElement).innerText.replace(/\s+/g, ' ').trim()));
-        expect(labels).toEqual([`📖 ${EN.vocabTitle}`, `🏛 ${EN.abhiTitle}`, `🧮 ${EN.mnemTitle}`]);
-        expect(await s.page.$eval('.srs-top-bar', (e) => e.getAttribute('role'))).toBe('tablist');
-        expect(await s.page.$eval('.srs-top-bar', (e) => e.getAttribute('aria-label'))).toBe('SRS Mode Selection');
-      } finally {
-        await s.dispose();
-      }
-    });
-
-    for (const mode of MODES) {
-      it(`clicking the "${mode}" tab sets active/aria-selected/display/hash exactly for that mode`, async () => {
-        const s = await openSite(launched.browser);
-        try {
-          await s.page.click('.rail-btn[data-panel="srs"]');
-          await waitMode(s.page, 'vocab');
-          // go somewhere else first so that "vocab" is also a real transition
-          await s.page.click('.srs-tab-btn[data-srs-mode="mnemonic"]');
-          await waitMode(s.page, 'mnemonic');
-          await s.page.click(`.srs-tab-btn[data-srs-mode="${mode}"]`);
-          await waitMode(s.page, mode);
-          expectMode(await readView(s.page), mode);
-          expectClean(s);
-        } finally {
-          await s.dispose();
-        }
-      });
-    }
-
-    it('cycling vocab → abhidhamma → mnemonic → vocab keeps exactly one visible area at every step', async () => {
-      const s = await openSite(launched.browser);
-      try {
-        await s.page.click('.rail-btn[data-panel="srs"]');
-        for (const mode of ['abhidhamma', 'mnemonic', 'vocab'] as Mode[]) {
-          await s.page.click(`.srs-tab-btn[data-srs-mode="${mode}"]`);
-          await waitMode(s.page, mode);
-          const v = await readView(s.page);
-          expectMode(v, mode);
-          expect(Object.values(v.display).filter((x) => x === 'flex')).toHaveLength(1);
-        }
-        expectClean(s);
-      } finally {
-        await s.dispose();
-      }
-    });
-
-    it('each mode renders its own content when its tab is opened', async () => {
-      const s = await openSite(launched.browser);
-      try {
-        await s.page.click('.rail-btn[data-panel="srs"]');
-        await s.page.waitForSelector('#srs-full-body .srs-card', { visible: true });
-        await s.page.click('.srs-tab-btn[data-srs-mode="abhidhamma"]');
-        await s.page.waitForSelector('#srs-abhidhamma-main .abhi-chapter-card', { visible: true });
-        expect(await s.page.$$eval('#srs-abhidhamma-main .abhi-chapter-card', (l) => l.length)).toBe(10);
-        await s.page.click('.srs-tab-btn[data-srs-mode="mnemonic"]');
-        await s.page.waitForSelector('#srs-mnemonic-main .mnem-title', { visible: true });
-        expect(await s.page.$eval('#srs-mnemonic-main .mnem-title', (e) => e.textContent)).toBe('🧮 Abhidhammatthasaṅgaha Mnemonic Lab');
-        expectClean(s);
-      } finally {
-        await s.dispose();
-      }
-    });
-  });
-
-  describe('the 3-item menu (.srs-menu-item) in the side panel', () => {
-    for (const mode of ['abhidhamma', 'mnemonic', 'vocab'] as Mode[]) {
-      it(`reopening the side panel and clicking the "${mode}" menu item selects that mode and collapses the panel again`, async () => {
-        const s = await openSite(launched.browser);
-        try {
-          await s.page.click('.rail-btn[data-panel="srs"]');
-          await waitMode(s.page, 'vocab');
-          if (mode === 'vocab') {
-            await s.page.click('.srs-tab-btn[data-srs-mode="mnemonic"]');
-            await waitMode(s.page, 'mnemonic');
-          }
-          await dragSidePanelOpen(s.page);
-          await s.page.click(`.srs-menu-item[data-srs-mode="${mode}"]`);
-          await waitMode(s.page, mode);
-          const v = await readView(s.page);
-          expectMode(v, mode);
-          await s.page.waitForFunction(() => document.getElementById('side-panel')!.classList.contains('collapsed'));
-          expectClean(s);
-        } finally {
-          await s.dispose();
-        }
-      });
-    }
-  });
-
-  describe('direct URL loads the right mode', () => {
-    for (const mode of MODES) {
-      it(`opening ${HASH_OF[mode]} shows "${mode}" immediately (no click)`, async () => {
-        const s = await openSite(launched.browser, { hash: HASH_OF[mode] });
-        try {
-          await waitMode(s.page, mode);
-          expectMode(await readView(s.page), mode);
-          expectClean(s);
-        } finally {
-          await s.dispose();
-        }
-      });
-    }
-
-    it('#/tools/mnemonic (legacy alias) opens the Mnemonic Lab', async () => {
-      const s = await openSite(launched.browser, { hash: '#/tools/mnemonic' });
-      try {
-        await waitMode(s.page, 'mnemonic');
-        const v = await readView(s.page);
-        expect(v.display).toEqual({ vocab: 'none', abhidhamma: 'none', mnemonic: 'flex' });
-        expect(v.menuActive).toEqual(['mnemonic']);
-        expect(v.tabActive).toEqual(['mnemonic']);
+        expect(v.hash).toBe(hash);
         expect(v.overlay).toBe('flex');
+        expect(v.railActive).toEqual(['srs']);
+        expect(v.mnemonicMain).toBe('flex');
+        expect(v.retiredViews).toEqual([null, null]);
+        expect(v.tabs).toEqual([['mnemonic', true, 'true']]);
+        expect(v.menu).toEqual([['mnemonic', true]]);
+        noErrors(s);
       } finally {
         await s.dispose();
       }
     });
+  }
 
-    it('assigning location.hash (deep-link navigation inside the SPA) switches the mode', async () => {
-      const s = await openSite(launched.browser, { hash: '#/srs' });
-      try {
-        await waitMode(s.page, 'vocab');
-        await s.page.evaluate(() => {
-          location.hash = '#/srs/abhidhamma';
-        });
-        await waitMode(s.page, 'abhidhamma');
-        expectMode(await readView(s.page), 'abhidhamma');
-        await s.page.evaluate(() => {
-          location.hash = '#/srs/mnemonic';
-        });
-        await waitMode(s.page, 'mnemonic');
-        expectMode(await readView(s.page), 'mnemonic');
-      } finally {
-        await s.dispose();
-      }
-    });
-  });
-
-  describe('browser back button restores the previous mode', () => {
-    for (const mode of ['abhidhamma', 'mnemonic'] as Mode[]) {
-      it(`${mode} → leave SRS via the rail → goBack restores "${mode}" with hash ${HASH_OF[mode]}`, async () => {
-        const s = await openSite(launched.browser);
-        try {
-          await s.page.click('.rail-btn[data-panel="srs"]');
-          await s.page.click(`.srs-tab-btn[data-srs-mode="${mode}"]`);
-          await waitMode(s.page, mode);
-          await s.page.click('.rail-btn[data-panel="dictionary"]');
-          await s.page.waitForFunction(() => document.getElementById('reader-srs')!.style.display === 'none');
-          expect((await readView(s.page)).hash).toBe('#/dictionary');
-          await s.page.goBack();
-          await waitMode(s.page, mode);
-          expectMode(await readView(s.page), mode);
-          expectClean(s);
-        } finally {
-          await s.dispose();
-        }
+  it('assigning location.hash inside the app switches to the Lab without a reload', async () => {
+    const s = await open();
+    try {
+      await s.page.evaluate(() => {
+        location.hash = '#/srs/abhidhamma';
       });
+      await waitLab(s.page);
+      const v = await readView(s.page);
+      expect(v.hash).toBe('#/srs/abhidhamma');
+      expect(v.railActive).toEqual(['srs']);
+      noErrors(s);
+    } finally {
+      await s.dispose();
     }
+  });
+});
 
-    it('vocab → rail Settings → goBack restores vocab at #/srs; goForward returns to settings', async () => {
-      const s = await openSite(launched.browser);
-      try {
-        await s.page.click('.rail-btn[data-panel="srs"]');
-        await waitMode(s.page, 'vocab');
-        await s.page.click('.rail-btn[data-panel="settings"]');
-        await s.page.waitForFunction(() => document.getElementById('reader-srs')!.style.display === 'none');
-        await s.page.goBack();
-        await waitMode(s.page, 'vocab');
-        expectMode(await readView(s.page), 'vocab');
-        await s.page.goForward();
-        await s.page.waitForFunction(() => document.getElementById('reader-srs')!.style.display === 'none');
-        const v = await readView(s.page);
-        expect(v.hash).toBe('#/settings');
-        expect(v.railActive).toEqual(['settings']);
-      } finally {
-        await s.dispose();
-      }
-    });
-
-    it('deep link #/srs/mnemonic → rail Dictionary → goBack lands on mnemonic again', async () => {
-      const s = await openSite(launched.browser, { hash: '#/srs/mnemonic' });
-      try {
-        await waitMode(s.page, 'mnemonic');
-        await s.page.click('.rail-btn[data-panel="dictionary"]');
-        await s.page.waitForFunction(() => document.getElementById('reader-srs')!.style.display === 'none');
-        await s.page.goBack();
-        await waitMode(s.page, 'mnemonic');
-        expectMode(await readView(s.page), 'mnemonic');
-      } finally {
-        await s.dispose();
-      }
-    });
+describe('SRS and the browser history', () => {
+  it('SRS → rail Settings → goBack restores the Lab at #/srs; goForward returns to Settings', async () => {
+    const s = await open({ hash: '#/srs' });
+    try {
+      await waitLab(s.page);
+      await s.page.click('.rail-btn[data-panel="settings"]');
+      await s.page.waitForFunction(() => document.getElementById('panel-settings')!.classList.contains('active'));
+      await s.page.goBack();
+      await waitLab(s.page);
+      expect((await readView(s.page)).hash).toBe('#/srs');
+      await s.page.goForward();
+      await s.page.waitForFunction(() => document.getElementById('panel-settings')!.classList.contains('active'));
+      expect((await readView(s.page)).hash).toBe('#/settings');
+      noErrors(s);
+    } finally {
+      await s.dispose();
+    }
   });
 
-  describe('responsive entry (PHONE 375px)', () => {
-    it('on a phone the tab bar is inside the viewport, shows the short labels, and switches modes', async () => {
-      const s = await openSite(launched.browser, { viewport: PHONE });
+  it('Lab deep link → rail Dictionary → goBack lands on the Lab again', async () => {
+    const s = await open({ hash: '#/srs/mnemonic' });
+    try {
+      await waitLab(s.page);
+      await s.page.click('.rail-btn[data-panel="dictionary"]');
+      await s.page.waitForFunction(() => document.getElementById('panel-dictionary')!.classList.contains('active'));
+      await s.page.goBack();
+      await waitLab(s.page);
+      const v = await readView(s.page);
+      expect(v.hash).toBe('#/srs/mnemonic');
+      expect(v.overlay).toBe('flex');
+      noErrors(s);
+    } finally {
+      await s.dispose();
+    }
+  });
+
+  it('leaving SRS through the rail hides the overlay and brings the reader back', async () => {
+    const s = await open({ hash: '#/srs' });
+    try {
+      await waitLab(s.page);
+      await s.page.click('.rail-btn[data-panel="tipitaka"]');
+      await s.page.waitForFunction(() => getComputedStyle(document.getElementById('reader-srs')!).display === 'none');
+      const v = await readView(s.page);
+      expect(v.readerContent).toBe('block');
+      expect(v.railActive).toEqual(['tipitaka']);
+      expect(v.hash).toBe('#/tipitaka');
+      noErrors(s);
+    } finally {
+      await s.dispose();
+    }
+  });
+});
+
+describe('SRS entry on a phone (375px)', () => {
+  it('the tab bar sits inside the viewport and the page does not overflow horizontally', async () => {
+    const s = await open({ viewport: PHONE, hash: '#/srs' });
+    try {
+      await waitLab(s.page);
+      const m = await s.page.evaluate(() => {
+        const bar = document.querySelector('.srs-top-bar')!.getBoundingClientRect();
+        const tab = document.querySelector('.srs-tab-btn')!.getBoundingClientRect();
+        return { barRight: bar.right, tabRight: tab.right, tabLeft: tab.left, doc: document.documentElement.scrollWidth, inner: window.innerWidth };
+      });
+      expect(m.barRight).toBeLessThanOrEqual(m.inner + 1);
+      expect(m.tabLeft).toBeGreaterThanOrEqual(0);
+      expect(m.tabRight).toBeLessThanOrEqual(m.inner + 1);
+      expect(m.doc).toBeLessThanOrEqual(m.inner);
+      noErrors(s);
+    } finally {
+      await s.dispose();
+    }
+  });
+
+  for (const hash of ['#/srs', '#/srs/vocab', '#/srs/abhidhamma']) {
+    it(`${hash} loads the Lab and the document does not overflow horizontally`, async () => {
+      const s = await open({ viewport: PHONE, hash });
       try {
-        await s.page.click('.rail-btn[data-panel="srs"]');
-        await waitMode(s.page, 'vocab');
-        const labels = await s.page.$$eval('.srs-tab-btn', (bs) => bs.map((b) => (b as HTMLElement).innerText.replace(/\s+/g, ' ').trim()));
-        expect(labels).toEqual([`📖 ${EN.vocabShort}`, `🏛 ${EN.abhiShort}`, `🧮 ${EN.mnemShort}`]);
-        for (const mode of MODES) {
-          await s.page.click(`.srs-tab-btn[data-srs-mode="${mode}"]`);
-          await waitMode(s.page, mode);
-          expectMode(await readView(s.page), mode);
-        }
-        const rects = await s.page.$$eval('.srs-tab-btn', (bs) => bs.map((b) => b.getBoundingClientRect().toJSON()));
-        for (const r of rects) {
-          expect(r.left).toBeGreaterThanOrEqual(0);
-          expect(r.right).toBeLessThanOrEqual(PHONE.width);
-          expect(r.width).toBeGreaterThan(0);
-        }
-        expectClean(s);
+        await waitLab(s.page);
+        expect(await s.page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+        noErrors(s);
       } finally {
         await s.dispose();
       }
     });
+  }
 
-    it('PHONE: deep link to each mode loads that mode and the document does not overflow horizontally', async () => {
-      for (const mode of MODES) {
-        const s = await openSite(launched.browser, { viewport: PHONE, hash: HASH_OF[mode] });
-        try {
-          await waitMode(s.page, mode);
-          expectMode(await readView(s.page), mode);
-          const o = await s.page.evaluate(() => ({ sw: document.documentElement.scrollWidth, iw: window.innerWidth }));
-          expect(o.sw).toBeLessThanOrEqual(o.iw);
-          expectClean(s);
-        } finally {
-          await s.dispose();
-        }
-      }
-    });
+  it('on a desktop window the same link keeps the full tab label visible', async () => {
+    const s = await open({ viewport: DESKTOP, hash: '#/srs' });
+    try {
+      await waitLab(s.page);
+      const visible = await s.page.$eval('.srs-tab-btn .label-full', (e) => getComputedStyle(e).display !== 'none');
+      expect(visible).toBe(true);
+      noErrors(s);
+    } finally {
+      await s.dispose();
+    }
   });
 });

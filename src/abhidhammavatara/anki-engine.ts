@@ -20,6 +20,7 @@ import {
 } from "../abhidhamma-srs/scheduler.js";
 import type { AnkiCardState, AnkiConfig, AnkiRating } from "../abhidhamma-srs/types.js";
 import type { VerseItem } from "./verse-quest-types.js";
+import type { AvataraLang } from "./types.js";
 
 export const AVATARA_ANKI_STORAGE_KEY = "abhidhammavatara.anki.v1";
 
@@ -32,6 +33,12 @@ export interface AvataraAnkiCard {
   readonly tr: VerseItem["tr"];
   readonly words: number;
   readonly letters: number;
+}
+
+/** A key-word hint shown on a verse card: one strategic Pāli word and its gloss in each UI language. */
+export interface AvataraAnkiHint {
+  readonly word: string;
+  readonly gloss: Readonly<Record<AvataraLang, string>>;
 }
 
 export interface AvataraAnkiDeck {
@@ -95,6 +102,32 @@ export function buildAvataraAnkiDeck(verses: readonly VerseItem[]): AvataraAnkiD
     cards.push(...sorted);
   }
   return { cards, byChapter, chapters, byId };
+}
+
+const HINT_LANGS: readonly AvataraLang[] = ["pt", "en", "es"];
+
+/**
+ * Tolerant reader for data/srs/abhidhammavatara_hints.json. Malformed entries are skipped so one bad
+ * verse never blocks the others; returns null only when the file is not the expected shape at all.
+ */
+export function parseVerseHints(raw: unknown): ReadonlyMap<number, readonly AvataraAnkiHint[]> | null {
+  if (!isRecord(raw) || !Array.isArray(raw.verses)) return null;
+  const out = new Map<number, readonly AvataraAnkiHint[]>();
+  for (const item of raw.verses) {
+    if (!isRecord(item) || typeof item.n !== "number" || !Array.isArray(item.hints)) continue;
+    const hints: AvataraAnkiHint[] = [];
+    for (const h of item.hints) {
+      if (!isRecord(h) || typeof h.word !== "string" || !h.word || !isRecord(h.gloss)) continue;
+      const gloss = h.gloss;
+      if (!HINT_LANGS.every((l) => typeof gloss[l] === "string" && gloss[l] !== "")) continue;
+      hints.push({
+        word: h.word,
+        gloss: { pt: gloss.pt as string, en: gloss.en as string, es: gloss.es as string },
+      });
+    }
+    if (hints.length > 0) out.set(item.n, hints);
+  }
+  return out;
 }
 
 export function createEmptyAvataraAnkiState(nowMs: number = Date.now()): AvataraAnkiState {
