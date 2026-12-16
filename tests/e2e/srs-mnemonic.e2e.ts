@@ -104,6 +104,12 @@ async function statPills(page: Page): Promise<string[]> {
   return texts(page, '.mnem-stat-pill');
 }
 
+/**
+ * The Lab's name is a Pāli-style proper name and is identical in pt, en and es (src/i18n.ts
+ * srsMenuMnemonicTitle), so the title must NOT change when the language does.
+ */
+const LAB_TITLE = '🧮 Abhi-Saṅgaha Mnemonic Lab';
+
 describe('Mnemonic Lab (area 4/5/6)', () => {
   let launched: LaunchedBrowser;
   beforeAll(async () => {
@@ -131,7 +137,7 @@ describe('Mnemonic Lab (area 4/5/6)', () => {
     it('fresh profile: title, subtitle, stat pills, 2 tabs (aria-selected), progress chips with exact totals', async () => {
       const s = await openLab(launched.browser);
       try {
-        expect(await text(s.page, '.mnem-title')).toBe('🧮 Abhidhammatthasaṅgaha Mnemonic Lab');
+        expect(await text(s.page, '.mnem-title')).toBe(LAB_TITLE);
         expect(await text(s.page, '.mnem-subtitle')).toBe('1. N-ary Decompression (9 Chapters · 89/121) · 2. Periodic Table (72 Sabhāva + 10 Anipphanna = 82)');
         expect(await statPills(s.page)).toEqual(['🔥 Streak 0', `⭐ Mastered 0/${NARY_TOTAL + ALCHEMY_TOTAL}`, '🎯 Accuracy 100%', '🔒 Offline Vault 0']);
         expect(await texts(s.page, '.mnem-pillar-tab')).toEqual([
@@ -629,8 +635,8 @@ describe('Mnemonic Lab (area 4/5/6)', () => {
   });
 
   describe('(c) language switch', () => {
-    const PT = { title: '🧮 Laboratório Mnêmico do Abhidhammatthasaṅgaha', tabs: ['⚡ 1. Descompactador N-ário (Nava Paricchedā · 89/121)', '🧪 2. Tabela Periódica (72 / 82 Realidades)'], streak: '🔥 Sequência 0', mastered: '⭐ Dominados', acc: '🎯 Precisão 100%', ok: '✅ Codificação Exata! Você reconstruiu a realidade canônica pela fórmula geradora.' };
-    const ES = { title: '🧮 Laboratorio Mnemónico del Abhidhammatthasaṅgaha', tabs: ['⚡ 1. Descompresor N-ario (Nava Paricchedā · 89/121)', '🧪 2. Tabla Periódica (72 / 82 Realidades)'], streak: '🔥 Racha 0', mastered: '⭐ Dominados', acc: '🎯 Precisión 100%', ok: '✅ ¡Codificación Exacta! Reconstruiste la realidad canónica mediante su fórmula generadora.' };
+    const PT = { title: LAB_TITLE, tabs: ['⚡ 1. Descompactador N-ário (Nava Paricchedā · 89/121)', '🧪 2. Tabela Periódica (72 / 82 Realidades)'], streak: '🔥 Sequência 0', mastered: '⭐ Dominados', acc: '🎯 Precisão 100%', ok: '✅ Codificação Exata! Você reconstruiu a realidade canônica pela fórmula geradora.' };
+    const ES = { title: LAB_TITLE, tabs: ['⚡ 1. Descompresor N-ario (Nava Paricchedā · 89/121)', '🧪 2. Tabla Periódica (72 / 82 Realidades)'], streak: '🔥 Racha 0', mastered: '⭐ Dominados', acc: '🎯 Precisión 100%', ok: '✅ ¡Codificación Exacta! Reconstruiste la realidad canónica mediante su fórmula generadora.' };
     for (const [lang, L] of [['pt', PT], ['es', ES]] as const) {
       it(`${lang}: title, tabs, stat pills, chapter labels and periodic elements follow the language`, async () => {
         const s = await openLab(launched.browser, { lang });
@@ -685,7 +691,9 @@ describe('Mnemonic Lab (area 4/5/6)', () => {
         await s.page.click('.rail-btn[data-panel="settings"]');
         await s.page.select('#setting-lang', 'es');
         await s.page.click('.rail-btn[data-panel="srs"]');
-        await s.page.waitForFunction((m) => document.querySelector(`${m} .mnem-title`)?.textContent === '🧮 Laboratorio Mnemónico del Abhidhammatthasaṅgaha', {}, M);
+        // The title is language-independent; the tabs are what must follow the new language.
+        await s.page.waitForFunction((m, first) => document.querySelector(`${m} .mnem-pillar-tab`)?.textContent?.replace(/\s+/g, ' ').trim() === first, {}, M, ES.tabs[0]!);
+        expect(await text(s.page, '.mnem-title')).toBe(LAB_TITLE);
         expect(await texts(s.page, '.mnem-pillar-tab')).toEqual(ES.tabs);
         clean(s);
       } finally {
@@ -758,7 +766,7 @@ describe('Mnemonic Lab (area 4/5/6)', () => {
       const s = await openSite(launched.browser, { hash: '#/srs/mnemonic' });
       try {
         await s.page.waitForSelector(`${M} .mnem-title`, { visible: true });
-        expect(await s.page.$eval(`${M} .mnem-title`, (e) => e.textContent)).toBe('🧮 Abhidhammatthasaṅgaha Mnemonic Lab');
+        expect(await s.page.$eval(`${M} .mnem-title`, (e) => e.textContent)).toBe(LAB_TITLE);
         clean(s);
       } finally {
         await s.dispose();

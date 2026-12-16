@@ -188,8 +188,10 @@ html, body {
 }
 .dict-results { margin-top: 12px; display: flex; flex-direction: column; gap: 10px; }
 .dict-entry { border-bottom: 1px solid var(--border); padding-bottom: 8px; }
-.dict-entry .headword { font-weight: 700; color: var(--accent); }
-.dict-entry .pos { color: var(--text-muted); font-size: 12px; font-style: italic; margin-left: 6px; }
+.dict-entry .headword { font-weight: 700; color: var(--accent); overflow-wrap: anywhere; }
+/* The frequency badge is inline: without these two lines it pushed past the panel edge on a 375px phone
+   (its 6px margin sat after a full line), producing a horizontal scrollbar. */
+.dict-entry .pos { color: var(--text-muted); font-size: 12px; font-style: italic; margin-left: 6px; display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
 .dict-entry .meaning { font-size: 14px; margin-top: 2px; }
 .dict-field { font-size: 12px; color: var(--text-muted); margin-top: 3px; line-height: 1.4; }
 .dict-field-label { font-weight: 600; }
