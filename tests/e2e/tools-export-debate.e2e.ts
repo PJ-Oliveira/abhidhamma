@@ -294,7 +294,9 @@ describe('Export panel', () => {
         const rest = opts.slice(2);
         expect(rest.map((o) => o.value)).toEqual(allWorks.map((w) => w.work.id));
         expect(rest.map((o) => o.text)).toEqual(allWorks.map((w) => `${GROUP_LABEL_EN[w.group]}: ${w.work.title}`));
-        expect(rest.length).toBe(21);
+        // One option per manifest work: the count follows the corpus (it was a hard-coded 21 before works were added).
+        expect(rest.length).toBe(allWorks.length);
+        expect(allWorks.length).toBeGreaterThanOrEqual(21);
         expect(await c.page.$eval('#export-work', (e) => (e as HTMLSelectElement).value)).toBe('all_works');
         expect(await isDisplayed(c.page, '#export-parts')).toBe(false);
         expect(await isDisplayed(c.page, '#export-chapters')).toBe(false);

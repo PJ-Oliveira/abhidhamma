@@ -1,4 +1,5 @@
-import { expect, test, type Page } from "@playwright/test";
+import type { Page } from "@playwright/test";
+import { expect, test } from "./coverage-fixture";
 
 async function openStudy(page: Page): Promise<void> {
   await page.addInitScript(() => {

@@ -3,6 +3,7 @@ import { lookupPaliWordInDictionary } from "../selection.js";
 import type { AnkiRating } from "../abhidhamma-srs/types.js";
 import type { AvataraLang } from "./types.js";
 import {
+  type AvataraAnkiHint,
   applyAvataraAnkiRating,
   buildAvataraAnkiQueue,
   cardStateOf,
@@ -29,6 +30,7 @@ export interface AnkiStrings {
   readonly chapterWord: string;
   readonly frontLabel: string;
   readonly backLabel: string;
+  readonly hintsLabel: string;
   readonly reveal: string;
   readonly verseRef: (n: number, chapter: number, prologue: string) => string;
   readonly rate: Readonly<Record<AnkiRating, string>>;
@@ -59,6 +61,7 @@ export const ANKI_STRINGS: Readonly<Record<AvataraLang, AnkiStrings>> = {
     chapterWord: "Capítulo",
     frontLabel: "Pāli",
     backLabel: "Tradução",
+    hintsLabel: "Palavras-chave",
     reveal: "Mostrar tradução",
     verseRef: (n, ch, pro) => `Verso ${n} · ${ch === 0 ? pro : `Capítulo ${ch}`}`,
     rate: { 1: "Errei", 2: "Difícil", 3: "Bom", 4: "Fácil" },
@@ -87,6 +90,7 @@ export const ANKI_STRINGS: Readonly<Record<AvataraLang, AnkiStrings>> = {
     chapterWord: "Chapter",
     frontLabel: "Pāli",
     backLabel: "Translation",
+    hintsLabel: "Key words",
     reveal: "Show translation",
     verseRef: (n, ch, pro) => `Verse ${n} · ${ch === 0 ? pro : `Chapter ${ch}`}`,
     rate: { 1: "Again", 2: "Hard", 3: "Good", 4: "Easy" },
@@ -115,6 +119,7 @@ export const ANKI_STRINGS: Readonly<Record<AvataraLang, AnkiStrings>> = {
     chapterWord: "Capítulo",
     frontLabel: "Pāli",
     backLabel: "Traducción",
+    hintsLabel: "Palabras clave",
     reveal: "Mostrar traducción",
     verseRef: (n, ch, pro) => `Verso ${n} · ${ch === 0 ? pro : `Capítulo ${ch}`}`,
     rate: { 1: "Fallé", 2: "Difícil", 3: "Bien", 4: "Fácil" },
@@ -139,6 +144,8 @@ export interface AvataraAnkiViewData {
   readonly state: AvataraAnkiState;
   readonly lang: AvataraLang;
   readonly chapterInfo: ReadonlyMap<number, AnkiChapterInfo>;
+  /** Key-word hints per verse number (optional: the cards work without them). */
+  readonly hints?: ReadonlyMap<number, readonly AvataraAnkiHint[]> | undefined;
   readonly loadFailed: boolean;
   readonly nowMs?: number;
 }
@@ -291,6 +298,19 @@ export class AvataraAnkiView {
       return this.overviewHtml(data, s);
     }
     const now = this.nowOf(data);
+    const hints = data.hints?.get(card.n) ?? [];
+    const hintsHtml =
+      hints.length === 0
+        ? ""
+        : `<div class="av-anki-hints" aria-label="${esc(s.hintsLabel)}">
+            <div class="av-anki-hints-label">${esc(s.hintsLabel)}</div>
+            <ul>${hints
+              .map(
+                (h) =>
+                  `<li><span class="av-anki-hint-word" lang="pi">${esc(h.word)}</span> <span class="av-anki-hint-gloss">${esc(h.gloss[data.lang])}</span></li>`
+              )
+              .join("")}</ul>
+          </div>`;
     const intervals = previewAnkiIntervals(cardStateOf(data.state, id), data.lang, now, data.state.config);
     const back = session.revealed
       ? `
@@ -318,6 +338,7 @@ export class AvataraAnkiView {
         <article class="av-anki-card">
           <div class="av-anki-label">${esc(s.frontLabel)}</div>
           <div class="av-anki-pali" lang="pi">${card.lines.map((l) => paliLineHtml(l)).join("<br>")}</div>
+          ${hintsHtml}
           ${back}
         </article>
       </section>`;
