@@ -52,6 +52,23 @@ export function lookupPaliWordInDictionary(word: string): void {
   activateDictionaryTabWithWord(word);
 }
 
+/** True while the side panel is expanded on the dictionary tab. */
+export function isDictionaryPanelOpen(): boolean {
+  const sidePanel = document.getElementById("side-panel");
+  const dictPanel = document.getElementById("panel-dictionary");
+  return !!sidePanel && !sidePanel.classList.contains("collapsed") && !!dictPanel?.classList.contains("active");
+}
+
+/**
+ * Searches one Pāli word, but only when the learner has already opened the
+ * dictionary: the panel never opens on its own. Returns whether it searched.
+ */
+export function lookupPaliWordInOpenDictionary(word: string): boolean {
+  if (!isDictionaryPanelOpen()) return false;
+  activateDictionaryTabWithWord(word);
+  return true;
+}
+
 function activateDictionaryTabWithWord(word: string): void {
   const cleaned = word
     .normalize("NFC")

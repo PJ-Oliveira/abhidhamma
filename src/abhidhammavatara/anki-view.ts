@@ -1,5 +1,5 @@
 import { previewAnkiIntervals } from "../abhidhamma-srs/scheduler.js";
-import { lookupPaliWordInDictionary } from "../selection.js";
+import { lookupPaliWordInOpenDictionary } from "../selection.js";
 import type { AnkiRating } from "../abhidhamma-srs/types.js";
 import type { AvataraLang } from "./types.js";
 import {
@@ -368,14 +368,14 @@ export class AvataraAnkiView {
       // Only a single word looks up the dictionary; a dragged multi-word selection is ignored.
       const sel = window.getSelection();
       if (sel && !sel.isCollapsed && sel.toString().trim() !== word.dataset.word) return;
-      lookupPaliWordInDictionary(word.dataset.word);
+      // The dictionary opens only from its own button; a word only feeds it once open.
+      lookupPaliWordInOpenDictionary(word.dataset.word);
     });
     container.querySelector<HTMLElement>(".av-anki-pali")?.addEventListener("keydown", (e) => {
       if (e.key !== "Enter" && e.key !== " ") return;
       const word = (e.target as Element | null)?.closest<HTMLElement>(".pali-word");
       if (!word?.dataset.word) return;
-      e.preventDefault();
-      lookupPaliWordInDictionary(word.dataset.word);
+      if (lookupPaliWordInOpenDictionary(word.dataset.word)) e.preventDefault();
     });
   }
 

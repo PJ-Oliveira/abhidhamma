@@ -158,13 +158,19 @@ describe('Anki card front: Pāli and key-word hints', () => {
     });
   }
 
-  it('every Pāli word on the card is a button that opens the dictionary for that word', async () => {
+  it('a Pāli word never opens the dictionary; once the learner opens it, a word is searched there', async () => {
     const s = await openAnki();
     try {
       await startChapter(s.page, 0);
       const word = await s.page.$eval('.av-anki-pali .pali-word', (e) => (e as HTMLElement).dataset.word!);
       await s.page.click('.av-anki-pali .pali-word');
+      await new Promise((r) => setTimeout(r, 300));
+      expect(await s.page.$eval('#side-panel', (e) => e.classList.contains('collapsed'))).toBe(true);
+      await s.page.click('.rail-btn[data-panel="dictionary"]');
       await s.page.waitForFunction(() => document.getElementById('panel-dictionary')?.classList.contains('active'));
+      expect(await s.page.$eval('#reader-avatara', (e) => (e as HTMLElement).style.display)).toBe('flex');
+      await s.page.click('.av-anki-pali .pali-word');
+      await s.page.waitForFunction(() => (document.getElementById('dict-search') as HTMLInputElement).value !== '');
       expect(await s.page.$eval('#dict-search', (e) => (e as HTMLInputElement).value.toLowerCase())).toContain(word.toLowerCase().slice(0, 3));
       noErrors(s);
     } finally {

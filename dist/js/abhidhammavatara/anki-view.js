@@ -1,6 +1,6 @@
-import { previewAnkiIntervals } from "../abhidhamma-srs/scheduler.js?v=2592b205";
-import { lookupPaliWordInDictionary } from "../selection.js?v=2592b205";
-import { applyAvataraAnkiRating, buildAvataraAnkiQueue, cardStateOf, isDueInSession, summarizeChapter, summarizeDeck, } from "./anki-engine.js?v=2592b205";
+import { previewAnkiIntervals } from "../abhidhamma-srs/scheduler.js?v=5666c1ce";
+import { lookupPaliWordInOpenDictionary } from "../selection.js?v=5666c1ce";
+import { applyAvataraAnkiRating, buildAvataraAnkiQueue, cardStateOf, isDueInSession, summarizeChapter, summarizeDeck, } from "./anki-engine.js?v=5666c1ce";
 export const ANKI_STRINGS = {
     pt: {
         title: "Anki — Abhidhammāvatāra",
@@ -18,6 +18,7 @@ export const ANKI_STRINGS = {
         chapterWord: "Capítulo",
         frontLabel: "Pāli",
         backLabel: "Tradução",
+        hintsLabel: "Palavras-chave",
         reveal: "Mostrar tradução",
         verseRef: (n, ch, pro) => `Verso ${n} · ${ch === 0 ? pro : `Capítulo ${ch}`}`,
         rate: { 1: "Errei", 2: "Difícil", 3: "Bom", 4: "Fácil" },
@@ -46,6 +47,7 @@ export const ANKI_STRINGS = {
         chapterWord: "Chapter",
         frontLabel: "Pāli",
         backLabel: "Translation",
+        hintsLabel: "Key words",
         reveal: "Show translation",
         verseRef: (n, ch, pro) => `Verse ${n} · ${ch === 0 ? pro : `Chapter ${ch}`}`,
         rate: { 1: "Again", 2: "Hard", 3: "Good", 4: "Easy" },
@@ -74,6 +76,7 @@ export const ANKI_STRINGS = {
         chapterWord: "Capítulo",
         frontLabel: "Pāli",
         backLabel: "Traducción",
+        hintsLabel: "Palabras clave",
         reveal: "Mostrar traducción",
         verseRef: (n, ch, pro) => `Verso ${n} · ${ch === 0 ? pro : `Capítulo ${ch}`}`,
         rate: { 1: "Fallé", 2: "Difícil", 3: "Bien", 4: "Fácil" },
@@ -199,6 +202,15 @@ export class AvataraAnkiView {
             return this.overviewHtml(data, s);
         }
         const now = this.nowOf(data);
+        const hints = data.hints?.get(card.n) ?? [];
+        const hintsHtml = hints.length === 0
+            ? ""
+            : `<div class="av-anki-hints" aria-label="${esc(s.hintsLabel)}">
+            <div class="av-anki-hints-label">${esc(s.hintsLabel)}</div>
+            <ul>${hints
+                .map((h) => `<li><span class="av-anki-hint-word" lang="pi">${esc(h.word)}</span> <span class="av-anki-hint-gloss">${esc(h.gloss[data.lang])}</span></li>`)
+                .join("")}</ul>
+          </div>`;
         const intervals = previewAnkiIntervals(cardStateOf(data.state, id), data.lang, now, data.state.config);
         const back = session.revealed
             ? `
@@ -223,6 +235,7 @@ export class AvataraAnkiView {
         <article class="av-anki-card">
           <div class="av-anki-label">${esc(s.frontLabel)}</div>
           <div class="av-anki-pali" lang="pi">${card.lines.map((l) => paliLineHtml(l)).join("<br>")}</div>
+          ${hintsHtml}
           ${back}
         </article>
       </section>`;
@@ -253,7 +266,7 @@ export class AvataraAnkiView {
             const sel = window.getSelection();
             if (sel && !sel.isCollapsed && sel.toString().trim() !== word.dataset.word)
                 return;
-            lookupPaliWordInDictionary(word.dataset.word);
+            lookupPaliWordInOpenDictionary(word.dataset.word);
         });
         container.querySelector(".av-anki-pali")?.addEventListener("keydown", (e) => {
             if (e.key !== "Enter" && e.key !== " ")
@@ -261,8 +274,8 @@ export class AvataraAnkiView {
             const word = e.target?.closest(".pali-word");
             if (!word?.dataset.word)
                 return;
-            e.preventDefault();
-            lookupPaliWordInDictionary(word.dataset.word);
+            if (lookupPaliWordInOpenDictionary(word.dataset.word))
+                e.preventDefault();
         });
     }
     start(chapter) {

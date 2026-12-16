@@ -162,7 +162,18 @@ describe("view: states, completion screen and fallbacks", () => {
   });
 
   describe("keyboard lookup of a Pāli word", () => {
+    // The dictionary is opened by the learner first; a word only feeds an open panel.
+    const openDictionary = () => {
+      document.getElementById("side-panel")?.remove();
+      const side = document.createElement("aside");
+      side.id = "side-panel";
+      side.innerHTML = '<div id="panel-dictionary" class="panel active"></div>';
+      document.body.appendChild(side);
+      return () => side.remove();
+    };
+    afterEach(() => document.getElementById("side-panel")?.remove());
     const open = () => {
+      openDictionary();
       const { host } = mountView(data());
       host.querySelector<HTMLButtonElement>('[data-anki-start="1"]')!.click();
       const pali = host.querySelector<HTMLElement>(".av-anki-pali")!;
@@ -188,6 +199,17 @@ describe("view: states, completion screen and fallbacks", () => {
       press(pali, "Enter");
       done();
       expect(seen).toEqual([]);
+    });
+
+    it("never opens a closed dictionary on its own", () => {
+      const { pali, seen, done } = open();
+      document.getElementById("side-panel")!.classList.add("collapsed");
+      const word = pali.querySelector<HTMLElement>(".pali-word")!;
+      word.click();
+      press(word, "Enter");
+      done();
+      expect(seen).toEqual([]);
+      expect(document.getElementById("side-panel")!.classList.contains("collapsed")).toBe(true);
     });
 
     it("ignores a click that is not on a word", () => {
