@@ -10,15 +10,35 @@
   "noHintCapitalisedNames": true,
   "untranslatableExcluded": [
    "abhidhamma",
+   "akusala",
    "bhikkhu",
    "buddha",
    "cetasika",
    "citta",
    "deva",
    "dhamma",
+   "dukkha",
+   "hiri",
+   "jhāna",
+   "kilesa",
+   "kusala",
+   "manas",
+   "mano",
+   "ottappa",
+   "paññā",
+   "paṭiccasamuppāda",
    "piṭaka",
+   "pīti",
+   "sahajāta",
+   "samādhi",
+   "sappaṭigha",
+   "sati",
+   "saññā",
    "saṅgha",
-   "tathāgata"
+   "tathāgata",
+   "taṇhā",
+   "upādāna",
+   "vedanā"
   ],
   "grammarKnownExcluded": [
    "atthi",
@@ -38,11 +58,15 @@
   "maxLemmaVerses": 300
  },
  "quality": {
-  "versesChecked": 1409,
+  "versesChecked": 1407,
   "minHintShare": 0.25,
   "versesBelowTarget": 0,
-  "versesWithoutHints": 0,
-  "hintCount": 1996
+  "versesWithoutHints": 2,
+  "versesWithNothingToHint": [
+   343,
+   463
+  ],
+  "hintCount": 1930
  },
  "verses": [
   {
@@ -255,15 +279,6 @@
   {
    "n": 10,
    "hints": [
-    {
-     "line": 1,
-     "word": "kusalanti",
-     "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
-     }
-    },
     {
      "line": 1,
      "word": "pavuccati",
@@ -612,12 +627,12 @@
    "n": 29,
    "hints": [
     {
-     "line": 1,
-     "word": "kusalena",
+     "line": 0,
+     "word": "satā",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "pt": "atento",
+      "en": "mindful",
+      "es": "con sati"
      }
     },
     {
@@ -882,11 +897,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "kusaleheva",
+     "word": "idaṃ",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "pt": "aqui",
+      "en": "here",
+      "es": "aquí"
      }
     },
     {
@@ -947,11 +962,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "kusalena",
+     "word": "mataṃ",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "pt": "morto",
+      "en": "dead",
+      "es": "muerto"
      }
     }
    ]
@@ -1057,12 +1072,12 @@
    "n": 55,
    "hints": [
     {
-     "line": 1,
-     "word": "kusalo",
+     "line": 0,
+     "word": "pākaṃ",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "en": "resultant",
+      "pt": "resultante",
+      "es": "resultante"
      }
     }
    ]
@@ -1389,15 +1404,6 @@
       "en": "sense contact",
       "es": "contacto sensorial"
      }
-    },
-    {
-     "line": 0,
-     "word": "vedanāya",
-     "gloss": {
-      "pt": "experiência sentida",
-      "en": "felt experience",
-      "es": "experiencia sentida (agradable, desagradable o neutra)"
-     }
     }
    ]
   },
@@ -1693,15 +1699,6 @@
    "n": 94,
    "hints": [
     {
-     "line": 0,
-     "word": "saññā",
-     "gloss": {
-      "pt": "percepção",
-      "en": "perception",
-      "es": "percepción"
-     }
-    },
-    {
      "line": 1,
      "word": "manakkāro",
      "gloss": {
@@ -1730,12 +1727,12 @@
    "n": 96,
    "hints": [
     {
-     "line": 0,
-     "word": "pīti",
+     "line": 1,
+     "word": "pañcapaññāsa",
      "gloss": {
-      "pt": "alegria",
-      "en": "delight",
-      "es": "alegría"
+      "pt": "cinquenta e cinco (55)",
+      "en": "fifty-five (55)",
+      "es": "cincuenta y cinco (55)"
      }
     }
    ]
@@ -1809,12 +1806,12 @@
    "n": 101,
    "hints": [
     {
-     "line": 0,
-     "word": "sati",
+     "line": 1,
+     "word": "ekūnavīsati",
      "gloss": {
-      "pt": "atenção plena",
-      "en": "mindfulness",
-      "es": "atención plena"
+      "pt": "dezenove",
+      "en": "nineteen",
+      "es": "diecinueve"
      }
     }
    ]
@@ -1865,15 +1862,6 @@
    "n": 105,
    "hints": [
     {
-     "line": 0,
-     "word": "sati",
-     "gloss": {
-      "pt": "atenção plena",
-      "en": "mindfulness",
-      "es": "atención plena"
-     }
-    },
-    {
      "line": 1,
      "word": "cha",
      "gloss": {
@@ -1887,15 +1875,6 @@
   {
    "n": 106,
    "hints": [
-    {
-     "line": 1,
-     "word": "kusalena",
-     "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
-     }
-    },
     {
      "line": 1,
      "word": "pakāsitā",
@@ -2000,20 +1979,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "saññā",
+     "word": "jīvitaṃ",
      "gloss": {
-      "pt": "percepção",
-      "en": "perception",
-      "es": "percepción"
-     }
-    },
-    {
-     "line": 0,
-     "word": "mano",
-     "gloss": {
-      "pt": "mente",
-      "en": "mind",
-      "es": "mente"
+      "pt": "vida",
+      "en": "life",
+      "es": "vida"
      }
     }
    ]
@@ -2035,15 +2005,6 @@
   {
    "n": 114,
    "hints": [
-    {
-     "line": 0,
-     "word": "jhānaṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
     {
      "line": 0,
      "word": "mataṃ",
@@ -2074,11 +2035,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "jhānaṅgāni",
+     "word": "uddhare",
      "gloss": {
-      "pt": "componente de meditação",
-      "en": "component of meditation",
-      "es": "componente de meditación"
+      "pt": "puxa para cima",
+      "en": "pulls up",
+      "es": "tira hacia arriba"
      }
     }
    ]
@@ -2347,11 +2308,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "mānasaṃ",
+     "word": "vuttapakāraṃ",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "da maneira descrita",
+      "en": "in the manner described",
+      "es": "de la manera descrita"
      }
     }
    ]
@@ -2375,11 +2336,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "mānasā",
+     "word": "tecattālīsa",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "quarenta e três (43)",
+      "en": "forty three (43)",
+      "es": "cuarenta y tres (43)"
      }
     }
    ]
@@ -2570,11 +2531,11 @@
     },
     {
      "line": 1,
-     "word": "mānasā",
+     "word": "viññattiṃ",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "intimação",
+      "en": "intimation",
+      "es": "intimación"
      }
     }
    ]
@@ -2583,12 +2544,12 @@
    "n": 146,
    "hints": [
     {
-     "line": 1,
-     "word": "mānasā",
+     "line": 0,
+     "word": "mahaggatamānasā",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "sublime (mahaggata) + mental",
+      "en": "exalted (mahaggata) + mental",
+      "es": "sublime (mahaggata) + mental"
      }
     }
    ]
@@ -2649,11 +2610,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "mānasā",
+     "word": "karonti",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "faz",
+      "en": "does",
+      "es": "hace"
      }
     }
    ]
@@ -2783,11 +2744,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "sati",
+     "word": "balavārammaṇe",
      "gloss": {
-      "pt": "atenção plena",
-      "en": "mindfulness",
-      "es": "atención plena"
+      "pt": "forte + objeto",
+      "en": "strong + object",
+      "es": "fuerte + objeto"
      }
     },
     {
@@ -2977,11 +2938,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "mano",
+     "word": "aṭṭhavidhaṃ",
      "gloss": {
-      "pt": "mente",
-      "en": "mind",
-      "es": "mente"
+      "pt": "óctuplo",
+      "en": "eightfold",
+      "es": "óctuple"
      }
     }
    ]
@@ -3088,11 +3049,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "manoviññāṇadhātuyā",
+     "word": "bhedo",
      "gloss": {
-      "pt": "conhecimento",
-      "en": "knowing",
-      "es": "conocer"
+      "pt": "ruptura",
+      "en": "breakup",
+      "es": "ruptura"
      }
     }
    ]
@@ -3199,12 +3160,12 @@
    "n": 181,
    "hints": [
     {
-     "line": 1,
-     "word": "kusalo",
+     "line": 2,
+     "word": "atthā",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "pt": "significado",
+      "en": "meaning",
+      "es": "significado"
      }
     }
    ]
@@ -3949,11 +3910,11 @@
     },
     {
      "line": 1,
-     "word": "mānasā",
+     "word": "puññāni",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "mérito, ação meritória",
+      "en": "merit, meritorious action",
+      "es": "mérito, acción meritoria"
      }
     }
    ]
@@ -4334,11 +4295,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "mānasā",
+     "word": "sattavīsati",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "vinte e sete",
+      "en": "twenty-seven",
+      "es": "veintisiete"
      }
     }
    ]
@@ -4360,15 +4321,6 @@
   {
    "n": 246,
    "hints": [
-    {
-     "line": 0,
-     "word": "mānasā",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
-     }
-    },
     {
      "line": 1,
      "word": "vibhāvinā",
@@ -4568,15 +4520,6 @@
       "en": "consequence",
       "es": "consecuencia"
      }
-    },
-    {
-     "line": 1,
-     "word": "mānasā",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
-     }
     }
    ]
   },
@@ -4633,15 +4576,6 @@
       "en": "road",
       "es": "camino"
      }
-    },
-    {
-     "line": 1,
-     "word": "dasa",
-     "gloss": {
-      "pt": "dez (10)",
-      "en": "ten (10)",
-      "es": "diez (10)"
-     }
     }
    ]
   },
@@ -4664,11 +4598,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "mānasā",
+     "word": "sabbā",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "todo, toda",
+      "en": "all",
+      "es": "todo, toda"
      }
     }
    ]
@@ -4897,15 +4831,6 @@
       "pt": "quatro",
       "en": "four",
       "es": "cuatro"
-     }
-    },
-    {
-     "line": 1,
-     "word": "mahaggatā",
-     "gloss": {
-      "en": "exalted (mahaggata)",
-      "pt": "sublime (mahaggata)",
-      "es": "sublime (mahaggata)"
      }
     }
    ]
@@ -5239,15 +5164,6 @@
    "hints": [
     {
      "line": 0,
-     "word": "nāmañca",
-     "gloss": {
-      "en": "mentality (nāma)",
-      "pt": "mentalidade",
-      "es": "mentalidad"
-     }
-    },
-    {
-     "line": 0,
      "word": "rūpañca",
      "gloss": {
       "pt": "matéria",
@@ -5296,15 +5212,6 @@
       "en": "food",
       "es": "comida"
      }
-    },
-    {
-     "line": 1,
-     "word": "mano",
-     "gloss": {
-      "pt": "mente",
-      "en": "mind",
-      "es": "mente"
-     }
     }
    ]
   },
@@ -5348,15 +5255,6 @@
   {
    "n": 305,
    "hints": [
-    {
-     "line": 1,
-     "word": "sati",
-     "gloss": {
-      "pt": "atenção plena",
-      "en": "mindfulness",
-      "es": "atención plena"
-     }
-    },
     {
      "line": 1,
      "word": "bhave",
@@ -5436,15 +5334,6 @@
   {
    "n": 310,
    "hints": [
-    {
-     "line": 1,
-     "word": "karonte",
-     "gloss": {
-      "pt": "fazendo",
-      "en": "doing",
-      "es": "haciendo"
-     }
-    },
     {
      "line": 1,
      "word": "gocaro",
@@ -5637,12 +5526,12 @@
    "n": 323,
    "hints": [
     {
-     "line": 1,
-     "word": "mānasā",
+     "line": 0,
+     "word": "santīraṇattayampi",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "investigação + tríade",
+      "en": "investigation + triad",
+      "es": "investigación + triada"
      }
     }
    ]
@@ -5891,12 +5780,12 @@
    "n": 336,
    "hints": [
     {
-     "line": 1,
-     "word": "mānasaṃ",
+     "line": 0,
+     "word": "jānāti",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "sabe",
+      "en": "knows",
+      "es": "sabe"
      }
     }
    ]
@@ -5912,15 +5801,6 @@
       "en": "knows",
       "es": "sabe"
      }
-    },
-    {
-     "line": 0,
-     "word": "mānasaṃ",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
-     }
     }
    ]
   },
@@ -5934,15 +5814,6 @@
       "pt": "sabe",
       "en": "knows",
       "es": "sabe"
-     }
-    },
-    {
-     "line": 1,
-     "word": "mānasaṃ",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
      }
     }
    ]
@@ -6005,17 +5876,7 @@
   },
   {
    "n": 343,
-   "hints": [
-    {
-     "line": 0,
-     "word": "tebhūmakusalassa",
-     "gloss": {
-      "pt": "plano + insalutar",
-      "en": "plane + unwholesome",
-      "es": "plano + insalubre"
-     }
-    }
-   ]
+   "hints": []
   },
   {
    "n": 344,
@@ -6036,11 +5897,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "kusalassa",
+     "word": "pañcamassāpi",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "pt": "quinto",
+      "en": "fifth",
+      "es": "quinto"
      }
     }
    ]
@@ -6170,12 +6031,12 @@
    "n": 354,
    "hints": [
     {
-     "line": 0,
-     "word": "tathevākusalassa",
+     "line": 1,
+     "word": "rāsīnametesaṃ",
      "gloss": {
-      "pt": "insalutar",
-      "en": "unwholesome",
-      "es": "insalubre"
+      "pt": "monte",
+      "en": "heap",
+      "es": "montón"
      }
     }
    ]
@@ -6212,12 +6073,12 @@
    "n": 357,
    "hints": [
     {
-     "line": 1,
-     "word": "kusalassa",
+     "line": 0,
+     "word": "catusamuṭṭhānaṃ",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "pt": "que tem quatro origens",
+      "en": "having four origins",
+      "es": "que tiene cuatro orígenes"
      }
     }
    ]
@@ -6402,15 +6263,6 @@
   {
    "n": 370,
    "hints": [
-    {
-     "line": 1,
-     "word": "kusalassāpi",
-     "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
-     }
-    },
     {
      "line": 1,
      "word": "vipākassa",
@@ -6659,11 +6511,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "kusalassa",
+     "word": "soḷasa",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "pt": "dezesseis (16)",
+      "en": "sixteen (16)",
+      "es": "dieciséis (16)"
      }
     }
    ]
@@ -6738,11 +6590,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "kusale",
+     "word": "gate",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "pt": "ido (a)",
+      "en": "gone (to)",
+      "es": "ido (a)"
      }
     },
     {
@@ -6879,15 +6731,6 @@
   {
    "n": 397,
    "hints": [
-    {
-     "line": 0,
-     "word": "kusalaṃ",
-     "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
-     }
-    },
     {
      "line": 0,
      "word": "javanaṃ",
@@ -7519,15 +7362,6 @@
    "hints": [
     {
      "line": 0,
-     "word": "kusalesu",
-     "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
-     }
-    },
-    {
-     "line": 0,
      "word": "catūsupi",
      "gloss": {
       "pt": "quatro",
@@ -7541,12 +7375,12 @@
    "n": 432,
    "hints": [
     {
-     "line": 1,
-     "word": "manoviññāṇadhātuyā",
+     "line": 0,
+     "word": "pākabhūtāya",
      "gloss": {
-      "pt": "conhecimento",
-      "en": "knowing",
-      "es": "conocer"
+      "pt": "resultante + tornado",
+      "en": "resultant + become",
+      "es": "resultante + llegado a ser"
      }
     }
    ]
@@ -7969,11 +7803,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "jhānaṃ",
+     "word": "paccavekkhato",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "revendo",
+      "en": "reviewing",
+      "es": "revisando"
      }
     }
    ]
@@ -8036,17 +7870,7 @@
   },
   {
    "n": 463,
-   "hints": [
-    {
-     "line": 0,
-     "word": "manoviññāṇadhātu",
-     "gloss": {
-      "pt": "conhecimento",
-      "en": "knowing",
-      "es": "conocer"
-     }
-    }
-   ]
+   "hints": []
   },
   {
    "n": 464,
@@ -8089,12 +7913,12 @@
      }
     },
     {
-     "line": 0,
-     "word": "mānasaṃ",
+     "line": 1,
+     "word": "paṇḍita",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "sábio, astuto",
+      "en": "wise, astute",
+      "es": "sabio, astuto"
      }
     }
    ]
@@ -8109,15 +7933,6 @@
       "pt": "nasce (em)",
       "en": "is born (in)",
       "es": "nace (en)"
-     }
-    },
-    {
-     "line": 0,
-     "word": "mānasaṃ",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
      }
     }
    ]
@@ -8233,12 +8048,12 @@
    "n": 475,
    "hints": [
     {
-     "line": 0,
-     "word": "mānasaṃ",
+     "line": 1,
+     "word": "kathīyati",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "é falado",
+      "en": "is spoken",
+      "es": "es hablado"
      }
     }
    ]
@@ -8445,15 +8260,6 @@
   {
    "n": 487,
    "hints": [
-    {
-     "line": 0,
-     "word": "mano",
-     "gloss": {
-      "pt": "mente",
-      "en": "mind",
-      "es": "mente"
-     }
-    },
     {
      "line": 1,
      "word": "jāyatīti",
@@ -9167,15 +8973,6 @@
       "en": "impulsion",
       "es": "impulsión"
      }
-    },
-    {
-     "line": 1,
-     "word": "vipassanāyāpi",
-     "gloss": {
-      "pt": "discernimento",
-      "en": "insight",
-      "es": "discernimiento"
-     }
     }
    ]
   },
@@ -9428,12 +9225,12 @@
    "n": 543,
    "hints": [
     {
-     "line": 0,
-     "word": "kusalādīnaṃ",
+     "line": 1,
+     "word": "ācariyā",
      "gloss": {
-      "pt": "salutar + etc",
-      "en": "wholesome + etc",
-      "es": "saludable + etc"
+      "pt": "professor",
+      "en": "teacher",
+      "es": "profesor"
      }
     }
    ]
@@ -10338,11 +10135,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "taṇhāya",
+     "word": "mīyamānaṃ",
      "gloss": {
-      "pt": "com taṇhā",
-      "en": "with craving",
-      "es": "con taṇhā"
+      "pt": "sendo morto (por)",
+      "en": "being killed (by)",
+      "es": "siendo matado (por)"
      }
     },
     {
@@ -10523,11 +10320,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "sati",
+     "word": "pātubhāve",
      "gloss": {
-      "pt": "atenção plena",
-      "en": "mindfulness",
-      "es": "atención plena"
+      "pt": "aparecimento",
+      "en": "appearance",
+      "es": "apariencia"
      }
     },
     {
@@ -11481,11 +11278,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "sati",
+     "word": "pasādo",
      "gloss": {
-      "pt": "atenção plena",
-      "en": "mindfulness",
-      "es": "atención plena"
+      "en": "sensitivity",
+      "pt": "sensibilidade",
+      "es": "sensibilidad"
      }
     },
     {
@@ -11633,12 +11430,12 @@
    "n": 669,
    "hints": [
     {
-     "line": 1,
-     "word": "kusaleneva",
+     "line": 0,
+     "word": "vinassati",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "pt": "perece",
+      "en": "perishes",
+      "es": "perece"
      }
     },
     {
@@ -13416,15 +13213,6 @@
       "en": "matter",
       "es": "materia"
      }
-    },
-    {
-     "line": 0,
-     "word": "saññito",
-     "gloss": {
-      "pt": "assim chamado",
-      "en": "so-called",
-      "es": "así llamado"
-     }
     }
    ]
   },
@@ -13673,11 +13461,11 @@
     },
     {
      "line": 1,
-     "word": "kusalo",
+     "word": "ṭhānesu",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "pt": "lugar (físico)",
+      "en": "place",
+      "es": "lugar (físico)"
      }
     }
    ]
@@ -13879,12 +13667,12 @@
    "n": 787,
    "hints": [
     {
-     "line": 1,
-     "word": "paññā",
+     "line": 0,
+     "word": "ganthaṃ",
      "gloss": {
-      "pt": "sabedoria",
-      "en": "wisdom",
-      "es": "sabiduría"
+      "pt": "amarra (mental)",
+      "en": "tie",
+      "es": "amarra (mental)"
      }
     },
     {
@@ -13963,20 +13751,20 @@
    "hints": [
     {
      "line": 1,
-     "word": "jhānaṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
-    {
-     "line": 1,
      "word": "maggo",
      "gloss": {
       "pt": "estrada",
       "en": "road",
       "es": "camino"
+     }
+    },
+    {
+     "line": 1,
+     "word": "sīlaṃ",
+     "gloss": {
+      "pt": "conduta ética",
+      "en": "ethical conduct",
+      "es": "conducta ética"
      }
     }
    ]
@@ -14381,15 +14169,6 @@
       "en": "four (masculine plural form)",
       "es": "cuatro (forma masculina plural)"
      }
-    },
-    {
-     "line": 1,
-     "word": "saññā",
-     "gloss": {
-      "pt": "percepção",
-      "en": "perception",
-      "es": "percepción"
-     }
     }
    ]
   },
@@ -14542,11 +14321,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "saññā",
+     "word": "kāyagatāsati",
      "gloss": {
-      "pt": "percepção",
-      "en": "perception",
-      "es": "percepción"
+      "pt": "sati imersa no corpo",
+      "en": "awareness immersed in the body",
+      "es": "sati inmersa en el cuerpo"
      }
     }
    ]
@@ -14772,15 +14551,6 @@
   {
    "n": 838,
    "hints": [
-    {
-     "line": 0,
-     "word": "gahetvāna",
-     "gloss": {
-      "pt": "tendo tomado",
-      "en": "having taken",
-      "es": "habiendo tomado"
-     }
-    },
     {
      "line": 1,
      "word": "dosehi",
@@ -15073,12 +14843,12 @@
      }
     },
     {
-     "line": 1,
-     "word": "pītipāmojjaṃ",
+     "line": 0,
+     "word": "nekkhammaṃ",
      "gloss": {
-      "pt": "alegria e felicidade",
-      "en": "joy and happiness",
-      "es": "alegría y felicidad"
+      "pt": "renúncia",
+      "en": "renunciation",
+      "es": "renuncia"
      }
     }
    ]
@@ -15357,15 +15127,6 @@
       "pt": "sinal",
       "es": "signo"
      }
-    },
-    {
-     "line": 1,
-     "word": "mānasaṃ",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
-     }
     }
    ]
   },
@@ -15527,20 +15288,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "samādhiyati",
+     "word": "dvīhi",
      "gloss": {
-      "pt": "torna-se concentrado",
-      "en": "becomes concentrated",
-      "es": "se concentra"
-     }
-    },
-    {
-     "line": 0,
-     "word": "mānasaṃ",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "com dois / por dois",
+      "en": "with two / by two",
+      "es": "con dos / por dos"
      }
     }
    ]
@@ -15563,12 +15315,12 @@
    "n": 879,
    "hints": [
     {
-     "line": 0,
-     "word": "samādhīnaṃ",
+     "line": 1,
+     "word": "thāmajātāni",
      "gloss": {
-      "pt": "paz mental perfeita",
-      "en": "perfect peace of mind",
-      "es": "paz mental perfecta"
+      "pt": "vigor + nascido",
+      "en": "stamina + born",
+      "es": "resistencia + nacido"
      }
     }
    ]
@@ -15638,11 +15390,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "satīmatā",
+     "word": "appamattena",
      "gloss": {
-      "pt": "atento",
-      "en": "mindful",
-      "es": "atento"
+      "pt": "diligente (em)",
+      "en": "diligent (in)",
+      "es": "diligente (en)"
      }
     },
     {
@@ -15826,15 +15578,6 @@
    "n": 892,
    "hints": [
     {
-     "line": 0,
-     "word": "mānasaṃ",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
-     }
-    },
-    {
      "line": 1,
      "word": "samameva",
      "gloss": {
@@ -15849,12 +15592,12 @@
    "n": 893,
    "hints": [
     {
-     "line": 0,
-     "word": "mānasaṃ",
+     "line": 1,
+     "word": "paṭipādaye",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "apresenta",
+      "en": "presents",
+      "es": "presenta"
      }
     }
    ]
@@ -16067,12 +15810,12 @@
    "n": 906,
    "hints": [
     {
-     "line": 0,
-     "word": "mānaso",
+     "line": 1,
+     "word": "sakkotīti",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "é capaz (de)",
+      "en": "is able (to)",
+      "es": "es capaz (de)"
      }
     },
     {
@@ -16104,12 +15847,12 @@
    "n": 908,
    "hints": [
     {
-     "line": 1,
-     "word": "jhāna",
+     "line": 0,
+     "word": "bhavaṅgaṃ",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "contínuo vital",
+      "en": "life-continuum",
+      "es": "continuo vital"
      }
     }
    ]
@@ -16142,11 +15885,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "jhānaṃ",
+     "word": "saṃyuttaṃ",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "ligado (com)",
+      "en": "bound (with)",
+      "es": "ligado (con)"
      }
     },
     {
@@ -16202,20 +15945,20 @@
    "hints": [
     {
      "line": 1,
-     "word": "pīti",
-     "gloss": {
-      "pt": "alegria",
-      "en": "delight",
-      "es": "alegría"
-     }
-    },
-    {
-     "line": 1,
      "word": "ti",
      "gloss": {
       "pt": "três (3)",
       "en": "three (3)",
       "es": "tres (3)"
+     }
+    },
+    {
+     "line": 1,
+     "word": "bhāsitā",
+     "gloss": {
+      "pt": "falado",
+      "en": "spoken",
+      "es": "hablado"
      }
     }
    ]
@@ -16285,11 +16028,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "jhānaṃ",
+     "word": "pañcaṅgasaṃyutaṃ",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "cinco fatores + preso junto",
+      "en": "five factors + fastened together",
+      "es": "cinco factores + sujeto en conjunto"
      }
     }
    ]
@@ -16410,20 +16153,20 @@
    "hints": [
     {
      "line": 0,
-     "word": "jhāne",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
-    {
-     "line": 0,
      "word": "pañcahi",
      "gloss": {
       "pt": "cinco (5)",
       "en": "five (5)",
       "es": "cinco (5)"
+     }
+    },
+    {
+     "line": 1,
+     "word": "tena",
+     "gloss": {
+      "pt": "por aquilo",
+      "en": "by that",
+      "es": "por eso"
      }
     }
    ]
@@ -16493,20 +16236,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "saññā",
+     "word": "manakkārā",
      "gloss": {
-      "pt": "percepção",
-      "en": "perception",
-      "es": "percepción"
-     }
-    },
-    {
-     "line": 1,
-     "word": "jhānaṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "ideação, consideração",
+      "en": "ideation, consideration",
+      "es": "ideación, consideración"
      }
     }
    ]
@@ -16522,15 +16256,6 @@
       "en": "meditator",
       "es": "meditador"
      }
-    },
-    {
-     "line": 1,
-     "word": "jhānaṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
     }
    ]
   },
@@ -16539,20 +16264,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "saññā",
+     "word": "manakkārā",
      "gloss": {
-      "pt": "percepção",
-      "en": "perception",
-      "es": "percepción"
-     }
-    },
-    {
-     "line": 1,
-     "word": "jhānaṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "ideação, consideração",
+      "en": "ideation, consideration",
+      "es": "ideación, consideración"
      }
     }
    ]
@@ -16561,12 +16277,12 @@
    "n": 931,
    "hints": [
     {
-     "line": 1,
-     "word": "jhānaṃ",
+     "line": 0,
+     "word": "manakkārā",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "ideação, consideração",
+      "en": "ideation, consideration",
+      "es": "ideación, consideración"
      }
     }
    ]
@@ -16574,15 +16290,6 @@
   {
    "n": 932,
    "hints": [
-    {
-     "line": 1,
-     "word": "jhānā",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
     {
      "line": 1,
      "word": "vuṭṭhāya",
@@ -16622,11 +16329,11 @@
     },
     {
      "line": 1,
-     "word": "jhānaṃ",
+     "word": "santato",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "existente",
+      "en": "existing",
+      "es": "existente"
      }
     }
    ]
@@ -16634,15 +16341,6 @@
   {
    "n": 935,
    "hints": [
-    {
-     "line": 0,
-     "word": "jhānasmiṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
     {
      "line": 1,
      "word": "kātabbo",
@@ -16709,15 +16407,6 @@
    "n": 939,
    "hints": [
     {
-     "line": 0,
-     "word": "manasā",
-     "gloss": {
-      "pt": "pela mente",
-      "en": "by mind",
-      "es": "por manas"
-     }
-    },
-    {
      "line": 1,
      "word": "muppajjissati",
      "gloss": {
@@ -16774,21 +16463,12 @@
    "n": 943,
    "hints": [
     {
-     "line": 0,
-     "word": "pītiyā",
-     "gloss": {
-      "pt": "alegria",
-      "en": "delight",
-      "es": "alegría"
-     }
-    },
-    {
      "line": 1,
-     "word": "jhānaṃ",
+     "word": "saṃyuttaṃ",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "ligado (com)",
+      "en": "bound (with)",
+      "es": "ligado (con)"
      }
     }
    ]
@@ -16826,15 +16506,6 @@
    "hints": [
     {
      "line": 0,
-     "word": "jhāne",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
-    {
-     "line": 0,
      "word": "pañcahi",
      "gloss": {
       "pt": "cinco (5)",
@@ -16847,15 +16518,6 @@
   {
    "n": 947,
    "hints": [
-    {
-     "line": 0,
-     "word": "jhānā",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
     {
      "line": 0,
      "word": "vuṭṭhāya",
@@ -16892,15 +16554,6 @@
       "en": "existing",
       "es": "existente"
      }
-    },
-    {
-     "line": 1,
-     "word": "jhānasmiṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
     }
    ]
   },
@@ -16932,11 +16585,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "jhānaṅgaṃ",
+     "word": "paccavekkhato",
      "gloss": {
-      "pt": "componente de meditação",
-      "en": "component of meditation",
-      "es": "componente de meditación"
+      "pt": "revendo",
+      "en": "reviewing",
+      "es": "revisando"
      }
     },
     {
@@ -16967,15 +16620,6 @@
   {
    "n": 953,
    "hints": [
-    {
-     "line": 1,
-     "word": "jhāna",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
     {
      "line": 1,
      "word": "muppajjissati",
@@ -17085,15 +16729,6 @@
    "hints": [
     {
      "line": 0,
-     "word": "jhāne",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
-    {
-     "line": 0,
      "word": "pañcahi",
      "gloss": {
       "pt": "cinco (5)",
@@ -17108,20 +16743,20 @@
    "hints": [
     {
      "line": 0,
-     "word": "jhānā",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
-    {
-     "line": 0,
      "word": "vuṭṭhāya",
      "gloss": {
       "pt": "tendo se levantado / tendo emergido",
       "en": "having arisen / having emerged",
       "es": "habiéndose levantado / habiendo emergido"
+     }
+    },
+    {
+     "line": 1,
+     "word": "samāpatti",
+     "gloss": {
+      "pt": "realização",
+      "en": "attainment",
+      "es": "realización"
      }
     }
    ]
@@ -17153,12 +16788,12 @@
    "n": 963,
    "hints": [
     {
-     "line": 0,
-     "word": "jhānasmiṃ",
+     "line": 1,
+     "word": "santato",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "existente",
+      "en": "existing",
+      "es": "existente"
      }
     },
     {
@@ -17176,12 +16811,12 @@
    "n": 964,
    "hints": [
     {
-     "line": 0,
-     "word": "jhānasmiṃ",
+     "line": 1,
+     "word": "kātabbo",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "deve ser feito",
+      "en": "should be done",
+      "es": "debe hacerse"
      }
     }
    ]
@@ -17213,12 +16848,12 @@
    "n": 966,
    "hints": [
     {
-     "line": 0,
-     "word": "mānasaṃ",
+     "line": 1,
+     "word": "santato",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "existente",
+      "en": "existing",
+      "es": "existente"
      }
     }
    ]
@@ -17256,15 +16891,6 @@
       "pt": "meditador",
       "en": "meditator",
       "es": "meditador"
-     }
-    },
-    {
-     "line": 1,
-     "word": "jhānaṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
      }
     }
    ]
@@ -17315,12 +16941,12 @@
    "n": 972,
    "hints": [
     {
-     "line": 1,
-     "word": "jhānaṃ",
+     "line": 0,
+     "word": "yogato",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "vínculo, jugo, prática espiritual",
+      "en": "bond, yoke, spiritual practice",
+      "es": "vínculo, yugo, práctica espiritual"
      }
     },
     {
@@ -17379,15 +17005,6 @@
   {
    "n": 976,
    "hints": [
-    {
-     "line": 0,
-     "word": "jhānaṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
     {
      "line": 0,
      "word": "dvidhā",
@@ -17525,20 +17142,20 @@
    "hints": [
     {
      "line": 0,
-     "word": "jhānasmiṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
-    {
-     "line": 0,
      "word": "hutvā",
      "gloss": {
       "pt": "tendo sido",
       "en": "having been",
       "es": "habiendo sido"
+     }
+    },
+    {
+     "line": 1,
+     "word": "vuṭṭhāya",
+     "gloss": {
+      "pt": "tendo se levantado / tendo emergido",
+      "en": "having arisen / having emerged",
+      "es": "habiéndose levantado / habiendo emergido"
      }
     }
    ]
@@ -17768,15 +17385,6 @@
       "en": "should be done (by)",
       "es": "debe ser hecho (por)"
      }
-    },
-    {
-     "line": 1,
-     "word": "manasā",
-     "gloss": {
-      "pt": "pela mente",
-      "en": "by mind",
-      "es": "por manas"
-     }
     }
    ]
   },
@@ -17944,15 +17552,6 @@
       "en": "should be done",
       "es": "debe hacerse"
      }
-    },
-    {
-     "line": 0,
-     "word": "manasā",
-     "gloss": {
-      "pt": "pela mente",
-      "en": "by mind",
-      "es": "por manas"
-     }
     }
    ]
   },
@@ -17960,21 +17559,21 @@
    "n": 1011,
    "hints": [
     {
-     "line": 0,
-     "word": "manasā",
-     "gloss": {
-      "pt": "pela mente",
-      "en": "by mind",
-      "es": "por manas"
-     }
-    },
-    {
      "line": 1,
      "word": "ti",
      "gloss": {
       "pt": "três (3)",
       "en": "three (3)",
       "es": "tres (3)"
+     }
+    },
+    {
+     "line": 1,
+     "word": "suññaṃ",
+     "gloss": {
+      "pt": "vazio",
+      "en": "empty",
+      "es": "vacío"
      }
     }
    ]
@@ -17990,15 +17589,6 @@
       "en": "should be done",
       "es": "debe hacerse"
      }
-    },
-    {
-     "line": 1,
-     "word": "punappunaṃva",
-     "gloss": {
-      "pt": "repetidamente",
-      "en": "again and again",
-      "es": "repetidamente"
-     }
     }
    ]
   },
@@ -18012,15 +17602,6 @@
       "en": "sign",
       "pt": "sinal",
       "es": "signo"
-     }
-    },
-    {
-     "line": 0,
-     "word": "mānasaṃ",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
      }
     }
    ]
@@ -18162,15 +17743,6 @@
       "en": "having done",
       "es": "habiendo hecho"
      }
-    },
-    {
-     "line": 1,
-     "word": "mano",
-     "gloss": {
-      "pt": "mente",
-      "en": "mind",
-      "es": "mente"
-     }
     }
    ]
   },
@@ -18185,15 +17757,6 @@
       "en": "again and again",
       "es": "repetidamente"
      }
-    },
-    {
-     "line": 1,
-     "word": "kātabbaṃ",
-     "gloss": {
-      "pt": "deve ser feito",
-      "en": "should be done",
-      "es": "debe hacerse"
-     }
     }
    ]
   },
@@ -18207,15 +17770,6 @@
       "en": "sign",
       "pt": "sinal",
       "es": "signo"
-     }
-    },
-    {
-     "line": 0,
-     "word": "mānasaṃ",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
      }
     }
    ]
@@ -18349,12 +17903,12 @@
    "n": 1033,
    "hints": [
     {
-     "line": 1,
-     "word": "saññāya",
+     "line": 0,
+     "word": "nāsaññī",
      "gloss": {
-      "pt": "com saññā",
-      "en": "with perception",
-      "es": "con saññā"
+      "pt": "não imperceptivo",
+      "en": "not impercipient",
+      "es": "no sin saññā"
      }
     }
    ]
@@ -18628,11 +18182,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "mānasaṃ",
+     "word": "pattukāmena",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "alcançar + desejo sensorial",
+      "en": "to reach + sense desire",
+      "es": "para alcanzar + deseo sensorial"
      }
     }
    ]
@@ -18701,12 +18255,12 @@
      }
     },
     {
-     "line": 0,
-     "word": "mānasaṃ",
+     "line": 1,
+     "word": "samāpajja",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "entrando em, engajando-se em",
+      "en": "entering upon, engaging in",
+      "es": "entrando en, dedicándose a"
      }
     }
    ]
@@ -18798,15 +18352,6 @@
   {
    "n": 1060,
    "hints": [
-    {
-     "line": 0,
-     "word": "saddassa",
-     "gloss": {
-      "pt": "som",
-      "en": "sound",
-      "es": "sonido"
-     }
-    },
     {
      "line": 0,
      "word": "nimittaṃ",
@@ -19073,11 +18618,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "mānasaṃ",
+     "word": "rūpārūpesu",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "com forma e sem forma",
+      "en": "with form and formless",
+      "es": "con rūpa y sin rūpa"
      }
     }
    ]
@@ -19255,15 +18800,6 @@
       "en": "knowledge",
       "es": "conocimiento"
      }
-    },
-    {
-     "line": 0,
-     "word": "tena",
-     "gloss": {
-      "pt": "por aquilo",
-      "en": "by that",
-      "es": "por eso"
-     }
     }
    ]
   },
@@ -19271,12 +18807,12 @@
    "n": 1086,
    "hints": [
     {
-     "line": 1,
-     "word": "jhānaṃ",
+     "line": 0,
+     "word": "dibbacakkhunā",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "olho divino",
+      "en": "divine eye",
+      "es": "ojo divino"
      }
     }
    ]
@@ -20671,15 +20207,6 @@
       "en": "by that",
       "es": "por eso"
      }
-    },
-    {
-     "line": 3,
-     "word": "vuccate",
-     "gloss": {
-      "pt": "é dito ser",
-      "en": "is said to be",
-      "es": "se dice que es"
-     }
     }
    ]
   },
@@ -20688,11 +20215,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "paññā",
+     "word": "jānanā",
      "gloss": {
-      "pt": "sabedoria",
-      "en": "wisdom",
-      "es": "sabiduría"
+      "pt": "o conhecer",
+      "en": "knowing",
+      "es": "conocer"
      }
     }
    ]
@@ -20714,15 +20241,6 @@
   {
    "n": 1175,
    "hints": [
-    {
-     "line": 0,
-     "word": "saññā",
-     "gloss": {
-      "pt": "percepção",
-      "en": "perception",
-      "es": "percepción"
-     }
-    },
     {
      "line": 1,
      "word": "sakkoti",
@@ -20789,15 +20307,6 @@
    "n": 1179,
    "hints": [
     {
-     "line": 0,
-     "word": "dīpitaṃ",
-     "gloss": {
-      "pt": "explicado",
-      "en": "explained",
-      "es": "explicado"
-     }
-    },
-    {
      "line": 1,
      "word": "matā",
      "gloss": {
@@ -20847,15 +20356,6 @@
       "en": "road",
       "es": "camino"
      }
-    },
-    {
-     "line": 0,
-     "word": "matā",
-     "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
-     }
     }
    ]
   },
@@ -20863,12 +20363,12 @@
    "n": 1183,
    "hints": [
     {
-     "line": 1,
-     "word": "paññā",
+     "line": 0,
+     "word": "cintāya",
      "gloss": {
-      "pt": "sabedoria",
-      "en": "wisdom",
-      "es": "sabiduría"
+      "pt": "pensamento",
+      "en": "thought",
+      "es": "pensamiento"
      }
     },
     {
@@ -20886,15 +20386,6 @@
    "n": 1184,
    "hints": [
     {
-     "line": 0,
-     "word": "paññā",
-     "gloss": {
-      "pt": "sabedoria",
-      "en": "wisdom",
-      "es": "sabiduría"
-     }
-    },
-    {
      "line": 1,
      "word": "matā",
      "gloss": {
@@ -20909,12 +20400,12 @@
    "n": 1185,
    "hints": [
     {
-     "line": 1,
-     "word": "paññā",
+     "line": 0,
+     "word": "bhāvanāya",
      "gloss": {
-      "pt": "sabedoria",
-      "en": "wisdom",
-      "es": "sabiduría"
+      "en": "development (meditation)",
+      "pt": "desenvolvimento (meditação)",
+      "es": "desarrollo (meditación)"
      }
     }
    ]
@@ -21045,20 +20536,20 @@
    "hints": [
     {
      "line": 0,
-     "word": "paññāya",
-     "gloss": {
-      "pt": "pela sabedoria / com sabedoria",
-      "en": "through wisdom / with wisdom",
-      "es": "por la sabiduría / con sabiduría"
-     }
-    },
-    {
-     "line": 0,
      "word": "yuttena",
      "gloss": {
       "pt": "atrelado",
       "en": "yoked",
       "es": "uncido"
+     }
+    },
+    {
+     "line": 1,
+     "word": "patthayantena",
+     "gloss": {
+      "pt": "desejando",
+      "en": "wishing",
+      "es": "deseando"
      }
     }
    ]
@@ -21066,15 +20557,6 @@
   {
    "n": 1195,
    "hints": [
-    {
-     "line": 0,
-     "word": "saññā",
-     "gloss": {
-      "pt": "percepção",
-      "en": "perception",
-      "es": "percepción"
-     }
-    },
     {
      "line": 0,
      "word": "sabbaso",
@@ -21649,15 +21131,6 @@
    "n": 1225,
    "hints": [
     {
-     "line": 0,
-     "word": "dukkhato",
-     "gloss": {
-      "pt": "de sofrimento",
-      "en": "from suffering",
-      "es": "de dukkha"
-     }
-    },
-    {
      "line": 1,
      "word": "paṇḍito",
      "gloss": {
@@ -21779,11 +21252,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "manasā",
+     "word": "kāyassa",
      "gloss": {
-      "pt": "pela mente",
-      "en": "by mind",
-      "es": "por manas"
+      "pt": "corpo",
+      "en": "body",
+      "es": "cuerpo"
      }
     }
    ]
@@ -22181,20 +21654,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "taṇhāsotena",
+     "word": "vuyhare",
      "gloss": {
-      "pt": "corrente da taṇhā",
-      "en": "current of craving",
-      "es": "corriente de taṇhā"
-     }
-    },
-    {
-     "line": 1,
-     "word": "dukkhā",
-     "gloss": {
-      "pt": "sofrimento",
-      "en": "suffering",
-      "es": "sufrimiento"
+      "pt": "é levado embora",
+      "en": "is carried away",
+      "es": "es llevado"
      }
     }
    ]
@@ -22658,15 +22122,6 @@
       "en": "by that",
       "es": "por eso"
      }
-    },
-    {
-     "line": 1,
-     "word": "ṭhitaṃ",
-     "gloss": {
-      "pt": "estacionário",
-      "en": "stationary",
-      "es": "estacionario"
-     }
     }
    ]
   },
@@ -22703,20 +22158,20 @@
    "hints": [
     {
      "line": 0,
-     "word": "pīti",
-     "gloss": {
-      "pt": "alegria",
-      "en": "delight",
-      "es": "alegría"
-     }
-    },
-    {
-     "line": 0,
      "word": "ñāṇaṃ",
      "gloss": {
       "pt": "conhecimento",
       "en": "knowledge",
       "es": "conocimiento"
+     }
+    },
+    {
+     "line": 1,
+     "word": "nikantīti",
+     "gloss": {
+      "pt": "apego",
+      "en": "attachment",
+      "es": "apego"
      }
     }
    ]
@@ -22803,15 +22258,6 @@
   {
    "n": 1285,
    "hints": [
-    {
-     "line": 1,
-     "word": "pīti",
-     "gloss": {
-      "pt": "alegria",
-      "en": "delight",
-      "es": "alegría"
-     }
-    },
     {
      "line": 1,
      "word": "jāyante",
@@ -23918,15 +23364,6 @@
       "en": "consequence",
       "es": "consecuencia"
      }
-    },
-    {
-     "line": 0,
-     "word": "kilesā",
-     "gloss": {
-      "pt": "kilesa",
-      "en": "defilement",
-      "es": "kilesa"
-     }
     }
    ]
   },
@@ -24573,15 +24010,6 @@
       "en": "like",
       "es": "como"
      }
-    },
-    {
-     "line": 1,
-     "word": "dukkhassa",
-     "gloss": {
-      "pt": "sofrimento",
-      "en": "suffering",
-      "es": "sufrimiento"
-     }
     }
    ]
   },
@@ -24997,11 +24425,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "manorame",
+     "word": "kaṇhadāsena",
      "gloss": {
-      "pt": "encantador",
-      "en": "delightful",
-      "es": "deleitable"
+      "pt": "escuro + escravo",
+      "en": "dark + slave",
+      "es": "oscuro + esclavo"
      }
     }
    ]
