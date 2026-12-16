@@ -1152,15 +1152,6 @@
    "hints": [
     {
      "line": 0,
-     "word": "kāme",
-     "gloss": {
-      "pt": "desejo sensorial",
-      "en": "sense desire",
-      "es": "deseo sensorial"
-     }
-    },
-    {
-     "line": 0,
      "word": "rūpe",
      "gloss": {
       "pt": "matéria",
@@ -1198,11 +1189,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "cittamavoca",
+     "word": "jino",
      "gloss": {
-      "pt": "mente + disse",
-      "en": "mind + said",
-      "es": "mente + dijo"
+      "pt": "vencendo",
+      "en": "winning",
+      "es": "ganando"
      }
     }
    ]
@@ -1358,15 +1349,6 @@
   {
    "n": 71,
    "hints": [
-    {
-     "line": 0,
-     "word": "dhammā",
-     "gloss": {
-      "pt": "dhammas",
-      "en": "phenomena",
-      "es": "dhammas"
-     }
-    },
     {
      "line": 1,
      "word": "na",
@@ -2747,15 +2729,6 @@
    "n": 156,
    "hints": [
     {
-     "line": 0,
-     "word": "nāma",
-     "gloss": {
-      "pt": "chamado",
-      "en": "called",
-      "es": "llamado"
-     }
-    },
-    {
      "line": 1,
      "word": "siyā",
      "gloss": {
@@ -2799,15 +2772,6 @@
       "pt": "é",
       "en": "is",
       "es": "es"
-     }
-    },
-    {
-     "line": 1,
-     "word": "nāma",
-     "gloss": {
-      "pt": "chamado",
-      "en": "called",
-      "es": "llamado"
      }
     }
    ]
@@ -4029,15 +3993,6 @@
    "n": 227,
    "hints": [
     {
-     "line": 0,
-     "word": "puggalānaṃ",
-     "gloss": {
-      "pt": "pessoa",
-      "en": "person",
-      "es": "persona"
-     }
-    },
-    {
      "line": 1,
      "word": "siyā",
      "gloss": {
@@ -4168,12 +4123,12 @@
    "n": 235,
    "hints": [
     {
-     "line": 1,
-     "word": "kriyacittāni",
+     "line": 0,
+     "word": "sampaṭicchanaṃ",
      "gloss": {
-      "pt": "verbo + mente",
-      "en": "verb + mind",
-      "es": "verbo + mente"
+      "pt": "aceitação",
+      "en": "accepting",
+      "es": "aceptando"
      }
     }
    ]
@@ -4932,11 +4887,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "maggacittaṃ",
+     "word": "sakaṃ",
      "gloss": {
-      "pt": "citta da realização do magga",
-      "en": "mind of the path attainment",
-      "es": "citta del logro del magga"
+      "pt": "próprio",
+      "en": "one's own",
+      "es": "propio"
      }
     },
     {
@@ -4960,15 +4915,6 @@
       "pt": "pessoa",
       "en": "person",
       "es": "persona"
-     }
-    },
-    {
-     "line": 1,
-     "word": "pakāsitā",
-     "gloss": {
-      "pt": "proclamado",
-      "en": "proclaimed",
-      "es": "proclamado"
      }
     }
    ]
@@ -5101,15 +5047,6 @@
   {
    "n": 294,
    "hints": [
-    {
-     "line": 0,
-     "word": "saddo",
-     "gloss": {
-      "pt": "som",
-      "en": "sound",
-      "es": "sonido"
-     }
-    },
     {
      "line": 1,
      "word": "hoti",
@@ -6364,15 +6301,6 @@
       "en": "is",
       "es": "es"
      }
-    },
-    {
-     "line": 1,
-     "word": "vibhāvinā",
-     "gloss": {
-      "pt": "inteligente",
-      "en": "intelligent",
-      "es": "inteligente"
-     }
     }
    ]
   },
@@ -6409,15 +6337,6 @@
       "pt": "é",
       "en": "is",
       "es": "es"
-     }
-    },
-    {
-     "line": 1,
-     "word": "mahesinā",
-     "gloss": {
-      "pt": "grande sábio",
-      "en": "great sage",
-      "es": "gran sabio"
      }
     }
    ]
@@ -6661,15 +6580,6 @@
   {
    "n": 385,
    "hints": [
-    {
-     "line": 0,
-     "word": "kusalassa",
-     "gloss": {
-      "pt": "saudável",
-      "en": "healthy",
-      "es": "saludable"
-     }
-    },
     {
      "line": 1,
      "word": "bhavantīti",
@@ -9727,15 +9637,6 @@
    "n": 559,
    "hints": [
     {
-     "line": 0,
-     "word": "vicittaṃ",
-     "gloss": {
-      "pt": "diverso",
-      "en": "diverse",
-      "es": "diverso"
-     }
-    },
-    {
      "line": 3,
      "word": "sakalaṃ",
      "gloss": {
@@ -9751,11 +9652,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "pākacittāni",
+     "word": "lokikāneva",
      "gloss": {
-      "pt": "cozido (comida) + mente",
-      "en": "cooked (food) + mind",
-      "es": "cocido (alimento) + mente"
+      "pt": "mundano",
+      "en": "worldly",
+      "es": "mundano"
      }
     }
    ]
@@ -10232,15 +10133,6 @@
       "pt": "é",
       "en": "is",
       "es": "es"
-     }
-    },
-    {
-     "line": 1,
-     "word": "paccayo",
-     "gloss": {
-      "pt": "apoio",
-      "en": "support",
-      "es": "apoyo"
      }
     }
    ]
@@ -12121,11 +12013,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "cittajātāya",
+     "word": "upādinnakaghaṭṭane",
      "gloss": {
-      "pt": "mente + nascido",
-      "en": "mind + born",
-      "es": "mente + nacido"
+      "pt": "agarrado + conflitando",
+      "en": "grasped + conflicting",
+      "es": "agarrado + conflicto"
      }
     }
    ]
@@ -13744,15 +13636,6 @@
       "en": "by that",
       "es": "por eso"
      }
-    },
-    {
-     "line": 3,
-     "word": "sammā",
-     "gloss": {
-      "pt": "perfeitamente",
-      "en": "perfectly",
-      "es": "perfectamente"
-     }
     }
    ]
   },
@@ -13921,15 +13804,6 @@
   {
    "n": 777,
    "hints": [
-    {
-     "line": 0,
-     "word": "tathāgatamate",
-     "gloss": {
-      "pt": "\"Assim Ido\" + morto",
-      "en": "Such Become + dead",
-      "es": "\"Así Llegado\" + muerto"
-     }
-    },
     {
      "line": 1,
      "word": "jānāti",
@@ -14166,12 +14040,12 @@
    "n": 788,
    "hints": [
     {
-     "line": 3,
-     "word": "bhikkhuno",
+     "line": 2,
+     "word": "suṇati",
      "gloss": {
-      "pt": "do monge",
-      "en": "of the monk",
-      "es": "del monje"
+      "pt": "ouvindo",
+      "en": "hearing",
+      "es": "oyendo"
      }
     }
    ]
@@ -14347,11 +14221,11 @@
     },
     {
      "line": 1,
-     "word": "bhikkhunā",
+     "word": "atthakāmena",
      "gloss": {
-      "pt": "por um bhikkhu / monge",
-      "en": "by a bhikkhu / monk",
-      "es": "por un bhikkhu / monje"
+      "pt": "benevolente (para com)",
+      "en": "benevolent (towards)",
+      "es": "benevolente (hacia)"
      }
     }
    ]
@@ -15051,11 +14925,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "bhikkhuno",
+     "word": "gantukāmassa",
      "gloss": {
-      "pt": "do monge",
-      "en": "of the monk",
-      "es": "del monje"
+      "pt": "desejando ir",
+      "en": "wishing to go",
+      "es": "deseando ir"
      }
     }
    ]
@@ -15812,15 +15686,6 @@
    "n": 876,
    "hints": [
     {
-     "line": 0,
-     "word": "bhikkhuno",
-     "gloss": {
-      "pt": "do monge",
-      "en": "of the monk",
-      "es": "del monje"
-     }
-    },
-    {
      "line": 1,
      "word": "samāhitaṃyeva",
      "gloss": {
@@ -15883,15 +15748,6 @@
       "pt": "nasce (em)",
       "en": "is born (in)",
       "es": "nace (en)"
-     }
-    },
-    {
-     "line": 1,
-     "word": "pavattati",
-     "gloss": {
-      "pt": "acontece",
-      "en": "happens",
-      "es": "sucede"
      }
     }
    ]
@@ -16644,12 +16500,12 @@
    "n": 920,
    "hints": [
     {
-     "line": 0,
-     "word": "bhikkhunā",
+     "line": 1,
+     "word": "vaḍḍhetabbaṃ",
      "gloss": {
-      "pt": "por um bhikkhu / monge",
-      "en": "by a bhikkhu / monk",
-      "es": "por un bhikkhu / monje"
+      "pt": "deve ser aumentado",
+      "en": "should be increased",
+      "es": "debe ser aumentado"
      }
     }
    ]
@@ -17977,15 +17833,6 @@
    "n": 994,
    "hints": [
     {
-     "line": 0,
-     "word": "nimittaṃ",
-     "gloss": {
-      "pt": "marca",
-      "en": "mark",
-      "es": "marca"
-     }
-    },
-    {
      "line": 1,
      "word": "yogino",
      "gloss": {
@@ -19077,17 +18924,7 @@
   },
   {
    "n": 1056,
-   "hints": [
-    {
-     "line": 1,
-     "word": "vuttappanācittaṃ",
-     "gloss": {
-      "pt": "fato de ser dito + absorção + mente",
-      "en": "livelihood + absorption + mind",
-      "es": "sustento + absorción + mente"
-     }
-    }
-   ]
+   "hints": []
   },
   {
    "n": 1057,
@@ -19193,17 +19030,7 @@
   },
   {
    "n": 1063,
-   "hints": [
-    {
-     "line": 1,
-     "word": "appanācittamīritaṃ",
-     "gloss": {
-      "pt": "absorção + mente + movido, sacudido, agitado",
-      "en": "absorption + mind + moved, shaken, stirred",
-      "es": "absorción + mente + movido, sacudido, agitado"
-     }
-    }
-   ]
+   "hints": []
   },
   {
    "n": 1064,
@@ -19342,15 +19169,6 @@
   {
    "n": 1071,
    "hints": [
-    {
-     "line": 1,
-     "word": "bhikkhunā",
-     "gloss": {
-      "pt": "por um bhikkhu / monge",
-      "en": "by a bhikkhu / monk",
-      "es": "por un bhikkhu / monje"
-     }
-    },
     {
      "line": 3,
      "word": "siyā",
@@ -19756,11 +19574,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "bhikkhunā",
+     "word": "āloko",
      "gloss": {
-      "pt": "por um bhikkhu / monge",
-      "en": "by a bhikkhu / monk",
-      "es": "por un bhikkhu / monje"
+      "pt": "luz",
+      "en": "light",
+      "es": "luz"
      }
     },
     {
@@ -20261,15 +20079,6 @@
       "pt": "é",
       "en": "is",
       "es": "es"
-     }
-    },
-    {
-     "line": 1,
-     "word": "matā",
-     "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
      }
     }
    ]
@@ -21093,15 +20902,6 @@
       "en": "wisdom",
       "es": "sabiduría"
      }
-    },
-    {
-     "line": 1,
-     "word": "jānanā",
-     "gloss": {
-      "pt": "o conhecer",
-      "en": "knowing",
-      "es": "conocer"
-     }
     }
    ]
   },
@@ -21457,11 +21257,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "cittavisuddhiñca",
+     "word": "sampādetvā",
      "gloss": {
-      "pt": "pureza mental",
-      "en": "mental purity",
-      "es": "pureza mental"
+      "pt": "tendo tentado alcançar",
+      "en": "having tried to achieve",
+      "es": "habiendo intentado lograr"
      }
     }
    ]
@@ -21479,12 +21279,12 @@
      }
     },
     {
-     "line": 1,
-     "word": "bhikkhunā",
+     "line": 0,
+     "word": "yuttena",
      "gloss": {
-      "pt": "por um bhikkhu / monge",
-      "en": "by a bhikkhu / monk",
-      "es": "por un bhikkhu / monje"
+      "pt": "atrelado",
+      "en": "yoked",
+      "es": "uncido"
      }
     }
    ]
@@ -23265,11 +23065,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "bhikkhuno",
+     "word": "paṭipannassa",
      "gloss": {
-      "pt": "do monge",
-      "en": "of the monk",
-      "es": "del monje"
+      "pt": "praticando",
+      "en": "practising",
+      "es": "practicando"
      }
     },
     {
@@ -23412,21 +23212,21 @@
    "n": 1289,
    "hints": [
     {
-     "line": 0,
-     "word": "bhikkhuno",
-     "gloss": {
-      "pt": "do monge",
-      "en": "of the monk",
-      "es": "del monje"
-     }
-    },
-    {
      "line": 1,
      "word": "hoti",
      "gloss": {
       "pt": "é",
       "en": "is",
       "es": "es"
+     }
+    },
+    {
+     "line": 1,
+     "word": "sammā",
+     "gloss": {
+      "pt": "perfeitamente",
+      "en": "perfectly",
+      "es": "perfectamente"
      }
     }
    ]
@@ -23584,15 +23384,6 @@
       "pt": "aqui",
       "en": "here",
       "es": "aquí"
-     }
-    },
-    {
-     "line": 3,
-     "word": "vadanti",
-     "gloss": {
-      "pt": "diz",
-      "en": "says",
-      "es": "dice"
      }
     }
    ]
@@ -25283,15 +25074,6 @@
    "n": 1395,
    "hints": [
     {
-     "line": 0,
-     "word": "vasā",
-     "gloss": {
-      "pt": "gordura",
-      "en": "grease",
-      "es": "sebo"
-     }
-    },
-    {
      "line": 1,
      "word": "paccaye",
      "gloss": {
@@ -25305,15 +25087,6 @@
   {
    "n": 1396,
    "hints": [
-    {
-     "line": 0,
-     "word": "rūpaṃ",
-     "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
-     }
-    },
     {
      "line": 1,
      "word": "na",
@@ -25349,15 +25122,6 @@
       "pt": "é",
       "en": "is",
       "es": "es"
-     }
-    },
-    {
-     "line": 1,
-     "word": "na",
-     "gloss": {
-      "pt": "prefixo negativo \"na\"",
-      "en": "negative prefix na",
-      "es": "prefijo negativo \"na\""
      }
     }
    ]
@@ -25399,11 +25163,11 @@
     },
     {
      "line": 1,
-     "word": "bhikkhunā",
+     "word": "buddhiṃ",
      "gloss": {
-      "pt": "por um bhikkhu / monge",
-      "en": "by a bhikkhu / monk",
-      "es": "por un bhikkhu / monje"
+      "pt": "inteligência, sabedoria",
+      "en": "intelligence, wisdom",
+      "es": "inteligencia, sabiduría"
      }
     }
    ]

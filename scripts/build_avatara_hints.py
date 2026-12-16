@@ -9,7 +9,9 @@ short gloss in pt / en / es, taken from the embedded Pāli dictionary (data/dict
 Rules (same as the draft in data/srs/abhidhammavatara_hints_en.json):
   - no hint for the first word of each pāda (line);
   - no hint for function words (particles, pronouns, indeclinables, suffixes, numerals, sandhi);
-  - no hint for the "already known" list (untranslatableExcluded), nor for capitalised proper names;
+  - the "already known" words (untranslatableExcluded) are never hinted and never counted in the base:
+    a word whose form or any compound part is in that list is left out entirely;
+  - no hint for capitalised proper names;
   - at least MIN_HINT_SHARE of each verse's unknown content words gets a hint (ceil, one per lemma);
   - prefer words whose lemma recurs across the work (recurring terms pay off most in Anki), skipping
     lemmas that are so frequent they are almost certainly already known;
@@ -73,6 +75,12 @@ def main() -> int:
             if lem in entries or ("+" in lem and all(part in entries for part in lem.split("+"))):
                 return lem
         return None
+
+    def is_known(word: str, lemma: str) -> bool:
+        low = word.lower()
+        if any(stem in low for stem in UNTRANSLATABLE):
+            return True
+        return any(part.lower() in UNTRANSLATABLE for part in lemma.split("+"))
 
     def gloss_of(lemma: str) -> dict[str, str] | None:
         if "+" in lemma:
@@ -141,7 +149,9 @@ def main() -> int:
             if word[:1].isupper():
                 continue
             lem = lemma_of(word)
-            if not lem or lem.lower() in UNTRANSLATABLE or word.lower() in UNTRANSLATABLE:
+            if not lem or is_known(word, lem):
+                # Known words are never glossed. A form containing a known stem ("bhikkhuno", "maggacittaṃ")
+                # or a compound with a known part is left out too.
                 continue
             count = df[lem]
             if count > MAX_LEMMA_DF:

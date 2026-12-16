@@ -83,7 +83,8 @@ describe("generated hints file (data/srs/abhidhammavatara_hints.json)", () => {
     for (const entry of file.verses) {
       for (const h of entry.hints) {
         expect(h.gloss.pt && h.gloss.en && h.gloss.es, `verse ${entry.n} ${h.word}`).toBeTruthy();
-        expect(UNTRANSLATABLE).not.toContain(h.word.toLowerCase());
+        // Known words (and forms or compounds built on them) are never hinted.
+        expect(UNTRANSLATABLE.some((stem) => h.word.toLowerCase().includes(stem)), `verse ${entry.n} ${h.word}`).toBe(false);
       }
     }
   });
