@@ -51,14 +51,17 @@ describe("Verse Quest inside the Abhi-Avatāra module", () => {
     expect(mount.querySelector('[data-av-tab="quest"]')!.textContent).toContain("Verse Quest");
     expect(fetch).not.toHaveBeenCalled();
     await openQuest(ui);
-    expect(fetch).toHaveBeenCalledTimes(1);
+    // the verse bank, plus the reading aids (word meanings and verse skeleton) fetched alongside it
+    const urls = () => vi.mocked(fetch).mock.calls.map((c) => String(c[0]));
+    expect(urls().filter((u) => u.endsWith("abhidhammavatara_verses.json"))).toHaveLength(1);
+    expect(urls().filter((u) => /abhidhammavatara_(words|skeleton)\.json$/.test(u))).toHaveLength(2);
     expect(mount.querySelectorAll("[data-vq-chapter-card]")).toHaveLength(25);
     expect(mount.querySelector("[data-vq-chapter-card='1'] .av-vq-chname")!.textContent).toBe("1. Cittaniddeso");
     expect(mount.querySelector('[data-av-tab="quest"]')!.getAttribute("aria-selected")).toBe("true");
     // switching tabs back and forth does not refetch
     mount.querySelector<HTMLButtonElement>('[data-av-tab="study"]')!.click();
     await openQuest(ui);
-    expect(fetch).toHaveBeenCalledTimes(1);
+    expect(fetch).toHaveBeenCalledTimes(3);
   });
 
   it("answering saves the progress (survives a reload) without wiping the other tabs' data", async () => {

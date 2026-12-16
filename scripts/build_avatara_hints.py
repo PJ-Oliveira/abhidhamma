@@ -93,24 +93,35 @@ def first_gloss(text: str) -> str:
     return head
 
 
-def main() -> int:
-    verses = json.loads(VERSES.read_text(encoding="utf-8"))["verses"]
-    dictionary = json.loads(DICT.read_text(encoding="utf-8"))
-    entries = {e["h"]: e for e in dictionary["entries"]}
-    forms = dictionary["forms"]
+class Resolver:
+    """Resolves a surface word to a dictionary lemma and a short pt/en/es gloss.
+
+    Shared by this script (key-word hints) and build_avatara_wordgloss.py (word-by-word meanings).
+    """
 
     # Sandhi endings that dictionary forms often lack: "passaddhīti" = "passaddhī" + "iti", "obhāsoti", ...
     SANDHI_SUFFIXES = ("iti", "ti", "oti", "nti", "ñca", "ca")
     # Locative and genitive endings that fail to resolve on their own ("kāverapaṭṭane" -> "kāverapaṭṭana").
     CASE_ENDINGS = ("e", "ṃ", "ssa", "esu", "aṃ")
 
-    def lemma_of(word: str) -> str | None:
+    def __init__(self) -> None:
+        dictionary = json.loads(DICT.read_text(encoding="utf-8"))
+        self.entries = {e["h"]: e for e in dictionary["entries"]}
+        self.forms = dictionary["forms"]
+        override_doc = json.loads(OVERRIDES.read_text(encoding="utf-8"))
+        self.overrides = {k: v for k, v in override_doc.items() if not k.startswith("_")}
+        # Word-level corrections, checked before the lemma: the dictionary resolves some forms to the wrong lemma
+        # ("mato" -> "ma", "kato" -> "ka", "satto" -> "seven"). A null value means the word is never a hint.
+        self.word_overrides: dict[str, dict[str, str] | None] = override_doc.get("_words", {})
+
+    def lemma_of(self, word: str) -> str | None:
+        entries, forms = self.entries, self.forms
         for cand in (word, word.lower()):
             lem = forms.get(cand, cand)
             if lem in entries or ("+" in lem and all(part in entries for part in lem.split("+"))):
                 return lem
         low = word.lower()
-        for suffix in SANDHI_SUFFIXES + CASE_ENDINGS:
+        for suffix in self.SANDHI_SUFFIXES + self.CASE_ENDINGS:
             if low.endswith(suffix) and len(low) - len(suffix) >= 4:
                 stem = low[: -len(suffix)]
                 for cand in (stem, stem + "a", stem + "ā", stem + "i", stem + "ī"):
@@ -119,7 +130,7 @@ def main() -> int:
                         return lem
         return None
 
-    def is_known(word: str, lemma: str) -> bool:
+    def is_known(self, word: str, lemma: str) -> bool:
         low = fold(word)
         if any(fold(stem) in low for stem in UNTRANSLATABLE):
             return True
@@ -131,22 +142,18 @@ def main() -> int:
             return True
         return any(part in {fold(term) for term in UNTRANSLATABLE} for part in parts)
 
-    override_doc = json.loads(OVERRIDES.read_text(encoding="utf-8"))
-    overrides = {k: v for k, v in override_doc.items() if not k.startswith("_")}
-    # Word-level corrections, checked before the lemma: the dictionary resolves some forms to the wrong lemma
-    # ("mato" -> "ma", "kato" -> "ka", "satto" -> "seven"). A null value means the word is never a hint.
-    word_overrides: dict[str, dict[str, str] | None] = override_doc.get("_words", {})
-
-    def gloss_of(lemma: str) -> dict[str, str] | None:
-        if lemma in overrides:
-            return dict(overrides[lemma])
+    def gloss_of(self, lemma: str, function_words: bool = False) -> dict[str, str] | None:
+        """Short gloss of a lemma. With function_words, particles and pronouns get their gloss too."""
+        entries = self.entries
+        if lemma in self.overrides:
+            return dict(self.overrides[lemma])
         if "+" in lemma:
             # Compound: join the glosses of its content parts ("moha + kavāṭa" -> "delusion + door").
             # Function parts (te, tatha, eva, ...) have no gloss of their own and are simply left out.
             # Short parts (-ka, -ta, -ya, ...) are suffixes: their own glosses would mislead ("small + about hair").
             pieces = lemma.split("+")
             core = [part for part in pieces if len(part) > 2 and part not in COMPOUND_PARTICLES]
-            glosses = [gloss_of(part) for part in core]
+            glosses = [self.gloss_of(part) for part in core]
             # Every real content part must be glossed; a part the dictionary cannot gloss makes the whole gloss unreliable.
             if not core or any(g is None for g in glosses):
                 return None
@@ -162,7 +169,7 @@ def main() -> int:
             return None
         senses = entries[lemma]["senses"]
         for sense in senses:
-            if sense.get("pos") in FUNCTION_POS:
+            if sense.get("pos") in FUNCTION_POS and not function_words:
                 continue
             raw_en = sense.get("en", "")
             # Grammatical senses ("(gram) negative prefix na") are not vocabulary glosses.
@@ -173,6 +180,13 @@ def main() -> int:
                 continue
             return {"pt": pt, "en": en, "es": es}
         return None
+
+
+def main() -> int:
+    verses = json.loads(VERSES.read_text(encoding="utf-8"))["verses"]
+    resolver = Resolver()
+    lemma_of, is_known, gloss_of = resolver.lemma_of, resolver.is_known, resolver.gloss_of
+    word_overrides = resolver.word_overrides
 
     # Recurrence of each lemma across the whole work (document frequency over verses).
     df: collections.Counter[str] = collections.Counter()

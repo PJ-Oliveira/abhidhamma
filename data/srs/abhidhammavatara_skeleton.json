@@ -1,0 +1,1744 @@
+{
+ "schemaVersion": 1,
+ "work": "abhidhammavatara",
+ "status": "chapters 1-4 hand-curated",
+ "nodes": [
+  {
+   "id": "c1",
+   "parent": null,
+   "pali": "Cittaniddesa",
+   "label": {
+    "pt": "Os 89 cittas",
+    "en": "The 89 cittas",
+    "es": "Los 89 cittas"
+   }
+  },
+  {
+   "id": "c1.para",
+   "parent": "c1",
+   "pali": "Catudhā paramattha",
+   "label": {
+    "pt": "As quatro realidades últimas",
+    "en": "The four ultimate realities",
+    "es": "Las cuatro realidades últimas"
+   }
+  },
+  {
+   "id": "c1.def",
+   "parent": "c1",
+   "pali": "Citta · kusala · kāma",
+   "label": {
+    "pt": "Definições das palavras",
+    "en": "Definitions of the words",
+    "es": "Definiciones de las palabras"
+   }
+  },
+  {
+   "id": "c1.kus",
+   "parent": "c1",
+   "pali": "Kusala (21)",
+   "label": {
+    "pt": "Cittas kusala: 21",
+    "en": "Kusala cittas: 21",
+    "es": "Cittas kusala: 21"
+   }
+  },
+  {
+   "id": "c1.kus.kama",
+   "parent": "c1.kus",
+   "pali": "Kāmāvacara kusala (8)",
+   "label": {
+    "pt": "Kusala da esfera sensorial: 8",
+    "en": "Sense-sphere kusala: 8",
+    "es": "Kusala de la esfera sensorial: 8"
+   }
+  },
+  {
+   "id": "c1.kus.vatthu",
+   "parent": "c1.kus.kama",
+   "pali": "Dasa puññakiriyavatthu",
+   "label": {
+    "pt": "As dez bases de ação meritória",
+    "en": "The ten bases of meritorious action",
+    "es": "Las diez bases de acción meritoria"
+   }
+  },
+  {
+   "id": "c1.aku",
+   "parent": "c1",
+   "pali": "Akusala (12)",
+   "label": {
+    "pt": "Cittas akusala: 12",
+    "en": "Akusala cittas: 12",
+    "es": "Cittas akusala: 12"
+   }
+  },
+  {
+   "id": "c1.vip",
+   "parent": "c1",
+   "pali": "Vipāka (36)",
+   "label": {
+    "pt": "Cittas resultantes: 36",
+    "en": "Resultant cittas: 36",
+    "es": "Cittas resultantes: 36"
+   }
+  },
+  {
+   "id": "c1.vip.maha",
+   "parent": "c1.vip",
+   "pali": "Mahāvipāka (8)",
+   "label": {
+    "pt": "Grandes resultantes da esfera sensorial: 8",
+    "en": "Great sense-sphere resultants: 8",
+    "es": "Grandes resultantes de la esfera sensorial: 8"
+   }
+  },
+  {
+   "id": "c1.vip.mahag",
+   "parent": "c1.vip",
+   "pali": "Mahaggata vipāka (9)",
+   "label": {
+    "pt": "Resultantes sublimes: 9",
+    "en": "Sublime resultants: 9",
+    "es": "Resultantes sublimes: 9"
+   }
+  },
+  {
+   "id": "c1.vip.lok",
+   "parent": "c1.vip",
+   "pali": "Lokuttara vipāka · phala (4)",
+   "label": {
+    "pt": "Frutos supramundanos: 4",
+    "en": "Supramundane fruits: 4",
+    "es": "Frutos supramundanos: 4"
+   }
+  },
+  {
+   "id": "c1.vip.ahetu",
+   "parent": "c1.vip",
+   "pali": "Ahetuka vipāka (15)",
+   "label": {
+    "pt": "Resultantes sem raiz: 15",
+    "en": "Rootless resultants: 15",
+    "es": "Resultantes sin raíz: 15"
+   }
+  },
+  {
+   "id": "c1.kir",
+   "parent": "c1",
+   "pali": "Kiriya (20)",
+   "label": {
+    "pt": "Cittas funcionais: 20",
+    "en": "Functional cittas: 20",
+    "es": "Cittas funcionales: 20"
+   }
+  },
+  {
+   "id": "c1.kir.has",
+   "parent": "c1.kir",
+   "pali": "Hasituppāda",
+   "label": {
+    "pt": "Os cittas do riso",
+    "en": "The cittas of laughter",
+    "es": "Los cittas de la risa"
+   }
+  },
+  {
+   "id": "c1.kir.arahant",
+   "parent": "c1.kir",
+   "pali": "Khīṇāsava",
+   "label": {
+    "pt": "Kusala que se torna funcional no Arahant",
+    "en": "Kusala that becomes functional in the Arahant",
+    "es": "Kusala que se vuelve funcional en el Arahant"
+   }
+  },
+  {
+   "id": "c1.total",
+   "parent": "c1",
+   "pali": "Ekūnanavuti (89)",
+   "label": {
+    "pt": "Total: 89 cittas",
+    "en": "Total: 89 cittas",
+    "es": "Total: 89 cittas"
+   }
+  },
+  {
+   "id": "c1.end",
+   "parent": "c1",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão do capítulo",
+    "en": "Chapter conclusion",
+    "es": "Conclusión del capítulo"
+   }
+  },
+  {
+   "id": "c2",
+   "parent": null,
+   "pali": "Cetasikaniddesa",
+   "label": {
+    "pt": "Os cetasikas de cada citta",
+    "en": "The cetasikas of each citta",
+    "es": "Los cetasikas de cada citta"
+   }
+  },
+  {
+   "id": "c2.intro",
+   "parent": "c2",
+   "pali": "Uddesa",
+   "label": {
+    "pt": "Apresentação",
+    "en": "Introduction",
+    "es": "Presentación"
+   }
+  },
+  {
+   "id": "c2.count",
+   "parent": "c2",
+   "pali": "Gaṇanā",
+   "label": {
+    "pt": "Quantos cetasikas em cada citta kusala",
+    "en": "How many cetasikas in each kusala citta",
+    "es": "Cuántos cetasikas en cada citta kusala"
+   }
+  },
+  {
+   "id": "c2.yeva",
+   "parent": "c2",
+   "pali": "Yevāpanaka",
+   "label": {
+    "pt": "Os 'também ocorrem' (yevāpanaka)",
+    "en": "The 'whatever else' (yevāpanaka)",
+    "es": "Los 'también ocurren' (yevāpanaka)"
+   },
+   "tiles": [
+    "ct_13",
+    "ct_10",
+    "ct_51",
+    "ct_07",
+    "ct_34",
+    "ct_50",
+    "ct_47",
+    "ct_48",
+    "ct_49"
+   ]
+  },
+  {
+   "id": "c2.phassa",
+   "parent": "c2",
+   "pali": "Phassa paṭhamaṃ",
+   "label": {
+    "pt": "Por que o contato vem primeiro",
+    "en": "Why contact comes first",
+    "es": "Por qué el contacto viene primero"
+   },
+   "tiles": [
+    "ct_01",
+    "ct_02",
+    "ct_03",
+    "ct_04"
+   ]
+  },
+  {
+   "id": "c2.upek",
+   "parent": "c2",
+   "pali": "Upekkhāyutta",
+   "label": {
+    "pt": "Nos cittas com equanimidade",
+    "en": "In the cittas with equanimity",
+    "es": "En los cittas con ecuanimidad"
+   }
+  },
+  {
+   "id": "c2.aku",
+   "parent": "c2",
+   "pali": "Akusala",
+   "label": {
+    "pt": "Nos cittas akusala",
+    "en": "In the akusala cittas",
+    "es": "En los cittas akusala"
+   }
+  },
+  {
+   "id": "c2.vip",
+   "parent": "c2",
+   "pali": "Vipāka",
+   "label": {
+    "pt": "Nos resultantes: por que só equanimidade",
+    "en": "In resultants: why only equanimity",
+    "es": "En los resultantes: por qué solo ecuanimidad"
+   }
+  },
+  {
+   "id": "c2.end",
+   "parent": "c2",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão do capítulo",
+    "en": "Chapter conclusion",
+    "es": "Conclusión del capítulo"
+   }
+  },
+  {
+   "id": "c3",
+   "parent": null,
+   "pali": "Cetasikavibhāga",
+   "label": {
+    "pt": "Os 52 cetasikas classificados",
+    "en": "The 52 cetasikas classified",
+    "es": "Los 52 cetasikas clasificados"
+   },
+   "tiles": [
+    "ct_01",
+    "ct_02",
+    "ct_03",
+    "ct_04",
+    "ct_05",
+    "ct_06",
+    "ct_07",
+    "ct_08",
+    "ct_09",
+    "ct_10",
+    "ct_11",
+    "ct_12",
+    "ct_13",
+    "ct_14",
+    "ct_15",
+    "ct_16",
+    "ct_17",
+    "ct_18",
+    "ct_19",
+    "ct_20",
+    "ct_21",
+    "ct_22",
+    "ct_23",
+    "ct_24",
+    "ct_25",
+    "ct_26",
+    "ct_27",
+    "ct_28",
+    "ct_29",
+    "ct_30",
+    "ct_31",
+    "ct_32",
+    "ct_33",
+    "ct_34",
+    "ct_35",
+    "ct_36",
+    "ct_37",
+    "ct_38",
+    "ct_39",
+    "ct_40",
+    "ct_41",
+    "ct_42",
+    "ct_43",
+    "ct_44",
+    "ct_45",
+    "ct_46",
+    "ct_47",
+    "ct_48",
+    "ct_49",
+    "ct_50",
+    "ct_51",
+    "ct_52"
+   ]
+  },
+  {
+   "id": "c3.total",
+   "parent": "c3",
+   "pali": "52 · 121",
+   "label": {
+    "pt": "52 cetasikas e 121 cittas",
+    "en": "52 cetasikas and 121 cittas",
+    "es": "52 cetasikas y 121 cittas"
+   }
+  },
+  {
+   "id": "c3.ann",
+   "parent": "c3",
+   "pali": "Aññasamāna (13)",
+   "label": {
+    "pt": "Eticamente variáveis: 13",
+    "en": "Ethically variable: 13",
+    "es": "Éticamente variables: 13"
+   },
+   "tiles": [
+    "ct_01",
+    "ct_02",
+    "ct_03",
+    "ct_04",
+    "ct_05",
+    "ct_06",
+    "ct_07",
+    "ct_08",
+    "ct_09",
+    "ct_10",
+    "ct_11",
+    "ct_12",
+    "ct_13"
+   ]
+  },
+  {
+   "id": "c3.sabba",
+   "parent": "c3.ann",
+   "pali": "Sabbacittasādhāraṇa (7)",
+   "label": {
+    "pt": "Universais: 7",
+    "en": "Universals: 7",
+    "es": "Universales: 7"
+   },
+   "tiles": [
+    "ct_01",
+    "ct_02",
+    "ct_03",
+    "ct_04",
+    "ct_05",
+    "ct_06",
+    "ct_07"
+   ]
+  },
+  {
+   "id": "c3.pak",
+   "parent": "c3.ann",
+   "pali": "Pakiṇṇaka (6)",
+   "label": {
+    "pt": "Ocasionais: 6",
+    "en": "Occasionals: 6",
+    "es": "Ocasionales: 6"
+   },
+   "tiles": [
+    "ct_08",
+    "ct_09",
+    "ct_10",
+    "ct_11",
+    "ct_12",
+    "ct_13"
+   ]
+  },
+  {
+   "id": "c3.ved",
+   "parent": "c3.ann",
+   "pali": "Vedanā",
+   "label": {
+    "pt": "Os tipos de sensação, em quantos cittas",
+    "en": "The kinds of feeling, in how many cittas",
+    "es": "Los tipos de sensación, en cuántos cittas"
+   },
+   "tiles": [
+    "ct_02",
+    "ct_12"
+   ]
+  },
+  {
+   "id": "c3.sob",
+   "parent": "c3",
+   "pali": "Sobhana (25)",
+   "label": {
+    "pt": "Belos: 25",
+    "en": "Beautiful: 25",
+    "es": "Bellos: 25"
+   },
+   "tiles": [
+    "ct_28",
+    "ct_29",
+    "ct_30",
+    "ct_31",
+    "ct_32",
+    "ct_33",
+    "ct_34",
+    "ct_35",
+    "ct_36",
+    "ct_37",
+    "ct_38",
+    "ct_39",
+    "ct_40",
+    "ct_41",
+    "ct_42",
+    "ct_43",
+    "ct_44",
+    "ct_45",
+    "ct_46",
+    "ct_47",
+    "ct_48",
+    "ct_49",
+    "ct_50",
+    "ct_51",
+    "ct_52"
+   ]
+  },
+  {
+   "id": "c3.sobs",
+   "parent": "c3.sob",
+   "pali": "Sobhanasādhāraṇa (19)",
+   "label": {
+    "pt": "Belos universais: 19",
+    "en": "Beautiful universals: 19",
+    "es": "Bellos universales: 19"
+   },
+   "tiles": [
+    "ct_28",
+    "ct_29",
+    "ct_30",
+    "ct_31",
+    "ct_32",
+    "ct_33",
+    "ct_34",
+    "ct_35",
+    "ct_36",
+    "ct_37",
+    "ct_38",
+    "ct_39",
+    "ct_40",
+    "ct_41",
+    "ct_42",
+    "ct_43",
+    "ct_44",
+    "ct_45",
+    "ct_46"
+   ]
+  },
+  {
+   "id": "c3.pann",
+   "parent": "c3.sob",
+   "pali": "Paññindriya · Appamaññā (1 + 2)",
+   "label": {
+    "pt": "Sabedoria e ilimitados: 3",
+    "en": "Wisdom and illimitables: 3",
+    "es": "Sabiduría e ilimitados: 3"
+   },
+   "tiles": [
+    "ct_52",
+    "ct_50",
+    "ct_51"
+   ]
+  },
+  {
+   "id": "c3.vir",
+   "parent": "c3.sob",
+   "pali": "Virati (3)",
+   "label": {
+    "pt": "Abstenções: 3",
+    "en": "Abstinences: 3",
+    "es": "Abstenciones: 3"
+   },
+   "tiles": [
+    "ct_47",
+    "ct_48",
+    "ct_49"
+   ]
+  },
+  {
+   "id": "c3.aku",
+   "parent": "c3",
+   "pali": "Akusala (14)",
+   "label": {
+    "pt": "Prejudiciais: 14",
+    "en": "Unwholesome: 14",
+    "es": "Perjudiciales: 14"
+   },
+   "tiles": [
+    "ct_14",
+    "ct_15",
+    "ct_16",
+    "ct_17",
+    "ct_18",
+    "ct_19",
+    "ct_20",
+    "ct_21",
+    "ct_22",
+    "ct_23",
+    "ct_24",
+    "ct_25",
+    "ct_26",
+    "ct_27"
+   ]
+  },
+  {
+   "id": "c3.akuu",
+   "parent": "c3.aku",
+   "pali": "Akusalasādhāraṇa (4)",
+   "label": {
+    "pt": "Comuns a todo akusala: 4",
+    "en": "Common to all akusala: 4",
+    "es": "Comunes a todo akusala: 4"
+   },
+   "tiles": [
+    "ct_14",
+    "ct_15",
+    "ct_16",
+    "ct_17"
+   ]
+  },
+  {
+   "id": "c3.akuo",
+   "parent": "c3.aku",
+   "pali": "Sesā (10)",
+   "label": {
+    "pt": "Os outros 10: onde surgem",
+    "en": "The other 10: where they arise",
+    "es": "Los otros 10: dónde surgen"
+   },
+   "tiles": [
+    "ct_18",
+    "ct_19",
+    "ct_20",
+    "ct_21",
+    "ct_22",
+    "ct_23",
+    "ct_24",
+    "ct_25",
+    "ct_26",
+    "ct_27"
+   ]
+  },
+  {
+   "id": "c3.jh",
+   "parent": "c3",
+   "pali": "Jhānaṅga",
+   "label": {
+    "pt": "Fatores de jhāna",
+    "en": "Jhāna factors",
+    "es": "Factores de jhāna"
+   }
+  },
+  {
+   "id": "c3.ind",
+   "parent": "c3",
+   "pali": "Indriya",
+   "label": {
+    "pt": "Faculdades",
+    "en": "Faculties",
+    "es": "Facultades"
+   }
+  },
+  {
+   "id": "c3.mag",
+   "parent": "c3",
+   "pali": "Maggaṅga",
+   "label": {
+    "pt": "Fatores do caminho",
+    "en": "Path factors",
+    "es": "Factores del camino"
+   }
+  },
+  {
+   "id": "c3.bal",
+   "parent": "c3",
+   "pali": "Bala",
+   "label": {
+    "pt": "Forças",
+    "en": "Powers",
+    "es": "Fuerzas"
+   }
+  },
+  {
+   "id": "c3.end",
+   "parent": "c3",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Resumo do capítulo",
+    "en": "Chapter summary",
+    "es": "Resumen del capítulo"
+   }
+  },
+  {
+   "id": "c4",
+   "parent": null,
+   "pali": "Ekavidhādiniddesa",
+   "label": {
+    "pt": "O citta contado de 1 a 14 maneiras",
+    "en": "The citta counted in 1 to 14 ways",
+    "es": "El citta contado de 1 a 14 maneras"
+   }
+  },
+  {
+   "id": "c4.intro",
+   "parent": "c4",
+   "pali": "Uddesa",
+   "label": {
+    "pt": "Apresentação",
+    "en": "Introduction",
+    "es": "Presentación"
+   }
+  },
+  {
+   "id": "c4.hetu2",
+   "parent": "c4",
+   "pali": "Ekavidha · duvidha",
+   "label": {
+    "pt": "1 tipo; 2 tipos: sem raiz e com raiz",
+    "en": "1 kind; 2 kinds: rootless and rooted",
+    "es": "1 tipo; 2 tipos: sin raíz y con raíz"
+   }
+  },
+  {
+   "id": "c4.vatthu",
+   "parent": "c4",
+   "pali": "Tividha · vatthu",
+   "label": {
+    "pt": "3 tipos: pela base física",
+    "en": "3 kinds: by physical base",
+    "es": "3 tipos: por la base física"
+   }
+  },
+  {
+   "id": "c4.aramm",
+   "parent": "c4",
+   "pali": "Tividha · ārammaṇa",
+   "label": {
+    "pt": "3 tipos: pelo número de objetos",
+    "en": "3 kinds: by number of objects",
+    "es": "3 tipos: por el número de objetos"
+   }
+  },
+  {
+   "id": "c4.hetu4",
+   "parent": "c4",
+   "pali": "Catubbidha · hetu",
+   "label": {
+    "pt": "4 tipos: pelas raízes",
+    "en": "4 kinds: by roots",
+    "es": "4 tipos: por las raíces"
+   }
+  },
+  {
+   "id": "c4.rupa",
+   "parent": "c4",
+   "pali": "Catubbidha · rūpajanaka",
+   "label": {
+    "pt": "4 tipos: por produzir matéria, postura e intimação",
+    "en": "4 kinds: by producing matter, posture and intimation",
+    "es": "4 tipos: por producir materia, postura e intimación"
+   }
+  },
+  {
+   "id": "c4.thana",
+   "parent": "c4",
+   "pali": "Pañcavidha · ṭhāna",
+   "label": {
+    "pt": "5 tipos: pelo número de lugares (funções)",
+    "en": "5 kinds: by number of places (functions)",
+    "es": "5 tipos: por el número de lugares (funciones)"
+   }
+  },
+  {
+   "id": "c4.678",
+   "parent": "c4",
+   "pali": "Chabbidha · sattavidha · aṭṭhavidha",
+   "label": {
+    "pt": "6, 7 e 8 tipos",
+    "en": "6, 7 and 8 kinds",
+    "es": "6, 7 y 8 tipos"
+   }
+  },
+  {
+   "id": "c4.912",
+   "parent": "c4",
+   "pali": "Navavidha … dvādasavidha",
+   "label": {
+    "pt": "9 a 12 tipos",
+    "en": "9 to 12 kinds",
+    "es": "9 a 12 tipos"
+   }
+  },
+  {
+   "id": "c4.kicca",
+   "parent": "c4",
+   "pali": "Cuddasavidha · kicca",
+   "label": {
+    "pt": "14 tipos: pelas funções",
+    "en": "14 kinds: by functions",
+    "es": "14 tipos: por las funciones"
+   }
+  },
+  {
+   "id": "c4.end",
+   "parent": "c4",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão do capítulo",
+    "en": "Chapter conclusion",
+    "es": "Conclusión del capítulo"
+   }
+  }
+ ],
+ "verses": [
+  {
+   "n": 8,
+   "node": "c1.para",
+   "cue": "citta + cetasika + rūpa + nibbāna = 4"
+  },
+  {
+   "n": 9,
+   "node": "c1.def"
+  },
+  {
+   "n": 10,
+   "node": "c1.def"
+  },
+  {
+   "n": 11,
+   "node": "c1.def"
+  },
+  {
+   "n": 12,
+   "node": "c1.def"
+  },
+  {
+   "n": 13,
+   "node": "c1.def"
+  },
+  {
+   "n": 14,
+   "node": "c1.def"
+  },
+  {
+   "n": 15,
+   "node": "c1.def"
+  },
+  {
+   "n": 16,
+   "node": "c1.def"
+  },
+  {
+   "n": 17,
+   "node": "c1.def"
+  },
+  {
+   "n": 18,
+   "node": "c1.def"
+  },
+  {
+   "n": 19,
+   "node": "c1.def"
+  },
+  {
+   "n": 20,
+   "node": "c1.kus.kama"
+  },
+  {
+   "n": 21,
+   "node": "c1.kus.vatthu"
+  },
+  {
+   "n": 22,
+   "node": "c1.kus.vatthu",
+   "cue": "10 → 3: dāna · sīla · bhāvanā"
+  },
+  {
+   "n": 23,
+   "node": "c1.kus.vatthu",
+   "cue": "10 → 3: dāna · sīla · bhāvanā"
+  },
+  {
+   "n": 24,
+   "node": "c1.kus.vatthu"
+  },
+  {
+   "n": 25,
+   "node": "c1.kus.vatthu"
+  },
+  {
+   "n": 26,
+   "node": "c1.kus.vatthu"
+  },
+  {
+   "n": 27,
+   "node": "c1.kus.kama",
+   "cue": "17 280 = 17 000 + 200 + 80"
+  },
+  {
+   "n": 28,
+   "node": "c1.kus",
+   "cue": "8 + 5 + 4 + 4 = 21"
+  },
+  {
+   "n": 29,
+   "node": "c1.kus"
+  },
+  {
+   "n": 30,
+   "node": "c1.aku",
+   "cue": "8 lobha + 2 dosa + 2 moha = 12"
+  },
+  {
+   "n": 31,
+   "node": "c1.aku"
+  },
+  {
+   "n": 32,
+   "node": "c1.vip.maha"
+  },
+  {
+   "n": 33,
+   "node": "c1.vip.maha"
+  },
+  {
+   "n": 34,
+   "node": "c1.vip.maha",
+   "cue": "paṭisandhi · bhavaṅga · tadārammaṇa · cuti = 4"
+  },
+  {
+   "n": 35,
+   "node": "c1.vip.maha"
+  },
+  {
+   "n": 36,
+   "node": "c1.vip.maha"
+  },
+  {
+   "n": 37,
+   "node": "c1.vip.maha"
+  },
+  {
+   "n": 38,
+   "node": "c1.vip.maha"
+  },
+  {
+   "n": 39,
+   "node": "c1.vip.maha"
+  },
+  {
+   "n": 40,
+   "node": "c1.vip.maha"
+  },
+  {
+   "n": 41,
+   "node": "c1.vip.maha"
+  },
+  {
+   "n": 42,
+   "node": "c1.vip.maha"
+  },
+  {
+   "n": 43,
+   "node": "c1.vip.maha"
+  },
+  {
+   "n": 44,
+   "node": "c1.vip.mahag"
+  },
+  {
+   "n": 45,
+   "node": "c1.vip.mahag"
+  },
+  {
+   "n": 46,
+   "node": "c1.vip.mahag"
+  },
+  {
+   "n": 47,
+   "node": "c1.vip.mahag"
+  },
+  {
+   "n": 48,
+   "node": "c1.vip.mahag"
+  },
+  {
+   "n": 49,
+   "node": "c1.vip.mahag"
+  },
+  {
+   "n": 50,
+   "node": "c1.vip.lok",
+   "cue": "suññata · animitta · appaṇihita = 3"
+  },
+  {
+   "n": 51,
+   "node": "c1.vip.lok"
+  },
+  {
+   "n": 52,
+   "node": "c1.vip.lok"
+  },
+  {
+   "n": 53,
+   "node": "c1.vip.lok"
+  },
+  {
+   "n": 54,
+   "node": "c1.vip.ahetu"
+  },
+  {
+   "n": 55,
+   "node": "c1.vip",
+   "cue": "(8 + 15) + 5 + 4 + 4 = 36"
+  },
+  {
+   "n": 56,
+   "node": "c1.kir.has",
+   "cue": "4 kusala + 4 akusala + 5 kiriya = 13"
+  },
+  {
+   "n": 57,
+   "node": "c1.kir.has",
+   "cue": "puthujjana 8 · sekha 6 · asekha 5"
+  },
+  {
+   "n": 58,
+   "node": "c1.kir.arahant"
+  },
+  {
+   "n": 59,
+   "node": "c1.kir.arahant"
+  },
+  {
+   "n": 60,
+   "node": "c1.kir",
+   "cue": "11 + 5 + 4 = 20"
+  },
+  {
+   "n": 61,
+   "node": "c1.kir"
+  },
+  {
+   "n": 62,
+   "node": "c1.kir"
+  },
+  {
+   "n": 63,
+   "node": "c1.total",
+   "cue": "21 + 12 + 36 + 20 = 89"
+  },
+  {
+   "n": 64,
+   "node": "c1.total",
+   "cue": "ekūnanavuti = 90 − 1 = 89"
+  },
+  {
+   "n": 65,
+   "node": "c1.end"
+  },
+  {
+   "n": 66,
+   "node": "c1.end"
+  },
+  {
+   "n": 67,
+   "node": "c2.intro"
+  },
+  {
+   "n": 68,
+   "node": "c2.count",
+   "cue": "33 + 1 (karuṇā / muditā) = 34"
+  },
+  {
+   "n": 69,
+   "node": "c2.yeva"
+  },
+  {
+   "n": 70,
+   "node": "c2.yeva",
+   "tiles": [
+    "ct_33",
+    "ct_34"
+   ],
+   "cue": "mettā ⊂ adosa · upekkhā ⊂ tatramajjhattatā"
+  },
+  {
+   "n": 71,
+   "node": "c2.yeva"
+  },
+  {
+   "n": 72,
+   "node": "c2.yeva"
+  },
+  {
+   "n": 73,
+   "node": "c2.yeva",
+   "tiles": [
+    "ct_13",
+    "ct_10",
+    "ct_51",
+    "ct_07",
+    "ct_34",
+    "ct_50",
+    "ct_47",
+    "ct_48",
+    "ct_49"
+   ]
+  },
+  {
+   "n": 74,
+   "node": "c2.phassa",
+   "tiles": [
+    "ct_01"
+   ]
+  },
+  {
+   "n": 75,
+   "node": "c2.phassa",
+   "tiles": [
+    "ct_01",
+    "ct_02",
+    "ct_03",
+    "ct_04"
+   ],
+   "cue": "phassa → vedanā → saññā → cetanā"
+  },
+  {
+   "n": 76,
+   "node": "c2.phassa",
+   "tiles": [
+    "ct_01"
+   ]
+  },
+  {
+   "n": 77,
+   "node": "c2.phassa",
+   "tiles": [
+    "ct_01"
+   ]
+  },
+  {
+   "n": 78,
+   "node": "c2.phassa",
+   "tiles": [
+    "ct_01"
+   ]
+  },
+  {
+   "n": 79,
+   "node": "c2.phassa",
+   "tiles": [
+    "ct_01"
+   ]
+  },
+  {
+   "n": 80,
+   "node": "c2.phassa",
+   "tiles": [
+    "ct_01"
+   ]
+  },
+  {
+   "n": 81,
+   "node": "c2.upek",
+   "tiles": [
+    "ct_12",
+    "ct_50",
+    "ct_51"
+   ]
+  },
+  {
+   "n": 82,
+   "node": "c2.aku"
+  },
+  {
+   "n": 83,
+   "node": "c2.count"
+  },
+  {
+   "n": 84,
+   "node": "c2.vip"
+  },
+  {
+   "n": 85,
+   "node": "c2.vip"
+  },
+  {
+   "n": 86,
+   "node": "c2.vip"
+  },
+  {
+   "n": 87,
+   "node": "c2.end"
+  },
+  {
+   "n": 88,
+   "node": "c2.end"
+  },
+  {
+   "n": 89,
+   "node": "c3.total",
+   "cue": "52"
+  },
+  {
+   "n": 90,
+   "node": "c3.total",
+   "cue": "54 + 15 + 12 + 40 = 121"
+  },
+  {
+   "n": 91,
+   "node": "c3.total",
+   "cue": "ekavīsasata = 100 + 21 = 121"
+  },
+  {
+   "n": 92,
+   "node": "c3.total"
+  },
+  {
+   "n": 93,
+   "node": "c3.sabba",
+   "tiles": [
+    "ct_05",
+    "ct_07",
+    "ct_06",
+    "ct_01",
+    "ct_02",
+    "ct_03",
+    "ct_04"
+   ],
+   "cue": "ekaggatā + manasikāra + jīvita + phassapañcaka (5) = 8"
+  },
+  {
+   "n": 94,
+   "node": "c3.sabba",
+   "tiles": [
+    "ct_01",
+    "ct_02",
+    "ct_03",
+    "ct_04",
+    "ct_05",
+    "ct_06",
+    "ct_07"
+   ],
+   "cue": "7"
+  },
+  {
+   "n": 95,
+   "node": "c3.pak",
+   "tiles": [
+    "ct_08",
+    "ct_09"
+   ],
+   "cue": "vitakka 55 · vicāra 55 + 11 = 66"
+  },
+  {
+   "n": 96,
+   "node": "c3.ved",
+   "tiles": [
+    "ct_12",
+    "ct_02"
+   ],
+   "cue": "pīti 51 · sukha 63 · upekkhā 55 · dukkha 3"
+  },
+  {
+   "n": 97,
+   "node": "c3.ved",
+   "tiles": [
+    "ct_02"
+   ],
+   "cue": "somanassa 62 · dukkha 1 · sukha 1"
+  },
+  {
+   "n": 98,
+   "node": "c3.pak",
+   "tiles": [
+    "ct_11",
+    "ct_05"
+   ],
+   "cue": "vīriya 105 = 121 − 16 · samādhindriya 104 = 105 − 1"
+  },
+  {
+   "n": 99,
+   "node": "c3.pak",
+   "tiles": [
+    "ct_13"
+   ],
+   "cue": "chanda 101 = 121 − 18 ahetuka − 2 momūha"
+  },
+  {
+   "n": 100,
+   "node": "c3.pak",
+   "tiles": [
+    "ct_10",
+    "ct_27"
+   ],
+   "cue": "adhimokkha 110 = 121 − 10 viññāṇa − 1 vicikicchā"
+  },
+  {
+   "n": 101,
+   "node": "c3.sobs",
+   "tiles": [
+    "ct_28",
+    "ct_29",
+    "ct_30",
+    "ct_31",
+    "ct_32",
+    "ct_33",
+    "ct_34",
+    "ct_35",
+    "ct_36",
+    "ct_37",
+    "ct_38",
+    "ct_39",
+    "ct_40",
+    "ct_41",
+    "ct_42",
+    "ct_43",
+    "ct_44",
+    "ct_45",
+    "ct_46"
+   ],
+   "cue": "7 + 6 × 2 = 19"
+  },
+  {
+   "n": 102,
+   "node": "c3.sobs",
+   "cue": "91 = 121 − 18 ahetuka − 12 akusala"
+  },
+  {
+   "n": 103,
+   "node": "c3.pann",
+   "tiles": [
+    "ct_52",
+    "ct_50",
+    "ct_51"
+   ],
+   "cue": "paññā 79 = 80 − 1 · karuṇā, muditā 28"
+  },
+  {
+   "n": 104,
+   "node": "c3.vir",
+   "tiles": [
+    "ct_47",
+    "ct_48",
+    "ct_49"
+   ],
+   "cue": "8 + 40 = 48"
+  },
+  {
+   "n": 105,
+   "node": "c3.sob",
+   "tiles": [
+    "ct_28",
+    "ct_29",
+    "ct_30",
+    "ct_31",
+    "ct_32",
+    "ct_33",
+    "ct_34",
+    "ct_35",
+    "ct_36",
+    "ct_37",
+    "ct_38",
+    "ct_39",
+    "ct_40",
+    "ct_41",
+    "ct_42",
+    "ct_43",
+    "ct_44",
+    "ct_45",
+    "ct_46",
+    "ct_50",
+    "ct_51"
+   ]
+  },
+  {
+   "n": 106,
+   "node": "c3.sob",
+   "tiles": [
+    "ct_47",
+    "ct_48",
+    "ct_49"
+   ],
+   "cue": "19 + 3 + 2 + 1 = 25"
+  },
+  {
+   "n": 107,
+   "node": "c3.akuu",
+   "tiles": [
+    "ct_15",
+    "ct_16",
+    "ct_14",
+    "ct_17"
+   ],
+   "cue": "4 → 12 akusala"
+  },
+  {
+   "n": 108,
+   "node": "c3.aku",
+   "tiles": [
+    "ct_18",
+    "ct_21",
+    "ct_14",
+    "ct_20",
+    "ct_19",
+    "ct_27",
+    "ct_26",
+    "ct_17",
+    "ct_24",
+    "ct_25",
+    "ct_23"
+   ]
+  },
+  {
+   "n": 109,
+   "node": "c3.aku",
+   "tiles": [
+    "ct_15",
+    "ct_16",
+    "ct_22"
+   ],
+   "cue": "11 + 3 = 14 (+ domanassa)"
+  },
+  {
+   "n": 110,
+   "node": "c3.akuo",
+   "tiles": [
+    "ct_18",
+    "ct_19",
+    "ct_20",
+    "ct_21"
+   ],
+   "cue": "lobha 8 · diṭṭhi 4 · māna 4 · dosa 2"
+  },
+  {
+   "n": 111,
+   "node": "c3.akuo",
+   "tiles": [
+    "ct_22",
+    "ct_23",
+    "ct_24",
+    "ct_27",
+    "ct_25",
+    "ct_26"
+   ],
+   "cue": "issā · macchariya · kukkucca 2 · vicikicchā 1 · thīna-middha 5"
+  },
+  {
+   "n": 112,
+   "node": "c3.ann",
+   "tiles": [
+    "ct_01",
+    "ct_02",
+    "ct_03",
+    "ct_04",
+    "ct_06",
+    "ct_08",
+    "ct_09",
+    "ct_12",
+    "ct_11",
+    "ct_05"
+   ]
+  },
+  {
+   "n": 113,
+   "node": "c3.ann",
+   "tiles": [
+    "ct_13",
+    "ct_10",
+    "ct_07"
+   ],
+   "cue": "13 + mano = 14"
+  },
+  {
+   "n": 114,
+   "node": "c3.jh",
+   "cue": "5 aṅga 29 · 4 aṅga 37"
+  },
+  {
+   "n": 115,
+   "node": "c3.jh",
+   "cue": "3 aṅga 11 · 2 aṅga 34"
+  },
+  {
+   "n": 116,
+   "node": "c3.jh"
+  },
+  {
+   "n": 117,
+   "node": "c3.ind",
+   "cue": "3 → 16 · 4 → 1 · 5 → 13"
+  },
+  {
+   "n": 118,
+   "node": "c3.ind",
+   "cue": "7 → 12 · 8 → 40 − 1 = 39"
+  },
+  {
+   "n": 119,
+   "node": "c3.ind",
+   "cue": "9 → 40"
+  },
+  {
+   "n": 120,
+   "node": "c3.mag",
+   "cue": "18 ahetuka: 0 maggaṅga"
+  },
+  {
+   "n": 121,
+   "node": "c3.mag",
+   "cue": "2 → 1 · 3 → 7 · 4 → 40"
+  },
+  {
+   "n": 122,
+   "node": "c3.mag",
+   "cue": "5 → 15 · 7 → 32"
+  },
+  {
+   "n": 123,
+   "node": "c3.mag",
+   "cue": "8 → 8"
+  },
+  {
+   "n": 124,
+   "node": "c3.bal",
+   "cue": "2 → 2 · 3 → 1 · 4 → 11 · 6 → 12"
+  },
+  {
+   "n": 125,
+   "node": "c3.bal",
+   "cue": "7 → 79 · 0 → 16"
+  },
+  {
+   "n": 126,
+   "node": "c3.end"
+  },
+  {
+   "n": 127,
+   "node": "c4.intro"
+  },
+  {
+   "n": 128,
+   "node": "c4.hetu2",
+   "cue": "1 · 2 = ahetuka + sahetuka"
+  },
+  {
+   "n": 129,
+   "node": "c4.hetu2",
+   "cue": "10 + 5 + 3 = 18 ahetuka"
+  },
+  {
+   "n": 130,
+   "node": "c4.hetu2",
+   "cue": "18 + 71 = 89"
+  },
+  {
+   "n": 131,
+   "node": "c4.vatthu"
+  },
+  {
+   "n": 132,
+   "node": "c4.vatthu"
+  },
+  {
+   "n": 133,
+   "node": "c4.vatthu",
+   "cue": "43 savatthuka"
+  },
+  {
+   "n": 134,
+   "node": "c4.vatthu",
+   "cue": "43 + 4 + 42 = 89"
+  },
+  {
+   "n": 135,
+   "node": "c4.aramm"
+  },
+  {
+   "n": 136,
+   "node": "c4.aramm"
+  },
+  {
+   "n": 137,
+   "node": "c4.aramm",
+   "cue": "43 ekārammaṇa · 3 pañcārammaṇa"
+  },
+  {
+   "n": 138,
+   "node": "c4.aramm",
+   "cue": "43 + 3 + 43 = 89 · kusala / akusala / abyākata"
+  },
+  {
+   "n": 139,
+   "node": "c4.hetu4",
+   "cue": "ahetu · ekahetu · dvihetu · tihetu = 4"
+  },
+  {
+   "n": 140,
+   "node": "c4.hetu4",
+   "cue": "18 ahetuka · 2 ekahetuka"
+  },
+  {
+   "n": 141,
+   "node": "c4.hetu4",
+   "cue": "12 + 10 = 22 dvihetuka"
+  },
+  {
+   "n": 142,
+   "node": "c4.hetu4",
+   "cue": "18 + 2 + 22 + 47 = 89"
+  },
+  {
+   "n": 143,
+   "node": "c4.rupa"
+  },
+  {
+   "n": 144,
+   "node": "c4.rupa"
+  },
+  {
+   "n": 145,
+   "node": "c4.rupa",
+   "cue": "12 + 8 + 10 + 2 = 32"
+  },
+  {
+   "n": 146,
+   "node": "c4.rupa",
+   "cue": "18 + 8 = 26"
+  },
+  {
+   "n": 147,
+   "node": "c4.rupa"
+  },
+  {
+   "n": 148,
+   "node": "c4.rupa",
+   "cue": "(23 − 10) + 5 + 1 = 19"
+  },
+  {
+   "n": 149,
+   "node": "c4.rupa"
+  },
+  {
+   "n": 150,
+   "node": "c4.rupa",
+   "cue": "10 + 4 + 1 + 1 = 16"
+  },
+  {
+   "n": 151,
+   "node": "c4.thana",
+   "cue": "1 · 2 · 3 · 4 · 5 ṭhāna"
+  },
+  {
+   "n": 152,
+   "node": "c4.thana"
+  },
+  {
+   "n": 153,
+   "node": "c4.thana"
+  },
+  {
+   "n": 154,
+   "node": "c4.thana"
+  },
+  {
+   "n": 155,
+   "node": "c4.thana",
+   "cue": "68 ekaṭṭhānika"
+  },
+  {
+   "n": 156,
+   "node": "c4.thana",
+   "cue": "2 dviṭṭhānika"
+  },
+  {
+   "n": 157,
+   "node": "c4.thana",
+   "cue": "2 dviṭṭhānika"
+  },
+  {
+   "n": 158,
+   "node": "c4.thana",
+   "cue": "2 dviṭṭhānika"
+  },
+  {
+   "n": 159,
+   "node": "c4.thana",
+   "cue": "9 tiṭṭhānika"
+  },
+  {
+   "n": 160,
+   "node": "c4.thana",
+   "cue": "8 catuṭṭhānika"
+  },
+  {
+   "n": 161,
+   "node": "c4.thana",
+   "cue": "8 catuṭṭhānika"
+  },
+  {
+   "n": 162,
+   "node": "c4.thana",
+   "cue": "2 pañcaṭṭhānika"
+  },
+  {
+   "n": 163,
+   "node": "c4.thana",
+   "cue": "2 pañcaṭṭhānika"
+  },
+  {
+   "n": 164,
+   "node": "c4.thana",
+   "cue": "68 + 2 + 9 + 8 + 2 = 89"
+  },
+  {
+   "n": 165,
+   "node": "c4.thana",
+   "cue": "bhavaṅga · āvajjana · dassana · sampaṭicchana · santīraṇa · voṭṭhabbana · javana = 7"
+  },
+  {
+   "n": 166,
+   "node": "c4.678"
+  },
+  {
+   "n": 167,
+   "node": "c4.678",
+   "cue": "6 + 1 + 1 = 8"
+  },
+  {
+   "n": 168,
+   "node": "c4.678"
+  },
+  {
+   "n": 169,
+   "node": "c4.678"
+  },
+  {
+   "n": 170,
+   "node": "c4.678"
+  },
+  {
+   "n": 171,
+   "node": "c4.678"
+  },
+  {
+   "n": 172,
+   "node": "c4.912",
+   "cue": "7 − 1 + 3 = 9"
+  },
+  {
+   "n": 173,
+   "node": "c4.912"
+  },
+  {
+   "n": 174,
+   "node": "c4.912",
+   "cue": "9 + 1 = 10"
+  },
+  {
+   "n": 175,
+   "node": "c4.912"
+  },
+  {
+   "n": 176,
+   "node": "c4.912"
+  },
+  {
+   "n": 177,
+   "node": "c4.kicca",
+   "cue": "14 kicca"
+  },
+  {
+   "n": 178,
+   "node": "c4.kicca",
+   "cue": "14 kicca"
+  },
+  {
+   "n": 179,
+   "node": "c4.kicca",
+   "cue": "14 kicca"
+  },
+  {
+   "n": 180,
+   "node": "c4.end"
+  },
+  {
+   "n": 181,
+   "node": "c4.end"
+  }
+ ]
+}
