@@ -1,4 +1,4 @@
-const CACHE_NAME = 'abhidhamma-cache-v35';
+const CACHE_NAME = 'abhidhamma-cache-v36';
 const VAULT_CACHE_NAME = 'abhidhamma-anki-vault-v1';
 const PROTECTED_CACHES = new Set([CACHE_NAME, VAULT_CACHE_NAME]);
 
@@ -21,6 +21,7 @@ const CORE_ASSETS = [
   './data/srs/vocabulary.json',
   './data/srs/abhidhammavatara_dataset.json',
   './data/srs/abhidhammavatara_verses.json',
+  './data/srs/abhidhammavatara_hints.json',
   './data/dossiers/sukkhavipassaka.html',
   './js/app.js',
   './js/dictionary.js',
