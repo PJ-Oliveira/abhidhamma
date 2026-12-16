@@ -4,10 +4,14 @@
   "pt": "Tendo-me prostrado, com a cabeça, diante do Buda — o Tathāgata insuperável, de compaixão e paññā infinitas —, e também diante do Dhamma e da assembleia dos virtuosos;",
   "why": "sādhugaṇa = assembly of the good"
  },
+ "2": {
+  "en": "Who, of unequalled prowess, was seated on the spotless, cool surface of the Paṇḍukambala stone of the king of the devas;",
+  "why": "deva kept, as in PT"
+ },
  "3": {
-  "pt": "o Dhamma que o Deva dos devas, venerado pelos maiores entre os devas e cercado de devas, ensinou no mundo dos devas —",
-  "en": "that Dhamma which the God of gods, worshipped by the chief gods and attended by gods, taught in the world of the gods;",
-  "why": "devadevehi = by the chief gods; devapurakkhato = attended by gods"
+  "en": "that Dhamma which the Deva of devas, worshipped by the chief devas and attended by devas, taught in the world of the devas;",
+  "why": "devadevehi = by the chief gods; devapurakkhato = attended by gods; deva kept, as in PT",
+  "pt": "o Dhamma que o Deva dos devas, venerado pelos maiores entre os devas e cercado de devas, ensinou no mundo dos devas —"
  },
  "4": {
   "pt": "nele, para a proficiência dos bhikkhus no supremo Piṭaka, [exporei] o Abhidhammāvatāra, doce e que faz crescer o entendimento:",
@@ -33,8 +37,8 @@
   "why": "lists the four senses of the word"
  },
  "10": {
-  "pt": "Chama-se kusala por abalar (salana) o que é desprezível (kucchita), ou por cortar (lavana) o kusa — isto é, o mal —, ou por dever ser apreendido (lātabba) pelo kusa, isto é, pela sabedoria.",
-  "why": "duplicated '(kusala)'; etymologies made explicit"
+  "pt": "Chama-se kusala por abalar (salana) o que é desprezível (kucchita), ou por cortar (lavana) o kusa — isto é, o mal —, ou por dever ser apreendido (lātabba) pelo kusa, isto é, pela paññā.",
+  "why": "duplicated '(kusala)'; etymologies made explicit; kusa = paññā; paññā is never translated"
  },
  "11": {
   "pt": "A palavra kusala é vista nos sentidos de hábil (cheka), de saúde (ārogya), de irrepreensível (anavajja) e também de resultado desejável (iṭṭhavipāka); aqui, ela tem o sentido de irrepreensível etc.",
@@ -103,8 +107,9 @@
   "why": "'pecado' is a theological term; stray ' / '"
  },
  "32": {
-  "pt": "Estes tornam-se os renascimentos (paṭisandhi) dos devas da esfera sensorial e dos seres humanos com duas ou três raízes.",
-  "why": "deva; stray ' / '"
+  "en": "For the sense-sphere devas and for humans with two or three roots, these become their rebirth-linking consciousnesses.",
+  "why": "deva; stray ' / '; deva kept, as in PT",
+  "pt": "Estes tornam-se os renascimentos (paṭisandhi) dos devas da esfera sensorial e dos seres humanos com duas ou três raízes."
  },
  "33": {
   "pt": "Depois, no curso da existência, tornam-se o bhavaṅga por toda a duração da vida e, diante de um objeto forte, tornam-se também o registro (tadārammaṇa).",
@@ -149,8 +154,9 @@
   "why": "stray ' / '"
  },
  "43": {
-  "en": "The resultants of sense-sphere merit are sixteen; this should be explained by way of three-rooted merit.",
-  "why": "paridīpaye = should explain; verse slashes"
+  "pt": "Os resultados do mérito da esfera dos sentidos são dezesseis; Isso deve ser explicado por meio do mérito com três raízes.",
+  "why": "paridīpaye = should explain; verse slashes; stray verse slash",
+  "en": "The resultants of sense-sphere merit are sixteen; this should be explained by way of three-rooted merit."
  },
  "44": {
   "pt": "Por que o [resultante] sublime foi classificado seguindo o kusala? Porque, ao contrário do mérito da esfera sensorial, seu fruto não é desigual.",
@@ -202,12 +208,14 @@
   "why": "pākasāsana is an epithet of Sakka, not 'the teaching on resultants'"
  },
  "58": {
-  "pt": "A realização da esfera da matéria sutil ou imaterial que foi produzida no tempo em que se era uma pessoa comum, para o bhikkhu cujos influxos foram destruídos,",
-  "why": "bhikkhu"
+  "en": "Those form and formless attainments that were produced when one was a worldling are also for the bhikkhu whose cankers are destroyed.",
+  "why": "bhikkhu; bhikkhu policy",
+  "pt": "A realização da esfera da matéria sutil ou imaterial que foi produzida no tempo em que se era uma pessoa comum, para o bhikkhu cujos influxos foram destruídos,"
  },
  "59": {
-  "pt": "enquanto o bhikkhu cujos influxos foram destruídos não entra nela, ela permanece kusala; mas, se ele nela entra, ela é funcional.",
-  "why": "bhikkhu"
+  "en": "As long as the bhikkhu with cankers destroyed does not enter that attainment, so long are those attainments wholesome. But if he has entered it, they are functional.",
+  "why": "bhikkhu; bhikkhu policy",
+  "pt": "enquanto o bhikkhu cujos influxos foram destruídos não entra nela, ela permanece kusala; mas, se ele nela entra, ela é funcional."
  },
  "61": {
   "pt": "Mas por que não existe citta funcional supramundano? Porque o caminho dura um único momento de citta; por isso ele não existe.",
@@ -276,6 +284,10 @@
  "92": {
   "pt": "Daqui em diante explicarei os dhammas que começam com o contato, para a proficiência dos bhikkhus no citta e nos cetasikas.",
   "why": "bhikkhu"
+ },
+ "93": {
+  "pt": "A unificação do citta, a atenção, a vida e o quinteto do contato — estes oito são inseparáveis, têm um surgimento comum e uma cessação comum.",
+  "why": "citta is never translated"
  },
  "94": {
   "pt": "Contato, vedanā, saññā, volição, faculdade da vida, unificação e atenção: estes são comuns a todos [os cittas].",
@@ -493,6 +505,14 @@
   "pt": "Sem raiz, de duas raízes e de três raízes: as pessoas [comuns] são de três tipos; e os nobres (ariya) são oito. Ao todo, onze são declarados.",
   "why": "hetu = root"
  },
+ "196": {
+  "pt": "Outras duas ocorrem em vinte e cinco planos, excluindo o plano da nem-saññā-nem-não-saññā (nevasaññānāsaññāyatana) e os quatro planos de infortúnio.",
+  "why": "saññā is never translated"
+ },
+ "197": {
+  "pt": "Dois cittas também surgem em vinte e quatro planos, excluindo o plano do nada (ākiñcaññāyatana), o da nem-saññā-nem-não-saññā e os planos de infortúnio.",
+  "why": "saññā is never translated"
+ },
  "200": {
   "pt": "Excluindo nove planos — as Moradas Puras e os de infortúnio —, apenas quatro cittas ocorrem sempre em vinte e um planos.",
   "why": "citta policy"
@@ -500,6 +520,10 @@
  "202": {
   "pt": "Apenas doze cittas surgem nos onze planos [sensoriais], excluindo todos os planos sublimes (mahaggata).",
   "why": "citta policy"
+ },
+ "203": {
+  "en": "With respect to the sense-sphere devas and human beings, eight consciousnesses always arise in the seven planes of blissful sense-sphere existence.",
+  "why": "deva kept, as in PT"
  },
  "206": {
   "pt": "Os cittas kusala e akusala da esfera sensorial, seus resultantes sem raiz e as duas advertências: são trinta e sete cittas.",
@@ -511,8 +535,9 @@
   "why": "gender"
  },
  "208": {
-  "pt": "Para os devas e os humanos na esfera sensorial, os nove resultantes sublimes não surgem; os [outros] oitenta cittas surgem sempre.",
-  "why": "citta policy; wording"
+  "en": "For devas and humans in the sense-sphere, the nine sublime resultants do not arise. Eighty consciousnesses always arise.",
+  "why": "citta policy; wording; deva kept, as in PT",
+  "pt": "Para os devas e os humanos na esfera sensorial, os nove resultantes sublimes não surgem; os [outros] oitenta cittas surgem sempre."
  },
  "209": {
   "pt": "Na esfera sensorial, os oito grandes resultantes, os dois acompanhados de desprazer (domanassa), e também a tríade das consciências olfativa etc., resultantes nascidos do demérito,",
@@ -1427,6 +1452,14 @@
   "pt": "Nos destinos felizes da esfera sensorial, para esses sete, da mesma forma, são condições no curso da existência, não no renascimento.",
   "why": "gender"
  },
+ "574": {
+  "pt": "E isso ocorre na obtenção de formas indesejáveis, etc., na esfera de existência dos sentidos; mas formas indesejáveis, etc., não existem no mundo de Brahmā.",
+  "why": "Brahmā spelling"
+ },
+ "579": {
+  "en": "Likewise, it should be understood in the four modes of generation, egg-born and the rest, and in the two destinations of many devas and humans.",
+  "why": "deva kept, as in PT"
+ },
  "580": {
   "pt": "Assim também nas estações da consciência, como a dos de corpos diversos etc.; e assim na morada dos seres de quatro tipos, conforme descrito.",
   "why": "gender"
@@ -1466,6 +1499,10 @@
  "629": {
   "pt": "a produção (upacaya), a continuidade da matéria, o envelhecimento e a impermanência: estes vinte e quatro são chamados matéria derivada (upādā).",
   "why": "upacaya = production"
+ },
+ "630": {
+  "pt": "Aquele com o citta livre de upādāna disse: 'A matéria derivada é aquela que ocorre dependendo dos grandes elementos, sem se desvincular deles'.",
+  "why": "mānasa = citta"
  },
  "643": {
   "en": "The whole world knows the eye as broad, wide and dark, like a lotus petal.",
@@ -1534,8 +1571,9 @@
   "why": "a mechanical pass had turned 'saudável' into 'benéfico'"
  },
  "691": {
-  "en": "Kamma cannot produce the triad of lightness and so on; only the triad of nutriment, [temperature and mind] produces it; hence it is born of three.",
-  "why": "EN misread kammaṃ as 'action'"
+  "pt": "O kamma não é capaz de produzir a tríade de leveza e outras qualidades; mas a tríade de alimento, temperatura e citta a produz; portanto, ela nasce de três causas.",
+  "why": "EN misread kammaṃ as 'action'; citta is never translated",
+  "en": "Kamma cannot produce the triad of lightness and so on; only the triad of nutriment, [temperature and mind] produces it; hence it is born of three."
  },
  "705": {
   "pt": "Vinte formas materiais são originadas pelo kamma, dezessete pelo citta, quinze pela temperatura e catorze pelo alimento.",
@@ -1657,6 +1695,14 @@
   "pt": "os quatro imensuráveis, os quatro imateriais, a análise dos quatro elementos e a saññā [de repulsa] em relação ao alimento.",
   "why": "wording"
  },
+ "815": {
+  "pt": "Dentre esses temas de meditação, quantos conduzem à samādhi de acesso? Excluindo a sati na respiração e a sati voltada ao corpo, e também as oito...",
+  "why": "samādhi is never translated"
+ },
+ "816": {
+  "pt": "...as recordações restantes, a saññā e a análise — estes treze são ditos conduzir à samādhi de acesso; os demais conduzem à absorção.",
+  "why": "samādhi is never translated"
+ },
  "817": {
   "pt": "Dentre os que conduzem à absorção, os dez kasiṇas e a sati na respiração proporcionam os quatro jhānas.",
   "why": "sati policy"
@@ -1676,6 +1722,10 @@
  "826": {
   "pt": "Exceto os quatro imateriais, nada [disso] há nos mundos imateriais; no mundo humano todos ocorrem, sem dúvida.",
   "why": "wording"
+ },
+ "829": {
+  "pt": "A sati na respiração aqui é explicada como sendo apreendida pelo toque; o kasiṇa do vento aqui é apreendido pela visão e pelo toque.",
+  "why": "sati is never translated"
  },
  "830": {
   "pt": "Os dezoito restantes devem ser apreendidos só pelo ouvir; e estes cinco — a equanimidade imensurável e os [quatro] imateriais —",
@@ -1731,6 +1781,10 @@
   "en": "In width its measure is a span and four fingers; it is proper for one who wishes for release from the round (vivaṭṭa) to make it round (vaṭṭa).",
   "why": "wordplay vaṭṭa / vivaṭṭa"
  },
+ "850": {
+  "pt": "Tendo feito o círculo do kasiṇa bem liso como a superfície de um tambor, o sábio, após varrer aquele local e tomar um banho, retorna.",
+  "why": "kasiṇa spelling"
+ },
  "851": {
   "pt": "à distância de um hatthapāsa (dois côvados e meio) daquele círculo do kasiṇa, num lugar bem preparado, sobre um assento bem estendido,",
   "why": "hatthapāsa = two and a half cubits"
@@ -1743,9 +1797,33 @@
   "en": "The colour should not be looked at, nor the characteristic attended to; but, without leaving the colour aside, one should attend by way of the prominent [quality].",
   "why": "ussada = prominence, not 'concept'"
  },
+ "860": {
+  "pt": "Para o yogī que cultiva dessa forma, com o citta unificado, quando ele fecha os olhos e reflete,",
+  "why": "ekaggacetaso: citta is never translated; yogī kept as a Pāli term, like bhikkhu; yogī spelled with the macron throughout",
+  "en": "Thus, for that yogī with a one-pointed mind who is developing it, when, having closed his eyes, he attends again,"
+ },
+ "862": {
+  "pt": "Uma vez que o sinal tenha surgido, partindo de então o yogī discernente não precisa mais permanecer sentado naquele mesmo local.",
+  "why": "yogī kept as a Pāli term, like bhikkhu; yogī spelled with the macron throughout",
+  "en": "When the sign has arisen, from then on, the yogī who knows should not sit in that place."
+ },
  "867": {
   "pt": "Se o citta, deixando o sinal, correr para fora, deve-se contê-lo e fixá-lo novamente no sinal.",
   "why": "gender"
+ },
+ "868": {
+  "pt": "Onde quer que o asceta se sente e deseje contemplá-lo, ali mesmo, de dia ou de noite, o sinal aparece ao seu citta.",
+  "why": "cetaso: citta is never translated"
+ },
+ "869": {
+  "pt": "Para o yogī que age assim, gradualmente todos os cinco impedimentos (nīvaraṇa) são suprimidos.",
+  "why": "yogī kept as a Pāli term, like bhikkhu; yogī spelled with the macron throughout",
+  "en": "Thus, for the yogī practicing in due order, all five hindrances are suppressed."
+ },
+ "870": {
+  "pt": "O citta se concentra por meio do samādhi de acesso (upacārasamādhi), e o sinal de contrapartida (paṭibhāganimitta) surge para o yogī.",
+  "why": "yogī kept as a Pāli term, like bhikkhu; yogī spelled with the macron throughout",
+  "en": "The mind also becomes concentrated with access concentration, and the counterpart sign arises for the yogī."
  },
  "872": {
   "pt": "ou como o disco da lua cheia saindo das nuvens, ou como garças contra uma nuvem de chuva: assim é o sinal de contrapartida.",
@@ -1770,8 +1848,9 @@
   "why": "sakkoti yadi sundaraṃ = if he can, it is good"
  },
  "882": {
-  "en": "If he cannot, the yogi should guard that sign like the embryo of a wheel-turning monarch, as something as rare as a jewel;",
-  "why": "EN misread the simile"
+  "pt": "Se ele não for capaz, esse sinal deve ser guardado pelo yogī como algo extremamente raro, como o feto de um imperador universal ou uma joia preciosa.",
+  "why": "EN misread the simile; yogī kept as a Pāli term, like bhikkhu; yogī spelled with the macron throughout",
+  "en": "If he cannot, the yogī should guard that sign like the embryo of a wheel-turning monarch, as something as rare as a jewel;"
  },
  "883": {
   "pt": "ele deve ser protegido constantemente, com diligência e sati; para quem protege o sinal obtido, não há declínio.",
@@ -1794,8 +1873,9 @@
   "why": "the thought was lost"
  },
  "895": {
-  "pt": "interrompendo o bhavaṅga e tomando o kasiṇa de terra como objeto, na porta da mente do yogī,",
-  "why": "typo 'shavaṅga'; manodvāra"
+  "en": "Then, for the yogī, having cut off the life-continuum, and having made that very earth-kasiṇa the object at the mind-door,",
+  "why": "typo 'shavaṅga'; manodvāra; yogī spelled with the macron throughout",
+  "pt": "interrompendo o bhavaṅga e tomando o kasiṇa de terra como objeto, na porta da mente do yogī,"
  },
  "896": {
   "pt": "surge o citta de advertência (āvajjana) para esse mesmo objeto, e em seguida surgem para ele quatro ou cinco impulsões (javana).",
@@ -1850,6 +1930,11 @@
   "pt": "Aquele jhāna, livre de cinco fatores [os impedimentos] e dotado de cinco fatores [do jhāna], é auspicioso, bom de três maneiras e dotado de dez características.",
   "why": "siva = auspicious"
  },
+ "918": {
+  "pt": "E assim o primeiro jhāna é alcançado por aquele yogī. Por quem deseja a longa duração desse jhāna em todos os aspectos,",
+  "why": "yogī kept as a Pāli term, like bhikkhu; yogī spelled with the macron throughout",
+  "en": "Thus the first jhāna is attained by that yogī who desires the long-lasting stability of that jhāna in every way."
+ },
  "919": {
   "pt": "ele deve ser alcançado depois de purificar os [dhammas] maus; para quem o alcança assim, ele será de longa duração.",
   "why": "pāpaka = evil"
@@ -1859,13 +1944,48 @@
   "en": "A bhikkhu who aspires to the full development of the mind should extend that counterpart sign in due order.",
   "why": "bhikkhu; term"
  },
+ "923": {
+  "pt": "da mesma forma, o yogī, delimitando repetidamente por um dedo, dois dedos, etc., deve expandi-lo conforme desejar.",
+  "why": "yogī kept as a Pāli term, like bhikkhu; yogī spelled with the macron throughout",
+  "en": "So too the yogī, with measurements of one finger, two fingers, and so forth, having delimited again and again, should develop it as desired."
+ },
+ "927": {
+  "pt": "Aquele que deseja o segundo jhāna sem ter alcançado a maestria no primeiro, esse yogī cai de ambos, tanto do primeiro quanto do segundo.",
+  "why": "yogī kept as a Pāli term, like bhikkhu; yogī spelled with the macron throughout",
+  "en": "If one is unmastered in the first, and then desires the second, that yogī becomes fallen from both, the first and the second."
+ },
+ "928": {
+  "pt": "Se saññās e atenções associadas à sensualidade surgirem, o jhāna do yogī negligente torna-se propício ao declínio (hānabhāgiya).",
+  "why": "yogī kept as a Pāli term, like bhikkhu; yogī spelled with the macron throughout",
+  "en": "If perceptions and applications of mind accompanied by sensual desire operate, for the negligent yogī that jhāna is conducive to decline."
+ },
  "929": {
-  "pt": "Se a sati se firma nele, com estados pacíficos que lhe são conformes, o jhāna do yogī lento torna-se propício à estabilidade (ṭhitibhāgiya).",
-  "why": "ṭhiti = stability, not 'stagnation'"
+  "en": "If mindfulness is firmly established in that, and its nature is peaceful, for the sluggish yogī that jhāna is conducive to stability.",
+  "why": "ṭhiti = stability, not 'stagnation'; yogī spelled with the macron throughout",
+  "pt": "Se a sati se firma nele, com estados pacíficos que lhe são conformes, o jhāna do yogī lento torna-se propício à estabilidade (ṭhitibhāgiya)."
+ },
+ "930": {
+  "pt": "Se surgirem saññās e atenções livres de pensamento aplicado (vitakka), o jhāna do yogī diligente torna-se propício à distinção (visesabhāgiya).",
+  "why": "yogī kept as a Pāli term, like bhikkhu"
  },
  "933": {
   "pt": "visto que esta realização tem por perto o inimigo akusala e, pela grosseria do pensamento aplicado e sustentado, é fraca em seus fatores;",
   "why": "akusala policy"
+ },
+ "934": {
+  "pt": "assim, vendo essa desvantagem no primeiro jhāna, o yogī sábio reflete sobre o segundo jhāna como sendo mais pacífico.",
+  "why": "yogī kept as a Pāli term, like bhikkhu; yogī spelled with the macron throughout",
+  "en": "Thus, having seen the danger in the first jhāna, the wise yogī should contemplate the second jhāna as peaceful."
+ },
+ "937": {
+  "pt": "o movimento do pensamento aplicado (vitakka) apresenta-se ao yogī como grosseiro, enquanto a tríade restante de fatores apresenta-se a ele como verdadeiramente pacífica.",
+  "why": "yogī kept as a Pāli term, like bhikkhu; yogī spelled with the macron throughout",
+  "en": "Indeed, applied and sustained thought appear to the yogī as coarse, while his remaining three factors appear as peaceful."
+ },
+ "938": {
+  "pt": "Para o abandono dos fatores grosseiros e para a obtenção dos fatores pacíficos, o sinal para aquele yogī é exatamente o mesmo.",
+  "why": "yogī kept as a Pāli term, like bhikkhu; yogī spelled with the macron throughout",
+  "en": "Then, for that yogī, for the abandoning of the coarse factors and for the attainment of the peaceful factors, the sign is indeed the same."
  },
  "939": {
   "pt": "Repetindo mentalmente 'terra, terra', [pensa:] 'agora o segundo jhāna surgirá'.",
@@ -1873,8 +1993,9 @@
   "why": "EN garbled"
  },
  "940": {
-  "pt": "Então, interrompendo o bhavaṅga e tomando o kasiṇa de terra como objeto, na porta da mente do yogī,",
-  "why": "manodvāra"
+  "en": "Having cut off the life-continuum, and having made the earth-kasiṇa itself the object at the mind-door of the yogī.",
+  "why": "manodvāra; yogī spelled with the macron throughout",
+  "pt": "Então, interrompendo o bhavaṅga e tomando o kasiṇa de terra como objeto, na porta da mente do yogī,"
  },
  "942": {
   "pt": "No fim, um desses cittas de impulsão é o citta do segundo jhāna, da esfera da matéria sutil.",
@@ -1888,6 +2009,10 @@
   "en": "The jhāna, excellent in three ways and endowed with ten characteristics, is attained as the second by the bhikkhu through development.",
   "why": "bhikkhu"
  },
+ "946": {
+  "pt": "Tendo o yogī atento obtido um domínio bem treinado sobre o segundo jhāna alcançado, também de cinco maneiras,",
+  "why": "yogī kept as a Pāli term, like bhikkhu"
+ },
  "948": {
   "pt": "Por causa da pīti, há uma excitação do citta; e, por ser a pīti grosseira, esta realização é fraca em seus fatores.",
   "en": "Because of joy there is an elation of the mind; and since joy is coarse, this attainment is weak in its factors.",
@@ -1897,14 +2022,20 @@
   "pt": "atento e plenamente consciente, ao revisar os fatores do jhāna, a pīti se lhe apresenta como grosseira, e o prazer e os demais como pacíficos.",
   "why": "pīti"
  },
+ "952": {
+  "pt": "Para o abandono dos fatores grosseiros e para a obtenção dos fatores pacíficos, o sinal para aquele yogī é exatamente o mesmo.",
+  "why": "yogī kept as a Pāli term, like bhikkhu; yogī spelled with the macron throughout",
+  "en": "Then, for that yogī, for the abandoning of the coarse factors and for the attainment of the peaceful factors, the sign is indeed the same."
+ },
  "953": {
   "pt": "Repetindo mentalmente 'terra, terra', [pensa:] 'agora o terceiro jhāna surgirá'.",
   "en": "As he again attends with the mind, ‘earth, earth’, [thinking] ‘now the third jhāna will arise’,",
   "why": "EN garbled"
  },
  "954": {
-  "pt": "Então, interrompendo o bhavaṅga e tomando o kasiṇa de terra como objeto, na porta da mente do yogī,",
-  "why": "manodvāra"
+  "en": "Having cut off the life-continuum, and then having made that very earth-kasiṇa the object at the mind-door of the yogī,",
+  "why": "manodvāra; yogī spelled with the macron throughout",
+  "pt": "Então, interrompendo o bhavaṅga e tomando o kasiṇa de terra como objeto, na porta da mente do yogī,"
  },
  "956": {
   "pt": "No fim, um desses cittas de impulsão é o citta do terceiro jhāna, da esfera da matéria sutil.",
@@ -1928,16 +2059,19 @@
   "why": "citta policy; 'factor' singular"
  },
  "963": {
-  "pt": "Vendo assim o perigo no terceiro jhāna e vendo o quarto como pacífico, o yogī, com o citta,",
-  "why": "citta policy"
+  "en": "Thus, having seen the danger in the third jhāna again, and having seen the fourth [jhāna] as peaceful, the yogī with his mind...",
+  "why": "citta policy; yogī spelled with the macron throughout",
+  "pt": "Vendo assim o perigo no terceiro jhāna e vendo o quarto como pacífico, o yogī, com o citta,"
  },
  "968": {
-  "pt": "para o yogī que, repetidamente, assim atenta com a mente, este quarto jhāna surgirá.",
-  "why": "manasā = with the mind"
+  "pt": "para o yogī que, repetidamente, assim atenta mentalmente, este quarto jhāna surgirá.",
+  "why": "manasā = with the mind; manasā = mentalmente; yogī spelled with the macron throughout",
+  "en": "For the yogī who repeatedly attends with the mind thus, this fourth jhāna will then arise."
  },
  "969": {
-  "pt": "Tendo interrompido o bhavaṅga e tomando esse mesmo kasiṇa de terra como objeto, na porta da mente do yogī,",
-  "why": "manodvāra"
+  "en": "Then, having cut off the life-continuum, and in the same way having made that very earth-kasiṇa the object at the mind-door of the yogī,",
+  "why": "manodvāra; yogī spelled with the macron throughout",
+  "pt": "Tendo interrompido o bhavaṅga e tomando esse mesmo kasiṇa de terra como objeto, na porta da mente do yogī,"
  },
  "971": {
   "pt": "No fim, um desses cittas de impulsão é o citta do quarto jhāna, da esfera da matéria sutil.",
@@ -1951,6 +2085,10 @@
   "en": "Now I shall briefly expound the supreme method of their development, for the benefit of bhikkhus engaged in practice.",
   "why": "bhikkhu"
  },
+ "984": {
+  "pt": "Desapegado também daquela forma do kasiṇa, o yogī confiante deseja afastar-se dela, como alguém que foge ao ser atacado por um javali.",
+  "why": "yogī kept as a Pāli term, like bhikkhu"
+ },
  "986": {
   "pt": "reflete que este citta tem a matéria como objeto, está próximo da alegria (somanassa) e é grosseiro em comparação com a libertação pacífica.",
   "why": "gender"
@@ -1963,6 +2101,16 @@
   "pt": "Atentando mentalmente 'o espaço é infinito' ou apenas 'espaço', diz-se que ele 'remove' [o kasiṇa].",
   "en": "Attending with the mind, ‘space is infinite’ or just ‘space’, he is said to ‘remove’ [the kasiṇa].",
   "why": "wording"
+ },
+ "990": {
+  "pt": "Ao remover o kasiṇa, o yogī não o enrola nem o retira como se retira um bolo de uma assadeira.",
+  "why": "yogī kept as a Pāli term, like bhikkhu; yogī spelled with the macron throughout",
+  "en": "Indeed, when removing the kasiṇa, one does not roll it up; nor does that yogī lift it up, like a cake from a pan."
+ },
+ "994": {
+  "pt": "Ele cultiva e desenvolve aquele sinal repetidamente; para o yogī de citta pacífico que assim procede...",
+  "why": "yogī kept as a Pāli term, like bhikkhu; yogī spelled with the macron throughout",
+  "en": "One frequents and cultivates that sign again and again; and for that yogī with a peaceful mind who is doing so,"
  },
  "995": {
   "pt": "Nesse espaço ele alcança a absorção com o citta do primeiro imaterial; aqui também, na fase preliminar, há três ou quatro impulsões,",
@@ -1986,8 +2134,9 @@
   "why": "gender; santato = as peaceful"
  },
  "1002": {
-  "pt": "Enquanto o citta examina esse sinal, o citta do yogī torna-se concentrado pelo samādhi de acesso.",
-  "why": "gender"
+  "en": "And as the yogī's mind investigates that sign, it becomes concentrated by way of access concentration.",
+  "why": "gender; yogī spelled with the macron throughout",
+  "pt": "Enquanto o citta examina esse sinal, o citta do yogī torna-se concentrado pelo samādhi de acesso."
  },
  "1003": {
   "pt": "Ele cultiva e desenvolve esse sinal repetidamente; para quem assim procede, com o citta dotado de sati,",
@@ -2023,8 +2172,9 @@
   "why": "citta policy"
  },
  "1016": {
-  "pt": "o yogī alcança a absorção da consciência do terceiro imaterial; o método da absorção aqui é o já descrito.",
-  "why": "'dhamma imaterial' is not a term"
+  "en": "Then, for the yogī, the third formless consciousness attains absorption. The method for absorption here is just that which has been described.",
+  "why": "'dhamma imaterial' is not a term; yogī spelled with the macron throughout",
+  "pt": "o yogī alcança a absorção da consciência do terceiro imaterial; o método da absorção aqui é o já descrito."
  },
  "1017": {
   "pt": "Vendo, com o olho do segundo imaterial, a consciência que se estendeu ao espaço, e habitando [nisso] com 'não há nada, não há nada' etc.,",
@@ -2062,24 +2212,33 @@
   "why": "citta policy"
  },
  "1027": {
-  "pt": "o yogī alcança, sobre os quatro agregados que constituem o terceiro imaterial, a absorção da consciência do quarto imaterial.",
-  "why": "'dhamma imaterial'"
+  "en": "And with respect to the four aggregates reckoned as the third formless attainment, the fourth formless consciousness then attains absorption for the yogī.",
+  "why": "'dhamma imaterial'; yogī spelled with the macron throughout",
+  "pt": "o yogī alcança, sobre os quatro agregados que constituem o terceiro imaterial, a absorção da consciência do quarto imaterial."
  },
  "1032": {
-  "pt": "Pois, atentando a ela como pacífica, com a mente extremamente sutil, ele alcança o estado sublime, [semelhante à] ausência de percepção e fraco [nela].",
-  "why": "manasā = with the mind"
+  "pt": "Pois, atentando mentalmente a ela como pacífica, ele alcança o [estado] sublime, extremamente sutil, [quase] sem saññā e débil.",
+  "why": "manasā = with the mind; manasā = mentalmente; sukhumaṃ qualifies the attainment; saññā kept"
+ },
+ "1033": {
+  "pt": [
+   "Nem com saññā nem sem saññā — é pela saññā com a qual ele assim se torna;",
+   "mas não apenas a saññā é assim; na verdade..."
+  ],
+  "why": "saññā is never translated"
  },
  "1035": {
-  "pt": "Este sentido deve ser ensinado na explicação do quarto imaterial: por não cumprir a função de uma percepção nítida, esta",
-  "why": "'dhamma imaterial'"
+  "pt": "Este sentido deve ser ensinado na explicação do quarto imaterial: por não cumprir a função de uma saññā nítida, esta",
+  "why": "'dhamma imaterial'; saññā is never translated"
  },
  "1036": {
-  "pt": "é designada 'nem percepção', a que surge no quarto imaterial; ela não é capaz de cumprir a função de uma percepção nítida.",
-  "why": "'dhamma imaterial'"
+  "pt": "é designada 'nem-saññā', a que surge no quarto imaterial; ela não é capaz de cumprir a função de uma saññā nítida.",
+  "why": "'dhamma imaterial'; saññā is never translated; saññā is never translated"
  },
  "1037": {
-  "en": "Just as the fire element in lukewarm water cannot perform the function of burning, so that perception exists in subtle form, as a residue of formations; therefore that perception is called ‘not non-perception’.",
-  "why": "sukhodaka = lukewarm water"
+  "pt": "Assim como a função de queimar do elemento fogo na água morna; por restar apenas um resíduo de formações, ela existe de modo sutil; por isso, essa saññā é chamada de 'nem-não-saññā'.",
+  "why": "sukhodaka = lukewarm water; saññā is never translated",
+  "en": "Just as the fire element in lukewarm water cannot perform the function of burning, so that perception exists in subtle form, as a residue of formations; therefore that perception is called ‘not non-perception’."
  },
  "1042": {
   "pt": "O bhikkhu que conhece este método essencial das realizações dos jhānas materiais e imateriais, sendo hábil nessas realizações, supera e alcança a existência material e imaterial.",
@@ -2091,8 +2250,9 @@
   "why": "EN 'compose a further treatise' was wrong"
  },
  "1045": {
-  "pt": "Mesmo com apenas o quarto jhāna, quem tem maestria bem treinada e sati pode aplicar-se aos conhecimentos diretos.",
-  "why": "sati policy"
+  "en": "Even with just the fourth jhāna, for a mindful one who has well-practiced mastery, it is fitting for the yogī to apply himself to the direct knowledges.",
+  "why": "sati policy; yogī spelled with the macron throughout",
+  "pt": "Mesmo com apenas o quarto jhāna, quem tem maestria bem treinada e sati pode aplicar-se aos conhecimentos diretos."
  },
  "1046": {
   "pt": "O conhecimento direto é o adorno supremo dos bhikkhus que o possuem; é chamado sua proteção e sua arma.",
@@ -2103,6 +2263,10 @@
   "pt": "Quando os conhecimentos diretos são produzidos pelo bhikkhu dedicado à prática, o seu desenvolvimento do samādhi chega então à consumação.",
   "en": "When the direct knowledges have been produced by the bhikkhu devoted to practice, his development of concentration then reaches consummation.",
   "why": "bhikkhu"
+ },
+ "1048": {
+  "pt": "O olho divino, o ouvido divino, os poderes supranaturais, o conhecimento do citta alheio e o conhecimento das vidas passadas — estes seriam os cinco conhecimentos diretos.",
+  "why": "citta is never translated"
  },
  "1049": {
   "pt": "Quem deseja alcançar os conhecimentos diretos deve domar o citta por meio dos catorze modos, como a ordem direta dos kasiṇas etc.",
@@ -2117,8 +2281,9 @@
   "why": "gender"
  },
  "1054": {
-  "pt": "Tendo emergido, ele resolve novamente, com o citta de determinação; e esse yogī torna-se cem; este é o método para mil etc.",
-  "why": "citta policy"
+  "en": "Having emerged, one resolves again with a mind of resolution; indeed, that yogī becomes a hundred. This is the method for a thousand and so on.",
+  "why": "citta policy; yogī spelled with the macron throughout",
+  "pt": "Tendo emergido, ele resolve novamente, com o citta de determinação; e esse yogī torna-se cem; este é o método para mil etc."
  },
  "1056": {
   "pt": "Esse citta de determinação também tem o 'cem' como objeto, tal como o citta de absorção, descrito antes, que vem logo após a mudança de linhagem.",
@@ -2150,9 +2315,15 @@
   "pt": "O conhecimento conato com o citta de absorção: esse conhecimento os versados nas escrituras chamam 'ouvido divino'.",
   "why": "citta policy"
  },
+ "1065": {
+  "pt": "Fortalecendo esse conhecimento, aquele yogī, com o citta voltado para: 'Ouço o som contido neste intervalo'...",
+  "why": "cetasā: citta is never translated; yogī kept as a Pāli term, like bhikkhu; yogī spelled with the macron throughout",
+  "en": "That knowledge is to be made strong by that yogī with the thought: ‘I hear a sound that has entered this space.’"
+ },
  "1069": {
-  "en": "How then should the knowledge of others' minds be produced? This knowledge is achieved by means of the divine eye.",
-  "why": "dibbacakkhuvasena = by means of the divine eye"
+  "pt": "Como, então, deve ser produzido o conhecimento que penetra o citta alheio? Esse conhecimento é realizado por meio do olho divino.",
+  "why": "dibbacakkhuvasena = by means of the divine eye; cetopariya: citta is never translated",
+  "en": "How then should the knowledge of others' minds be produced? This knowledge is achieved by means of the divine eye."
  },
  "1071": {
   "pt": "Tendo visto [o sangue], o citta de outrem torna-se cognoscível para o bhikkhu; quando o citta está associado à alegria, o sangue é vermelho;",
@@ -2192,6 +2363,10 @@
   "pt": "Os cittas anteriores recebem os nomes de preparação etc.; o último, o citta de absorção, pertence à esfera da matéria sutil.",
   "en": "The earlier cittas bear the names 'preparation' and so on; the last, the absorption citta, belongs to the fine-material sphere.",
   "why": "citta is masculine; rūpāvacara term"
+ },
+ "1085": {
+  "pt": "O conhecimento associado a esse citta, e a sati associada a ele, é chamado de recordação das vidas passadas.",
+  "why": "citta is never translated; agreement with citta"
  },
  "1086": {
   "pt": "Pelo bhikkhu que deseja ver formas com o olho divino, o jhāna que tem um kasiṇa como objeto e serve de base para o conhecimento direto...",
@@ -2273,6 +2448,10 @@
   "en": "At the time of transforming the body by means of the mind, or the mind by means of the body, it has an internal object.",
   "why": "EN garbled"
  },
+ "1119": {
+  "pt": "Como, então, ocorre o conhecimento que penetra os cittas alheios nas oito divisões de objetos, tais como o limitado, etc.?",
+  "why": "cetopariya: citta is never translated"
+ },
  "1120": {
   "pt": "Tem um objeto limitado ao conhecer os [cittas] limitados; mas, ao conhecer os médios, seu domínio é o sublime.",
   "en": "It has a limited object when knowing limited [cittas]; but when knowing the middling ones, it has the exalted as its range.",
@@ -2293,6 +2472,10 @@
  "1127": {
   "en": "the experts in continuity call the continuity-present; the last, delimited by a single existence, is called the period-present.",
   "why": "sentence continues from 1126; addhā = period, as in PT"
+ },
+ "1128": {
+  "pt": "Alguns aqui dizem que a tríade do presente momentâneo, etc., é o objeto do conhecimento que penetra o citta alheio.",
+  "why": "cetopariya: citta is never translated"
  },
  "1129": {
   "en": "And just as, when a handful of flowers is thrown into the sky, one stalk inevitably strikes another stalk,",
@@ -2378,6 +2561,10 @@
   "en": "When one knows, 'what will be reborn in the sense sphere', it has a limited object; [and knowing] what will be reborn in the future in the fine-material and immaterial spheres...",
   "why": "EN 'is a limited object'; nibbattissati = will be reborn"
  },
+ "1159": {
+  "pt": "Este conhecimento tem exclusivamente o futuro como domínio; embora o conhecimento que penetra o citta alheio também tenha o futuro como domínio...",
+  "why": "cetopariya: citta is never translated"
+ },
  "1163": {
   "pt": "Ao compreender o nome e a linhagem de qualquer pessoa no futuro, assim como no conhecimento das vidas passadas, seu domínio é não classificável.",
   "en": "In knowing the name and clan of anyone in the future, as with the knowledge of past lives, it has a non-classifiable range.",
@@ -2440,8 +2627,9 @@
   "why": "one sentence 1192–1194"
  },
  "1194": {
-  "en": "it should be developed by the bhikkhu endowed with that wisdom, fearful of birth and the rest, longing for the end of becoming.",
-  "why": "bhikkhu policy; bhavābhāva = end of becoming"
+  "pt": "ela deve ser desenvolvida pelo bhikkhu que é dotado de paññā, que teme o nascimento e o restante, e que deseja o fim do devir.",
+  "why": "bhikkhu policy; bhavābhāva = end of becoming; 'sofrimentos' added; jananādito = birth and the rest",
+  "en": "it should be developed by the bhikkhu endowed with that wisdom, fearful of birth and the rest, longing for the end of becoming."
  },
  "1199": {
   "en": "Whatever mind-born thing has the characteristic of perceiving, gathering all of that together, it is called the aggregate of perception.",
@@ -2516,19 +2704,470 @@
   "why": "dhammā, not 'fatores'"
  },
  "1241": {
-  "pt": "E também a dúvida de seis tipos declarada sobre o presente — todas elas, sem exceção, são abandonadas pelo yogī.",
-  "why": "yogī term"
+  "en": "...and the sixfold doubt described concerning the present time—all this is abandoned without remainder by the yogī.",
+  "why": "yogī term; yogī spelled with the macron throughout",
+  "pt": "E também a dúvida de seis tipos declarada sobre o presente — todas elas, sem exceção, são abandonadas pelo yogī."
  },
  "1246": {
   "pt": "[Tudo] ocorre unicamente pela relação entre causa e fruto; ele contempla corretamente: 'há apenas nome-e-forma'.",
   "why": "typo 'O ocorre'"
  },
+ "1253": {
+  "pt": "Tendo compreendido isso diretamente, o bhikkhu, discípulo do Buda, penetra na condição profunda, sutil e vazia.",
+  "why": "PT convention 'Buda'"
+ },
  "1258": {
-  "pt": "Não há aqui deva ou Brahmā que seja o criador do saṃsāra; apenas dhammas puros fluem adiante, condicionados pelo conjunto de causas.'",
-  "why": "deva policy; Brahmā spelling"
+  "en": "Here there is no deva or Brahmā who is the maker of saṃsāra. Bare phenomena proceed, conditioned by their constituent causes.”",
+  "why": "deva policy; Brahmā spelling; deva kept, as in PT",
+  "pt": "Não há aqui deva ou Brahmā que seja o criador do saṃsāra; apenas dhammas puros fluem adiante, condicionados pelo conjunto de causas.'"
  },
  "1260": {
   "en": "is declared to be the knowledge called the overcoming of doubt; it is also called 'knowledge of the stability of dhammas', 'knowledge as it really is', and 'right seeing'.",
   "why": "EN merged three alternative names into one"
+ },
+ "1261": {
+  "pt": "Aquele que é dotado deste conhecimento no ensinamento do Buda torna-se verdadeiramente estabelecido, sendo um sotāpanna menor.",
+  "why": "PT convention 'Buda'"
+ },
+ "1263": {
+  "en": "By one who wishes to attain that knowledge of path and not-path, the practice should be undertaken by comprehension by groups.",
+  "why": "EN 'mere comprehension'"
+ },
+ "1264": {
+  "pt": "A produção de um dhamma presente é considerada o seu surgimento (udaya); a sua alteração é declarada o seu desaparecimento (vaya).",
+  "why": "nibbatti = produção; PT was tautological"
+ },
+ "1265": {
+  "pt": "Também a contemplação é ensinada como conhecimento por Aquele de conhecimento excelente. E assim compreende o jovem yogāvacara:",
+  "why": "varañāṇena = by the One of excellent knowledge"
+ },
+ "1269": {
+  "en": "Having thus briefly given attention to rise and fall, then, by way of the detailed analysis of that same knowledge,",
+  "why": "EN made the author the subject ('I will now proceed')"
+ },
+ "1270": {
+  "en": "by the method beginning 'With the arising of ignorance there is the arising of form', in seeing the rise and fall of each single aggregate,",
+  "why": "continues 1269"
+ },
+ "1271": {
+  "en": "taking ten for each, fifty characteristics are stated; by way of these too he contemplates dhammas.",
+  "why": "continues 1270"
+ },
+ "1275": {
+  "en": "Like a plantain tree, a dream, a firebrand-wheel, and a magical illusion, these appear to the yogī as being essenceless and pithless.",
+  "why": "yogī term; māyā = magic illusion; yogī spelled with the macron throughout",
+  "pt": "Como uma bananeira, um sonho, um tição girado em roda, uma ilusão de mágico, estes aparecem ao yogī como sem essência e sem cerne."
+ },
+ "1276": {
+  "pt": "Assim, com isso, [o conhecimento] que se estabelece tendo penetrado a visão do surgimento e desaparecimento e as cinquenta características...",
+  "en": "Thus by this much, [the knowledge] that stands, having penetrated the seeing of rise and fall and the fifty characteristics...",
+  "why": "ṭhitaṃ qualifies the knowledge of 1277"
+ },
+ "1277": {
+  "pt": "...é por ele alcançado como o primeiro conhecimento, ainda tenro; com essa obtenção, o yogī torna-se um 'iniciante na visão profunda' (āraddhavipassaka).",
+  "en": "...is attained by him as the first, still tender knowledge; with its attainment the yogī becomes one who has begun insight.",
+  "why": "taruṇa = tenro; continues 1276"
+ },
+ "1278": {
+  "pt": "Durante esta visão profunda ainda tenra, surgem para o yogī que pratica a visão profunda estas dez imperfeições.",
+  "en": "During this insight, while it is still tender, these ten imperfections arise for the yogī who practises insight.",
+  "why": "'karuṇāya' read as taruṇāya (tender insight), as in the Visuddhimagga parallel; 'compassion' does not fit"
+ },
+ "1279": {
+  "pt": "Brilho, pīti, tranquilidade, conhecimento, fé, sati, felicidade, equanimidade, energia e apego: estas são as dez imperfeições.",
+  "why": "sati is never translated; agreement; obhāsa = 'brilho' as in 1282"
+ },
+ "1280": {
+  "pt": "Para quem alcançou a penetração, como o sotāpanna e os demais, e também para quem pratica incorretamente, as imperfeições não surgem.",
+  "why": "sotāpanna kept as in 1261"
+ },
+ "1281": {
+  "en": "Indeed, they are said to arise only for a bhikkhu who practises rightly, devoted to the practice, always developing insight.",
+  "why": "bhikkhu policy"
+ },
+ "1282": {
+  "en": "The illumination of insight is called 'illumination'. When it has arisen, that bhikkhu who practises meditation...",
+  "why": "bhikkhu policy"
+ },
+ "1283": {
+  "en": "...grasps: 'I have attained the path, I have attained the fruit'; he takes what is not the path to be the path. And for him who grasps thus,",
+  "why": "EN word order garbled"
+ },
+ "1284": {
+  "en": "the course of insight is said to have been abandoned; that bhikkhu sits relishing the illumination itself.",
+  "why": "okkantā = stepped out of (the course), not 'embarked upon'"
+ },
+ "1286": {
+  "en": "Tranquility from insight is called 'tranquility,' for the yogī's body and mind indeed become tranquil.",
+  "why": "yogī term; yogī spelled with the macron throughout",
+  "pt": "A tranquilidade da visão profunda é chamada de 'tranquilidade'. Pois o corpo e o citta do yogī tornam-se de fato tranquilos."
+ },
+ "1287": {
+  "pt": "Eles se tornam leves, maleáveis e adaptáveis. Com o citta amparado pela tranquilidade e pelos demais [fatores], aquele bhikkhu...",
+  "en": "For they become light, pliant and wieldy. With his mind supported by tranquillity and the other states, that bhikkhu...",
+  "why": "mānasa = citta; bhikkhu policy"
+ },
+ "1288": {
+  "en": "...experiences a non-human, unsurpassed delight, with reference to which these verses were spoken by the Great Seer:",
+  "why": "continues 1287"
+ },
+ "1289": {
+  "en": "‘For the bhikkhu who has entered an empty dwelling, whose mind is peaceful, there is a delight beyond the human as he rightly sees the Dhamma with insight.",
+  "why": "bhikkhu policy"
+ },
+ "1290": {
+  "pt": "Sempre que ele contempla o surgimento e o desaparecimento dos agregados, obtém pīti e alegria; para os que compreendem, isso é o Imortal.'",
+  "why": "pīti is never translated"
+ },
+ "1291": {
+  "en": "The imperfections beginning with knowledge are to be understood here in the manner described. These ten imperfections are certainly to be avoided by the yogī.",
+  "why": "yogī term; yogī spelled with the macron throughout",
+  "pt": "As imperfeições que começam com o conhecimento devem ser compreendidas aqui da maneira descrita. Essas dez imperfeições devem ser evitadas pelo yogī."
+ },
+ "1293": {
+  "pt": "Para quem adverte a cada um deles, o desenvolvimento declina; e o homem de pouco aprendizado percebe um ser onde não há ser.",
+  "en": "For one who adverts to each of these, his development declines; and the man of little learning perceives a being where there is no being.",
+  "why": "EN inverted subject and predicate"
+ },
+ "1295": {
+  "pt": "...define com o citta o caminho e o que não é o caminho. E para esse yogī, [que sabe] 'este é o caminho, este não é o caminho'...",
+  "en": "With his mind he defines the path and the not-path. And for that yogī, [knowing] 'this is the path, this is not the path',",
+  "why": "yogī term; EN invented 'the thought arises'"
+ },
+ "1296": {
+  "pt": "...este conhecimento estabelecido, tendo discernido o caminho e o que não é o caminho, é ensinado por Aquele de Amplo Conhecimento como 'o conhecimento do que é o caminho e do que não é o caminho'.",
+  "en": "this knowledge, established by having discerned the path and the not-path, is taught by the One of vast knowledge as 'the knowledge of path and not-path'.",
+  "why": "bhūriñāṇa = vast knowledge"
+ },
+ "1297": {
+  "pt": "Peritos no conhecimento e visão do que é o caminho e do que não é o caminho, conhecedores do essencial e do inessencial, concentrados e firmes, os Budas e os discípulos dos Budas, os mestres, chamam isso de 'conhecimento e visão do que é o caminho e do que não é o caminho'.",
+  "why": "'purificação pelo' is not in the Pāli"
+ },
+ "1298": {
+  "en": "Insight brought to its peak by way of the eight knowledges is called, with the ninth, the knowledge and vision of the way.",
+  "why": "navamaṃ is included in the name, not the subject"
+ },
+ "1299": {
+  "pt": "Aqui, os oito conhecimentos devem ser compreendidos pelo sábio [a saber]: o conhecimento livre das imperfeições e muito claro",
+  "en": "Here the eight knowledges should be understood by the wise [as follows]: the very clear knowledge, freed from the imperfections,",
+  "why": "the clear knowledge is the first of the eight, named in 1300"
+ },
+ "1300": {
+  "pt": "do surgimento e desaparecimento; o da dissolução, o do temível, o do perigo; o conhecimento da contemplação do desencanto e o conhecimento do desejo de libertação;",
+  "en": "of rise and fall; those of dissolution, of fearfulness and of danger; the knowledge of contemplation of disenchantment, and the knowledge of desire for deliverance;",
+  "why": "continues 1299"
+ },
+ "1305": {
+  "en": "contemplating formations as impermanent, suffering, and non-self, for that yogī, by the power of the eight knowledges,",
+  "why": "dukkha is never translated; anattā is not 'impessoais'; yogī term; yogī spelled with the macron throughout",
+  "pt": "contemplando as formações como impermanentes, dukkha e não-eu, para o yogī, por meio desses oito conhecimentos,"
+ },
+ "1307": {
+  "en": "For the yogī who cultivates that knowledge of equanimity towards formations, now indeed the path will arise for him.",
+  "why": "yogī term; yogī spelled with the macron throughout",
+  "pt": "Para o yogī que cultiva esse conhecimento de equanimidade em relação às formações, agora o caminho surgirá para ele."
+ },
+ "1308": {
+  "pt": "Tendo compreendido as formações como impermanentes ou dukkha, a equanimidade em relação às formações desce novamente ao bhavaṅga.",
+  "en": "Having comprehended formations as impermanent or suffering, equanimity about formations again descends into the life-continuum.",
+  "why": "typo 'shavaṅga'; dukkha policy"
+ },
+ "1309": {
+  "pt": "Imediatamente após o bhavaṅga, do modo como ocorre a equanimidade em relação às formações, tomando as formações como objeto por meio da impermanência e assim por diante,",
+  "why": "typo 'shavaṅga'"
+ },
+ "1310": {
+  "pt": "fazendo delas o objeto na porta da mente, surge então a advertência, que faz o bhavaṅga se voltar; e imediatamente após ela ter surgido,",
+  "why": "typo 'shavaṅga'; porta da mente"
+ },
+ "1312": {
+  "pt": "Imediatamente após esse, surge de novo um outro, a segunda impulsão, com as formações como objeto; este é conhecido como 'acesso' (upacāra).",
+  "why": "agreement"
+ },
+ "1313": {
+  "pt": "Imediatamente após esse, surge o terceiro citta de impulsão, tendo igualmente as formações como objeto, designado como 'conformidade' (anuloma).",
+  "why": "citta is masculine"
+ },
+ "1315": {
+  "pt": "por isso mesmo ele é chamado de 'conhecimento de conformidade com a verdade'. Pois este conhecimento de conformidade com a verdade foi declarado pelo Grande Sábio",
+  "why": "agreement"
+ },
+ "1319": {
+  "en": "From here on, for the bhikkhu, the change-of-lineage citta arises. Because it stands in the place of adverting for the path citta,",
+  "why": "EN misread āvajjaniyaṭhānattā"
+ },
+ "1320": {
+  "pt": "ele nunca pertence ao conhecimento e visão do caminho da prática, nem tampouco à purificação pelo conhecimento e visão.",
+  "en": "it never belongs either to the knowledge and vision of the way, or to the purification by knowledge and vision.",
+  "why": "agreement"
+ },
+ "1322": {
+  "en": "Because it occurs having overcome the worldling's lineage — and Nibbāna is called the 'lineage' — it is therefore change-of-lineage.",
+  "why": "'noble' is not in the Pāli"
+ },
+ "1325": {
+  "pt": "Pois, ao produzir a visão profunda vigorosa e afiada que culmina na conformidade, tudo isso já foi realizado pelo yogī.",
+  "en": "For by the yogī producing the keen, sharp insight that ends in conformity, all that has indeed been done.",
+  "why": "yogī term; anulomāvasāna = ending in conformity"
+ },
+ "1327": {
+  "pt": "...tomando-o como seu domínio; sendo, quanto ao objeto Nibbāna, a primeira advertência e a primeira inclinação,",
+  "en": "making that its range; being, with regard to Nibbāna as object, the first adverting and the first turning towards it,",
+  "why": "these describe change-of-lineage (1329), not a separate adverting"
+ },
+ "1328": {
+  "pt": "e cumprindo então a sua função de condição para o caminho por meio das seis condições, como a de proximidade e as demais,",
+  "why": "PT 'condição de causa'"
+ },
+ "1330": {
+  "pt": "Por meio de uma única advertência, em um único processo, há diversidade de objetos entre os cittas de conformidade e de mudança de linhagem.",
+  "why": "'mentes' for cetas"
+ },
+ "1331": {
+  "pt": "Permanecendo no lugar da advertência, embora não seja ele próprio advertência, como que dando esse sinal (saññā) ao caminho, ele cessa.",
+  "en": "Standing in the place of adverting, though it is not itself an adverting, it ceases as if giving that signal to the path.",
+  "why": "saññā here = signal; EN 'not adverting to it'"
+ },
+ "1333": {
+  "pt": "Pois este caminho surge destruindo a cobiça, o ódio e a ilusão, nunca antes penetrados.",
+  "en": "For this path arises destroying greed, hatred and delusion, which were never pierced before.",
+  "why": "anibbiddhapubbaṃ qualifies greed etc., not the path"
+ },
+ "1334": {
+  "pt": "Este caminho não apenas realiza a destruição dos defeitos, mas também fecha as portas dos estados de privação (apāya).",
+  "why": "apāyadvārāni = doors to the states of loss"
+ },
+ "1337": {
+  "pt": "Ele conduz ao estado de filho legítimo do Buda e produz muitos benefícios para o yogī.",
+  "en": "It leads to the state of a true-born son of the Buddha and produces numerous benefits for the yogī.",
+  "why": "subject is the path; 'método/guide' misread"
+ },
+ "1339": {
+  "pt": "Imediatamente após ele, surgem dois ou três cittas de fruição como seus resultantes, e nenhum outro surge depois disso.",
+  "why": "citta is masculine"
+ },
+ "1340": {
+  "pt": "Alguns dizem: 'um, dois, três ou quatro'; mas isso não deve ser aceito, pois eles o dizem sem saber.",
+  "why": "citta is masculine"
+ },
+ "1342": {
+  "pt": "[Se] o citta do caminho é o quarto, há então três fruições; [se] há três conformidades, o quarto é a mudança de linhagem,",
+  "why": "'caso contrário' is not in the Pāli; two cases"
+ },
+ "1343": {
+  "pt": "e o quinto é o citta do caminho, e depois dele há duas fruições; pois o processo de uma única advertência tem no máximo sete cittas [de impulsão].",
+  "why": "sattacittaparamā = at most seven cittas"
+ },
+ "1344": {
+  "pt": "Com isso, ele é chamado de sotāpanna. Ao término da fruição, ocorre a descida ao bhavaṅga.",
+  "why": "ettāvatā = by this much; bhavaṅga kept"
+ },
+ "1345": {
+  "pt": "Então, interrompendo o bhavaṅga, com o propósito de revisar o caminho, surge na porta da mente o citta de advertência.",
+  "why": "porta da mente; mano = citta"
+ },
+ "1346": {
+  "pt": "Cessado este, surgem em sequência sete impulsões, designadas como a revisão do caminho.",
+  "why": "agreement"
+ },
+ "1348": {
+  "pt": "O caminho, a fruição, as kilesas abandonadas, as kilesas restantes e o Nibbāna: estes cinco são os campos da revisão.",
+  "why": "kilesa is never translated"
+ },
+ "1350": {
+  "pt": "Ele investiga novamente com o conhecimento aquele domínio das formações, conhecido como os cinco agregados, como impermanente, dukkha e não-eu.",
+  "why": "dukkha policy; anattā is not 'impessoal'"
+ },
+ "1355": {
+  "pt": "Com isso, ele é chamado de 'uma-vez-retornante'; voltando a este mundo apenas mais uma vez, ele porá fim [ao dukkha].",
+  "why": "ettāvatā = by this much"
+ },
+ "1358": {
+  "pt": "Ele investiga novamente com o conhecimento aquele domínio das formações, conhecido como os cinco agregados, como impermanente, dukkha e não-eu.",
+  "why": "dukkha policy; anattā is not 'impessoal'"
+ },
+ "1359": {
+  "en": "Then he immediately enters upon the course of insight; and for one practising thus, according to the method stated before,",
+  "why": "tāvade = immediately"
+ },
+ "1363": {
+  "pt": "Com isso, ele é chamado de 'não-retornante'; ele alcança o parinibbāna ali mesmo, pela sua natureza de não mais retornar.",
+  "why": "ettāvatā = by this much"
+ },
+ "1365": {
+  "pt": "o sábio e prudente inicia o esforço para a obtenção do quarto estágio e para o abandono do apego à forma e dos demais [grilhões].",
+  "why": "'santidade' and 'existência sutil' are not in the Pāli"
+ },
+ "1366": {
+  "en": "In the same way, by way of impermanence and so on, he turns over the formations with knowledge, and likewise comprehends them.",
+  "why": "ñāṇa = knowledge"
+ },
+ "1367": {
+  "en": "Then he immediately enters upon the course of insight; and for one practising thus, according to the method stated before,",
+  "why": "tāvade = immediately"
+ },
+ "1371": {
+  "pt": "Com isso, ele é chamado de Arahant, a oitava pessoa nobre, o grande cujos influxos (āsava) foram destruídos.",
+  "why": "khīṇāsava = āsavas destroyed, not kilesas"
+ },
+ "1372": {
+  "en": "He has reached the true goal, the sage whose fetters are destroyed; for the world with its devas he is the unsurpassed one worthy of offerings.",
+  "why": "deva policy"
+ },
+ "1373": {
+  "pt": "Até aqui, todas as quatro purificações pelo conhecimento e visão foram expostas de forma concisa para o benefício dos bhikkhus.",
+  "why": "bhikkhu policy"
+ },
+ "1375": {
+  "pt": "A partir de agora, farei a exposição de quais dhammas devem ser abandonados por qual destes [conhecimentos].",
+  "why": "dhammā kept; capitalisation"
+ },
+ "1376": {
+  "pt": "E, por qualquer desses conhecimentos que seja, qualquer dhamma que chegue à destruição — esse dhamma, completamente, por esse mesmo conhecimento, foi assim bem demonstrado por mim.",
+  "why": "PT garbled"
+ },
+ "1379": {
+  "pt": "Estas funções — a compreensão plena e as demais —, [realizadas] em um único momento, devem ser conhecidas pelo sábio de acordo com a sua natureza própria.",
+  "en": "These functions — full understanding and the rest — [performed] in a single moment, should be understood by the wise according to their intrinsic nature.",
+  "why": "EN said 'over many moments', the opposite of ekakkhaṇe"
+ },
+ "1380": {
+  "pt": "Pois, assim como no mundo uma lâmpada realiza quatro funções simultaneamente, num único momento,",
+  "en": "For just as in the world a lamp performs four functions simultaneously, in a single moment,",
+  "why": "punctuation garbled"
+ },
+ "1382": {
+  "pt": "Da mesma forma, também esse conhecimento do caminho realiza as quatro funções simultaneamente, num único momento.",
+  "why": "punctuation garbled"
+ },
+ "1383": {
+  "pt": "Pela penetração por compreensão plena, ele penetra o dukkha; pela penetração por abandono, do mesmo modo, a origem.",
+  "why": "abhisamaya = penetração"
+ },
+ "1384": {
+  "pt": "Pelo próprio modo do desenvolvimento, ele penetra o caminho; pela própria ação de tomá-la como objeto, ele realiza a cessação.",
+  "why": "abhisameti = penetra"
+ },
+ "1385": {
+  "pt": "Assim como o sol, ao nascer, realiza aqui quatro funções simultaneamente, num único momento:",
+  "en": "Just as the rising sun performs four functions here simultaneously, in a single moment:",
+  "why": "punctuation garbled"
+ },
+ "1387": {
+  "pt": "E assim como um grande navio realiza quatro funções simultaneamente, num único momento:",
+  "en": "And just as a great ship performs four functions simultaneously, in a single moment:",
+  "why": "punctuation garbled"
+ },
+ "1390": {
+  "pt": "Assim como corta aquela correnteza, da mesma forma abandona a taṇhā; assim como carrega aquela mercadoria, [assim,] pela [condição] sahajāta e as demais,",
+  "why": "sahajāta is never translated"
+ },
+ "1391": {
+  "pt": "do mesmo modo, por ser condição, diz-se que desenvolve o caminho; e assim como [alcança] a outra margem, assim a cessação se torna o seu objeto.",
+  "why": "continues 1390"
+ },
+ "1393": {
+  "pt": "Pois que homem sábio no mundo não desenvolveria, com paññā, esse desenvolvimento que traz a felicidade supramundana?",
+  "why": "word order garbled"
+ },
+ "1394": {
+  "pt": "Quem, tendo conhecido este desenvolvimento benéfico, vai à floresta — benéfica e associada à felicidade —, tendo dissipado a suprema escuridão do citta, alcança o estado livre de conflito e de agitação.",
+  "en": "Whoever, having known this beneficial development, goes to the forest, beneficial and joined with happiness, having dispelled the mind's utmost darkness, reaches the state free from strife and trembling.",
+  "why": "hita = benéfico, not kusala; aviggahakampa = free of strife and trembling"
+ },
+ "1395": {
+  "pt": "Por força de quais dhammas condicionantes existem estes dhammas condicionados — esses dhammas e essas condições eu mostrarei a partir de agora.",
+  "why": "dhammā kept"
+ },
+ "1396": {
+  "pt": "De sete maneiras a matéria é condição para a matéria; de onze maneiras é condição para os dhammas mentais; mas, para o [grupo] misto, de nenhuma maneira.",
+  "why": "stray capitals from line breaks"
+ },
+ "1397": {
+  "pt": "De vinte e uma maneiras o mental é condição para si mesmo; de quinze maneiras, para a matéria; e, para ambos, de treze maneiras.",
+  "why": "stray capitals"
+ },
+ "1398": {
+  "pt": "Ambos são condições para o dhamma material de quatro maneiras; de seis maneiras, para o dhamma mental; mas, para o misto, de nenhuma maneira.",
+  "why": "stray capitals"
+ },
+ "1399": {
+  "pt": "Aqui, quinze condições pertencem apenas ao presente; cinco, apenas ao passado; uma é mostrada como pertencente a dois tempos; e três pertencem aos três tempos e também estão livres do tempo.",
+  "en": "Herein, fifteen conditions are present only; five are past only; one is shown as pertaining to two times; and three pertain to the three times and are also free from time.",
+  "why": "'vinte e quatro condições são mostradas' is not in the Pāli; stray capitals"
+ },
+ "1400": {
+  "pt": "Este Abhidhammāvatāra, excelente e extremamente profundo, deve ser ouvido pelo bhikkhu que deseja um entendimento sutil.",
+  "en": "This Abhidhammāvatāra, excellent and supremely deep, should be heard by the bhikkhu who desires subtle understanding.",
+  "why": "bhikkhu policy; sotabbo = to be heard; stray capitals"
+ },
+ "1401": {
+  "pt": "Este [tratado], que desperta a reflexão e o entendimento dos de bom entendimento, que destrói a dúvida e a confusão, que dissipa a grande escuridão do entendimento dos de má compreensão, é por mim considerado aquele que ilumina os de entendimento aguçado.",
+  "en": "This [treatise] awakens the reflection and understanding of the well-minded, destroys doubt and confusion, dispels the great darkness in the minds of the wrong-minded, and is held by me to bring light to the keen-minded.",
+  "why": "mati = understanding of persons; stray capitals"
+ },
+ "1402": {
+  "pt": "Como foi estimado pelo sábio de nome Sumati, e por [seu] pedido respeitoso e honra, por isso foi composto por mim este desenvolvimento, que sempre traz contentamento e esclarece o que é benéfico.",
+  "en": "Since it was esteemed by the wise one named Sumati, and out of respect for his request and honour, therefore this development was composed by me, ever giving delight and clarifying what is beneficial.",
+  "why": "hita = benéfico, not kusala; stray capitals"
+ },
+ "1403": {
+  "pt": "Se, aqui, quanto ao significado, ao texto ou à lógica, se vir qualquer coisa inadequada ou contraditória,",
+  "en": "If anything at all is seen here that is improper or contradictory, in meaning, in text or in reasoning,",
+  "why": "stray capitals"
+ },
+ "1404": {
+  "pt": "tendo examinado o que vem antes e depois e investigado repetidamente, deve ser acolhido pelo sábio, e não tomado como erro.",
+  "en": "having examined what comes before and after and investigated it again and again, the wise should accept it, not take it as a fault.",
+  "why": "saṅgahetabbaṃ = to be accepted; na dosato = not as a fault"
+ },
+ "1405": {
+  "pt": "Pois os modos de expressão são de três tipos, e seus cursos também de dois tipos; portanto, o homem sábio deve compreender [isso] após exame cuidadoso.",
+  "en": "For the ways of expression are threefold, and their courses twofold; therefore the discerning one should understand [it] after careful examination.",
+  "why": "byappatha = ways of speech; stray capitals"
+ },
+ "1406": {
+  "pt": "Não misturado com as doutrinas de outras escolas e sem confusão, baseia-se na tradição de recitação dos residentes do Mahāvihāra.",
+  "why": "nikāya = escolas, not 'seitas'; stray capitals"
+ },
+ "1407": {
+  "pt": "Visto que o significado foi exposto com sílabas doces, aquele que deseja o próprio bem deve ter apreço por esta obra.",
+  "why": "akkhara = syllables; stray capitals"
+ },
+ "1408": {
+  "pt": "Desejando a permanência do verdadeiro Dhamma, pelo mérito que alcancei ao realizar esta obra, que todos os seres vivos alcancem a felicidade.",
+  "why": "stray capitals"
+ },
+ "1409": {
+  "pt": "E assim como esta obra, livre de obstáculos, alcançou o sucesso, que também as boas aspirações dos seres vivos alcancem o sucesso.",
+  "why": "stray capitals; 'planejado' not in the Pāli"
+ },
+ "1410": {
+  "pt": "Repleta de multidões de homens e mulheres, cheia de famílias de linhagem pura, próspera, dotada de todas as qualidades, com águas frias e muito límpidas,",
+  "why": "asaṃkiṇṇakula = families of unmixed lineage; stray capitals"
+ },
+ "1411": {
+  "pt": "cheia de várias joias, apinhada de diversos mercados, na bela cidade portuária de Kāverapaṭṭana, adornada com vários parques,",
+  "why": "spelling Kāvera-; ārāma = parks; stray capitals"
+ },
+ "1412": {
+  "pt": "adornado com palácios semelhantes ao pico do Kelāsa, construído por Kaṇhadāsa, belo de se ver e encantador,",
+  "why": "agrees with vihāra (1413); stray capitals"
+ },
+ "1413": {
+  "pt": "no mosteiro de belas muralhas e portais de várias formas; lá, no palácio oriental, onde eu sempre residia,",
+  "why": "stray capitals"
+ },
+ "1414": {
+  "pt": "este [trabalho] foi bem composto a pedido do virtuoso e sábio Sumati, homem de bem, adornado com as virtudes da moralidade e outras, gentil e sem aspereza.",
+  "why": "stray capitals"
+ },
+ "1415": {
+  "pt": "Que os devas façam chover no tempo devido, que as nuvens de chuva derramem a chuva; que os governantes da terra protejam toda a terra de acordo com o Dhamma.",
+  "why": "devā omitted"
+ },
+ "1416": {
+  "pt": "Enquanto o Himalaia, a mais excelente das montanhas, permanecer no mundo, que assim permaneça o verdadeiro Dhamma do Mestre, o Rei do Dhamma.",
+  "why": "stray capitals"
  }
 }

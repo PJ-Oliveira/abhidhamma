@@ -1,5 +1,5 @@
 {
-  "_comment": "Hand-reviewed glosses by dictionary lemma, used instead of the dictionary sense when the dictionary sense is a poor fit for the Abhidhammāvatāra's terminology.",
+  "_comment": "Hand-reviewed glosses by dictionary lemma, used instead of the dictionary sense when the dictionary sense is a poor fit for the Abhidhammāvatāra's terminology. \"_words\" holds corrections by surface form (null = never a hint), checked before the lemma.",
   "nāma": {
     "en": "mentality (nāma)",
     "pt": "mentalidade",
@@ -86,7 +86,7 @@
     "es": "proceso (cognitivo)"
   },
   "yoni": {
-    "en": "realm of birth",
+    "en": "mode of generation",
     "pt": "modo de nascimento",
     "es": "modo de nacimiento"
   },
@@ -94,5 +94,616 @@
     "en": "change-of-lineage",
     "pt": "mudança de linhagem",
     "es": "cambio de linaje"
+  },
+  "gocara": {
+    "en": "range, domain",
+    "pt": "domínio, campo de objetos",
+    "es": "dominio, campo de objetos"
+  },
+  "magga": {
+    "en": "path",
+    "pt": "caminho",
+    "es": "sendero"
+  },
+  "hetu": {
+    "en": "cause, root (hetu)",
+    "pt": "causa, raiz (hetu)",
+    "es": "causa, raíz (hetu)"
+  },
+  "paccaya": {
+    "en": "condition",
+    "pt": "condição",
+    "es": "condición"
+  },
+  "phala": {
+    "en": "fruit",
+    "pt": "fruto",
+    "es": "fruto"
+  },
+  "kamma": {
+    "en": "kamma (action)",
+    "pt": "kamma (ação)",
+    "es": "kamma (acción)"
+  },
+  "vipassanā": {
+    "en": "insight (vipassanā)",
+    "pt": "visão profunda (vipassanā)",
+    "es": "visión profunda (vipassanā)"
+  },
+  "rūpa": {
+    "en": "form, matter",
+    "pt": "forma, matéria",
+    "es": "forma, materia"
+  },
+  "nibbāna": {
+    "en": "Nibbāna (extinguishing)",
+    "pt": "Nibbāna (extinção)",
+    "es": "Nibbāna (extinción)"
+  },
+  "ṭhita": {
+    "en": "established, standing",
+    "pt": "estabelecido, situado",
+    "es": "establecido, situado"
+  },
+  "manakkāra": {
+    "en": "attention (manasikāra)",
+    "pt": "atenção (manasikāra)",
+    "es": "atención (manasikāra)"
+  },
+  "vana": {
+    "en": "forest",
+    "pt": "floresta",
+    "es": "bosque"
+  },
+  "santa": {
+    "en": "peaceful",
+    "pt": "pacífico",
+    "es": "pacífico"
+  },
+  "dhīra": {
+    "en": "wise, steadfast",
+    "pt": "sábio, firme",
+    "es": "sabio, firme"
+  },
+  "gantha": {
+    "en": "book, treatise",
+    "pt": "livro, tratado",
+    "es": "libro, tratado"
+  },
+  "pabheda": {
+    "en": "division, classification",
+    "pt": "divisão, classificação",
+    "es": "división, clasificación"
+  },
+  "bhūta": {
+    "en": "primary element (bhūta)",
+    "pt": "elemento primário (bhūta)",
+    "es": "elemento primario (bhūta)"
+  },
+  "nidassana": {
+    "en": "illustration, example",
+    "pt": "exemplo, ilustração",
+    "es": "ejemplo, ilustración"
+  },
+  "ghaṭṭana": {
+    "en": "impact, striking",
+    "pt": "impacto, choque",
+    "es": "impacto, choque"
+  },
+  "thūla": {
+    "en": "gross",
+    "pt": "grosseiro",
+    "es": "burdo"
+  },
+  "ruppati": {
+    "en": "is molested, is deformed",
+    "pt": "é afetado, é deformado",
+    "es": "es afectado, es deformado"
+  },
+  "nicaya": {
+    "en": "accumulation",
+    "pt": "acúmulo",
+    "es": "acumulación"
+  },
+  "puthujjana": {
+    "en": "ordinary person",
+    "pt": "pessoa comum",
+    "es": "persona común"
+  },
+  "vihāra": {
+    "en": "dwelling, monastery",
+    "pt": "morada, mosteiro",
+    "es": "morada, monasterio"
+  },
+  "veditabba": {
+    "en": "should be known",
+    "pt": "deve ser conhecido",
+    "es": "debe ser conocido"
+  },
+  "jāyati": {
+    "en": "arises, is born",
+    "pt": "surge, nasce",
+    "es": "surge, nace"
+  },
+  "uppajjati": {
+    "en": "arises",
+    "pt": "surge",
+    "es": "surge"
+  },
+  "sammā": {
+    "en": "rightly",
+    "pt": "corretamente",
+    "es": "correctamente"
+  },
+  "sukha": {
+    "en": "happiness",
+    "pt": "felicidade",
+    "es": "felicidad"
+  },
+  "kasiṇa": {
+    "en": "kasiṇa (meditation device)",
+    "pt": "kasiṇa (disco de meditação)",
+    "es": "kasiṇa (disco de meditación)"
+  },
+  "_words": {
+    "sasatthāvacaro": {
+      "en": "like one who goes about armed",
+      "pt": "como quem anda armado",
+      "es": "como quien anda armado"
+    },
+    "sattassa": {
+      "en": "of a being",
+      "pt": "do ser (vivo)",
+      "es": "del ser (vivo)"
+    },
+    "satto": {
+      "en": "being",
+      "pt": "ser (vivo)",
+      "es": "ser (vivo)"
+    },
+    "sattoti": {
+      "en": "'a being'",
+      "pt": "'ser (vivo)'",
+      "es": "'ser (vivo)'"
+    },
+    "satā": null,
+    "vacareti": null,
+    "mīyamānaṃ": null,
+    "nti": null,
+    "ti": null,
+    "satārammaṇameva": null,
+    "cittuppādā": null,
+    "māgacchati": null,
+    "puññābhi": null,
+    "vasā": {
+      "en": "by way of",
+      "pt": "em razão de",
+      "es": "en razón de"
+    },
+    "vatthu": {
+      "en": "basis, object (vatthu)",
+      "pt": "base, objeto (vatthu)",
+      "es": "base, objeto (vatthu)"
+    },
+    "vatthuñca": {
+      "en": "and the (physical) base",
+      "pt": "e a base (física)",
+      "es": "y la base (física)"
+    },
+    "viditvā": {
+      "en": "having known",
+      "pt": "tendo conhecido",
+      "es": "habiendo conocido"
+    },
+    "tikālikā": {
+      "en": "of the three times",
+      "pt": "dos três tempos",
+      "es": "de los tres tiempos"
+    },
+    "tikkhaṇasampattaṃ": {
+      "en": "that has reached the three moments",
+      "pt": "que atingiu os três momentos",
+      "es": "que alcanzó los tres momentos"
+    },
+    "santamidanti": {
+      "en": "'this is peaceful'",
+      "pt": "'isto é pacífico'",
+      "es": "'esto es pacífico'"
+    },
+    "santāya": {
+      "en": "'this is peaceful'",
+      "pt": "'este é pacífico'",
+      "es": "'este es pacífico'"
+    },
+    "sante": {
+      "en": "being (so)",
+      "pt": "sendo (assim)",
+      "es": "siendo (así)"
+    },
+    "payuttena": {
+      "en": "applied, employed",
+      "pt": "empregado, aplicado",
+      "es": "empleado, aplicado"
+    },
+    "bhavato": {
+      "en": "from existence",
+      "pt": "da existência",
+      "es": "de la existencia"
+    },
+    "uddhato": {
+      "en": "restlessness (uddhacca)",
+      "pt": "agitação (uddhacca)",
+      "es": "agitación (uddhacca)"
+    },
+    "thāmajātāni": {
+      "en": "grown strong",
+      "pt": "fortalecidos",
+      "es": "fortalecidos"
+    },
+    "sikhāpattāya": {
+      "en": "that has reached its peak",
+      "pt": "que atingiu o ápice",
+      "es": "que alcanzó su cima"
+    },
+    "viratittayaṃ": {
+      "en": "the triad of abstinences",
+      "pt": "a tríade das abstinências",
+      "es": "la tríada de abstinencias"
+    },
+    "upādinnakaghaṭṭane": {
+      "en": "at impact on the clung-to [body]",
+      "pt": "no choque com o [corpo] apropriado (pelo kamma)",
+      "es": "en el choque con el [cuerpo] apropiado (por el kamma)"
+    },
+    "janakājanakādito": {
+      "en": "by producing or not producing etc.",
+      "pt": "por gerar ou não gerar etc.",
+      "es": "por generar o no generar etc."
+    },
+    "gahetvārammaṇaṃ": {
+      "en": "having taken as object",
+      "pt": "tendo tomado como objeto",
+      "es": "habiendo tomado como objeto"
+    },
+    "ekanta": {
+      "en": "exclusively",
+      "pt": "exclusivamente",
+      "es": "exclusivamente"
+    },
+    "nava": {
+      "en": "nine (9)",
+      "pt": "nove (9)",
+      "es": "nueve (9)"
+    },
+    "mattikaṃ": {
+      "en": "clay",
+      "pt": "argila",
+      "es": "arcilla"
+    },
+    "mato": {
+      "en": "held to be",
+      "pt": "considerado",
+      "es": "considerado"
+    },
+    "mataṃ": {
+      "en": "held to be",
+      "pt": "considerado",
+      "es": "considerado"
+    },
+    "matā": {
+      "en": "held to be",
+      "pt": "considerados",
+      "es": "considerados"
+    },
+    "kato": {
+      "en": "made, composed",
+      "pt": "feito, composto",
+      "es": "hecho, compuesto"
+    },
+    "kāyo": {
+      "en": "body",
+      "pt": "corpo",
+      "es": "cuerpo"
+    },
+    "jino": {
+      "en": "the Victor (the Buddha)",
+      "pt": "o Vitorioso (o Buda)",
+      "es": "el Victorioso (el Buda)"
+    },
+    "dutiyāruppacakkhunā": {
+      "en": "with the eye of the second immaterial [jhāna]",
+      "pt": "com o olho do segundo imaterial",
+      "es": "con el ojo del segundo inmaterial"
+    },
+    "yathānukkamato": {
+      "en": "in due order",
+      "pt": "em devida ordem",
+      "es": "en debido orden"
+    },
+    "khaṃpupphaṃva": {
+      "en": "like a flower in the sky",
+      "pt": "como uma flor no céu",
+      "es": "como una flor en el cielo"
+    },
+    "anupādinnasantānaṃ": {
+      "en": "non-clung-to continuity",
+      "pt": "continuidade não apropriada [pelo kamma]",
+      "es": "continuidad no apropiada [por el kamma]"
+    },
+    "abhisaṅkhārā": {
+      "en": "preparation",
+      "pt": "preparo",
+      "es": "preparación"
+    },
+    "cuddasadhā": {
+      "en": "fourteenfold",
+      "pt": "de catorze modos",
+      "es": "de catorce modos"
+    },
+    "hatthasāramanuttaraṃ": {
+      "en": "the unsurpassed treasure in hand",
+      "pt": "o tesouro supremo, ao alcance da mão",
+      "es": "el tesoro supremo, al alcance de la mano"
+    },
+    "makarākaraṃ": {
+      "en": "the ocean (abode of sea-monsters)",
+      "pt": "o oceano (morada dos makaras)",
+      "es": "el océano (morada de los makaras)"
+    },
+    "mohakavāṭassa": {
+      "en": "of the door of delusion",
+      "pt": "da porta da ilusão",
+      "es": "de la puerta de la ilusión"
+    },
+    "pāṇinaṃ": {
+      "en": "of living beings",
+      "pt": "dos seres vivos",
+      "es": "de los seres vivos"
+    },
+    "tale": {
+      "en": "surface",
+      "pt": "superfície",
+      "es": "superficie"
+    },
+    "sugataṃ": {
+      "en": "well-gone (Sugata)",
+      "pt": "bem-ido (Sugata)",
+      "es": "bien-ido (Sugata)"
+    },
+    "duhetūnaṃ": {
+      "en": "with two roots",
+      "pt": "de duas raízes",
+      "es": "de dos raíces"
+    },
+    "cetaso": {
+      "en": "of the mind (citta)",
+      "pt": "do citta (cetas)",
+      "es": "del citta (cetas)"
+    },
+    "cetasā": {
+      "en": "with the mind (citta)",
+      "pt": "com o citta (cetas)",
+      "es": "con el citta (cetas)"
+    },
+    "javanacetasaṃ": {
+      "en": "of the javana cittas",
+      "pt": "dos cittas de impulsão",
+      "es": "de los cittas de impulsión"
+    },
+    "kāyagatāsati": {
+      "en": "mindfulness of the body (kāyagatāsati)",
+      "pt": "sati voltada ao corpo",
+      "es": "sati dirigida al cuerpo"
+    },
+    "nāsaññī": {
+      "en": "not without perception (saññā)",
+      "pt": "não sem saññā",
+      "es": "no sin saññā"
+    },
+    "mati": {
+      "en": "understanding",
+      "pt": "entendimento",
+      "es": "entendimiento"
+    },
+    "pattukāmena": {
+      "en": "wishing to attain",
+      "pt": "que deseja alcançar",
+      "es": "que desea alcanzar"
+    },
+    "orimaṃ": {
+      "en": "near (shore)",
+      "pt": "de cá (a margem próxima)",
+      "es": "de acá (la orilla cercana)"
+    },
+    "akkhilomehi": {
+      "en": "with the eyelashes",
+      "pt": "com os cílios",
+      "es": "con las pestañas"
+    },
+    "yathākammupagampi": {
+      "en": "faring according to kamma",
+      "pt": "que vai conforme o kamma",
+      "es": "que va conforme al kamma"
+    },
+    "yathākammupagassapi": {
+      "en": "faring according to kamma",
+      "pt": "que vai conforme o kamma",
+      "es": "que va conforme al kamma"
+    },
+    "pañcavokārabhūmiyaṃ": {
+      "en": "in the five-constituent plane",
+      "pt": "no plano de cinco agregados",
+      "es": "en el plano de cinco agregados"
+    },
+    "pākabhedā": {
+      "en": "kinds of resultant",
+      "pt": "tipos de resultantes",
+      "es": "tipos de resultantes"
+    },
+    "pākabhūtāya": {
+      "en": "being resultant",
+      "pt": "sendo resultante",
+      "es": "siendo resultante"
+    },
+    "pāṭavatthāya": {
+      "en": "for proficiency",
+      "pt": "para a proficiência",
+      "es": "para la destreza"
+    },
+    "vattā": {
+      "en": "speaker (counsellor)",
+      "pt": "que fala (conselheiro)",
+      "es": "que habla (consejero)"
+    },
+    "āvajjantassa": {
+      "en": "adverting to",
+      "pt": "advertindo a",
+      "es": "advirtiendo a"
+    },
+    "abhisameti": {
+      "en": "penetrates",
+      "pt": "penetra",
+      "es": "penetra"
+    },
+    "kasiṇarūpāpi": {
+      "en": "the form of the kasiṇa",
+      "pt": "a forma do kasiṇa",
+      "es": "la forma del kasiṇa"
+    },
+    "nāmagottassa": {
+      "en": "of name and clan",
+      "pt": "do nome e do clã",
+      "es": "del nombre y el clan"
+    },
+    "parinibbāyī": {
+      "en": "attaining final Nibbāna",
+      "pt": "que alcança o parinibbāna",
+      "es": "que alcanza el parinibbāna"
+    },
+    "sasaṅkhāra": {
+      "en": "prompted",
+      "pt": "com instigação",
+      "es": "con instigación"
+    },
+    "voṭṭhabbanaṃ": {
+      "en": "determining (voṭṭhabbana)",
+      "pt": "determinação (voṭṭhabbana)",
+      "es": "determinación (voṭṭhabbana)"
+    },
+    "nibodhatha": {
+      "en": "understand!",
+      "pt": "compreendei",
+      "es": "comprended"
+    },
+    "pavakkhāmi": {
+      "en": "I shall explain",
+      "pt": "explicarei",
+      "es": "explicaré"
+    },
+    "karissāmi": {
+      "en": "I shall make",
+      "pt": "farei",
+      "es": "haré"
+    },
+    "suṇātha": {
+      "en": "listen!",
+      "pt": "ouvi",
+      "es": "escuchad"
+    },
+    "gacchantu": {
+      "en": "may they reach",
+      "pt": "que alcancem",
+      "es": "que alcancen"
+    },
+    "vassantu": {
+      "en": "may they rain",
+      "pt": "que façam chover",
+      "es": "que hagan llover"
+    },
+    "vijjare": {
+      "en": "exist",
+      "pt": "existem",
+      "es": "existen"
+    },
+    "muppajjissati": {
+      "en": "will arise",
+      "pt": "surgirá",
+      "es": "surgirá"
+    },
+    "idaṃ": {
+      "en": "this",
+      "pt": "isto",
+      "es": "esto"
+    },
+    "samāpajjitabbaṃ": {
+      "en": "should be entered",
+      "pt": "deve ser alcançada",
+      "es": "debe ser alcanzada"
+    },
+    "vaḍḍhetvā": {
+      "en": "having extended",
+      "pt": "tendo expandido",
+      "es": "habiendo expandido"
+    },
+    "yuttena": {
+      "en": "endowed (with)",
+      "pt": "dotado (de)",
+      "es": "dotado (de)"
+    },
+    "kaṇhadāsena": {
+      "en": "by Kaṇhadāsa (a name)",
+      "pt": "por Kaṇhadāsa (nome próprio)",
+      "es": "por Kaṇhadāsa (nombre propio)"
+    },
+    "cakkhussa": {
+      "en": "of the eye",
+      "pt": "do olho",
+      "es": "del ojo"
+    },
+    "gandhāpāthagamena": {
+      "en": "by the smell's coming into range",
+      "pt": "pela entrada do odor no campo [do nariz]",
+      "es": "por la entrada del olor en el campo [de la nariz]"
+    },
+    "gotrabhunantaraṃ": {
+      "en": "immediately after change-of-lineage",
+      "pt": "imediatamente após a mudança de linhagem",
+      "es": "inmediatamente después del cambio de linaje"
+    },
+    "navattabbāva": {
+      "en": "not classifiable",
+      "pt": "não classificáveis",
+      "es": "no clasificables"
+    },
+    "udayabbayaṃ": {
+      "en": "rise and fall",
+      "pt": "surgimento e desaparecimento",
+      "es": "surgimiento y desaparición"
+    },
+    "ādinā": {
+      "en": "beginning with",
+      "pt": "começando por",
+      "es": "comenzando por"
+    },
+    "samanakkārahetunā": {
+      "en": "with attention as cause",
+      "pt": "tendo a atenção como causa",
+      "es": "teniendo la atención como causa"
+    },
+    "ratanaṃ": {
+      "en": "a cubit (measure)",
+      "pt": "um côvado (medida)",
+      "es": "un codo (medida)"
+    },
+    "saraṇaṃ": {
+      "en": "refuge",
+      "pt": "refúgio",
+      "es": "refugio"
+    }
+  },
+  "paritta": {
+    "en": "limited",
+    "pt": "limitado",
+    "es": "limitado"
   }
 }

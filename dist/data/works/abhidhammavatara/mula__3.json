@@ -32,7 +32,7 @@
     "paranum": null,
     "pali": "Yesaṃ paccayadhammānaṃ, vasā sappaccayā ime;</p><p rend=\"gathalast\">Dhammā te paccaye cāhaṃ, dassayissāmito paraṃ.",
     "en": "Those conditioning phenomena by whose power these conditioned phenomena exist—those conditions I shall hereafter explain.",
-    "pt": "Por força de quais estados condicionantes estes dhammas condicionados existem; essas condições eu mostrarei partindo de agora.",
+    "pt": "Por força de quais dhammas condicionantes existem estes dhammas condicionados — esses dhammas e essas condições eu mostrarei a partir de agora.",
     "es": "Por el poder de qué realidades condicionales existen estos dhammas condicionados; mostraré esas condiciones a continuación."
   },
   {
@@ -149,7 +149,7 @@
     "paranum": null,
     "pali": "Sattadhā rūpaṃ rūpassa, bhavatekādasehi taṃ;</p><p rend=\"gathalast\">Paccayo nāmadhammassa, missakassa na kiñci tu.",
     "en": "In seven ways materiality is a condition for materiality; in eleven ways it is a condition for mental phenomena; but for the mixed, it is not a condition at all.",
-    "pt": "De sete maneiras a matéria é para a matéria,\nDe onze maneiras ela se torna\nCondição para os dhammas mentais,\nMas para o misto, de nenhuma maneira.",
+    "pt": "De sete maneiras a matéria é condição para a matéria; de onze maneiras é condição para os dhammas mentais; mas, para o [grupo] misto, de nenhuma maneira.",
     "es": "De siete maneras la materia es para la materia; que sea para el dhamma mental ocurre de once formas; pero para el mixto (materia e inmaterial) no es nada en absoluto."
   },
   {
@@ -194,7 +194,7 @@
     "paranum": null,
     "pali": "Ekavīsatidhā nāmaṃ, paccayo bhavatattano;</p><p rend=\"gathalast\">Tipañcahi taṃ rūpassa, ubhinnaṃ terasadhā pana.",
     "en": "In twenty-one ways name is a condition for itself; in fifteen ways for materiality; and in thirteen ways for both.",
-    "pt": "De vinte e uma maneiras o mental é condição para si mesmo;\nDe quinze maneiras ele o é para a matéria,\nE para ambos, de treze maneiras.",
+    "pt": "De vinte e uma maneiras o mental é condição para si mesmo; de quinze maneiras, para a matéria; e, para ambos, de treze maneiras.",
     "es": "De veintiuna maneras lo mental es condición para sí mismo; de quince maneras lo es para la materia; y de trece maneras para ambos."
   },
   {
@@ -239,7 +239,7 @@
     "paranum": null,
     "pali": "Ubhopi rūpadhammassa, catudhā honti paccayā;</p><p rend=\"gathalast\">Chabbidhā nāmadhammassa, missakassa na kiñci tu.",
     "en": "Both are conditions for material phenomena in four ways, and for mental phenomena in six ways; but for the mixed, not at all.",
-    "pt": "Ambos são condições para o dhamma material de quatro maneiras;\nDe seis maneiras para o dhamma mental,\nMas para o misto, de nenhuma maneira.",
+    "pt": "Ambos são condições para o dhamma material de quatro maneiras; de seis maneiras, para o dhamma mental; mas, para o misto, de nenhuma maneira.",
     "es": "Ambos son para el dhamma material condiciones de cuatro maneras; de seis tipos para el dhamma mental; pero para el mixto no son nada en absoluto."
   },
   {
@@ -274,8 +274,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Paccuppannāva hontettha,</p><p rend=\"gatha2\">Paccayā dasa pañca ca;</p><p rend=\"gatha3\">Atītā eva pañceko,</p><p rend=\"gatha2\">Dvekālikova dassito;</p><p rend=\"gatha3\">Tayo tikālikā ceva,</p><p rend=\"gathalast\">Vinimuttāpi kālato.",
-    "en": "Herein, fifteen conditions\nAre present only;\nFive are past only, and one is shown\nAs pertaining to two times;\nThree pertain to the three times\nAnd are also free from time.",
-    "pt": "Aqui, vinte e quatro condições são mostradas:\nQuinze pertencem apenas ao presente;\nCinco pertencem apenas ao passado, e uma\nÉ mostrada como pertencente a dois tempos;\nTrês pertencem aos três tempos e também estão livres do tempo.",
+    "en": "Herein, fifteen conditions are present only; five are past only; one is shown as pertaining to two times; and three pertain to the three times and are also free from time.",
+    "pt": "Aqui, quinze condições pertencem apenas ao presente; cinco, apenas ao passado; uma é mostrada como pertencente a dois tempos; e três pertencem aos três tempos e também estão livres do tempo.",
     "es": "Aquí son solo del presente quince condiciones; cinco son solo del pasado; una se muestra de dos tiempos; tres pertenecen a los tres tiempos y también están libres del tiempo."
   },
   {
@@ -328,8 +328,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "<b>Abhidhammāvatāro</b>yaṃ, varo paramagambhīro;</p><p rend=\"gathalast\">Icchatā nipuṇaṃ buddhiṃ, bhikkhunā pana sotabbo.",
-    "en": "This Abhidhammāvatāra, excellent and supremely deep, should be studied by a monk who desires subtle wisdom.",
-    "pt": "Este Abhidhammāvatāra, excelente e extremamente profundo,\nDeve ser ouvido por aquele monge\nQue deseja uma inteligência sutil.",
+    "en": "This Abhidhammāvatāra, excellent and supremely deep, should be heard by the bhikkhu who desires subtle understanding.",
+    "pt": "Este Abhidhammāvatāra, excelente e extremamente profundo, deve ser ouvido pelo bhikkhu que deseja um entendimento sutil.",
     "es": "Este Abhidhammāvatāra es excelente y sumamente profundo; aquel monje que desee una sabiduría sutil debe escucharlo."
   },
   {
@@ -346,8 +346,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Sumatimativicārabodhano,</p><p rend=\"gatha2\">Vimativimohavināsano ayaṃ;</p><p rend=\"gatha3\">Kumatimatimahātamonāso,</p><p rend=\"gathalast\">Paṭumatibhāsakaro mato mayā.",
-    "en": "This work awakens good understanding and investigation,\nIt destroys doubt and delusion;\nIt dispels the great darkness of wrong views,\nAnd is considered by me a light for the keen intellect.",
-    "pt": "Este tratado, que desperta a investigação mental dos sábios,\nDestrói a dúvida e a ilusão;\nDissipa a grande escuridão das mentes errôneas,\nE é por mim considerado o iluminador das mentes aguçadas.",
+    "en": "This [treatise] awakens the reflection and understanding of the well-minded, destroys doubt and confusion, dispels the great darkness in the minds of the wrong-minded, and is held by me to bring light to the keen-minded.",
+    "pt": "Este [tratado], que desperta a reflexão e o entendimento dos de bom entendimento, que destrói a dúvida e a confusão, que dissipa a grande escuridão do entendimento dos de má compreensão, é por mim considerado aquele que ilumina os de entendimento aguçado.",
     "es": "Despierta la indagación de la buena inteligencia, destruye la duda y la confusión; aniquila la gran oscuridad de la mente perversa; esta obra ha sido compuesta por mí para iluminar a los de inteligencia aguda."
   },
   {
@@ -364,8 +364,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Yato <b>sumati</b>nā mato nāmato,</p><p rend=\"gatha2\">Āyācitasammānato mānato;</p><p rend=\"gatha3\">Tato hi racito sadā tosadā,</p><p rend=\"gathalast\">Mayā hitavibhāvanā bhāvanā.",
-    "en": "Since it was esteemed by the wise one, Sumati by name,\nAnd requested with honor and respect;\nTherefore it was composed by me, always giving delight,\nA development that clarifies what is beneficial.",
-    "pt": "Como foi estimado pelo sábio de nome Sumati,\nSendo solicitado com respeito e honra,\nPor isso foi composto por mim, trazendo sempre contentamento,\nComo uma meditação que esclarece o que é kusala.",
+    "en": "Since it was esteemed by the wise one named Sumati, and out of respect for his request and honour, therefore this development was composed by me, ever giving delight and clarifying what is beneficial.",
+    "pt": "Como foi estimado pelo sábio de nome Sumati, e por [seu] pedido respeitoso e honra, por isso foi composto por mim este desenvolvimento, que sempre traz contentamento e esclarece o que é benéfico.",
     "es": "Puesto que por el sabio [Sumati] ha sido reconocido por su nombre, tras haber sido solicitado con respeto y honor; por eso, esta 'Explicación del Bienestar', una meditación, ha sido siempre compuesta por mí para causar deleite."
   },
   {
@@ -382,8 +382,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Atthato ganthato cāpi, yuttito cāpi ettha ca;</p><p rend=\"gathalast\">Ayuttaṃ vā viruddhaṃ vā, yadi dissati kiñcipi.",
-    "en": "If anything whatsoever is seen here\nThat is improper or contradictory,\nIn meaning, text, or reasoning,",
-    "pt": "Seja no significado, no texto ou na lógica aqui,\nSe algo inadequado ou contraditório\nFor de alguma forma avistado,",
+    "en": "If anything at all is seen here that is improper or contradictory, in meaning, in text or in reasoning,",
+    "pt": "Se, aqui, quanto ao significado, ao texto ou à lógica, se vir qualquer coisa inadequada ou contraditória,",
     "es": "Si se viera algo incorrecto o contradictorio en cuanto al sentido, al texto o a la lógica en este lugar..."
   },
   {
@@ -400,8 +400,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Pubbāparaṃ viloketvā, vicāretvā punappunaṃ;</p><p rend=\"gathalast\">Dhīmatā saṅgahetabbaṃ, gahetabbaṃ na dosato.",
-    "en": "The wise should examine what comes before and after,\nInvestigate it repeatedly, and then accept its sense,\nNot grasping at it with a fault-finding mind.",
-    "pt": "Tendo examinado o que vem antes e depois, e investigado repetidamente,\nDeve ser corrigido pelo sábio,\nE não tomado com má vontade.",
+    "en": "having examined what comes before and after and investigated it again and again, the wise should accept it, not take it as a fault.",
+    "pt": "tendo examinado o que vem antes e depois e investigado repetidamente, deve ser acolhido pelo sábio, e não tomado como erro.",
     "es": "Habiendo examinado el principio y el fin e investigado repetidamente, el sabio debe aceptarlo; debe ser tomado sin ánimo de crítica."
   },
   {
@@ -418,8 +418,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Tividhā byappathānañhi, gatiyo dubbidhāpi ce;</p><p rend=\"gathalast\">Tasmā upaparikkhitvā, veditabbaṃ vibhāvinā.",
-    "en": "For the applications are threefold,\nAnd the courses are twofold;\nTherefore, the discerning one should investigate\nAnd understand this thoroughly.",
-    "pt": "Pois os caminhos das palavras são de três tipos, e seus cursos também de dois tipos;\nPortanto, tendo examinado cuidadosamente,\nDeve ser compreendido pelo homem sábio.",
+    "en": "For the ways of expression are threefold, and their courses twofold; therefore the discerning one should understand [it] after careful examination.",
+    "pt": "Pois os modos de expressão são de três tipos, e seus cursos também de dois tipos; portanto, o homem sábio deve compreender [isso] após exame cuidadoso.",
     "es": "Puesto que las formas de expresión son de tres tipos y las trayectorias son de dos clases, por lo tanto, el sabio debe discernirlas tras haberlas investigado cuidadosamente."
   },
   {
@@ -437,7 +437,7 @@
     "paranum": null,
     "pali": "Nikāyantaraladdhīhi, asammisso anākulo;</p><p rend=\"gathalast\">Mahāvihāravāsīnaṃ, vācanāmagganissito.",
     "en": "Unmixed with the tenets of other schools and unconfused,\nIt is based on the textual tradition of the residents of the Mahāvihāra.",
-    "pt": "Não misturado e sem confusão com as visões de outras seitas,\nBaseado no método de ensino\nDos habitantes do Mahāvihāra.",
+    "pt": "Não misturado com as doutrinas de outras escolas e sem confusão, baseia-se na tradição de recitação dos residentes do Mahāvihāra.",
     "es": "Sin mezclarse con las doctrinas de otras escuelas y sin confusión, [este texto] se apoya en el método de enseñanza de los residentes del Mahāvihāra."
   },
   {
@@ -455,7 +455,7 @@
     "paranum": null,
     "pali": "Madhurakkharasaṃyutto, attho yasmā pakāsito;</p><p rend=\"gathalast\">Tasmā hitatthakāmena, kātabbo ettha ādaro.",
     "en": "Because the meaning is made clear, joined with sweet-sounding syllables, therefore, one who desires what is beneficial should pay due respect to this work.",
-    "pt": "Visto que o significado foi exposto com palavras doces,\nAquele que deseja o próprio bem\nDeve demonstrar apreço por esta obra.",
+    "pt": "Visto que o significado foi exposto com sílabas doces, aquele que deseja o próprio bem deve ter apreço por esta obra.",
     "es": "Dado que el sentido ha sido expuesto unido a sílabas dulces, aquel que desee el bienestar debe mostrar respeto hacia esto."
   },
   {
@@ -473,7 +473,7 @@
     "paranum": null,
     "pali": "Saddhammaṭṭhitikāmena, karontena ca yaṃ mayā;</p><p rend=\"gathalast\">Puññamadhigataṃ tena, sukhaṃ pappontu pāṇino.",
     "en": "By the merit I have acquired in composing this work, desiring the stability of the true Dhamma, may all living beings attain happiness.",
-    "pt": "Desejando a preservação do verdadeiro Dhamma,\nPelo mérito que alcancei ao realizar esta obra,\nQue todos os seres vivos alcancem a felicidade.",
+    "pt": "Desejando a permanência do verdadeiro Dhamma, pelo mérito que alcancei ao realizar esta obra, que todos os seres vivos alcancem a felicidade.",
     "es": "Por el mérito que he alcanzado al realizar esto con el deseo de la estabilidad del Verdadero Dhamma, ¡que todos los seres alcancen la felicidad!"
   },
   {
@@ -491,7 +491,7 @@
     "paranum": null,
     "pali": "Antarāyaṃ vinā cāyaṃ, yathāsiddhimupāgato;</p><p rend=\"gathalast\">Tathā kalyāṇasaṅkappā, siddhiṃ gacchantu pāṇinaṃ.",
     "en": "Just as this work has reached completion without any hindrance, so too may the wholesome aspirations of all beings reach fulfillment.",
-    "pt": "E assim como esta obra, livre de obstáculos,\nAlcançou o sucesso planejado,\nQue as nobres aspirações dos seres vivos\nTambém alcancem o sucesso.",
+    "pt": "E assim como esta obra, livre de obstáculos, alcançou o sucesso, que também as boas aspirações dos seres vivos alcancem o sucesso.",
     "es": "Y así como esto ha llegado a su cumplimiento sin obstáculos, que de igual modo se cumplan los nobles propósitos de los seres vivos."
   },
   {
@@ -509,7 +509,7 @@
     "paranum": null,
     "pali": "Naranārigaṇākiṇṇe, asaṃkiṇṇakulākule;</p><p rend=\"gathalast\">Phīte sabbaṅgasampanne, supasannasitodake.",
     "en": "Thronged with crowds of men and women, with well-ordered and numerous families, flourishing, complete in every aspect, with very clear and cool water—",
-    "pt": "Repleta de multidões de homens e mulheres,\nCom famílias nobres e distintas,\nPróspera, dotada de todas as qualidades,\nCom águas frias e muito límpidas,",
+    "pt": "Repleta de multidões de homens e mulheres, cheia de famílias de linhagem pura, próspera, dotada de todas as qualidades, com águas frias e muito límpidas,",
     "es": "En [la ciudad] concurrida por multitudes de hombres y mujeres, llena de familias distinguidas, próspera, dotada de todas las excelencias, y de aguas blancas y puras."
   },
   {
@@ -527,7 +527,7 @@
     "paranum": null,
     "pali": "Nānāratanasampuṇṇe, vividhāpaṇasaṅkaṭe;</p><p rend=\"gathalast\"><b>Kāvera</b>paṭṭane ramme, nānārāmopasobhite.",
     "en": "in the delightful port city of Kāvera, filled with various gems, crowded with diverse shops, and adorned with many parks;",
-    "pt": "Cheia de várias joias, repleta de diversos mercados,\nNa bela cidade de Kāveripaṭṭana,\nAdornada com vários mosteiros,",
+    "pt": "cheia de várias joias, apinhada de diversos mercados, na bela cidade portuária de Kāverapaṭṭana, adornada com vários parques,",
     "es": "Llena de diversas joyas, colmada de variadas tiendas, en la encantadora Kāverapaṭṭana, hermoseada por diversos jardines."
   },
   {
@@ -545,7 +545,7 @@
     "paranum": null,
     "pali": "Kelāsasikharākārapāsādapaṭimaṇḍite;</p><p rend=\"gathalast\">Kārite <b>kaṇhadāsena,</b> dassanīye manorame.",
     "en": "adorned with mansions like the peaks of Mount Kailāsa, built by Kaṇhadāsa, lovely and delightful to see;",
-    "pt": "Adornada com palácios semelhantes ao pico do Monte Kelāsa,\nConstruído por Kaṇhadāsa,\nBelo de se ver e encantador,",
+    "pt": "adornado com palácios semelhantes ao pico do Kelāsa, construído por Kaṇhadāsa, belo de se ver e encantador,",
     "es": "Adornada con palacios que parecen cimas del monte Kelāsa, construida por Kaṇhadāsa, digna de verse y agradable a la mente."
   },
   {
@@ -563,7 +563,7 @@
     "paranum": null,
     "pali": "Vihāre vividhākāracārupākāragopure;</p><p rend=\"gathalast\">Tattha pācīnapāsāde, mayā nivasatā sadā.",
     "en": "in a monastery with beautiful walls and gate-towers of various shapes—there, in the eastern mansion, I was always dwelling.",
-    "pt": "No mosteiro com belas muralhas e portais de várias formas;\nLá, no palácio oriental,\nPor mim, que ali residia constantemente,",
+    "pt": "no mosteiro de belas muralhas e portais de várias formas; lá, no palácio oriental, onde eu sempre residia,",
     "es": "En el monasterio (vihāra) con hermosos muros y portales de diversas formas; allí, residiendo siempre en el Palacio Oriental (Pācīnapāsāda), [este texto fue compuesto] por mí."
   },
   {
@@ -581,7 +581,7 @@
     "paranum": null,
     "pali": "Asallekhamasākhalye, sīlādiguṇasobhinā;</p><p rend=\"gathalast\">Ayaṃ <b>sumati</b>nā sādhu, yācitena kato satā.",
     "en": "This work was composed by me, having been well requested by the good and wise Sumati, who is adorned with virtues such as morality and is not given to caustic or harsh speech.",
-    "pt": "Este trabalho foi bem realizado, a pedido do virtuoso\nE sábio Sumati, um homem de bem,\nAdornado com as virtudes da moralidade e outras,\nCom gentileza e sem aspereza.",
+    "pt": "este [trabalho] foi bem composto a pedido do virtuoso e sábio Sumati, homem de bem, adornado com as virtudes da moralidade e outras, gentil e sem aspereza.",
     "es": "Este [trabajo] fue realizado por el virtuoso Sumati, quien brilla por sus cualidades de virtud y amabilidad, tras habérmelo solicitado adecuadamente."
   },
   {
@@ -599,7 +599,7 @@
     "paranum": null,
     "pali": "Devā kālena vassantu, vassaṃ vassavalāhakā;</p><p rend=\"gathalast\">Pālayantu mahīpālā, dhammato sakalaṃ mahiṃ.",
     "en": "May the devas send rain in due season, may the rain clouds shower down; may the rulers of the earth protect the entire world in accordance with the Dhamma.",
-    "pt": "Que as nuvens de chuva derramem suas águas no tempo devido;\nQue os governantes da terra protejam\nToda a terra de acordo com o Dhamma.",
+    "pt": "Que os devas façam chover no tempo devido, que as nuvens de chuva derramem a chuva; que os governantes da terra protejam toda a terra de acordo com o Dhamma.",
     "es": "¡Que los devas hagan llover a su tiempo! ¡Que las nubes de lluvia descarguen su lluvia! ¡Que los gobernantes protejan toda la tierra de acuerdo con el Dhamma!"
   },
   {
@@ -617,7 +617,7 @@
     "paranum": null,
     "pali": "Yāva tiṭṭhati lokasmiṃ, himavā pabbatuttamo;</p><p rend=\"gathalast\">Tāva tiṭṭhatu saddhammo, dhammarājassa satthunoti.",
     "en": "As long as the Himālaya, the supreme mountain, stands in the world, so long may the true Dhamma of the Teacher, the King of Dhamma, endure.",
-    "pt": "Enquanto o Himalaia, a mais excelente das montanhas, permanecer no mundo,\nQue assim permaneça o verdadeiro Dhamma\nDo Mestre, o Rei do Dhamma.",
+    "pt": "Enquanto o Himalaia, a mais excelente das montanhas, permanecer no mundo, que assim permaneça o verdadeiro Dhamma do Mestre, o Rei do Dhamma.",
     "es": "Mientras el Himavat, la mejor de las montañas, permanezca en el mundo, ¡que el Verdadero Dhamma del Maestro, el Rey del Dhamma, permanezca igualmente!"
   },
   {
