@@ -1,17 +1,17 @@
-import { t } from "./i18n.js?v=2592b205";
-import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, } from "./state.js?v=2592b205";
-import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=2592b205";
-import { loadChunk, renderSegments } from "./reader.js?v=2592b205";
-import { makeActivatable } from "./a11y.js?v=2592b205";
-import { findDossier, loadAndRenderDossier } from "./dossier.js?v=2592b205";
-import { initDictionaryPanel } from "./dictionary.js?v=2592b205";
-import { initSearchPanel } from "./search.js?v=2592b205";
-import { initExportPanel } from "./export.js?v=2592b205";
-import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=2592b205";
-import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=2592b205";
-import { AbhidhammavataraUI } from "./abhidhammavatara/ui.js?v=2592b205";
-import { initSelectionHandler, clearSelection } from "./selection.js?v=2592b205";
-import { createLogger } from "./logger.js?v=2592b205";
+import { t } from "./i18n.js?v=f20905ec";
+import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, } from "./state.js?v=f20905ec";
+import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=f20905ec";
+import { loadChunk, renderSegments } from "./reader.js?v=f20905ec";
+import { makeActivatable } from "./a11y.js?v=f20905ec";
+import { findDossier, loadAndRenderDossier } from "./dossier.js?v=f20905ec";
+import { initDictionaryPanel } from "./dictionary.js?v=f20905ec";
+import { initSearchPanel } from "./search.js?v=f20905ec";
+import { initExportPanel } from "./export.js?v=f20905ec";
+import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=f20905ec";
+import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=f20905ec";
+import { AbhidhammavataraUI } from "./abhidhammavatara/ui.js?v=f20905ec";
+import { initSelectionHandler, clearSelection } from "./selection.js?v=f20905ec";
+import { createLogger } from "./logger.js?v=f20905ec";
 const log = createLogger("app");
 function el(id) {
     const found = document.getElementById(id);
@@ -634,6 +634,7 @@ function wireIconRail() {
             root.style.setProperty("--panel-w", w + "px");
     }
     const FULLSCREEN_PANELS = new Set(["srs", "abhidhamma-srs", "mnemonic-srs", "study-abhidhammavatara"]);
+    const COMPANION_PANELS = new Set(["dictionary"]);
     const readerHeader = el("reader-header");
     const readerContent = el("content");
     const tocNav = el("toc-nav");
@@ -655,6 +656,7 @@ function wireIconRail() {
             return;
         const isMobile = window.innerWidth <= 860;
         const isFullscreen = FULLSCREEN_PANELS.has(target);
+        const keepAvatara = COMPANION_PANELS.has(target) && !!readerAvatara && readerAvatara.style.display === "flex";
         if (isFullscreen) {
             if (!sidePanel.classList.contains("collapsed"))
                 doCollapse();
@@ -674,6 +676,14 @@ function wireIconRail() {
             ? "panel-srs"
             : `panel-${target}`;
         panels.forEach((p) => p.classList.toggle("active", p.id === panelIdTarget));
+        if (keepAvatara) {
+            document.querySelector('.rail-btn[data-panel="study-abhidhammavatara"]')?.classList.add("companion-of");
+            if (target === "dictionary") {
+                setTimeout(() => document.getElementById("dict-search")?.focus({ preventScroll: true }), 0);
+            }
+            return;
+        }
+        document.querySelectorAll(".rail-btn.companion-of").forEach((b) => b.classList.remove("companion-of"));
         toggleReaderOverlay(target);
         if (target === "srs" || target === "mnemonic-srs" || target === "abhidhamma-srs") {
             setSrsModeGlobal?.("mnemonic", false);
@@ -1390,7 +1400,7 @@ if (toggleInterlocutorBtn && interlocutorContainer) {
         if (!isInterlocutorLoaded) {
             toggleInterlocutorBtn.textContent = t('debate_btn_loading', settings.uiLang);
             try {
-                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=2592b205');
+                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=f20905ec');
                 initInterlocutorPanel(interlocutorContainer);
                 isInterlocutorLoaded = true;
                 interlocutorContainer.addEventListener('interlocutor-submit', (e) => {
