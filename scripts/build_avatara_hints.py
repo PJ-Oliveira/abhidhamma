@@ -22,6 +22,7 @@ The output is a draft: review it, then edit the file directly (it is read as dat
 import collections
 import json
 import math
+import unicodedata
 import re
 import sys
 from pathlib import Path
@@ -31,6 +32,7 @@ VERSES = ROOT / "data/srs/abhidhammavatara_verses.json"
 DICT = ROOT / "data/dictionary/pali_core.json"
 CURATED = ROOT / "data/srs/abhidhammavatara_hints_en.json"
 OUT = ROOT / "data/srs/abhidhammavatara_hints.json"
+OVERRIDES = ROOT / "scripts/avatara_hint_overrides.json"
 
 MIN_HINT_SHARE = 0.25  # at least this share of each verse's unknown content words gets a hint
 MAX_LEMMA_DF = 300  # lemmas in more verses than this are treated as already known (e.g. "hoti")
@@ -40,20 +42,39 @@ WORD_RE = re.compile(rf"[{_LET}]+(?:['’][{_LET}]+)*")
 UNTRANSLATABLE = {
     "buddha", "dhamma", "tathāgata", "abhidhamma", "piṭaka", "bhikkhu", "deva", "saṅgha", "citta", "cetasika",
 }
+# Copula and a few very frequent adverbs: treated as known grammar, so they are neither hinted nor counted.
+# Without this, "is" (hoti/honti/siyā/natthi) would make up a fifth of all hints and teach nothing.
+GRAMMAR_KNOWN = {
+    "hoti", "honti", "bhavati", "bhavanti", "atthi", "natthi", "siyā", "siyuṃ",
+    "tathā", "idha", "tattha", "sa",
+}
+# Particles that appear inside compounds ("tatha+eva+akusala") and add nothing to their gloss.
+COMPOUND_PARTICLES = {
+    "tatha", "eva", "api", "pi", "ca", "hi", "nu", "ti", "iti", "na", "va", "vā",
+    # Case endings that the dictionary splits off as their own parts.
+    "assa", "ssa", "esaṃ", "etesaṃ", "tesaṃ", "yesaṃ", "kassa", "ānaṃ",
+}
 # Parts of speech that are not content words for this purpose.
 FUNCTION_POS = {
-    "ind.", "pron.", "sandhi", "pref.", "suf.", "letra", "abrev.", "excl.",
-    "num.", "num. card.", "num. ord.", "num.ord.", "cpd.",
+    "ind.", "pron.", "sandhi", "pref.", "suf.", "letra", "abrev.", "excl.", "cpd.",
 }
 PAREN_LEAD = re.compile(r"^\([^)]*\)\s*")
 MAX_GLOSS_CHARS = 30
+MAX_COMPOUND_GLOSS_CHARS = 40
 # Curated words of the chapter 0 draft that are compounds or names the dictionary does not resolve.
 CURATED_PT_ES = {
     "pāṭavatthāya": ("para a proficiência", "para la pericia"),
     "mohakavāṭassa": ("da porta", "de la puerta"),
     "makarākaraṃ": ("do oceano", "del océano"),
     "hatthasāramanuttaraṃ": ("manual", "manual"),
+    "samāsena": ("resumidamente", "brevemente"),
 }
+
+
+def fold(text: str) -> str:
+    """Lower-case and strip diacritics, so bhikkhū / bhikkhu and saṅgha / sangha compare equal."""
+    decomposed = unicodedata.normalize("NFD", text.lower())
+    return "".join(ch for ch in decomposed if not unicodedata.combining(ch))
 
 
 def first_gloss(text: str) -> str:
@@ -69,32 +90,68 @@ def main() -> int:
     entries = {e["h"]: e for e in dictionary["entries"]}
     forms = dictionary["forms"]
 
+    # Sandhi endings that dictionary forms often lack: "passaddhīti" = "passaddhī" + "iti", "obhāsoti", ...
+    SANDHI_SUFFIXES = ("iti", "ti", "oti", "nti", "ñca", "ca")
+    # Locative and genitive endings that fail to resolve on their own ("kāverapaṭṭane" -> "kāverapaṭṭana").
+    CASE_ENDINGS = ("e", "ṃ", "ssa", "esu", "aṃ")
+
     def lemma_of(word: str) -> str | None:
         for cand in (word, word.lower()):
             lem = forms.get(cand, cand)
             if lem in entries or ("+" in lem and all(part in entries for part in lem.split("+"))):
                 return lem
+        low = word.lower()
+        for suffix in SANDHI_SUFFIXES + CASE_ENDINGS:
+            if low.endswith(suffix) and len(low) - len(suffix) >= 4:
+                stem = low[: -len(suffix)]
+                for cand in (stem, stem + "a", stem + "ā", stem + "i", stem + "ī"):
+                    lem = forms.get(cand, cand)
+                    if lem in entries:
+                        return lem
         return None
 
     def is_known(word: str, lemma: str) -> bool:
-        low = word.lower()
-        if any(stem in low for stem in UNTRANSLATABLE):
+        low = fold(word)
+        if any(fold(stem) in low for stem in UNTRANSLATABLE):
+            return True
+        if lemma in GRAMMAR_KNOWN or low in GRAMMAR_KNOWN:
             return True
         return any(part.lower() in UNTRANSLATABLE for part in lemma.split("+"))
 
+    overrides = {k: v for k, v in json.loads(OVERRIDES.read_text(encoding="utf-8")).items() if not k.startswith("_")}
+
     def gloss_of(lemma: str) -> dict[str, str] | None:
+        if lemma in overrides:
+            return dict(overrides[lemma])
         if "+" in lemma:
-            # Compound: join the glosses of its parts ("moha + kavāṭa" -> "delusion + door").
-            parts = [gloss_of(part) for part in lemma.split("+") if part in entries]
-            if len(parts) < 2 or any(g is None for g in parts) or len(lemma.split("+")) != len(parts):
+            # Compound: join the glosses of its content parts ("moha + kavāṭa" -> "delusion + door").
+            # Function parts (te, tatha, eva, ...) have no gloss of their own and are simply left out.
+            # Short parts (-ka, -ta, -ya, ...) are suffixes: their own glosses would mislead ("small + about hair").
+            pieces = lemma.split("+")
+            core = [part for part in pieces if len(part) > 2 and part not in COMPOUND_PARTICLES]
+            glosses = [gloss_of(part) for part in core]
+            # Every real content part must be glossed; a part the dictionary cannot gloss makes the whole gloss unreliable.
+            if not core or any(g is None for g in glosses):
                 return None
-            return {lang: " + ".join(g[lang] for g in parts) for lang in ("pt", "en", "es")}
+            # One content part is fine only when the rest of the compound is particles ("tatha+eva+akusala").
+            if len(core) < 2 and any(part not in COMPOUND_PARTICLES and len(part) > 2 for part in pieces if part not in core):
+                return None
+            parts = glosses
+            joined = {lang: " + ".join(g[lang] for g in parts) for lang in ("pt", "en", "es")}
+            if any(len(text) > MAX_COMPOUND_GLOSS_CHARS for text in joined.values()):
+                return None
+            return joined
         if lemma not in entries:
             return None
-        for sense in entries[lemma]["senses"]:
+        senses = entries[lemma]["senses"]
+        for sense in senses:
             if sense.get("pos") in FUNCTION_POS:
                 continue
-            en, pt, es = first_gloss(sense.get("en", "")), first_gloss(sense.get("pt", "")), first_gloss(sense.get("es", ""))
+            raw_en = sense.get("en", "")
+            # Grammatical senses ("(gram) negative prefix na") are not vocabulary glosses.
+            if raw_en.startswith("(gram") or "prefix" in raw_en or "suffix" in raw_en:
+                continue
+            en, pt, es = first_gloss(raw_en), first_gloss(sense.get("pt", "")), first_gloss(sense.get("es", ""))
             if not en or en.startswith("(") or len(en) > MAX_GLOSS_CHARS or not pt or not es:
                 continue
             return {"pt": pt, "en": en, "es": es}
@@ -181,6 +238,16 @@ def main() -> int:
             "hints": [{"line": li, "word": word, "gloss": gloss} for li, _, word, gloss in picked],
         })
 
+    below = [(sh, n) for sh, n in shares if sh < MIN_HINT_SHARE]
+    if shares:
+        print(f"hint share per verse: min {min(sh for sh, _ in shares):.2f} over {len(shares)} verses; below target: {len(below)}")
+    quality = {
+        "versesChecked": len(shares),
+        "minHintShare": round(min((sh for sh, _ in shares), default=0.0), 4),
+        "versesBelowTarget": len(below),
+        "versesWithoutHints": sum(1 for v in out_verses if not v["hints"]),
+        "hintCount": sum(len(v["hints"]) for v in out_verses),
+    }
     payload = {
         "schemaVersion": 1,
         "work": "abhidhammavatara",
@@ -192,15 +259,14 @@ def main() -> int:
             "noHintFunctionWords": True,
             "noHintCapitalisedNames": True,
             "untranslatableExcluded": sorted(UNTRANSLATABLE),
+            "grammarKnownExcluded": sorted(GRAMMAR_KNOWN),
             "preferRecurringLemmas": True,
             "maxLemmaVerses": MAX_LEMMA_DF,
         },
+        "quality": quality,
         "verses": out_verses,
     }
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    below = [(sh, n) for sh, n in shares if sh < MIN_HINT_SHARE]
-    if shares:
-        print(f"hint share per verse: min {min(sh for sh, _ in shares):.2f} over {len(shares)} verses; below target: {len(below)}")
     hinted = sum(1 for v in out_verses if v["hints"])
     print(f"wrote {OUT.relative_to(ROOT)}: {len(out_verses)} verses, {hinted} with hints")
     return 0

@@ -89,11 +89,18 @@ describe("generated hints file (data/srs/abhidhammavatara_hints.json)", () => {
     }
   });
 
-  it("hints at least a quarter of each verse's unknown words (the generator's own check), with few gaps", () => {
-    const automatic = file.verses.filter((v) => v.n > 7);
-    const withHints = automatic.filter((v) => v.hints.length > 0);
-    expect(withHints.length).toBeGreaterThanOrEqual(automatic.length - 5);
-    for (const entry of automatic) {
+  it("hints at least a quarter of each verse's unknown words, as the generator reports", () => {
+    const q = (file as unknown as { quality: Record<string, number> }).quality;
+    expect(q.versesChecked).toBe(VERSES.length - 7);
+    expect(q.minHintShare).toBeGreaterThanOrEqual(0.25);
+    expect(q.versesBelowTarget).toBe(0);
+    expect(q.versesWithoutHints).toBe(0);
+    expect(q.hintCount).toBe(file.verses.reduce((sum, v) => sum + v.hints.length, 0));
+  });
+
+  it("gives every verse at least one hint and never more hints than the verse has words", () => {
+    for (const entry of file.verses) {
+      expect(entry.hints.length, `verse ${entry.n}`).toBeGreaterThanOrEqual(1);
       const wordCount = byN.get(entry.n)!.lines.join(" ").match(/[A-Za-zāīūṃṁṅñṭḍṇḷĀĪŪṂṀṄÑṬḌṆḶ]+/g)!.length;
       expect(entry.hints.length, `verse ${entry.n}`).toBeLessThanOrEqual(wordCount);
     }
