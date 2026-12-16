@@ -42,6 +42,15 @@ WORD_RE = re.compile(rf"[{_LET}]+(?:['’][{_LET}]+)*")
 UNTRANSLATABLE = {
     "buddha", "dhamma", "tathāgata", "abhidhamma", "piṭaka", "bhikkhu", "deva", "saṅgha", "citta", "cetasika",
 }
+# The project's "Pāli terms are never translated" policy (scripts/apply_pt_terms_policy.py,
+# apply_terms_policy_tier1.py, apply_onhold_terms_policy.py). A hint would translate them, so they are treated
+# as known: never hinted and never counted. They are matched as a word prefix or as an exact lemma / compound
+# part, not as a substring, because some are short enough to sit inside other words
+# ("panna" in uppanna "arisen", "sati" in vīsati "twenty").
+POLICY_TERMS = {
+    "kilesa", "kusala", "akusala", "manas", "mano", "vedanā", "saññā", "sati", "paññā", "dukkha", "taṇhā",
+    "upādāna", "samādhi", "jhāna", "hiri", "ottappa", "sahajāta", "sappaṭigha", "pīti", "paṭiccasamuppāda",
+}
 # Copula and a few very frequent adverbs: treated as known grammar, so they are neither hinted nor counted.
 # Without this, "is" (hoti/honti/siyā/natthi) would make up a fifth of all hints and teach nothing.
 GRAMMAR_KNOWN = {
@@ -116,9 +125,17 @@ def main() -> int:
             return True
         if lemma in GRAMMAR_KNOWN or low in GRAMMAR_KNOWN:
             return True
-        return any(part.lower() in UNTRANSLATABLE for part in lemma.split("+"))
+        parts = [fold(part) for part in lemma.split("+")]
+        policy = [fold(term) for term in POLICY_TERMS]
+        if any(low.startswith(term) for term in policy) or any(part in policy for part in parts):
+            return True
+        return any(part in {fold(term) for term in UNTRANSLATABLE} for part in parts)
 
-    overrides = {k: v for k, v in json.loads(OVERRIDES.read_text(encoding="utf-8")).items() if not k.startswith("_")}
+    override_doc = json.loads(OVERRIDES.read_text(encoding="utf-8"))
+    overrides = {k: v for k, v in override_doc.items() if not k.startswith("_")}
+    # Word-level corrections, checked before the lemma: the dictionary resolves some forms to the wrong lemma
+    # ("mato" -> "ma", "kato" -> "ka", "satto" -> "seven"). A null value means the word is never a hint.
+    word_overrides: dict[str, dict[str, str] | None] = override_doc.get("_words", {})
 
     def gloss_of(lemma: str) -> dict[str, str] | None:
         if lemma in overrides:
@@ -179,6 +196,7 @@ def main() -> int:
 
     out_verses = []
     shares: list[tuple[float, int]] = []
+    nothing_to_hint: list[int] = []  # verses whose content words are all known, grammar, or pāda-initial
     for v in verses:
         n = v["n"]
         if n in curated:
@@ -206,6 +224,10 @@ def main() -> int:
             if word[:1].isupper():
                 continue
             lem = lemma_of(word)
+            if word in word_overrides and word_overrides[word] is None:
+                continue
+            if word in word_overrides and not lem:
+                lem = word
             if not lem or is_known(word, lem):
                 # Known words are never glossed. A form containing a known stem ("bhikkhuno", "maggacittaṃ")
                 # or a compound with a known part is left out too.
@@ -213,7 +235,7 @@ def main() -> int:
             count = df[lem]
             if count > MAX_LEMMA_DF:
                 continue
-            gloss = gloss_of(lem)
+            gloss = dict(word_overrides[word]) if word in word_overrides else gloss_of(lem)
             if not gloss:
                 continue
             eligible += 1
@@ -225,7 +247,7 @@ def main() -> int:
         for _, li, wi, word, gloss in candidates:
             if len(picked) >= target:
                 break
-            lem = lemma_of(word)
+            lem = lemma_of(word) or word
             if lem in used_lemmas:
                 continue
             used_lemmas.add(lem)
@@ -233,6 +255,8 @@ def main() -> int:
         picked.sort(key=lambda p: (p[0], p[1]))
         if eligible:
             shares.append((len(picked) / eligible, n))
+        else:
+            nothing_to_hint.append(n)
         out_verses.append({
             "n": n,
             "hints": [{"line": li, "word": word, "gloss": gloss} for li, _, word, gloss in picked],
@@ -246,6 +270,7 @@ def main() -> int:
         "minHintShare": round(min((sh for sh, _ in shares), default=0.0), 4),
         "versesBelowTarget": len(below),
         "versesWithoutHints": sum(1 for v in out_verses if not v["hints"]),
+        "versesWithNothingToHint": nothing_to_hint,
         "hintCount": sum(len(v["hints"]) for v in out_verses),
     }
     payload = {
@@ -258,7 +283,7 @@ def main() -> int:
             "noHintFirstWordOfPada": True,
             "noHintFunctionWords": True,
             "noHintCapitalisedNames": True,
-            "untranslatableExcluded": sorted(UNTRANSLATABLE),
+            "untranslatableExcluded": sorted(UNTRANSLATABLE | POLICY_TERMS),
             "grammarKnownExcluded": sorted(GRAMMAR_KNOWN),
             "preferRecurringLemmas": True,
             "maxLemmaVerses": MAX_LEMMA_DF,

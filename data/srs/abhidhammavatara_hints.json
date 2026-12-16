@@ -10,15 +10,35 @@
   "noHintCapitalisedNames": true,
   "untranslatableExcluded": [
    "abhidhamma",
+   "akusala",
    "bhikkhu",
    "buddha",
    "cetasika",
    "citta",
    "deva",
    "dhamma",
+   "dukkha",
+   "hiri",
+   "jhāna",
+   "kilesa",
+   "kusala",
+   "manas",
+   "mano",
+   "ottappa",
+   "paññā",
+   "paṭiccasamuppāda",
    "piṭaka",
+   "pīti",
+   "sahajāta",
+   "samādhi",
+   "sappaṭigha",
+   "sati",
+   "saññā",
    "saṅgha",
-   "tathāgata"
+   "tathāgata",
+   "taṇhā",
+   "upādāna",
+   "vedanā"
   ],
   "grammarKnownExcluded": [
    "atthi",
@@ -38,11 +58,15 @@
   "maxLemmaVerses": 300
  },
  "quality": {
-  "versesChecked": 1409,
+  "versesChecked": 1407,
   "minHintShare": 0.25,
   "versesBelowTarget": 0,
-  "versesWithoutHints": 0,
-  "hintCount": 1996
+  "versesWithoutHints": 2,
+  "versesWithNothingToHint": [
+   343,
+   463
+  ],
+  "hintCount": 1898
  },
  "verses": [
   {
@@ -222,9 +246,9 @@
      "line": 0,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -255,15 +279,6 @@
   {
    "n": 10,
    "hints": [
-    {
-     "line": 1,
-     "word": "kusalanti",
-     "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
-     }
-    },
     {
      "line": 1,
      "word": "pavuccati",
@@ -305,9 +320,9 @@
      "line": 1,
      "word": "vatthu",
      "gloss": {
-      "pt": "terreno",
-      "en": "land",
-      "es": "terreno"
+      "en": "basis, object (vatthu)",
+      "pt": "base, objeto (vatthu)",
+      "es": "base, objeto (vatthu)"
      }
     }
    ]
@@ -319,9 +334,9 @@
      "line": 0,
      "word": "vatthu",
      "gloss": {
-      "pt": "terreno",
-      "en": "land",
-      "es": "terreno"
+      "en": "basis, object (vatthu)",
+      "pt": "base, objeto (vatthu)",
+      "es": "base, objeto (vatthu)"
      }
     },
     {
@@ -370,9 +385,9 @@
      "line": 1,
      "word": "sasatthāvacaro",
      "gloss": {
-      "pt": "dentro do domínio da violência",
-      "en": "within the domain of violence",
-      "es": "dentro del dominio de la violencia"
+      "en": "like one who goes about armed",
+      "pt": "como quem anda armado",
+      "es": "como quien anda armado"
      }
     }
    ]
@@ -384,9 +399,9 @@
      "line": 0,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -601,9 +616,9 @@
      "line": 0,
      "word": "rūpe",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -611,15 +626,6 @@
   {
    "n": 29,
    "hints": [
-    {
-     "line": 1,
-     "word": "kusalena",
-     "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
-     }
-    },
     {
      "line": 3,
      "word": "sakalampi",
@@ -726,9 +732,9 @@
      "line": 1,
      "word": "kammañca",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     }
    ]
@@ -754,9 +760,9 @@
      "line": 1,
      "word": "jāyanti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -768,9 +774,9 @@
      "line": 0,
      "word": "jāyare",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     },
     {
@@ -805,9 +811,9 @@
      "line": 1,
      "word": "paccayato",
      "gloss": {
-      "pt": "apoio",
-      "en": "support",
-      "es": "apoyo"
+      "en": "condition",
+      "pt": "condição",
+      "es": "condición"
      }
     },
     {
@@ -882,11 +888,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "kusaleheva",
+     "word": "idaṃ",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "en": "this",
+      "pt": "isto",
+      "es": "esto"
      }
     },
     {
@@ -907,9 +913,9 @@
      "line": 1,
      "word": "sattassa",
      "gloss": {
-      "pt": "sete (7)",
-      "en": "seven (7)",
-      "es": "siete (7)"
+      "en": "of a being",
+      "pt": "do ser (vivo)",
+      "es": "del ser (vivo)"
      }
     }
    ]
@@ -921,9 +927,9 @@
      "line": 0,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -947,11 +953,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "kusalena",
+     "word": "mataṃ",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "en": "held to be",
+      "pt": "considerado",
+      "es": "considerado"
      }
     }
    ]
@@ -972,9 +978,9 @@
      "line": 1,
      "word": "phale",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -1014,18 +1020,9 @@
      "line": 0,
      "word": "maggo",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
-     }
-    },
-    {
-     "line": 0,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     },
     {
@@ -1057,12 +1054,12 @@
    "n": 55,
    "hints": [
     {
-     "line": 1,
-     "word": "kusalo",
+     "line": 0,
+     "word": "pākaṃ",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "en": "resultant",
+      "pt": "resultante",
+      "es": "resultante"
      }
     }
    ]
@@ -1111,9 +1108,9 @@
      "line": 0,
      "word": "puthujjanakālasmiṃ",
      "gloss": {
-      "pt": "homem comum + tempo",
-      "en": "common man + time",
-      "es": "hombre común + tiempo"
+      "pt": "pessoa comum + tempo",
+      "en": "ordinary person + time",
+      "es": "persona común + tiempo"
      }
     }
    ]
@@ -1139,9 +1136,9 @@
      "line": 0,
      "word": "rūpe",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -1162,9 +1159,9 @@
      "line": 1,
      "word": "maggassāti",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -1176,9 +1173,9 @@
      "line": 1,
      "word": "jino",
      "gloss": {
-      "pt": "vencendo",
-      "en": "winning",
-      "es": "ganando"
+      "en": "the Victor (the Buddha)",
+      "pt": "o Vitorioso (o Buda)",
+      "es": "el Victorioso (el Buda)"
      }
     }
    ]
@@ -1207,15 +1204,6 @@
       "pt": "tendo feito",
       "en": "having done",
       "es": "habiendo hecho"
-     }
-    },
-    {
-     "line": 1,
-     "word": "niddiṭṭhā",
-     "gloss": {
-      "pt": "definido",
-      "en": "defined",
-      "es": "definido"
      }
     }
    ]
@@ -1255,9 +1243,9 @@
      "line": 1,
      "word": "karissāmi",
      "gloss": {
-      "pt": "fará",
-      "en": "will make",
-      "es": "hará"
+      "en": "I shall make",
+      "pt": "farei",
+      "es": "haré"
      }
     }
    ]
@@ -1269,9 +1257,9 @@
      "line": 0,
      "word": "matā",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerados",
+      "es": "considerados"
      }
     }
    ]
@@ -1388,15 +1376,6 @@
       "pt": "contato sensorial",
       "en": "sense contact",
       "es": "contacto sensorial"
-     }
-    },
-    {
-     "line": 0,
-     "word": "vedanāya",
-     "gloss": {
-      "pt": "experiência sentida",
-      "en": "felt experience",
-      "es": "experiencia sentida (agradable, desagradable o neutra)"
      }
     }
    ]
@@ -1543,9 +1522,9 @@
      "line": 0,
      "word": "rūpena",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -1557,18 +1536,18 @@
      "line": 1,
      "word": "bhūtānaṃ",
      "gloss": {
-      "pt": "tornado",
-      "en": "become",
-      "es": "llegado a ser"
+      "en": "primary element (bhūta)",
+      "pt": "elemento primário (bhūta)",
+      "es": "elemento primario (bhūta)"
      }
     },
     {
      "line": 1,
      "word": "ghaṭṭanāya",
      "gloss": {
-      "pt": "conflitando",
-      "en": "conflicting",
-      "es": "conflicto"
+      "en": "impact, striking",
+      "pt": "impacto, choque",
+      "es": "impacto, choque"
      }
     }
    ]
@@ -1603,9 +1582,9 @@
      "line": 1,
      "word": "mati",
      "gloss": {
-      "pt": "sabedoria",
-      "en": "wisdom",
-      "es": "sabiduría"
+      "en": "understanding",
+      "pt": "entendimento",
+      "es": "entendimiento"
      }
     }
    ]
@@ -1640,9 +1619,9 @@
      "line": 0,
      "word": "rūpe",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -1651,12 +1630,12 @@
    "n": 91,
    "hints": [
     {
-     "line": 0,
-     "word": "cittuppādā",
+     "line": 1,
+     "word": "tesamuppattiṃ",
      "gloss": {
-      "pt": "gênese da consciência",
-      "en": "genesis of consciousness",
-      "es": "génesis de citta"
+      "pt": "surgimento",
+      "en": "arising",
+      "es": "surgimiento"
      }
     }
    ]
@@ -1668,9 +1647,9 @@
      "line": 0,
      "word": "pavakkhāmi",
      "gloss": {
-      "pt": "dirá",
-      "en": "will tell",
-      "es": "contará"
+      "en": "I shall explain",
+      "pt": "explicarei",
+      "es": "explicaré"
      }
     }
    ]
@@ -1682,9 +1661,9 @@
      "line": 0,
      "word": "manakkāro",
      "gloss": {
-      "pt": "ideação, consideração",
-      "en": "ideation, consideration",
-      "es": "ideación, consideración"
+      "en": "attention (manasikāra)",
+      "pt": "atenção (manasikāra)",
+      "es": "atención (manasikāra)"
      }
     }
    ]
@@ -1693,21 +1672,12 @@
    "n": 94,
    "hints": [
     {
-     "line": 0,
-     "word": "saññā",
-     "gloss": {
-      "pt": "percepção",
-      "en": "perception",
-      "es": "percepción"
-     }
-    },
-    {
      "line": 1,
      "word": "manakkāro",
      "gloss": {
-      "pt": "ideação, consideração",
-      "en": "ideation, consideration",
-      "es": "ideación, consideración"
+      "en": "attention (manasikāra)",
+      "pt": "atenção (manasikāra)",
+      "es": "atención (manasikāra)"
      }
     }
    ]
@@ -1730,12 +1700,12 @@
    "n": 96,
    "hints": [
     {
-     "line": 0,
-     "word": "pīti",
+     "line": 1,
+     "word": "pañcapaññāsa",
      "gloss": {
-      "pt": "alegria",
-      "en": "delight",
-      "es": "alegría"
+      "pt": "cinquenta e cinco (55)",
+      "en": "fifty-five (55)",
+      "es": "cincuenta y cinco (55)"
      }
     }
    ]
@@ -1809,12 +1779,12 @@
    "n": 101,
    "hints": [
     {
-     "line": 0,
-     "word": "sati",
+     "line": 1,
+     "word": "ekūnavīsati",
      "gloss": {
-      "pt": "atenção plena",
-      "en": "mindfulness",
-      "es": "atención plena"
+      "pt": "dezenove",
+      "en": "nineteen",
+      "es": "diecinueve"
      }
     }
    ]
@@ -1826,9 +1796,9 @@
      "line": 0,
      "word": "jāyanti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -1840,9 +1810,9 @@
      "line": 0,
      "word": "jāyati",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -1854,9 +1824,9 @@
      "line": 1,
      "word": "viratittayaṃ",
      "gloss": {
-      "pt": "interrupção + tríade",
-      "en": "stopping + triad",
-      "es": "cese + triada"
+      "en": "the triad of abstinences",
+      "pt": "a tríade das abstinências",
+      "es": "la tríada de abstinencias"
      }
     }
    ]
@@ -1864,15 +1834,6 @@
   {
    "n": 105,
    "hints": [
-    {
-     "line": 0,
-     "word": "sati",
-     "gloss": {
-      "pt": "atenção plena",
-      "en": "mindfulness",
-      "es": "atención plena"
-     }
-    },
     {
      "line": 1,
      "word": "cha",
@@ -1887,15 +1848,6 @@
   {
    "n": 106,
    "hints": [
-    {
-     "line": 1,
-     "word": "kusalena",
-     "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
-     }
-    },
     {
      "line": 1,
      "word": "pakāsitā",
@@ -1914,9 +1866,9 @@
      "line": 1,
      "word": "jāyare",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -1988,9 +1940,9 @@
      "line": 0,
      "word": "jāyanti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -2000,20 +1952,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "saññā",
+     "word": "jīvitaṃ",
      "gloss": {
-      "pt": "percepção",
-      "en": "perception",
-      "es": "percepción"
-     }
-    },
-    {
-     "line": 0,
-     "word": "mano",
-     "gloss": {
-      "pt": "mente",
-      "en": "mind",
-      "es": "mente"
+      "pt": "vida",
+      "en": "life",
+      "es": "vida"
      }
     }
    ]
@@ -2037,20 +1980,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "jhānaṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
-    {
-     "line": 0,
      "word": "mataṃ",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerado",
+      "es": "considerado"
      }
     }
    ]
@@ -2074,11 +2008,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "jhānaṅgāni",
+     "word": "uddhare",
      "gloss": {
-      "pt": "componente de meditação",
-      "en": "component of meditation",
-      "es": "componente de meditación"
+      "pt": "puxa para cima",
+      "en": "pulls up",
+      "es": "tira hacia arriba"
      }
     }
    ]
@@ -2164,9 +2098,9 @@
      "line": 1,
      "word": "maggo",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -2178,18 +2112,18 @@
      "line": 0,
      "word": "maggo",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     },
     {
      "line": 0,
      "word": "mato",
      "gloss": {
-      "pt": "não (proibitivo)",
-      "en": "do not (prohibitive)",
-      "es": "no (prohibitivo)"
+      "en": "held to be",
+      "pt": "considerado",
+      "es": "considerado"
      }
     }
    ]
@@ -2261,9 +2195,9 @@
      "line": 1,
      "word": "jāyanti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -2275,9 +2209,9 @@
      "line": 0,
      "word": "pavakkhāmi",
      "gloss": {
-      "pt": "dirá",
-      "en": "will tell",
-      "es": "contará"
+      "en": "I shall explain",
+      "pt": "explicarei",
+      "es": "explicaré"
      }
     }
    ]
@@ -2347,11 +2281,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "mānasaṃ",
+     "word": "vuttapakāraṃ",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "da maneira descrita",
+      "en": "in the manner described",
+      "es": "de la manera descrita"
      }
     }
    ]
@@ -2363,9 +2297,9 @@
      "line": 0,
      "word": "rūpe",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -2375,11 +2309,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "mānasā",
+     "word": "tecattālīsa",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "quarenta e três (43)",
+      "en": "forty three (43)",
+      "es": "cuarenta y tres (43)"
      }
     }
    ]
@@ -2447,9 +2381,9 @@
      "line": 0,
      "word": "matā",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerados",
+      "es": "considerados"
      }
     }
    ]
@@ -2526,9 +2460,9 @@
      "line": 0,
      "word": "janakājanakādito",
      "gloss": {
-      "pt": "produzindo + após etc",
-      "en": "producing + after etc",
-      "es": "que produce + después de etc"
+      "en": "by producing or not producing etc.",
+      "pt": "por gerar ou não gerar etc.",
+      "es": "por generar o no generar etc."
      }
     }
    ]
@@ -2563,18 +2497,18 @@
      "line": 0,
      "word": "rūpāni",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
      "line": 1,
-     "word": "mānasā",
+     "word": "viññattiṃ",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "intimação",
+      "en": "intimation",
+      "es": "intimación"
      }
     }
    ]
@@ -2583,12 +2517,12 @@
    "n": 146,
    "hints": [
     {
-     "line": 1,
-     "word": "mānasā",
+     "line": 0,
+     "word": "mahaggatamānasā",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "sublime (mahaggata) + mental",
+      "en": "exalted (mahaggata) + mental",
+      "es": "sublime (mahaggata) + mental"
      }
     }
    ]
@@ -2600,9 +2534,9 @@
      "line": 0,
      "word": "rūpāni",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -2637,9 +2571,9 @@
      "line": 0,
      "word": "rūpāni",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -2649,11 +2583,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "mānasā",
+     "word": "karonti",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "faz",
+      "en": "does",
+      "es": "hace"
      }
     }
    ]
@@ -2665,9 +2599,9 @@
      "line": 0,
      "word": "pañcaṭṭhānapabhedato",
      "gloss": {
-      "pt": "cinco aspectos + etimologia",
-      "en": "five aspects + etymology",
-      "es": "cinco aspectos + etimología"
+      "pt": "cinco aspectos + divisão, classificação",
+      "en": "five aspects + division, classification",
+      "es": "cinco aspectos + división, clasificación"
      }
     }
    ]
@@ -2783,20 +2717,20 @@
    "hints": [
     {
      "line": 0,
-     "word": "sati",
+     "word": "balavārammaṇe",
      "gloss": {
-      "pt": "atenção plena",
-      "en": "mindfulness",
-      "es": "atención plena"
+      "pt": "forte + objeto",
+      "en": "strong + object",
+      "es": "fuerte + objeto"
      }
     },
     {
      "line": 1,
      "word": "voṭṭhabbanaṃ",
      "gloss": {
-      "pt": "?? (abhi) estabelecendo",
-      "en": "?? (abhi) establishing",
-      "es": "?? (abhi) estableciendo"
+      "en": "determining (voṭṭhabbana)",
+      "pt": "determinação (voṭṭhabbana)",
+      "es": "determinación (voṭṭhabbana)"
      }
     }
    ]
@@ -2822,18 +2756,18 @@
      "line": 1,
      "word": "nava",
      "gloss": {
-      "pt": "novo",
-      "en": "new",
-      "es": "nuevo"
+      "en": "nine (9)",
+      "pt": "nove (9)",
+      "es": "nueve (9)"
      }
     },
     {
      "line": 1,
      "word": "matā",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerados",
+      "es": "considerados"
      }
     }
    ]
@@ -2896,9 +2830,9 @@
      "line": 1,
      "word": "idaṃ",
      "gloss": {
-      "pt": "aqui",
-      "en": "here",
-      "es": "aquí"
+      "en": "this",
+      "pt": "isto",
+      "es": "esto"
      }
     }
    ]
@@ -2977,11 +2911,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "mano",
+     "word": "aṭṭhavidhaṃ",
      "gloss": {
-      "pt": "mente",
-      "en": "mind",
-      "es": "mente"
+      "pt": "óctuplo",
+      "en": "eightfold",
+      "es": "óctuple"
      }
     }
    ]
@@ -2993,9 +2927,9 @@
      "line": 0,
      "word": "ekekagocarā",
      "gloss": {
-      "pt": "um a um + alimento",
-      "en": "one by one + food",
-      "es": "uno a uno + comida"
+      "pt": "um a um + domínio, campo de objetos",
+      "en": "one by one + range, domain",
+      "es": "uno a uno + dominio, campo de objetos"
      }
     },
     {
@@ -3088,11 +3022,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "manoviññāṇadhātuyā",
+     "word": "bhedo",
      "gloss": {
-      "pt": "conhecimento",
-      "en": "knowing",
-      "es": "conocer"
+      "pt": "ruptura",
+      "en": "breakup",
+      "es": "ruptura"
      }
     }
    ]
@@ -3132,9 +3066,9 @@
      "line": 1,
      "word": "ṭhitaṃ",
      "gloss": {
-      "pt": "estacionário",
-      "en": "stationary",
-      "es": "estacionario"
+      "en": "established, standing",
+      "pt": "estabelecido, situado",
+      "es": "establecido, situado"
      }
     }
    ]
@@ -3146,9 +3080,9 @@
      "line": 0,
      "word": "cuddasadhā",
      "gloss": {
-      "pt": "líquido amniótico + zombaria",
-      "en": "amniotic fluid + mockery",
-      "es": "líquido amniótico + burla"
+      "en": "fourteenfold",
+      "pt": "de catorze modos",
+      "es": "de catorce modos"
      }
     }
    ]
@@ -3199,12 +3133,12 @@
    "n": 181,
    "hints": [
     {
-     "line": 1,
-     "word": "kusalo",
+     "line": 2,
+     "word": "atthā",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "pt": "significado",
+      "en": "meaning",
+      "es": "significado"
      }
     }
    ]
@@ -3216,9 +3150,9 @@
      "line": 0,
      "word": "pavakkhāmi",
      "gloss": {
-      "pt": "dirá",
-      "en": "will tell",
-      "es": "contará"
+      "en": "I shall explain",
+      "pt": "explicarei",
+      "es": "explicaré"
      }
     },
     {
@@ -3350,9 +3284,9 @@
      "line": 0,
      "word": "pabhedato",
      "gloss": {
-      "pt": "etimologia",
-      "en": "etymology",
-      "es": "etimología"
+      "en": "division, classification",
+      "pt": "divisão, classificação",
+      "es": "división, clasificación"
      }
     }
    ]
@@ -3364,9 +3298,9 @@
      "line": 0,
      "word": "jāyanti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -3438,9 +3372,9 @@
      "line": 1,
      "word": "jāyanti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -3461,9 +3395,9 @@
      "line": 1,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -3489,9 +3423,9 @@
      "line": 0,
      "word": "jāyanti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -3563,9 +3497,9 @@
      "line": 0,
      "word": "jāyati",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     },
     {
@@ -3586,9 +3520,9 @@
      "line": 0,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     },
     {
@@ -3609,9 +3543,9 @@
      "line": 1,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -3674,9 +3608,9 @@
      "line": 0,
      "word": "jāyare",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -3697,9 +3631,9 @@
      "line": 1,
      "word": "jāyanti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -3743,9 +3677,9 @@
      "line": 1,
      "word": "maggā",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -3836,18 +3770,18 @@
      "line": 0,
      "word": "sattassa",
      "gloss": {
-      "pt": "sete (7)",
-      "en": "seven (7)",
-      "es": "siete (7)"
+      "en": "of a being",
+      "pt": "do ser (vivo)",
+      "es": "del ser (vivo)"
      }
     },
     {
      "line": 0,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -3868,9 +3802,9 @@
      "line": 1,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -3905,9 +3839,9 @@
      "line": 0,
      "word": "jāyanti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -3919,9 +3853,9 @@
      "line": 0,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     },
     {
@@ -3949,11 +3883,11 @@
     },
     {
      "line": 1,
-     "word": "mānasā",
+     "word": "puññāni",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "mérito, ação meritória",
+      "en": "merit, meritorious action",
+      "es": "mérito, acción meritoria"
      }
     }
    ]
@@ -3965,9 +3899,9 @@
      "line": 0,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     },
     {
@@ -3988,9 +3922,9 @@
      "line": 0,
      "word": "jāyantīti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -4002,9 +3936,9 @@
      "line": 0,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -4016,18 +3950,18 @@
      "line": 1,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     },
     {
      "line": 2,
      "word": "jāyantīti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -4039,9 +3973,9 @@
      "line": 0,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     },
     {
@@ -4076,9 +4010,9 @@
      "line": 1,
      "word": "jāyanteti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -4141,9 +4075,9 @@
      "line": 0,
      "word": "jāyare",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -4155,18 +4089,18 @@
      "line": 0,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     },
     {
      "line": 1,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -4178,9 +4112,9 @@
      "line": 1,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -4206,9 +4140,9 @@
      "line": 1,
      "word": "jāyare",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -4243,9 +4177,9 @@
      "line": 1,
      "word": "phalena",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -4257,9 +4191,9 @@
      "line": 0,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -4271,9 +4205,9 @@
      "line": 0,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -4299,9 +4233,9 @@
      "line": 1,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -4313,9 +4247,9 @@
      "line": 0,
      "word": "jāyare",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     },
     {
@@ -4334,11 +4268,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "mānasā",
+     "word": "sattavīsati",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "vinte e sete",
+      "en": "twenty-seven",
+      "es": "veintisiete"
      }
     }
    ]
@@ -4361,15 +4295,6 @@
    "n": 246,
    "hints": [
     {
-     "line": 0,
-     "word": "mānasā",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
-     }
-    },
-    {
      "line": 1,
      "word": "vibhāvinā",
      "gloss": {
@@ -4387,9 +4312,9 @@
      "line": 1,
      "word": "jāyantīti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -4401,9 +4326,9 @@
      "line": 1,
      "word": "phalena",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -4429,9 +4354,9 @@
      "line": 1,
      "word": "sattassa",
      "gloss": {
-      "pt": "sete (7)",
-      "en": "seven (7)",
-      "es": "siete (7)"
+      "en": "of a being",
+      "pt": "do ser (vivo)",
+      "es": "del ser (vivo)"
      }
     }
    ]
@@ -4457,9 +4382,9 @@
      "line": 1,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -4471,9 +4396,9 @@
      "line": 0,
      "word": "sattassa",
      "gloss": {
-      "pt": "sete (7)",
-      "en": "seven (7)",
-      "es": "siete (7)"
+      "en": "of a being",
+      "pt": "do ser (vivo)",
+      "es": "del ser (vivo)"
      }
     }
    ]
@@ -4485,9 +4410,9 @@
      "line": 0,
      "word": "jāyare",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -4499,9 +4424,9 @@
      "line": 1,
      "word": "jāyare",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -4513,9 +4438,9 @@
      "line": 1,
      "word": "sattassa",
      "gloss": {
-      "pt": "sete (7)",
-      "en": "seven (7)",
-      "es": "siete (7)"
+      "en": "of a being",
+      "pt": "do ser (vivo)",
+      "es": "del ser (vivo)"
      }
     }
    ]
@@ -4527,9 +4452,9 @@
      "line": 1,
      "word": "jāyantīti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -4541,18 +4466,18 @@
      "line": 0,
      "word": "sattassa",
      "gloss": {
-      "pt": "sete (7)",
-      "en": "seven (7)",
-      "es": "siete (7)"
+      "en": "of a being",
+      "pt": "do ser (vivo)",
+      "es": "del ser (vivo)"
      }
     },
     {
      "line": 1,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -4564,18 +4489,9 @@
      "line": 0,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
-     }
-    },
-    {
-     "line": 1,
-     "word": "mānasā",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -4601,9 +4517,9 @@
      "line": 1,
      "word": "uppajjanti",
      "gloss": {
-      "pt": "aparece",
-      "en": "appears",
-      "es": "aparece"
+      "en": "arises",
+      "pt": "surge",
+      "es": "surge"
      }
     }
    ]
@@ -4615,9 +4531,9 @@
      "line": 1,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -4629,18 +4545,9 @@
      "line": 0,
      "word": "maggaṃ",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
-     }
-    },
-    {
-     "line": 1,
-     "word": "dasa",
-     "gloss": {
-      "pt": "dez (10)",
-      "en": "ten (10)",
-      "es": "diez (10)"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -4664,11 +4571,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "mānasā",
+     "word": "sabbā",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "todo, toda",
+      "en": "all",
+      "es": "todo, toda"
      }
     }
    ]
@@ -4731,9 +4638,9 @@
      "line": 0,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     },
     {
@@ -4782,9 +4689,9 @@
      "line": 0,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -4838,9 +4745,9 @@
      "line": 0,
      "word": "nava",
      "gloss": {
-      "pt": "novo",
-      "en": "new",
-      "es": "nuevo"
+      "en": "nine (9)",
+      "pt": "nove (9)",
+      "es": "nueve (9)"
      }
     }
    ]
@@ -4852,9 +4759,9 @@
      "line": 1,
      "word": "jāyare",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -4898,15 +4805,6 @@
       "en": "four",
       "es": "cuatro"
      }
-    },
-    {
-     "line": 1,
-     "word": "mahaggatā",
-     "gloss": {
-      "en": "exalted (mahaggata)",
-      "pt": "sublime (mahaggata)",
-      "es": "sublime (mahaggata)"
-     }
     }
    ]
   },
@@ -4917,9 +4815,9 @@
      "line": 0,
      "word": "puthujjanānañca",
      "gloss": {
-      "pt": "homem comum",
-      "en": "common man",
-      "es": "hombre común"
+      "en": "ordinary person",
+      "pt": "pessoa comum",
+      "es": "persona común"
      }
     }
    ]
@@ -4977,9 +4875,9 @@
      "line": 0,
      "word": "jāyare",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -5139,9 +5037,9 @@
      "line": 0,
      "word": "bhūte",
      "gloss": {
-      "pt": "tornado",
-      "en": "become",
-      "es": "llegado a ser"
+      "en": "primary element (bhūta)",
+      "pt": "elemento primário (bhūta)",
+      "es": "elemento primario (bhūta)"
      }
     },
     {
@@ -5227,9 +5125,9 @@
      "line": 1,
      "word": "mataṃ",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerado",
+      "es": "considerado"
      }
     }
    ]
@@ -5239,20 +5137,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "nāmañca",
-     "gloss": {
-      "en": "mentality (nāma)",
-      "pt": "mentalidade",
-      "es": "mentalidad"
-     }
-    },
-    {
-     "line": 0,
      "word": "rūpañca",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -5264,9 +5153,9 @@
      "line": 1,
      "word": "rūpe",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -5278,9 +5167,9 @@
      "line": 1,
      "word": "rūpādayo",
      "gloss": {
-      "pt": "matéria + etc",
-      "en": "matter + etc",
-      "es": "materia + etc"
+      "pt": "forma, matéria + etc",
+      "en": "form, matter + etc",
+      "es": "forma, materia + etc"
      }
     }
    ]
@@ -5292,18 +5181,9 @@
      "line": 0,
      "word": "gocaraṃ",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
-     }
-    },
-    {
-     "line": 1,
-     "word": "mano",
-     "gloss": {
-      "pt": "mente",
-      "en": "mind",
-      "es": "mente"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     }
    ]
@@ -5311,15 +5191,6 @@
   {
    "n": 303,
    "hints": [
-    {
-     "line": 0,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
-     }
-    },
     {
      "line": 0,
      "word": "satthunā",
@@ -5338,9 +5209,9 @@
      "line": 0,
      "word": "gocarā",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     }
    ]
@@ -5348,15 +5219,6 @@
   {
    "n": 305,
    "hints": [
-    {
-     "line": 1,
-     "word": "sati",
-     "gloss": {
-      "pt": "atenção plena",
-      "en": "mindfulness",
-      "es": "atención plena"
-     }
-    },
     {
      "line": 1,
      "word": "bhave",
@@ -5384,9 +5246,9 @@
      "line": 1,
      "word": "mataṃ",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerado",
+      "es": "considerado"
      }
     }
    ]
@@ -5398,9 +5260,9 @@
      "line": 1,
      "word": "parittārammaṇā",
      "gloss": {
-      "pt": "pequeno + objeto",
-      "en": "little + object",
-      "es": "pequeño + objeto"
+      "pt": "limitado + objeto",
+      "en": "limited + object",
+      "es": "limitado + objeto"
      }
     }
    ]
@@ -5426,9 +5288,9 @@
      "line": 1,
      "word": "gocaro",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     }
    ]
@@ -5438,20 +5300,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "karonte",
-     "gloss": {
-      "pt": "fazendo",
-      "en": "doing",
-      "es": "haciendo"
-     }
-    },
-    {
-     "line": 1,
      "word": "gocaro",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     }
    ]
@@ -5463,9 +5316,9 @@
      "line": 0,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -5477,9 +5330,9 @@
      "line": 1,
      "word": "gocarā",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     }
    ]
@@ -5495,15 +5348,6 @@
       "en": "six (6)",
       "es": "seis (6)"
      }
-    },
-    {
-     "line": 1,
-     "word": "tikālikā",
-     "gloss": {
-      "pt": "tríplice + mentira",
-      "en": "three-fold + lie",
-      "es": "triple + mentira"
-     }
     }
    ]
   },
@@ -5512,11 +5356,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "mahaggatagocaraṃ",
+     "word": "niyataṃ",
      "gloss": {
-      "pt": "sublime (mahaggata) + alimento",
-      "en": "exalted (mahaggata) + food",
-      "es": "sublime (mahaggata) + comida"
+      "pt": "fixo",
+      "en": "fixed",
+      "es": "fijo"
      }
     }
    ]
@@ -5528,9 +5372,9 @@
      "line": 1,
      "word": "gocaro",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     }
    ]
@@ -5553,12 +5397,12 @@
    "n": 317,
    "hints": [
     {
-     "line": 0,
-     "word": "mahaggatagocarā",
+     "line": 1,
+     "word": "navattabbāva",
      "gloss": {
-      "pt": "sublime (mahaggata) + alimento",
-      "en": "exalted (mahaggata) + food",
-      "es": "sublime (mahaggata) + comida"
+      "en": "not classifiable",
+      "pt": "não classificáveis",
+      "es": "no clasificables"
      }
     }
    ]
@@ -5584,9 +5428,9 @@
      "line": 0,
      "word": "gocaro",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     }
    ]
@@ -5612,9 +5456,9 @@
      "line": 1,
      "word": "ekanta",
      "gloss": {
-      "pt": "unilateral",
-      "en": "one-sided",
-      "es": "unilateral"
+      "en": "exclusively",
+      "pt": "exclusivamente",
+      "es": "exclusivamente"
      }
     }
    ]
@@ -5626,9 +5470,9 @@
      "line": 1,
      "word": "gocarā",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     }
    ]
@@ -5637,12 +5481,12 @@
    "n": 323,
    "hints": [
     {
-     "line": 1,
-     "word": "mānasā",
+     "line": 0,
+     "word": "santīraṇattayampi",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "investigação + tríade",
+      "en": "investigation + triad",
+      "es": "investigación + triada"
      }
     }
    ]
@@ -5705,9 +5549,9 @@
      "line": 0,
      "word": "rūpato",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -5719,18 +5563,18 @@
      "line": 0,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     },
     {
      "line": 0,
      "word": "maggaṃ",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -5756,18 +5600,18 @@
      "line": 1,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     },
     {
      "line": 1,
      "word": "maggaṃ",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -5779,18 +5623,18 @@
      "line": 1,
      "word": "maggaṃ",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     },
     {
      "line": 1,
      "word": "gocaraṃ",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     }
    ]
@@ -5802,18 +5646,18 @@
      "line": 1,
      "word": "maggaṃ",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     },
     {
      "line": 1,
      "word": "gocaraṃ",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     }
    ]
@@ -5834,9 +5678,9 @@
      "line": 1,
      "word": "gocaraṃ",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     }
    ]
@@ -5848,18 +5692,18 @@
      "line": 1,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     },
     {
      "line": 1,
      "word": "maggaṃ",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -5871,9 +5715,9 @@
      "line": 0,
      "word": "magga",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     },
     {
@@ -5891,12 +5735,12 @@
    "n": 336,
    "hints": [
     {
-     "line": 1,
-     "word": "mānasaṃ",
+     "line": 0,
+     "word": "jānāti",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "sabe",
+      "en": "knows",
+      "es": "sabe"
      }
     }
    ]
@@ -5912,15 +5756,6 @@
       "en": "knows",
       "es": "sabe"
      }
-    },
-    {
-     "line": 0,
-     "word": "mānasaṃ",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
-     }
     }
    ]
   },
@@ -5934,15 +5769,6 @@
       "pt": "sabe",
       "en": "knows",
       "es": "sabe"
-     }
-    },
-    {
-     "line": 1,
-     "word": "mānasaṃ",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
      }
     }
    ]
@@ -6005,17 +5831,7 @@
   },
   {
    "n": 343,
-   "hints": [
-    {
-     "line": 0,
-     "word": "tebhūmakusalassa",
-     "gloss": {
-      "pt": "plano + insalutar",
-      "en": "plane + unwholesome",
-      "es": "plano + insalubre"
-     }
-    }
-   ]
+   "hints": []
   },
   {
    "n": 344,
@@ -6036,11 +5852,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "kusalassa",
+     "word": "pañcamassāpi",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "pt": "quinto",
+      "en": "fifth",
+      "es": "quinto"
      }
     }
    ]
@@ -6108,9 +5924,9 @@
      "line": 0,
      "word": "rūpe",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -6122,9 +5938,9 @@
      "line": 0,
      "word": "gocaro",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     },
     {
@@ -6145,9 +5961,9 @@
      "line": 0,
      "word": "rūpatopi",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -6170,12 +5986,12 @@
    "n": 354,
    "hints": [
     {
-     "line": 0,
-     "word": "tathevākusalassa",
+     "line": 1,
+     "word": "rāsīnametesaṃ",
      "gloss": {
-      "pt": "insalutar",
-      "en": "unwholesome",
-      "es": "insalubre"
+      "pt": "monte",
+      "en": "heap",
+      "es": "montón"
      }
     }
    ]
@@ -6187,9 +6003,9 @@
      "line": 0,
      "word": "rūpe",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -6212,12 +6028,12 @@
    "n": 357,
    "hints": [
     {
-     "line": 1,
-     "word": "kusalassa",
+     "line": 0,
+     "word": "catusamuṭṭhānaṃ",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "pt": "que tem quatro origens",
+      "en": "having four origins",
+      "es": "que tiene cuatro orígenes"
      }
     }
    ]
@@ -6257,9 +6073,9 @@
      "line": 0,
      "word": "phalassa",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -6308,9 +6124,9 @@
      "line": 1,
      "word": "matā",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerados",
+      "es": "considerados"
      }
     }
    ]
@@ -6322,9 +6138,9 @@
      "line": 0,
      "word": "matā",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerados",
+      "es": "considerados"
      }
     }
    ]
@@ -6404,15 +6220,6 @@
    "hints": [
     {
      "line": 1,
-     "word": "kusalassāpi",
-     "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
-     }
-    },
-    {
-     "line": 1,
      "word": "vipākassa",
      "gloss": {
       "pt": "resultado",
@@ -6471,9 +6278,9 @@
      "line": 1,
      "word": "jāyanti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -6513,9 +6320,9 @@
      "line": 0,
      "word": "kammāni",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     },
     {
@@ -6554,9 +6361,9 @@
      "line": 1,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -6596,9 +6403,9 @@
      "line": 0,
      "word": "kammaṃ",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     },
     {
@@ -6619,9 +6426,9 @@
      "line": 0,
      "word": "kammena",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     }
    ]
@@ -6633,9 +6440,9 @@
      "line": 0,
      "word": "kammena",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     }
    ]
@@ -6647,9 +6454,9 @@
      "line": 1,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -6659,11 +6466,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "kusalassa",
+     "word": "soḷasa",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "pt": "dezesseis (16)",
+      "en": "sixteen (16)",
+      "es": "dieciséis (16)"
      }
     }
    ]
@@ -6738,11 +6545,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "kusale",
+     "word": "gate",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "pt": "ido (a)",
+      "en": "gone (to)",
+      "es": "ido (a)"
      }
     },
     {
@@ -6827,15 +6634,6 @@
       "en": "two (2)",
       "es": "dos (2)"
      }
-    },
-    {
-     "line": 1,
-     "word": "nti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
-     }
     }
    ]
   },
@@ -6857,15 +6655,6 @@
    "n": 396,
    "hints": [
     {
-     "line": 0,
-     "word": "nti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
-     }
-    },
-    {
      "line": 1,
      "word": "pañcapi",
      "gloss": {
@@ -6879,15 +6668,6 @@
   {
    "n": 397,
    "hints": [
-    {
-     "line": 0,
-     "word": "kusalaṃ",
-     "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
-     }
-    },
     {
      "line": 0,
      "word": "javanaṃ",
@@ -6957,9 +6737,9 @@
      "line": 1,
      "word": "jāyare",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -7040,9 +6820,9 @@
      "line": 1,
      "word": "uppajjanti",
      "gloss": {
-      "pt": "aparece",
-      "en": "appears",
-      "es": "aparece"
+      "en": "arises",
+      "pt": "surge",
+      "es": "surge"
      }
     }
    ]
@@ -7068,9 +6848,9 @@
      "line": 0,
      "word": "sasaṅkhāra",
      "gloss": {
-      "pt": "intencional",
-      "en": "intentional",
-      "es": "intencional"
+      "en": "prompted",
+      "pt": "com instigação",
+      "es": "con instigación"
      }
     }
    ]
@@ -7105,9 +6885,9 @@
      "line": 0,
      "word": "gocarassa",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     }
    ]
@@ -7119,9 +6899,9 @@
      "line": 0,
      "word": "gocare",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     },
     {
@@ -7156,9 +6936,9 @@
      "line": 0,
      "word": "kammena",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     },
     {
@@ -7216,9 +6996,9 @@
      "line": 0,
      "word": "kammena",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     },
     {
@@ -7239,9 +7019,9 @@
      "line": 0,
      "word": "kammena",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     }
    ]
@@ -7341,9 +7121,9 @@
      "line": 0,
      "word": "duhetūnaṃ",
      "gloss": {
-      "pt": "por causa (de)",
-      "en": "because (of)",
-      "es": "por causa (de)"
+      "en": "with two roots",
+      "pt": "de duas raízes",
+      "es": "de dos raíces"
      }
     }
    ]
@@ -7355,18 +7135,18 @@
      "line": 0,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     },
     {
      "line": 1,
-     "word": "nti",
+     "word": "nāmaṃ",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "en": "mentality (nāma)",
+      "pt": "mentalidade",
+      "es": "mentalidad"
      }
     }
    ]
@@ -7475,9 +7255,9 @@
      "line": 0,
      "word": "kammena",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     },
     {
@@ -7498,9 +7278,9 @@
      "line": 0,
      "word": "kammena",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     },
     {
@@ -7519,15 +7299,6 @@
    "hints": [
     {
      "line": 0,
-     "word": "kusalesu",
-     "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
-     }
-    },
-    {
-     "line": 0,
      "word": "catūsupi",
      "gloss": {
       "pt": "quatro",
@@ -7541,12 +7312,12 @@
    "n": 432,
    "hints": [
     {
-     "line": 1,
-     "word": "manoviññāṇadhātuyā",
+     "line": 0,
+     "word": "pākabhūtāya",
      "gloss": {
-      "pt": "conhecimento",
-      "en": "knowing",
-      "es": "conocer"
+      "en": "being resultant",
+      "pt": "sendo resultante",
+      "es": "siendo resultante"
      }
     }
    ]
@@ -7969,11 +7740,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "jhānaṃ",
+     "word": "paccavekkhato",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "revendo",
+      "en": "reviewing",
+      "es": "revisando"
      }
     }
    ]
@@ -8036,17 +7807,7 @@
   },
   {
    "n": 463,
-   "hints": [
-    {
-     "line": 0,
-     "word": "manoviññāṇadhātu",
-     "gloss": {
-      "pt": "conhecimento",
-      "en": "knowing",
-      "es": "conocer"
-     }
-    }
-   ]
+   "hints": []
   },
   {
    "n": 464,
@@ -8083,18 +7844,18 @@
      "line": 0,
      "word": "jāyatu",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     },
     {
-     "line": 0,
-     "word": "mānasaṃ",
+     "line": 1,
+     "word": "paṇḍita",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "sábio, astuto",
+      "en": "wise, astute",
+      "es": "sabio, astuto"
      }
     }
    ]
@@ -8106,18 +7867,9 @@
      "line": 0,
      "word": "jāyati",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
-     }
-    },
-    {
-     "line": 0,
-     "word": "mānasaṃ",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -8143,9 +7895,9 @@
      "line": 0,
      "word": "phalapupphādidhāraṇaṃ",
      "gloss": {
-      "pt": "consequência + flor + etc + carregando",
-      "en": "consequence + flower + etc + carrying",
-      "es": "consecuencia + flor + etc + llevando"
+      "pt": "fruto + flor + etc + carregando",
+      "en": "fruit + flower + etc + carrying",
+      "es": "fruto + flor + etc + llevando"
      }
     }
    ]
@@ -8222,9 +7974,9 @@
      "line": 2,
      "word": "dhīro",
      "gloss": {
-      "pt": "estável",
-      "en": "stable",
-      "es": "estable"
+      "en": "wise, steadfast",
+      "pt": "sábio, firme",
+      "es": "sabio, firme"
      }
     }
    ]
@@ -8233,12 +7985,12 @@
    "n": 475,
    "hints": [
     {
-     "line": 0,
-     "word": "mānasaṃ",
+     "line": 1,
+     "word": "kathīyati",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "é falado",
+      "en": "is spoken",
+      "es": "es hablado"
      }
     }
    ]
@@ -8361,9 +8113,9 @@
      "line": 1,
      "word": "gahetvārammaṇaṃ",
      "gloss": {
-      "pt": "aquele que agarra + objeto",
-      "en": "grasper + object",
-      "es": "el que agarra + objeto"
+      "en": "having taken as object",
+      "pt": "tendo tomado como objeto",
+      "es": "habiendo tomado como objeto"
      }
     }
    ]
@@ -8375,9 +8127,9 @@
      "line": 0,
      "word": "mataṃ",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerado",
+      "es": "considerado"
      }
     }
    ]
@@ -8389,9 +8141,9 @@
      "line": 0,
      "word": "cetaso",
      "gloss": {
-      "pt": "da mente / do coração",
-      "en": "of the mind / of the heart",
-      "es": "de la mente / del corazón"
+      "en": "of the mind (citta)",
+      "pt": "do citta (cetas)",
+      "es": "del citta (cetas)"
      }
     },
     {
@@ -8446,21 +8198,12 @@
    "n": 487,
    "hints": [
     {
-     "line": 0,
-     "word": "mano",
-     "gloss": {
-      "pt": "mente",
-      "en": "mind",
-      "es": "mente"
-     }
-    },
-    {
      "line": 1,
      "word": "jāyatīti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -8489,15 +8232,6 @@
       "pt": "sensibilidade à visão",
       "en": "sensitivity to sight",
       "es": "sensibilidad de la vista"
-     }
-    },
-    {
-     "line": 1,
-     "word": "māgacchati",
-     "gloss": {
-      "pt": "vai",
-      "en": "goes",
-      "es": "va"
      }
     }
    ]
@@ -8541,9 +8275,9 @@
      "line": 1,
      "word": "jāyare",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -8555,9 +8289,9 @@
      "line": 0,
      "word": "rūpassa",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -8657,9 +8391,9 @@
      "line": 1,
      "word": "samanakkārahetunā",
      "gloss": {
-      "pt": "ideação, consideração + por causa (de)",
-      "en": "ideation, consideration + because (of)",
-      "es": "ideación, consideración + por causa (de)"
+      "en": "with attention as cause",
+      "pt": "tendo a atenção como causa",
+      "es": "teniendo la atención como causa"
      }
     }
    ]
@@ -8731,9 +8465,9 @@
      "line": 1,
      "word": "samanakkārahetunā",
      "gloss": {
-      "pt": "ideação, consideração + por causa (de)",
-      "en": "ideation, consideration + because (of)",
-      "es": "ideación, consideración + por causa (de)"
+      "en": "with attention as cause",
+      "pt": "tendo a atenção como causa",
+      "es": "teniendo la atención como causa"
      }
     }
    ]
@@ -8768,9 +8502,9 @@
      "line": 1,
      "word": "samanakkārahetunā",
      "gloss": {
-      "pt": "ideação, consideração + por causa (de)",
-      "en": "ideation, consideration + because (of)",
-      "es": "ideación, consideración + por causa (de)"
+      "en": "with attention as cause",
+      "pt": "tendo a atenção como causa",
+      "es": "teniendo la atención como causa"
      }
     }
    ]
@@ -8842,9 +8576,9 @@
      "line": 1,
      "word": "samanakkārahetunā",
      "gloss": {
-      "pt": "ideação, consideração + por causa (de)",
-      "en": "ideation, consideration + because (of)",
-      "es": "ideación, consideración + por causa (de)"
+      "en": "with attention as cause",
+      "pt": "tendo a atenção como causa",
+      "es": "teniendo la atención como causa"
      }
     }
    ]
@@ -8898,9 +8632,9 @@
      "line": 1,
      "word": "rūpesu",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -8926,9 +8660,9 @@
      "line": 0,
      "word": "mataṃ",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerado",
+      "es": "considerado"
      }
     }
    ]
@@ -8968,18 +8702,18 @@
      "line": 0,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     },
     {
      "line": 1,
      "word": "rūpe",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -9098,9 +8832,9 @@
      "line": 1,
      "word": "idaṃ",
      "gloss": {
-      "pt": "aqui",
-      "en": "here",
-      "es": "aquí"
+      "en": "this",
+      "pt": "isto",
+      "es": "esto"
      }
     }
    ]
@@ -9166,15 +8900,6 @@
       "pt": "impulsão",
       "en": "impulsion",
       "es": "impulsión"
-     }
-    },
-    {
-     "line": 1,
-     "word": "vipassanāyāpi",
-     "gloss": {
-      "pt": "discernimento",
-      "en": "insight",
-      "es": "discernimiento"
      }
     }
    ]
@@ -9269,9 +8994,9 @@
      "line": 0,
      "word": "gocarā",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     }
    ]
@@ -9357,9 +9082,9 @@
      "line": 0,
      "word": "paccayo",
      "gloss": {
-      "pt": "apoio",
-      "en": "support",
-      "es": "apoyo"
+      "en": "condition",
+      "pt": "condição",
+      "es": "condición"
      }
     }
    ]
@@ -9371,9 +9096,9 @@
      "line": 0,
      "word": "paccayoti",
      "gloss": {
-      "pt": "apoio",
-      "en": "support",
-      "es": "apoyo"
+      "en": "condition",
+      "pt": "condição",
+      "es": "condición"
      }
     },
     {
@@ -9417,9 +9142,9 @@
      "line": 2,
      "word": "hetuyo",
      "gloss": {
-      "pt": "por causa (de)",
-      "en": "because (of)",
-      "es": "por causa (de)"
+      "en": "cause, root (hetu)",
+      "pt": "causa, raiz (hetu)",
+      "es": "causa, raíz (hetu)"
      }
     }
    ]
@@ -9428,12 +9153,12 @@
    "n": 543,
    "hints": [
     {
-     "line": 0,
-     "word": "kusalādīnaṃ",
+     "line": 1,
+     "word": "ācariyā",
      "gloss": {
-      "pt": "salutar + etc",
-      "en": "wholesome + etc",
-      "es": "saludable + etc"
+      "pt": "professor",
+      "en": "teacher",
+      "es": "profesor"
      }
     }
    ]
@@ -9445,9 +9170,9 @@
      "line": 0,
      "word": "hetūnaṃ",
      "gloss": {
-      "pt": "por causa (de)",
-      "en": "because (of)",
-      "es": "por causa (de)"
+      "en": "cause, root (hetu)",
+      "pt": "causa, raiz (hetu)",
+      "es": "causa, raíz (hetu)"
      }
     },
     {
@@ -9468,9 +9193,9 @@
      "line": 0,
      "word": "rūpānaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -9510,9 +9235,9 @@
      "line": 0,
      "word": "hetū",
      "gloss": {
-      "pt": "por causa (de)",
-      "en": "because (of)",
-      "es": "por causa (de)"
+      "en": "cause, root (hetu)",
+      "pt": "causa, raiz (hetu)",
+      "es": "causa, raíz (hetu)"
      }
     }
    ]
@@ -9524,9 +9249,9 @@
      "line": 0,
      "word": "pañcavokārabhūmiyaṃ",
      "gloss": {
-      "pt": "cinco (5) + detalhe + plano",
-      "en": "five (5) + detail + plane",
-      "es": "cinco (5) + detalle + plano"
+      "en": "in the five-constituent plane",
+      "pt": "no plano de cinco agregados",
+      "es": "en el plano de cinco agregados"
      }
     }
    ]
@@ -9552,9 +9277,9 @@
      "line": 1,
      "word": "rūpānaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -9580,9 +9305,9 @@
      "line": 1,
      "word": "rūpānaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -9608,9 +9333,9 @@
      "line": 0,
      "word": "hetuyo",
      "gloss": {
-      "pt": "por causa (de)",
-      "en": "because (of)",
-      "es": "por causa (de)"
+      "en": "cause, root (hetu)",
+      "pt": "causa, raiz (hetu)",
+      "es": "causa, raíz (hetu)"
      }
     }
    ]
@@ -9798,9 +9523,9 @@
      "line": 0,
      "word": "rūpa",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -9919,9 +9644,9 @@
      "line": 1,
      "word": "vijjare",
      "gloss": {
-      "pt": "eles mesmos existem",
-      "en": "they themselves exist",
-      "es": "ellos mismos existen"
+      "en": "exist",
+      "pt": "existem",
+      "es": "existen"
      }
     }
    ]
@@ -9973,11 +9698,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "puññābhi",
+     "word": "saṅkhāro",
      "gloss": {
-      "pt": "mérito, ação meritória",
-      "en": "merit, meritorious action",
-      "es": "mérito, acción meritoria"
+      "pt": "formação volicional",
+      "en": "volitional formation",
+      "es": "formación volitiva"
      }
     },
     {
@@ -10035,9 +9760,9 @@
      "line": 1,
      "word": "paccayo",
      "gloss": {
-      "pt": "apoio",
-      "en": "support",
-      "es": "apoyo"
+      "en": "condition",
+      "pt": "condição",
+      "es": "condición"
      }
     },
     {
@@ -10067,7 +9792,7 @@
      "line": 0,
      "word": "yonisu",
      "gloss": {
-      "en": "realm of birth",
+      "en": "mode of generation",
       "pt": "modo de nascimento",
       "es": "modo de nacimiento"
      }
@@ -10095,7 +9820,7 @@
      "line": 1,
      "word": "yoniyā",
      "gloss": {
-      "en": "realm of birth",
+      "en": "mode of generation",
       "pt": "modo de nascimento",
       "es": "modo de nacimiento"
      }
@@ -10109,9 +9834,9 @@
      "line": 1,
      "word": "paccayo",
      "gloss": {
-      "pt": "apoio",
-      "en": "support",
-      "es": "apoyo"
+      "en": "condition",
+      "pt": "condição",
+      "es": "condición"
      }
     }
    ]
@@ -10151,9 +9876,9 @@
      "line": 1,
      "word": "hetuṃ",
      "gloss": {
-      "pt": "por causa (de)",
-      "en": "because (of)",
-      "es": "por causa (de)"
+      "en": "cause, root (hetu)",
+      "pt": "causa, raiz (hetu)",
+      "es": "causa, raíz (hetu)"
      }
     },
     {
@@ -10174,18 +9899,18 @@
      "line": 0,
      "word": "jāyati",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     },
     {
      "line": 1,
      "word": "paccayaṃ",
      "gloss": {
-      "pt": "apoio",
-      "en": "support",
-      "es": "apoyo"
+      "en": "condition",
+      "pt": "condição",
+      "es": "condición"
      }
     }
    ]
@@ -10206,9 +9931,9 @@
      "line": 1,
      "word": "satto",
      "gloss": {
-      "pt": "sete (7)",
-      "en": "seven (7)",
-      "es": "siete (7)"
+      "en": "being",
+      "pt": "ser (vivo)",
+      "es": "ser (vivo)"
      }
     }
    ]
@@ -10266,9 +9991,9 @@
      "line": 1,
      "word": "ṭhite",
      "gloss": {
-      "pt": "estacionário",
-      "en": "stationary",
-      "es": "estacionario"
+      "en": "established, standing",
+      "pt": "estabelecido, situado",
+      "es": "establecido, situado"
      }
     }
    ]
@@ -10280,9 +10005,9 @@
      "line": 1,
      "word": "kammaṃ",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     }
    ]
@@ -10337,15 +10062,6 @@
    "n": 597,
    "hints": [
     {
-     "line": 0,
-     "word": "taṇhāya",
-     "gloss": {
-      "pt": "com taṇhā",
-      "en": "with craving",
-      "es": "con taṇhā"
-     }
-    },
-    {
      "line": 1,
      "word": "tīramhā",
      "gloss": {
@@ -10386,9 +10102,9 @@
      "line": 0,
      "word": "paccayehi",
      "gloss": {
-      "pt": "apoio",
-      "en": "support",
-      "es": "apoyo"
+      "en": "condition",
+      "pt": "condição",
+      "es": "condición"
      }
     },
     {
@@ -10418,9 +10134,9 @@
      "line": 1,
      "word": "hetuṃ",
      "gloss": {
-      "pt": "por causa (de)",
-      "en": "because (of)",
-      "es": "por causa (de)"
+      "en": "cause, root (hetu)",
+      "pt": "causa, raiz (hetu)",
+      "es": "causa, raíz (hetu)"
      }
     }
    ]
@@ -10441,9 +10157,9 @@
      "line": 0,
      "word": "bhavato",
      "gloss": {
-      "pt": "ser",
-      "en": "being",
-      "es": "ser"
+      "en": "from existence",
+      "pt": "da existência",
+      "es": "de la existencia"
      }
     }
    ]
@@ -10455,9 +10171,9 @@
      "line": 0,
      "word": "nidassanā",
      "gloss": {
-      "pt": "comparação",
-      "en": "comparison",
-      "es": "comparación"
+      "en": "illustration, example",
+      "pt": "exemplo, ilustração",
+      "es": "ejemplo, ilustración"
      }
     }
    ]
@@ -10523,11 +10239,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "sati",
+     "word": "pātubhāve",
      "gloss": {
-      "pt": "atenção plena",
-      "en": "mindfulness",
-      "es": "atención plena"
+      "pt": "aparecimento",
+      "en": "appearance",
+      "es": "apariencia"
      }
     },
     {
@@ -10548,9 +10264,9 @@
      "line": 0,
      "word": "kammassa",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     }
    ]
@@ -10562,18 +10278,18 @@
      "line": 0,
      "word": "kammato",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     },
     {
      "line": 0,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -10585,9 +10301,9 @@
      "line": 0,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -10599,9 +10315,9 @@
      "line": 0,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -10613,9 +10329,9 @@
      "line": 0,
      "word": "abhisaṅkhārā",
      "gloss": {
-      "pt": "determinação",
-      "en": "determination",
-      "es": "determinación"
+      "en": "preparation",
+      "pt": "preparo",
+      "es": "preparación"
      }
     },
     {
@@ -10673,9 +10389,9 @@
      "line": 0,
      "word": "payuttena",
      "gloss": {
-      "pt": "com segundas intenções",
-      "en": "with ulterior motive",
-      "es": "con segundas intenciones"
+      "en": "applied, employed",
+      "pt": "empregado, aplicado",
+      "es": "empleado, aplicado"
      }
     }
    ]
@@ -10687,9 +10403,9 @@
      "line": 0,
      "word": "kammaṃ",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     }
    ]
@@ -10715,9 +10431,9 @@
      "line": 0,
      "word": "paccayo",
      "gloss": {
-      "pt": "apoio",
-      "en": "support",
-      "es": "apoyo"
+      "en": "condition",
+      "pt": "condição",
+      "es": "condición"
      }
     },
     {
@@ -10738,18 +10454,18 @@
      "line": 0,
      "word": "paccayo",
      "gloss": {
-      "pt": "apoio",
-      "en": "support",
-      "es": "apoyo"
+      "en": "condition",
+      "pt": "condição",
+      "es": "condición"
      }
     },
     {
      "line": 0,
      "word": "kammaṃ",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     }
    ]
@@ -10761,18 +10477,18 @@
      "line": 0,
      "word": "kammaṃ",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     },
     {
      "line": 0,
      "word": "phalassa",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -10798,9 +10514,9 @@
      "line": 0,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -10812,18 +10528,18 @@
      "line": 0,
      "word": "ruppatīti",
      "gloss": {
-      "pt": "é oprimido",
-      "en": "is oppressed",
-      "es": "es oprimido"
+      "en": "is molested, is deformed",
+      "pt": "é afetado, é deformado",
+      "es": "es afectado, es deformado"
      }
     },
     {
      "line": 0,
      "word": "rūpanti",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -10835,9 +10551,9 @@
      "line": 0,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -10909,9 +10625,9 @@
      "line": 1,
      "word": "rūpassa",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -10960,9 +10676,9 @@
      "line": 1,
      "word": "rūpāni",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -10974,9 +10690,9 @@
      "line": 0,
      "word": "rūpānaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -10988,9 +10704,9 @@
      "line": 0,
      "word": "mataṃ",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerado",
+      "es": "considerado"
      }
     },
     {
@@ -11048,9 +10764,9 @@
      "line": 1,
      "word": "nibodhatha",
      "gloss": {
-      "pt": "compreende",
-      "en": "comprehends",
-      "es": "comprende"
+      "en": "understand!",
+      "pt": "compreendei",
+      "es": "comprended"
      }
     }
    ]
@@ -11114,12 +10830,12 @@
      }
     },
     {
-     "line": 0,
-     "word": "ti",
+     "line": 1,
+     "word": "vuccati",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "pt": "é dito ser",
+      "en": "is said to be",
+      "es": "se dice que es"
      }
     }
    ]
@@ -11168,9 +10884,9 @@
      "line": 0,
      "word": "akkhilomehi",
      "gloss": {
-      "pt": "olho + pelo do corpo",
-      "en": "eye + body hair",
-      "es": "ojo + vello del cuerpo"
+      "en": "with the eyelashes",
+      "pt": "com os cílios",
+      "es": "con las pestañas"
      }
     },
     {
@@ -11270,9 +10986,9 @@
      "line": 1,
      "word": "rūpāni",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -11293,9 +11009,9 @@
      "line": 0,
      "word": "rūpānaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -11307,9 +11023,9 @@
      "line": 1,
      "word": "bhūtānaṃ",
      "gloss": {
-      "pt": "tornado",
-      "en": "become",
-      "es": "llegado a ser"
+      "en": "primary element (bhūta)",
+      "pt": "elemento primário (bhūta)",
+      "es": "elemento primario (bhūta)"
      }
     },
     {
@@ -11381,9 +11097,9 @@
      "line": 1,
      "word": "rūpehi",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -11412,15 +11128,6 @@
       "pt": "sutil",
       "en": "subtle",
       "es": "sutil"
-     }
-    },
-    {
-     "line": 1,
-     "word": "nti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
      }
     }
    ]
@@ -11464,15 +11171,6 @@
       "en": "should be said",
       "es": "debe ser dicho"
      }
-    },
-    {
-     "line": 0,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
-     }
     }
    ]
   },
@@ -11481,11 +11179,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "sati",
+     "word": "pasādo",
      "gloss": {
-      "pt": "atenção plena",
-      "en": "mindfulness",
-      "es": "atención plena"
+      "en": "sensitivity",
+      "pt": "sensibilidade",
+      "es": "sensibilidad"
      }
     },
     {
@@ -11562,9 +11260,9 @@
      "line": 1,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -11633,12 +11331,12 @@
    "n": 669,
    "hints": [
     {
-     "line": 1,
-     "word": "kusaleneva",
+     "line": 0,
+     "word": "vinassati",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "pt": "perece",
+      "en": "perishes",
+      "es": "perece"
      }
     },
     {
@@ -11682,9 +11380,9 @@
      "line": 1,
      "word": "sante",
      "gloss": {
-      "pt": "sendo",
-      "en": "being",
-      "es": "siendo"
+      "en": "being (so)",
+      "pt": "sendo (assim)",
+      "es": "siendo (así)"
      }
     }
    ]
@@ -11722,15 +11420,6 @@
    "hints": [
     {
      "line": 1,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
-     }
-    },
-    {
-     "line": 1,
      "word": "pavuccati",
      "gloss": {
       "pt": "é chamado / diz-se ser",
@@ -11754,15 +11443,6 @@
     },
     {
      "line": 1,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
-     }
-    },
-    {
-     "line": 1,
      "word": "pavuccati",
      "gloss": {
       "pt": "é chamado / diz-se ser",
@@ -11779,9 +11459,9 @@
      "line": 0,
      "word": "vatthu",
      "gloss": {
-      "pt": "terreno",
-      "en": "land",
-      "es": "terreno"
+      "en": "basis, object (vatthu)",
+      "pt": "base, objeto (vatthu)",
+      "es": "base, objeto (vatthu)"
      }
     },
     {
@@ -11816,9 +11496,9 @@
      "line": 1,
      "word": "hetu",
      "gloss": {
-      "pt": "por causa (de)",
-      "en": "because (of)",
-      "es": "por causa (de)"
+      "en": "cause, root (hetu)",
+      "pt": "causa, raiz (hetu)",
+      "es": "causa, raíz (hetu)"
      }
     }
    ]
@@ -11830,9 +11510,9 @@
      "line": 0,
      "word": "matā",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerados",
+      "es": "considerados"
      }
     }
    ]
@@ -11881,9 +11561,9 @@
      "line": 1,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -11895,9 +11575,9 @@
      "line": 0,
      "word": "upādinnakaghaṭṭane",
      "gloss": {
-      "pt": "agarrado + conflitando",
-      "en": "grasped + conflicting",
-      "es": "agarrado + conflicto"
+      "en": "at impact on the clung-to [body]",
+      "pt": "no choque com o [corpo] apropriado (pelo kamma)",
+      "es": "en el choque con el [cuerpo] apropiado (por el kamma)"
      }
     }
    ]
@@ -11932,9 +11612,9 @@
      "line": 1,
      "word": "jāyati",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -11969,9 +11649,9 @@
      "line": 0,
      "word": "rūpāni",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -11983,9 +11663,9 @@
      "line": 0,
      "word": "rūpānaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -12006,9 +11686,9 @@
      "line": 0,
      "word": "rūpassa",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -12117,9 +11797,9 @@
      "line": 1,
      "word": "rūpāni",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -12131,9 +11811,9 @@
      "line": 0,
      "word": "rūpesu",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -12145,9 +11825,9 @@
      "line": 1,
      "word": "pavakkhāmi",
      "gloss": {
-      "pt": "dirá",
-      "en": "will tell",
-      "es": "contará"
+      "en": "I shall explain",
+      "pt": "explicarei",
+      "es": "explicaré"
      }
     }
    ]
@@ -12173,18 +11853,18 @@
      "line": 1,
      "word": "rūpāni",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
      "line": 1,
      "word": "jāyanti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -12196,9 +11876,9 @@
      "line": 1,
      "word": "vatthuñca",
      "gloss": {
-      "pt": "terreno",
-      "en": "land",
-      "es": "terreno"
+      "en": "and the (physical) base",
+      "pt": "e a base (física)",
+      "es": "y la base (física)"
      }
     }
    ]
@@ -12210,9 +11890,9 @@
      "line": 0,
      "word": "vatthuñca",
      "gloss": {
-      "pt": "terreno",
-      "en": "land",
-      "es": "terreno"
+      "en": "and the (physical) base",
+      "pt": "e a base (física)",
+      "es": "y la base (física)"
      }
     },
     {
@@ -12279,9 +11959,9 @@
      "line": 3,
      "word": "jāyare",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -12330,9 +12010,9 @@
      "line": 1,
      "word": "jāyeyyuṃ",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -12344,9 +12024,9 @@
      "line": 0,
      "word": "pākabhedā",
      "gloss": {
-      "pt": "resultante + ruptura",
-      "en": "resultant + breakup",
-      "es": "resultante + ruptura"
+      "en": "kinds of resultant",
+      "pt": "tipos de resultantes",
+      "es": "tipos de resultantes"
      }
     },
     {
@@ -12367,18 +12047,9 @@
      "line": 0,
      "word": "jāyati",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
-     }
-    },
-    {
-     "line": 1,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -12397,11 +12068,11 @@
     },
     {
      "line": 0,
-     "word": "ti",
+     "word": "dīpitaṃ",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "pt": "explicado",
+      "en": "explained",
+      "es": "explicado"
      }
     }
    ]
@@ -12464,9 +12135,9 @@
      "line": 0,
      "word": "idaṃ",
      "gloss": {
-      "pt": "aqui",
-      "en": "here",
-      "es": "aquí"
+      "en": "this",
+      "pt": "isto",
+      "es": "esto"
      }
     },
     {
@@ -12580,9 +12251,9 @@
      "line": 0,
      "word": "khaṃpupphaṃva",
      "gloss": {
-      "pt": "2º item de uma lista numerada + flor",
-      "en": "2nd item in a numerical list + flower",
-      "es": "2º elemento de una lista numerada + flor"
+      "en": "like a flower in the sky",
+      "pt": "como uma flor no céu",
+      "es": "como una flor en el cielo"
      }
     }
    ]
@@ -12626,9 +12297,9 @@
      "line": 1,
      "word": "nibbānaṃ",
      "gloss": {
-      "pt": "extinção",
-      "en": "extinguishing",
-      "es": "extinción"
+      "en": "Nibbāna (extinguishing)",
+      "pt": "Nibbāna (extinção)",
+      "es": "Nibbāna (extinción)"
      }
     }
    ]
@@ -12654,9 +12325,9 @@
      "line": 0,
      "word": "rūpānaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -12700,9 +12371,9 @@
      "line": 0,
      "word": "sante",
      "gloss": {
-      "pt": "sendo",
-      "en": "being",
-      "es": "siendo"
+      "en": "being (so)",
+      "pt": "sendo (assim)",
+      "es": "siendo (así)"
      }
     }
    ]
@@ -12760,9 +12431,9 @@
      "line": 0,
      "word": "anupādinnasantānaṃ",
      "gloss": {
-      "pt": "não apreendido + existente",
-      "en": "not grasped + existing",
-      "es": "no aprehendido + existente"
+      "en": "non-clung-to continuity",
+      "pt": "continuidade não apropriada [pelo kamma]",
+      "es": "continuidad no apropiada [por el kamma]"
      }
     }
    ]
@@ -12820,9 +12491,9 @@
      "line": 1,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -12871,9 +12542,9 @@
      "line": 1,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -12885,18 +12556,18 @@
      "line": 0,
      "word": "nava",
      "gloss": {
-      "pt": "novo",
-      "en": "new",
-      "es": "nuevo"
+      "en": "nine (9)",
+      "pt": "nove (9)",
+      "es": "nueve (9)"
      }
     },
     {
      "line": 1,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -12908,9 +12579,9 @@
      "line": 0,
      "word": "rūpāni",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -12931,9 +12602,9 @@
      "line": 1,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -13000,9 +12671,9 @@
      "line": 0,
      "word": "vatthu",
      "gloss": {
-      "pt": "terreno",
-      "en": "land",
-      "es": "terreno"
+      "en": "basis, object (vatthu)",
+      "pt": "base, objeto (vatthu)",
+      "es": "base, objeto (vatthu)"
      }
     }
    ]
@@ -13014,9 +12685,9 @@
      "line": 1,
      "word": "rūpānaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -13042,9 +12713,9 @@
      "line": 1,
      "word": "veditabbā",
      "gloss": {
-      "pt": "pode ser conhecido",
-      "en": "can be known",
-      "es": "puede ser conocido"
+      "en": "should be known",
+      "pt": "deve ser conhecido",
+      "es": "debe ser conocido"
      }
     },
     {
@@ -13065,9 +12736,9 @@
      "line": 1,
      "word": "rūpāni",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -13079,9 +12750,9 @@
      "line": 1,
      "word": "rūpāni",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -13176,9 +12847,9 @@
      "line": 1,
      "word": "rūpāni",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -13199,9 +12870,9 @@
      "line": 0,
      "word": "vatthu",
      "gloss": {
-      "pt": "terreno",
-      "en": "land",
-      "es": "terreno"
+      "en": "basis, object (vatthu)",
+      "pt": "base, objeto (vatthu)",
+      "es": "base, objeto (vatthu)"
      }
     }
    ]
@@ -13236,9 +12907,9 @@
      "line": 1,
      "word": "rūpāni",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -13264,9 +12935,9 @@
      "line": 0,
      "word": "vasā",
      "gloss": {
-      "pt": "gordura",
-      "en": "grease",
-      "es": "sebo"
+      "en": "by way of",
+      "pt": "em razão de",
+      "es": "en razón de"
      }
     }
    ]
@@ -13278,9 +12949,9 @@
      "line": 0,
      "word": "rūpānaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -13301,9 +12972,9 @@
      "line": 0,
      "word": "rūpāni",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -13315,9 +12986,9 @@
      "line": 0,
      "word": "kāyo",
      "gloss": {
-      "pt": "1º item de uma lista numerada",
-      "en": "1st item in a numerical list",
-      "es": "1º elemento de una lista numerada"
+      "en": "body",
+      "pt": "corpo",
+      "es": "cuerpo"
      }
     },
     {
@@ -13338,9 +13009,9 @@
      "line": 0,
      "word": "rūpe",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -13352,9 +13023,9 @@
      "line": 1,
      "word": "kammatoyeva",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     },
     {
@@ -13375,9 +13046,9 @@
      "line": 1,
      "word": "jāyare",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -13389,18 +13060,18 @@
      "line": 0,
      "word": "rūpāni",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
      "line": 0,
      "word": "jāyare",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -13412,18 +13083,9 @@
      "line": 0,
      "word": "rūpāni",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
-     }
-    },
-    {
-     "line": 0,
-     "word": "saññito",
-     "gloss": {
-      "pt": "assim chamado",
-      "en": "so-called",
-      "es": "así llamado"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -13435,9 +13097,9 @@
      "line": 0,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -13472,9 +13134,9 @@
      "line": 0,
      "word": "nibbānaṃ",
      "gloss": {
-      "pt": "extinção",
-      "en": "extinguishing",
-      "es": "extinción"
+      "en": "Nibbāna (extinguishing)",
+      "pt": "Nibbāna (extinção)",
+      "es": "Nibbāna (extinción)"
      }
     }
    ]
@@ -13486,9 +13148,9 @@
      "line": 1,
      "word": "pavakkhāmi",
      "gloss": {
-      "pt": "dirá",
-      "en": "will tell",
-      "es": "contará"
+      "en": "I shall explain",
+      "pt": "explicarei",
+      "es": "explicaré"
      }
     }
    ]
@@ -13527,15 +13189,6 @@
       "en": "man",
       "es": "hombre"
      }
-    },
-    {
-     "line": 3,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
-     }
     }
    ]
   },
@@ -13555,8 +13208,8 @@
      "line": 1,
      "word": "saraṇaṃ",
      "gloss": {
+      "en": "refuge",
       "pt": "refúgio",
-      "en": "shelter",
       "es": "refugio"
      }
     }
@@ -13606,9 +13259,9 @@
      "line": 1,
      "word": "nibbānaṃ",
      "gloss": {
-      "pt": "extinção",
-      "en": "extinguishing",
-      "es": "extinción"
+      "en": "Nibbāna (extinguishing)",
+      "pt": "Nibbāna (extinção)",
+      "es": "Nibbāna (extinción)"
      }
     }
    ]
@@ -13620,9 +13273,9 @@
      "line": 0,
      "word": "nibbānampi",
      "gloss": {
-      "pt": "extinção",
-      "en": "extinguishing",
-      "es": "extinción"
+      "en": "Nibbāna (extinguishing)",
+      "pt": "Nibbāna (extinção)",
+      "es": "Nibbāna (extinción)"
      }
     },
     {
@@ -13673,11 +13326,11 @@
     },
     {
      "line": 1,
-     "word": "kusalo",
+     "word": "ṭhānesu",
      "gloss": {
-      "en": "wholesome",
-      "pt": "salutar",
-      "es": "saludable"
+      "pt": "lugar (físico)",
+      "en": "place",
+      "es": "lugar (físico)"
      }
     }
    ]
@@ -13686,21 +13339,21 @@
    "n": 779,
    "hints": [
     {
+     "line": 1,
+     "word": "naro",
+     "gloss": {
+      "pt": "homem",
+      "en": "man",
+      "es": "hombre"
+     }
+    },
+    {
      "line": 2,
      "word": "karoti",
      "gloss": {
       "pt": "faz",
       "en": "does",
       "es": "hace"
-     }
-    },
-    {
-     "line": 3,
-     "word": "nti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
      }
     }
    ]
@@ -13718,12 +13371,12 @@
      }
     },
     {
-     "line": 3,
-     "word": "ti",
+     "line": 2,
+     "word": "mātā",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "pt": "mãe",
+      "en": "mother",
+      "es": "madre"
      }
     }
    ]
@@ -13738,15 +13391,6 @@
       "pt": "pessoa",
       "en": "person",
       "es": "persona"
-     }
-    },
-    {
-     "line": 3,
-     "word": "nti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
      }
     }
    ]
@@ -13767,18 +13411,9 @@
      "line": 1,
      "word": "cetasā",
      "gloss": {
-      "pt": "com a mente",
-      "en": "with mind",
-      "es": "con la mente"
-     }
-    },
-    {
-     "line": 3,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "en": "with the mind (citta)",
+      "pt": "com o citta (cetas)",
+      "es": "con el citta (cetas)"
      }
     }
    ]
@@ -13797,11 +13432,11 @@
     },
     {
      "line": 3,
-     "word": "ti",
+     "word": "mahesinā",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "pt": "grande sábio",
+      "en": "great sage",
+      "es": "gran sabio"
      }
     }
    ]
@@ -13817,15 +13452,6 @@
       "en": "man",
       "es": "hombre"
      }
-    },
-    {
-     "line": 3,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
-     }
     }
    ]
   },
@@ -13836,18 +13462,9 @@
      "line": 0,
      "word": "sattoti",
      "gloss": {
-      "pt": "sete (7)",
-      "en": "seven (7)",
-      "es": "siete (7)"
-     }
-    },
-    {
-     "line": 1,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "en": "'a being'",
+      "pt": "'ser (vivo)'",
+      "es": "'ser (vivo)'"
      }
     }
    ]
@@ -13856,21 +13473,21 @@
    "n": 786,
    "hints": [
     {
-     "line": 3,
-     "word": "sattoti",
+     "line": 1,
+     "word": "saddo",
      "gloss": {
-      "pt": "sete (7)",
-      "en": "seven (7)",
-      "es": "siete (7)"
+      "pt": "som",
+      "en": "sound",
+      "es": "sonido"
      }
     },
     {
      "line": 3,
-     "word": "ti",
+     "word": "sattoti",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "en": "'a being'",
+      "pt": "'ser (vivo)'",
+      "es": "'ser (vivo)'"
      }
     }
    ]
@@ -13879,12 +13496,12 @@
    "n": 787,
    "hints": [
     {
-     "line": 1,
-     "word": "paññā",
+     "line": 0,
+     "word": "ganthaṃ",
      "gloss": {
-      "pt": "sabedoria",
-      "en": "wisdom",
-      "es": "sabiduría"
+      "en": "book, treatise",
+      "pt": "livro, tratado",
+      "es": "libro, tratado"
      }
     },
     {
@@ -13919,18 +13536,18 @@
      "line": 1,
      "word": "sugataṃ",
      "gloss": {
-      "pt": "que anda bem",
-      "en": "faring well",
-      "es": "que le va bien"
+      "en": "well-gone (Sugata)",
+      "pt": "bem-ido (Sugata)",
+      "es": "bien-ido (Sugata)"
      }
     },
     {
      "line": 3,
      "word": "suṇātha",
      "gloss": {
-      "pt": "ouve",
-      "en": "hears",
-      "es": "oye"
+      "en": "listen!",
+      "pt": "ouvi",
+      "es": "escuchad"
      }
     }
    ]
@@ -13963,20 +13580,20 @@
    "hints": [
     {
      "line": 1,
-     "word": "jhānaṃ",
+     "word": "maggo",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     },
     {
      "line": 1,
-     "word": "maggo",
+     "word": "sīlaṃ",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "pt": "conduta ética",
+      "en": "ethical conduct",
+      "es": "conducta ética"
      }
     }
    ]
@@ -13988,9 +13605,9 @@
      "line": 0,
      "word": "mataṃ",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerado",
+      "es": "considerado"
      }
     }
    ]
@@ -14016,8 +13633,8 @@
      "line": 0,
      "word": "saraṇaṃ",
      "gloss": {
+      "en": "refuge",
       "pt": "refúgio",
-      "en": "shelter",
       "es": "refugio"
      }
     },
@@ -14113,9 +13730,9 @@
      "line": 1,
      "word": "kammañca",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     },
     {
@@ -14125,15 +13742,6 @@
       "pt": "quinto",
       "en": "fifth",
       "es": "quinto"
-     }
-    },
-    {
-     "line": 3,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
      }
     }
    ]
@@ -14168,9 +13776,9 @@
      "line": 0,
      "word": "vattā",
      "gloss": {
-      "pt": "costume",
-      "en": "custom",
-      "es": "costumbre"
+      "en": "speaker (counsellor)",
+      "pt": "que fala (conselheiro)",
+      "es": "que habla (consejero)"
      }
     }
    ]
@@ -14219,9 +13827,9 @@
      "line": 1,
      "word": "mataṃ",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerado",
+      "es": "considerado"
      }
     }
    ]
@@ -14247,9 +13855,9 @@
      "line": 0,
      "word": "kāyagatāsati",
      "gloss": {
-      "pt": "sati imersa no corpo",
-      "en": "awareness immersed in the body",
-      "es": "sati inmersa en el cuerpo"
+      "en": "mindfulness of the body (kāyagatāsati)",
+      "pt": "sati voltada ao corpo",
+      "es": "sati dirigida al cuerpo"
      }
     }
    ]
@@ -14381,15 +13989,6 @@
       "en": "four (masculine plural form)",
       "es": "cuatro (forma masculina plural)"
      }
-    },
-    {
-     "line": 1,
-     "word": "saññā",
-     "gloss": {
-      "pt": "percepção",
-      "en": "perception",
-      "es": "percepción"
-     }
     }
    ]
   },
@@ -14474,9 +14073,9 @@
      "line": 1,
      "word": "matā",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerados",
+      "es": "considerados"
      }
     }
    ]
@@ -14488,9 +14087,9 @@
      "line": 1,
      "word": "rūpe",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -14542,11 +14141,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "saññā",
+     "word": "kāyagatāsati",
      "gloss": {
-      "pt": "percepção",
-      "en": "perception",
-      "es": "percepción"
+      "en": "mindfulness of the body (kāyagatāsati)",
+      "pt": "sati voltada ao corpo",
+      "es": "sati dirigida al cuerpo"
      }
     }
    ]
@@ -14595,9 +14194,9 @@
      "line": 0,
      "word": "kasiṇaṃ",
      "gloss": {
-      "pt": "dispositivo de meditação",
-      "en": "meditation device",
-      "es": "dispositivo de meditación"
+      "en": "kasiṇa (meditation device)",
+      "pt": "kasiṇa (disco de meditação)",
+      "es": "kasiṇa (disco de meditación)"
      }
     },
     {
@@ -14692,9 +14291,9 @@
      "line": 1,
      "word": "nava",
      "gloss": {
-      "pt": "novo",
-      "en": "new",
-      "es": "nuevo"
+      "en": "nine (9)",
+      "pt": "nove (9)",
+      "es": "nueve (9)"
      }
     }
    ]
@@ -14706,9 +14305,9 @@
      "line": 0,
      "word": "kasiṇā",
      "gloss": {
-      "pt": "dispositivo de meditação",
-      "en": "meditation device",
-      "es": "dispositivo de meditación"
+      "en": "kasiṇa (meditation device)",
+      "pt": "kasiṇa (disco de meditação)",
+      "es": "kasiṇa (disco de meditación)"
      }
     }
    ]
@@ -14734,9 +14333,9 @@
      "line": 1,
      "word": "sukhānaṃ",
      "gloss": {
-      "pt": "facilidade",
-      "en": "ease",
-      "es": "bienestar"
+      "en": "happiness",
+      "pt": "felicidade",
+      "es": "felicidad"
      }
     }
    ]
@@ -14773,15 +14372,6 @@
    "n": 838,
    "hints": [
     {
-     "line": 0,
-     "word": "gahetvāna",
-     "gloss": {
-      "pt": "tendo tomado",
-      "en": "having taken",
-      "es": "habiendo tomado"
-     }
-    },
-    {
      "line": 1,
      "word": "dosehi",
      "gloss": {
@@ -14799,9 +14389,9 @@
      "line": 0,
      "word": "vihārasmiṃ",
      "gloss": {
-      "pt": "moradia",
-      "en": "dwelling",
-      "es": "vivienda"
+      "en": "dwelling, monastery",
+      "pt": "morada, mosteiro",
+      "es": "morada, monasterio"
      }
     },
     {
@@ -14882,9 +14472,9 @@
      "line": 0,
      "word": "mattikaṃ",
      "gloss": {
-      "pt": "materno",
-      "en": "maternal",
-      "es": "materno"
+      "en": "clay",
+      "pt": "argila",
+      "es": "arcilla"
      }
     },
     {
@@ -15073,12 +14663,12 @@
      }
     },
     {
-     "line": 1,
-     "word": "pītipāmojjaṃ",
+     "line": 0,
+     "word": "nekkhammaṃ",
      "gloss": {
-      "pt": "alegria e felicidade",
-      "en": "joy and happiness",
-      "es": "alegría y felicidad"
+      "pt": "renúncia",
+      "en": "renunciation",
+      "es": "renuncia"
      }
     }
    ]
@@ -15088,11 +14678,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "ti",
+     "word": "katvā",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "pt": "tendo feito",
+      "en": "having done",
+      "es": "habiendo hecho"
      }
     }
    ]
@@ -15210,9 +14800,9 @@
      "line": 1,
      "word": "āvajjantassa",
      "gloss": {
-      "pt": "refletindo sobre",
-      "en": "reflecting upon",
-      "es": "reflexionando sobre"
+      "en": "adverting to",
+      "pt": "advertindo a",
+      "es": "advirtiendo a"
      }
     },
     {
@@ -15357,15 +14947,6 @@
       "pt": "sinal",
       "es": "signo"
      }
-    },
-    {
-     "line": 1,
-     "word": "mānasaṃ",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
-     }
     }
    ]
   },
@@ -15376,9 +14957,9 @@
      "line": 1,
      "word": "cetaso",
      "gloss": {
-      "pt": "da mente / do coração",
-      "en": "of the mind / of the heart",
-      "es": "de la mente / del corazón"
+      "en": "of the mind (citta)",
+      "pt": "do citta (cetas)",
+      "es": "del citta (cetas)"
      }
     }
    ]
@@ -15527,20 +15108,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "samādhiyati",
+     "word": "dvīhi",
      "gloss": {
-      "pt": "torna-se concentrado",
-      "en": "becomes concentrated",
-      "es": "se concentra"
-     }
-    },
-    {
-     "line": 0,
-     "word": "mānasaṃ",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "com dois / por dois",
+      "en": "with two / by two",
+      "es": "con dos / por dos"
      }
     }
    ]
@@ -15563,12 +15135,12 @@
    "n": 879,
    "hints": [
     {
-     "line": 0,
-     "word": "samādhīnaṃ",
+     "line": 1,
+     "word": "thāmajātāni",
      "gloss": {
-      "pt": "paz mental perfeita",
-      "en": "perfect peace of mind",
-      "es": "paz mental perfecta"
+      "en": "grown strong",
+      "pt": "fortalecidos",
+      "es": "fortalecidos"
      }
     }
    ]
@@ -15580,9 +15152,9 @@
      "line": 0,
      "word": "jāyare",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -15594,9 +15166,9 @@
      "line": 0,
      "word": "vaḍḍhetvā",
      "gloss": {
-      "pt": "tendo enchido",
-      "en": "having filled up",
-      "es": "habiendo llenado"
+      "en": "having extended",
+      "pt": "tendo expandido",
+      "es": "habiendo expandido"
      }
     },
     {
@@ -15638,11 +15210,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "satīmatā",
+     "word": "appamattena",
      "gloss": {
-      "pt": "atento",
-      "en": "mindful",
-      "es": "atento"
+      "pt": "diligente (em)",
+      "en": "diligent (in)",
+      "es": "diligente (en)"
      }
     },
     {
@@ -15686,9 +15258,9 @@
      "line": 0,
      "word": "gocaro",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     },
     {
@@ -15732,9 +15304,9 @@
      "line": 1,
      "word": "sammā",
      "gloss": {
-      "pt": "perfeitamente",
-      "en": "perfectly",
-      "es": "perfectamente"
+      "en": "rightly",
+      "pt": "corretamente",
+      "es": "correctamente"
      }
     },
     {
@@ -15826,15 +15398,6 @@
    "n": 892,
    "hints": [
     {
-     "line": 0,
-     "word": "mānasaṃ",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
-     }
-    },
-    {
      "line": 1,
      "word": "samameva",
      "gloss": {
@@ -15849,12 +15412,12 @@
    "n": 893,
    "hints": [
     {
-     "line": 0,
-     "word": "mānasaṃ",
+     "line": 1,
+     "word": "paṭipādaye",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "apresenta",
+      "en": "presents",
+      "es": "presenta"
      }
     }
    ]
@@ -15894,9 +15457,9 @@
      "line": 1,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -16019,9 +15582,9 @@
      "line": 0,
      "word": "jāyati",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     },
     {
@@ -16067,12 +15630,12 @@
    "n": 906,
    "hints": [
     {
-     "line": 0,
-     "word": "mānaso",
+     "line": 1,
+     "word": "sakkotīti",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "é capaz (de)",
+      "en": "is able (to)",
+      "es": "es capaz (de)"
      }
     },
     {
@@ -16104,12 +15667,12 @@
    "n": 908,
    "hints": [
     {
-     "line": 1,
-     "word": "jhāna",
+     "line": 0,
+     "word": "bhavaṅgaṃ",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "contínuo vital",
+      "en": "life-continuum",
+      "es": "continuo vital"
      }
     }
    ]
@@ -16130,9 +15693,9 @@
      "line": 0,
      "word": "uddhato",
      "gloss": {
-      "pt": "para cima",
-      "en": "upward",
-      "es": "hacia arriba"
+      "en": "restlessness (uddhacca)",
+      "pt": "agitação (uddhacca)",
+      "es": "agitación (uddhacca)"
      }
     }
    ]
@@ -16142,20 +15705,20 @@
    "hints": [
     {
      "line": 1,
-     "word": "jhānaṃ",
+     "word": "saṃyuttaṃ",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "ligado (com)",
+      "en": "bound (with)",
+      "es": "ligado (con)"
      }
     },
     {
      "line": 1,
      "word": "idaṃ",
      "gloss": {
-      "pt": "aqui",
-      "en": "here",
-      "es": "aquí"
+      "en": "this",
+      "pt": "isto",
+      "es": "esto"
      }
     }
    ]
@@ -16167,8 +15730,8 @@
      "line": 1,
      "word": "vane",
      "gloss": {
-      "pt": "mata",
-      "en": "wood",
+      "en": "forest",
+      "pt": "floresta",
       "es": "bosque"
      }
     }
@@ -16178,12 +15741,12 @@
    "n": 912,
    "hints": [
     {
-     "line": 1,
-     "word": "ti",
+     "line": 0,
+     "word": "cetaso",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "en": "of the mind (citta)",
+      "pt": "do citta (cetas)",
+      "es": "del citta (cetas)"
      }
     },
     {
@@ -16202,20 +15765,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "pīti",
+     "word": "bhāsitā",
      "gloss": {
-      "pt": "alegria",
-      "en": "delight",
-      "es": "alegría"
-     }
-    },
-    {
-     "line": 1,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "pt": "falado",
+      "en": "spoken",
+      "es": "hablado"
      }
     }
    ]
@@ -16230,15 +15784,6 @@
       "pt": "contrário",
       "en": "contrary",
       "es": "contrario"
-     }
-    },
-    {
-     "line": 1,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
      }
     }
    ]
@@ -16262,20 +15807,20 @@
    "hints": [
     {
      "line": 1,
+     "word": "vicikicchāya",
+     "gloss": {
+      "pt": "dúvida",
+      "en": "doubt",
+      "es": "duda"
+     }
+    },
+    {
+     "line": 1,
      "word": "paṭipakkho",
      "gloss": {
       "pt": "contrário",
       "en": "contrary",
       "es": "contrario"
-     }
-    },
-    {
-     "line": 1,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
      }
     }
    ]
@@ -16285,11 +15830,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "jhānaṃ",
+     "word": "pañcaṅgasaṃyutaṃ",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "cinco fatores + preso junto",
+      "en": "five factors + fastened together",
+      "es": "cinco factores + sujeto en conjunto"
      }
     }
    ]
@@ -16315,9 +15860,9 @@
      "line": 0,
      "word": "samāpajjitabbaṃ",
      "gloss": {
-      "pt": "deve ser entrada",
       "en": "should be entered",
-      "es": "debe ser entrado"
+      "pt": "deve ser alcançada",
+      "es": "debe ser alcanzada"
      }
     },
     {
@@ -16410,20 +15955,20 @@
    "hints": [
     {
      "line": 0,
-     "word": "jhāne",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
-    {
-     "line": 0,
      "word": "pañcahi",
      "gloss": {
       "pt": "cinco (5)",
       "en": "five (5)",
       "es": "cinco (5)"
+     }
+    },
+    {
+     "line": 1,
+     "word": "tena",
+     "gloss": {
+      "pt": "por aquilo",
+      "en": "by that",
+      "es": "por eso"
      }
     }
    ]
@@ -16493,20 +16038,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "saññā",
+     "word": "manakkārā",
      "gloss": {
-      "pt": "percepção",
-      "en": "perception",
-      "es": "percepción"
-     }
-    },
-    {
-     "line": 1,
-     "word": "jhānaṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "en": "attention (manasikāra)",
+      "pt": "atenção (manasikāra)",
+      "es": "atención (manasikāra)"
      }
     }
    ]
@@ -16522,15 +16058,6 @@
       "en": "meditator",
       "es": "meditador"
      }
-    },
-    {
-     "line": 1,
-     "word": "jhānaṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
     }
    ]
   },
@@ -16539,20 +16066,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "saññā",
+     "word": "manakkārā",
      "gloss": {
-      "pt": "percepção",
-      "en": "perception",
-      "es": "percepción"
-     }
-    },
-    {
-     "line": 1,
-     "word": "jhānaṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "en": "attention (manasikāra)",
+      "pt": "atenção (manasikāra)",
+      "es": "atención (manasikāra)"
      }
     }
    ]
@@ -16561,12 +16079,12 @@
    "n": 931,
    "hints": [
     {
-     "line": 1,
-     "word": "jhānaṃ",
+     "line": 0,
+     "word": "manakkārā",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "en": "attention (manasikāra)",
+      "pt": "atenção (manasikāra)",
+      "es": "atención (manasikāra)"
      }
     }
    ]
@@ -16574,15 +16092,6 @@
   {
    "n": 932,
    "hints": [
-    {
-     "line": 1,
-     "word": "jhānā",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
     {
      "line": 1,
      "word": "vuṭṭhāya",
@@ -16622,11 +16131,11 @@
     },
     {
      "line": 1,
-     "word": "jhānaṃ",
+     "word": "santato",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "en": "peaceful",
+      "pt": "pacífico",
+      "es": "pacífico"
      }
     }
    ]
@@ -16634,15 +16143,6 @@
   {
    "n": 935,
    "hints": [
-    {
-     "line": 0,
-     "word": "jhānasmiṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
     {
      "line": 1,
      "word": "kātabbo",
@@ -16709,21 +16209,12 @@
    "n": 939,
    "hints": [
     {
-     "line": 0,
-     "word": "manasā",
-     "gloss": {
-      "pt": "pela mente",
-      "en": "by mind",
-      "es": "por manas"
-     }
-    },
-    {
      "line": 1,
      "word": "muppajjissati",
      "gloss": {
-      "pt": "aparece",
-      "en": "appears",
-      "es": "aparece"
+      "en": "will arise",
+      "pt": "surgirá",
+      "es": "surgirá"
      }
     }
    ]
@@ -16749,9 +16240,9 @@
      "line": 1,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -16763,9 +16254,9 @@
      "line": 0,
      "word": "javanacetasaṃ",
      "gloss": {
-      "pt": "impulsão + com mente",
-      "en": "impulsion + with mind",
-      "es": "impulsión + con mente"
+      "en": "of the javana cittas",
+      "pt": "dos cittas de impulsão",
+      "es": "de los cittas de impulsión"
      }
     }
    ]
@@ -16774,21 +16265,12 @@
    "n": 943,
    "hints": [
     {
-     "line": 0,
-     "word": "pītiyā",
-     "gloss": {
-      "pt": "alegria",
-      "en": "delight",
-      "es": "alegría"
-     }
-    },
-    {
      "line": 1,
-     "word": "jhānaṃ",
+     "word": "saṃyuttaṃ",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "ligado (com)",
+      "en": "bound (with)",
+      "es": "ligado (con)"
      }
     }
    ]
@@ -16826,15 +16308,6 @@
    "hints": [
     {
      "line": 0,
-     "word": "jhāne",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
-    {
-     "line": 0,
      "word": "pañcahi",
      "gloss": {
       "pt": "cinco (5)",
@@ -16847,15 +16320,6 @@
   {
    "n": 947,
    "hints": [
-    {
-     "line": 0,
-     "word": "jhānā",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
     {
      "line": 0,
      "word": "vuṭṭhāya",
@@ -16874,9 +16338,9 @@
      "line": 0,
      "word": "cetaso",
      "gloss": {
-      "pt": "da mente / do coração",
-      "en": "of the mind / of the heart",
-      "es": "de la mente / del corazón"
+      "en": "of the mind (citta)",
+      "pt": "do citta (cetas)",
+      "es": "del citta (cetas)"
      }
     }
    ]
@@ -16888,18 +16352,9 @@
      "line": 0,
      "word": "santato",
      "gloss": {
-      "pt": "existente",
-      "en": "existing",
-      "es": "existente"
-     }
-    },
-    {
-     "line": 1,
-     "word": "jhānasmiṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "en": "peaceful",
+      "pt": "pacífico",
+      "es": "pacífico"
      }
     }
    ]
@@ -16932,20 +16387,20 @@
    "hints": [
     {
      "line": 0,
-     "word": "jhānaṅgaṃ",
+     "word": "paccavekkhato",
      "gloss": {
-      "pt": "componente de meditação",
-      "en": "component of meditation",
-      "es": "componente de meditación"
+      "pt": "revendo",
+      "en": "reviewing",
+      "es": "revisando"
      }
     },
     {
      "line": 1,
      "word": "santato",
      "gloss": {
-      "pt": "existente",
-      "en": "existing",
-      "es": "existente"
+      "en": "peaceful",
+      "pt": "pacífico",
+      "es": "pacífico"
      }
     }
    ]
@@ -16969,20 +16424,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "jhāna",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
-    {
-     "line": 1,
      "word": "muppajjissati",
      "gloss": {
-      "pt": "aparece",
-      "en": "appears",
-      "es": "aparece"
+      "en": "will arise",
+      "pt": "surgirá",
+      "es": "surgirá"
      }
     }
    ]
@@ -17008,9 +16454,9 @@
      "line": 1,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -17022,9 +16468,9 @@
      "line": 0,
      "word": "javanacetasaṃ",
      "gloss": {
-      "pt": "impulsão + com mente",
-      "en": "impulsion + with mind",
-      "es": "impulsión + con mente"
+      "en": "of the javana cittas",
+      "pt": "dos cittas de impulsão",
+      "es": "de los cittas de impulsión"
      }
     }
    ]
@@ -17045,9 +16491,9 @@
      "line": 1,
      "word": "mataṃ",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerado",
+      "es": "considerado"
      }
     }
    ]
@@ -17085,15 +16531,6 @@
    "hints": [
     {
      "line": 0,
-     "word": "jhāne",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
-    {
-     "line": 0,
      "word": "pañcahi",
      "gloss": {
       "pt": "cinco (5)",
@@ -17108,20 +16545,20 @@
    "hints": [
     {
      "line": 0,
-     "word": "jhānā",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
-    {
-     "line": 0,
      "word": "vuṭṭhāya",
      "gloss": {
       "pt": "tendo se levantado / tendo emergido",
       "en": "having arisen / having emerged",
       "es": "habiéndose levantado / habiendo emergido"
+     }
+    },
+    {
+     "line": 1,
+     "word": "samāpatti",
+     "gloss": {
+      "pt": "realização",
+      "en": "attainment",
+      "es": "realización"
      }
     }
    ]
@@ -17133,18 +16570,18 @@
      "line": 0,
      "word": "cetaso",
      "gloss": {
-      "pt": "da mente / do coração",
-      "en": "of the mind / of the heart",
-      "es": "de la mente / del corazón"
+      "en": "of the mind (citta)",
+      "pt": "do citta (cetas)",
+      "es": "del citta (cetas)"
      }
     },
     {
      "line": 1,
      "word": "thūlattā",
      "gloss": {
-      "pt": "enorme",
-      "en": "massive",
-      "es": "enorme"
+      "en": "gross",
+      "pt": "grosseiro",
+      "es": "burdo"
      }
     }
    ]
@@ -17153,12 +16590,12 @@
    "n": 963,
    "hints": [
     {
-     "line": 0,
-     "word": "jhānasmiṃ",
+     "line": 1,
+     "word": "santato",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "en": "peaceful",
+      "pt": "pacífico",
+      "es": "pacífico"
      }
     },
     {
@@ -17176,12 +16613,12 @@
    "n": 964,
    "hints": [
     {
-     "line": 0,
-     "word": "jhānasmiṃ",
+     "line": 1,
+     "word": "kātabbo",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "deve ser feito",
+      "en": "should be done",
+      "es": "debe hacerse"
      }
     }
    ]
@@ -17213,12 +16650,12 @@
    "n": 966,
    "hints": [
     {
-     "line": 0,
-     "word": "mānasaṃ",
+     "line": 1,
+     "word": "santato",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "en": "peaceful",
+      "pt": "pacífico",
+      "es": "pacífico"
      }
     }
    ]
@@ -17227,21 +16664,21 @@
    "n": 967,
    "hints": [
     {
+     "line": 0,
+     "word": "pahānāya",
+     "gloss": {
+      "pt": "abandono",
+      "en": "giving up",
+      "es": "abandono"
+     }
+    },
+    {
      "line": 1,
      "word": "nimittañhi",
      "gloss": {
       "en": "sign",
       "pt": "sinal",
       "es": "signo"
-     }
-    },
-    {
-     "line": 1,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
      }
     }
    ]
@@ -17256,15 +16693,6 @@
       "pt": "meditador",
       "en": "meditator",
       "es": "meditador"
-     }
-    },
-    {
-     "line": 1,
-     "word": "jhānaṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
      }
     }
    ]
@@ -17290,9 +16718,9 @@
      "line": 1,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -17304,9 +16732,9 @@
      "line": 0,
      "word": "javanacetasaṃ",
      "gloss": {
-      "pt": "impulsão + com mente",
-      "en": "impulsion + with mind",
-      "es": "impulsión + con mente"
+      "en": "of the javana cittas",
+      "pt": "dos cittas de impulsão",
+      "es": "de los cittas de impulsión"
      }
     }
    ]
@@ -17315,12 +16743,12 @@
    "n": 972,
    "hints": [
     {
-     "line": 1,
-     "word": "jhānaṃ",
+     "line": 0,
+     "word": "yogato",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "vínculo, jugo, prática espiritual",
+      "en": "bond, yoke, spiritual practice",
+      "es": "vínculo, yugo, práctica espiritual"
      }
     },
     {
@@ -17379,15 +16807,6 @@
   {
    "n": 976,
    "hints": [
-    {
-     "line": 0,
-     "word": "jhānaṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
     {
      "line": 0,
      "word": "dvidhā",
@@ -17462,9 +16881,9 @@
      "line": 0,
      "word": "pavakkhāmi",
      "gloss": {
-      "pt": "dirá",
-      "en": "will tell",
-      "es": "contará"
+      "en": "I shall explain",
+      "pt": "explicarei",
+      "es": "explicaré"
      }
     }
    ]
@@ -17499,9 +16918,9 @@
      "line": 0,
      "word": "rūpe",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -17513,9 +16932,9 @@
      "line": 0,
      "word": "kasiṇarūpāpi",
      "gloss": {
-      "pt": "forma do objeto kasina",
-      "en": "form of the kasina object",
-      "es": "forma del objeto kasiṇa"
+      "en": "the form of the kasiṇa",
+      "pt": "a forma do kasiṇa",
+      "es": "la forma del kasiṇa"
      }
     }
    ]
@@ -17525,20 +16944,20 @@
    "hints": [
     {
      "line": 0,
-     "word": "jhānasmiṃ",
-     "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
-     }
-    },
-    {
-     "line": 0,
      "word": "hutvā",
      "gloss": {
       "pt": "tendo sido",
       "en": "having been",
       "es": "habiendo sido"
+     }
+    },
+    {
+     "line": 1,
+     "word": "vuṭṭhāya",
+     "gloss": {
+      "pt": "tendo se levantado / tendo emergido",
+      "en": "having arisen / having emerged",
+      "es": "habiéndose levantado / habiendo emergido"
      }
     }
    ]
@@ -17550,9 +16969,9 @@
      "line": 0,
      "word": "rūpamārammaṇaṃ",
      "gloss": {
-      "pt": "matéria + objeto",
-      "en": "matter + object",
-      "es": "materia + objeto"
+      "pt": "forma, matéria + objeto",
+      "en": "form, matter + object",
+      "es": "forma, materia + objeto"
      }
     }
    ]
@@ -17573,9 +16992,9 @@
      "line": 1,
      "word": "santato",
      "gloss": {
-      "pt": "existente",
-      "en": "existing",
-      "es": "existente"
+      "en": "peaceful",
+      "pt": "pacífico",
+      "es": "pacífico"
      }
     }
    ]
@@ -17615,9 +17034,9 @@
      "line": 0,
      "word": "kasiṇaṃ",
      "gloss": {
-      "pt": "dispositivo de meditação",
-      "en": "meditation device",
-      "es": "dispositivo de meditación"
+      "en": "kasiṇa (meditation device)",
+      "pt": "kasiṇa (disco de meditação)",
+      "es": "kasiṇa (disco de meditación)"
      }
     },
     {
@@ -17736,9 +17155,9 @@
      "line": 1,
      "word": "santamidanti",
      "gloss": {
-      "pt": "existente + aqui",
-      "en": "existing + here",
-      "es": "existente + aquí"
+      "en": "'this is peaceful'",
+      "pt": "'isto é pacífico'",
+      "es": "'esto es pacífico'"
      }
     }
    ]
@@ -17750,9 +17169,9 @@
      "line": 1,
      "word": "santato",
      "gloss": {
-      "pt": "existente",
-      "en": "existing",
-      "es": "existente"
+      "en": "peaceful",
+      "pt": "pacífico",
+      "es": "pacífico"
      }
     }
    ]
@@ -17768,30 +17187,12 @@
       "en": "should be done (by)",
       "es": "debe ser hecho (por)"
      }
-    },
-    {
-     "line": 1,
-     "word": "manasā",
-     "gloss": {
-      "pt": "pela mente",
-      "en": "by mind",
-      "es": "por manas"
-     }
     }
    ]
   },
   {
    "n": 1001,
    "hints": [
-    {
-     "line": 1,
-     "word": "nti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
-     }
-    },
     {
      "line": 1,
      "word": "kātabbaṃ",
@@ -17865,15 +17266,6 @@
       "en": "consciousness",
       "es": "conciencia"
      }
-    },
-    {
-     "line": 1,
-     "word": "nti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
-     }
     }
    ]
   },
@@ -17912,9 +17304,9 @@
      "line": 1,
      "word": "santamidanti",
      "gloss": {
-      "pt": "existente + aqui",
-      "en": "existing + here",
-      "es": "existente + aquí"
+      "en": "'this is peaceful'",
+      "pt": "'isto é pacífico'",
+      "es": "'esto es pacífico'"
      }
     }
    ]
@@ -17926,9 +17318,9 @@
      "line": 1,
      "word": "santato",
      "gloss": {
-      "pt": "existente",
-      "en": "existing",
-      "es": "existente"
+      "en": "peaceful",
+      "pt": "pacífico",
+      "es": "pacífico"
      }
     }
    ]
@@ -17944,15 +17336,6 @@
       "en": "should be done",
       "es": "debe hacerse"
      }
-    },
-    {
-     "line": 0,
-     "word": "manasā",
-     "gloss": {
-      "pt": "pela mente",
-      "en": "by mind",
-      "es": "por manas"
-     }
     }
    ]
   },
@@ -17960,21 +17343,12 @@
    "n": 1011,
    "hints": [
     {
-     "line": 0,
-     "word": "manasā",
-     "gloss": {
-      "pt": "pela mente",
-      "en": "by mind",
-      "es": "por manas"
-     }
-    },
-    {
      "line": 1,
-     "word": "ti",
+     "word": "suññaṃ",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "pt": "vazio",
+      "en": "empty",
+      "es": "vacío"
      }
     }
    ]
@@ -17990,15 +17364,6 @@
       "en": "should be done",
       "es": "debe hacerse"
      }
-    },
-    {
-     "line": 1,
-     "word": "punappunaṃva",
-     "gloss": {
-      "pt": "repetidamente",
-      "en": "again and again",
-      "es": "repetidamente"
-     }
     }
    ]
   },
@@ -18012,15 +17377,6 @@
       "en": "sign",
       "pt": "sinal",
       "es": "signo"
-     }
-    },
-    {
-     "line": 0,
-     "word": "mānasaṃ",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
      }
     }
    ]
@@ -18074,9 +17430,9 @@
      "line": 0,
      "word": "dutiyāruppacakkhunā",
      "gloss": {
-      "pt": "segunda mulher + belo + olho",
-      "en": "second woman + beautiful + eye",
-      "es": "segunda mujer + hermoso + ojo"
+      "en": "with the eye of the second immaterial [jhāna]",
+      "pt": "com o olho do segundo imaterial",
+      "es": "con el ojo del segundo inmaterial"
      }
     }
    ]
@@ -18130,9 +17486,9 @@
      "line": 1,
      "word": "santamidanti",
      "gloss": {
-      "pt": "existente + aqui",
-      "en": "existing + here",
-      "es": "existente + aquí"
+      "en": "'this is peaceful'",
+      "pt": "'isto é pacífico'",
+      "es": "'esto es pacífico'"
      }
     }
    ]
@@ -18144,9 +17500,9 @@
      "line": 1,
      "word": "santato",
      "gloss": {
-      "pt": "existente",
-      "en": "existing",
-      "es": "existente"
+      "en": "peaceful",
+      "pt": "pacífico",
+      "es": "pacífico"
      }
     }
    ]
@@ -18162,15 +17518,6 @@
       "en": "having done",
       "es": "habiendo hecho"
      }
-    },
-    {
-     "line": 1,
-     "word": "mano",
-     "gloss": {
-      "pt": "mente",
-      "en": "mind",
-      "es": "mente"
-     }
     }
    ]
   },
@@ -18185,15 +17532,6 @@
       "en": "again and again",
       "es": "repetidamente"
      }
-    },
-    {
-     "line": 1,
-     "word": "kātabbaṃ",
-     "gloss": {
-      "pt": "deve ser feito",
-      "en": "should be done",
-      "es": "debe hacerse"
-     }
     }
    ]
   },
@@ -18207,15 +17545,6 @@
       "en": "sign",
       "pt": "sinal",
       "es": "signo"
-     }
-    },
-    {
-     "line": 0,
-     "word": "mānasaṃ",
-     "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
      }
     }
    ]
@@ -18266,21 +17595,21 @@
    "n": 1029,
    "hints": [
     {
-     "line": 0,
-     "word": "nti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
-     }
-    },
-    {
      "line": 1,
      "word": "katvā",
      "gloss": {
       "pt": "tendo feito",
       "en": "having done",
       "es": "habiendo hecho"
+     }
+    },
+    {
+     "line": 1,
+     "word": "gocaraṃ",
+     "gloss": {
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     }
    ]
@@ -18292,18 +17621,9 @@
      "line": 0,
      "word": "santāya",
      "gloss": {
-      "pt": "existente",
-      "en": "existing",
-      "es": "existente"
-     }
-    },
-    {
-     "line": 0,
-     "word": "nti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "en": "'this is peaceful'",
+      "pt": "'este é pacífico'",
+      "es": "'este es pacífico'"
      }
     }
    ]
@@ -18349,12 +17669,12 @@
    "n": 1033,
    "hints": [
     {
-     "line": 1,
-     "word": "saññāya",
+     "line": 0,
+     "word": "nāsaññī",
      "gloss": {
-      "pt": "com saññā",
-      "en": "with perception",
-      "es": "con saññā"
+      "en": "not without perception (saññā)",
+      "pt": "não sem saññā",
+      "es": "no sin saññā"
      }
     }
    ]
@@ -18366,9 +17686,9 @@
      "line": 1,
      "word": "maggasmiṃ",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -18392,11 +17712,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "ti",
+     "word": "niddiṭṭhā",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "pt": "definido",
+      "en": "defined",
+      "es": "definido"
      }
     },
     {
@@ -18420,15 +17740,6 @@
       "pt": "existe, é encontrado",
       "en": "exists, is found",
       "es": "existe, se encuentra"
-     }
-    },
-    {
-     "line": 2,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
      }
     },
     {
@@ -18474,12 +17785,12 @@
    "n": 1040,
    "hints": [
     {
-     "line": 3,
-     "word": "ti",
+     "line": 2,
+     "word": "viññeyyā",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "pt": "pode ser conhecido",
+      "en": "could be known",
+      "es": "puede ser conocido"
      }
     }
    ]
@@ -18528,9 +17839,9 @@
      "line": 0,
      "word": "karissāmi",
      "gloss": {
-      "pt": "fará",
-      "en": "will make",
-      "es": "hará"
+      "en": "I shall make",
+      "pt": "farei",
+      "es": "haré"
      }
     }
    ]
@@ -18552,15 +17863,6 @@
   {
    "n": 1045,
    "hints": [
-    {
-     "line": 1,
-     "word": "kātuṃ",
-     "gloss": {
-      "pt": "fazer",
-      "en": "to do",
-      "es": "hacer"
-     }
-    },
     {
      "line": 1,
      "word": "yogino",
@@ -18628,11 +17930,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "mānasaṃ",
+     "word": "pattukāmena",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "en": "wishing to attain",
+      "pt": "que deseja alcançar",
+      "es": "que desea alcanzar"
      }
     }
    ]
@@ -18701,12 +18003,12 @@
      }
     },
     {
-     "line": 0,
-     "word": "mānasaṃ",
+     "line": 1,
+     "word": "samāpajja",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "entrando em, engajando-se em",
+      "en": "entering upon, engaging in",
+      "es": "entrando en, dedicándose a"
      }
     }
    ]
@@ -18743,12 +18045,12 @@
    "n": 1056,
    "hints": [
     {
-     "line": 0,
-     "word": "satārammaṇameva",
+     "line": 1,
+     "word": "gotrabhunantaraṃ",
      "gloss": {
-      "pt": "atento + objeto",
-      "en": "mindful + object",
-      "es": "con sati + objeto"
+      "en": "immediately after change-of-lineage",
+      "pt": "imediatamente após a mudança de linhagem",
+      "es": "inmediatamente después del cambio de linaje"
      }
     }
    ]
@@ -18800,15 +18102,6 @@
    "hints": [
     {
      "line": 0,
-     "word": "saddassa",
-     "gloss": {
-      "pt": "som",
-      "en": "sound",
-      "es": "sonido"
-     }
-    },
-    {
-     "line": 0,
      "word": "nimittaṃ",
      "gloss": {
       "en": "sign",
@@ -18839,9 +18132,9 @@
      "line": 0,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     },
     {
@@ -18905,12 +18198,12 @@
      }
     },
     {
-     "line": 1,
-     "word": "ti",
+     "line": 0,
+     "word": "yoginā",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "pt": "meditador",
+      "en": "meditator",
+      "es": "meditador"
      }
     }
    ]
@@ -18922,9 +18215,9 @@
      "line": 1,
      "word": "ratanaṃ",
      "gloss": {
-      "pt": "joia, gema",
-      "en": "jewel, gem",
-      "es": "joya, gema"
+      "en": "a cubit (measure)",
+      "pt": "um côvado (medida)",
+      "es": "un codo (medida)"
      }
     }
    ]
@@ -19038,9 +18331,9 @@
      "line": 0,
      "word": "sattassa",
      "gloss": {
-      "pt": "sete (7)",
-      "en": "seven (7)",
-      "es": "siete (7)"
+      "en": "of a being",
+      "pt": "do ser (vivo)",
+      "es": "del ser (vivo)"
      }
     },
     {
@@ -19061,9 +18354,9 @@
      "line": 0,
      "word": "yathānukkamato",
      "gloss": {
-      "pt": "vai + ordem, sucessão",
-      "en": "goes + order, succession",
-      "es": "va + orden, sucesión"
+      "en": "in due order",
+      "pt": "em devida ordem",
+      "es": "en debido orden"
      }
     }
    ]
@@ -19073,11 +18366,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "mānasaṃ",
+     "word": "rūpārūpesu",
      "gloss": {
-      "pt": "mental",
-      "en": "mental",
-      "es": "mental"
+      "pt": "com forma e sem forma",
+      "en": "with form and formless",
+      "es": "con rūpa y sin rūpa"
      }
     }
    ]
@@ -19255,15 +18548,6 @@
       "en": "knowledge",
       "es": "conocimiento"
      }
-    },
-    {
-     "line": 0,
-     "word": "tena",
-     "gloss": {
-      "pt": "por aquilo",
-      "en": "by that",
-      "es": "por eso"
-     }
     }
    ]
   },
@@ -19271,12 +18555,12 @@
    "n": 1086,
    "hints": [
     {
-     "line": 1,
-     "word": "jhānaṃ",
+     "line": 0,
+     "word": "dibbacakkhunā",
      "gloss": {
-      "pt": "estado de profunda calma meditativa",
-      "en": "state of deep meditative calm",
-      "es": "estado de profunda calma meditativa"
+      "pt": "olho divino",
+      "en": "divine eye",
+      "es": "ojo divino"
      }
     }
    ]
@@ -19353,9 +18637,9 @@
      "line": 0,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -19390,9 +18674,9 @@
      "line": 0,
      "word": "rūpa",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -19440,15 +18724,6 @@
       "en": "here",
       "es": "aquí"
      }
-    },
-    {
-     "line": 0,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
-     }
     }
    ]
   },
@@ -19468,9 +18743,9 @@
      "line": 1,
      "word": "maggaṃ",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -19505,9 +18780,9 @@
      "line": 1,
      "word": "jāyanti",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -19589,9 +18864,9 @@
      "line": 0,
      "word": "yathākammupagampi",
      "gloss": {
-      "pt": "como + ação + dirigido a",
-      "en": "like + action + headed towards",
-      "es": "como + acción + dirigido hacia"
+      "en": "faring according to kamma",
+      "pt": "que vai conforme o kamma",
+      "es": "que va conforme al kamma"
      }
     }
    ]
@@ -19702,15 +18977,6 @@
    "n": 1111,
    "hints": [
     {
-     "line": 0,
-     "word": "tadā",
-     "gloss": {
-      "pt": "então",
-      "en": "then",
-      "es": "entonces"
-     }
-    },
-    {
      "line": 1,
      "word": "ñāṇaṃ",
      "gloss": {
@@ -19751,9 +19017,9 @@
      "line": 1,
      "word": "gocaroti",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     }
    ]
@@ -19846,12 +19112,12 @@
    "n": 1120,
    "hints": [
     {
-     "line": 1,
-     "word": "mahaggatagocaraṃ",
+     "line": 0,
+     "word": "parittānaṃ",
      "gloss": {
-      "pt": "sublime (mahaggata) + alimento",
-      "en": "exalted (mahaggata) + food",
-      "es": "sublime (mahaggata) + comida"
+      "en": "limited",
+      "pt": "limitado",
+      "es": "limitado"
      }
     }
    ]
@@ -19863,9 +19129,9 @@
      "line": 0,
      "word": "phalassāpi",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     },
     {
@@ -19886,9 +19152,9 @@
      "line": 1,
      "word": "matā",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerados",
+      "es": "considerados"
      }
     }
    ]
@@ -19951,9 +19217,9 @@
      "line": 0,
      "word": "tikkhaṇasampattaṃ",
      "gloss": {
-      "pt": "alvo + alcançado",
-      "en": "target + reached",
-      "es": "blanco + alcanzado"
+      "en": "that has reached the three moments",
+      "pt": "que atingiu os três momentos",
+      "es": "que alcanzó los tres momentos"
      }
     }
    ]
@@ -20076,9 +19342,9 @@
      "line": 1,
      "word": "idaṃ",
      "gloss": {
-      "pt": "aqui",
-      "en": "here",
-      "es": "aquí"
+      "en": "this",
+      "pt": "isto",
+      "es": "esto"
      }
     }
    ]
@@ -20090,9 +19356,9 @@
      "line": 0,
      "word": "idaṃ",
      "gloss": {
-      "pt": "aqui",
-      "en": "here",
-      "es": "aquí"
+      "en": "this",
+      "pt": "isto",
+      "es": "esto"
      }
     },
     {
@@ -20127,9 +19393,9 @@
      "line": 1,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     },
     {
@@ -20215,9 +19481,9 @@
      "line": 0,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -20269,11 +19535,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "mahaggatagocaraṃ",
+     "word": "ñātabbaṃ",
      "gloss": {
-      "pt": "sublime (mahaggata) + alimento",
-      "en": "exalted (mahaggata) + food",
-      "es": "sublime (mahaggata) + comida"
+      "pt": "deve ser conhecido como",
+      "en": "should be known as",
+      "es": "debe ser conocido como"
      }
     }
    ]
@@ -20285,18 +19551,18 @@
      "line": 0,
      "word": "maggaṃ",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     },
     {
      "line": 0,
      "word": "phalampi",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -20308,9 +19574,9 @@
      "line": 0,
      "word": "maggaṃ",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -20322,9 +19588,9 @@
      "line": 0,
      "word": "yathākammupagampi",
      "gloss": {
-      "pt": "como + ação + dirigido a",
-      "en": "like + action + headed towards",
-      "es": "como + acción + dirigido hacia"
+      "en": "faring according to kamma",
+      "pt": "que vai conforme o kamma",
+      "es": "que va conforme al kamma"
      }
     }
    ]
@@ -20350,9 +19616,9 @@
      "line": 0,
      "word": "yathākammupagassapi",
      "gloss": {
-      "pt": "como + ação + dirigido a",
-      "en": "like + action + headed towards",
-      "es": "como + acción + dirigido hacia"
+      "en": "faring according to kamma",
+      "pt": "que vai conforme o kamma",
+      "es": "que va conforme al kamma"
      }
     }
    ]
@@ -20432,11 +19698,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "vacareti",
+     "word": "pajānato",
      "gloss": {
-      "pt": "fala",
-      "en": "speaks",
-      "es": "habla"
+      "pt": "que conhece",
+      "en": "knowing",
+      "es": "sabiendo"
      }
     }
    ]
@@ -20448,9 +19714,9 @@
      "line": 1,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -20513,9 +19779,9 @@
      "line": 0,
      "word": "anāgataṃsagocaraṃ",
      "gloss": {
-      "pt": "o futuro + alimento",
-      "en": "future + food",
-      "es": "futuro + comida"
+      "pt": "o futuro + domínio, campo de objetos",
+      "en": "future + range, domain",
+      "es": "futuro + dominio, campo de objetos"
      }
     }
    ]
@@ -20541,9 +19807,9 @@
      "line": 0,
      "word": "nāmagottassa",
      "gloss": {
-      "pt": "nome e sobrenome",
-      "en": "first name and surname",
-      "es": "nombre de pila y apellido"
+      "en": "of name and clan",
+      "pt": "do nome e do clã",
+      "es": "del nombre y el clan"
      }
     }
    ]
@@ -20569,9 +19835,9 @@
      "line": 0,
      "word": "parittārammaṇaṃ",
      "gloss": {
-      "pt": "pequeno + objeto",
-      "en": "little + object",
-      "es": "pequeño + objeto"
+      "pt": "limitado + objeto",
+      "en": "limited + object",
+      "es": "limitado + objeto"
      }
     }
    ]
@@ -20625,9 +19891,9 @@
      "line": 1,
      "word": "ganthaṃ",
      "gloss": {
-      "pt": "amarra (mental)",
-      "en": "tie",
-      "es": "amarra (mental)"
+      "en": "book, treatise",
+      "pt": "livro, tratado",
+      "es": "libro, tratado"
      }
     }
    ]
@@ -20671,15 +19937,6 @@
       "en": "by that",
       "es": "por eso"
      }
-    },
-    {
-     "line": 3,
-     "word": "vuccate",
-     "gloss": {
-      "pt": "é dito ser",
-      "en": "is said to be",
-      "es": "se dice que es"
-     }
     }
    ]
   },
@@ -20688,11 +19945,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "paññā",
+     "word": "jānanā",
      "gloss": {
-      "pt": "sabedoria",
-      "en": "wisdom",
-      "es": "sabiduría"
+      "pt": "o conhecer",
+      "en": "knowing",
+      "es": "conocer"
      }
     }
    ]
@@ -20714,15 +19971,6 @@
   {
    "n": 1175,
    "hints": [
-    {
-     "line": 0,
-     "word": "saññā",
-     "gloss": {
-      "pt": "percepção",
-      "en": "perception",
-      "es": "percepción"
-     }
-    },
     {
      "line": 1,
      "word": "sakkoti",
@@ -20764,9 +20012,9 @@
      "line": 0,
      "word": "maggaṃ",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -20789,21 +20037,12 @@
    "n": 1179,
    "hints": [
     {
-     "line": 0,
-     "word": "dīpitaṃ",
-     "gloss": {
-      "pt": "explicado",
-      "en": "explained",
-      "es": "explicado"
-     }
-    },
-    {
      "line": 1,
      "word": "matā",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerados",
+      "es": "considerados"
      }
     }
    ]
@@ -20829,9 +20068,9 @@
      "line": 2,
      "word": "maggena",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -20843,18 +20082,9 @@
      "line": 0,
      "word": "maggena",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
-     }
-    },
-    {
-     "line": 0,
-     "word": "matā",
-     "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -20863,12 +20093,12 @@
    "n": 1183,
    "hints": [
     {
-     "line": 1,
-     "word": "paññā",
+     "line": 0,
+     "word": "cintāya",
      "gloss": {
-      "pt": "sabedoria",
-      "en": "wisdom",
-      "es": "sabiduría"
+      "pt": "pensamento",
+      "en": "thought",
+      "es": "pensamiento"
      }
     },
     {
@@ -20886,21 +20116,12 @@
    "n": 1184,
    "hints": [
     {
-     "line": 0,
-     "word": "paññā",
-     "gloss": {
-      "pt": "sabedoria",
-      "en": "wisdom",
-      "es": "sabiduría"
-     }
-    },
-    {
      "line": 1,
      "word": "matā",
      "gloss": {
-      "pt": "morto",
-      "en": "dead",
-      "es": "muerto"
+      "en": "held to be",
+      "pt": "considerados",
+      "es": "considerados"
      }
     }
    ]
@@ -20909,12 +20130,12 @@
    "n": 1185,
    "hints": [
     {
-     "line": 1,
-     "word": "paññā",
+     "line": 0,
+     "word": "bhāvanāya",
      "gloss": {
-      "pt": "sabedoria",
-      "en": "wisdom",
-      "es": "sabiduría"
+      "en": "development (meditation)",
+      "pt": "desenvolvimento (meditação)",
+      "es": "desarrollo (meditación)"
      }
     }
    ]
@@ -20954,9 +20175,9 @@
      "line": 0,
      "word": "hetu",
      "gloss": {
-      "pt": "por causa (de)",
-      "en": "because (of)",
-      "es": "por causa (de)"
+      "en": "cause, root (hetu)",
+      "pt": "causa, raiz (hetu)",
+      "es": "causa, raíz (hetu)"
      }
     }
    ]
@@ -21045,20 +20266,20 @@
    "hints": [
     {
      "line": 0,
-     "word": "paññāya",
+     "word": "yuttena",
      "gloss": {
-      "pt": "pela sabedoria / com sabedoria",
-      "en": "through wisdom / with wisdom",
-      "es": "por la sabiduría / con sabiduría"
+      "en": "endowed (with)",
+      "pt": "dotado (de)",
+      "es": "dotado (de)"
      }
     },
     {
-     "line": 0,
-     "word": "yuttena",
+     "line": 1,
+     "word": "patthayantena",
      "gloss": {
-      "pt": "atrelado",
-      "en": "yoked",
-      "es": "uncido"
+      "pt": "desejando",
+      "en": "wishing",
+      "es": "deseando"
      }
     }
    ]
@@ -21066,15 +20287,6 @@
   {
    "n": 1195,
    "hints": [
-    {
-     "line": 0,
-     "word": "saññā",
-     "gloss": {
-      "pt": "percepção",
-      "en": "perception",
-      "es": "percepción"
-     }
-    },
     {
      "line": 0,
      "word": "sabbaso",
@@ -21093,9 +20305,9 @@
      "line": 0,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -21186,9 +20398,9 @@
      "line": 1,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -21223,9 +20435,9 @@
      "line": 1,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -21237,9 +20449,9 @@
      "line": 0,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -21283,9 +20495,9 @@
      "line": 0,
      "word": "rūpato",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -21322,21 +20534,21 @@
    "n": 1210,
    "hints": [
     {
-     "line": 3,
-     "word": "sattoti",
+     "line": 1,
+     "word": "saddo",
      "gloss": {
-      "pt": "sete (7)",
-      "en": "seven (7)",
-      "es": "siete (7)"
+      "pt": "som",
+      "en": "sound",
+      "es": "sonido"
      }
     },
     {
      "line": 3,
-     "word": "ti",
+     "word": "sattoti",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "en": "'a being'",
+      "pt": "'ser (vivo)'",
+      "es": "'ser (vivo)'"
      }
     }
    ]
@@ -21376,18 +20588,18 @@
      "line": 0,
      "word": "rūpañca",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
-     "line": 3,
-     "word": "ti",
+     "line": 1,
+     "word": "satto",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "en": "being",
+      "pt": "ser (vivo)",
+      "es": "ser (vivo)"
      }
     }
    ]
@@ -21399,9 +20611,9 @@
      "line": 0,
      "word": "ṭhitesu",
      "gloss": {
-      "pt": "estacionário",
-      "en": "stationary",
-      "es": "estacionario"
+      "en": "established, standing",
+      "pt": "estabelecido, situado",
+      "es": "establecido, situado"
      }
     }
    ]
@@ -21416,15 +20628,6 @@
       "en": "mentality-materiality",
       "pt": "mentalidade-materialidade",
       "es": "mentalidad-materialidad"
-     }
-    },
-    {
-     "line": 1,
-     "word": "ti",
-     "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
      }
     }
    ]
@@ -21482,9 +20685,9 @@
      "line": 0,
      "word": "rūpampi",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -21537,9 +20740,9 @@
      "line": 0,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -21574,9 +20777,9 @@
      "line": 1,
      "word": "rūpampi",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -21636,11 +20839,11 @@
     },
     {
      "line": 1,
-     "word": "ti",
+     "word": "vuccati",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "pt": "é dito ser",
+      "en": "is said to be",
+      "es": "se dice que es"
      }
     }
    ]
@@ -21648,15 +20851,6 @@
   {
    "n": 1225,
    "hints": [
-    {
-     "line": 0,
-     "word": "dukkhato",
-     "gloss": {
-      "pt": "de sofrimento",
-      "en": "from suffering",
-      "es": "de dukkha"
-     }
-    },
     {
      "line": 1,
      "word": "paṇḍito",
@@ -21707,9 +20901,9 @@
      "line": 1,
      "word": "ṭhitaṃ",
      "gloss": {
-      "pt": "estacionário",
-      "en": "stationary",
-      "es": "estacionario"
+      "en": "established, standing",
+      "pt": "estabelecido, situado",
+      "es": "establecido, situado"
      }
     }
    ]
@@ -21779,11 +20973,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "manasā",
+     "word": "kāyassa",
      "gloss": {
-      "pt": "pela mente",
-      "en": "by mind",
-      "es": "por manas"
+      "pt": "corpo",
+      "en": "body",
+      "es": "cuerpo"
      }
     }
    ]
@@ -21795,18 +20989,18 @@
      "line": 0,
      "word": "kammaṃ",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     },
     {
      "line": 1,
      "word": "paccayo",
      "gloss": {
-      "pt": "apoio",
-      "en": "support",
-      "es": "apoyo"
+      "en": "condition",
+      "pt": "condição",
+      "es": "condición"
      }
     }
    ]
@@ -21818,9 +21012,9 @@
      "line": 0,
      "word": "hetu",
      "gloss": {
-      "pt": "por causa (de)",
-      "en": "because (of)",
-      "es": "por causa (de)"
+      "en": "cause, root (hetu)",
+      "pt": "causa, raiz (hetu)",
+      "es": "causa, raíz (hetu)"
      }
     },
     {
@@ -21864,9 +21058,9 @@
      "line": 0,
      "word": "kammaṃ",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     },
     {
@@ -21901,9 +21095,9 @@
      "line": 1,
      "word": "paccayaṃ",
      "gloss": {
-      "pt": "apoio",
-      "en": "support",
-      "es": "apoyo"
+      "en": "condition",
+      "pt": "condição",
+      "es": "condición"
      }
     }
    ]
@@ -21998,9 +21192,9 @@
      "line": 1,
      "word": "paccayaṃ",
      "gloss": {
-      "pt": "apoio",
-      "en": "support",
-      "es": "apoyo"
+      "en": "condition",
+      "pt": "condição",
+      "es": "condición"
      }
     }
    ]
@@ -22026,9 +21220,9 @@
      "line": 0,
      "word": "kammaṃ",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     },
     {
@@ -22049,9 +21243,9 @@
      "line": 0,
      "word": "kammaṃ",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     }
    ]
@@ -22181,20 +21375,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "taṇhāsotena",
+     "word": "vuyhare",
      "gloss": {
-      "pt": "corrente da taṇhā",
-      "en": "current of craving",
-      "es": "corriente de taṇhā"
-     }
-    },
-    {
-     "line": 1,
-     "word": "dukkhā",
-     "gloss": {
-      "pt": "sofrimento",
-      "en": "suffering",
-      "es": "sufrimiento"
+      "pt": "é levado embora",
+      "en": "is carried away",
+      "es": "es llevado"
      }
     }
    ]
@@ -22215,9 +21400,9 @@
      "line": 1,
      "word": "paccayaṃ",
      "gloss": {
-      "pt": "apoio",
-      "en": "support",
-      "es": "apoyo"
+      "en": "condition",
+      "pt": "condição",
+      "es": "condición"
      }
     }
    ]
@@ -22238,9 +21423,9 @@
      "line": 1,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -22261,9 +21446,9 @@
      "line": 1,
      "word": "jāyati",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -22275,9 +21460,9 @@
      "line": 0,
      "word": "kammassa",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     },
     {
@@ -22298,18 +21483,18 @@
      "line": 0,
      "word": "kammaṃ",
      "gloss": {
-      "pt": "ação",
-      "en": "action",
-      "es": "acción"
+      "en": "kamma (action)",
+      "pt": "kamma (ação)",
+      "es": "kamma (acción)"
      }
     },
     {
      "line": 0,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -22318,12 +21503,12 @@
    "n": 1258,
    "hints": [
     {
-     "line": 3,
-     "word": "ti",
+     "line": 2,
+     "word": "pavattanti",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "pt": "acontece",
+      "en": "happens",
+      "es": "sucede"
      }
     }
    ]
@@ -22344,9 +21529,9 @@
      "line": 0,
      "word": "paccayaṃ",
      "gloss": {
-      "pt": "apoio",
-      "en": "support",
-      "es": "apoyo"
+      "en": "condition",
+      "pt": "condição",
+      "es": "condición"
      }
     }
    ]
@@ -22441,9 +21626,9 @@
      "line": 0,
      "word": "mato",
      "gloss": {
-      "pt": "não (proibitivo)",
-      "en": "do not (prohibitive)",
-      "es": "no (prohibitivo)"
+      "en": "held to be",
+      "pt": "considerado",
+      "es": "considerado"
      }
     },
     {
@@ -22501,9 +21686,9 @@
      "line": 0,
      "word": "nicayā",
      "gloss": {
-      "pt": "provisão",
-      "en": "provision",
-      "es": "provisión"
+      "en": "accumulation",
+      "pt": "acúmulo",
+      "es": "acumulación"
      }
     }
    ]
@@ -22550,11 +21735,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "ti",
+     "word": "ādinā",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "en": "beginning with",
+      "pt": "começando por",
+      "es": "comenzando por"
      }
     }
    ]
@@ -22598,9 +21783,9 @@
      "line": 1,
      "word": "rūpampi",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -22658,15 +21843,6 @@
       "en": "by that",
       "es": "por eso"
      }
-    },
-    {
-     "line": 1,
-     "word": "ṭhitaṃ",
-     "gloss": {
-      "pt": "estacionário",
-      "en": "stationary",
-      "es": "estacionario"
-     }
     }
    ]
   },
@@ -22691,9 +21867,9 @@
      "line": 2,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -22703,20 +21879,20 @@
    "hints": [
     {
      "line": 0,
-     "word": "pīti",
-     "gloss": {
-      "pt": "alegria",
-      "en": "delight",
-      "es": "alegría"
-     }
-    },
-    {
-     "line": 0,
      "word": "ñāṇaṃ",
      "gloss": {
       "pt": "conhecimento",
       "en": "knowledge",
       "es": "conocimiento"
+     }
+    },
+    {
+     "line": 1,
+     "word": "nikantīti",
+     "gloss": {
+      "pt": "apego",
+      "en": "attachment",
+      "es": "apego"
      }
     }
    ]
@@ -22728,9 +21904,9 @@
      "line": 1,
      "word": "jāyare",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -22751,9 +21927,9 @@
      "line": 1,
      "word": "uppajjanti",
      "gloss": {
-      "pt": "aparece",
-      "en": "appears",
-      "es": "aparece"
+      "en": "arises",
+      "pt": "surge",
+      "es": "surge"
      }
     }
    ]
@@ -22779,9 +21955,9 @@
      "line": 1,
      "word": "maggoti",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -22805,20 +21981,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "pīti",
-     "gloss": {
-      "pt": "alegria",
-      "en": "delight",
-      "es": "alegría"
-     }
-    },
-    {
-     "line": 1,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -22881,9 +22048,9 @@
      "line": 1,
      "word": "sammā",
      "gloss": {
-      "pt": "perfeitamente",
-      "en": "perfectly",
-      "es": "perfectamente"
+      "en": "rightly",
+      "pt": "corretamente",
+      "es": "correctamente"
      }
     }
    ]
@@ -22901,12 +22068,12 @@
      }
     },
     {
-     "line": 1,
-     "word": "nti",
+     "line": 0,
+     "word": "udayabbayaṃ",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "en": "rise and fall",
+      "pt": "surgimento e desaparecimento",
+      "es": "surgimiento y desaparición"
      }
     }
    ]
@@ -22978,9 +22145,9 @@
      "line": 0,
      "word": "maggoti",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -22992,9 +22159,9 @@
      "line": 0,
      "word": "maggañca",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     },
     {
@@ -23029,9 +22196,9 @@
      "line": 2,
      "word": "idaṃ",
      "gloss": {
-      "pt": "aqui",
-      "en": "here",
-      "es": "aquí"
+      "en": "this",
+      "pt": "isto",
+      "es": "esto"
      }
     }
    ]
@@ -23043,9 +22210,9 @@
      "line": 0,
      "word": "vipassanā",
      "gloss": {
-      "pt": "discernimento",
-      "en": "insight",
-      "es": "discernimiento"
+      "en": "insight (vipassanā)",
+      "pt": "visão profunda (vipassanā)",
+      "es": "visión profunda (vipassanā)"
      }
     },
     {
@@ -23075,9 +22242,9 @@
      "line": 0,
      "word": "veditabbāni",
      "gloss": {
-      "pt": "pode ser conhecido",
-      "en": "can be known",
-      "es": "puede ser conocido"
+      "en": "should be known",
+      "pt": "deve ser conhecido",
+      "es": "debe ser conocido"
      }
     }
    ]
@@ -23242,9 +22409,9 @@
      "line": 1,
      "word": "gocaraṃ",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     }
    ]
@@ -23270,9 +22437,9 @@
      "line": 0,
      "word": "gocaraṃ",
      "gloss": {
-      "pt": "alimento",
-      "en": "food",
-      "es": "comida"
+      "en": "range, domain",
+      "pt": "domínio, campo de objetos",
+      "es": "dominio, campo de objetos"
      }
     },
     {
@@ -23356,11 +22523,11 @@
    "hints": [
     {
      "line": 0,
-     "word": "nti",
+     "word": "bhāsitaṃ",
      "gloss": {
-      "pt": "três (3)",
-      "en": "three (3)",
-      "es": "tres (3)"
+      "pt": "falado",
+      "en": "spoken",
+      "es": "hablado"
      }
     },
     {
@@ -23390,9 +22557,9 @@
      "line": 1,
      "word": "santā",
      "gloss": {
-      "pt": "existente",
-      "en": "existing",
-      "es": "existente"
+      "en": "peaceful",
+      "pt": "pacífico",
+      "es": "pacífico"
      }
     }
    ]
@@ -23446,9 +22613,9 @@
      "line": 1,
      "word": "vipassanā",
      "gloss": {
-      "pt": "discernimento",
-      "en": "insight",
-      "es": "discernimiento"
+      "en": "insight (vipassanā)",
+      "pt": "visão profunda (vipassanā)",
+      "es": "visión profunda (vipassanā)"
      }
     }
    ]
@@ -23483,9 +22650,9 @@
      "line": 0,
      "word": "maggesu",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -23543,9 +22710,9 @@
      "line": 1,
      "word": "nibbānaṃ",
      "gloss": {
-      "pt": "extinção",
-      "en": "extinguishing",
-      "es": "extinción"
+      "en": "Nibbāna (extinguishing)",
+      "pt": "Nibbāna (extinção)",
+      "es": "Nibbāna (extinción)"
      }
     }
    ]
@@ -23571,9 +22738,9 @@
      "line": 0,
      "word": "paccayehi",
      "gloss": {
-      "pt": "apoio",
-      "en": "support",
-      "es": "apoyo"
+      "en": "condition",
+      "pt": "condição",
+      "es": "condición"
      }
     }
    ]
@@ -23585,9 +22752,9 @@
      "line": 0,
      "word": "sikhāpattāya",
      "gloss": {
-      "pt": "ponta + alcançado",
-      "en": "point + reached",
-      "es": "punto + alcanzado"
+      "en": "that has reached its peak",
+      "pt": "que atingiu o ápice",
+      "es": "que alcanzó su cima"
      }
     },
     {
@@ -23659,18 +22826,18 @@
      "line": 0,
      "word": "maggo",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     },
     {
      "line": 1,
      "word": "jāyati",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -23682,9 +22849,9 @@
      "line": 0,
      "word": "maggo",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -23770,9 +22937,9 @@
      "line": 1,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -23821,9 +22988,9 @@
      "line": 1,
      "word": "phalāni",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -23835,9 +23002,9 @@
      "line": 0,
      "word": "phalāni",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -23877,9 +23044,9 @@
      "line": 1,
      "word": "jāyante",
      "gloss": {
-      "pt": "nasce (em)",
-      "en": "is born (in)",
-      "es": "nace (en)"
+      "en": "arises, is born",
+      "pt": "surge, nasce",
+      "es": "surge, nace"
      }
     }
    ]
@@ -23914,18 +23081,9 @@
      "line": 0,
      "word": "phalaṃ",
      "gloss": {
-      "pt": "consequência",
-      "en": "consequence",
-      "es": "consecuencia"
-     }
-    },
-    {
-     "line": 0,
-     "word": "kilesā",
-     "gloss": {
-      "pt": "kilesa",
-      "en": "defilement",
-      "es": "kilesa"
+      "en": "fruit",
+      "pt": "fruto",
+      "es": "fruto"
      }
     }
    ]
@@ -24151,9 +23309,9 @@
      "line": 1,
      "word": "parinibbāyī",
      "gloss": {
-      "pt": "que tem sua última morte",
-      "en": "who has one's last death",
-      "es": "que tiene su última muerte"
+      "en": "attaining final Nibbāna",
+      "pt": "que alcança o parinibbāna",
+      "es": "que alcanza el parinibbāna"
      }
     }
    ]
@@ -24314,9 +23472,9 @@
      "line": 0,
      "word": "sammā",
      "gloss": {
-      "pt": "perfeitamente",
-      "en": "perfectly",
-      "es": "perfectamente"
+      "en": "rightly",
+      "pt": "corretamente",
+      "es": "correctamente"
      }
     },
     {
@@ -24337,9 +23495,9 @@
      "line": 1,
      "word": "karissāmi",
      "gloss": {
-      "pt": "fará",
-      "en": "will make",
-      "es": "hará"
+      "en": "I shall make",
+      "pt": "farei",
+      "es": "haré"
      }
     }
    ]
@@ -24467,9 +23625,9 @@
      "line": 0,
      "word": "abhisameti",
      "gloss": {
-      "pt": "realiza completamente",
-      "en": "completely realizes",
-      "es": "realiza por completo"
+      "en": "penetrates",
+      "pt": "penetra",
+      "es": "penetra"
      }
     }
    ]
@@ -24481,9 +23639,9 @@
      "line": 0,
      "word": "maggaṃ",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     }
    ]
@@ -24509,9 +23667,9 @@
      "line": 0,
      "word": "rūpāni",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     },
     {
@@ -24546,9 +23704,9 @@
      "line": 0,
      "word": "orimaṃ",
      "gloss": {
-      "pt": "mais próximo",
-      "en": "nearest",
-      "es": "más cercano"
+      "en": "near (shore)",
+      "pt": "de cá (a margem próxima)",
+      "es": "de acá (la orilla cercana)"
      }
     },
     {
@@ -24572,15 +23730,6 @@
       "pt": "como",
       "en": "like",
       "es": "como"
-     }
-    },
-    {
-     "line": 1,
-     "word": "dukkhassa",
-     "gloss": {
-      "pt": "sofrimento",
-      "en": "suffering",
-      "es": "sufrimiento"
      }
     }
    ]
@@ -24615,9 +23764,9 @@
      "line": 0,
      "word": "maggaṃ",
      "gloss": {
-      "pt": "estrada",
-      "en": "road",
-      "es": "camino"
+      "en": "path",
+      "pt": "caminho",
+      "es": "sendero"
      }
     },
     {
@@ -24675,17 +23824,17 @@
      "line": 0,
      "word": "viditvā",
      "gloss": {
-      "pt": "tendo obtido",
-      "en": "having got",
-      "es": "habiendo obtenido"
+      "en": "having known",
+      "pt": "tendo conhecido",
+      "es": "habiendo conocido"
      }
     },
     {
      "line": 0,
      "word": "vanaṃ",
      "gloss": {
-      "pt": "mata",
-      "en": "wood",
+      "en": "forest",
+      "pt": "floresta",
       "es": "bosque"
      }
     }
@@ -24698,9 +23847,9 @@
      "line": 1,
      "word": "paccaye",
      "gloss": {
-      "pt": "apoio",
-      "en": "support",
-      "es": "apoyo"
+      "en": "condition",
+      "pt": "condição",
+      "es": "condición"
      }
     }
    ]
@@ -24712,9 +23861,9 @@
      "line": 0,
      "word": "rūpaṃ",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -24726,9 +23875,9 @@
      "line": 1,
      "word": "rūpassa",
      "gloss": {
-      "pt": "matéria",
-      "en": "matter",
-      "es": "materia"
+      "en": "form, matter",
+      "pt": "forma, matéria",
+      "es": "forma, materia"
      }
     }
    ]
@@ -24800,9 +23949,9 @@
      "line": 3,
      "word": "mato",
      "gloss": {
-      "pt": "não (proibitivo)",
-      "en": "do not (prohibitive)",
-      "es": "no (prohibitivo)"
+      "en": "held to be",
+      "pt": "considerado",
+      "es": "considerado"
      }
     }
    ]
@@ -24814,9 +23963,9 @@
      "line": 0,
      "word": "mato",
      "gloss": {
-      "pt": "não (proibitivo)",
-      "en": "do not (prohibitive)",
-      "es": "no (prohibitivo)"
+      "en": "held to be",
+      "pt": "considerado",
+      "es": "considerado"
      }
     },
     {
@@ -24874,9 +24023,9 @@
      "line": 1,
      "word": "veditabbaṃ",
      "gloss": {
-      "pt": "pode ser conhecido",
-      "en": "can be known",
-      "es": "puede ser conocido"
+      "en": "should be known",
+      "pt": "deve ser conhecido",
+      "es": "debe ser conocido"
      }
     },
     {
@@ -24948,18 +24097,18 @@
      "line": 1,
      "word": "gacchantu",
      "gloss": {
-      "pt": "vai",
-      "en": "goes",
-      "es": "va"
+      "en": "may they reach",
+      "pt": "que alcancem",
+      "es": "que alcancen"
      }
     },
     {
      "line": 1,
      "word": "pāṇinaṃ",
      "gloss": {
-      "pt": "mão",
-      "en": "hand",
-      "es": "mano"
+      "en": "of living beings",
+      "pt": "dos seres vivos",
+      "es": "de los seres vivos"
      }
     }
    ]
@@ -24997,11 +24146,11 @@
    "hints": [
     {
      "line": 1,
-     "word": "manorame",
+     "word": "kaṇhadāsena",
      "gloss": {
-      "pt": "encantador",
-      "en": "delightful",
-      "es": "deleitable"
+      "en": "by Kaṇhadāsa (a name)",
+      "pt": "por Kaṇhadāsa (nome próprio)",
+      "es": "por Kaṇhadāsa (nombre propio)"
      }
     }
    ]
@@ -25031,15 +24180,6 @@
       "en": "good",
       "es": "bueno"
      }
-    },
-    {
-     "line": 1,
-     "word": "kato",
-     "gloss": {
-      "pt": "1º item de uma lista numerada",
-      "en": "1st item in a numerical list",
-      "es": "1º elemento de una lista numerada"
-     }
     }
    ]
   },
@@ -25050,9 +24190,9 @@
      "line": 0,
      "word": "vassantu",
      "gloss": {
-      "pt": "chove",
-      "en": "it rains",
-      "es": "llueve"
+      "en": "may they rain",
+      "pt": "que façam chover",
+      "es": "que hagan llover"
      }
     },
     {

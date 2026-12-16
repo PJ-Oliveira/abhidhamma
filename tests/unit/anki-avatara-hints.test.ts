@@ -55,6 +55,8 @@ describe("generated hints file (data/srs/abhidhammavatara_hints.json)", () => {
     verses: { n: number; hints: { line: number; word: string; gloss: Record<string, string> }[] }[];
   };
   const byN = new Map(VERSES.map((v) => [v.n, v]));
+  const fold = (w: string) => w.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const POLICY = ["kilesa", "kusala", "akusala", "vedana", "sanna", "panna", "dukkha", "tanha", "upadana", "samadhi", "jhana", "ottappa", "sahajata", "sappatigha", "piti", "paticcasamuppada"];
   const UNTRANSLATABLE = ["buddha", "dhamma", "tathāgata", "abhidhamma", "piṭaka", "bhikkhu", "deva", "saṅgha", "citta", "cetasika"];
 
   it("covers every verse once", () => {
@@ -85,22 +87,29 @@ describe("generated hints file (data/srs/abhidhammavatara_hints.json)", () => {
         expect(h.gloss.pt && h.gloss.en && h.gloss.es, `verse ${entry.n} ${h.word}`).toBeTruthy();
         // Known words (and forms or compounds built on them) are never hinted.
         expect(UNTRANSLATABLE.some((stem) => h.word.toLowerCase().includes(stem)), `verse ${entry.n} ${h.word}`).toBe(false);
+        // Terms of the "never translated" policy are never hinted either.
+        expect(POLICY.some((term) => fold(h.word).startsWith(term)), `verse ${entry.n} ${h.word}`).toBe(false);
       }
     }
   });
 
   it("hints at least a quarter of each verse's unknown words, as the generator reports", () => {
     const q = (file as unknown as { quality: Record<string, number> }).quality;
-    expect(q.versesChecked).toBe(VERSES.length - 7);
+    const none = new Set(q.versesWithNothingToHint as unknown as number[]);
+    // Generated verses (1–7 are hand-curated) minus the ones with nothing to hint.
+    expect(q.versesChecked + none.size).toBe(VERSES.length - 7);
     expect(q.minHintShare).toBeGreaterThanOrEqual(0.25);
     expect(q.versesBelowTarget).toBe(0);
-    expect(q.versesWithoutHints).toBe(0);
+    // A verse may have no hint only when every content word is known, grammar or pāda-initial.
+    expect(q.versesWithoutHints).toBe((q.versesWithNothingToHint as unknown as number[]).length);
+    expect(q.versesWithoutHints).toBeLessThanOrEqual(5);
     expect(q.hintCount).toBe(file.verses.reduce((sum, v) => sum + v.hints.length, 0));
   });
 
   it("gives every verse at least one hint and never more hints than the verse has words", () => {
     for (const entry of file.verses) {
-      expect(entry.hints.length, `verse ${entry.n}`).toBeGreaterThanOrEqual(1);
+      const none = new Set((file as unknown as { quality: { versesWithNothingToHint: number[] } }).quality.versesWithNothingToHint);
+      expect(entry.hints.length, `verse ${entry.n}`).toBeGreaterThanOrEqual(none.has(entry.n) ? 0 : 1);
       const wordCount = byN.get(entry.n)!.lines.join(" ").match(/[A-Za-zāīūṃṁṅñṭḍṇḷĀĪŪṂṀṄÑṬḌṆḶ]+/g)!.length;
       expect(entry.hints.length, `verse ${entry.n}`).toBeLessThanOrEqual(wordCount);
     }

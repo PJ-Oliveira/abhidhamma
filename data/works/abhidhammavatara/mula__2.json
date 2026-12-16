@@ -49,7 +49,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Tesaṃ dāni pavakkhāmi, bhāvanānayamuttamaṃ;</p><p rend=\"gathalast\">Yogāvacarabhikkhūnaṃ, hitatthāya samāsato.",
-    "en": "Now I shall briefly expound the supreme method of their cultivation, for the benefit of monks engaged in practice.",
+    "en": "Now I shall briefly expound the supreme method of their development, for the benefit of bhikkhus engaged in practice.",
     "pt": "Deles agora exporei, de forma resumida, o método supremo de desenvolvimento mental, para o benefício dos bhikkhus praticantes de meditação.",
     "es": "Ahora explicaré brevemente el método supremo de desarrollo mental de esos estados, para beneficio de los monjes practicantes de yoga (yogāvacara)."
   },
@@ -104,7 +104,7 @@
     "paranum": null,
     "pali": "Tamhā kasiṇarūpāpi, so nibbijja visārado;</p><p rend=\"gathalast\">Apakkamitukāmo ca, sūkarābhihatova sā.",
     "en": "Therefore, that skilled one, having become disenchanted even with that kasiṇa-form, desires to depart from it, like one struck by a boar.",
-    "pt": "Desapegado também daquela forma do kasiṇa, o iogue confiante deseja afastar-se dela, como alguém que foge ao ser atacado por um javali.",
+    "pt": "Desapegado também daquela forma do kasiṇa, o yogī confiante deseja afastar-se dela, como alguém que foge ao ser atacado por um javali.",
     "es": "Incluso de esa forma del kasiṇa, él, siendo hábil, se desencanta; deseando alejarse de ella como quien ha sido atacado por un jabalí."
   },
   {
@@ -140,7 +140,7 @@
     "paranum": null,
     "pali": "Karoti panidaṃ cittaṃ, rūpamārammaṇaṃ yato;</p><p rend=\"gathalast\">Āsannasomanassañca, thūlasantavimokkhato.",
     "en": "One reflects thus: 'Because this jhāna has form as its object, is near to gladness, and is coarse compared to the peaceful liberation of the formless states.'",
-    "pt": "Ele reflete que este citta tem a matéria como objeto, está próxima da alegria mental e é uma libertação grosseira em comparação com a pacífica.",
+    "pt": "reflete que este citta tem a matéria como objeto, está próximo da alegria (somanassa) e é grosseiro em comparação com a libertação pacífica.",
     "es": "...reflexiona que esta mente tiene a la forma como objeto, que está cerca de la alegría (somanassa) y que es burda en comparación con la pacífica liberación."
   },
   {
@@ -157,7 +157,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Iti ādīnavaṃ disvā, catutthe tattha sabbaso;</p><p rend=\"gathalast\">Nikantiṃ pariyādāya, paṭhamāruppañca santato.",
-    "en": "Thus, seeing the danger in the fourth jhāna in every way, and having completely abandoned delight in it, one continuously applies oneself to the first formless attainment.",
+    "en": "Seeing the danger in that fourth jhāna in every way, having overcome delight in it, and [attending to] the first formless [attainment] as peaceful,",
     "pt": "Vendo assim inteiramente o perigo naquele quarto jhāna, tendo superado o apego a ele e vendo o primeiro imaterial como pacífico...",
     "es": "Habiendo visto así el peligro en ese cuarto jhāna en todos los sentidos, y habiendo terminado con el apego, ve el primer logro inmaterial como pacífico."
   },
@@ -193,8 +193,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Ākāso iti vānanto,</p><p rend=\"gatha2\">Ākāso iti vā puna;</p><p rend=\"gatha3\">Manasā hi karontova,</p><p rend=\"gathalast\">Ugghāṭeti pavuccati.",
-    "en": "Mentally noting 'Space is infinite,' or again 'Space,' one is said to 'remove' it, as if doing so with the mind.",
-    "pt": "Dirigindo o manas como 'o espaço é infinito' ou simplesmente 'espaço', diz-se que ele 'remove' o kasiṇa.",
+    "en": "Attending with the mind, ‘space is infinite’ or just ‘space’, he is said to ‘remove’ [the kasiṇa].",
+    "pt": "Atentando mentalmente 'o espaço é infinito' ou apenas 'espaço', diz-se que ele 'remove' [o kasiṇa].",
     "es": "Pensando «el espacio es infinito» o simplemente «espacio», al hacerlo con la mente, se dice que «remueve» el kasiṇa."
   },
   {
@@ -211,8 +211,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Ugghāṭento hi kasiṇaṃ, na saṃvelleti taṃ pana;</p><p rend=\"gathalast\">Na cuddharati so yogī, pūvaṃ viya kapālato.",
-    "en": "Indeed, when removing the kasiṇa, one does not roll it up; nor does that yogi lift it up, like a cake from a pan.",
-    "pt": "Ao remover o kasiṇa, o iogue não o enrola nem o retira como se retira um bolo de uma assadeira.",
+    "en": "Indeed, when removing the kasiṇa, one does not roll it up; nor does that yogī lift it up, like a cake from a pan.",
+    "pt": "Ao remover o kasiṇa, o yogī não o enrola nem o retira como se retira um bolo de uma assadeira.",
     "es": "Al remover el kasiṇa, el yogui ciertamente no lo enrolla ni lo retira como si fuera un pastel de una sartén."
   },
   {
@@ -283,8 +283,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Āsevati ca bhāveti, taṃ nimittaṃ punappunaṃ;</p><p rend=\"gathalast\">Karoto pana tasseva, santacittassa yogino.",
-    "en": "One frequents and cultivates that sign again and again; and for that yogi with a peaceful mind who is doing so,",
-    "pt": "Ele cultiva e desenvolve aquele sinal repetidamente; para o iogue de citta pacífico que assim procede...",
+    "en": "One frequents and cultivates that sign again and again; and for that yogī with a peaceful mind who is doing so,",
+    "pt": "Ele cultiva e desenvolve aquele sinal repetidamente; para o yogī de citta pacífico que assim procede...",
     "es": "Practica y desarrolla ese objeto una y otra vez; mientras lo hace, para ese yogui de mente pacífica..."
   },
   {
@@ -302,7 +302,7 @@
     "paranum": null,
     "pali": "Tatrākāse panāppeti, paṭhamāruppamānasaṃ;</p><p rend=\"gathalast\">Idhāpi purime bhāge, tīṇi cattāri vā pana.",
     "en": "in that space he attains absorption with the first formless consciousness. Here too, in the preliminary stage, there are three or four impulsions.",
-    "pt": "Naquele espaço, ele atinge a absorção com a mente do primeiro imaterial; aqui também, na fase preliminar, ocorrem três ou quatro javanas.",
+    "pt": "Nesse espaço ele alcança a absorção com o citta do primeiro imaterial; aqui também, na fase preliminar, há três ou quatro impulsões,",
     "es": "...alcanza la absorción (appanā) en ese espacio con la mente del primer logro inmaterial; aquí también, en la fase preliminar, hay tres o cuatro..."
   },
   {
@@ -320,7 +320,7 @@
     "paranum": null,
     "pali": "Javanāni upekkhāya, sampayuttāni honti hi;</p><p rend=\"gathalast\">Catutthaṃ pañcamaṃ vāpi, hoti āruppamānasaṃ.",
     "en": "Indeed, the impulsions are associated with equanimity; the fourth or the fifth is the formless consciousness.",
-    "pt": "Os javanas são associados à equanimidade; e o quarto ou o quinto torna-se a mente imaterial.",
+    "pt": "associadas à equanimidade; e a quarta ou a quinta é o citta imaterial.",
     "es": "...momentos de consciencia impulsiva (javana) asociados con la ecuanimidad; el cuarto o el quinto es la mente del logro inmaterial."
   },
   {
@@ -338,7 +338,7 @@
     "paranum": null,
     "pali": "Puna bhāvetukāmena, dutiyāruppamānasaṃ;</p><p rend=\"gathalast\">Suciṇṇavasinā hutvā, paṭhamāruppamānase.",
     "en": "By one desiring to cultivate the second formless consciousness further, having become one with well-practiced mastery in the first formless consciousness,",
-    "pt": "Desejando novamente desenvolver a mente do segundo imaterial, tendo-se tornado bem treinado na maestria sobre a mente do primeiro imaterial...",
+    "pt": "Para quem deseja desenvolver também o citta do segundo imaterial, tendo-se tornado bem treinado na maestria sobre o citta do primeiro imaterial,",
     "es": "Nuevamente, por aquel que desea desarrollar la mente del segundo logro inmaterial, habiendo obtenido maestría en la mente del primer logro inmaterial..."
   },
   {
@@ -356,7 +356,7 @@
     "paranum": null,
     "pali": "Āsannarūpāvacara-jjhānapaccatthikanti ca;</p><p rend=\"gathalast\">Dutiyāruppacittaṃva, na ca santamidanti ca.",
     "en": "one reflects that it has the form-sphere jhāna as a near obstacle, and that it is not as peaceful as the second formless consciousness.",
-    "pt": "Refletindo que 'o primeiro imaterial tem como inimigo próximo o jhāna da esfera da matéria sutil' e 'este citta não é tão pacífica quanto o citta do segundo imaterial'...",
+    "pt": "[reflete:] 'este tem como inimigo próximo o jhāna da esfera da matéria sutil' e 'não é tão pacífico quanto o citta do segundo imaterial';",
     "es": "...considerando que el primero tiene como enemigo cercano al jhāna de la esfera de la forma, y que no es tan pacífico como la mente del segundo logro inmaterial."
   },
   {
@@ -373,8 +373,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Evamādīnavaṃ disvā, paṭhamāruppamānase;</p><p rend=\"gathalast\">Nikantiṃ pariyādāya, dutiyaṃ santato pana.",
-    "en": "Thus, having seen the danger in the first formless consciousness and having completely abandoned craving for it, one then continuously applies oneself to the second.",
-    "pt": "Vendo assim o perigo na mente do primeiro imaterial, tendo superado o apego a ela e vendo o segundo imaterial como pacífico...",
+    "en": "Thus seeing the danger in the first formless consciousness, having overcome delight in it, and [attending to] the second as peaceful,",
+    "pt": "vendo assim o perigo no citta do primeiro imaterial, tendo superado o apego a ele e [atentando ao] segundo como pacífico,",
     "es": "Habiendo visto así el peligro en la mente del primer logro inmaterial, y habiendo terminado con el apego, ve el segundo como pacífico."
   },
   {
@@ -427,8 +427,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Tasmiṃ pana nimittasmiṃ, vicārentassa mānasaṃ;</p><p rend=\"gathalast\">Upacārena taṃ cittaṃ, samādhiyati yogino.",
-    "en": "And as the yogi's mind investigates that sign, it becomes concentrated by way of access concentration.",
-    "pt": "Ao examinar o citta naquele sinal, o citta do iogue torna-se concentrada por meio do samādhi de acesso.",
+    "en": "And as the yogī's mind investigates that sign, it becomes concentrated by way of access concentration.",
+    "pt": "Enquanto o citta examina esse sinal, o citta do yogī torna-se concentrado pelo samādhi de acesso.",
     "es": "Mientras se investiga ese objeto (nimitta) con la mente, la mente del yogui se concentra mediante el samādhi de acceso (upacāra)."
   },
   {
@@ -446,7 +446,7 @@
     "paranum": null,
     "pali": "Āsevati ca bhāveti, taṃ nimittaṃ punappunaṃ;</p><p rend=\"gathalast\">Tassa cevaṃ karontassa, satisampannacetaso.",
     "en": "One frequents and cultivates that sign again and again; and as one with a mindful mind continues to do so,",
-    "pt": "Ele cultiva e desenvolve aquele sinal repetidamente; para aquele que assim procede, com a mente dotada de sati...",
+    "pt": "Ele cultiva e desenvolve esse sinal repetidamente; para quem assim procede, com o citta dotado de sati,",
     "es": "Él practica y desarrolla ese objeto una y otra vez; para aquel que actúa así, con la mente dotada de sati..."
   },
   {
@@ -464,7 +464,7 @@
     "paranum": null,
     "pali": "Ākāsaṃ phusaviññāṇe, dutiyāruppamānasaṃ;</p><p rend=\"gathalast\">Appeti appanā yasmiṃ, nayo vuttanayova so.",
     "en": "one attains absorption in the second formless consciousness, which has for its object the consciousness that pervaded space. The method for absorption is the same as that already described.",
-    "pt": "Naquela consciência que tocou o espaço, a mente do segundo imaterial atinge a absorção, cujo método é o mesmo já descrito.",
+    "pt": "o citta do segundo imaterial alcança a absorção na consciência que tocou o espaço; o método da absorção é o já descrito.",
     "es": "...en la consciencia que experimentó el espacio, la mente del segundo logro inmaterial alcanza la absorción (appanā); el método es el mismo que se ha descrito."
   },
   {
@@ -499,7 +499,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Manakkāravasenāpi, anantaṃ paridīpitaṃ;</p><p rend=\"gathalast\">‘‘Viññāṇānanta’’micceva, vattabbaṃ panidaṃ siyā.",
-    "en": "By way of attention, the infinite is also illuminated; this, however, should be stated thus: 'Consciousness is infinite.'",
+    "en": "And by way of attention too it is shown as infinite; so it should be called ‘infinity of consciousness’.",
     "pt": "Também por meio da atenção mental, ela é explicada como infinita; portanto, esta deve ser chamada de 'infinitude da consciência'.",
     "es": "Incluso debido a la atención mental, se explica como infinito; así, esto debería llamarse 'consciencia infinita'."
   },
@@ -518,7 +518,7 @@
     "paranum": null,
     "pali": "Atha bhāvetukāmena, tatiyāruppamānasaṃ;</p><p rend=\"gathalast\">Suciṇṇavasinā hutvā, dutiyāruppamānase.",
     "en": "Then, by one who wishes to develop the third formless consciousness, having become well-practiced and mastered in the second formless consciousness,",
-    "pt": "Então, por aquele que deseja desenvolver a mente do terceiro imaterial, tendo-se tornado bem treinado na maestria sobre a mente do segundo imaterial...",
+    "pt": "Então, para quem deseja desenvolver o citta do terceiro imaterial, tendo-se tornado bem treinado na maestria sobre o citta do segundo imaterial,",
     "es": "Luego, por aquel que desea desarrollar la mente del tercer logro inmaterial, habiendo dominado bien la mente del segundo logro inmaterial."
   },
   {
@@ -535,8 +535,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Āsannapaṭhamāruppa-cittapaccatthikanti ca;</p><p rend=\"gathalast\">Tatiyāruppacittaṃva, na ca santamidanti ca.",
-    "en": "The first formless consciousness, being near, is an obstacle; and this is not tranquil like the third formless consciousness.",
-    "pt": "Refletindo que 'o segundo imaterial tem como inimigo próximo o citta do primeiro imaterial' e 'este citta não é tão pacífica quanto o citta do terceiro imaterial'...",
+    "en": "[reflecting:] ‘this has the first formless consciousness as a near enemy’ and ‘it is not as peaceful as the third formless consciousness’;",
+    "pt": "[reflete:] 'este tem como inimigo próximo o citta do primeiro imaterial' e 'não é tão pacífico quanto o citta do terceiro imaterial';",
     "es": "Considerando que la mente del primer logro inmaterial es un enemigo cercano, y que esta mente del tercer logro inmaterial no es pacífica."
   },
   {
@@ -554,7 +554,7 @@
     "paranum": null,
     "pali": "Evamādīnavaṃ disvā, dutiyāruppamānase;</p><p rend=\"gathalast\">Nikantiṃ pariyādāya, tatiyaṃ santato pana.",
     "en": "Thus, having seen the danger in the second formless consciousness and having overcome craving for it, one then attends to the third as peaceful.",
-    "pt": "Vendo assim o perigo na mente do segundo imaterial, tendo superado o apego a ela e vendo o terceiro imaterial como pacífico...",
+    "pt": "vendo assim o perigo no citta do segundo imaterial, tendo superado o apego a ele e [atentando ao] terceiro como pacífico,",
     "es": "Habiendo visto así el peligro en la mente del segundo logro inmaterial, y habiendo terminado con el apego a ella, se enfoca en el tercero como algo pacífico."
   },
   {
@@ -626,7 +626,7 @@
     "paranum": null,
     "pali": "Tasmiṃ nimitte tassevaṃ, vicārentassa mānasaṃ;</p><p rend=\"gathalast\">Sati tiṭṭhati bhiyyopi, samādhiyati mānasaṃ.",
     "en": "As he thus investigates that sign, his mindfulness becomes further established, and his mind becomes concentrated.",
-    "pt": "Para ele que assim examina a mente naquele sinal, a sati estabelece-se ainda mais e a mente torna-se concentrada.",
+    "pt": "Enquanto examina o citta nesse sinal, a sati firma-se ainda mais e o citta torna-se concentrado.",
     "es": "Mientras investiga así ese signo, su atención se establece y su mente se concentra aún más."
   },
   {
@@ -644,7 +644,7 @@
     "paranum": null,
     "pali": "Āsevati ca bhāveti, taṃ nimittaṃ punappunaṃ;</p><p rend=\"gathalast\">Tassa cevaṃ karontassa, satisampannacetaso.",
     "en": "He cultivates and develops that sign again and again; for him who does so with a mind endowed with mindfulness,",
-    "pt": "Ele cultiva e desenvolve aquele sinal repetidamente; para aquele que assim procede, com a mente dotada de sati...",
+    "pt": "Ele cultiva e desenvolve esse sinal repetidamente; para quem assim procede, com o citta dotado de sati,",
     "es": "Él cultiva y desarrolla ese signo una y otra vez; para aquel que actúa así, con la mente dotada de atención."
   },
   {
@@ -679,8 +679,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Tatiyāruppaviññāṇaṃ,</p><p rend=\"gatha2\">Taṃ panāppeti yogino;</p><p rend=\"gatha3\">Appanāya nayopettha,</p><p rend=\"gathalast\">Hoti vuttanayova so.",
-    "en": "Then, for the yogi, the third formless consciousness attains absorption. The method for absorption here is just that which has been described.",
-    "pt": "A consciência do terceiro dhamma imaterial, esta o iogue alcança em absorção; o método de absorção aqui é exatamente o mesmo já descrito.",
+    "en": "Then, for the yogī, the third formless consciousness attains absorption. The method for absorption here is just that which has been described.",
+    "pt": "o yogī alcança a absorção da consciência do terceiro imaterial; o método da absorção aqui é o já descrito.",
     "es": "La consciencia del tercer logro inmaterial alcanza la absorción para el yogui; el método de absorción aquí es el que ya se ha descrito."
   },
   {
@@ -698,7 +698,7 @@
     "paranum": null,
     "pali": "Ākāsagataviññāṇaṃ, dutiyāruppacakkhunā;</p><p rend=\"gathalast\">Passanto viharitvāna, ‘‘natthi natthī’’tiādinā.",
     "en": "Having dwelt perceiving, with the eye of the second formless attainment, the consciousness that has gone to space, one reflects, 'There is nothing, there is nothing,' and so on.",
-    "pt": "Visualizando a consciência que se dirigiu ao espaço com o olho do segundo dhamma imaterial, e habitando com o pensamento 'não há nada, não há nada', e assim por diante.",
+    "pt": "Vendo, com o olho do segundo imaterial, a consciência que se estendeu ao espaço, e habitando [nisso] com 'não há nada, não há nada' etc.,",
     "es": "Habiendo morado viendo con el ojo del segundo logro inmaterial la consciencia que se dirigía al espacio, meditando como 'no hay nada, no hay nada', etc."
   },
   {
@@ -752,7 +752,7 @@
     "paranum": null,
     "pali": "Puna bhāvetukāmena, catutthāruppamānasaṃ;</p><p rend=\"gathalast\">Suciṇṇavasinā hutvā, tatiyāruppamānase.",
     "en": "Again, by one who wishes to develop the fourth formless consciousness, having become well-practiced and mastered in the third formless consciousness,",
-    "pt": "Por aquele que deseja desenvolver novamente a mente do quarto dhamma imaterial, tendo alcançado pleno domínio sobre a mente do terceiro dhamma imaterial...",
+    "pt": "Para quem deseja desenvolver também o citta do quarto imaterial, tendo-se tornado bem treinado na maestria sobre o citta do terceiro imaterial,",
     "es": "Nuevamente, por aquel que desea desarrollar la mente del cuarto logro inmaterial, habiendo dominado bien la mente del tercer logro inmaterial."
   },
   {
@@ -769,8 +769,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Āsannadutiyāruppa-cittapaccatthikanti ca;</p><p rend=\"gathalast\">Catutthāruppacittaṃva, na ca santamidanti ca.",
-    "en": "The second formless consciousness, being near, is an obstacle; and this is not tranquil like the fourth formless consciousness.",
-    "pt": "Considerando: 'O citta do segundo dhamma imaterial é um inimigo próximo', e que o citta do quarto dhamma imaterial é pacífica, ao passo que esta [terceira] não o é.",
+    "en": "[reflecting:] ‘this has the second formless consciousness as a near enemy’ and ‘it is not as peaceful as the fourth formless consciousness’;",
+    "pt": "[reflete:] 'este tem como inimigo próximo o citta do segundo imaterial' e 'não é tão pacífico quanto o citta do quarto imaterial';",
     "es": "Considerando que la mente del segundo logro inmaterial es un enemigo cercano, y que esta mente del cuarto logro inmaterial no es pacífica."
   },
   {
@@ -788,7 +788,7 @@
     "paranum": null,
     "pali": "Evamādīnavaṃ disvā, tatiyāruppamānase;</p><p rend=\"gathalast\">Nikantiṃ pariyādāya, catutthaṃ santato pana.",
     "en": "Thus, having seen the danger in the third formless consciousness and having overcome craving for it, one then attends to the fourth as peaceful.",
-    "pt": "Tendo assim visto a desvantagem na mente do terceiro dhamma imaterial, e tendo superado o apego a ela, ele considera a quarta como pacífica.",
+    "pt": "vendo assim o perigo no citta do terceiro imaterial, tendo superado o apego a ele e [atentando ao] quarto como pacífico,",
     "es": "Habiendo visto así el peligro en la mente del tercer logro inmaterial, y habiendo terminado con el apego a ella, se enfoca en el cuarto como pacífico."
   },
   {
@@ -805,8 +805,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Evaṃ manasi katvāna, puna tattheva dhīmatā;</p><p rend=\"gathalast\">Abhāvārammaṇaṃ katvā, sampavattamidaṃ mano.",
-    "en": "Having thus attended in mind, again right there by the wise one, having made the attainment of non-existence the object, this mind arises.",
-    "pt": "Tendo assim refletido, o sábio, novamente naquele mesmo lugar, tomando a ausência como objeto, faz com que este manas prossiga.",
+    "en": "having attended thus, the wise one, right there, [attends to] this mind that occurred with absence as its object:",
+    "pt": "tendo assim atentado, o sábio, ali mesmo, [atenta a] este mano, que ocorreu tomando a ausência como objeto:",
     "es": "Habiendo reflexionado así, el sabio, haciendo de la ausencia su objeto, dirige de nuevo este manas allí mismo."
   },
   {
@@ -823,8 +823,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "‘‘Santaṃ santamidaṃ citta’’-miccevaṃ taṃ punappunaṃ;</p><p rend=\"gathalast\">Hoti āvajjitabbañca, kātabbaṃ manasāpi ca.",
-    "en": "Thus, 'Peaceful, peaceful is this mind'—that should be adverted to again and again, and should also be accomplished by the mind.",
-    "pt": "'Pacífica, pacífica é esta mente' — assim, repetidamente, ela deve ser advertida e considerada pela mente.",
+    "en": "‘Peaceful, peaceful is this mind’—thus he should advert to it again and again and attend to it with the mind.",
+    "pt": "'Pacífico, pacífico é este citta' — assim deve repetidamente advertir a ele e atentar a ele mentalmente.",
     "es": "'Esta mente es pacífica, es pacífica', así debe ser advertida y atendida mentalmente una y otra vez."
   },
   {
@@ -842,7 +842,7 @@
     "paranum": null,
     "pali": "Tasmiṃ nimitte tassevaṃ, vicārentassa mānasaṃ;</p><p rend=\"gathalast\">Sati tiṭṭhati bhiyyopi, samādhiyati mānasaṃ.",
     "en": "As he thus investigates that sign, his mindfulness becomes further established, and his mind becomes concentrated.",
-    "pt": "Para aquele que assim direciona sua mente àquele sinal, a sati se estabelece e a mente se concentra ainda mais.",
+    "pt": "Enquanto examina o citta nesse sinal, a sati firma-se ainda mais e o citta torna-se concentrado.",
     "es": "Mientras investiga así ese signo, su atención se establece y su mente se concentra aún más."
   },
   {
@@ -860,7 +860,7 @@
     "paranum": null,
     "pali": "Āsevati ca bhāveti, taṃ nimittaṃ punappunaṃ;</p><p rend=\"gathalast\">Tassa cevaṃ karontassa, satisampannacetaso.",
     "en": "He cultivates and develops that sign again and again; for him who does so with a mind endowed with mindfulness,",
-    "pt": "Ele cultiva e desenvolve aquele sinal repetidamente; para aquele que assim procede, com a mente dotada de sati...",
+    "pt": "Ele cultiva e desenvolve esse sinal repetidamente; para quem assim procede, com o citta dotado de sati,",
     "es": "Él cultiva y desarrolla ese signo una y otra vez; para aquel que actúa así, con la mente dotada de atención."
   },
   {
@@ -877,8 +877,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Tatiyāruppasaṅkhāta-khandhesu ca catūsupi;</p><p rend=\"gathalast\">Catutthāruppaviññāṇaṃ, taṃ panāppeti yogino.",
-    "en": "And with respect to the four aggregates reckoned as the third formless attainment, the fourth formless consciousness then attains absorption for the yogi.",
-    "pt": "E sobre os quatro agregados que constituem o terceiro dhamma imaterial, a consciência do quarto dhamma imaterial é alcançada pelo iogue em absorção.",
+    "en": "And with respect to the four aggregates reckoned as the third formless attainment, the fourth formless consciousness then attains absorption for the yogī.",
+    "pt": "o yogī alcança, sobre os quatro agregados que constituem o terceiro imaterial, a absorção da consciência do quarto imaterial.",
     "es": "Y sobre los cuatro agregados que conforman el tercer logro inmaterial, la consciencia del cuarto logro inmaterial alcanza la absorción para el yogui."
   },
   {
@@ -968,7 +968,7 @@
     "paranum": null,
     "pali": "Santato taṃ karonto hi, manasā sukhumaṃ paraṃ;</p><p rend=\"gathalast\">Asaññaṃ pana dubbalyaṃ, pāpuṇāti mahaggataṃ.",
     "en": "Indeed, one who does that continuously with a supremely subtle mind attains the exalted state; however, it has the weakness of non-perception.",
-    "pt": "Pois, considerando-a como pacífica com um manas extremamente sutil, ele alcança o estado sublime que é quase imperceptível e fraco [em percepção].",
+    "pt": "Pois, atentando mentalmente a ela como pacífica, ele alcança o [estado] sublime, extremamente sutil, [quase] sem saññā e débil.",
     "es": "Pues al actuar así mentalmente hacia lo pacífico, alcanza un estado supremo y sutil, una percepción debilitada y sublime."
   },
   {
@@ -986,7 +986,7 @@
     "paranum": null,
     "pali": "Nevasaññī ca nāsaññī,</p><p rend=\"gathalast\">Yāya saññāya hoti so;",
     "en": "He is one who is neither percipient nor non-percipient, by virtue of that perception which he has.",
-    "pt": "Nem perceptivo nem não perceptivo, por meio de qual percepção ele assim se torna;",
+    "pt": "Nem com saññā nem sem saññā — é pela saññā com a qual ele assim se torna;",
     "es": "Aquel por cuya percepción uno no es ni con percepción ni sin percepción;"
   },
   {
@@ -995,7 +995,7 @@
     "paranum": null,
     "pali": "Na kevalaṃ tu saññāva,</p><p rend=\"gathalast\">Edisī atha kho pana.",
     "en": "And it is not only perception that is of such a kind; but rather...",
-    "pt": "Mas não apenas a saññā é assim, na verdade...",
+    "pt": "mas não apenas a saññā é assim; na verdade...",
     "es": "Pero no es solo la saññā la que es así, sino que además:"
   },
   {
@@ -1031,7 +1031,7 @@
     "paranum": null,
     "pali": "Sāvetabbo ayaṃ attho, catutthāruppabodhane;</p><p rend=\"gathalast\">Paṭusaññāya kiccassa, nevakkaraṇato ayaṃ.",
     "en": "This meaning should be understood concerning the awakening to the fourth formless attainment: it is so because of not performing the function of keen perception.",
-    "pt": "Este significado deve ser explicado na compreensão do quarto dhamma imaterial; devido à não realização da função de uma saññā ativa, esta...",
+    "pt": "Este sentido deve ser ensinado na explicação do quarto imaterial: por não cumprir a função de uma saññā nítida, esta",
     "es": "Este significado debe ser dado a conocer en la iluminación del cuarto estado inmaterial; esto se debe a la no realización de la función de una saññā aguda."
   },
   {
@@ -1049,7 +1049,7 @@
     "paranum": null,
     "pali": "‘‘Nevasaññā’’ti niddiṭṭhā, catutthāruppasambhavā;</p><p rend=\"gathalast\">Paṭusaññāya kiccaṃ sā, kātuṃ sakkoti neva ca.",
     "en": "“Neither perception” is declared, arising from the fourth formless attainment; that perception is not able to perform the function of keen perception.",
-    "pt": "É designada como 'nem percepção' aquela que surge do quarto dhamma imaterial; ela de modo algum é capaz de realizar a função de uma percepção ativa.",
+    "pt": "é designada 'nem-saññā', a que surge no quarto imaterial; ela não é capaz de cumprir a função de uma saññā nítida.",
     "es": "Se designa como 'ni percepción' debido al surgimiento del cuarto estado inmaterial; no es capaz de realizar la función de una percepción aguda."
   },
   {
@@ -1066,8 +1066,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Yathā dahanakiccaṃ tu, tejodhātu sukhodake;</p><p rend=\"gatha2\">Sā saṅkhārāvasesattā, sukhumattena vijjati;</p><p rend=\"gathalast\">Tasmā pana ca sā saññā, ‘‘nāsaññā’’ti pavuccati.",
-    "en": "Just as the fire element has no burning function in pleasant water, that perception exists by its subtlety, because it is a residue of formations; therefore, that perception is indeed called 'not non-perception.'",
-    "pt": "Assim como a função de queimar do elemento fogo na água morna; por restar apenas um resíduo de formações, ela existe de modo sutil; por isso, essa percepção é chamada de 'nem não percepção'.",
+    "en": "Just as the fire element in lukewarm water cannot perform the function of burning, so that perception exists in subtle form, as a residue of formations; therefore that perception is called ‘not non-perception’.",
+    "pt": "Assim como a função de queimar do elemento fogo na água morna; por restar apenas um resíduo de formações, ela existe de modo sutil; por isso, essa saññā é chamada de 'nem-não-saññā'.",
     "es": "Así como la función de quemar del elemento fuego en el agua tibia; debido a que los restos de las formaciones mentales existen en un estado sutil, por lo tanto, esa percepción se llama 'ni no percepción'."
   },
   {
@@ -1156,8 +1156,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Rūpārūpajjhānasamāpattividhānaṃ,</p><p rend=\"gatha2\">Jānātimaṃ sārataraṃ yo pana bhikkhu;</p><p rend=\"gatha3\">Rūpārūpajjhānasamāpattīsu dakkho,</p><p rend=\"gathalast\">Rūpārūpaṃ yāti bhavaṃ so abhibhuyya.",
-    "en": "Whatever monk, skilled in the attainments of form and formless jhānas, knows this more essential method for those attainments, he, having overcome existence, goes to the form and formless realms.",
-    "pt": "O monge que conhece este método essencial de realização dos jhānas materiais e imateriais, sendo hábil nas realizações dos jhānas materiais e imateriais, segue adiante tendo superado a existência material e imaterial.",
+    "en": "The bhikkhu who knows this essential method of the attainments of the form and formless jhānas, being skilled in those attainments, overcomes [the sense sphere] and goes to the form and formless existences.",
+    "pt": "O bhikkhu que conhece este método essencial das realizações dos jhānas materiais e imateriais, sendo hábil nessas realizações, supera e alcança a existência material e imaterial.",
     "es": "Aquel monje que conoce este procedimiento más esencial de los logros de las absorciones materiales e inmateriales, siendo experto en los logros de las absorciones materiales e inmateriales, trasciende la existencia material e inmaterial."
   },
   {
@@ -1210,7 +1210,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Ito paraṃ karissāmi, paññāsuddhikaraṃ paraṃ;</p><p rend=\"gathalast\">Pañcannampi abhiññānaṃ, mukhamattanidassanaṃ.",
-    "en": "Hereafter, I shall compose a further treatise for the purification of wisdom: a brief exposition of the five direct knowledges.",
+    "en": "Hereafter I shall give a brief indication of the five direct knowledges, which supremely purify wisdom.",
     "pt": "Doravante, farei uma exposição dos cinco conhecimentos diretos, que purificam supremamente a paññā, servindo como uma introdução essencial.",
     "es": "Después de esto, realizaré una presentación introductoria de los cinco conocimientos directos, que purifican aún más la paññā."
   },
@@ -1246,8 +1246,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Catutthajjhānamattepi, suciṇṇavasinā satā;</p><p rend=\"gathalast\">Anuyogamabhiññāsu, kātuṃ vattati yogino.",
-    "en": "Even with just the fourth jhāna, for a mindful one who has well-practiced mastery, it is fitting for the yogi to apply himself to the direct knowledges.",
-    "pt": "Mesmo no nível do quarto jhāna, por aquele que possui pleno domínio e atenção plena, é apropriado ao iogue aplicar-se aos conhecimentos diretos.",
+    "en": "Even with just the fourth jhāna, for a mindful one who has well-practiced mastery, it is fitting for the yogī to apply himself to the direct knowledges.",
+    "pt": "Mesmo com apenas o quarto jhāna, quem tem maestria bem treinada e sati pode aplicar-se aos conhecimentos diretos.",
     "es": "Incluso solo con el cuarto jhāna, aquel que posee una maestría bien practicada y atención plena, el yogui debe aplicarse a los conocimientos directos."
   },
   {
@@ -1264,8 +1264,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Abhiññā nāma bhikkhūnaṃ, sābhiññānaṃ anuttaro;</p><p rend=\"gathalast\">Alaṅkāro hi tāṇanti, satthanti ca pavuccati.",
-    "en": "For monks with direct knowledge, this direct knowledge is indeed an unsurpassed ornament; it is called a refuge and a teacher.",
-    "pt": "O conhecimento direto é, por certo, o adorno supremo dos monges que o possuem; ele é chamado de sua proteção e de sua arma.",
+    "en": "For bhikkhus who possess direct knowledge, it is an unsurpassed ornament; it is called a protection and a weapon.",
+    "pt": "O conhecimento direto é o adorno supremo dos bhikkhus que o possuem; é chamado sua proteção e sua arma.",
     "es": "Los llamados conocimientos directos son, para los monjes que los poseen, un adorno supremo; se dice que son su protección y su arma."
   },
   {
@@ -1282,8 +1282,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Nibbattitāsvabhiññāsu, yogāvacarabhikkhunā;</p><p rend=\"gathalast\">Samādhibhāvanā hissa, tadā niṭṭhaṅgatā siyā.",
-    "en": "When the direct knowledges have been produced by the meditating monk, his cultivation of concentration would then reach consummation.",
-    "pt": "Quando os conhecimentos diretos são produzidos pelo monge meditador, então, de fato, o seu desenvolvimento do samādhi atinge a consumação.",
+    "en": "When the direct knowledges have been produced by the bhikkhu devoted to practice, his development of concentration then reaches consummation.",
+    "pt": "Quando os conhecimentos diretos são produzidos pelo bhikkhu dedicado à prática, o seu desenvolvimento do samādhi chega então à consumação.",
     "es": "Cuando los conocimientos directos han sido producidos por el monje practicante del yoga, entonces su desarrollo del samādhi habrá alcanzado su culminación."
   },
   {
@@ -1301,7 +1301,7 @@
     "paranum": null,
     "pali": "Dibbāni cakkhusotāni, iddhicittavijānanaṃ;</p><p rend=\"gathalast\">Pubbenivāsañāṇanti, pañcābhiññā imā siyuṃ.",
     "en": "The divine eye and ear, psychic power, knowledge of others’ minds, and knowledge of previous abodes—these are the five direct knowledges.",
-    "pt": "O olho divino, o ouvido divino, os poderes supranaturais, o conhecimento da mente alheia e o conhecimento das vidas passadas — estes seriam os cinco conhecimentos diretos.",
+    "pt": "O olho divino, o ouvido divino, os poderes supranaturais, o conhecimento do citta alheio e o conhecimento das vidas passadas — estes seriam os cinco conhecimentos diretos.",
     "es": "El ojo y el oído divinos, los poderes de transformación, el conocimiento de las mentes ajenas y el conocimiento de las vidas pasadas: estos son los cinco conocimientos directos."
   },
   {
@@ -1319,7 +1319,7 @@
     "paranum": null,
     "pali": "Kasiṇānulomatādīhi, catuddasanayehi ca;</p><p rend=\"gathalast\">Dametabbamabhiññāyo, pattukāmena mānasaṃ.",
     "en": "The mind should be trained by means of the kasiṇas, conformity, and other such exercises, and through the fourteenfold method, by one who wishes to attain the direct knowledges.",
-    "pt": "Por aquele que deseja alcançar os conhecimentos diretos, a mente deve ser domada por meio dos quatorze modos, tais como a ordem direta dos kasiṇas, etc.",
+    "pt": "Quem deseja alcançar os conhecimentos diretos deve domar o citta por meio dos catorze modos, como a ordem direta dos kasiṇas etc.",
     "es": "Aquel que desea alcanzar los conocimientos directos debe domar su mente mediante los catorce métodos, como el orden directo de los kasiṇas, etc."
   },
   {
@@ -1337,7 +1337,7 @@
     "paranum": null,
     "pali": "Dante samāhite suddhe, pariyodāte anaṅgaṇe;</p><p rend=\"gathalast\">Nupaklese mudubhūte, kammanīye ṭhitācale.",
     "en": "Tamed, concentrated, purified, cleansed, stainless, free from defilements, pliant, workable, steady, and imperturbable.",
-    "pt": "Quando ela está domada, concentrada, pura, brilhante, livre de máculas, livre de imperfeições, maleável, dócil, firme e imperturbável...",
+    "pt": "Quando ele está domado, concentrado, puro, límpido, sem mácula, livre de corrupções, maleável, apto para o trabalho, firme e imperturbável,",
     "es": "[Con la mente] domada, concentrada, pura, resplandeciente, libre de mácula, libre de impurezas, maleable, manejable, estable e imperturbable."
   },
   {
@@ -1355,7 +1355,7 @@
     "paranum": null,
     "pali": "Iti aṭṭhaṅgasampanne, citte iddhividhāya ca;</p><p rend=\"gathalast\">Abhinīharati ce cittaṃ, sijjhatiddhivikubbanaṃ.",
     "en": "Thus, with a mind possessed of these eight factors, if one directs the mind toward the kinds of psychic power, the manifestation of psychic power is accomplished.",
-    "pt": "Assim, quando o citta está dotado desses oito fatores, se ele a direciona para os modos de poder supranatural, a manifestação do poder supranatural se realiza.",
+    "pt": "assim, com o citta dotado destes oito fatores, se ele o dirige aos modos de poder supranormal, a manifestação do poder se realiza.",
     "es": "Si dirige su mente, dotada de estas ocho cualidades, hacia las clases de poderes mágicos, se logra la transformación por medio del poder."
   },
   {
@@ -1408,8 +1408,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Vuṭṭhāya punadhiṭṭhāti,</p><p rend=\"gatha2\">Sahādhiṭṭhānacetasā;</p><p rend=\"gatha3\">Sataṃ hoti hi so yogī,</p><p rend=\"gathalast\">Sahassādīsvayaṃ nayo.",
-    "en": "Having emerged, one resolves again with a mind of resolution; indeed, that yogi becomes a hundred. This is the method for a thousand and so on.",
-    "pt": "Tendo emergido, ele resolve novamente com uma mente de determinação; aquele iogue de fato se torna cem; este é o método para mil, e assim por diante.",
+    "en": "Having emerged, one resolves again with a mind of resolution; indeed, that yogī becomes a hundred. This is the method for a thousand and so on.",
+    "pt": "Tendo emergido, ele resolve novamente, com o citta de determinação; e esse yogī torna-se cem; este é o método para mil etc.",
     "es": "Emergiendo y resolviendo de nuevo con una mente de determinación, ese yogui se convierte en cien; este es el método para mil, etc."
   },
   {
@@ -1445,7 +1445,7 @@
     "paranum": null,
     "pali": "Tadādhiṭṭhānacittampi, satārammaṇameva taṃ;</p><p rend=\"gathalast\">Pubbe vuttappanācittaṃ, viya gotrabhunantaraṃ.",
     "en": "That mind of resolution also has the hundred as its object, just like the previously mentioned absorption mind that immediately follows the change-of-lineage mind.",
-    "pt": "Aquele citta de determinação também tem o 'cem' como objeto, tal como o citta de absorção mencionada anteriormente, logo após o momento de mudança de linhagem (gotrabhu).",
+    "pt": "Esse citta de determinação também tem o 'cem' como objeto, tal como o citta de absorção, descrito antes, que vem logo após a mudança de linhagem.",
     "es": "Esa mente de determinación también tiene cien objetos, al igual que la mente de absorción mencionada anteriormente que sigue inmediatamente al cambio de linaje."
   },
   {
@@ -1463,7 +1463,7 @@
     "paranum": null,
     "pali": "Tamekaṃ jāyate tattha, catutthajjhānikaṃ mano;</p><p rend=\"gathalast\">Parikammavisesova, sesaṃ pubbasamaṃ idha.",
     "en": "There a single mind arises, a fourth-jhāna consciousness; only the preliminary work is special, the rest here is as before.",
-    "pt": "Apenas aquele único manas do quarto jhāna surge ali; trata-se de um trabalho preliminar específico, sendo o restante aqui idêntico ao anterior.",
+    "pt": "Ali surge esse único citta, do quarto jhāna; apenas a preparação é específica, o restante aqui é como antes.",
     "es": "Allí surge esa única manas del cuarto jhāna; solo la preparación es distinta, el resto es igual a lo anterior."
   },
   {
@@ -1508,7 +1508,7 @@
     "paranum": null,
     "pali": "Vuṭṭhāya parikammena, kāmāvacaracetasā;</p><p rend=\"gathalast\">Saddo āvajjitabbova, mahanto sukhumopi ca.",
     "en": "Having emerged, with a sense-sphere mind in the preliminary stage, sound should be attended to, whether it be loud or subtle.",
-    "pt": "Tendo emergido, com uma mente preliminar do reino dos sentidos, deve-se advertir a atenção a um som, seja ele forte ou sutil.",
+    "pt": "tendo emergido, com um citta preliminar da esfera sensorial, deve-se advertir a um som, forte ou sutil.",
     "es": "Habiendo emergido, con la mente del plano de los sentidos a través de la preparación, se debe advertir un sonido, ya sea fuerte o sutil."
   },
   {
@@ -1526,7 +1526,7 @@
     "paranum": null,
     "pali": "Tassevaṃ pana saddassa, nimittaṃ manasi kubbato;</p><p rend=\"gathalast\">Dibbasotamidānissa, uppajjissati taṃ iti.",
     "en": "For one who thus gives attention to the sign of that sound in the mind, the divine ear will then arise for him.",
-    "pt": "Para aquele que assim traz ao manas o sinal daquele som, o ouvido divino agora surgirá.",
+    "pt": "Para quem assim atenta mentalmente ao sinal desse som, [pensando] 'agora o ouvido divino surgirá',",
     "es": "Para aquel que, de esta manera, presta atención al signo de ese sonido en su mente, [pensando:] 'ahora el oído divino surgirá', este surge."
   },
   {
@@ -1543,8 +1543,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Saddesvaññataraṃ saddaṃ, katvā ārammaṇaṃ tato;</p><p rend=\"gathalast\">Uppajjitvā niruddhe tu, manodvārāvajjane puna.",
-    "en": "Having made a certain sound the object, then, when it has arisen and ceased, mind-door adverting occurs again.",
-    "pt": "Tendo tomado um som qualquer dentre os sons como objeto, e após a advertência pelo portal do manas ter surgido e cessado novamente...",
+    "en": "having made one of those sounds the object, and the mind-door adverting having arisen and ceased,",
+    "pt": "tomando um desses sons como objeto, e tendo surgido e cessado a advertência na porta da mente,",
     "es": "Habiendo tomado uno u otro sonido como objeto, después de que la advertencia en la puerta de la mente ha surgido y cesado de nuevo;"
   },
   {
@@ -1579,8 +1579,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Parikammopacārānu-lomagotrabhunāmakā;</p><p rend=\"gathalast\">Catutthaṃ pañcamaṃ vāpi, appanācittamīritaṃ.",
-    "en": "They are named preparation, access, adaptation, and change-of-lineage; the fourth or fifth is called the absorption-mind.",
-    "pt": "...são chamadas de preliminar, acesso, conformidade e mudança de linhagem; a quarta ou a quinta é declarada como o citta de absorção.",
+    "en": "are named preparation, access, conformity and change-of-lineage; the fourth or fifth is called the absorption consciousness.",
+    "pt": "chamam-se preparação, acesso, conformidade e mudança de linhagem; o quarto ou o quinto é declarado o citta de absorção.",
     "es": "llamados preparación, acceso, conformidad y cambio de linaje. El cuarto o el quinto se dice que es el pensamiento de absorción."
   },
   {
@@ -1598,7 +1598,7 @@
     "paranum": null,
     "pali": "Sahajātaṃ tu yaṃ ñāṇaṃ, appanāmānasena hi;</p><p rend=\"gathalast\">Taṃ ñāṇaṃ dibbasotanti, vadanti sutakovidā.",
     "en": "The knowledge that arises simultaneously with the mind of absorption—that knowledge is called the divine ear, declare those skilled in the scriptures.",
-    "pt": "O conhecimento que é conato com aquela mente de absorção, esse conhecimento é chamado de 'ouvido divino' por aqueles versados nas escrituras.",
+    "pt": "O conhecimento conato com o citta de absorção: esse conhecimento os versados nas escrituras chamam 'ouvido divino'.",
     "es": "El conocimiento que surge simultáneamente con ese pensamiento de absorción, los expertos en las escrituras lo llaman 'el oído divino'."
   },
   {
@@ -1615,8 +1615,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Thāmajātaṃ karontena, taṃ ñāṇaṃ tena yoginā;</p><p rend=\"gathalast\">‘‘Etthantaragataṃ saddaṃ, suṇāmī’’ti ca cetasā.",
-    "en": "That knowledge is to be made strong by that yogi with the thought: ‘I hear a sound that has entered this space.’",
-    "pt": "Fortalecendo esse conhecimento, aquele iogue, com a mente focada em: 'Ouço o som contido neste intervalo'...",
+    "en": "That knowledge is to be made strong by that yogī with the thought: ‘I hear a sound that has entered this space.’",
+    "pt": "Fortalecendo esse conhecimento, aquele yogī, com o citta voltado para: 'Ouço o som contido neste intervalo'...",
     "es": "El yogui, fortaleciendo ese conocimiento, [piensa] con su mente: 'Escucho el sonido que se encuentra en este intervalo'."
   },
   {
@@ -1696,8 +1696,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Kathaṃ panuppādetabbaṃ, cetopariyamānasaṃ;</p><p rend=\"gathalast\">Dibbacakkhuvaseneva, idaṃ ñāṇaṃ panijjhati.",
-    "en": "How then should the knowledge of others’ minds be developed? This knowledge is accomplished in the same way as the divine eye.",
-    "pt": "Como, então, deve ser produzido o conhecimento que penetra a mente alheia? Esse conhecimento é realizado por meio do olho divino.",
+    "en": "How then should the knowledge of others' minds be produced? This knowledge is achieved by means of the divine eye.",
+    "pt": "Como, então, deve ser produzido o conhecimento que penetra o citta alheio? Esse conhecimento é realizado por meio do olho divino.",
     "es": "¿Cómo debe producirse la mente que conoce el pensamiento de otros? Este conocimiento se logra mediante el poder del ojo divino."
   },
   {
@@ -1733,7 +1733,7 @@
     "paranum": null,
     "pali": "Disvā parassa viññeyyaṃ,</p><p rend=\"gatha2\">Hoti cittaṃ tu bhikkhunā;</p><p rend=\"gatha3\">Somanassayute citte,</p><p rend=\"gathalast\">Lohitaṃ lohitaṃ siyā.",
     "en": "Having seen another’s blood, the mind becomes discernible to the bhikkhu; when the mind is conjoined with joy, the blood is bright red.",
-    "pt": "Tendo visto [o sangue], o citta de outrem deve ser conhecida pelo bhikkhu; quando o citta está associado à alegria, o sangue é vermelho.",
+    "pt": "Tendo visto [o sangue], o citta de outrem torna-se cognoscível para o bhikkhu; quando o citta está associado à alegria, o sangue é vermelho;",
     "es": "Habiendo visto [la sangre], el monje conoce la mente de otro; cuando la mente está asociada con el gozo, la sangre es roja."
   },
   {
@@ -1769,7 +1769,7 @@
     "paranum": null,
     "pali": "Tasmā parassa sattassa, disvā hadayalohitaṃ;</p><p rend=\"gathalast\">Cetopariyañāṇaṃ taṃ, kātabbaṃ thāmataṃ gataṃ.",
     "en": "Therefore, having seen the heart-blood of another being, that knowledge of the minds of others should be made strong.",
-    "pt": "Portanto, tendo visto o sangue do coração de outro ser, esse conhecimento da penetração das mentes deve ser fortalecido.",
+    "pt": "Portanto, tendo visto o sangue do coração de outro ser, esse conhecimento da penetração dos cittas deve ser fortalecido.",
     "es": "Por lo tanto, al ver la sangre del corazón de otro ser, ese conocimiento de la mente de los demás debe fortalecerse."
   },
   {
@@ -1787,7 +1787,7 @@
     "paranum": null,
     "pali": "Evaṃ thāmagate tasmiṃ, yathānukkamato pana;</p><p rend=\"gathalast\">Cittameva vijānāti, vinā lohitadassanaṃ.",
     "en": "When that knowledge has thus become strong, then, in due course, one knows the mind itself, without the sight of blood.",
-    "pt": "Quando esse [conhecimento] se torna forte, gradualmente, de fato, conhece-se a própria mente sem a necessidade de ver o sangue.",
+    "pt": "Quando ele se torna assim forte, gradualmente se conhece o próprio citta, sem a necessidade de ver o sangue.",
     "es": "Cuando el conocimiento se ha fortalecido así, gradualmente llega a conocer la mente misma, sin necesidad de ver la sangre."
   },
   {
@@ -1805,7 +1805,7 @@
     "paranum": null,
     "pali": "Kāmāvacaracittañca, rūpārūpesu mānasaṃ;</p><p rend=\"gathalast\">Sabbameva vijānāti, sarāgādippabhedakaṃ.",
     "en": "He knows every mind of the sense-sphere, and mind in the form and formless realms, with its distinctions such as being with lust.",
-    "pt": "Conhece-se tudo: a mente da esfera dos sentidos, a mente nas esferas sutil e imaterial, com suas divisões como 'com cobiça', etc.",
+    "pt": "Conhece-se todo citta da esfera sensorial e [todo citta] das esferas da matéria sutil e imaterial, com suas divisões, 'com cobiça' etc.",
     "es": "Conoce toda mente de la esfera de los sentidos, y la mente en las esferas de la forma y sin forma, con sus distinciones de lujuria y demás."
   },
   {
@@ -1832,7 +1832,7 @@
     "paranum": null,
     "pali": "Pubbenivāsañāṇena, kattabbā tadanussati;</p><p rend=\"gatha2\">Taṃ sampādetukāmena, ādikammikabhikkhunā;</p><p rend=\"gathalast\">Jhānāni pana cattāri, samāpajjānupubbato.",
     "en": "A beginner bhikkhu who wishes to bring about the knowledge of past abodes should undertake that recollection by sequentially attaining the four jhānas.",
-    "pt": "Essa recordação deve ser realizada pelo conhecimento da recordação de vidas passadas. Pelo bhikkhu iniciante que deseja alcançar isso, as quatro jhānas devem ser alcançadas sucessivamente.",
+    "pt": "Essa recordação deve ser feita pelo conhecimento das existências passadas. O bhikkhu iniciante que deseja realizá-lo deve alcançar os quatro jhānas sucessivamente.",
     "es": "El recuerdo debe realizarse mediante el conocimiento de las moradas anteriores; el monje principiante que desea lograrlo debe entrar en los cuatro jhanas en orden sucesivo."
   },
   {
@@ -1921,8 +1921,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Cutikkhaṇepi nibbattaṃ, nāmarūpañca sādhukaṃ;</p><p rend=\"gathalast\">Evamāvajjite tasmiṃ, nāmarūpe yadā pana.",
-    "en": "And when the name-and-form that occurred at the moment of death has been thus well reviewed...",
-    "pt": "E o nome-e-forma surgido no momento da morte minuciosamente; quando esse nome-e-forma tiver sido assim recordado...",
+    "en": "[he adverts] carefully also to the name-and-form arisen at the moment of death; and when that name-and-form has thus been adverted to...",
+    "pt": "[adverte] cuidadosamente também ao nome-e-forma surgido no momento da morte; e quando esse nome-e-forma tiver sido assim advertido...",
     "es": "La mente y la materia producidas en el momento de la muerte también [deben revisarse] minuciosamente. Cuando de esta manera se revisan la mente y la materia,"
   },
   {
@@ -1940,7 +1940,7 @@
     "paranum": null,
     "pali": "Tadevārammaṇaṃ katvā, nāmarūpaṃ cutikkhaṇe;</p><p rend=\"gathalast\">Manodvāre manakkāro, uppajjati tadā pana.",
     "en": "Then, having taken that very name-and-form at the death-moment as the object, attention arises at the mind-door.",
-    "pt": "Tendo feito daquele mesmo nome-e-forma no momento da morte o seu objeto, então a atenção surge na porta do manas.",
+    "pt": "...então, tomando como objeto aquele mesmo nome-e-forma do momento da morte, surge a atenção na porta da mente.",
     "es": "habiendo tomado esa misma mente y materia del momento de la muerte como objeto, surge entonces la atención en la puerta de la mente."
   },
   {
@@ -1957,8 +1957,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Āvajjane niruddhasmiṃ, tadevārammaṇaṃ pana;</p><p rend=\"gatha2\">Katvā javanacittāni, honti cattāri pañca vā;</p><p rend=\"gathalast\">Pubbe vuttanayeneva, sesaṃ ñeyyaṃ vibhāvinā.",
-    "en": "When the adverting has ceased, then, taking that same object, four or five javana-minds arise. The remainder should be understood by the discerning one in the manner previously stated.",
-    "pt": "Cessado o direcionamento do citta, tendo feito daquele mesmo objeto, surgem quatro ou cinco cittas de impulsão; o restante deve ser compreendido pelo sábio da maneira descrita anteriormente.",
+    "en": "When the adverting has ceased, taking that same object, four or five javana cittas arise; the rest should be understood by the discerning one in the way already described.",
+    "pt": "Cessada a advertência, tomando aquele mesmo objeto, surgem quatro ou cinco cittas de impulsão; o restante deve ser compreendido pelo sábio do modo já descrito.",
     "es": "Al cesar la advertencia, tomando ese mismo objeto, surgen cuatro o cinco momentos de impulsión; el sabio debe comprender el resto de la misma manera que se explicó anteriormente."
   },
   {
@@ -1975,8 +1975,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Parikammādināmāni, purimāni bhavanti tu;</p><p rend=\"gathalast\">Pacchimaṃ appanācittaṃ, rūpāvacarikaṃ bhave.",
-    "en": "The first minds are those named preparation, and so on; the last, the absorption-mind, belongs to the form-sphere.",
-    "pt": "Os cittas anteriores são chamadas de preparação, etc., mas a última é o citta de absorção pertencente à esfera da matéria sutil.",
+    "en": "The earlier cittas bear the names 'preparation' and so on; the last, the absorption citta, belongs to the fine-material sphere.",
+    "pt": "Os cittas anteriores recebem os nomes de preparação etc.; o último, o citta de absorção, pertence à esfera da matéria sutil.",
     "es": "Los primeros se llaman preparación y demás; el último es el pensamiento de absorción, el cual pertenece a la esfera de la forma."
   },
   {
@@ -1994,7 +1994,7 @@
     "paranum": null,
     "pali": "Tena cittena yaṃ ñāṇaṃ, saṃyuttaṃ tena yā pana;</p><p rend=\"gathalast\">Saṃyuttā sati sā pubbe-nivāsānussatīritā.",
     "en": "The knowledge associated with that mind, and the mindfulness conjoined with it—that is called the recollection of past abodes.",
-    "pt": "O conhecimento associado a essa mente, e a sati associada a ela, é chamado de recordação de vidas passadas.",
+    "pt": "O conhecimento associado a esse citta, e a sati associada a ele, é chamado de recordação das vidas passadas.",
     "es": "El conocimiento que está asociado con ese pensamiento, y la atención que está asociada con él, se dice que es el recuerdo de las moradas anteriores."
   },
   {
@@ -2020,8 +2020,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Rūpaṃ passitukāmena, bhikkhunā dibbacakkhunā;</p><p rend=\"gathalast\">Kasiṇārammaṇaṃ jhānaṃ, abhiññāpādakaṃ pana.",
-    "en": "A bhikkhu desiring to see form with the divine eye should develop the jhāna that has a kasiṇa as its object and is the basis for higher knowledge.",
-    "pt": "Pelo bhikkhu que deseja ver uma forma com o olho divino, o jhāna com um kasina como objeto, que serve de base para o conhecimento direto...",
+    "en": "By a bhikkhu who wishes to see forms with the divine eye, the jhāna that has a kasiṇa as its object and is the basis for direct knowledge...",
+    "pt": "Pelo bhikkhu que deseja ver formas com o olho divino, o jhāna que tem um kasiṇa como objeto e serve de base para o conhecimento direto...",
     "es": "Por el monje que desea ver formas con el ojo divino, [se debe alcanzar] el jhana basado en el objeto de un kasiṇa como base para el conocimiento directo."
   },
   {
@@ -2038,8 +2038,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Abhinīhārakkhamaṃ katvā, tejokasiṇameva vā;</p><p rend=\"gathalast\">Odātakasiṇaṃ vāpi, ālokakasiṇampi vā.",
-    "en": "Having made [the mind] capable of resolve, [one develops] either the fire kasiṇa, or the white kasiṇa, or even the light kasiṇa.",
-    "pt": "...tendo-o tornado adequado para o direcionamento, seja o kasina de fogo, o kasina branco ou o kasina de luz.",
+    "en": "...must be made fit to be directed — whether the fire kasiṇa, the white kasiṇa or the light kasiṇa.",
+    "pt": "...deve ser tornado apto a ser direcionado — seja o kasiṇa de fogo, o kasiṇa branco ou o kasiṇa de luz.",
     "es": "Habiendo hecho el objeto adecuado para la resolución, ya sea el kasiṇa de fuego, el kasiṇa blanco o el kasiṇa de luz."
   },
   {
@@ -2056,8 +2056,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Imesu katapuññehi, kasiṇesu ca tīsupi;</p><p rend=\"gathalast\">Ālokakasiṇaṃ ettha, seṭṭhanti paridīpitaṃ.",
-    "en": "For those who have made merit with these, among the three kasiṇas, the light kasiṇa is here declared to be the best.",
-    "pt": "Entre esses três kasinas, para aqueles que realizaram méritos, o kasina de luz é aqui declarado como o melhor.",
+    "en": "Among these three kasiṇas, the light kasiṇa is here declared the best by those who have made merit.",
+    "pt": "Dentre estes três kasiṇas, o kasiṇa de luz é aqui declarado o melhor por aqueles que fizeram mérito.",
     "es": "De estos tres kasiṇas realizados por aquellos con mérito, se explica aquí que el kasiṇa de luz es el supremo."
   },
   {
@@ -2074,8 +2074,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Tasmā tamitaraṃ vāpi, uppādetvā yathākkamaṃ;</p><p rend=\"gathalast\">Upacārabhūmiyaṃyeva, ṭhatvā taṃ pana paṇḍito.",
-    "en": "Therefore, a wise person, having generated that or another [kasiṇa] in due order, and having established himself only in the sphere of access concentration...",
-    "pt": "Portanto, tendo produzido esse ou outro em ordem devida, o sábio, permanecendo apenas no estágio de acesso...",
+    "en": "Therefore the wise one, having produced that or another in due order and standing only on the plane of access...",
+    "pt": "Portanto, o sábio, tendo produzido esse ou o outro na devida ordem e permanecendo apenas no plano de acesso...",
     "es": "Por lo tanto, habiendo producido este o aquel otro en su orden respectivo, permaneciendo solo en el nivel de acceso (upacāra), el sabio..."
   },
   {
@@ -2110,8 +2110,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Jhānassa vaḍḍhitassanto-gataṃ rūpaṃ tu yoginā;</p><p rend=\"gathalast\">Passitabbaṃ bhave rūpaṃ, passato pana tassa taṃ.",
-    "en": "The form contained within the developed jhāna, however, should be seen by the yogi. But for one who is seeing it, it would be [merely] a visible object.",
-    "pt": "A forma que entrou no âmbito do jhāna expandido deve ser vista pelo iogue. Mas, enquanto ele vê essa forma...",
+    "en": "The form lying within the [range of the] extended jhāna is to be seen by the yogī. But while he is seeing that form...",
+    "pt": "A forma que está dentro do [âmbito do] jhāna expandido deve ser vista pelo yogī. Mas, enquanto ele vê essa forma...",
     "es": "La forma (rūpa) contenida dentro del jhāna aumentado debe ser vista por el yogi; y mientras él ve esa forma..."
   },
   {
@@ -2164,7 +2164,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Vuṭṭhāya pana āloko, pharitabbova bhikkhunā;</p><p rend=\"gathalast\">Evaṃ anukkameneva, āloko thāmavā siyā.",
-    "en": "But having emerged [from jhāna], the light should be made to pervade by the monk. In this way, by sequence, the light becomes strong.",
+    "en": "But having emerged, the bhikkhu should pervade [the space] with the light; in this way, step by step, the light becomes strong.",
     "pt": "...tendo emergido, a luz deve ser difundida pelo bhikkhu. Assim, gradualmente, a luz se torna forte.",
     "es": "Habiendo emergido, la luz debe ser difundida por el bhikkhu; así, gradualmente, la luz se vuelve poderosa."
   },
@@ -2218,8 +2218,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Uppādanakkamopissa, tatrāyaṃ dibbacakkhuno;</p><p rend=\"gathalast\">Vuttappakārarūpaṃ taṃ, katvā ārammaṇaṃ pana.",
-    "en": "The process of arising for this divine eye is as follows: having made that form of the kind previously described an object,",
-    "pt": "E este é o método de produção para o olho divino: tendo feito daquela forma do tipo descrito o seu objeto...",
+    "en": "This is the order of producing this divine eye: taking as object that form of the kind described...",
+    "pt": "E esta é a ordem de produção deste olho divino: tomando como objeto aquela forma do tipo descrito...",
     "es": "Este es el orden de su surgimiento en aquel que posee el ojo divino; habiendo hecho de esa forma descrita anteriormente su objeto..."
   },
   {
@@ -2237,7 +2237,7 @@
     "paranum": null,
     "pali": "Manodvāre manakkāre, jāte yāni tadeva ca;</p><p rend=\"gathalast\">Rūpaṃ ārammaṇaṃ katvā, jāyanti javanāni hi.",
     "en": "When attention arises at the mind-door, having taken that very form as the object, the javana moments indeed arise.",
-    "pt": "...quando a atenção surge na porta do manas, fazendo daquela mesma forma o seu objeto, surgem as impulsões.",
+    "pt": "...quando a atenção surge na porta da mente, surgem as impulsões que tomam aquela mesma forma como objeto.",
     "es": "Cuando el proceso de atención surge en la puerta de la mente, los momentos de impulsión (javanas) surgen tomando esa misma forma como objeto."
   },
   {
@@ -2273,7 +2273,7 @@
     "paranum": null,
     "pali": "Atthasādhakacittaṃ taṃ, catutthajjhānikaṃ mataṃ;</p><p rend=\"gathalast\">Taṃcittasaṃyutaṃ ñāṇaṃ, dibbacakkhunti vuccati.",
     "en": "That mind which accomplishes the purpose is considered to be of the fourth jhāna. The knowledge associated with that mind is called the divine eye.",
-    "pt": "O citta que realiza o propósito é conhecida como pertencente ao quarto jhāna; o conhecimento associado a essa mente é chamado de olho divino.",
+    "pt": "Aquele citta que realiza o propósito é considerado pertencente ao quarto jhāna; o conhecimento associado a esse citta é chamado de olho divino.",
     "es": "Esa mente que logra el propósito se considera perteneciente al cuarto jhāna; el conocimiento asociado con esa mente se llama 'ojo divino'."
   },
   {
@@ -2291,7 +2291,7 @@
     "paranum": null,
     "pali": "Anāgataṃsañāṇassa, yathākammupagassa ca;</p><p rend=\"gathalast\">Parikammaṃ visuṃ natthi, ijjhanti dibbacakkhunā.",
     "en": "For the knowledge of the future and the knowledge of the faring of beings according to their kamma, there is no separate preliminary work; they are accomplished by means of the divine eye.",
-    "pt": "Para o conhecimento do futuro e o conhecimento de renascer conforme as ações, não há preparação separada; eles são realizados por meio do olho divino.",
+    "pt": "Para o conhecimento do futuro e o conhecimento de [como os seres] vão conforme o kamma, não há preparação separada; eles se realizam por meio do olho divino.",
     "es": "Para el conocimiento del futuro y el conocimiento de los seres que pasan según su kamma, no hay una preparación por separado; se logran mediante el ojo divino."
   },
   {
@@ -2335,8 +2335,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Yodha suṇāti karoti ca citte,</p><p rend=\"gatha2\">Ganthamimaṃ paramaṃ pana bhikkhu;</p><p rend=\"gatha3\">So abhidhammamahaṇṇavapāraṃ,</p><p rend=\"gathalast\">Yāti anena tarena taritvā.",
-    "en": "Whatever monk here hears and gives his mind to this supreme treatise, he crosses to the far shore of the great ocean of the Abhidhamma, having traversed it by means of this raft.",
-    "pt": "O bhikkhu que ouve e guarda no coração este livro supremo, tendo cruzado por meio desta balsa, vai para a outra margem do grande oceano do Abhidhamma.",
+    "en": "Whatever bhikkhu here hears this supreme treatise and takes it to heart, he goes to the far shore of the great ocean of the Abhidhamma, having crossed by means of this raft.",
+    "pt": "O bhikkhu que aqui ouve este livro supremo e o toma a peito, tendo atravessado por meio desta balsa, chega à outra margem do grande oceano do Abhidhamma.",
     "es": "El bhikkhu que aquí escucha y guarda en su mente este libro supremo, cruza al otro lado del gran océano del Abhidhamma mediante esta balsa."
   },
   {
@@ -2390,7 +2390,7 @@
     "paranum": null,
     "pali": "Anāgataṃsañāṇañca, yathākammupagampi ca;</p><p rend=\"gathalast\">Pañca iddhividhādīni, sattābhiññā imā pana.",
     "en": "The knowledge of the future, and the knowledge of the faring of beings according to their kamma, and the five [knowledges] beginning with the kinds of psychic power—these, indeed, are the seven higher knowledges.",
-    "pt": "O conhecimento do futuro, o conhecimento de renascer conforme as ações, e os cinco que começam com os tipos de poderes supranormais — estes são os sete conhecimentos diretos.",
+    "pt": "O conhecimento do futuro, o conhecimento de [como os seres] vão conforme o kamma e os cinco que começam pelos tipos de poder supranormal — estes são os sete conhecimentos diretos.",
     "es": "El conocimiento del futuro, el conocimiento de los seres que pasan según su kamma y los cinco que comienzan con los poderes psíquicos; estos son los siete conocimientos superiores (abhiññā)."
   },
   {
@@ -2461,7 +2461,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Kāyenādissamānena, gantukāmo yadābhave;</p><p rend=\"gathalast\">Cittasannissitaṃ katvā, kāyaṃ cittavasena taṃ.",
-    "en": "When one wishes to go with an invisible body, having made the body dependent on the mind, [one directs] it according to the mind's power.",
+    "en": "When he wishes to go with an invisible body, having made the body dependent on the mind, [transforming] that body by means of the mind,",
     "pt": "Quando ele deseja ir com o corpo invisível, tendo tornado o corpo dependente do citta, pelo poder do citta...",
     "es": "Cuando uno desea ir con el cuerpo invisible, habiendo hecho que el cuerpo dependa de la mente, lo dirige según el poder de la mente."
   },
@@ -2479,8 +2479,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Mahaggate ca cittasmiṃ, samāropeti so tadā;</p><p rend=\"gathalast\">Kāyārammaṇato ñāṇaṃ, parittārammaṇaṃ siyā.",
-    "en": "And when the mind is exalted, he then applies it; the knowledge, having the body as its object, would have a limited object.",
-    "pt": "...ele então projeta [o corpo] no citta sublime; por ter o corpo como objeto, o conhecimento tem um objeto limitado.",
+    "en": "he then mounts it upon the exalted mind; since the body is its object, the knowledge has a limited object.",
+    "pt": "...ele então o eleva ao citta sublime; por ter o corpo como objeto, o conhecimento tem um objeto limitado.",
     "es": "Entonces impone el cuerpo sobre la mente que ha alcanzado el estado de grandeza (mahaggata); debido a que el cuerpo es el objeto, el conocimiento tiene un objeto limitado."
   },
   {
@@ -2497,7 +2497,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Dissamānena kāyena, gantukāmo yadā bhave;</p><p rend=\"gathalast\">Kāyasannissitaṃ katvā, cittaṃ kāyavasena taṃ.",
-    "en": "When one wishes to go with a visible body, having made the mind dependent on the body, [one directs] it according to the body's power.",
+    "en": "When he wishes to go with a visible body, having made the mind dependent on the body, [transforming] that mind by means of the body,",
     "pt": "Quando ele deseja ir com o corpo visível, tendo tornado o citta dependente do corpo, pelo poder do corpo...",
     "es": "Cuando uno desea ir con el cuerpo visible, habiendo hecho que la mente dependa del cuerpo, la dirige según el poder del cuerpo."
   },
@@ -2533,7 +2533,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Anāgatamatītañca, karoti visayaṃ yadā;</p><p rend=\"gathalast\">Atītārammaṇaṃ hoti, tadānāgatagocaraṃ.",
-    "en": "When it makes the future and the past its domain, it has the past as its object and the future as its range.",
+    "en": "When it makes the future or the past its domain, it then has a past object or a future range.",
     "pt": "Quando ele faz do futuro ou do passado o seu domínio, então o conhecimento tem um objeto passado ou um domínio futuro.",
     "es": "Cuando [el conocimiento] toma como objeto el futuro y el pasado, en ese momento se convierte en un objeto pasado o en un ámbito futuro."
   },
@@ -2551,7 +2551,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Kāyena dissamānena, gamane pana bhikkhuno;</p><p rend=\"gathalast\">Paccuppanno bhave tassa, gocaroti viniddise.",
-    "en": "But for a monk moving with a visible body, the present should be defined as his sphere.",
+    "en": "But when the bhikkhu goes with a visible body, its range should be declared to be the present.",
     "pt": "Mas, no ir do bhikkhu com o corpo visível, deve-se indicar que o seu domínio é o presente.",
     "es": "Pero cuando un monje se desplaza con su cuerpo visible, se debe indicar que su ámbito de acción es el presente."
   },
@@ -2569,7 +2569,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Kāyaṃ cittavasenāpi, cittaṃ kāyavasena vā;</p><p rend=\"gathalast\">Pariṇāmanakālasmiṃ, ajjhattārammaṇaṃ siyā.",
-    "en": "The body by the influence of mind, or the mind by the influence of body; at the time of transformation, the object may be internal.",
+    "en": "At the time of transforming the body by means of the mind, or the mind by means of the body, it has an internal object.",
     "pt": "No momento de transformar o corpo pelo poder do citta, ou o citta pelo poder do corpo, o conhecimento tem um objeto interno.",
     "es": "Ya sea el cuerpo a través de la mente, o la mente a través del cuerpo, en el momento de la transformación, el objeto sería interno."
   },
@@ -2660,7 +2660,7 @@
     "paranum": null,
     "pali": "<b>Cetopariyañāṇampi,</b> parittādīsu aṭṭhasu;</p><p rend=\"gathalast\">Ārammaṇavibhāgesu, pavattati kathaṃ pana.",
     "en": "How, then, does the knowledge of others' minds operate in the eight divisions of objects, beginning with the limited?",
-    "pt": "Como, então, ocorre o conhecimento da penetração das mentes nas oito divisões de objetos, tais como o limitado, etc.?",
+    "pt": "Como, então, ocorre o conhecimento que penetra os cittas alheios nas oito divisões de objetos, tais como o limitado, etc.?",
     "es": "¿Cómo opera entonces el conocimiento de la penetración de las mentes en las ocho divisiones de objetos, tales como lo limitado y otros?"
   },
   {
@@ -2677,8 +2677,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Parittārammaṇaṃ hoti, parittānaṃ pajānane;</p><p rend=\"gathalast\">Jānane majjhimānaṃ tu, taṃ mahaggatagocaraṃ.",
-    "en": "It is a limited object in understanding the limited; but in understanding the middling, that has the exalted as its sphere.",
-    "pt": "Tem um objeto limitado ao compreender os dhammas limitados; mas ao compreender os dhammas médios, seu domínio é o sublime.",
+    "en": "It has a limited object when knowing limited [cittas]; but when knowing the middling ones, it has the exalted as its range.",
+    "pt": "Tem um objeto limitado ao conhecer os [cittas] limitados; mas, ao conhecer os médios, seu domínio é o sublime.",
     "es": "Tiene un objeto limitado al discernir los estados limitados; pero al conocer los estados intermedios, su ámbito es lo que ha llegado a ser grande."
   },
   {
@@ -2713,7 +2713,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Taṃ maggārammaṇaṃ hoti, maggacittassa jānane;</p><p rend=\"gathalast\">Pariyāyenevetassa, maggārammaṇatā matā.",
-    "en": "That becomes a path-object in knowing the path-consciousness; by implication, its being a path-object is considered.",
+    "en": "It has the path as object when knowing the path citta; but its having the path as object is held to be only figurative.",
     "pt": "Tem o caminho como objeto ao compreender o citta do caminho; sua qualidade de ter o caminho como objeto é considerada apenas de modo figurado.",
     "es": "Posee el Sendero como objeto al conocer la mente del Sendero; se considera que su condición de tener el Sendero como objeto es solo indirecta."
   },
@@ -2749,7 +2749,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Paresaṃ pana cittassa, jānane samudīritaṃ;</p><p rend=\"gathalast\">Atītārammaṇañceva, tadānāgatagocaraṃ.",
-    "en": "in knowing the minds of others, it is declared to be a past object, and then to have the future as its sphere.",
+    "en": "in knowing the minds of others, it is declared to have a past object, and likewise a future range.",
     "pt": "Ao compreender o citta de outros, é dito que tem um objeto passado e também um domínio futuro.",
     "es": "Se dice que al conocer la mente de otros, el objeto es tanto pasado como futuro."
   },
@@ -2785,7 +2785,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Tattha tikkhaṇasampattaṃ, paccuppannakhaṇādikaṃ;</p><p rend=\"gathalast\">Ekadvesantativārapariyāpannamidaṃ pana.",
-    "en": "Therein, the momentary present and so on is that which is comprised of three moments; this, however, is included in a process of one or two continuities.",
+    "en": "Therein, what has reached the three moments is the momentary present; but this, included within one or two runs of continuity,",
     "pt": "Ali, o que alcançou os três momentos é o presente momentâneo; mas este que está incluído em um ou dois cursos de continuidade...",
     "es": "Allí, lo que ha alcanzado los tres submomentos se llama el momento presente, etc.; pero esto otro está incluido en uno o dos ciclos de continuidad."
   },
@@ -2803,7 +2803,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Santatipaccuppannanti, āhu santatikovidā;</p><p rend=\"gathalast\">Ekabbhavaparicchinnaṃ, paccuppannanti pacchimaṃ.",
-    "en": "The continuity-present, say the experts in continuity; the last is called the duration-present, defined by a single existence.",
+    "en": "the experts in continuity call the continuity-present; the last, delimited by a single existence, is called the period-present.",
     "pt": "...os peritos em continuidade chamam de 'presente de continuidade'; o último, delimitado por uma única existência, é o 'presente por período'.",
     "es": "Los expertos en la continuidad lo llaman el «presente de continuidad»; lo último, delimitado por una sola existencia, se llama el «presente [del periodo]»."
   },
@@ -2822,7 +2822,7 @@
     "paranum": null,
     "pali": "Khaṇādikattayaṃ paccu-ppannaṃ tamāhu kecidha;</p><p rend=\"gathalast\">Cetopariyañāṇassa, hoti ārammaṇaṃ iti.",
     "en": "Some here say that this threefold present, beginning with the moment, becomes the object for the knowledge of others' minds.",
-    "pt": "Alguns aqui dizem que a tríade do presente momentâneo, etc., é o objeto do conhecimento que penetra a mente alheia.",
+    "pt": "Alguns aqui dizem que a tríade do presente momentâneo, etc., é o objeto do conhecimento que penetra o citta alheio.",
     "es": "Algunos aquí dicen que el triple presente del momento y otros es el objeto del conocimiento de la penetración de las mentes."
   },
   {
@@ -2839,7 +2839,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Yathā ca pupphamuṭṭhimhi, ukkhitte gagane pana;</p><p rend=\"gathalast\">Avassaṃ ekamekassa, vaṇṭaṃ vaṇṭena vijjhati.",
-    "en": "Just as when a handful of flowers is thrown into the sky, one stalk inevitably pierces another with its stalk.",
+    "en": "And just as, when a handful of flowers is thrown into the sky, one stalk inevitably strikes another stalk,",
     "pt": "E assim como quando um punhado de flores é lançado ao ar, inevitavelmente um pedúnculo colide com outro pedúnculo.",
     "es": "Así como cuando se lanza un puñado de flores al aire, inevitablemente el tallo de una se encuentra con el tallo de otra."
   },
@@ -2857,8 +2857,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Evaṃ mahājanassāpi, citte āvajjite pana;</p><p rend=\"gathalast\">Ekassa cittamekena, avassaṃ pana vijjhati.",
-    "en": "So too, when adverting to the minds of a great multitude, one mind inevitably penetrates another.",
-    "pt": "Da mesma forma, quando o citta de uma grande multidão é advertida, o citta de um inevitavelmente colide com a de outro.",
+    "en": "so too, when the minds of a great multitude are adverted to, one person's mind inevitably strikes another's.",
+    "pt": "assim também, quando se adverte aos cittas de uma grande multidão, o citta de um inevitavelmente atinge o de outro.",
     "es": "Del mismo modo, cuando se advierten las mentes de una gran multitud, la mente de uno inevitablemente se encuentra con la mente del otro."
   },
   {
@@ -2876,7 +2876,7 @@
     "paranum": null,
     "pali": "Yenāvajjati cittena, yena jānāti cetasā;</p><p rend=\"gathalast\">Tesaṃ dvinnaṃ sahaṭṭhānā-bhāvato taṃ na yujjati.",
     "en": "By which mind one adverts, by which consciousness one knows; because these two do not coexist, that is not fitting.",
-    "pt": "Com o citta com a qual se adverte e com o citta com a qual se conhece; devido à inexistência de coexistência dessas duas, isso não é adequado.",
+    "pt": "O citta com o qual se adverte e o citta com o qual se conhece — por esses dois não poderem coexistir, isso não é correto.",
     "es": "Puesto que no existe la presencia simultánea de la mente con la que advierte y la mente con la que conoce, eso no es lícito."
   },
   {
@@ -2893,8 +2893,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Javanāvajjanānaṃ tu, nānārammaṇapattito;</p><p rend=\"gathalast\">Aniṭṭhe pana hi ṭhāne, ayuttanti pakāsitaṃ.",
-    "en": "Because the impulsions and the adverting have different objects, it is declared to be inappropriate in an undesirable case.",
-    "pt": "Pois, devido ao fato de o javana e a advertência obterem objetos diferentes, é declarado inadequado em um caso indesejado.",
+    "en": "And because the javana and the adverting would come to have different objects — an untenable position — it is declared not to be correct.",
+    "pt": "E porque o javana e a advertência teriam objetos diferentes — posição inaceitável —, declara-se que isso não é correto.",
     "es": "Debido a que el impulso y la advertencia tienen objetos diferentes, se declara que es incorrecto en un punto no deseado."
   },
   {
@@ -2929,7 +2929,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Paccuppannampi addhākhyaṃ, idaṃ javanavārato;</p><p rend=\"gathalast\">Dīpetabbanti niddiṭṭhaṃ, tatrāyaṃ dīpanānayo.",
-    "en": "This present, also called duration, is indicated to be illuminated by the series of impulsions; therein is this method of illumination.",
+    "en": "Even the present called 'period' is to be explained by way of the javana run, it is stated; here is the method of explanation.",
     "pt": "Mesmo o presente chamado 'por período' deve ser explicado por meio do curso de javana; este é o método de explicação aqui.",
     "es": "Se indica que incluso el llamado presente de periodo debe explicarse mediante el ciclo del impulso; este es el método de explicación al respecto."
   },
@@ -2947,8 +2947,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Yadā parassa cittañhi, ñātumāvajjatiddhimā;</p><p rend=\"gathalast\">Āvajjanamano tassa, paccuppannakhaṇavhayaṃ.",
-    "en": "When the one with psychic power adverts to know another's mind, his adverting mind is called the present moment.",
-    "pt": "Pois quando o possuidor de poderes psíquicos adverte para conhecer o citta de outro, o citta de advertência dele toma o que é chamado de momento presente.",
+    "en": "For when the one with psychic power adverts in order to know another's mind, his adverting mind, [taking] what is called the momentary present...",
+    "pt": "Pois quando aquele que tem poder supranormal adverte para conhecer o citta de outro, o seu citta de advertência, [tomando] o que se chama presente momentâneo...",
     "es": "Cuando el poseedor de poderes psíquicos advierte para conocer la mente de otro, su mente de advertencia toma lo que se llama el momento presente [de la otra mente]."
   },
   {
@@ -2966,7 +2966,7 @@
     "paranum": null,
     "pali": "Ārammaṇaṃ tadā katvā, tena saddhiṃ nirujjhati;</p><p rend=\"gathalast\">Javanāni hi jāyante, tassa cattāri pañca vā.",
     "en": "Having made that the object, it ceases together with it; for four or five impulsions arise for him.",
-    "pt": "Tendo feito disso o objeto, ela cessa junto com ele; pois surgem quatro ou cinco javanas para ele.",
+    "pt": "...e fazendo-o então seu objeto, cessa junto com ele; e surgem para ele quatro ou cinco impulsões.",
     "es": "Habiéndolo tomado entonces como objeto, cesa junto con él; pues en él surgen cuatro o cinco impulsos."
   },
   {
@@ -2984,7 +2984,7 @@
     "paranum": null,
     "pali": "Etesaṃ pacchimaṃ cittaṃ, iddhicittamudīritaṃ;</p><p rend=\"gathalast\">Kāmāvacaracittāni, sesānīti viniddise.",
     "en": "The last of these minds is called the psychic-power mind; the rest should be defined as sense-sphere minds.",
-    "pt": "O último desses cittas é chamado de citta de poder psíquico; deve-se apontar que as restantes são cittas da esfera dos sentidos.",
+    "pt": "O último desses cittas é chamado de citta de poder supranormal; deve-se declarar que os restantes são cittas da esfera dos sentidos.",
     "es": "La última de estas mentes se llama la mente de poder psíquico; se debe indicar que las restantes son mentes del ámbito de los sentidos."
   },
   {
@@ -3002,7 +3002,7 @@
     "paranum": null,
     "pali": "Etesaṃ pana sabbesaṃ, niruddhaṃ tu tadeva ca;</p><p rend=\"gathalast\">Cittaṃ ārammaṇaṃ hoti, tasmā sabbāni tānipi.",
     "en": "But for all of these, that very mind which has ceased becomes the object; therefore, all those too...",
-    "pt": "Mas para todas elas, aquele mesmo citta que cessou é o objeto; portanto, todas elas também...",
+    "pt": "Mas, para todos eles, aquele mesmo citta que cessou é o objeto; portanto, todos eles também...",
     "es": "Para todas ellas, esa misma mente que ha cesado es el objeto; por lo tanto, todas ellas también."
   },
   {
@@ -3019,8 +3019,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Ekārammaṇataṃ yanti, na nānārammaṇāni hi;</p><p rend=\"gathalast\">Addhāvasā bhave paccu-ppannārammaṇato pana.",
-    "en": "...attain a single object, for they do not have different objects; however, from the present object, it becomes the duration-present.",
-    "pt": "...vão para um único objeto, pois não têm objetos diferentes; mas, em virtude do período, isso ocorre por ter um objeto presente.",
+    "en": "...have a single object, for they do not have different objects; and it is by way of the period that they have a present object.",
+    "pt": "...têm um único objeto, pois não têm objetos diferentes; e é em virtude do período que têm um objeto presente.",
     "es": "Llegan a tener un solo objeto y no diversos objetos; sin embargo, en virtud del periodo, se convierte en un objeto presente."
   },
   {
@@ -3038,7 +3038,7 @@
     "paranum": null,
     "pali": "Ekārammaṇabhāvepi, iddhimānasameva ca;</p><p rend=\"gathalast\">Parassa cittaṃ jānāti, netarāni yathā pana.",
     "en": "Even in the state of having a single object, only the psychic mind knows another's mind, not the others, just as...",
-    "pt": "Mesmo havendo um único objeto, apenas o citta de poder psíquico conhece o citta de outro, e não as outras, assim como...",
+    "pt": "Mesmo havendo um único objeto, só o citta de poder supranormal conhece o citta de outro, e não os outros, assim como...",
     "es": "Aunque tengan un solo objeto, solo la mente de poder psíquico conoce la mente de otro, y no las otras, tal como."
   },
   {
@@ -3056,7 +3056,7 @@
     "paranum": null,
     "pali": "Cakkhudvāre tu viññāṇaṃ, rūpaṃ passati netaraṃ;</p><p rend=\"gathalast\">Evameva ca taṃ iddhi-cittameva ca jānāti.",
     "en": "...consciousness at the eye-door sees form and not another object; just so, that psychic mind alone knows.",
-    "pt": "...na porta do olho, a consciência vê a forma e não outra coisa; exatamente assim, apenas aquela mente de poder psíquico conhece.",
+    "pt": "...na porta do olho, a consciência vê a forma e não outra coisa; exatamente assim, só aquele citta de poder supranormal conhece.",
     "es": "En la puerta del ojo, el citta ve la forma y no otra cosa; del mismo modo, solo esa mente de poder psíquico es la que conoce."
   },
   {
@@ -3073,8 +3073,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Paracittārammaṇattā, bahiddhārammaṇaṃ siyā;</p><p rend=\"gathalast\">Cetopariyañāṇampi, aṭṭhasveva pavattati.",
-    "en": "Because it has another's mind as its object, it would be an external object; the knowledge of penetration of mind also operates in these eight.",
-    "pt": "Por ter o citta alheio como objeto, é um objeto externo; o conhecimento que penetra o citta alheio também ocorre em apenas oito tipos de citta.",
+    "en": "Because it has another's mind as its object, it has an external object; the knowledge of others' minds also operates only in these eight [divisions].",
+    "pt": "Por ter o citta alheio como objeto, tem um objeto externo; o conhecimento que penetra o citta alheio também ocorre apenas nessas oito [divisões].",
     "es": "Debido a que tiene como objeto la mente de otros, es un objeto externo; el conocimiento de la penetración en la mente de otros también opera en ocho categorías."
   },
   {
@@ -3109,7 +3109,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Kāmāvacarakhandhānaṃ, samanussaraṇe pana;</p><p rend=\"gathalast\">Parittārammaṇaṃyeva, hotīti paridīpaye.",
-    "en": "When recollecting the aggregates pertaining to the sense-sphere, it is only a limited object—thus should it be explained.",
+    "en": "When recollecting the aggregates of the sense sphere, it should be explained that it has only a limited object.",
     "pt": "Ao recordar os agregados da esfera dos sentidos, deve-se explicar que tem apenas um objeto limitado.",
     "es": "Al recordar los agregados de la esfera del deseo, se debe explicar que tiene únicamente un objeto limitado."
   },
@@ -3182,7 +3182,7 @@
     "paranum": null,
     "pali": "Cetopariyañāṇampi, yathākammupagampi ca;</p><p rend=\"gathalast\">Atītārammaṇā honti, kiñcāpi atha kho pana.",
     "en": "The knowledge of others’ minds and the knowledge of the passing on of beings according to their kamma have past objects, although, however...",
-    "pt": "Embora o conhecimento que penetra a mente alheia e o conhecimento de acordo com as ações tenham objetos passados, no entanto...",
+    "pt": "Embora o conhecimento que penetra o citta alheio e o conhecimento de [como os seres] vão conforme o kamma tenham objetos passados, no entanto...",
     "es": "El conocimiento de la penetración en la mente de otros y el conocimiento de los seres según sus acciones también tienen objetos del pasado; no obstante,"
   },
   {
@@ -3217,8 +3217,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Atīte cetanāmattaṃ, yathākammupagassapi;</p><p rend=\"gathalast\">Pubbenivāsañāṇassa, natthi kiñci agocaraṃ.",
-    "en": "For the knowledge of past lives and the knowledge of the passing on of beings according to their kamma, there is nothing that is not their object, not even mere volition in the past.",
-    "pt": "Para o conhecimento de acordo com as ações, apenas a volição no passado é o objeto; mas para o conhecimento das vidas passadas, não há nada que não seja seu domínio.",
+    "en": "For the knowledge of faring according to kamma, too, [the object is] only past volition; for the knowledge of past lives there is nothing outside its range.",
+    "pt": "Para o conhecimento de [como os seres] vão conforme o kamma, [o objeto é] apenas a volição passada; para o conhecimento das vidas passadas, não há nada que esteja fora de seu domínio.",
     "es": "Para el conocimiento de los seres según sus acciones, el objeto es la mera voluntad en el pasado; para el conocimiento del recuerdo de vidas pasadas, no hay nada que no sea su dominio."
   },
   {
@@ -3253,8 +3253,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Saraṇe nāmagottassa, taṃ navattabbagocaraṃ;</p><p rend=\"gathalast\">Pubbenivāsañāṇampi, aṭṭhasveva pavattati.",
-    "en": "When recollecting a name or clan, that is not an object to be spoken of; the knowledge of former abodes also operates only in these eight.",
-    "pt": "Ao recordar o nome e a linhagem, seu domínio é indescritível; o conhecimento das vidas passadas também ocorre em apenas oito tipos de mente.",
+    "en": "When recollecting a name and clan, it has a non-classifiable range; the knowledge of past lives also operates only in these eight [divisions].",
+    "pt": "Ao recordar o nome e a linhagem, seu domínio é não classificável; o conhecimento das vidas passadas também ocorre apenas nessas oito [divisões].",
     "es": "Al recordar el nombre y el linaje, su dominio es lo no clasificable; el conocimiento del recuerdo de vidas pasadas también opera en ocho categorías."
   },
   {
@@ -3290,7 +3290,7 @@
     "paranum": null,
     "pali": "<b>Dibbasota</b>samaṃ <b>dibba-cakkhu</b>ārammaṇakkame;</p><p rend=\"gathalast\">Rūpaṃ saddoti dvinnaṃ tu, ayameva visesatā.",
     "en": "In the range of its objects, the divine eye is like the divine ear; the only distinction between the two is form and sound.",
-    "pt": "O ouvido divino é semelhante ao olho divino na ordem dos objetos; mas a forma e o som, entre os dois, esta é a única diferença.",
+    "pt": "Na ordem dos objetos, o olho divino é semelhante ao ouvido divino; a forma e o som — esta é a única diferença entre os dois.",
     "es": "El ojo divino es similar al oído divino en el orden de sus objetos; la única diferencia es entre la forma y el sonido."
   },
   {
@@ -3325,8 +3325,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Nibbattissati yaṃ kāmā-vacareti pajānato;</p><p rend=\"gathalast\">Parittārammaṇaṃ hoti, rūpārūpesvanāgate.",
-    "en": "When one knows, 'What will arise is in the sense-sphere,' it is a limited object; in the future, in the form and formless realms...",
-    "pt": "Para quem compreende: 'O que surgirá na esfera dos sentidos', tem um objeto limitado; no futuro, nas esferas da matéria sutil e imaterial...",
+    "en": "When one knows, 'what will be reborn in the sense sphere', it has a limited object; [and knowing] what will be reborn in the future in the fine-material and immaterial spheres...",
+    "pt": "Para quem compreende: 'o que renascerá na esfera dos sentidos', tem um objeto limitado; [e ao compreender] o que renascerá no futuro nas esferas da matéria sutil e imaterial...",
     "es": "Al saber que alguien renacerá en la esfera del deseo, el objeto es limitado; lo mismo ocurre respecto a lo futuro en las esferas de la forma pura y de lo inmaterial."
   },
   {
@@ -3380,7 +3380,7 @@
     "paranum": null,
     "pali": "Ekantena idaṃ ñāṇaṃ, hotānāgatagocaraṃ;</p><p rend=\"gathalast\">Cetopariyaṃ tu kiñcāpi, hotānāgatagocaraṃ.",
     "en": "This knowledge is exclusively of the future sphere; although the knowledge of others' minds also has the future as its sphere.",
-    "pt": "Este conhecimento tem exclusivamente o futuro como domínio; embora o conhecimento que penetra a mente alheia também tenha o futuro como domínio...",
+    "pt": "Este conhecimento tem exclusivamente o futuro como domínio; embora o conhecimento que penetra o citta alheio também tenha o futuro como domínio...",
     "es": "Este conocimiento tiene exclusivamente el futuro como dominio; aunque el conocimiento de la penetración en la mente de otros también tiene el futuro como dominio,"
   },
   {
@@ -3451,8 +3451,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Jānane nāmagottassa, yassa kassacināgate;</p><p rend=\"gathalast\">Pubbenivāsañāṇaṃva, taṃ navattabbagocaraṃ.",
-    "en": "In knowing the name and clan of anyone in the future, like the knowledge of past lives, that is not an object to be spoken of.",
-    "pt": "Ao compreender o nome e a linhagem de qualquer pessoa no futuro, assim como no conhecimento das vidas passadas, seu domínio é indescritível.",
+    "en": "In knowing the name and clan of anyone in the future, as with the knowledge of past lives, it has a non-classifiable range.",
+    "pt": "Ao compreender o nome e a linhagem de qualquer pessoa no futuro, assim como no conhecimento das vidas passadas, seu domínio é não classificável.",
     "es": "Al conocer el nombre y el linaje de cualquiera en el futuro, al igual que en el conocimiento de las vidas pasadas, el dominio es lo no clasificable."
   },
   {
@@ -3470,7 +3470,7 @@
     "paranum": null,
     "pali": "<b>Yathākammupagañāṇaṃ</b>, parittādīsu pañcasu;</p><p rend=\"gathalast\">Ārammaṇavibhāgesu, pavattati kathaṃ pana.",
     "en": "How, then, does the knowledge of the passing on of beings according to their kamma operate in the five divisions of objects, beginning with the limited?",
-    "pt": "E como o conhecimento de acordo com as ações ocorre nas cinco divisões de objetos, como o limitado, etc.?",
+    "pt": "E como o conhecimento de [como os seres] vão conforme o kamma ocorre nas cinco divisões de objetos, como o limitado etc.?",
     "es": "¿Cómo opera el conocimiento de los seres según sus acciones en las cinco divisiones de objetos, tales como lo limitado y demás?"
   },
   {
@@ -3524,7 +3524,7 @@
     "paranum": null,
     "pali": "Bahiddhārammaṇaṃ hoti, parakammapajānane;</p><p rend=\"gathalast\">Evaṃ pavatti ñātabbā, yathākammupagassapi.",
     "en": "It becomes an external object when knowing the kamma of another; thus should the operation of the knowledge of the passing on of beings according to their kamma also be understood.",
-    "pt": "É um objeto externo ao compreender o kamma de outros; assim deve ser conhecida a ocorrência também para o conhecimento de acordo com as ações.",
+    "pt": "Tem um objeto externo ao compreender o kamma de outros; assim deve ser conhecida a ocorrência também do conhecimento de [como os seres] vão conforme o kamma.",
     "es": "El objeto es externo al conocer el kamma de otros; así debe conocerse el funcionamiento del conocimiento de los seres según sus acciones."
   },
   {
@@ -3559,8 +3559,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Vividhatthavaṇṇapadehi sampannaṃ,</p><p rend=\"gatha2\">Madhuratthamatinīharaṃ ganthaṃ;</p><p rend=\"gatha3\">Sotujanassa hadayapītikaraṃ,</p><p rend=\"gathalast\">Suṇeyya koci manujo sacetano.",
-    "en": "Endowed with words of varied meaning and description, a text that brings forth sweet meaning and profound thought, delighting the hearts of those who listen—may some wise person hear it.",
-    "pt": "Rico em palavras de vários significados e cores, um livro que extrai um significado doce, que causa alegria ao coração do ouvinte, que qualquer pessoa consciente o ouça.",
+    "en": "May any thoughtful person listen to this book, rich in words of varied meanings and syllables, which draws forth sweet meaning and understanding and brings joy to the hearts of its hearers.",
+    "pt": "Que todo homem sensato ouça este livro, rico em palavras de sentidos e sílabas variados, que extrai significado doce e entendimento e traz alegria ao coração dos ouvintes.",
     "es": "Cualquier persona consciente debería escuchar este texto, dotado de términos y descripciones de diversos significados, que extrae un sentido dulce y deleita el corazón de los oyentes."
   },
   {
@@ -3613,7 +3613,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Samādhiṃ pana sābhiññaṃ, bhāvetvā tadanantaraṃ;</p><p rend=\"gathalast\">Bhāvetabbā yato paññā, bhikkhunā tena dhīmatā.",
-    "en": "Since, having developed concentration together with the higher knowledges, wisdom should be developed immediately thereafter by that wise monk.",
+    "en": "Since, having developed concentration together with the direct knowledges, paññā is to be developed immediately afterwards by that wise bhikkhu,",
     "pt": "Tendo desenvolvido o samādhi junto com os conhecimentos diretos, imediatamente depois, a paññā deve ser desenvolvida por aquele sábio bhikkhu.",
     "es": "Habiendo cultivado el samādhi junto con los conocimientos directos, inmediatamente después de aquello, la paññā debe ser cultivada por aquel monje sabio."
   },
@@ -3631,7 +3631,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Tatohaṃ dāni vakkhāmi, paññābhāvanamuttamaṃ;</p><p rend=\"gathalast\">Samāseneva bhikkhūnaṃ, paraṃ pītisukhāvahaṃ.",
-    "en": "Therefore, I shall now speak of the supreme development of wisdom, briefly for the monks, which brings supreme joy and happiness.",
+    "en": "therefore I shall now explain briefly, for the bhikkhus, the supreme development of wisdom, which brings supreme joy and happiness.",
     "pt": "Portanto, agora explicarei de forma resumida para os bhikkhus o supremo desenvolvimento da paññā, que traz suprema alegria e felicidade.",
     "es": "Por lo tanto, ahora explicaré brevemente a los monjes el cultivo supremo de la paññā, el cual trae un gozo y una felicidad superiores."
   },
@@ -3668,7 +3668,7 @@
     "paranum": null,
     "pali": "Paññā vipassanāpaññā, puññacittasamāyutā;</p><p rend=\"gathalast\">Pajānātīti paññā sā, jānanā vā pakārato.",
     "en": "Wisdom is insight-wisdom, associated with meritorious consciousness. It is wisdom because it understands, or because it knows in a distinct way.",
-    "pt": "A paññā é a paññā de visão profunda associada a uma mente meritória; ela compreende, por isso é paññā, ou é o ato de conhecer de modo detalhado.",
+    "pt": "A paññā [aqui] é a paññā de visão profunda associada ao citta meritório; ela compreende, por isso é paññā — ou é o conhecer de modo distinto.",
     "es": "La paññā es la paññā del discernimiento (vipassanā), unida a una mente meritoria. Se llama paññā porque comprende (pajānāti), o por el acto de conocer de diversos modos."
   },
   {
@@ -3721,7 +3721,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Viññāṇaṃ pana jānāti, nīlapītādigocaraṃ;</p><p rend=\"gathalast\">Sakkotipi aniccādilakkhaṇaṃ paṭivijjhituṃ.",
-    "en": "Consciousness, however, knows objects such as blue and yellow; yet it is also unable to penetrate characteristics such as impermanence.",
+    "en": "Consciousness, however, knows objects such as blue and yellow, and it is also able to penetrate characteristics such as impermanence.",
     "pt": "A consciência, porém, conhece o objeto como azul, amarelo, etc.; ela também é capaz de penetrar a característica da impermanência e assim por diante.",
     "es": "La conciencia, en cambio, conoce el objeto como el azul, el amarillo, etc.; y es capaz de penetrar la característica de la impermanencia y demás."
   },
@@ -3757,8 +3757,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Imesaṃ pana tiṇṇampi, viseso samudīrito;</p><p rend=\"gathalast\">Sabbesaṃ pana dhammānaṃ, sabhāvapaṭivedhanaṃ.",
-    "en": "The distinction among these three has thus been declared. The meaning of wisdom, however, is the penetration of the intrinsic nature of all phenomena.",
-    "pt": "A distinção entre esses três foi assim declarada; no entanto, a penetração da natureza intrínseca de todos os dhammas é a função da sabedoria.",
+    "en": "The distinction among these three has thus been declared. The penetration of the intrinsic nature of all dhammas...",
+    "pt": "A distinção entre esses três foi assim declarada. A penetração da natureza própria de todos os dhammas...",
     "es": "Se ha declarado la distinción entre estos tres; la sabiduría es la penetración de la naturaleza intrística de todos los dhammas."
   },
   {
@@ -3775,8 +3775,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Lakkhaṇaṃ pana paññāya, lakkhaṇaññūhi dīpitaṃ;</p><p rend=\"gathalast\">Sammohanandhakārassa, viddhaṃsanarasā matā.",
-    "en": "The characteristic of wisdom has been illuminated by those who know characteristics; its function is considered to be the dispelling of the darkness of delusion.",
-    "pt": "A característica da paññā foi explicada por aqueles que conhecem as características; sua função é considerada a destruição da escuridão da ilusão.",
+    "en": "...is the characteristic of wisdom, explained by those who know characteristics; its function is held to be the destruction of the darkness of delusion.",
+    "pt": "...é a característica da paññā, explicada pelos que conhecem as características; sua função é considerada a destruição da escuridão da ilusão.",
     "es": "La característica de la paññā ha sido explicada por los conocedores de las características; su función se considera la destrucción de la oscuridad de la confusión."
   },
   {
@@ -3929,7 +3929,7 @@
     "paranum": null,
     "pali": "Yaṃ kiñci paccayuppannaṃ, vipākā ca kriyā tathā;</p><p rend=\"gathalast\">Nibbānaṃ bhāsitattho ca, pañcete atthasaññitā.",
     "en": "Whatever is conditionally arisen, results, functional consciousness, Nibbāna, and the meaning of what is spoken—these five are designated as 'meaning'.",
-    "pt": "Tudo o que é originado por condições, os resultantes, as ações funcionais, o Nibbāna e o significado do que é falado — estes cinco são conhecidos como 'significado'.",
+    "pt": "Tudo o que é originado por condições, os resultantes, os funcionais, o Nibbāna e o sentido do que é falado — estes cinco são designados 'significado'.",
     "es": "Cualquier cosa que sea originada por condiciones, el resultado, la acción funcional, el Nibbāna y el significado de lo expresado; estos cinco se conocen como «significado» (attha)."
   },
   {
@@ -3946,7 +3946,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Phalanibbattako hetu, ariyamaggo ca bhāsitaṃ;</p><p rend=\"gathalast\">Kusalākusalañceti, pañcete dhammasaññitā.",
-    "en": "The cause that produces a fruit, the Noble Path, what is spoken, and the wholesome and unwholesome—these five are designated as 'Dhamma'.",
+    "en": "The cause that produces a fruit, the noble path, what is spoken, and the wholesome and unwholesome—these five are designated 'dhamma'.",
     "pt": "A causa que produz o fruto, o Nobre Caminho, o que é falado, e o que é kusala e akusala — estes cinco são conhecidos como 'dhamma'.",
     "es": "La causa que produce un fruto, el Noble Sendero, lo expresado (las escrituras), lo hábil y lo no hábil; estos cinco se conocen como «realidades» (dhamma)."
   },
@@ -4027,8 +4027,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Khandhādīsu hi dhammesu, bhūmibhūtesu yoginā;</p><p rend=\"gathalast\">Uggahādivasenettha, katvā paricayaṃ pana.",
-    "en": "A yogi should first establish familiarity with the phenomena such as the aggregates, which are the foundation, by means of comprehension and so on.",
-    "pt": "Tendo o iogue se familiarizado, por meio do aprendizado e assim por diante, com os dhammas como os agregados e outros, que constituem o solo da sabedoria,",
+    "en": "Having become familiar, by way of learning and so on, with the dhammas such as the aggregates, which are its soil,",
+    "pt": "Tendo o yogī se familiarizado, por meio do aprendizado e assim por diante, com os dhammas como os agregados e outros, que são o solo [da paññā],",
     "es": "Habiendo el yogui familiarizado aquí con los dhammas tales como los agregados y otros que constituyen el suelo de la sabiduría, mediante el aprendizaje y demás;"
   },
   {
@@ -4045,7 +4045,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "<b>Sīlaṃ cittavisuddhi</b>ñca, sampādetvā tato paraṃ;</p><p rend=\"gathalast\">Diṭṭhisuddhādayo pañca, sampādentena suddhiyā.",
-    "en": "Then, having perfected virtue and the purification of mind, he should accomplish the five purities beginning with the purity of view.",
+    "en": "and having perfected virtue and purification of mind, then, while accomplishing the five purifications beginning with purification of view,",
     "pt": "e tendo aperfeiçoado a virtude e a purificação do citta, e depois disso, ao aperfeiçoar as cinco purificações que começam com a purificação da visão,",
     "es": "perfeccionando la virtud y la purificación de la mente, y después de eso, perfeccionando las cinco purificaciones, empezando por la purificación del entendimiento;"
   },
@@ -4063,8 +4063,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Tāya paññāya yuttena, bhītena jananādito;</p><p rend=\"gathalast\">Bhāvetabbā bhavābhāvaṃ, patthayantena bhikkhunā.",
-    "en": "It should be developed by a monk who is endowed with that wisdom, fearful of birth and so on, and who aspires to the cessation of existence.",
-    "pt": "ela deve ser desenvolvida pelo bhikkhu que é dotado de paññā, que teme o nascimento e os demais sofrimentos, e que deseja o fim do devir.",
+    "en": "it should be developed by the bhikkhu endowed with that wisdom, fearful of birth and the rest, longing for the end of becoming.",
+    "pt": "ela deve ser desenvolvida pelo bhikkhu que é dotado de paññā, que teme o nascimento e o restante, e que deseja o fim do devir.",
     "es": "dotado de esa paññā, temeroso del renacimiento y demás, la paññā debe ser cultivada por el monje que anhela el fin de la existencia."
   },
   {
@@ -4153,7 +4153,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Cittajaṃ pana yaṃ kiñci, taṃ sañjānanalakkhaṇaṃ;</p><p rend=\"gathalast\">Sabbaṃ tamekato katvā, <b>saññākkhandho</b>ti vuccati.",
-    "en": "Furthermore, whatever is mind-born has perceiving as its characteristic; gathering all of that together, it is called the aggregate of perception.",
+    "en": "Whatever mind-born thing has the characteristic of perceiving, gathering all of that together, it is called the aggregate of perception.",
     "pt": "Qualquer coisa nascida do citta que tenha a característica de perceber, reunindo tudo isso em um só grupo, chama-se 'o agregado da saññā'.",
     "es": "Cualquier cosa nacida de la mente que tenga la característica de percibir; reuniendo todo eso en uno solo, se denomina el agregado de la saññā."
   },
@@ -4171,7 +4171,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Yaṃ kiñci cittasambhūtaṃ, abhisaṅkhāralakkhaṇaṃ;</p><p rend=\"gathalast\">Sabbaṃ tamekato katvā, <b>saṅkhārakkhandhatā</b> katā.",
-    "en": "Whatever is mind-produced has volitional formation as its characteristic; having gathered all of that together, it is made the aggregate of formations.",
+    "en": "Whatever mind-produced thing has the characteristic of volitional forming, gathering all of that together, it is made the aggregate of formations.",
     "pt": "Qualquer coisa produzida pelo citta que tenha a característica de formar, reunindo tudo isso em um só grupo, constitui o agregado das formações.",
     "es": "Cualquier cosa surgida de la mente que tenga la característica de las formaciones volitivas; reuniendo todo eso en uno solo, se establece el agregado de las formaciones."
   },
@@ -4189,8 +4189,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Tattha cittaṃ tu yaṃ kiñci, taṃ vijānanalakkhaṇaṃ;</p><p rend=\"gathalast\">Sabbaṃ tamekato katvā, <b>viññāṇakkhandhatā</b> katā.",
-    "en": "Therein, whatever consciousness there is has the characteristic of cognizing; having gathered all of that together, it is made the aggregate of consciousness.",
-    "pt": "Ali, qualquer mente que seja, que tenha a característica de cognição, reunindo tudo isso em um só grupo, constitui o agregado da consciência.",
+    "en": "Therein, whatever citta has the characteristic of cognizing, gathering all of that together, it is made the aggregate of consciousness.",
+    "pt": "Ali, qualquer citta que tenha a característica de conhecer, reunindo tudo isso em um só grupo, constitui o agregado da consciência.",
     "es": "Allí, cualquier mente que sea, que tenga la característica de conocer; reuniendo todo eso en uno solo, se establece el agregado del citta."
   },
   {
@@ -4208,7 +4208,7 @@
     "paranum": null,
     "pali": "Cattāro ca mahābhūtā, upādā catuvīsati;</p><p rend=\"gathalast\">Aṭṭhavīsatidhā cetaṃ, rūpaṃ rūpanti gaṇhati.",
     "en": "The four great elements and the twenty-four derived forms; this form, being thus twenty-eightfold, is comprehended as form.",
-    "pt": "Os quatro grandes elementos e as vinte e quatro formas de matéria derivada — compreende-se essa matéria de vinte e oito maneiras como 'matéria'.",
+    "pt": "Os quatro grandes elementos e as vinte e quatro [formas] derivadas — ele apreende essa matéria, de vinte e oito tipos, como 'matéria'.",
     "es": "Los cuatro grandes elementos y las veinticuatro formas derivadas; a esto, en sus veintiocho clases, se le denomina forma."
   },
   {
@@ -4226,7 +4226,7 @@
     "paranum": null,
     "pali": "Ekāsītiyā cittena, saṃyuttā vedanādayo;</p><p rend=\"gathalast\">Vedanāsaññāsaṅkhāra-viññāṇakkhandhasaññitā.",
     "en": "Feeling and the rest, associated with the eighty-one types of consciousness, are designated as the aggregates of feeling, perception, formations, and consciousness.",
-    "pt": "Associados aos oitenta e um tipos de consciência mundana estão a vedanā e os demais, conhecidos como os agregados da vedanā, percepção, formações e consciência.",
+    "pt": "A vedanā e os demais, associados aos oitenta e um cittas [mundanos], são designados agregados da vedanā, da saññā, das formações e da consciência.",
     "es": "Asociados con los ochenta y un tipos de mente están la vedanā y los demás; conocidos como los agregados de la vedanā, la percepción, las formaciones y la conciencia."
   },
   {
@@ -4244,7 +4244,7 @@
     "paranum": null,
     "pali": "Cattārorūpino khandhe, nāmanti parigaṇhati;</p><p rend=\"gathalast\">Rūpakkhandho bhave rūpaṃ, nāmakkhandhā arūpino.",
     "en": "The four formless aggregates are comprehended as 'name'; the aggregate of form is form, the name-aggregates are formless.",
-    "pt": "Define-se os quatro agregados imateriais como 'mente'; o agregado da matéria seria a 'matéria', e os agregados mentais são os imateriais.",
+    "pt": "Ele define os quatro agregados imateriais como 'mente' (nāma); o agregado da matéria é a 'matéria', e os agregados da mente são imateriais.",
     "es": "Se comprenden los cuatro agregados inmateriales como «nombre»; el agregado de la forma es la «forma», y los agregados del nombre son los inmateriales."
   },
   {
@@ -4315,7 +4315,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Evaṃ vavatthapetvā so, nāmarūpaṃ sabhāvato;</p><p rend=\"gathalast\">Sattasammohaghātatthaṃ, bahusuttavasenidha.",
-    "en": "Thus having determined name-and-form according to its intrinsic nature, here, by means of many suttas, for the purpose of striking down the delusion of beings.",
+    "en": "Having thus determined name-and-form according to its intrinsic nature, here, by means of many suttas, in order to strike down the delusion about a 'being',",
     "pt": "Tendo assim definido mente e matéria de acordo com a sua natureza intrínseca, a fim de destruir a ilusão de um ser, por meio de muitos ensinamentos aqui,",
     "es": "Habiendo definido así el nombre-y-forma de acuerdo con su naturaleza intrínseca; para destruir el engaño sobre un ser, según las diversas enseñanzas dadas aquí."
   },
@@ -4361,7 +4361,7 @@
     "paranum": null,
     "pali": "‘‘Yathāpi aṅgasambhārā,</p><p rend=\"gatha3\">Hoti saddo ratho iti;</p><p rend=\"gatha3\">Evaṃ khandhesu santesu,</p><p rend=\"gathalast\">Hoti sattoti sammutī’’ti.",
     "en": "“Just as from an assemblage of parts, the word ‘chariot’ arises, so, when the aggregates are present, the convention ‘a being’ arises.”",
-    "pt": "Assim como, pela reunião de suas partes, surge o termo 'carroça', da mesma forma, existindo os agregados, há a convenção de um 'ser'.",
+    "pt": "'Assim como, pela reunião das partes, surge a palavra 'carro', da mesma forma, existindo os agregados, há a convenção 'ser'.'",
     "es": "«Así como por el conjunto de sus partes surge el nombre carro, así, cuando los agregados están presentes, surge la convención de ser»."
   },
   {
@@ -4486,8 +4486,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Utinnaṃ nāmarūpānaṃ, nāmaṃ nittejamettha taṃ;</p><p rend=\"gathalast\">Sakeneva hi tejena, na sakkoti pavattituṃ.",
-    "en": "Of arisen name and form, that name here is without power; for by its own energy alone, it is not able to proceed.",
-    "pt": "Dentre a mente e a matéria que surgiram, a mente é desprovida de força própria; ela não é capaz de prosseguir apenas por seu próprio poder.",
+    "en": "Of the two, name and form, name here is without power; by its own power alone it is not able to proceed.",
+    "pt": "Dentre os dois, mente e matéria, a mente aqui é desprovida de força; ela não é capaz de prosseguir apenas por sua própria força.",
     "es": "De este nombre-y-forma, el nombre carece aquí de potencia; no es capaz de manifestarse por su propia fuerza."
   },
   {
@@ -4612,7 +4612,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Yathā manusse nissāya, nāvā gacchati aṇṇave;</p><p rend=\"gathalast\">Evaṃ nāmampi nissāya, rūpakāyo pavattati.",
-    "en": "As a boat, relying on a man, goes on the ocean, so the material body continues, relying on name.",
+    "en": "Just as a boat, relying on men, goes on the ocean, so the material body proceeds, relying on name.",
     "pt": "Assim como o barco navega no oceano apoiando-se nos homens, da mesma forma o grupo material prossegue apoiando-se na mente.",
     "es": "Así como, dependiendo de los hombres, un barco navega por el océano; de igual modo, dependiendo de la mentalidad [nāma], el cuerpo material [rūpakāya] procede."
   },
@@ -4649,7 +4649,7 @@
     "paranum": null,
     "pali": "Parimuccitukāmo ca, dukkhato jātiādito;</p><p rend=\"gathalast\">Antadvayaṃ vivajjetvā, bhāvaye pana paṇḍito.",
     "en": "The wise one, desiring to be released from suffering, from birth and so on, should, avoiding both extremes, develop this.",
-    "pt": "E desejando libertar-se completamente do dukkha que começa com o nascimento, o homem sábio deve evitar os dois extremos e cultivar a sabedoria.",
+    "pt": "E o sábio, desejando libertar-se completamente do dukkha que começa com o nascimento, evitando os dois extremos, deve cultivar [esta purificação].",
     "es": "Y el sabio que desea liberarse del dukkha, comenzando por el nacimiento, habiendo evitado los dos extremos, debe cultivar la meditación."
   },
   {
@@ -4720,8 +4720,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Etassa nāmarūpassa, jānitvā hetupaccaye;</p><p rend=\"gathalast\">Kaṅkhā tīsu panaddhāsu, vitaritvā ṭhitaṃ pana.",
-    "en": "Having known the causes and conditions for this name-and-form, and having overcome doubt concerning the three periods of time, one is then established.",
-    "pt": "Tendo conhecido as causas e condições deste nome-e-forma, permanece-se tendo superado a dúvida em relação aos três períodos de tempo.",
+    "en": "The [knowledge] that stands, having known the causes and conditions of this name-and-form and having crossed over doubt about the three periods of time,",
+    "pt": "O [conhecimento] que se estabelece tendo conhecido as causas e condições deste nome-e-forma e superado a dúvida quanto aos três períodos de tempo...",
     "es": "Habiendo conocido las causas y condiciones de esta mentalidad y materialidad, uno permanece habiendo superado la duda respecto a los tres periodos de tiempo."
   },
   {
@@ -4738,8 +4738,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Kaṅkhāvitaraṇaṃ nāma, ñāṇaṃ taṃ samudīritaṃ;</p><p rend=\"gathalast\">Taṃ sampādetukāmena, atthakāmena bhikkhunā.",
-    "en": "That knowledge called the Overcoming of Doubt has been declared; it is to be accomplished by the bhikkhu who desires his welfare.",
-    "pt": "Esse conhecimento é chamado de 'superação da dúvida'; por um bhikkhu que deseja realizá-lo, que busca o seu próprio bem...",
+    "en": "is declared to be the knowledge called the overcoming of doubt. By the bhikkhu who wishes to accomplish it and seeks his own welfare,",
+    "pt": "...é declarado o conhecimento chamado 'superação da dúvida'. Por um bhikkhu que deseja realizá-lo e busca o próprio bem...",
     "es": "Aquel conocimiento se denomina «superación de la duda». El monje que desea alcanzarlo y busca su propio beneficio debe proceder así:"
   },
   {
@@ -4756,7 +4756,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Nāmarūpassa ko hetu, konu vā paccayo bhave;</p><p rend=\"gathalast\">Āvajjitvā tamiccevaṃ, rūpakāyassa tāvade.",
-    "en": "What is the cause of name-and-form, and what is its condition? Having reflected thus, one should first consider the material body.",
+    "en": "having adverted thus — 'What is the cause of name-and-form, or what could be its condition?' — first of all, with regard to the material body...",
     "pt": "'Qual é a causa do nome-e-forma, qual seria a sua condição?' Tendo refletido assim, primeiramente em relação ao corpo físico...",
     "es": "«¿Cuál es la causa de la mentalidad y la materialidad, o cuál podría ser su condición?». Reflexionando de esta manera, primero sobre el cuerpo material:"
   },
@@ -4793,7 +4793,7 @@
     "paranum": null,
     "pali": "Iccevamādibāttiṃsa-koṭṭhāsapaccayassa hi;</p><p rend=\"gathalast\">Pariggaṇhati kāyassa, manasā hetupaccaye.",
     "en": "Thus, with the mind, one comprehends the causes and conditions of this body, which is comprised of the thirty-two parts beginning in this way.",
-    "pt": "Assim, em relação às condições das trinta e duas partes corporais, ele compreende mentalmente as causas e condições do corpo.",
+    "pt": "...assim, ele discerne mentalmente as causas e condições do corpo constituído das trinta e duas partes que começam desse modo.",
     "es": "De este modo, respecto a las treinta y dos partes del cuerpo, él discierne mentalmente las causas y condiciones del cuerpo físico."
   },
   {
@@ -4811,7 +4811,7 @@
     "paranum": null,
     "pali": "Avijjā taṇhupādānaṃ, kammaṃ hetu catubbidho;</p><p rend=\"gathalast\">Etassa rūpakāyassa, āhāro paccayo mato.",
     "en": "Ignorance, craving, clinging, and kamma are the fourfold cause. For this material body, nutriment is regarded as the condition.",
-    "pt": "Ignorância, desejo, apego e kamma são as quatro causas; o alimento é considerado a condição para este corpo material.",
+    "pt": "Ignorância, taṇhā, upādāna e kamma são a causa quádrupla; o alimento é considerado a condição deste corpo material.",
     "es": "La ignorancia, el deseo, el apego y el kamma son la causa cuádruple; para este cuerpo material, se considera que el alimento es la condición."
   },
   {
@@ -4847,7 +4847,7 @@
     "paranum": null,
     "pali": "Itime pañca dhammā hi, hetupaccayataṃ gatā;</p><p rend=\"gathalast\">Avijjādayo tayo tattha, mātāva upanissayā.",
     "en": "Indeed, these five things have the nature of cause and condition. Among them, the three beginning with ignorance are a decisive support, like a mother.",
-    "pt": "Assim, estes cinco fatores tornaram-se causas e condições; dentre eles, os três que começam com a ignorância são como uma mãe, servindo de forte apoio.",
+    "pt": "Assim, estes cinco dhammas tornaram-se causa e condição; dentre eles, os três que começam com a ignorância são, como uma mãe, um forte apoio.",
     "es": "Estos cinco factores actúan como causas y condiciones; entre ellos, los tres que comienzan con la ignorancia [ignorancia, deseo y apego] son como una madre, el apoyo básico."
   },
   {
@@ -4972,8 +4972,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Paccuppannepi addhāne, chabbidhā parikittitā;</p><p rend=\"gathalast\">Sabbā cānavasesāva, yogino sā pahiyyati.",
-    "en": "...and the sixfold doubt described concerning the present time—all this is abandoned without remainder by the yogi.",
-    "pt": "E também a dúvida de seis tipos declarada sobre o presente — todas elas, sem exceção, são abandonadas pelo praticante.",
+    "en": "...and the sixfold doubt described concerning the present time—all this is abandoned without remainder by the yogī.",
+    "pt": "E também a dúvida de seis tipos declarada sobre o presente — todas elas, sem exceção, são abandonadas pelo yogī.",
     "es": "Incluso respecto al tiempo presente, las seis clases de duda proclamadas son abandonadas por completo, sin excepción, por el practicante [yogui]."
   },
   {
@@ -5090,7 +5090,7 @@
     "paranum": null,
     "pali": "Hetuphalassa sambandhavaseneva pavattati;</p><p rend=\"gathalast\">Kevalaṃ nāmarūpanti, sammā samanupassati.",
     "en": "It proceeds solely through the connection of cause and effect; one rightly sees that this is merely name-and-form.",
-    "pt": "O ocorre unicamente por meio da relação entre causa e fruto; ele contempla corretamente que existe apenas nome-e-forma.",
+    "pt": "[Tudo] ocorre unicamente pela relação entre causa e fruto; ele contempla corretamente: 'há apenas nome-e-forma'.",
     "es": "Funciona únicamente en virtud de la conexión de causa y efecto; uno ve correctamente que es solo nombre y forma."
   },
   {
@@ -5225,7 +5225,7 @@
     "paranum": null,
     "pali": "Evametaṃ abhiññāya, bhikkhu buddhassa sāvako;</p><p rend=\"gathalast\">Gambhīraṃ nipuṇaṃ suññaṃ, paccayaṃ paṭivijjhati.",
     "en": "Having directly known this, the bhikkhu, a disciple of the Buddha, penetrates the conditionality that is profound, subtle, and empty.",
-    "pt": "Tendo compreendido isso diretamente, o bhikkhu, discípulo do Buddha, penetra na condição profunda, sutil e vazia.",
+    "pt": "Tendo compreendido isso diretamente, o bhikkhu, discípulo do Buda, penetra na condição profunda, sutil e vazia.",
     "es": "Habiendo comprendido esto así, el monje, discípulo del Buddha, penetra en la condición profunda, sutil y vacía."
   },
   {
@@ -5314,8 +5314,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Na hettha devo brahmā vā,</p><p rend=\"gatha2\">Saṃsārassatthi kārako;</p><p rend=\"gatha3\">Suddhadhammā pavattanti,</p><p rend=\"gathalast\">Hetusambhārapaccayā’’ti.",
-    "en": "Here there is no god or Brahmā who is the maker of saṃsāra. Bare phenomena proceed, conditioned by their constituent causes.”",
-    "pt": "Não há aqui deus ou Brahma que seja o criador do saṃsāra; apenas dhammas puros fluem adiante, condicionados por um conjunto de causas.'",
+    "en": "Here there is no deva or Brahmā who is the maker of saṃsāra. Bare phenomena proceed, conditioned by their constituent causes.”",
+    "pt": "Não há aqui deva ou Brahmā que seja o criador do saṃsāra; apenas dhammas puros fluem adiante, condicionados pelo conjunto de causas.'",
     "es": "“Aquí no hay dios ni Brahmā que sea el creador del saṃsāra; solo fluyen puros realidades, condicionados por la combinación de causas”."
   },
   {
@@ -5350,7 +5350,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "<b>Kaṅkhāvitaraṇaṃ</b> nāma, ñāṇaṃ taṃ samudīritaṃ;</p><p rend=\"gathalast\">Dhammaṭṭhiti yathābhūtaṃ, taṃ sammādassanantipi.",
-    "en": "That knowledge is called the Overcoming of Doubt; it is also right seeing, which is knowledge of the stability of phenomena as they really are.",
+    "en": "is declared to be the knowledge called the overcoming of doubt; it is also called 'knowledge of the stability of dhammas', 'knowledge as it really is', and 'right seeing'.",
     "pt": "Esse conhecimento é declarado como a 'superação da dúvida', também chamado de 'estabelecimento dos dhammas', 'conhecimento das coisas como elas são' e 'visão correta'.",
     "es": "...a esto se le llama el conocimiento de la superación de la duda; también se conoce como el conocimiento de la estabilidad de los dhammas, como la realidad tal como es, y como visión correcta."
   },
@@ -5369,7 +5369,7 @@
     "paranum": null,
     "pali": "Iminā pana ñāṇena,</p><p rend=\"gatha2\">Saṃyutto buddhasāsane;</p><p rend=\"gatha3\">Hoti laddhapatiṭṭhova,</p><p rend=\"gathalast\">Sotāpanno hi cūḷako.",
     "en": "One endowed with this knowledge becomes one who has gained a footing in the Buddha's Dispensation; he is indeed a 'lesser stream-enterer.'",
-    "pt": "Aquele que é dotado deste conhecimento no ensinamento do Buddha torna-se verdadeiramente estabelecido, sendo um sotāpanna menor.",
+    "pt": "Aquele que é dotado deste conhecimento no ensinamento do Buda torna-se verdadeiramente estabelecido, sendo um sotāpanna menor.",
     "es": "Quien posee este conocimiento dentro de la enseñanza del Buddha, ha ganado un fundamento firme y es llamado un Pequeño Sotāpanna."
   },
   {
@@ -5440,7 +5440,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Kalāpasammasaneneva,</p><p rend=\"gatha2\">Yogo karaṇiyo siyā;</p><p rend=\"gatha3\">Maggāmagge tu ñāṇaṃ ta-</p><p rend=\"gathalast\">Madhigantuṃ panicchatā.",
-    "en": "The practice should be undertaken by the mere comprehension of groups, by one who wishes to attain that knowledge of the path and not-path.",
+    "en": "By one who wishes to attain that knowledge of path and not-path, the practice should be undertaken by comprehension by groups.",
     "pt": "Por aquele que deseja alcançar o conhecimento do que é o caminho e o que não é o caminho, a prática espiritual (yoga) deve ser realizada por meio da contemplação em grupos (kalāpasammasana).",
     "es": "El practicante que desee alcanzar el conocimiento sobre lo que es y lo que no es el camino, debe realizar el esfuerzo mediante la comprensión de los grupos."
   },
@@ -5459,7 +5459,7 @@
     "paranum": null,
     "pali": "Paccuppannassa dhammassa, nibbatti udayo mato;</p><p rend=\"gathalast\">Vayo vipariṇāmoti, tasseva samudīritā.",
     "en": "Of a present phenomenon, its production is considered its arising; its alteration is spoken of as its passing away.",
-    "pt": "O surgimento de um dhamma presente é considerado o seu 'surgimento' (udaya); a sua alteração é declarada como o seu 'desaparecimento' (vaya).",
+    "pt": "A produção de um dhamma presente é considerada o seu surgimento (udaya); a sua alteração é declarada o seu desaparecimento (vaya).",
     "es": "Se entiende como surgimiento la aparición de un dhamma presente; y se llama cese a su transformación."
   },
   {
@@ -5477,7 +5477,7 @@
     "paranum": null,
     "pali": "Anupassanāpi ñāṇanti, varañāṇena desitaṃ;</p><p rend=\"gathalast\">So panevaṃ pajānāti, yogāvacaramāṇavo.",
     "en": "Contemplation, too, is knowledge, so it is taught by the one with supreme knowledge; but the meditating student understands it thus:",
-    "pt": "A contemplação também é ensinada como conhecimento pelo excelente conhecimento. Assim compreende o jovem praticante (yogāvacara):",
+    "pt": "Também a contemplação é ensinada como conhecimento por Aquele de conhecimento excelente. E assim compreende o jovem yogāvacara:",
     "es": "La contemplación es también conocimiento, según lo enseñado por el Conocimiento Supremo; así comprende el joven practicante de yoga."
   },
   {
@@ -5548,7 +5548,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Udabbayamanakkāramevaṃ saṅkhepato pana;</p><p rend=\"gathalast\">Katvā tasseva ñāṇassa, vibhaṅgassa vasena tu.",
-    "en": "Having thus briefly treated the contemplation of arising and passing away, I will now proceed by way of the analysis of that very knowledge.",
+    "en": "Having thus briefly given attention to rise and fall, then, by way of the detailed analysis of that same knowledge,",
     "pt": "Tendo assim feito brevemente a atenção ao surgimento e desaparecimento, por meio da análise desse mesmo conhecimento...",
     "es": "Habiendo realizado de manera breve tal atención al surgimiento y al cese, entonces, por medio del análisis de ese mismo conocimiento..."
   },
@@ -5566,7 +5566,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "‘‘Avijjāsamudayā rūpasamudayo’’ti hi ādinā;</p><p rend=\"gathalast\">Nayenekekakhandhassa, udayabbayadassane.",
-    "en": "By the method beginning with, 'With the arising of ignorance, there is the arising of form,' one is to see the arising and passing away of each single aggregate.",
+    "en": "by the method beginning 'With the arising of ignorance there is the arising of form', in seeing the rise and fall of each single aggregate,",
     "pt": "Ao ver o surgimento e o desaparecimento de cada agregado pelo método: 'Com o surgimento da ignorância, há o surgimento da forma', e assim por diante.",
     "es": "...viendo el surgimiento y el cese de cada uno de los agregados de la siguiente manera: “Con el surgimiento de la ignorancia, surge la forma”, y así sucesivamente."
   },
@@ -5584,7 +5584,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Dasa dasāti katvāna, vuttā paññāsalakkhaṇā;</p><p rend=\"gathalast\">Tesaṃ pana vasenāpi, dhamme samanupassati.",
-    "en": "Taking them as ten each, fifty characteristics are mentioned; and by means of these, one contemplates the phenomena.",
+    "en": "taking ten for each, fifty characteristics are stated; by way of these too he contemplates dhammas.",
     "pt": "Fazendo dez para cada, são declaradas cinquenta características; por meio delas, ele contempla os dhammas.",
     "es": "Habiendo hecho grupos de diez, se han mencionado cincuenta características; a través de ellas, uno contempla los dhammas."
   },
@@ -5656,8 +5656,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Kadalīsupinālātacakkamāyupamā ime;</p><p rend=\"gathalast\">Asārā pana nissārā, hutvā khāyanti yogino.",
-    "en": "Like a plantain tree, a dream, a firebrand-wheel, and a magical illusion, these appear to the yogi as being essenceless and pithless.",
-    "pt": "Como uma bananeira, um sonho, um tição giratório, uma ilusão, estes aparecem ao praticante como sem essência e sem substância.",
+    "en": "Like a plantain tree, a dream, a firebrand-wheel, and a magical illusion, these appear to the yogī as being essenceless and pithless.",
+    "pt": "Como uma bananeira, um sonho, um tição girado em roda, uma ilusão de mágico, estes aparecem ao yogī como sem essência e sem cerne.",
     "es": "Como un banano, un sueño, un círculo de fuego y una ilusión; así se les aparecen al yogui, carentes de esencia y sin núcleo."
   },
   {
@@ -5674,8 +5674,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Evamettāvatā tena, udayabbayadassanaṃ;</p><p rend=\"gathalast\">Lakkhaṇāni ca paññāsa, paṭivijjha ṭhitaṃ pana.",
-    "en": "Thus, by this much, the vision of arising and passing away and the fifty characteristics have been penetrated and established by him.",
-    "pt": "Assim, tendo penetrado a visão do surgimento e desaparecimento e as cinquenta características, ele permanece...",
+    "en": "Thus by this much, [the knowledge] that stands, having penetrated the seeing of rise and fall and the fifty characteristics...",
+    "pt": "Assim, com isso, [o conhecimento] que se estabelece tendo penetrado a visão do surgimento e desaparecimento e as cinquenta características...",
     "es": "De esta manera, mediante la visión del surgimiento y la desaparición, habiendo penetrado las cincuenta características, el conocimiento se establece."
   },
   {
@@ -5692,8 +5692,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Ñāṇaṃ adhigataṃ hoti, taruṇaṃ paṭhamaṃ pana;</p><p rend=\"gathalast\">Yassa cādhigamā yogī, hotāraddhavipassako.",
-    "en": "At first a tender knowledge is attained, and with its attainment the yogi becomes one who has commenced the practice of insight.",
-    "pt": "O primeiro e terno conhecimento é alcançado, com cuja obtenção o praticante torna-se um iniciante na visão penetrante (āraddhavipassaka).",
+    "en": "...is attained by him as the first, still tender knowledge; with its attainment the yogī becomes one who has begun insight.",
+    "pt": "...é por ele alcançado como o primeiro conhecimento, ainda tenro; com essa obtenção, o yogī torna-se um 'iniciante na visão profunda' (āraddhavipassaka).",
     "es": "El conocimiento alcanzado es primero tierno; mediante su logro, el yogui se convierte en uno que ha iniciado la visión cabal."
   },
   {
@@ -5710,8 +5710,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Vipassanāya hetāya,</p><p rend=\"gatha2\">Karuṇāyātha yogino;</p><p rend=\"gatha3\">Vipassakassa jāyante,</p><p rend=\"gathalast\">Upaklesā dasevime.",
-    "en": "For the yogi, the insight meditator, because of this insight and then because of compassion, these ten imperfections arise.",
-    "pt": "Para o praticante compassivo, enquanto ele desenvolve a visão penetrante, surgem estas dez imperfeições (upakkilesa) da visão penetrante.",
+    "en": "During this insight, while it is still tender, these ten imperfections arise for the yogī who practises insight.",
+    "pt": "Durante esta visão profunda ainda tenra, surgem para o yogī que pratica a visão profunda estas dez imperfeições.",
     "es": "Debido a esta práctica de la visión cabal, para el yogui que la desarrolla, surgen estas diez imperfecciones de la visión cabal."
   },
   {
@@ -5729,7 +5729,7 @@
     "paranum": null,
     "pali": "Obhāso pīti passaddhi, ñāṇaṃ saddhā satī sukhaṃ;</p><p rend=\"gathalast\">Upekkhā vīriyaṃ nikantīti, upaklesā dasevime.",
     "en": "Illumination, rapture, tranquility, knowledge, faith, mindfulness, happiness, equanimity, energy, and delight—these are the ten imperfections.",
-    "pt": "Luz, pīti, tranquilidade, conhecimento, fé, atenção plena, felicidade, equanimidade, energia e apego: estes são as dez imperfeições.",
+    "pt": "Brilho, pīti, tranquilidade, conhecimento, fé, sati, felicidade, equanimidade, energia e apego: estas são as dez imperfeições.",
     "es": "Luz, alegría, tranquilidad, conocimiento, fe, atención, felicidad, ecuanimidad, energía y apego: estas son las diez imperfecciones."
   },
   {
@@ -5747,7 +5747,7 @@
     "paranum": null,
     "pali": "Sampattapaṭivedhassa, sotāpannādinopi ca;</p><p rend=\"gathalast\">Tathā vippaṭipannassa, upaklesā na jāyare.",
     "en": "For one who has attained penetration, such as a stream-enterer and the others, and likewise for one who is practicing wrongly, these imperfections do not arise.",
-    "pt": "Para aquele que alcançou a penetração da verdade, como um que entrou na corrente e outros, e também para aquele que pratica incorretamente, as imperfeições não surgem.",
+    "pt": "Para quem alcançou a penetração, como o sotāpanna e os demais, e também para quem pratica incorretamente, as imperfeições não surgem.",
     "es": "Para aquel que ha logrado la penetración, como un Sotāpanna y otros, o para quien practica erróneamente, estas imperfecciones no surgen."
   },
   {
@@ -5764,7 +5764,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Sammāva paṭipannassa, yuttayogassa bhikkhuno;</p><p rend=\"gathalast\">Sadā vipassakasseva, uppajjanti kirassu te.",
-    "en": "Indeed, they are said to arise only for a monk who is practicing rightly, who is devoted to the practice, and who is always developing insight.",
+    "en": "Indeed, they are said to arise only for a bhikkhu who practises rightly, devoted to the practice, always developing insight.",
     "pt": "Diz-se que elas surgem apenas para o bhikkhu que pratica corretamente, dedicado à meditação, que sempre pratica a meditação de visão profunda.",
     "es": "Surgen, se dice, solo para el monje que practica correctamente, dedicado a la meditación y siempre entregado a la visión cabal."
   },
@@ -5782,7 +5782,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Vipassanāya obhāso, <b>obhāso</b>ti pavuccati;</p><p rend=\"gathalast\">Tasmiṃ pana samuppanne, yogāvacarabhikkhu so.",
-    "en": "The illumination that arises from insight is called 'illumination.' When that has arisen, that meditating monk...",
+    "en": "The illumination of insight is called 'illumination'. When it has arisen, that bhikkhu who practises meditation...",
     "pt": "O brilho da meditação de visão profunda é chamado de 'brilho'. Quando este surge, aquele bhikkhu praticante...",
     "es": "La luz de la visión cabal se llama 'obhāsa'; cuando esta surge, aquel monje dedicado a la meditación..."
   },
@@ -5800,7 +5800,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Maggappatto phalappatto, ahamasmīti gaṇhati;</p><p rend=\"gathalast\">Amaggaṃyeva maggoti, tassevaṃ pana gaṇhato.",
-    "en": "...grasps, 'I have attained the path, I have attained the fruit.' For one who grasps thus, he takes the not-path itself to be the path.",
+    "en": "...grasps: 'I have attained the path, I have attained the fruit'; he takes what is not the path to be the path. And for him who grasps thus,",
     "pt": "...concebe: 'Alcancei o caminho, alcancei o fruto'. Ele toma o que não é o caminho como o caminho; para aquele que assim concebe...",
     "es": "...cree: 'He alcanzado el sendero, he alcanzado el fruto', tomando lo que no es el sendero por el sendero mismo."
   },
@@ -5818,7 +5818,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Evaṃ vipassanāvīthi,</p><p rend=\"gatha2\">Okkantā nāma hoti sā;</p><p rend=\"gatha3\">Obhāsameva so bhikkhu,</p><p rend=\"gathalast\">Assādento nisīdati.",
-    "en": "Thus that course of insight is embarked upon; that monk sits savoring only the illumination.",
+    "en": "the course of insight is said to have been abandoned; that bhikkhu sits relishing the illumination itself.",
     "pt": "Assim, diz-se que o curso da meditação de visão profunda desviou-se do caminho; aquele bhikkhu senta-se apegando-se e desfrutando daquele mesmo brilho.",
     "es": "Así, el curso de la visión cabal se ve interrumpido; ese monje permanece sentado deleitándose solo en la luz."
   },
@@ -5854,8 +5854,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Vipassanāya passaddhi, <b>passaddhī</b>ti pavuccati;</p><p rend=\"gathalast\">Yogino kāyacittāni, passaddhāneva honti hi.",
-    "en": "Tranquility from insight is called 'tranquility,' for the yogi's body and mind indeed become tranquil.",
-    "pt": "A tranquilidade da meditação de visão profunda é chamada de 'tranquilidade'. Pois o corpo e o citta do meditador tornam-se verdadeiramente tranquilos.",
+    "en": "Tranquility from insight is called 'tranquility,' for the yogī's body and mind indeed become tranquil.",
+    "pt": "A tranquilidade da visão profunda é chamada de 'tranquilidade'. Pois o corpo e o citta do yogī tornam-se de fato tranquilos.",
     "es": "La tranquilidad de la visión cabal se llama 'passaddhi'; ciertamente, el cuerpo y la mente del yogui se vuelven tranquilos."
   },
   {
@@ -5872,8 +5872,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Lahūni ca mudūneva, kammaññāneva honti hi;</p><p rend=\"gathalast\">Passaddhādīhi so bhikkhu, anuggahitamānaso.",
-    "en": "For they become light, pliant, and wieldy. That monk has his mind supported by tranquility and the other states.",
-    "pt": "Eles se tornam leves, maleáveis e adaptáveis. Com a mente sustentada por essa tranquilidade e outros fatores, aquele bhikkhu...",
+    "en": "For they become light, pliant and wieldy. With his mind supported by tranquillity and the other states, that bhikkhu...",
+    "pt": "Eles se tornam leves, maleáveis e adaptáveis. Com o citta amparado pela tranquilidade e pelos demais [fatores], aquele bhikkhu...",
     "es": "Se vuelven ligeros, suaves y maleables; con la mente favorecida por la tranquilidad y los demás factores, ese monje..."
   },
   {
@@ -5890,7 +5890,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Amānusiṃ ratiṃ nāma,</p><p rend=\"gatha2\">Anubhoti anuttaraṃ;</p><p rend=\"gatha3\">Yaṃ sandhāya ca gāthāyo,</p><p rend=\"gathalast\">Bhāsitā hi mahesinā.",
-    "en": "He experiences an unsurpassed, non-human delight, concerning which verses were indeed spoken by the Great Seer.",
+    "en": "...experiences a non-human, unsurpassed delight, with reference to which these verses were spoken by the Great Seer:",
     "pt": "...experimenta um deleite sobre-humano e insuperável, referindo-se ao qual estas estrofes foram proferidas pelo Grande Sábio:",
     "es": "...experimenta un deleite sobrehumano e insuperable; refiriéndose a lo cual, estas estrofas fueron pronunciadas por el Gran Sabio."
   },
@@ -5908,7 +5908,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "‘‘Suññāgāraṃ paviṭṭhassa, santacittassa bhikkhuno;</p><p rend=\"gathalast\">Amānusī rati hoti, sammā dhammaṃ vipassato.",
-    "en": "For the monk who has entered an empty abode, whose mind is peaceful, there is a delight beyond the human as he rightly sees the Dhamma with insight.",
+    "en": "‘For the bhikkhu who has entered an empty dwelling, whose mind is peaceful, there is a delight beyond the human as he rightly sees the Dhamma with insight.",
     "pt": "'Para o bhikkhu de citta pacífico que entrou em uma cabana vazia, que contempla corretamente o Dhamma com visão profunda, há um deleite sobre-humano.",
     "es": "'Para el monje que ha entrado en una morada vacía, con la mente en calma, hay un deleite sobrehumano al ver correctamente el Dhamma'."
   },
@@ -5927,7 +5927,7 @@
     "paranum": null,
     "pali": "‘‘Yato yato sammasati, khandhānaṃ udayabbayaṃ;</p><p rend=\"gathalast\">Labhatī pītipāmojjaṃ, amataṃ taṃ vijānata’’nti.",
     "en": "Whenever one comprehends the arising and passing away of the aggregates, one obtains rapture and joy. That is the deathless for those who understand.",
-    "pt": "Sempre que ele contempla o surgimento e o desaparecimento dos agregados, ele obtém êxtase e alegria. Para os que compreendem, isso é o Imortal.'",
+    "pt": "Sempre que ele contempla o surgimento e o desaparecimento dos agregados, obtém pīti e alegria; para os que compreendem, isso é o Imortal.'",
     "es": "'Siempre que contempla el surgimiento y la desaparición de los agregados, obtiene alegría y gozo; eso es lo Inmortal para quienes lo comprenden'."
   },
   {
@@ -5944,8 +5944,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "<b>Ñāṇādayo</b> upaklesā, ñeyyā vuttanayenidha;</p><p rend=\"gathalast\">Ete dasa upaklesā, vajjanīyāva yoginā.",
-    "en": "The imperfections beginning with knowledge are to be understood here in the manner described. These ten imperfections are certainly to be avoided by the yogi.",
-    "pt": "As imperfeições que começam com o conhecimento devem ser compreendidas aqui da maneira descrita. Essas dez imperfeições devem ser evitadas pelo meditador.",
+    "en": "The imperfections beginning with knowledge are to be understood here in the manner described. These ten imperfections are certainly to be avoided by the yogī.",
+    "pt": "As imperfeições que começam com o conhecimento devem ser compreendidas aqui da maneira descrita. Essas dez imperfeições devem ser evitadas pelo yogī.",
     "es": "El conocimiento y las demás imperfecciones deben conocerse según el modo mencionado; estas diez imperfecciones deben ser evitadas por el yogui."
   },
   {
@@ -5980,8 +5980,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Taṃ tamāvajjamānassa, bhāvanā parihāyati;</p><p rend=\"gathalast\">Asatte sattasaññī ca, hoti appassuto naro.",
-    "en": "For one who adverts to these things, his meditation practice declines; and perceiving a self in what is not a self, the person becomes one of little learning.",
-    "pt": "Para quem reflete repetidamente sobre isso, o desenvolvimento da meditação declina; e o homem de pouco aprendizado percebe um ser onde não há ser.",
+    "en": "For one who adverts to each of these, his development declines; and the man of little learning perceives a being where there is no being.",
+    "pt": "Para quem adverte a cada um deles, o desenvolvimento declina; e o homem de pouco aprendizado percebe um ser onde não há ser.",
     "es": "Para quien se entrega a ellas, la meditación declina; el hombre de poco conocimiento percibe un ser en lo que no es un ser."
   },
   {
@@ -6016,8 +6016,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Vavatthapeti maggañca, amaggañceva cetasā;</p><p rend=\"gathalast\">Tassa cevaṃ ayaṃ maggo, nāyaṃ maggoti yogino.",
-    "en": "With his mind he defines the path and the not-path. For that yogi, the thought arises: 'This is the path; this is not the path.'",
-    "pt": "...define mentalmente o caminho e o que não é o caminho. Para esse meditador que compreende: 'Este é o caminho, este não é o caminho'...",
+    "en": "With his mind he defines the path and the not-path. And for that yogī, [knowing] 'this is the path, this is not the path',",
+    "pt": "...define com o citta o caminho e o que não é o caminho. E para esse yogī, [que sabe] 'este é o caminho, este não é o caminho'...",
     "es": "Determina con su mente el sendero y lo que no es el sendero; para el yogui: 'este es el sendero, este no es el sendero'."
   },
   {
@@ -6034,8 +6034,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Maggāmaggañca viññāya, ṭhitañāṇamidaṃ pana;</p><p rend=\"gathalast\"><b>Maggāmaggesuñāṇa</b>nti, bhūriñāṇena desitaṃ.",
-    "en": "Having known the path and the not-path, this established knowledge is taught by the one of vast wisdom as 'the knowledge of the path and not-path.'",
-    "pt": "...este conhecimento estabelecido, tendo discernido o caminho e o que não é o caminho, é ensinado por Aquele de Ampla Sabedoria como 'o conhecimento do que é o caminho e do que não é o caminho'.",
+    "en": "this knowledge, established by having discerned the path and the not-path, is taught by the One of vast knowledge as 'the knowledge of path and not-path'.",
+    "pt": "...este conhecimento estabelecido, tendo discernido o caminho e o que não é o caminho, é ensinado por Aquele de Amplo Conhecimento como 'o conhecimento do que é o caminho e do que não é o caminho'.",
     "es": "Este conocimiento establecido tras discernir el sendero y lo que no es el sendero, ha sido enseñado como 'Conocimiento de lo que es el sendero y lo que no es el sendero' por Aquel de Vasta Sabiduría."
   },
   {
@@ -6053,7 +6053,7 @@
     "paranum": null,
     "pali": "Maggāmaggañāṇadassanesu kovidā,</p><p rend=\"gatha2\">Sārāsāravedino samāhitāhitā;</p><p rend=\"gatha3\">Maggāmaggañāṇadassananti taṃ idaṃ,</p><p rend=\"gathalast\">Buddhā buddhasāvakā vadanti vādino.",
     "en": "Skilled in the knowledge and vision of the path and not-path, knowing the essential from the unessential, composed and discerning of the beneficial and the harmful, the Buddhas and the disciples of the Buddhas, the great expounders, call this 'the knowledge and vision of the path and not-path'.",
-    "pt": "Peritos no conhecimento e visão do que é o caminho e do que não é o caminho, conhecedores do essencial e do inessencial, concentrados e firmes, os Budas e os discípulos dos Budas, os mestres, chamam isso de 'purificação pelo conhecimento e visão do que é o caminho e do que não é o caminho'.",
+    "pt": "Peritos no conhecimento e visão do que é o caminho e do que não é o caminho, conhecedores do essencial e do inessencial, concentrados e firmes, os Budas e os discípulos dos Budas, os mestres, chamam isso de 'conhecimento e visão do que é o caminho e do que não é o caminho'.",
     "es": "Expertos en el conocimiento y la visión de lo que es y no es el sendero, conocedores de lo esencial y lo no esencial, concentrados; a esto los Budas y sus discípulos lo llaman 'Purificación por el conocimiento y la visión de lo que es el sendero y lo que no es el sendero'."
   },
   {
@@ -6106,7 +6106,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Aṭṭhañāṇavaseneva, sikhāpakkā vipassanā;</p><p rend=\"gathalast\">Navamaṃ <b>paṭipadāñāṇa-dassana</b>nti pavuccati.",
-    "en": "By the power of the eight knowledges, insight reaches its peak; the ninth is called the knowledge and vision of the way of practice.",
+    "en": "Insight brought to its peak by way of the eight knowledges is called, with the ninth, the knowledge and vision of the way.",
     "pt": "A meditação de visão profunda que atingiu o seu ápice por meio de oito conhecimentos é chamada, junto com o nono, de 'conhecimento e visão do caminho da prática'.",
     "es": "A través de ocho conocimientos, la visión cabal (vipassanā) alcanza su cima; el noveno se denomina conocimiento y visión del camino."
   },
@@ -6124,8 +6124,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Aṭṭha ñāṇāni nāmettha, veditabbāni viññunā;</p><p rend=\"gathalast\">Upaklesavinimuttaṃ, ñāṇaṃ suvisadaṃ pana.",
-    "en": "Here, eight knowledges are to be understood by the wise; but the knowledge freed from the imperfections is exceedingly clear.",
-    "pt": "Aqui, os oito conhecimentos devem ser compreendidos pelo sábio; trata-se de um conhecimento livre de imperfeições e extremamente claro.",
+    "en": "Here the eight knowledges should be understood by the wise [as follows]: the very clear knowledge, freed from the imperfections,",
+    "pt": "Aqui, os oito conhecimentos devem ser compreendidos pelo sábio [a saber]: o conhecimento livre das imperfeições e muito claro",
     "es": "El sabio debe conocer aquí ocho conocimientos; se trata de un conocimiento muy claro y libre de las imperfecciones de la visión cabal."
   },
   {
@@ -6142,8 +6142,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Udayabbaye ca bhaṅge ca, bhaye ādīnave tathā;</p><p rend=\"gathalast\">Nibbidāpassanāñāṇaṃ, ñāṇaṃ muccitukamyatā.",
-    "en": "The knowledges of arising and passing away, of dissolution, of fearfulness, and of danger; the knowledge of disenchantment, and the knowledge of desire for deliverance.",
-    "pt": "O conhecimento do surgimento e desaparecimento, da dissolução, do temível, do perigo, o conhecimento da contemplação do desencanto e o conhecimento do desejo de libertação;",
+    "en": "of rise and fall; those of dissolution, of fearfulness and of danger; the knowledge of contemplation of disenchantment, and the knowledge of desire for deliverance;",
+    "pt": "do surgimento e desaparecimento; o da dissolução, o do temível, o do perigo; o conhecimento da contemplação do desencanto e o conhecimento do desejo de libertação;",
     "es": "El conocimiento del surgimiento y cese, el de la disolución, el del temor, el del peligro, el del desencanto y el conocimiento del deseo de liberación."
   },
   {
@@ -6232,8 +6232,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Aniccaṃ dukkhamanattāti, saṅkhāre anupassato;</p><p rend=\"gathalast\">Aṭṭhannaṃ pana ñāṇānaṃ, vasena pana yogino.",
-    "en": "contemplating formations as impermanent, suffering, and non-self, for that yogi, by the power of the eight knowledges,",
-    "pt": "contemplando as formações como impermanentes, insatisfatórias e impessoais, por meio desses oito conhecimentos do meditador,",
+    "en": "contemplating formations as impermanent, suffering, and non-self, for that yogī, by the power of the eight knowledges,",
+    "pt": "contemplando as formações como impermanentes, dukkha e não-eu, para o yogī, por meio desses oito conhecimentos,",
     "es": "contemplando las formaciones como impermanentes, sufridas e impersonales, mediante estos ocho conocimientos del yogui,"
   },
   {
@@ -6268,8 +6268,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Saṅkhārupekkhāñāṇaṃ taṃ, āsevantassa yogino;</p><p rend=\"gathalast\">Idāni tassa maggo ca, samuppajjissatīti hi.",
-    "en": "For the yogi who cultivates that knowledge of equanimity towards formations, now indeed the path will arise for him.",
-    "pt": "Para o meditador que cultiva esse conhecimento de equanimidade em relação às formações, agora o caminho surgirá para ele.",
+    "en": "For the yogī who cultivates that knowledge of equanimity towards formations, now indeed the path will arise for him.",
+    "pt": "Para o yogī que cultiva esse conhecimento de equanimidade em relação às formações, agora o caminho surgirá para ele.",
     "es": "Para el yogui que cultiva ese conocimiento de la ecuanimidad hacia las formaciones, ahora el camino surgirá para él."
   },
   {
@@ -6286,8 +6286,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Saṅkhārupekkhā saṅkhāre, aniccā dukkhāti vā tathā;</p><p rend=\"gathalast\">Sammasitvā bhavaṅgaṃ tu, puna votarateva sā.",
-    "en": "Having comprehended formations as impermanent or suffering, the knowledge of equanimity towards formations then descends into the life-continuum.",
-    "pt": "Tendo compreendido as formações como impermanentes ou insatisfatórias, a equanimidade em relação às formações desce novamente ao fluxo do shavaṅga (bhavaṅga).",
+    "en": "Having comprehended formations as impermanent or suffering, equanimity about formations again descends into the life-continuum.",
+    "pt": "Tendo compreendido as formações como impermanentes ou dukkha, a equanimidade em relação às formações desce novamente ao bhavaṅga.",
     "es": "Habiendo examinado las formaciones mediante la ecuanimidad hacia ellas como impermanentes o sufridas, la mente desciende de nuevo al continuo vital (bhavaṅga)."
   },
   {
@@ -6305,7 +6305,7 @@
     "paranum": null,
     "pali": "Bhavaṅgānantaraṃ saṅkhāru-pekkhāgatanayena tu;</p><p rend=\"gathalast\">Aniccādivaseneva, saṅkhāre pana gocaraṃ.",
     "en": "Immediately after the life-continuum, in the same way as the knowledge of equanimity towards formations, taking formations as its object by way of impermanence, etc.,",
-    "pt": "Imediatamente após o shavaṅga, de acordo com o método da equanimidade em relação às formações, tomando as formações como objeto por meio da impermanência e assim por diante,",
+    "pt": "Imediatamente após o bhavaṅga, do modo como ocorre a equanimidade em relação às formações, tomando as formações como objeto por meio da impermanência e assim por diante,",
     "es": "Inmediatamente después del continuo vital, siguiendo el método de la ecuanimidad hacia las formaciones, se toman las formaciones como objeto a través de la impermanencia y demás."
   },
   {
@@ -6323,7 +6323,7 @@
     "paranum": null,
     "pali": "Kurumānaṃ manodvāre, jāyatāvajjanaṃ tato;</p><p rend=\"gathalast\">Bhavaṅgāvaṭṭanaṃ katvā, jātassānantaraṃ pana.",
     "en": "then mind-door adverting arises, arresting the life-continuum. Immediately after that has arisen,",
-    "pt": "fazendo delas o objeto na porta do manas, surge então o processo de advertência; após a interrupção do shavaṅga, imediatamente após o que surgiu,",
+    "pt": "fazendo delas o objeto na porta da mente, surge então a advertência, que faz o bhavaṅga se voltar; e imediatamente após ela ter surgido,",
     "es": "Habiendo realizado el giro del continuo vital, surge entonces la advertencia en la puerta de la mente, e inmediatamente después de su surgimiento,"
   },
   {
@@ -6359,7 +6359,7 @@
     "paranum": null,
     "pali": "Tadanantaramevaññaṃ, saṅkhārārammaṇaṃ puna;</p><p rend=\"gathalast\">Dutiyaṃ javanaṃ hoti, <b>upacāra</b>nti taṃ mataṃ.",
     "en": "Immediately after that, a second impulsion occurs, again with formations as its object; that is considered 'access'.",
-    "pt": "Imediatamente após essa, surge uma segunda impulsão com as formações como objeto; esta é conhecida como 'acesso' (upacāra).",
+    "pt": "Imediatamente após esse, surge de novo um outro, a segunda impulsão, com as formações como objeto; este é conhecido como 'acesso' (upacāra).",
     "es": "Inmediatamente después surge otro segundo impulso con el mismo objeto de las formaciones; a este se le conoce como 'acceso' (upacāra)."
   },
   {
@@ -6377,7 +6377,7 @@
     "paranum": null,
     "pali": "Tadanantaraṃ taṃ hoti, tathā saṅkhāragocaraṃ;</p><p rend=\"gathalast\">Tatiyaṃ javanacittaṃ, <b>anuloma</b>nti saññitaṃ.",
     "en": "Immediately after that, the third impulsion-consciousness occurs, likewise with formations as its object; it is designated 'conformity'.",
-    "pt": "Imediatamente após essa, surge o terceiro citta de impulsão, tendo igualmente as formações como objeto, designada como 'conformidade' (anuloma).",
+    "pt": "Imediatamente após esse, surge o terceiro citta de impulsão, tendo igualmente as formações como objeto, designado como 'conformidade' (anuloma).",
     "es": "Inmediatamente después de aquel, surge el tercer momento de consciencia impulsiva con el mismo objeto de las formaciones, designado como 'conformidad' (anuloma)."
   },
   {
@@ -6413,7 +6413,7 @@
     "paranum": null,
     "pali": "Teneva taṃ hi saccānulomañāṇaṃ pavuccati;</p><p rend=\"gathalast\">Idaṃ hi pana saccānu-lomañāṇaṃ mahesinā.",
     "en": "for that very reason it is called knowledge conforming to the truths. This knowledge conforming to the truths has been spoken of by the Great Seer",
-    "pt": "por isso mesmo ela é chamada de 'conhecimento de conformidade com a verdade'. Pois este conhecimento de conformidade com a verdade foi declarado pelo Grande Sábio",
+    "pt": "por isso mesmo ele é chamado de 'conhecimento de conformidade com a verdade'. Pois este conhecimento de conformidade com a verdade foi declarado pelo Grande Sábio",
     "es": "Por esta razón, se denomina conocimiento de conformidad con la verdad; este conocimiento de conformidad con la verdad fue declarado por el Gran Sabio (Buda)."
   },
   {
@@ -6520,7 +6520,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Ito paraṃ tu bhikkhussa, hoti gotrabhumānasaṃ;</p><p rend=\"gathalast\">Āvajjaniyaṭhānattā, maggacittassa taṃ pana.",
-    "en": "Hereafter, for the bhikkhu, the change-of-lineage consciousness occurs. It is the occasion for adverting to the path-consciousness.",
+    "en": "From here on, for the bhikkhu, the change-of-lineage citta arises. Because it stands in the place of adverting for the path citta,",
     "pt": "Depois disso, porém, surge para o bhikkhu o citta de mudança de linhagem (gotrabhu). Por estar na posição de advertência para o citta do caminho,",
     "es": "Después de esto, surge para el monje la mente de cambio de linaje (gotrabhu); esta ocupa el lugar de advertencia para la mente del camino."
   },
@@ -6538,8 +6538,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Na cappaṭipadāñāṇa-dassanaṃ vā tatheva ca;</p><p rend=\"gathalast\">Ñāṇadassanasuddhiṃ vā, bhajate na kudācanaṃ.",
-    "en": "It is neither the knowledge and vision of the way of practice, nor does it ever partake of the purification by knowledge and vision.",
-    "pt": "ela nunca pertence ao conhecimento e visão do caminho da prática, nem tampouco à purificação pelo conhecimento e visão.",
+    "en": "it never belongs either to the knowledge and vision of the way, or to the purification by knowledge and vision.",
+    "pt": "ele nunca pertence ao conhecimento e visão do caminho da prática, nem tampouco à purificação pelo conhecimento e visão.",
     "es": "Nunca pertenece a la purificación por el conocimiento y la visión del camino, ni tampoco a la purificación por el conocimiento y la visión."
   },
   {
@@ -6574,7 +6574,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Pothujjanikagottaṃ vā, abhibhuyya pavattito;</p><p rend=\"gathalast\">Gottaṃ vuccati nibbānaṃ, tato bhavati gotrabhu.",
-    "en": "Because it occurs having overcome the lineage of the worldling, and because Nibbāna is called the noble lineage, it is therefore 'change-of-lineage'.",
+    "en": "Because it occurs having overcome the worldling's lineage — and Nibbāna is called the 'lineage' — it is therefore change-of-lineage.",
     "pt": "Tendo surgido ao superar a linhagem dos mundanos, a 'linhagem' (para a qual se muda) é chamada de Nibbāna; por isso, ela é chamada de 'mudança de linhagem' (gotrabhu).",
     "es": "Habiendo trascendido el linaje de los mundanos (puthujjana), se dirige a lo que se llama el linaje del Nibbāna, por eso se denomina cambio de linaje."
   },
@@ -6628,8 +6628,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Anulomāvasānañhi, sūraṃ tikkhaṃ vipassanaṃ;</p><p rend=\"gathalast\">Uppādentena taṃ sabbaṃ, katameva ca yoginā.",
-    "en": "For by the yogi producing keen and sharp insight at the conclusion of conformity, all that has indeed been done.",
-    "pt": "Pois, ao produzir uma meditação de visão profunda heroica e afiada que culmina na conformidade, tudo isso já foi realizado pelo meditador.",
+    "en": "For by the yogī producing the keen, sharp insight that ends in conformity, all that has indeed been done.",
+    "pt": "Pois, ao produzir a visão profunda vigorosa e afiada que culmina na conformidade, tudo isso já foi realizado pelo yogī.",
     "es": "Al producir esa visión cabal, heroica y aguda que culmina en la conformidad, todo aquello ha sido ciertamente realizado por el yogui."
   },
   {
@@ -6664,8 +6664,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Gocaraṃ kurumānaṃ taṃ, nibbānārammaṇe pana;</p><p rend=\"gathalast\">Paṭhamāvajjanañceva, paṭhamābhogatāpi ca.",
-    "en": "is taken as its object. With Nibbāna as its object, it is the first adverting and the first turning towards it.",
-    "pt": "tornando-se o seu objeto — tendo o Nibbāna como objeto —, ocorre a primeira advertência e a primeira inclinação mental.",
+    "en": "making that its range; being, with regard to Nibbāna as object, the first adverting and the first turning towards it,",
+    "pt": "...tomando-o como seu domínio; sendo, quanto ao objeto Nibbāna, a primeira advertência e a primeira inclinação,",
     "es": "Haciendo de eso su dominio, con el Nibbana como objeto, ocurre tanto la primera advertencia como la primera atención."
   },
   {
@@ -6683,7 +6683,7 @@
     "paranum": null,
     "pali": "Maggassānantarādīhi, paccayehi panacchahi;</p><p rend=\"gathalast\">Tassa paccayabhāvañca, sādhayantaṃ tato pana.",
     "en": "And then, accomplishing its function as a condition for the path by the six conditions beginning with proximity,",
-    "pt": "Por meio de seis condições, tais como a proximidade imediata com o caminho, estabelecendo a sua condição de causa, então,",
+    "pt": "e cumprindo então a sua função de condição para o caminho por meio das seis condições, como a de proximidade e as demais,",
     "es": "Mediante las seis condiciones, empezando por la de proximidad para el sendero, estableciendo entonces su condición de factor."
   },
   {
@@ -6719,7 +6719,7 @@
     "paranum": null,
     "pali": "Ekenāvajjaneneva, ekissāyeva vīthiyā;</p><p rend=\"gathalast\">Nānārammaṇatā cānu-lomagotrabhucetasaṃ.",
     "en": "Within a single cognitive process with a single adverting, there is a difference of object for the conformity and change-of-lineage consciousnesses.",
-    "pt": "Por meio de uma única advertência, em um único processo cognitivo, ocorre uma diversidade de objetos entre as mentes de conformidade e de mudança de linhagem.",
+    "pt": "Por meio de uma única advertência, em um único processo, há diversidade de objetos entre os cittas de conformidade e de mudança de linhagem.",
     "es": "Con una sola advertencia y en un solo proceso cognitivo, hay diversidad de objetos para las conciencias de conformidad y de cambio de linaje."
   },
   {
@@ -6736,8 +6736,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Ṭhatvā āvajjanaṭṭhāne, tamanāvajjanampi ca;</p><p rend=\"gathalast\">Maggassa pana taṃ saññaṃ, datvā viya nirujjhati.",
-    "en": "Standing in the place of adverting, though not adverting to it, it ceases as if giving a signal to the path.",
-    "pt": "Permanecendo no lugar da advertência, embora não seja ele próprio a advertência, tendo dado, por assim dizer, essa saññā ao caminho, ele cessa.",
+    "en": "Standing in the place of adverting, though it is not itself an adverting, it ceases as if giving that signal to the path.",
+    "pt": "Permanecendo no lugar da advertência, embora não seja ele próprio advertência, como que dando esse sinal (saññā) ao caminho, ele cessa.",
     "es": "Permaneciendo en la función de advertencia, aun sin advertir de nuevo, cesa como si entregara esa señal al sendero."
   },
   {
@@ -6772,8 +6772,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Kadācipi anibbiddhapubbaṃ maggo panesa hi;</p><p rend=\"gathalast\">Lobhaṃ dosañca mohañca, viddhaṃsantova jāyati.",
-    "en": "For this path, which has never before been penetrated, arises while destroying greed, hatred, and delusion.",
-    "pt": "Pois este caminho, que nunca antes havia penetrado a verdade, surge destruindo a cobiça, a aversão e a ilusão.",
+    "en": "For this path arises destroying greed, hatred and delusion, which were never pierced before.",
+    "pt": "Pois este caminho surge destruindo a cobiça, o ódio e a ilusão, nunca antes penetrados.",
     "es": "Este sendero, que nunca antes había penetrado, surge destruyendo ciertamente la codicia, el odio y el engaño."
   },
   {
@@ -6791,7 +6791,7 @@
     "paranum": null,
     "pali": "Na kevalamayaṃ maggo, dosanāsanameva ca;</p><p rend=\"gathalast\">Karoti atha khopāyadvārānipi pidheti ca.",
     "en": "This path not only brings about the destruction of defilements, but it also closes the doors to the planes of misery.",
-    "pt": "Este caminho não apenas realiza a destruição das impurezas, mas também fecha as portas dos dhammas de sofrimento.",
+    "pt": "Este caminho não apenas realiza a destruição dos defeitos, mas também fecha as portas dos estados de privação (apāya).",
     "es": "Este sendero no solo realiza la destrucción de las faltas, sino que además cierra las puertas de los estados de privación."
   },
   {
@@ -6844,8 +6844,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Buddhassorasaputtattaṃ, upaneti nayaṃ pana;</p><p rend=\"gathalast\">Ānisaṃse anekepi, pavattayati yogino.",
-    "en": "This guide leads one to the state of being a true-born son of the Buddha and produces numerous benefits for the yogi.",
-    "pt": "Este método conduz ao estado de filho legítimo do Buda, e produz muitos benefícios para o praticante.",
+    "en": "It leads to the state of a true-born son of the Buddha and produces numerous benefits for the yogī.",
+    "pt": "Ele conduz ao estado de filho legítimo do Buda e produz muitos benefícios para o yogī.",
     "es": "Conduce a la condición de hijo legítimo del Buddha y otorga muchos beneficios al yogui."
   },
   {
@@ -6890,7 +6890,7 @@
     "paranum": null,
     "pali": "Tassevānantaraṃ tassa, vipākā dvepi tīṇi vā;</p><p rend=\"gathalast\">Phalacittāni jāyante, na jāyante tato paraṃ.",
     "en": "Immediately after it, as its result, two or three fruition-consciousnesses arise; no more than that arise.",
-    "pt": "Imediatamente após ele, surgem duas ou três cittas de fruição como seus resultantes, e nenhuma outra surge depois disso.",
+    "pt": "Imediatamente após ele, surgem dois ou três cittas de fruição como seus resultantes, e nenhum outro surge depois disso.",
     "es": "Inmediatamente después de aquel, surgen dos o tres conciencias de fruto como sus resultados, y después de eso no surgen más."
   },
   {
@@ -6908,7 +6908,7 @@
     "paranum": null,
     "pali": "Keci ekañca dve tīṇi, cattārīti vadanti tu;</p><p rend=\"gathalast\">Na panetaṃ gahetabbaṃ, ajānitvā vadanti te.",
     "en": "Some say one, two, three, or four; but this should not be accepted, for they speak without knowing.",
-    "pt": "Alguns dizem: 'uma, duas, três ou quatro'; mas isso não deve ser aceito, pois eles dizem isso por ignorância.",
+    "pt": "Alguns dizem: 'um, dois, três ou quatro'; mas isso não deve ser aceito, pois eles o dizem sem saber.",
     "es": "Algunos dicen que surgen una, dos, tres o cuatro; sin embargo, esto no debe ser aceptado, pues hablan sin conocimiento."
   },
   {
@@ -6944,7 +6944,7 @@
     "paranum": null,
     "pali": "Catutthaṃ maggacittaṃ tu,</p><p rend=\"gatha2\">Tasmā tīṇi phalāni hi;</p><p rend=\"gatha3\">Anulomā tayo honti,</p><p rend=\"gathalast\">Catutthaṃ hoti gotrabhu.",
     "en": "When the path-consciousness is the fourth, there are three fruitions. When there are three conformity moments, the fourth is change-of-lineage.",
-    "pt": "O quarto é o citta do caminho, e por isso há três fruições. Caso contrário, há três conformidades, e o quarto é a mudança de linhagem.",
+    "pt": "[Se] o citta do caminho é o quarto, há então três fruições; [se] há três conformidades, o quarto é a mudança de linhagem,",
     "es": "Pero la conciencia del sendero es la cuarta. Por lo tanto, hay tres frutos; si hay tres momentos de conformidad, el cuarto es el cambio de linaje."
   },
   {
@@ -6962,7 +6962,7 @@
     "paranum": null,
     "pali": "Pañcamaṃ maggacittañca, phalāni dve tato pana;</p><p rend=\"gathalast\">Sattacittaparamāva, ekāvajjanavīthi hi.",
     "en": "And when the path-consciousness is the fifth, there are two fruitions; for a cognitive process with a single adverting has a maximum of seven javana-consciousnesses.",
-    "pt": "E o quinto é o citta do caminho, e depois disso há duas fruições. O processo cognitivo de uma única advertência tem, no máximo, sete momentos mentais.",
+    "pt": "e o quinto é o citta do caminho, e depois dele há duas fruições; pois o processo de uma única advertência tem no máximo sete cittas [de impulsão].",
     "es": "Y la quinta es la conciencia del sendero, seguida por dos frutos; el proceso cognitivo de una sola advertencia tiene un máximo de siete conciencias."
   },
   {
@@ -6980,7 +6980,7 @@
     "paranum": null,
     "pali": "Ettāvatā paneso hi, <b>sotāpanno</b>ti vuccati;</p><p rend=\"gathalast\">Phalassa pariyosāne, bhavaṅgottaraṇaṃ siyā.",
     "en": "By this much, indeed, he is called a stream-enterer. At the end of the fruition, there is a descent into the life-continuum.",
-    "pt": "Por essa razão, ele é chamado de 'aquele que entrou na corrente' (sotāpanna). Ao término da fruição, ocorre a descida para o fluxo do ser (bhavaṅga).",
+    "pt": "Com isso, ele é chamado de sotāpanna. Ao término da fruição, ocorre a descida ao bhavaṅga.",
     "es": "Por este hecho, a este se le llama \"el que ha entrado en la corriente\" (sotāpanna); al finalizar el fruto, ocurre la inmersión en el flujo del ser (bhavaṅga)."
   },
   {
@@ -6998,7 +6998,7 @@
     "paranum": null,
     "pali": "Tato bhavaṅgaṃ chinditvā, maggapekkhanahetukaṃ;</p><p rend=\"gathalast\">Uppajjati manodvāre, āvajjanamano pana.",
     "en": "Then, having arrested the life-continuum, the mind-door adverting consciousness arises for the purpose of reviewing the path.",
-    "pt": "Então, interrompendo o fluxo do ser (bhavaṅga), com o propósito de revisar o caminho, surge no portal da mente a mente de advertência.",
+    "pt": "Então, interrompendo o bhavaṅga, com o propósito de revisar o caminho, surge na porta da mente o citta de advertência.",
     "es": "Luego, habiendo interrumpido el bhavaṅga con el propósito de revisar el sendero, surge en la puerta de la mente la conciencia de advertencia."
   },
   {
@@ -7016,7 +7016,7 @@
     "paranum": null,
     "pali": "Tasmiṃ niruddhe maggassa, paccavekkhaṇasaññitā;</p><p rend=\"gathalast\">Javanāni hi jāyante, satteva paṭipāṭiyā.",
     "en": "When that has ceased, seven impulsions designated 'reviewing of the path' arise in sequence.",
-    "pt": "Cessada esta, surgem sucessivamente sete momentos de impulsão (javanas) conhecidos como a revisão do caminho.",
+    "pt": "Cessado este, surgem em sequência sete impulsões, designadas como a revisão do caminho.",
     "es": "Al cesar esta, surgen sucesivamente siete momentos de impulsión (javana) conocidos como la revisión del sendero."
   },
   {
@@ -7052,7 +7052,7 @@
     "paranum": null,
     "pali": "Maggo phalaṃ pahīnā ca, kilesā avasiṭṭhakā;</p><p rend=\"gathalast\">Nibbānañceti pañcete, paccavekkhaṇabhūmiyo.",
     "en": "The path, the fruition, the abandoned defilements, the remaining defilements, and Nibbāna—these five are the grounds for reviewing.",
-    "pt": "O caminho, a fruição, as impurezas abandonadas, as impurezas restantes e o Nibbāna: estes cinco são os campos da revisão.",
+    "pt": "O caminho, a fruição, as kilesas abandonadas, as kilesas restantes e o Nibbāna: estes cinco são os campos da revisão.",
     "es": "El sendero, el fruto, las impurezas abandonadas, las impurezas restantes y el Nibbana: estos cinco son los temas de la revisión."
   },
   {
@@ -7088,7 +7088,7 @@
     "paranum": null,
     "pali": "Khandhapañcakasaṅkhātaṃ, taṃ saṅkhāragataṃ puna;</p><p rend=\"gathalast\">Aniccaṃ dukkhamanattāti, ñāṇena parimajjati.",
     "en": "Again he comprehends with knowledge those formations comprised in the five aggregates as impermanent, suffering, and non-self.",
-    "pt": "Ele investiga novamente com o conhecimento aquele reino das formações, conhecido como os cinco agregados, como impermanente, doloroso e impessoal.",
+    "pt": "Ele investiga novamente com o conhecimento aquele domínio das formações, conhecido como os cinco agregados, como impermanente, dukkha e não-eu.",
     "es": "Nuevamente, con conocimiento, examina aquello que está compuesto, conocido como los cinco agregados, como impermanente, dukkha y no-yo."
   },
   {
@@ -7187,7 +7187,7 @@
     "paranum": null,
     "pali": "Ettāvatā paneso hi, <b>sakadāgāmi</b> nāmayaṃ;</p><p rend=\"gathalast\">Sakideva imaṃ lokaṃ, āgantvāntakaro bhave.",
     "en": "By this much, indeed, he is named a once-returner. Having come to this world only once more, he will make an end of suffering.",
-    "pt": "Por essa razão, ele é chamado de 'uma-vez-retornante'; retornando a este mundo apenas mais uma vez, ele porá fim ao sofrimento.",
+    "pt": "Com isso, ele é chamado de 'uma-vez-retornante'; voltando a este mundo apenas mais uma vez, ele porá fim [ao dukkha].",
     "es": "Por esto, se le llama 'el que retorna una sola vez'; habiendo regresado a este mundo solo una vez más, pone fin al sufrimiento."
   },
   {
@@ -7241,7 +7241,7 @@
     "paranum": null,
     "pali": "Khandhapañcakasaṅkhātaṃ, taṃ saṅkhāragataṃ pana;</p><p rend=\"gathalast\">Aniccaṃ dukkhamanattāti, ñāṇena parimajjati.",
     "en": "Again he comprehends with knowledge those formations comprised in the five aggregates as impermanent, suffering, and non-self.",
-    "pt": "Ele investiga novamente com o conhecimento aquele reino das formações, conhecido como os cinco agregados, como impermanente, doloroso e impessoal.",
+    "pt": "Ele investiga novamente com o conhecimento aquele domínio das formações, conhecido como os cinco agregados, como impermanente, dukkha e não-eu.",
     "es": "Aquello que consiste en las formaciones, conocido como los cinco agregados, lo examina con el conocimiento como impermanente, dukkha e insustancial."
   },
   {
@@ -7258,7 +7258,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Tato vipassanāvīthi-mogāhati ca tāvade;</p><p rend=\"gathalast\">Tassevaṃ paṭipannassa, heṭṭhā vuttanayena tu.",
-    "en": "Then he enters upon the cognitive process of insight to that extent; and for one practicing thus, it is according to the method stated before.",
+    "en": "Then he immediately enters upon the course of insight; and for one practising thus, according to the method stated before,",
     "pt": "Em seguida, ele entra imediatamente no processo de visão profunda (vipassanāvīthi); para aquele que pratica dessa maneira, conforme o método descrito anteriormente,",
     "es": "Entonces entra de inmediato en el curso de la visión cabal; para aquel que practica de este modo, según el método antes descrito."
   },
@@ -7340,7 +7340,7 @@
     "paranum": null,
     "pali": "Ettāvatā panesopi, hoti<b>nāgāmi</b> nāmayaṃ;</p><p rend=\"gathalast\">Tattheva parinibbāyī, anāvattisabhāvato.",
     "en": "By this much, he is named a non-returner. He attains final Nibbāna right there, because of his nature of non-returning.",
-    "pt": "Por essa razão, ele é chamado de 'não-retornante'; alcançando o parinibbāna ali mesmo, devido à sua natureza de não mais retornar.",
+    "pt": "Com isso, ele é chamado de 'não-retornante'; ele alcança o parinibbāna ali mesmo, pela sua natureza de não mais retornar.",
     "es": "Por esto, él es llamado 'el que no retorna'; alcanza el nibbāna final allí mismo, por su naturaleza de no regresar."
   },
   {
@@ -7376,7 +7376,7 @@
     "paranum": null,
     "pali": "Yogamārabhate dhīro, catutthāya ca bhūmiyā;</p><p rend=\"gathalast\">Pattiyārūparāgādi-pahānāya ca paṇḍito.",
     "en": "...the steadfast and wise one, undertakes the practice for the attainment of the fourth stage and for the abandoning of lust for form and so on.",
-    "pt": "o sábio e prudente inicia o esforço para o quarto estágio, visando à obtenção da santidade e ao abandono do apego à existência sutil e demais grilhões.",
+    "pt": "o sábio e prudente inicia o esforço para a obtenção do quarto estágio e para o abandono do apego à forma e dos demais [grilhões].",
     "es": "El sabio y valiente comienza su esfuerzo por el cuarto plano; el sabio se esfuerza por el abandono del deseo por la existencia en el mundo de la forma y demás obstáculos."
   },
   {
@@ -7393,7 +7393,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Tatheva saṅkhāragataṃ, aniccādivasena so;</p><p rend=\"gathalast\">Parivattati ñāṇena, tatheva parimajjati.",
-    "en": "In the same way, he reviews with wisdom conditioned phenomena by way of impermanence and so on; just so, he comprehends it.",
+    "en": "In the same way, by way of impermanence and so on, he turns over the formations with knowledge, and likewise comprehends them.",
     "pt": "Da mesma forma, ele examina o reino das formações sob o aspecto da impermanência e demais características, e o investiga com o seu conhecimento.",
     "es": "De la misma manera, contempla las formaciones mediante la impermanencia y demás aspectos; mediante el conocimiento, las examina minuciosamente de igual modo."
   },
@@ -7411,7 +7411,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Tato vipassanāvīthi-mogāhati ca tāvade;</p><p rend=\"gathalast\">Tassevaṃ paṭipannassa, heṭṭhā vuttanayena tu.",
-    "en": "Then he enters upon the cognitive process of insight to that extent; and for one practicing thus, it is according to the method stated before.",
+    "en": "Then he immediately enters upon the course of insight; and for one practising thus, according to the method stated before,",
     "pt": "Em seguida, ele entra imediatamente no processo de visão profunda (vipassanāvīthi); para aquele que pratica dessa maneira, conforme o método descrito anteriormente,",
     "es": "Entonces entra de inmediato en el curso de la visión cabal; para aquel que practica de este modo, según el método antes descrito."
   },
@@ -7493,7 +7493,7 @@
     "paranum": null,
     "pali": "Ettāvatā paneso hi,</p><p rend=\"gatha2\"><b>Arahā</b> nāma aṭṭhamo;</p><p rend=\"gatha3\">Ariyo puggalo hoti,</p><p rend=\"gathalast\">Mahākhīṇāsavo ayaṃ.",
     "en": "By this much, he is indeed the eighth noble person, called an Arahant; this one is the great one whose taints are destroyed.",
-    "pt": "Por essa razão, ele é chamado de 'Arahant', a oitava pessoa nobre, aquele cujas kilesas foram completamente destruídas.",
+    "pt": "Com isso, ele é chamado de Arahant, a oitava pessoa nobre, o grande cujos influxos (āsava) foram destruídos.",
     "es": "Por esto, él es llamado Arahant, el octavo individuo noble; él es aquel cuyas corrupciones mentales han sido completamente destruidas."
   },
   {
@@ -7510,7 +7510,7 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Anuppattasadattho ca,</p><p rend=\"gatha2\">Khīṇasaṃyojano muni;</p><p rend=\"gatha3\">Sadevakassa lokassa,</p><p rend=\"gathalast\">Dakkhiṇeyyo anuttaro.",
-    "en": "He has attained his own true benefit, the sage whose fetters are destroyed; in the world with its gods, he is the unsurpassed one worthy of offerings.",
+    "en": "He has reached the true goal, the sage whose fetters are destroyed; for the world with its devas he is the unsurpassed one worthy of offerings.",
     "pt": "O sábio que alcançou a sua própria meta e destruiu todos os grilhões é o campo supremo de mérito para o mundo com os seus devas.",
     "es": "El sabio que ha alcanzado la meta suprema y ha destruido los grilletes, es el objeto supremo de ofrendas para el mundo con sus dioses."
   },
@@ -7529,7 +7529,7 @@
     "paranum": null,
     "pali": "Ettāvatā catassopi, <b>ñāṇadassanasuddhiyo</b>;</p><p rend=\"gathalast\">Hitatthāya ca bhikkhūnaṃ, saṅkhepeneva dassitā.",
     "en": "Thus far, the four purifications of knowledge and vision have been shown in brief for the welfare of the bhikkhus.",
-    "pt": "Até aqui, todas as quatro purificações pelo conhecimento e visão foram expostas de forma concisa para o benefício dos monges.",
+    "pt": "Até aqui, todas as quatro purificações pelo conhecimento e visão foram expostas de forma concisa para o benefício dos bhikkhus.",
     "es": "Hasta aquí, las cuatro purificaciones por el conocimiento y la visión han sido mostradas brevemente para el beneficio de los monjes."
   },
   {
@@ -7601,7 +7601,7 @@
     "paranum": null,
     "pali": "Etesu yena ye dhammā, pahātabbā bhavanti hi;</p><p rend=\"gathalast\">Tesaṃ dāni karissāmi, pakāsanamito paraṃ.",
     "en": "Hereafter I shall now set forth an explanation of which states are to be abandoned by which of these paths.",
-    "pt": "partindo de agora, farei a exposição de quais estados devem ser abandonados por qual desses conhecimentos.",
+    "pt": "A partir de agora, farei a exposição de quais dhammas devem ser abandonados por qual destes [conhecimentos].",
     "es": "De entre estos, qué estados deben ser abandonados por cuál vía; ahora haré su explicación a continuación."
   },
   {
@@ -7880,7 +7880,7 @@
     "paranum": null,
     "pali": "Etesu ñāṇesu ca yena yena,</p><p rend=\"gatha2\">Yo yo hi dhammo samupeti ghātaṃ;</p><p rend=\"gatha3\">So so asesena ca tena tena,</p><p rend=\"gathalast\">Sandassito sādhu mayā panevaṃ.",
     "en": "Thus it has been well shown by me how, by each of these knowledges, each respective state is brought to complete destruction.",
-    "pt": "E entre esses conhecimentos, por qual quer que seja, qualquer estado que encontre a sua destruição; esse mesmo estado, completamente e sem restante, foi por mim bem demonstrado desta maneira.",
+    "pt": "E, por qualquer desses conhecimentos que seja, qualquer dhamma que chegue à destruição — esse dhamma, completamente, por esse mesmo conhecimento, foi assim bem demonstrado por mim.",
     "es": "Cualquiera que sea el dhamma que encuentra la destrucción por cada uno de estos conocimientos, cada uno de ellos ha sido bien mostrado por mí así, completamente, por medio de cada uno de ellos."
   },
   {
@@ -7942,8 +7942,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Pariññādīni etāni, kiccānekakkhaṇe pana;</p><p rend=\"gathalast\">Yathāsabhāvato tāni, jānitabbāni viññunā.",
-    "en": "These—full understanding and so on—are functions that occur over many moments; they should be known by the wise according to their intrinsic nature.",
-    "pt": "Estas funções de compreensão plena e outras, em um único momento, no entanto; devem ser conhecidas pelo sábio de acordo com a sua própria natureza.",
+    "en": "These functions — full understanding and the rest — [performed] in a single moment, should be understood by the wise according to their intrinsic nature.",
+    "pt": "Estas funções — a compreensão plena e as demais —, [realizadas] em um único momento, devem ser conhecidas pelo sábio de acordo com a sua natureza própria.",
     "es": "Estas funciones de plena comprensión y demás en un solo instante; estas deben ser conocidas por el sabio según su propia naturaleza."
   },
   {
@@ -7960,8 +7960,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Padīpo hi yathā loke, apubbācarimaṃ idha;</p><p rend=\"gathalast\">Cattāri pana kiccāni, karotekakkhaṇe pana.",
-    "en": "For just as a lamp in the world, simultaneously, performs four functions in a single moment.",
-    "pt": "Pois assim como uma lâmpada no mundo, simultaneamente, aqui e agora; realiza quatro funções, em um único momento.",
+    "en": "For just as in the world a lamp performs four functions simultaneously, in a single moment,",
+    "pt": "Pois, assim como no mundo uma lâmpada realiza quatro funções simultaneamente, num único momento,",
     "es": "Pues así como una lámpara en el mundo, en este caso, sin un antes ni un después; realiza cuatro funciones en un solo instante."
   },
   {
@@ -7997,7 +7997,7 @@
     "paranum": null,
     "pali": "Evaṃ taṃ maggañāṇampi, apubbācarimaṃ pana;</p><p rend=\"gathalast\">Cattāripi ca kiccāni, karotekakkhaṇe pana.",
     "en": "So too that path-knowledge, simultaneously, performs all four functions in a single moment.",
-    "pt": "Da mesma forma, aquele conhecimento do caminho, simultaneamente, no entanto; realiza todas as quatro funções, em um único momento.",
+    "pt": "Da mesma forma, também esse conhecimento do caminho realiza as quatro funções simultaneamente, num único momento.",
     "es": "Del mismo modo, ese conocimiento del camino, sin un antes ni un después; realiza las cuatro funciones en un solo instante."
   },
   {
@@ -8015,7 +8015,7 @@
     "paranum": null,
     "pali": "Pariññābhisamayeneva, dukkhaṃ abhisameti so;</p><p rend=\"gathalast\">Pahānābhisamayeneva, tathā samudayampi ca.",
     "en": "By the breakthrough of full understanding, one comprehends suffering; by the breakthrough of abandoning, so too the origin.",
-    "pt": "Pela própria realização da compreensão plena, ele compreende o dukkha; pela própria realização do abandono, da mesma forma, a origem.",
+    "pt": "Pela penetração por compreensão plena, ele penetra o dukkha; pela penetração por abandono, do mesmo modo, a origem.",
     "es": "Precisamente mediante la realización de la plena comprensión, él realiza el dukkha; precisamente mediante la realización del abandono, asimismo el origen."
   },
   {
@@ -8033,7 +8033,7 @@
     "paranum": null,
     "pali": "Bhāvanāvidhināyeva, maggaṃ abhisameti taṃ;</p><p rend=\"gathalast\">Ārammaṇakriyāyeva, nirodhaṃ sacchikaroti so.",
     "en": "By the method of development itself, one comprehends that path; by the act of taking it as object, one realizes cessation.",
-    "pt": "Pelo próprio método de desenvolvimento, ele realiza aquele caminho; pela própria ação de tomar como objeto, ele realiza a cessação.",
+    "pt": "Pelo próprio modo do desenvolvimento, ele penetra o caminho; pela própria ação de tomá-la como objeto, ele realiza a cessação.",
     "es": "Precisamente mediante el método del desarrollo, él realiza el camino; precisamente mediante la acción del objeto, él realiza la cesación."
   },
   {
@@ -8059,8 +8059,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Uggacchanto yathādicco, apubbācarimaṃ pana;</p><p rend=\"gathalast\">Cattāri pana kiccāni, karotekakkhaṇe idha.",
-    "en": "Just as the rising sun, simultaneously, performs four functions here in a single moment.",
-    "pt": "Assim como o sol nascente, simultaneamente, no entanto; realiza quatro funções, em um único momento aqui.",
+    "en": "Just as the rising sun performs four functions here simultaneously, in a single moment:",
+    "pt": "Assim como o sol, ao nascer, realiza aqui quatro funções simultaneamente, num único momento:",
     "es": "Así como el sol al salir, sin un antes ni un después; realiza cuatro funciones en un solo instante aquí."
   },
   {
@@ -8095,8 +8095,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Yathā ca mahatī nāvā, apubbācarimaṃ pana;</p><p rend=\"gathalast\">Cattāri pana kiccāni, karotekakkhaṇe pana.",
-    "en": "And just as a great ship, simultaneously, performs four functions in a single moment.",
-    "pt": "E assim como um grande navio, simultaneamente, no entanto; realiza quatro funções, em um único momento.",
+    "en": "And just as a great ship performs four functions simultaneously, in a single moment:",
+    "pt": "E assim como um grande navio realiza quatro funções simultaneamente, num único momento:",
     "es": "Y como un gran barco, sin un antes ni un después; realiza cuatro funciones en un solo instante."
   },
   {
@@ -8150,7 +8150,7 @@
     "paranum": null,
     "pali": "Yathā chindati taṃ sotaṃ, taṇhaṃ jahati taṃ tathā;</p><p rend=\"gathalast\">Yathā vahati taṃ bhaṇḍaṃ, sahajātādinā pana.",
     "en": "Just as it cuts through the stream, so it abandons craving; just as it carries the cargo, so by way of co-nascence and so on,",
-    "pt": "Assim como corta aquela correnteza, da mesma forma abandona a taṇhā; assim como carrega aquela mercadoria, por meio da conascença e outros.",
+    "pt": "Assim como corta aquela correnteza, da mesma forma abandona a taṇhā; assim como carrega aquela mercadoria, [assim,] pela [condição] sahajāta e as demais,",
     "es": "Así como corta la corriente, del mismo modo abandona la taṇhā; así como transporta la carga, por medio de lo que surge simultáneamente, etc."
   },
   {
@@ -8168,7 +8168,7 @@
     "paranum": null,
     "pali": "Tatheva paccayattena, maggaṃ bhāveti nāma so;</p><p rend=\"gathalast\">Yathā pāraṃ pana evaṃ, nirodhārammaṇaṃ bhave.",
     "en": "by its nature as a condition, it develops the path. And just as the far shore is reached, so cessation becomes its object.",
-    "pt": "Da mesma forma, por ser uma condição, ele desenvolve o caminho; assim como a outra margem é alcançada, a cessação torna-se o objeto.",
+    "pt": "do mesmo modo, por ser condição, diz-se que desenvolve o caminho; e assim como [alcança] a outra margem, assim a cessação se torna o seu objeto.",
     "es": "Del mismo modo, por ser una condición, se dice que desarrolla el camino; así como la orilla opuesta, así sería el objeto de la cesación."
   },
   {
@@ -8204,7 +8204,7 @@
     "paranum": null,
     "pali": "Ko hi nāma naro loke,</p><p rend=\"gatha2\">Lokuttarasukhāvahaṃ;</p><p rend=\"gatha3\">Bhāvanaṃ pana paññāya,</p><p rend=\"gathalast\">Na ca bhāveyya paṇḍito.",
     "en": "What wise person in the world, indeed, would not cultivate with wisdom the development that brings supramundane happiness?",
-    "pt": "Pois que homem sábio no mundo, que traz a felicidade supramundana; não desenvolveria, com paññā, esse desenvolvimento?",
+    "pt": "Pois que homem sábio no mundo não desenvolveria, com paññā, esse desenvolvimento que traz a felicidade supramundana?",
     "es": "¿Quién, pues, en el mundo, siendo un hombre sabio, no desarrollaría con paññā el desarrollo que trae la felicidad supramundana?"
   },
   {
@@ -8221,8 +8221,8 @@
     "rend": "gatha",
     "paranum": null,
     "pali": "Imaṃ viditvā hitabhāvanaṃ vanaṃ,</p><p rend=\"gatha2\">Upeti yo ve sukhasaṃhitaṃ hitaṃ;</p><p rend=\"gatha3\">Vidhūya cittassa anuttamaṃ tamaṃ,</p><p rend=\"gathalast\">Upeti cāviggahakampadaṃ padaṃ.",
-    "en": "Having known this development for one's welfare, one who seeks happiness and benefit goes to the forest; having dispelled the mind's unsurpassed darkness, one reaches the state that is free from grasping and trembling.",
-    "pt": "Tendo conhecido este desenvolvimento kusala, aquele que de fato busca a floresta, que é kusala e associada à felicidade; tendo dissipado a suprema escuridão do citta, alcança o estado livre de conflitos e inabalável.",
+    "en": "Whoever, having known this beneficial development, goes to the forest, beneficial and joined with happiness, having dispelled the mind's utmost darkness, reaches the state free from strife and trembling.",
+    "pt": "Quem, tendo conhecido este desenvolvimento benéfico, vai à floresta — benéfica e associada à felicidade —, tendo dissipado a suprema escuridão do citta, alcança o estado livre de conflito e de agitação.",
     "es": "Conociendo este bosque del desarrollo provechoso, quien se acerca al beneficio asociado con la felicidad; habiendo sacudido la oscuridad suprema de la mente, alcanza el estado de paz libre de conflictos."
   },
   {

@@ -82,3 +82,31 @@ Almost every failure was a test that had fallen behind the product, not a produc
 - `tests/e2e/shell.e2e.ts`: no-overflow checks for the Anki overview and the Anki card with hints, at desktop,
   tablet and phone sizes.
 - `tests/browser/coverage-fixture.ts`: Playwright `test` with optional coverage, used by all browser specs.
+
+## Update: Study and Games tabs
+
+Two new E2E specs drive the Study Abhidhammāvatāra tabs that had almost no browser coverage:
+
+- `tests/e2e/avatara-study.e2e.ts` (16 tests): chapter map, act and dimension filters, chapter reader with its
+  three commentary layers, read toggle, notes (persistence, markup shown as text), the study-card SRS (reveal,
+  ratings, "no cards due", dimension filter), jumps to the Games tab, pt/es, phone layout.
+- `tests/e2e/avatara-games.e2e.ts` (13 tests): lobby and chapter filter, a match in each of the four modes with
+  right, partial and wrong answers taken from the dataset, summary, history, persistence, replay, abandoning a
+  match, pt/es, phone layout.
+
+They found one real bug, now fixed: **after a match, the lobby showed stale stats and an empty history until the
+page was reloaded.** The Games view kept the progress snapshot it was drawn with, while attempts and finished
+matches are saved without redrawing the tab. `GameViewCallbacks.getProgress` now gives the view the parent's latest
+progress (`src/abhidhammavatara/game-view.ts`, `src/abhidhammavatara/ui.ts`). Regression test:
+`tests/integration/abhidhammavatara_games_history.test.ts`.
+
+Browser line coverage after these specs (`scripts/e2e_coverage.mjs`, which now skips measurements taken on an older
+build of a file, so numbers can only be under-reported):
+
+| File | Before | After |
+| --- | ---: | ---: |
+| `abhidhammavatara/game-view.js` | 5.7% | 96.0% |
+| `abhidhammavatara/game-engine.js` | 7.5% | 96.6% |
+| `abhidhammavatara/study-view.js` | 55.1% | 97.7% |
+| `abhidhammavatara/study-engine.js` | 10.3% | 88.5% |
+| All `js/` files | 77.2% | 79.7% |
