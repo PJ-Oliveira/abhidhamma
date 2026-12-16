@@ -1812,5 +1812,366 @@
  "900": {
   "en": "Here, by including or not including [the first], in the series from preliminary work to absorption, the second is access and the third is conformity,",
   "why": "consistent term for anuloma"
+ },
+ "901": {
+  "pt": "o quarto é visto como mudança de linhagem (gotrabhū), e o quinto é o citta de absorção. Ou o primeiro é o acesso, o segundo é a conformidade,",
+  "en": "the fourth is seen as change-of-lineage and the fifth is the absorption consciousness; or the first is access, the second conformity,",
+  "why": "citta policy; consistent term"
+ },
+ "902": {
+  "pt": "o terceiro é visto como mudança de linhagem, e o quarto é o citta de absorção: a absorção ocorre no quarto ou no quinto, não além.",
+  "why": "citta policy"
+ },
+ "903": {
+  "en": "In the sixth or seventh [impulsion] absorption does not arise; because the life-continuum is near, the impulsion falls away at that point.",
+  "why": "EN misread pati"
+ },
+ "906": {
+  "pt": "da mesma forma, no sexto ou no sétimo, o citta não é capaz de alcançar a absorção; assim deve entender o sábio.",
+  "why": "citta policy"
+ },
+ "908": {
+  "pt": "Então, interrompendo o bhavaṅga, surge a advertência para a revisão e, depois, o citta que revisa o jhāna.",
+  "why": "citta policy"
+ },
+ "910": {
+  "pt": "Associado ao pensamento aplicado (vitakka), ao pensamento sustentado (vicāra), à pīti, ao prazer (sukha) e à unificação (ekaggatā), este é o jhāna de cinco fatores.",
+  "why": "pīti is never translated"
+ },
+ "912": {
+  "pt": "a fixação do citta num único objeto é chamada 'o samādhi, oponente do desejo sensual'.",
+  "why": "citta; gender"
+ },
+ "913": {
+  "pt": "Por sua natureza de alegria e por ser refrescante, declara-se que 'a pīti é a oponente da má vontade'.",
+  "why": "pīti"
+ },
+ "917": {
+  "pt": "Aquele jhāna, livre de cinco fatores [os impedimentos] e dotado de cinco fatores [do jhāna], é auspicioso, bom de três maneiras e dotado de dez características.",
+  "why": "siva = auspicious"
+ },
+ "919": {
+  "pt": "ele deve ser alcançado depois de purificar os [dhammas] maus; para quem o alcança assim, ele será de longa duração.",
+  "why": "pāpaka = evil"
+ },
+ "920": {
+  "pt": "Pelo bhikkhu que deseja a plenitude do desenvolvimento mental, o sinal de contrapartida deve ser expandido gradualmente.",
+  "en": "A bhikkhu who aspires to the full development of the mind should extend that counterpart sign in due order.",
+  "why": "bhikkhu; term"
+ },
+ "929": {
+  "pt": "Se a sati se firma nele, com estados pacíficos que lhe são conformes, o jhāna do yogī lento torna-se propício à estabilidade (ṭhitibhāgiya).",
+  "why": "ṭhiti = stability, not 'stagnation'"
+ },
+ "933": {
+  "pt": "visto que esta realização tem por perto o inimigo akusala e, pela grosseria do pensamento aplicado e sustentado, é fraca em seus fatores;",
+  "why": "akusala policy"
+ },
+ "939": {
+  "pt": "Repetindo mentalmente 'terra, terra', [pensa:] 'agora o segundo jhāna surgirá'.",
+  "en": "As he again attends with the mind, ‘earth, earth’, [thinking] ‘now the second jhāna will arise’,",
+  "why": "EN garbled"
+ },
+ "940": {
+  "pt": "Então, interrompendo o bhavaṅga e tomando o kasiṇa de terra como objeto, na porta da mente do yogī,",
+  "why": "manodvāra"
+ },
+ "942": {
+  "pt": "No fim, um desses cittas de impulsão é o citta do segundo jhāna, da esfera da matéria sutil.",
+  "why": "citta policy"
+ },
+ "943": {
+  "pt": "Dotado de serenidade interna, associado à pīti, ao prazer (sukha) e à unificação (ekaggatā), o jhāna é de três fatores.",
+  "why": "pīti"
+ },
+ "945": {
+  "en": "The jhāna, excellent in three ways and endowed with ten characteristics, is attained as the second by the bhikkhu through development.",
+  "why": "bhikkhu"
+ },
+ "948": {
+  "pt": "Por causa da pīti, há uma excitação do citta; e, por ser a pīti grosseira, esta realização é fraca em seus fatores.",
+  "en": "Because of joy there is an elation of the mind; and since joy is coarse, this attainment is weak in its factors.",
+  "why": "pīti; EN said 'this factor is weak'"
+ },
+ "951": {
+  "pt": "atento e plenamente consciente, ao revisar os fatores do jhāna, a pīti se lhe apresenta como grosseira, e o prazer e os demais como pacíficos.",
+  "why": "pīti"
+ },
+ "953": {
+  "pt": "Repetindo mentalmente 'terra, terra', [pensa:] 'agora o terceiro jhāna surgirá'.",
+  "en": "As he again attends with the mind, ‘earth, earth’, [thinking] ‘now the third jhāna will arise’,",
+  "why": "EN garbled"
+ },
+ "954": {
+  "pt": "Então, interrompendo o bhavaṅga e tomando o kasiṇa de terra como objeto, na porta da mente do yogī,",
+  "why": "manodvāra"
+ },
+ "956": {
+  "pt": "No fim, um desses cittas de impulsão é o citta do terceiro jhāna, da esfera da matéria sutil.",
+  "why": "citta policy"
+ },
+ "959": {
+  "en": "The jhāna, excellent in three ways and endowed with ten characteristics, is attained as the third by the bhikkhu through development.",
+  "why": "bhikkhu"
+ },
+ "960": {
+  "pt": "Alcançado o terceiro jhāna, aquele que tem sati deve tornar-se bem treinado na maestria sobre ele, de cinco modos.",
+  "why": "sati policy"
+ },
+ "961": {
+  "pt": "Portanto, tendo emergido novamente do terceiro jhāna bem praticado, [reflete:] 'esta realização tem por perto o defeito da pīti';",
+  "why": "pīti"
+ },
+ "962": {
+  "pt": "e qualquer interesse do citta aqui é apenas pelo prazer; assim, pela grosseria do prazer, este [jhāna] é fraco em seus fatores.",
+  "en": "and whatever concern the mind has here is just for happiness; thus, because happiness is coarse, this [attainment] is weak in its factors.",
+  "why": "citta policy; 'factor' singular"
+ },
+ "963": {
+  "pt": "Vendo assim o perigo no terceiro jhāna e vendo o quarto como pacífico, o yogī, com o citta,",
+  "why": "citta policy"
+ },
+ "968": {
+  "pt": "para o yogī que, repetidamente, assim atenta com a mente, este quarto jhāna surgirá.",
+  "why": "manasā = with the mind"
+ },
+ "969": {
+  "pt": "Tendo interrompido o bhavaṅga e tomando esse mesmo kasiṇa de terra como objeto, na porta da mente do yogī,",
+  "why": "manodvāra"
+ },
+ "971": {
+  "pt": "No fim, um desses cittas de impulsão é o citta do quarto jhāna, da esfera da matéria sutil.",
+  "why": "citta policy"
+ },
+ "973": {
+  "en": "Thus the jhāna, excellent in three ways and endowed with ten characteristics, is attained as the fourth by the bhikkhu through development.",
+  "why": "bhikkhu"
+ },
+ "981": {
+  "en": "Now I shall briefly expound the supreme method of their development, for the benefit of bhikkhus engaged in practice.",
+  "why": "bhikkhu"
+ },
+ "986": {
+  "pt": "reflete que este citta tem a matéria como objeto, está próximo da alegria (somanassa) e é grosseiro em comparação com a libertação pacífica.",
+  "why": "gender"
+ },
+ "987": {
+  "en": "Seeing the danger in that fourth jhāna in every way, having overcome delight in it, and [attending to] the first formless [attainment] as peaceful,",
+  "why": "santato = as peaceful"
+ },
+ "989": {
+  "pt": "Atentando mentalmente 'o espaço é infinito' ou apenas 'espaço', diz-se que ele 'remove' [o kasiṇa].",
+  "en": "Attending with the mind, ‘space is infinite’ or just ‘space’, he is said to ‘remove’ [the kasiṇa].",
+  "why": "wording"
+ },
+ "995": {
+  "pt": "Nesse espaço ele alcança a absorção com o citta do primeiro imaterial; aqui também, na fase preliminar, há três ou quatro impulsões,",
+  "why": "citta policy"
+ },
+ "996": {
+  "pt": "associadas à equanimidade; e a quarta ou a quinta é o citta imaterial.",
+  "why": "citta policy"
+ },
+ "997": {
+  "pt": "Para quem deseja desenvolver também o citta do segundo imaterial, tendo-se tornado bem treinado na maestria sobre o citta do primeiro imaterial,",
+  "why": "citta policy"
+ },
+ "998": {
+  "pt": "[reflete:] 'este tem como inimigo próximo o jhāna da esfera da matéria sutil' e 'não é tão pacífico quanto o citta do segundo imaterial';",
+  "why": "gender"
+ },
+ "999": {
+  "pt": "vendo assim o perigo no citta do primeiro imaterial, tendo superado o apego a ele e [atentando ao] segundo como pacífico,",
+  "en": "Thus seeing the danger in the first formless consciousness, having overcome delight in it, and [attending to] the second as peaceful,",
+  "why": "gender; santato = as peaceful"
+ },
+ "1002": {
+  "pt": "Enquanto o citta examina esse sinal, o citta do yogī torna-se concentrado pelo samādhi de acesso.",
+  "why": "gender"
+ },
+ "1003": {
+  "pt": "Ele cultiva e desenvolve esse sinal repetidamente; para quem assim procede, com o citta dotado de sati,",
+  "why": "citta policy"
+ },
+ "1004": {
+  "pt": "o citta do segundo imaterial alcança a absorção na consciência que tocou o espaço; o método da absorção é o já descrito.",
+  "why": "citta policy"
+ },
+ "1006": {
+  "en": "And by way of attention too it is shown as infinite; so it should be called ‘infinity of consciousness’.",
+  "why": "EN garbled"
+ },
+ "1007": {
+  "pt": "Então, para quem deseja desenvolver o citta do terceiro imaterial, tendo-se tornado bem treinado na maestria sobre o citta do segundo imaterial,",
+  "why": "citta policy"
+ },
+ "1008": {
+  "pt": "[reflete:] 'este tem como inimigo próximo o citta do primeiro imaterial' e 'não é tão pacífico quanto o citta do terceiro imaterial';",
+  "en": "[reflecting:] ‘this has the first formless consciousness as a near enemy’ and ‘it is not as peaceful as the third formless consciousness’;",
+  "why": "gender; EN garbled"
+ },
+ "1009": {
+  "pt": "vendo assim o perigo no citta do segundo imaterial, tendo superado o apego a ele e [atentando ao] terceiro como pacífico,",
+  "why": "gender"
+ },
+ "1013": {
+  "pt": "Enquanto examina o citta nesse sinal, a sati firma-se ainda mais e o citta torna-se concentrado.",
+  "why": "citta policy"
+ },
+ "1014": {
+  "pt": "Ele cultiva e desenvolve esse sinal repetidamente; para quem assim procede, com o citta dotado de sati,",
+  "why": "citta policy"
+ },
+ "1016": {
+  "pt": "o yogī alcança a absorção da consciência do terceiro imaterial; o método da absorção aqui é o já descrito.",
+  "why": "'dhamma imaterial' is not a term"
+ },
+ "1017": {
+  "pt": "Vendo, com o olho do segundo imaterial, a consciência que se estendeu ao espaço, e habitando [nisso] com 'não há nada, não há nada' etc.,",
+  "why": "'dhamma imaterial'"
+ },
+ "1020": {
+  "pt": "Para quem deseja desenvolver também o citta do quarto imaterial, tendo-se tornado bem treinado na maestria sobre o citta do terceiro imaterial,",
+  "why": "'dhamma imaterial'; citta policy"
+ },
+ "1021": {
+  "pt": "[reflete:] 'este tem como inimigo próximo o citta do segundo imaterial' e 'não é tão pacífico quanto o citta do quarto imaterial';",
+  "en": "[reflecting:] ‘this has the second formless consciousness as a near enemy’ and ‘it is not as peaceful as the fourth formless consciousness’;",
+  "why": "gender; EN garbled"
+ },
+ "1022": {
+  "pt": "vendo assim o perigo no citta do terceiro imaterial, tendo superado o apego a ele e [atentando ao] quarto como pacífico,",
+  "why": "gender; 'dhamma imaterial'"
+ },
+ "1023": {
+  "pt": "tendo assim atentado, o sábio, ali mesmo, [atenta a] este mano, que ocorreu tomando a ausência como objeto:",
+  "en": "having attended thus, the wise one, right there, [attends to] this mind that occurred with absence as its object:",
+  "why": "sampavattaṃ idaṃ mano is the object attended to"
+ },
+ "1024": {
+  "pt": "'Pacífico, pacífico é este citta' — assim deve repetidamente advertir a ele e atentar a ele mentalmente.",
+  "en": "‘Peaceful, peaceful is this mind’—thus he should advert to it again and again and attend to it with the mind.",
+  "why": "citta policy; EN 'accomplished'"
+ },
+ "1025": {
+  "pt": "Enquanto examina o citta nesse sinal, a sati firma-se ainda mais e o citta torna-se concentrado.",
+  "why": "citta policy"
+ },
+ "1026": {
+  "pt": "Ele cultiva e desenvolve esse sinal repetidamente; para quem assim procede, com o citta dotado de sati,",
+  "why": "citta policy"
+ },
+ "1027": {
+  "pt": "o yogī alcança, sobre os quatro agregados que constituem o terceiro imaterial, a absorção da consciência do quarto imaterial.",
+  "why": "'dhamma imaterial'"
+ },
+ "1032": {
+  "pt": "Pois, atentando a ela como pacífica, com a mente extremamente sutil, ele alcança o estado sublime, [semelhante à] ausência de percepção e fraco [nela].",
+  "why": "manasā = with the mind"
+ },
+ "1035": {
+  "pt": "Este sentido deve ser ensinado na explicação do quarto imaterial: por não cumprir a função de uma percepção nítida, esta",
+  "why": "'dhamma imaterial'"
+ },
+ "1036": {
+  "pt": "é designada 'nem percepção', a que surge no quarto imaterial; ela não é capaz de cumprir a função de uma percepção nítida.",
+  "why": "'dhamma imaterial'"
+ },
+ "1037": {
+  "en": "Just as the fire element in lukewarm water cannot perform the function of burning, so that perception exists in subtle form, as a residue of formations; therefore that perception is called ‘not non-perception’.",
+  "why": "sukhodaka = lukewarm water"
+ },
+ "1042": {
+  "pt": "O bhikkhu que conhece este método essencial das realizações dos jhānas materiais e imateriais, sendo hábil nessas realizações, supera e alcança a existência material e imaterial.",
+  "en": "The bhikkhu who knows this essential method of the attainments of the form and formless jhānas, being skilled in those attainments, overcomes [the sense sphere] and goes to the form and formless existences.",
+  "why": "bhikkhu; meaning of abhibhuyya"
+ },
+ "1043": {
+  "en": "Hereafter I shall give a brief indication of the five direct knowledges, which supremely purify wisdom.",
+  "why": "EN 'compose a further treatise' was wrong"
+ },
+ "1045": {
+  "pt": "Mesmo com apenas o quarto jhāna, quem tem maestria bem treinada e sati pode aplicar-se aos conhecimentos diretos.",
+  "why": "sati policy"
+ },
+ "1046": {
+  "pt": "O conhecimento direto é o adorno supremo dos bhikkhus que o possuem; é chamado sua proteção e sua arma.",
+  "en": "For bhikkhus who possess direct knowledge, it is an unsurpassed ornament; it is called a protection and a weapon.",
+  "why": "sattha = weapon; bhikkhu"
+ },
+ "1047": {
+  "pt": "Quando os conhecimentos diretos são produzidos pelo bhikkhu dedicado à prática, o seu desenvolvimento do samādhi chega então à consumação.",
+  "en": "When the direct knowledges have been produced by the bhikkhu devoted to practice, his development of concentration then reaches consummation.",
+  "why": "bhikkhu"
+ },
+ "1049": {
+  "pt": "Quem deseja alcançar os conhecimentos diretos deve domar o citta por meio dos catorze modos, como a ordem direta dos kasiṇas etc.",
+  "why": "citta policy"
+ },
+ "1050": {
+  "pt": "Quando ele está domado, concentrado, puro, límpido, sem mácula, livre de corrupções, maleável, apto para o trabalho, firme e imperturbável,",
+  "why": "gender"
+ },
+ "1051": {
+  "pt": "assim, com o citta dotado destes oito fatores, se ele o dirige aos modos de poder supranormal, a manifestação do poder se realiza.",
+  "why": "gender"
+ },
+ "1054": {
+  "pt": "Tendo emergido, ele resolve novamente, com o citta de determinação; e esse yogī torna-se cem; este é o método para mil etc.",
+  "why": "citta policy"
+ },
+ "1056": {
+  "pt": "Esse citta de determinação também tem o 'cem' como objeto, tal como o citta de absorção, descrito antes, que vem logo após a mudança de linhagem.",
+  "why": "gender"
+ },
+ "1057": {
+  "pt": "Ali surge esse único citta, do quarto jhāna; apenas a preparação é específica, o restante aqui é como antes.",
+  "why": "citta policy"
+ },
+ "1059": {
+  "pt": "tendo emergido, com um citta preliminar da esfera sensorial, deve-se advertir a um som, forte ou sutil.",
+  "why": "citta policy"
+ },
+ "1060": {
+  "pt": "Para quem assim atenta mentalmente ao sinal desse som, [pensando] 'agora o ouvido divino surgirá',",
+  "why": "manasi karoti = attend"
+ },
+ "1061": {
+  "pt": "tomando um desses sons como objeto, e tendo surgido e cessado a advertência na porta da mente,",
+  "en": "having made one of those sounds the object, and the mind-door adverting having arisen and ceased,",
+  "why": "manodvāra; EN wording"
+ },
+ "1063": {
+  "pt": "chamam-se preparação, acesso, conformidade e mudança de linhagem; o quarto ou o quinto é declarado o citta de absorção.",
+  "en": "are named preparation, access, conformity and change-of-lineage; the fourth or fifth is called the absorption consciousness.",
+  "why": "gender; consistent term"
+ },
+ "1064": {
+  "pt": "O conhecimento conato com o citta de absorção: esse conhecimento os versados nas escrituras chamam 'ouvido divino'.",
+  "why": "citta policy"
+ },
+ "1069": {
+  "en": "How then should the knowledge of others' minds be produced? This knowledge is achieved by means of the divine eye.",
+  "why": "dibbacakkhuvasena = by means of the divine eye"
+ },
+ "1071": {
+  "pt": "Tendo visto [o sangue], o citta de outrem torna-se cognoscível para o bhikkhu; quando o citta está associado à alegria, o sangue é vermelho;",
+  "why": "gender"
+ },
+ "1073": {
+  "pt": "Portanto, tendo visto o sangue do coração de outro ser, esse conhecimento da penetração dos cittas deve ser fortalecido.",
+  "why": "citta policy"
+ },
+ "1074": {
+  "pt": "Quando ele se torna assim forte, gradualmente se conhece o próprio citta, sem a necessidade de ver o sangue.",
+  "why": "citta policy"
+ },
+ "1075": {
+  "pt": "Conhece-se todo citta da esfera sensorial e [todo citta] das esferas da matéria sutil e imaterial, com suas divisões, 'com cobiça' etc.",
+  "why": "citta policy"
+ },
+ "1076": {
+  "pt": "Essa recordação deve ser feita pelo conhecimento das existências passadas. O bhikkhu iniciante que deseja realizá-lo deve alcançar os quatro jhānas sucessivamente.",
+  "why": "jhāna is masculine"
  }
 }
