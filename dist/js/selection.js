@@ -1,6 +1,6 @@
-import { lookupPali } from "./dictionary.js?v=2592b205";
-import { settings } from "./state.js?v=2592b205";
-import { t } from "./i18n.js?v=2592b205";
+import { lookupPali } from "./dictionary.js?v=5666c1ce";
+import { settings } from "./state.js?v=5666c1ce";
+import { t } from "./i18n.js?v=5666c1ce";
 let selectedWordSpans = [];
 let popoverEl = null;
 let contentEl = null;
@@ -41,6 +41,17 @@ function highlightPaliWords(words) {
 }
 export function lookupPaliWordInDictionary(word) {
     activateDictionaryTabWithWord(word);
+}
+export function isDictionaryPanelOpen() {
+    const sidePanel = document.getElementById("side-panel");
+    const dictPanel = document.getElementById("panel-dictionary");
+    return !!sidePanel && !sidePanel.classList.contains("collapsed") && !!dictPanel?.classList.contains("active");
+}
+export function lookupPaliWordInOpenDictionary(word) {
+    if (!isDictionaryPanelOpen())
+        return false;
+    activateDictionaryTabWithWord(word);
+    return true;
 }
 function activateDictionaryTabWithWord(word) {
     const cleaned = word

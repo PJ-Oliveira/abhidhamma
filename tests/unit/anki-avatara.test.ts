@@ -200,7 +200,11 @@ describe("AvataraAnkiView", () => {
     expect(pali.textContent).toBe(first.lines.join(""));
   });
 
-  it("looks up a single Pāli word in the dictionary when it is clicked", () => {
+  it("looks up a single Pāli word in the dictionary, once the learner has opened it, when it is clicked", () => {
+    const side = document.createElement("aside");
+    side.id = "side-panel";
+    side.innerHTML = '<div id="panel-dictionary" class="panel active"></div>';
+    document.body.appendChild(side);
     const host = document.createElement("div");
     document.body.appendChild(host);
     new AvataraAnkiView().render(host, viewData(), { onUpdate: vi.fn() });
@@ -213,9 +217,14 @@ describe("AvataraAnkiView", () => {
     window.removeEventListener("paliWordSelected", listener);
     expect(seen).toEqual([word.dataset.word]);
     host.remove();
+    side.remove();
   });
 
   it("does not look up a phrase: a multi-word selection on the card is ignored", () => {
+    const side = document.createElement("aside");
+    side.id = "side-panel";
+    side.innerHTML = '<div id="panel-dictionary" class="panel active"></div>';
+    document.body.appendChild(side);
     const host = document.createElement("div");
     document.body.appendChild(host);
     new AvataraAnkiView().render(host, viewData(), { onUpdate: vi.fn() });
@@ -235,5 +244,6 @@ describe("AvataraAnkiView", () => {
     window.getSelection()!.removeAllRanges();
     expect(seen).toEqual([]);
     host.remove();
+    side.remove();
   });
 });

@@ -699,6 +699,7 @@ function wireIconRail(): void {
   }
 
   const FULLSCREEN_PANELS = new Set(["srs", "abhidhamma-srs", "mnemonic-srs", "study-abhidhammavatara"]);
+  const COMPANION_PANELS = new Set(["dictionary"]);
   const readerHeader = el("reader-header");
   const readerContent = el("content");
   const tocNav = el("toc-nav");
@@ -722,6 +723,11 @@ function wireIconRail(): void {
       if (!target) return;
       const isMobile = window.innerWidth <= 860;
       const isFullscreen = FULLSCREEN_PANELS.has(target);
+      // Companion panels (e.g. the dictionary) open beside the Abhidhammāvatāra
+      // study view instead of replacing it, so the learner can look words up
+      // while staying on the current verse/question.
+      const keepAvatara =
+        COMPANION_PANELS.has(target) && !!readerAvatara && readerAvatara.style.display === "flex";
 
       if (isFullscreen) {
         if (!sidePanel.classList.contains("collapsed")) doCollapse();
@@ -742,6 +748,17 @@ function wireIconRail(): void {
           ? "panel-srs"
           : `panel-${target}`;
       panels.forEach((p) => p.classList.toggle("active", p.id === panelIdTarget));
+      if (keepAvatara) {
+        // Keep the study overlay visible and the rail hinting where the reader is.
+        document.querySelector('.rail-btn[data-panel="study-abhidhammavatara"]')?.classList.add("companion-of");
+        if (target === "dictionary") {
+          setTimeout(() => document.getElementById("dict-search")?.focus({ preventScroll: true }), 0);
+        }
+        // Leave the hash on #/study-abhidhammavatara/... so reloads and the
+        // hashchange router keep the study view.
+        return;
+      }
+      document.querySelectorAll(".rail-btn.companion-of").forEach((b) => b.classList.remove("companion-of"));
       toggleReaderOverlay(target);
       if (target === "srs" || target === "mnemonic-srs" || target === "abhidhamma-srs") {
         setSrsModeGlobal?.("mnemonic", false);
