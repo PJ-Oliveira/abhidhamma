@@ -116,8 +116,8 @@ export function evaluateCustomClaim(claimText) {
         detailedSyllogismBreakdown: 'Please provide a clearer proposition (e.g., "The soul transmigrates" or "Time is absolute").'
     };
 }
-import { CanonicalScenarios } from '../ai-feature/debate-scenarios.js?v=f20905ec';
-import { AtthakathaOntology } from './commentary.js?v=f20905ec';
+import { CanonicalScenarios } from '../ai-feature/debate-scenarios.js?v=5666c1ce';
+import { AtthakathaOntology } from './commentary.js?v=5666c1ce';
 export function evaluateScenario(scenarioId, lang = 'en') {
     const scenario = CanonicalScenarios.find(s => s.id === scenarioId);
     if (!scenario)

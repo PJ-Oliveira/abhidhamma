@@ -1,6 +1,6 @@
-import { previewAnkiIntervals } from "../abhidhamma-srs/scheduler.js?v=f20905ec";
-import { lookupPaliWordInDictionary } from "../selection.js?v=f20905ec";
-import { applyAvataraAnkiRating, buildAvataraAnkiQueue, cardStateOf, isDueInSession, summarizeChapter, summarizeDeck, } from "./anki-engine.js?v=f20905ec";
+import { previewAnkiIntervals } from "../abhidhamma-srs/scheduler.js?v=5666c1ce";
+import { lookupPaliWordInOpenDictionary } from "../selection.js?v=5666c1ce";
+import { applyAvataraAnkiRating, buildAvataraAnkiQueue, cardStateOf, isDueInSession, summarizeChapter, summarizeDeck, } from "./anki-engine.js?v=5666c1ce";
 export const ANKI_STRINGS = {
     pt: {
         title: "Anki — Abhidhammāvatāra",
@@ -266,7 +266,7 @@ export class AvataraAnkiView {
             const sel = window.getSelection();
             if (sel && !sel.isCollapsed && sel.toString().trim() !== word.dataset.word)
                 return;
-            lookupPaliWordInDictionary(word.dataset.word);
+            lookupPaliWordInOpenDictionary(word.dataset.word);
         });
         container.querySelector(".av-anki-pali")?.addEventListener("keydown", (e) => {
             if (e.key !== "Enter" && e.key !== " ")
@@ -274,8 +274,8 @@ export class AvataraAnkiView {
             const word = e.target?.closest(".pali-word");
             if (!word?.dataset.word)
                 return;
-            e.preventDefault();
-            lookupPaliWordInDictionary(word.dataset.word);
+            if (lookupPaliWordInOpenDictionary(word.dataset.word))
+                e.preventDefault();
         });
     }
     start(chapter) {
