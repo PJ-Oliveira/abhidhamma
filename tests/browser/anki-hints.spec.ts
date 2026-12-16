@@ -34,6 +34,12 @@ for (const size of SIZES) {
 
     for (const lang of LANGS) {
       test(`[${lang}] hints sit inside the screen, above the reveal button, and stay readable`, async ({ page }) => {
+        const problems: string[] = [];
+        page.on("pageerror", (e) => problems.push(`pageerror: ${e.message}`));
+        page.on("console", (m) => {
+          // playwright.config blocks service workers, so the app's own registration always logs this one line.
+          if (m.type() === "error" && !m.text().includes("Service Worker registration failed")) problems.push(`console: ${m.text()}`);
+        });
         await openChapterZero(page, lang);
 
         // No horizontal scrolling anywhere on the page.
@@ -74,6 +80,7 @@ for (const size of SIZES) {
         await expect(page.locator(".av-anki-translation")).toBeVisible();
         await expect(box).toBeVisible();
         expect(await horizontalOverflow(page)).toBeLessThanOrEqual(0);
+        expect(problems).toEqual([]);
       });
     }
   });

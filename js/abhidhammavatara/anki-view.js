@@ -1,6 +1,6 @@
-import { previewAnkiIntervals } from "../abhidhamma-srs/scheduler.js?v=4bf6830b";
-import { lookupPaliWordInDictionary } from "../selection.js?v=4bf6830b";
-import { applyAvataraAnkiRating, buildAvataraAnkiQueue, cardStateOf, isDueInSession, summarizeChapter, summarizeDeck, } from "./anki-engine.js?v=4bf6830b";
+import { previewAnkiIntervals } from "../abhidhamma-srs/scheduler.js?v=2592b205";
+import { lookupPaliWordInDictionary } from "../selection.js?v=2592b205";
+import { applyAvataraAnkiRating, buildAvataraAnkiQueue, cardStateOf, isDueInSession, summarizeChapter, summarizeDeck, } from "./anki-engine.js?v=2592b205";
 export const ANKI_STRINGS = {
     pt: {
         title: "Anki — Abhidhammāvatāra",
