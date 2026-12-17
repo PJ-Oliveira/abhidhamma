@@ -27,7 +27,7 @@ from build_avatara_hints import ROOT, VERSES, WORD_RE, Resolver  # noqa: E402
 
 OVERRIDES = ROOT / "scripts/avatara_wordgloss_overrides.json"
 OUT = ROOT / "data/srs/abhidhammavatara_words.json"
-REVIEWED_CHAPTERS = [1, 2, 3, 4, 5, 6, 7, 8]
+REVIEWED_CHAPTERS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
 
 
 def main() -> int:
@@ -56,7 +56,7 @@ def main() -> int:
     payload = {
         "schemaVersion": 1,
         "work": "abhidhammavatara",
-        "status": "chapters 1-8 reviewed; other chapters dictionary-only",
+        "status": "chapters 1-12 reviewed; other chapters dictionary-only",
         "reviewedChapters": REVIEWED_CHAPTERS,
         "flags": {"r": "reviewed by hand", "t": "Pāli term kept untranslated", "d": "dictionary sense"},
         "forms": dict(sorted(forms.items())),
