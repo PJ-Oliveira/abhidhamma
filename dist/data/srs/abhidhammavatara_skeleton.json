@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "work": "abhidhammavatara",
- "status": "chapters 1-4 hand-curated",
+ "status": "chapters 1-8 hand-curated",
  "nodes": [
   {
    "id": "c1",
@@ -755,6 +755,526 @@
   {
    "id": "c4.end",
    "parent": "c4",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão do capítulo",
+    "en": "Chapter conclusion",
+    "es": "Conclusión del capítulo"
+   }
+  },
+  {
+   "id": "c5",
+   "parent": null,
+   "pali": "Bhūmipuggalacittuppatti",
+   "label": {
+    "pt": "Os cittas por plano e por pessoa",
+    "en": "The cittas by plane and by person",
+    "es": "Los cittas por plano y por persona"
+   }
+  },
+  {
+   "id": "c5.intro",
+   "parent": "c5",
+   "pali": "Uddesa",
+   "label": {
+    "pt": "Apresentação",
+    "en": "Introduction",
+    "es": "Presentación"
+   }
+  },
+  {
+   "id": "c5.bhumi",
+   "parent": "c5",
+   "pali": "Gati · bhava · bhūmi",
+   "label": {
+    "pt": "Destinos, existências e os 30 planos",
+    "en": "Destinies, existences and the 30 planes",
+    "es": "Destinos, existencias y los 30 planos"
+   }
+  },
+  {
+   "id": "c5.puggala",
+   "parent": "c5",
+   "pali": "Paṭisandhi · puggala",
+   "label": {
+    "pt": "Renascimentos e os 11 tipos de pessoa",
+    "en": "Rebirths and the 11 kinds of person",
+    "es": "Renacimientos y los 11 tipos de persona"
+   }
+  },
+  {
+   "id": "c5.bh",
+   "parent": "c5",
+   "pali": "Bhūmivasena",
+   "label": {
+    "pt": "Por plano",
+    "en": "By plane",
+    "es": "Por plano"
+   }
+  },
+  {
+   "id": "c5.bh.count",
+   "parent": "c5.bh",
+   "pali": "Kati bhūmīsu",
+   "label": {
+    "pt": "Em quantos planos surge cada citta",
+    "en": "In how many planes each citta arises",
+    "es": "En cuántos planos surge cada citta"
+   }
+  },
+  {
+   "id": "c5.bh.where",
+   "parent": "c5.bh",
+   "pali": "Katthi kati",
+   "label": {
+    "pt": "Quais cittas em cada tipo de plano",
+    "en": "Which cittas in each kind of plane",
+    "es": "Qué cittas en cada tipo de plano"
+   }
+  },
+  {
+   "id": "c5.pg",
+   "parent": "c5",
+   "pali": "Puggalavasena",
+   "label": {
+    "pt": "Por pessoa",
+    "en": "By person",
+    "es": "Por persona"
+   }
+  },
+  {
+   "id": "c5.pg.kama",
+   "parent": "c5.pg",
+   "pali": "Kāmabhūmi",
+   "label": {
+    "pt": "Pessoas na esfera sensorial",
+    "en": "Persons in the sense sphere",
+    "es": "Personas en la esfera sensorial"
+   }
+  },
+  {
+   "id": "c5.pg.jh1",
+   "parent": "c5.pg",
+   "pali": "Paṭhamajjhānabhūmi",
+   "label": {
+    "pt": "Planos do primeiro jhāna",
+    "en": "Planes of the first jhāna",
+    "es": "Planos del primer jhāna"
+   }
+  },
+  {
+   "id": "c5.pg.jh2",
+   "parent": "c5.pg",
+   "pali": "Dutiyajjhānabhūmi",
+   "label": {
+    "pt": "Planos do segundo jhāna",
+    "en": "Planes of the second jhāna",
+    "es": "Planos del segundo jhāna"
+   }
+  },
+  {
+   "id": "c5.pg.jh3",
+   "parent": "c5.pg",
+   "pali": "Parittasubhādi · Vehapphala · Suddhāvāsa",
+   "label": {
+    "pt": "Planos superiores da matéria sutil",
+    "en": "Higher fine-material planes",
+    "es": "Planos superiores de la materia sutil"
+   }
+  },
+  {
+   "id": "c5.pg.aru",
+   "parent": "c5.pg",
+   "pali": "Arūpabhūmi",
+   "label": {
+    "pt": "Pessoas nos quatro planos imateriais",
+    "en": "Persons in the four immaterial planes",
+    "es": "Personas en los cuatro planos inmateriales"
+   }
+  },
+  {
+   "id": "c5.aru",
+   "parent": "c5",
+   "pali": "Arūpabhūmi · citta",
+   "label": {
+    "pt": "Quais cittas em cada plano imaterial",
+    "en": "Which cittas in each immaterial plane",
+    "es": "Qué cittas en cada plano inmaterial"
+   }
+  },
+  {
+   "id": "c5.kind",
+   "parent": "c5",
+   "pali": "Cittavasena",
+   "label": {
+    "pt": "Por tipo de citta: quem tem o quê",
+    "en": "By kind of citta: who has which",
+    "es": "Por tipo de citta: quién tiene qué"
+   }
+  },
+  {
+   "id": "c5.end",
+   "parent": "c5",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão do capítulo",
+    "en": "Chapter conclusion",
+    "es": "Conclusión del capítulo"
+   }
+  },
+  {
+   "id": "c6",
+   "parent": null,
+   "pali": "Ārammaṇavibhāga",
+   "label": {
+    "pt": "O objeto de cada citta",
+    "en": "The object of each citta",
+    "es": "El objeto de cada citta"
+   }
+  },
+  {
+   "id": "c6.intro",
+   "parent": "c6",
+   "pali": "Uddesa",
+   "label": {
+    "pt": "Apresentação",
+    "en": "Introduction",
+    "es": "Presentación"
+   }
+  },
+  {
+   "id": "c6.six",
+   "parent": "c6",
+   "pali": "Chaḷārammaṇa",
+   "label": {
+    "pt": "Os seis objetos",
+    "en": "The six objects",
+    "es": "Los seis objetos"
+   },
+   "tiles": [
+    "rp_10",
+    "rp_11",
+    "rp_12",
+    "rp_13",
+    "rp_01",
+    "rp_03",
+    "rp_04"
+   ]
+  },
+  {
+   "id": "c6.vada",
+   "parent": "c6",
+   "pali": "Paravāda",
+   "label": {
+    "pt": "Objetos sutis não viram objeto mental",
+    "en": "Subtle objects do not become mental objects",
+    "es": "Los objetos sutiles no se vuelven objeto mental"
+   }
+  },
+  {
+   "id": "c6.tika",
+   "parent": "c6",
+   "pali": "Paritta · mahaggata · appamāṇa",
+   "label": {
+    "pt": "Objeto limitado, sublime ou imensurável",
+    "en": "Limited, sublime or measureless object",
+    "es": "Objeto limitado, sublime o inconmensurable"
+   }
+  },
+  {
+   "id": "c6.time",
+   "parent": "c6",
+   "pali": "Atīta · anāgata · paccuppanna",
+   "label": {
+    "pt": "Objeto passado, futuro ou presente",
+    "en": "Past, future or present object",
+    "es": "Objeto pasado, futuro o presente"
+   }
+  },
+  {
+   "id": "c6.all",
+   "parent": "c6",
+   "pali": "Sabbārammaṇa",
+   "label": {
+    "pt": "Quem pode conhecer tudo, até o caminho e o fruto",
+    "en": "Who can know everything, even path and fruit",
+    "es": "Quién puede conocer todo, incluso camino y fruto"
+   }
+  },
+  {
+   "id": "c6.which",
+   "parent": "c6",
+   "pali": "Ārammaṇapaccaya",
+   "label": {
+    "pt": "Qual citta é objeto de qual",
+    "en": "Which citta is the object of which",
+    "es": "Qué citta es objeto de cuál"
+   }
+  },
+  {
+   "id": "c6.kama",
+   "parent": "c6",
+   "pali": "Kāmāvacarārammaṇa",
+   "label": {
+    "pt": "Objetos dos cittas sensoriais e sublimes",
+    "en": "Objects of sense-sphere and sublime cittas",
+    "es": "Objetos de los cittas sensoriales y sublimes"
+   }
+  },
+  {
+   "id": "c6.aru",
+   "parent": "c6",
+   "pali": "Arūpārammaṇa",
+   "label": {
+    "pt": "Os imateriais como objeto uns dos outros",
+    "en": "The immaterial ones as each other's object",
+    "es": "Los inmateriales como objeto unos de otros"
+   }
+  },
+  {
+   "id": "c6.end",
+   "parent": "c6",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão do capítulo",
+    "en": "Chapter conclusion",
+    "es": "Conclusión del capítulo"
+   }
+  },
+  {
+   "id": "c7",
+   "parent": null,
+   "pali": "Vipākuppatti",
+   "label": {
+    "pt": "Como o kamma produz os resultantes",
+    "en": "How kamma produces the resultants",
+    "es": "Cómo el kamma produce los resultantes"
+   }
+  },
+  {
+   "id": "c7.intro",
+   "parent": "c7",
+   "pali": "Uddesa",
+   "label": {
+    "pt": "29 kammas e 32 resultantes",
+    "en": "29 kammas and 32 resultants",
+    "es": "29 kammas y 32 resultantes"
+   }
+  },
+  {
+   "id": "c7.rules",
+   "parent": "c7",
+   "pali": "Niyama",
+   "label": {
+    "pt": "Regras gerais: qual kamma dá qual fruto",
+    "en": "General rules: which kamma gives which fruit",
+    "es": "Reglas generales: qué kamma da qué fruto"
+   }
+  },
+  {
+   "id": "c7.ti",
+   "parent": "c7",
+   "pali": "Tihetuka → tihetuka",
+   "label": {
+    "pt": "Kamma de 3 raízes, renascimento de 3 raízes",
+    "en": "3-root kamma, 3-root rebirth",
+    "es": "Kamma de 3 raíces, renacimiento de 3 raíces"
+   }
+  },
+  {
+   "id": "c7.dvi",
+   "parent": "c7",
+   "pali": "Dvihetuka → dvihetuka",
+   "label": {
+    "pt": "Kamma de 2 raízes, renascimento de 2 raízes",
+    "en": "2-root kamma, 2-root rebirth",
+    "es": "Kamma de 2 raíces, renacimiento de 2 raíces"
+   }
+  },
+  {
+   "id": "c7.ahetu",
+   "parent": "c7",
+   "pali": "Dvihetuka → ahetuka",
+   "label": {
+    "pt": "Kamma de 2 raízes, renascimento sem raiz",
+    "en": "2-root kamma, rootless rebirth",
+    "es": "Kamma de 2 raíces, renacimiento sin raíz"
+   }
+  },
+  {
+   "id": "c7.tad",
+   "parent": "c7",
+   "pali": "Tadārammaṇa",
+   "label": {
+    "pt": "Regras do registro (tadārammaṇa)",
+    "en": "Rules of registering (tadārammaṇa)",
+    "es": "Reglas del registro (tadārammaṇa)"
+   }
+  },
+  {
+   "id": "c7.niyama",
+   "parent": "c7",
+   "pali": "Pañca niyāmā",
+   "label": {
+    "pt": "As cinco ordens",
+    "en": "The five orders",
+    "es": "Los cinco órdenes"
+   }
+  },
+  {
+   "id": "c7.end",
+   "parent": "c7",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão do capítulo",
+    "en": "Chapter conclusion",
+    "es": "Conclusión del capítulo"
+   }
+  },
+  {
+   "id": "c8",
+   "parent": null,
+   "pali": "Pakiṇṇaka",
+   "label": {
+    "pt": "Temas diversos",
+    "en": "Miscellaneous topics",
+    "es": "Temas diversos"
+   }
+  },
+  {
+   "id": "c8.intro",
+   "parent": "c8",
+   "pali": "Uddesa",
+   "label": {
+    "pt": "Apresentação",
+    "en": "Introduction",
+    "es": "Presentación"
+   }
+  },
+  {
+   "id": "c8.makkata",
+   "parent": "c8",
+   "pali": "Makkaṭaka-upamā",
+   "label": {
+    "pt": "O símile da aranha",
+    "en": "The simile of the spider",
+    "es": "El símil de la araña"
+   }
+  },
+  {
+   "id": "c8.dvara",
+   "parent": "c8",
+   "pali": "Dvidvāra",
+   "label": {
+    "pt": "Duas portas no mesmo instante: o símile do pássaro",
+    "en": "Two doors at one instant: the bird simile",
+    "es": "Dos puertas en el mismo instante: el símil del pájaro"
+   }
+  },
+  {
+   "id": "c8.paccaya",
+   "parent": "c8",
+   "pali": "Catupaccaya",
+   "label": {
+    "pt": "As quatro condições de cada consciência",
+    "en": "The four conditions of each consciousness",
+    "es": "Las cuatro condiciones de cada conciencia"
+   },
+   "tiles": [
+    "rp_05",
+    "rp_06",
+    "rp_07",
+    "rp_08",
+    "rp_09",
+    "rp_10",
+    "rp_11",
+    "rp_12",
+    "rp_13",
+    "rp_01",
+    "rp_02",
+    "rp_03",
+    "rp_04",
+    "rp_19",
+    "rp_16",
+    "ct_07"
+   ]
+  },
+  {
+   "id": "c8.pati",
+   "parent": "c8",
+   "pali": "Paṭisandhārammaṇa",
+   "label": {
+    "pt": "O objeto do renascimento",
+    "en": "The object of rebirth",
+    "es": "El objeto del renacimiento"
+   }
+  },
+  {
+   "id": "c8.tad",
+   "parent": "c8",
+   "pali": "Tadārammaṇa",
+   "label": {
+    "pt": "Quando há e quando não há registro",
+    "en": "When there is and is not registering",
+    "es": "Cuándo hay y cuándo no hay registro"
+   }
+  },
+  {
+   "id": "c8.aku",
+   "parent": "c8",
+   "pali": "Akusalavipāka",
+   "label": {
+    "pt": "Os resultantes do akusala",
+    "en": "The resultants of akusala",
+    "es": "Los resultantes del akusala"
+   }
+  },
+  {
+   "id": "c8.kir",
+   "parent": "c8",
+   "pali": "Kiriya",
+   "label": {
+    "pt": "Funcionais: ação sem fruto",
+    "en": "Functional: action without fruit",
+    "es": "Funcionales: acción sin fruto"
+   }
+  },
+  {
+   "id": "c8.hetu",
+   "parent": "c8",
+   "pali": "Paccaya · hetu",
+   "label": {
+    "pt": "Condição e raiz (hetu)",
+    "en": "Condition and root (hetu)",
+    "es": "Condición y raíz (hetu)"
+   },
+   "tiles": [
+    "ct_18",
+    "ct_21",
+    "ct_14",
+    "ct_32",
+    "ct_33",
+    "ct_52"
+   ]
+  },
+  {
+   "id": "c8.adhi",
+   "parent": "c8",
+   "pali": "Adhipati",
+   "label": {
+    "pt": "Os quatro predominantes",
+    "en": "The four predominants",
+    "es": "Los cuatro predominantes"
+   },
+   "tiles": [
+    "ct_13",
+    "ct_11",
+    "ct_52"
+   ]
+  },
+  {
+   "id": "c8.end",
+   "parent": "c8",
    "pali": "Nigamana",
    "label": {
     "pt": "Conclusão do capítulo",
@@ -1739,6 +2259,1761 @@
   {
    "n": 181,
    "node": "c4.end"
+  },
+  {
+   "n": 182,
+   "node": "c5.intro"
+  },
+  {
+   "n": 183,
+   "node": "c5.bhumi",
+   "cue": "5 gati · 3 bhava"
+  },
+  {
+   "n": 184,
+   "node": "c5.bhumi",
+   "cue": "30 bhūmi"
+  },
+  {
+   "n": 185,
+   "node": "c5.puggala",
+   "cue": "19 paṭisandhicitta"
+  },
+  {
+   "n": 186,
+   "node": "c5.puggala",
+   "cue": "19 sacittaka + 1 acittaka"
+  },
+  {
+   "n": 187,
+   "node": "c5.puggala",
+   "cue": "19 + 1 = 20"
+  },
+  {
+   "n": 188,
+   "node": "c5.puggala",
+   "cue": "3 puthujjana + 8 ariya = 11"
+  },
+  {
+   "n": 189,
+   "node": "c5.intro"
+  },
+  {
+   "n": 190,
+   "node": "c5.bh.count",
+   "cue": "14 → 30 bhūmi"
+  },
+  {
+   "n": 191,
+   "node": "c5.bh.count",
+   "cue": "20 kāma · 5 rūpa · 4 arūpa"
+  },
+  {
+   "n": 192,
+   "node": "c5.bh.count",
+   "cue": "20 + 5 + 4 + 18 + 42 = 89"
+  },
+  {
+   "n": 193,
+   "node": "c5.bh.count",
+   "cue": "13 → 30 − 4 = 26"
+  },
+  {
+   "n": 194,
+   "node": "c5.bh.count",
+   "cue": "6 → 30 − 4 = 26"
+  },
+  {
+   "n": 195,
+   "node": "c5.bh.count",
+   "cue": "5 → 30 − 5 = 25"
+  },
+  {
+   "n": 196,
+   "node": "c5.bh.count",
+   "cue": "2 → 30 − 1 − 4 = 25"
+  },
+  {
+   "n": 197,
+   "node": "c5.bh.count",
+   "cue": "2 → 30 − 2 − 4 = 24"
+  },
+  {
+   "n": 198,
+   "node": "c5.bh.count",
+   "cue": "2 → 30 − 4 − 3 = 23"
+  },
+  {
+   "n": 199,
+   "node": "c5.bh.count",
+   "cue": "11 → 30 − 8 = 22"
+  },
+  {
+   "n": 200,
+   "node": "c5.bh.count",
+   "cue": "4 → 30 − 9 = 21"
+  },
+  {
+   "n": 201,
+   "node": "c5.bh.count",
+   "cue": "1 → 30 − 5 − 4 − 4 = 17"
+  },
+  {
+   "n": 202,
+   "node": "c5.bh.count",
+   "cue": "12 → 30 − 19 = 11"
+  },
+  {
+   "n": 203,
+   "node": "c5.bh.count",
+   "cue": "8 → 6 deva + 1 manussa = 7"
+  },
+  {
+   "n": 204,
+   "node": "c5.bh.count",
+   "cue": "1 → 6 · 4 → 3"
+  },
+  {
+   "n": 205,
+   "node": "c5.bh.count",
+   "cue": "14 + 13 + 6 + 5 + 2 + 2 + 2 + 11 + 4 + 1 + 12 + 8 + 1 + 4 + 4 = 89"
+  },
+  {
+   "n": 206,
+   "node": "c5.bh.where",
+   "cue": "37 → apāya"
+  },
+  {
+   "n": 207,
+   "node": "c5.bh.where",
+   "cue": "37 + 52 = 89"
+  },
+  {
+   "n": 208,
+   "node": "c5.bh.where",
+   "cue": "89 − 9 = 80"
+  },
+  {
+   "n": 209,
+   "node": "c5.bh.where"
+  },
+  {
+   "n": 210,
+   "node": "c5.bh.where"
+  },
+  {
+   "n": 211,
+   "node": "c5.bh.where",
+   "cue": "4 + 1 + 4 = 9"
+  },
+  {
+   "n": 212,
+   "node": "c5.bh.where",
+   "cue": "51"
+  },
+  {
+   "n": 213,
+   "node": "c5.bh.where",
+   "cue": "43 ✕ arūpa"
+  },
+  {
+   "n": 214,
+   "node": "c5.bh.where"
+  },
+  {
+   "n": 215,
+   "node": "c5.pg.kama",
+   "cue": "37"
+  },
+  {
+   "n": 216,
+   "node": "c5.pg.kama",
+   "cue": "37 + 52 = 89"
+  },
+  {
+   "n": 217,
+   "node": "c5.pg.kama",
+   "cue": "37 + 4 = 41"
+  },
+  {
+   "n": 218,
+   "node": "c5.pg.kama"
+  },
+  {
+   "n": 219,
+   "node": "c5.pg.kama",
+   "cue": "27 + 8 + 4 + 9 = 48 · 41 + 48 = 89"
+  },
+  {
+   "n": 220,
+   "node": "c5.pg.kama",
+   "cue": "41 + 4 + 9 = 54"
+  },
+  {
+   "n": 221,
+   "node": "c5.pg.kama",
+   "cue": "41 + 4 + 9 = 54"
+  },
+  {
+   "n": 222,
+   "node": "c5.pg.kama",
+   "cue": "54 + 35 = 89"
+  },
+  {
+   "n": 223,
+   "node": "c5.pg.kama",
+   "cue": "50 + 39 = 89"
+  },
+  {
+   "n": 224,
+   "node": "c5.pg.kama"
+  },
+  {
+   "n": 225,
+   "node": "c5.pg.kama"
+  },
+  {
+   "n": 226,
+   "node": "c5.pg.kama",
+   "cue": "44"
+  },
+  {
+   "n": 227,
+   "node": "c5.pg.kama",
+   "cue": "4 magga · 1 citta"
+  },
+  {
+   "n": 228,
+   "node": "c5.pg.jh1"
+  },
+  {
+   "n": 229,
+   "node": "c5.pg.jh1"
+  },
+  {
+   "n": 230,
+   "node": "c5.pg.jh1"
+  },
+  {
+   "n": 231,
+   "node": "c5.pg.jh1",
+   "cue": "35 + 54 = 89"
+  },
+  {
+   "n": 232,
+   "node": "c5.pg.jh1",
+   "cue": "35 − 5 + 1 = 31"
+  },
+  {
+   "n": 233,
+   "node": "c5.pg.jh1",
+   "cue": "31"
+  },
+  {
+   "n": 234,
+   "node": "c5.pg.jh1",
+   "cue": "31"
+  },
+  {
+   "n": 235,
+   "node": "c5.pg.jh1"
+  },
+  {
+   "n": 236,
+   "node": "c5.pg.jh1",
+   "cue": "2 + 1 + 2 + 20 + 1 + 1 = 27"
+  },
+  {
+   "n": 237,
+   "node": "c5.pg.jh2",
+   "cue": "36"
+  },
+  {
+   "n": 238,
+   "node": "c5.pg.jh2",
+   "cue": "36 − 5 + 1 = 32"
+  },
+  {
+   "n": 239,
+   "node": "c5.pg.jh2",
+   "cue": "32"
+  },
+  {
+   "n": 240,
+   "node": "c5.pg.jh2",
+   "cue": "32"
+  },
+  {
+   "n": 241,
+   "node": "c5.pg.jh2",
+   "cue": "28"
+  },
+  {
+   "n": 242,
+   "node": "c5.pg.jh3",
+   "cue": "35"
+  },
+  {
+   "n": 243,
+   "node": "c5.pg.jh3",
+   "cue": "31"
+  },
+  {
+   "n": 244,
+   "node": "c5.pg.jh3",
+   "cue": "27"
+  },
+  {
+   "n": 245,
+   "node": "c5.pg.jh3",
+   "cue": "31"
+  },
+  {
+   "n": 246,
+   "node": "c5.pg.jh3",
+   "cue": "27"
+  },
+  {
+   "n": 247,
+   "node": "c5.pg.aru",
+   "cue": "24"
+  },
+  {
+   "n": 248,
+   "node": "c5.pg.aru",
+   "cue": "24 − 5 + 1 = 20"
+  },
+  {
+   "n": 249,
+   "node": "c5.pg.aru",
+   "cue": "20"
+  },
+  {
+   "n": 250,
+   "node": "c5.pg.aru",
+   "cue": "15 · 23"
+  },
+  {
+   "n": 251,
+   "node": "c5.pg.aru",
+   "cue": "23 · 19"
+  },
+  {
+   "n": 252,
+   "node": "c5.pg.aru",
+   "cue": "12 + 1 + 1 = 14"
+  },
+  {
+   "n": 253,
+   "node": "c5.pg.aru",
+   "cue": "22"
+  },
+  {
+   "n": 254,
+   "node": "c5.pg.aru",
+   "cue": "18"
+  },
+  {
+   "n": 255,
+   "node": "c5.pg.aru",
+   "cue": "18"
+  },
+  {
+   "n": 256,
+   "node": "c5.pg.aru",
+   "cue": "13"
+  },
+  {
+   "n": 257,
+   "node": "c5.pg.aru",
+   "cue": "21"
+  },
+  {
+   "n": 258,
+   "node": "c5.pg.aru",
+   "cue": "17"
+  },
+  {
+   "n": 259,
+   "node": "c5.pg.aru",
+   "cue": "17"
+  },
+  {
+   "n": 260,
+   "node": "c5.pg.aru",
+   "cue": "12"
+  },
+  {
+   "n": 261,
+   "node": "c5.aru"
+  },
+  {
+   "n": 262,
+   "node": "c5.aru"
+  },
+  {
+   "n": 263,
+   "node": "c5.aru"
+  },
+  {
+   "n": 264,
+   "node": "c5.aru"
+  },
+  {
+   "n": 265,
+   "node": "c5.aru",
+   "cue": "3 + 8 + 10 + 4 + 4 + 1 + 9 + 4 = 43"
+  },
+  {
+   "n": 266,
+   "node": "c5.aru"
+  },
+  {
+   "n": 267,
+   "node": "c5.aru",
+   "cue": "43 + 46 = 89"
+  },
+  {
+   "n": 268,
+   "node": "c5.aru"
+  },
+  {
+   "n": 269,
+   "node": "c5.aru",
+   "cue": "40"
+  },
+  {
+   "n": 270,
+   "node": "c5.aru"
+  },
+  {
+   "n": 271,
+   "node": "c5.aru",
+   "cue": "1 + 8 + 4 = 13"
+  },
+  {
+   "n": 272,
+   "node": "c5.aru",
+   "cue": "13 · 12"
+  },
+  {
+   "n": 273,
+   "node": "c5.aru",
+   "cue": "11 · 10"
+  },
+  {
+   "n": 274,
+   "node": "c5.aru",
+   "cue": "19"
+  },
+  {
+   "n": 275,
+   "node": "c5.kind"
+  },
+  {
+   "n": 276,
+   "node": "c5.kind",
+   "cue": "4 + 9 = 13"
+  },
+  {
+   "n": 277,
+   "node": "c5.kind",
+   "cue": "4"
+  },
+  {
+   "n": 278,
+   "node": "c5.kind"
+  },
+  {
+   "n": 279,
+   "node": "c5.kind",
+   "cue": "10 + 3 + 3 + 1 = 17"
+  },
+  {
+   "n": 280,
+   "node": "c5.kind",
+   "cue": "9"
+  },
+  {
+   "n": 281,
+   "node": "c5.kind"
+  },
+  {
+   "n": 282,
+   "node": "c5.kind",
+   "cue": "8 + 4 + 1 = 13"
+  },
+  {
+   "n": 283,
+   "node": "c5.kind",
+   "cue": "2"
+  },
+  {
+   "n": 284,
+   "node": "c5.kind",
+   "cue": "4 + 1 = 5"
+  },
+  {
+   "n": 285,
+   "node": "c5.kind",
+   "cue": "1"
+  },
+  {
+   "n": 286,
+   "node": "c5.end"
+  },
+  {
+   "n": 287,
+   "node": "c5.end"
+  },
+  {
+   "n": 288,
+   "node": "c5.end"
+  },
+  {
+   "n": 289,
+   "node": "c5.end"
+  },
+  {
+   "n": 290,
+   "node": "c5.end"
+  },
+  {
+   "n": 291,
+   "node": "c6.intro"
+  },
+  {
+   "n": 292,
+   "node": "c6.six",
+   "tiles": [
+    "rp_10",
+    "rp_11",
+    "rp_12",
+    "rp_13",
+    "rp_01",
+    "rp_03",
+    "rp_04"
+   ],
+   "cue": "rūpa · sadda · gandha · rasa · phoṭṭhabba · dhamma = 6"
+  },
+  {
+   "n": 293,
+   "node": "c6.six",
+   "tiles": [
+    "rp_10"
+   ]
+  },
+  {
+   "n": 294,
+   "node": "c6.six",
+   "tiles": [
+    "rp_11"
+   ],
+   "cue": "cittaja + utuja = 2"
+  },
+  {
+   "n": 295,
+   "node": "c6.six",
+   "tiles": [
+    "rp_11"
+   ]
+  },
+  {
+   "n": 296,
+   "node": "c6.six",
+   "tiles": [
+    "rp_12"
+   ]
+  },
+  {
+   "n": 297,
+   "node": "c6.six",
+   "tiles": [
+    "rp_13"
+   ]
+  },
+  {
+   "n": 298,
+   "node": "c6.six",
+   "tiles": [
+    "rp_01",
+    "rp_03",
+    "rp_04"
+   ],
+   "cue": "pathavī · tejo · vāyo = 3"
+  },
+  {
+   "n": 299,
+   "node": "c6.six"
+  },
+  {
+   "n": 300,
+   "node": "c6.six",
+   "cue": "kāma 6 · rūpa 3 · arūpa 1"
+  },
+  {
+   "n": 301,
+   "node": "c6.vada"
+  },
+  {
+   "n": 302,
+   "node": "c6.vada"
+  },
+  {
+   "n": 303,
+   "node": "c6.vada"
+  },
+  {
+   "n": 304,
+   "node": "c6.vada"
+  },
+  {
+   "n": 305,
+   "node": "c6.vada"
+  },
+  {
+   "n": 306,
+   "node": "c6.tika"
+  },
+  {
+   "n": 307,
+   "node": "c6.tika",
+   "cue": "23 + 2 = 25"
+  },
+  {
+   "n": 308,
+   "node": "c6.tika"
+  },
+  {
+   "n": 309,
+   "node": "c6.tika",
+   "cue": "10 + 3 = 13"
+  },
+  {
+   "n": 310,
+   "node": "c6.tika"
+  },
+  {
+   "n": 311,
+   "node": "c6.tika",
+   "cue": "13 kāma · 4 rūpa · 0 arūpa"
+  },
+  {
+   "n": 312,
+   "node": "c6.tika",
+   "cue": "8 + 3 = 11"
+  },
+  {
+   "n": 313,
+   "node": "c6.tika"
+  },
+  {
+   "n": 314,
+   "node": "c6.tika",
+   "cue": "2 × 3 = 6"
+  },
+  {
+   "n": 315,
+   "node": "c6.tika",
+   "cue": "8 → Nibbāna"
+  },
+  {
+   "n": 316,
+   "node": "c6.tika"
+  },
+  {
+   "n": 317,
+   "node": "c6.tika",
+   "cue": "4 + 4 + 12 = 20"
+  },
+  {
+   "n": 318,
+   "node": "c6.tika"
+  },
+  {
+   "n": 319,
+   "node": "c6.tika",
+   "cue": "4 + 4 + 2 + 1 = 11"
+  },
+  {
+   "n": 320,
+   "node": "c6.tika"
+  },
+  {
+   "n": 321,
+   "node": "c6.time",
+   "cue": "2 × 3 = 6"
+  },
+  {
+   "n": 322,
+   "node": "c6.time",
+   "cue": "10 + 3 = 13"
+  },
+  {
+   "n": 323,
+   "node": "c6.time",
+   "cue": "8 + 3 + 1 = 12"
+  },
+  {
+   "n": 324,
+   "node": "c6.time"
+  },
+  {
+   "n": 325,
+   "node": "c6.time"
+  },
+  {
+   "n": 326,
+   "node": "c6.time"
+  },
+  {
+   "n": 327,
+   "node": "c6.all",
+   "cue": "5 + 1 = 6"
+  },
+  {
+   "n": 328,
+   "node": "c6.all"
+  },
+  {
+   "n": 329,
+   "node": "c6.all"
+  },
+  {
+   "n": 330,
+   "node": "c6.all",
+   "cue": "4 + 4 + 2 + 1 = 11"
+  },
+  {
+   "n": 331,
+   "node": "c6.all"
+  },
+  {
+   "n": 332,
+   "node": "c6.all",
+   "cue": "6"
+  },
+  {
+   "n": 333,
+   "node": "c6.all",
+   "cue": "4 + 1 + 1 = 6"
+  },
+  {
+   "n": 334,
+   "node": "c6.all",
+   "cue": "4 + 1 = 5"
+  },
+  {
+   "n": 335,
+   "node": "c6.all"
+  },
+  {
+   "n": 336,
+   "node": "c6.all"
+  },
+  {
+   "n": 337,
+   "node": "c6.all"
+  },
+  {
+   "n": 338,
+   "node": "c6.all"
+  },
+  {
+   "n": 339,
+   "node": "c6.which"
+  },
+  {
+   "n": 340,
+   "node": "c6.which"
+  },
+  {
+   "n": 341,
+   "node": "c6.which",
+   "cue": "kāmakusala → 6"
+  },
+  {
+   "n": 342,
+   "node": "c6.which",
+   "cue": "rūpakusala → 5"
+  },
+  {
+   "n": 343,
+   "node": "c6.which"
+  },
+  {
+   "n": 344,
+   "node": "c6.which",
+   "cue": "arūpakusala → 8"
+  },
+  {
+   "n": 345,
+   "node": "c6.which"
+  },
+  {
+   "n": 346,
+   "node": "c6.which",
+   "cue": "lokuttarakusala → 4"
+  },
+  {
+   "n": 347,
+   "node": "c6.which",
+   "cue": "akusala → 6"
+  },
+  {
+   "n": 348,
+   "node": "c6.which"
+  },
+  {
+   "n": 349,
+   "node": "c6.which",
+   "cue": "kāmavipāka → 6"
+  },
+  {
+   "n": 350,
+   "node": "c6.which"
+  },
+  {
+   "n": 351,
+   "node": "c6.which",
+   "cue": "rūpavipāka → 5"
+  },
+  {
+   "n": 352,
+   "node": "c6.which"
+  },
+  {
+   "n": 353,
+   "node": "c6.which"
+  },
+  {
+   "n": 354,
+   "node": "c6.which",
+   "cue": "kāmakiriya → 6"
+  },
+  {
+   "n": 355,
+   "node": "c6.which",
+   "cue": "rūpakiriya → 5"
+  },
+  {
+   "n": 356,
+   "node": "c6.which",
+   "cue": "arūpakiriya → 5 + 1 = 6"
+  },
+  {
+   "n": 357,
+   "node": "c6.which",
+   "tiles": [
+    "rp_10"
+   ]
+  },
+  {
+   "n": 358,
+   "node": "c6.which",
+   "cue": "rūpa → 6"
+  },
+  {
+   "n": 359,
+   "node": "c6.which"
+  },
+  {
+   "n": 360,
+   "node": "c6.which",
+   "cue": "Nibbāna → 6"
+  },
+  {
+   "n": 361,
+   "node": "c6.which"
+  },
+  {
+   "n": 362,
+   "node": "c6.which",
+   "cue": "paññatti → 9"
+  },
+  {
+   "n": 363,
+   "node": "c6.kama",
+   "cue": "2 × 5 = 10 · 3 pañcārammaṇa"
+  },
+  {
+   "n": 364,
+   "node": "c6.kama",
+   "cue": "10 + 3 + 41 = 54"
+  },
+  {
+   "n": 365,
+   "node": "c6.kama"
+  },
+  {
+   "n": 366,
+   "node": "c6.aru"
+  },
+  {
+   "n": 367,
+   "node": "c6.aru"
+  },
+  {
+   "n": 368,
+   "node": "c6.aru"
+  },
+  {
+   "n": 369,
+   "node": "c6.aru"
+  },
+  {
+   "n": 370,
+   "node": "c6.aru",
+   "cue": "puthujjana, sekha: 2"
+  },
+  {
+   "n": 371,
+   "node": "c6.aru",
+   "cue": "khīṇāsava: 3"
+  },
+  {
+   "n": 372,
+   "node": "c6.aru",
+   "cue": "khīṇāsava: 3"
+  },
+  {
+   "n": 373,
+   "node": "c6.aru"
+  },
+  {
+   "n": 374,
+   "node": "c6.aru"
+  },
+  {
+   "n": 375,
+   "node": "c6.end"
+  },
+  {
+   "n": 376,
+   "node": "c7.intro"
+  },
+  {
+   "n": 377,
+   "node": "c7.intro",
+   "cue": "29 kamma · 32 vipāka · 3 dvāra · 6 dvāra"
+  },
+  {
+   "n": 378,
+   "node": "c7.rules"
+  },
+  {
+   "n": 379,
+   "node": "c7.rules"
+  },
+  {
+   "n": 380,
+   "node": "c7.rules",
+   "cue": "tihetuka → 3 · 2 · 0 hetu"
+  },
+  {
+   "n": 381,
+   "node": "c7.rules",
+   "cue": "dvihetuka → 2 · 0 hetu"
+  },
+  {
+   "n": 382,
+   "node": "c7.rules",
+   "cue": "tihetuka → paṭisandhi 3 · 2"
+  },
+  {
+   "n": 383,
+   "node": "c7.rules",
+   "cue": "dvihetuka → paṭisandhi 2 · 0"
+  },
+  {
+   "n": 384,
+   "node": "c7.rules"
+  },
+  {
+   "n": 385,
+   "node": "c7.rules",
+   "cue": "1 cetanā → 16 vipāka"
+  },
+  {
+   "n": 386,
+   "node": "c7.rules"
+  },
+  {
+   "n": 387,
+   "node": "c7.ti"
+  },
+  {
+   "n": 388,
+   "node": "c7.ti"
+  },
+  {
+   "n": 389,
+   "node": "c7.ti"
+  },
+  {
+   "n": 390,
+   "node": "c7.ti"
+  },
+  {
+   "n": 391,
+   "node": "c7.ti"
+  },
+  {
+   "n": 392,
+   "node": "c7.ti",
+   "cue": "4"
+  },
+  {
+   "n": 393,
+   "node": "c7.ti"
+  },
+  {
+   "n": 394,
+   "node": "c7.ti"
+  },
+  {
+   "n": 395,
+   "node": "c7.ti"
+  },
+  {
+   "n": 396,
+   "node": "c7.ti",
+   "cue": "5 + 1 = 6"
+  },
+  {
+   "n": 397,
+   "node": "c7.ti"
+  },
+  {
+   "n": 398,
+   "node": "c7.ti",
+   "cue": "6 + 1 = 7"
+  },
+  {
+   "n": 399,
+   "node": "c7.ti"
+  },
+  {
+   "n": 400,
+   "node": "c7.ti"
+  },
+  {
+   "n": 401,
+   "node": "c7.ti"
+  },
+  {
+   "n": 402,
+   "node": "c7.ti"
+  },
+  {
+   "n": 403,
+   "node": "c7.ti",
+   "cue": "7 + 5 = 12"
+  },
+  {
+   "n": 404,
+   "node": "c7.ti",
+   "cue": "12 × 5 = 60"
+  },
+  {
+   "n": 405,
+   "node": "c7.ti",
+   "cue": "60"
+  },
+  {
+   "n": 406,
+   "node": "c7.ti",
+   "cue": "12 + 4 = 16"
+  },
+  {
+   "n": 407,
+   "node": "c7.ti"
+  },
+  {
+   "n": 408,
+   "node": "c7.ti"
+  },
+  {
+   "n": 409,
+   "node": "c7.ti"
+  },
+  {
+   "n": 410,
+   "node": "c7.ti"
+  },
+  {
+   "n": 411,
+   "node": "c7.ti",
+   "cue": "16"
+  },
+  {
+   "n": 412,
+   "node": "c7.ti"
+  },
+  {
+   "n": 413,
+   "node": "c7.ti",
+   "cue": "1 kamma → 1 paṭisandhi · bahū vipāka"
+  },
+  {
+   "n": 414,
+   "node": "c7.ti",
+   "cue": "1 kamma → 1 paṭisandhi · bahū vipāka"
+  },
+  {
+   "n": 415,
+   "node": "c7.dvi"
+  },
+  {
+   "n": 416,
+   "node": "c7.dvi"
+  },
+  {
+   "n": 417,
+   "node": "c7.dvi"
+  },
+  {
+   "n": 418,
+   "node": "c7.dvi"
+  },
+  {
+   "n": 419,
+   "node": "c7.dvi"
+  },
+  {
+   "n": 420,
+   "node": "c7.dvi"
+  },
+  {
+   "n": 421,
+   "node": "c7.dvi"
+  },
+  {
+   "n": 422,
+   "node": "c7.dvi"
+  },
+  {
+   "n": 423,
+   "node": "c7.dvi"
+  },
+  {
+   "n": 424,
+   "node": "c7.dvi",
+   "cue": "2 + 1 + 1 + 4 = 8"
+  },
+  {
+   "n": 425,
+   "node": "c7.dvi",
+   "cue": "8 × 5 = 40"
+  },
+  {
+   "n": 426,
+   "node": "c7.dvi",
+   "cue": "8 + 4 = 12"
+  },
+  {
+   "n": 427,
+   "node": "c7.dvi",
+   "cue": "12"
+  },
+  {
+   "n": 428,
+   "node": "c7.dvi"
+  },
+  {
+   "n": 429,
+   "node": "c7.dvi"
+  },
+  {
+   "n": 430,
+   "node": "c7.ahetu"
+  },
+  {
+   "n": 431,
+   "node": "c7.ahetu"
+  },
+  {
+   "n": 432,
+   "node": "c7.ahetu"
+  },
+  {
+   "n": 433,
+   "node": "c7.ahetu"
+  },
+  {
+   "n": 434,
+   "node": "c7.ahetu"
+  },
+  {
+   "n": 435,
+   "node": "c7.ahetu"
+  },
+  {
+   "n": 436,
+   "node": "c7.ahetu"
+  },
+  {
+   "n": 437,
+   "node": "c7.ahetu"
+  },
+  {
+   "n": 438,
+   "node": "c7.ahetu",
+   "cue": "3"
+  },
+  {
+   "n": 439,
+   "node": "c7.ahetu"
+  },
+  {
+   "n": 440,
+   "node": "c7.ahetu",
+   "cue": "3 + 1 = 4"
+  },
+  {
+   "n": 441,
+   "node": "c7.ahetu",
+   "cue": "4 × 5 = 20"
+  },
+  {
+   "n": 442,
+   "node": "c7.ahetu",
+   "cue": "4 + 4 = 8"
+  },
+  {
+   "n": 443,
+   "node": "c7.tad"
+  },
+  {
+   "n": 444,
+   "node": "c7.tad"
+  },
+  {
+   "n": 445,
+   "node": "c7.ahetu"
+  },
+  {
+   "n": 446,
+   "node": "c7.ahetu"
+  },
+  {
+   "n": 447,
+   "node": "c7.ahetu"
+  },
+  {
+   "n": 448,
+   "node": "c7.ahetu",
+   "cue": "5 + 2 + 1 = 8"
+  },
+  {
+   "n": 449,
+   "node": "c7.tad"
+  },
+  {
+   "n": 450,
+   "node": "c7.tad"
+  },
+  {
+   "n": 451,
+   "node": "c7.tad"
+  },
+  {
+   "n": 452,
+   "node": "c7.tad"
+  },
+  {
+   "n": 453,
+   "node": "c7.tad"
+  },
+  {
+   "n": 454,
+   "node": "c7.tad"
+  },
+  {
+   "n": 455,
+   "node": "c7.tad"
+  },
+  {
+   "n": 456,
+   "node": "c7.tad",
+   "cue": "5"
+  },
+  {
+   "n": 457,
+   "node": "c7.tad",
+   "cue": "6"
+  },
+  {
+   "n": 458,
+   "node": "c7.tad"
+  },
+  {
+   "n": 459,
+   "node": "c7.tad"
+  },
+  {
+   "n": 460,
+   "node": "c7.tad"
+  },
+  {
+   "n": 461,
+   "node": "c7.tad"
+  },
+  {
+   "n": 462,
+   "node": "c7.tad"
+  },
+  {
+   "n": 463,
+   "node": "c7.tad"
+  },
+  {
+   "n": 464,
+   "node": "c7.tad"
+  },
+  {
+   "n": 465,
+   "node": "c7.tad"
+  },
+  {
+   "n": 466,
+   "node": "c7.tad"
+  },
+  {
+   "n": 467,
+   "node": "c7.tad"
+  },
+  {
+   "n": 468,
+   "node": "c7.niyama",
+   "cue": "utu · bīja · kamma · dhamma · citta = 5"
+  },
+  {
+   "n": 469,
+   "node": "c7.niyama"
+  },
+  {
+   "n": 470,
+   "node": "c7.niyama"
+  },
+  {
+   "n": 471,
+   "node": "c7.niyama"
+  },
+  {
+   "n": 472,
+   "node": "c7.niyama"
+  },
+  {
+   "n": 473,
+   "node": "c7.niyama"
+  },
+  {
+   "n": 474,
+   "node": "c7.end"
+  },
+  {
+   "n": 475,
+   "node": "c8.intro"
+  },
+  {
+   "n": 476,
+   "node": "c8.makkata"
+  },
+  {
+   "n": 477,
+   "node": "c8.makkata"
+  },
+  {
+   "n": 478,
+   "node": "c8.makkata"
+  },
+  {
+   "n": 479,
+   "node": "c8.makkata"
+  },
+  {
+   "n": 480,
+   "node": "c8.makkata",
+   "cue": "5 pasāda = 5 tantu · citta = makkaṭaka"
+  },
+  {
+   "n": 481,
+   "node": "c8.makkata"
+  },
+  {
+   "n": 482,
+   "node": "c8.makkata"
+  },
+  {
+   "n": 483,
+   "node": "c8.makkata"
+  },
+  {
+   "n": 484,
+   "node": "c8.makkata"
+  },
+  {
+   "n": 485,
+   "node": "c8.makkata"
+  },
+  {
+   "n": 486,
+   "node": "c8.makkata"
+  },
+  {
+   "n": 487,
+   "node": "c8.makkata"
+  },
+  {
+   "n": 488,
+   "node": "c8.dvara"
+  },
+  {
+   "n": 489,
+   "node": "c8.dvara"
+  },
+  {
+   "n": 490,
+   "node": "c8.dvara"
+  },
+  {
+   "n": 491,
+   "node": "c8.dvara"
+  },
+  {
+   "n": 492,
+   "node": "c8.dvara"
+  },
+  {
+   "n": 493,
+   "node": "c8.dvara"
+  },
+  {
+   "n": 494,
+   "node": "c8.dvara"
+  },
+  {
+   "n": 495,
+   "node": "c8.dvara",
+   "cue": "āvajjana · dassana · sampaṭicchana · santīraṇa · voṭṭhabbana · javana"
+  },
+  {
+   "n": 496,
+   "node": "c8.dvara"
+  },
+  {
+   "n": 497,
+   "node": "c8.dvara"
+  },
+  {
+   "n": 498,
+   "node": "c8.paccaya",
+   "tiles": [
+    "rp_05",
+    "rp_10",
+    "ct_07"
+   ]
+  },
+  {
+   "n": 499,
+   "node": "c8.paccaya",
+   "cue": "cakkhu + rūpa + āloka + manasikāra = 4"
+  },
+  {
+   "n": 500,
+   "node": "c8.paccaya",
+   "tiles": [
+    "rp_06",
+    "rp_11",
+    "rp_19",
+    "ct_07"
+   ]
+  },
+  {
+   "n": 501,
+   "node": "c8.paccaya",
+   "cue": "sota + sadda + ākāsa + manasikāra = 4"
+  },
+  {
+   "n": 502,
+   "node": "c8.paccaya",
+   "tiles": [
+    "rp_07",
+    "rp_12",
+    "rp_04",
+    "ct_07"
+   ]
+  },
+  {
+   "n": 503,
+   "node": "c8.paccaya",
+   "cue": "ghāna + gandha + vāyo + manasikāra = 4"
+  },
+  {
+   "n": 504,
+   "node": "c8.paccaya",
+   "tiles": [
+    "rp_08",
+    "rp_13",
+    "rp_02",
+    "ct_07"
+   ]
+  },
+  {
+   "n": 505,
+   "node": "c8.paccaya",
+   "cue": "jivhā + rasa + āpo + manasikāra = 4"
+  },
+  {
+   "n": 506,
+   "node": "c8.paccaya",
+   "tiles": [
+    "rp_09",
+    "rp_01",
+    "rp_03",
+    "rp_04",
+    "ct_07"
+   ]
+  },
+  {
+   "n": 507,
+   "node": "c8.paccaya",
+   "cue": "kāya + phoṭṭhabba + pathavī + manasikāra = 4"
+  },
+  {
+   "n": 508,
+   "node": "c8.paccaya",
+   "tiles": [
+    "rp_16",
+    "ct_07"
+   ]
+  },
+  {
+   "n": 509,
+   "node": "c8.paccaya",
+   "cue": "mano + dhamma + vatthu + manasikāra = 4"
+  },
+  {
+   "n": 510,
+   "node": "c8.paccaya"
+  },
+  {
+   "n": 511,
+   "node": "c8.paccaya"
+  },
+  {
+   "n": 512,
+   "node": "c8.pati",
+   "cue": "10 + 5 + 4 = 19"
+  },
+  {
+   "n": 513,
+   "node": "c8.pati",
+   "cue": "kamma · kammanimitta · gatinimitta = 3"
+  },
+  {
+   "n": 514,
+   "node": "c8.pati"
+  },
+  {
+   "n": 515,
+   "node": "c8.tad",
+   "cue": "8 + 3 = 11"
+  },
+  {
+   "n": 516,
+   "node": "c8.tad",
+   "cue": "10 + 1 = 11"
+  },
+  {
+   "n": 517,
+   "node": "c8.tad"
+  },
+  {
+   "n": 518,
+   "node": "c8.tad"
+  },
+  {
+   "n": 519,
+   "node": "c8.tad"
+  },
+  {
+   "n": 520,
+   "node": "c8.tad"
+  },
+  {
+   "n": 521,
+   "node": "c8.tad"
+  },
+  {
+   "n": 522,
+   "node": "c8.tad"
+  },
+  {
+   "n": 523,
+   "node": "c8.tad"
+  },
+  {
+   "n": 524,
+   "node": "c8.tad"
+  },
+  {
+   "n": 525,
+   "node": "c8.tad"
+  },
+  {
+   "n": 526,
+   "node": "c8.tad"
+  },
+  {
+   "n": 527,
+   "node": "c8.tad"
+  },
+  {
+   "n": 528,
+   "node": "c8.tad"
+  },
+  {
+   "n": 529,
+   "node": "c8.tad"
+  },
+  {
+   "n": 530,
+   "node": "c8.tad"
+  },
+  {
+   "n": 531,
+   "node": "c8.tad"
+  },
+  {
+   "n": 532,
+   "node": "c8.tad"
+  },
+  {
+   "n": 533,
+   "node": "c8.tad"
+  },
+  {
+   "n": 534,
+   "node": "c8.tad"
+  },
+  {
+   "n": 535,
+   "node": "c8.aku",
+   "cue": "12 akusala → 77 · 84"
+  },
+  {
+   "n": 536,
+   "node": "c8.aku",
+   "cue": "12 − 1 = 11"
+  },
+  {
+   "n": 537,
+   "node": "c8.kir"
+  },
+  {
+   "n": 538,
+   "node": "c8.kir"
+  },
+  {
+   "n": 539,
+   "node": "c8.hetu"
+  },
+  {
+   "n": 540,
+   "node": "c8.hetu"
+  },
+  {
+   "n": 541,
+   "node": "c8.hetu"
+  },
+  {
+   "n": 542,
+   "node": "c8.hetu",
+   "tiles": [
+    "ct_18",
+    "ct_21",
+    "ct_14",
+    "ct_32",
+    "ct_33",
+    "ct_52"
+   ],
+   "cue": "3 + 3 = 6 hetu · 9 jāti"
+  },
+  {
+   "n": 543,
+   "node": "c8.hetu"
+  },
+  {
+   "n": 544,
+   "node": "c8.hetu"
+  },
+  {
+   "n": 545,
+   "node": "c8.hetu"
+  },
+  {
+   "n": 546,
+   "node": "c8.hetu"
+  },
+  {
+   "n": 547,
+   "node": "c8.hetu"
+  },
+  {
+   "n": 548,
+   "node": "c8.hetu"
+  },
+  {
+   "n": 549,
+   "node": "c8.hetu"
+  },
+  {
+   "n": 550,
+   "node": "c8.hetu"
+  },
+  {
+   "n": 551,
+   "node": "c8.hetu"
+  },
+  {
+   "n": 552,
+   "node": "c8.hetu"
+  },
+  {
+   "n": 553,
+   "node": "c8.hetu"
+  },
+  {
+   "n": 554,
+   "node": "c8.hetu"
+  },
+  {
+   "n": 555,
+   "node": "c8.hetu"
+  },
+  {
+   "n": 556,
+   "node": "c8.adhi",
+   "tiles": [
+    "ct_13",
+    "ct_11",
+    "ct_52"
+   ],
+   "cue": "chanda · citta · vīriya · vīmaṃsā = 4"
+  },
+  {
+   "n": 557,
+   "node": "c8.adhi"
+  },
+  {
+   "n": 558,
+   "node": "c8.adhi"
+  },
+  {
+   "n": 559,
+   "node": "c8.end"
   }
  ]
 }

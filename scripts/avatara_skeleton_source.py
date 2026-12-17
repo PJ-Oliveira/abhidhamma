@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Source of the Abhidhammāvatāra verse skeleton (chapters 1–4), hand-curated.
+"""Source of the Abhidhammāvatāra verse skeleton (chapters 1–8), hand-curated.
 
 Writes data/srs/abhidhammavatara_skeleton.json, read by the reading mode of Verse Quest.
 
   - NODES: each chapter is a tree. A node has an id, a parent (None for the chapter root), a Pāli label, a
     localized label, and optionally the Synthesis tiles (cetasika ids ct_01..ct_52) that make up that group.
-  - VERSES: each verse of chapters 1–4 hangs on exactly one node. A verse may name tiles (highlighted in the
+  - VERSES: each verse of chapters 1–8 hangs on exactly one node. A verse may name tiles (highlighted in the
     group) and carry a cue: the arithmetic or structure the verse encodes, written in Pāli terms and numbers
     so it reads the same in every language.
 
@@ -228,6 +228,317 @@ put("c4.kicca", [177, 178, 179], cue="14 kicca")
 put("c4.end", [180, 181])
 
 
+def rp(*nums: int) -> list[str]:
+    return [f"rp_{n:02d}" for n in nums]
+
+
+SENSE_OBJECTS = rp(10, 11, 12, 13, 1, 3, 4)
+
+NODES += [
+    # ── Chapter 5 · Bhūmipuggalacittuppattiniddesa ──
+    ("c5", None, "Bhūmipuggalacittuppatti", L("Os cittas por plano e por pessoa", "The cittas by plane and by person", "Los cittas por plano y por persona"), None),
+    ("c5.intro", "c5", "Uddesa", L("Apresentação", "Introduction", "Presentación"), None),
+    ("c5.bhumi", "c5", "Gati · bhava · bhūmi", L("Destinos, existências e os 30 planos", "Destinies, existences and the 30 planes", "Destinos, existencias y los 30 planos"), None),
+    ("c5.puggala", "c5", "Paṭisandhi · puggala", L("Renascimentos e os 11 tipos de pessoa", "Rebirths and the 11 kinds of person", "Renacimientos y los 11 tipos de persona"), None),
+    ("c5.bh", "c5", "Bhūmivasena", L("Por plano", "By plane", "Por plano"), None),
+    ("c5.bh.count", "c5.bh", "Kati bhūmīsu", L("Em quantos planos surge cada citta", "In how many planes each citta arises", "En cuántos planos surge cada citta"), None),
+    ("c5.bh.where", "c5.bh", "Katthi kati", L("Quais cittas em cada tipo de plano", "Which cittas in each kind of plane", "Qué cittas en cada tipo de plano"), None),
+    ("c5.pg", "c5", "Puggalavasena", L("Por pessoa", "By person", "Por persona"), None),
+    ("c5.pg.kama", "c5.pg", "Kāmabhūmi", L("Pessoas na esfera sensorial", "Persons in the sense sphere", "Personas en la esfera sensorial"), None),
+    ("c5.pg.jh1", "c5.pg", "Paṭhamajjhānabhūmi", L("Planos do primeiro jhāna", "Planes of the first jhāna", "Planos del primer jhāna"), None),
+    ("c5.pg.jh2", "c5.pg", "Dutiyajjhānabhūmi", L("Planos do segundo jhāna", "Planes of the second jhāna", "Planos del segundo jhāna"), None),
+    ("c5.pg.jh3", "c5.pg", "Parittasubhādi · Vehapphala · Suddhāvāsa", L("Planos superiores da matéria sutil", "Higher fine-material planes", "Planos superiores de la materia sutil"), None),
+    ("c5.pg.aru", "c5.pg", "Arūpabhūmi", L("Pessoas nos quatro planos imateriais", "Persons in the four immaterial planes", "Personas en los cuatro planos inmateriales"), None),
+    ("c5.aru", "c5", "Arūpabhūmi · citta", L("Quais cittas em cada plano imaterial", "Which cittas in each immaterial plane", "Qué cittas en cada plano inmaterial"), None),
+    ("c5.kind", "c5", "Cittavasena", L("Por tipo de citta: quem tem o quê", "By kind of citta: who has which", "Por tipo de citta: quién tiene qué"), None),
+    ("c5.end", "c5", "Nigamana", L("Conclusão do capítulo", "Chapter conclusion", "Conclusión del capítulo"), None),
+    # ── Chapter 6 · Ārammaṇavibhāganiddesa ──
+    ("c6", None, "Ārammaṇavibhāga", L("O objeto de cada citta", "The object of each citta", "El objeto de cada citta"), None),
+    ("c6.intro", "c6", "Uddesa", L("Apresentação", "Introduction", "Presentación"), None),
+    ("c6.six", "c6", "Chaḷārammaṇa", L("Os seis objetos", "The six objects", "Los seis objetos"), SENSE_OBJECTS),
+    ("c6.vada", "c6", "Paravāda", L("Objetos sutis não viram objeto mental", "Subtle objects do not become mental objects", "Los objetos sutiles no se vuelven objeto mental"), None),
+    ("c6.tika", "c6", "Paritta · mahaggata · appamāṇa", L("Objeto limitado, sublime ou imensurável", "Limited, sublime or measureless object", "Objeto limitado, sublime o inconmensurable"), None),
+    ("c6.time", "c6", "Atīta · anāgata · paccuppanna", L("Objeto passado, futuro ou presente", "Past, future or present object", "Objeto pasado, futuro o presente"), None),
+    ("c6.all", "c6", "Sabbārammaṇa", L("Quem pode conhecer tudo, até o caminho e o fruto", "Who can know everything, even path and fruit", "Quién puede conocer todo, incluso camino y fruto"), None),
+    ("c6.which", "c6", "Ārammaṇapaccaya", L("Qual citta é objeto de qual", "Which citta is the object of which", "Qué citta es objeto de cuál"), None),
+    ("c6.kama", "c6", "Kāmāvacarārammaṇa", L("Objetos dos cittas sensoriais e sublimes", "Objects of sense-sphere and sublime cittas", "Objetos de los cittas sensoriales y sublimes"), None),
+    ("c6.aru", "c6", "Arūpārammaṇa", L("Os imateriais como objeto uns dos outros", "The immaterial ones as each other's object", "Los inmateriales como objeto unos de otros"), None),
+    ("c6.end", "c6", "Nigamana", L("Conclusão do capítulo", "Chapter conclusion", "Conclusión del capítulo"), None),
+    # ── Chapter 7 · Vipākacittappavattiniddesa ──
+    ("c7", None, "Vipākuppatti", L("Como o kamma produz os resultantes", "How kamma produces the resultants", "Cómo el kamma produce los resultantes"), None),
+    ("c7.intro", "c7", "Uddesa", L("29 kammas e 32 resultantes", "29 kammas and 32 resultants", "29 kammas y 32 resultantes"), None),
+    ("c7.rules", "c7", "Niyama", L("Regras gerais: qual kamma dá qual fruto", "General rules: which kamma gives which fruit", "Reglas generales: qué kamma da qué fruto"), None),
+    ("c7.ti", "c7", "Tihetuka → tihetuka", L("Kamma de 3 raízes, renascimento de 3 raízes", "3-root kamma, 3-root rebirth", "Kamma de 3 raíces, renacimiento de 3 raíces"), None),
+    ("c7.dvi", "c7", "Dvihetuka → dvihetuka", L("Kamma de 2 raízes, renascimento de 2 raízes", "2-root kamma, 2-root rebirth", "Kamma de 2 raíces, renacimiento de 2 raíces"), None),
+    ("c7.ahetu", "c7", "Dvihetuka → ahetuka", L("Kamma de 2 raízes, renascimento sem raiz", "2-root kamma, rootless rebirth", "Kamma de 2 raíces, renacimiento sin raíz"), None),
+    ("c7.tad", "c7", "Tadārammaṇa", L("Regras do registro (tadārammaṇa)", "Rules of registering (tadārammaṇa)", "Reglas del registro (tadārammaṇa)"), None),
+    ("c7.niyama", "c7", "Pañca niyāmā", L("As cinco ordens", "The five orders", "Los cinco órdenes"), None),
+    ("c7.end", "c7", "Nigamana", L("Conclusão do capítulo", "Chapter conclusion", "Conclusión del capítulo"), None),
+    # ── Chapter 8 · Pakiṇṇakaniddesa ──
+    ("c8", None, "Pakiṇṇaka", L("Temas diversos", "Miscellaneous topics", "Temas diversos"), None),
+    ("c8.intro", "c8", "Uddesa", L("Apresentação", "Introduction", "Presentación"), None),
+    ("c8.makkata", "c8", "Makkaṭaka-upamā", L("O símile da aranha", "The simile of the spider", "El símil de la araña"), None),
+    ("c8.dvara", "c8", "Dvidvāra", L("Duas portas no mesmo instante: o símile do pássaro", "Two doors at one instant: the bird simile", "Dos puertas en el mismo instante: el símil del pájaro"), None),
+    ("c8.paccaya", "c8", "Catupaccaya", L("As quatro condições de cada consciência", "The four conditions of each consciousness", "Las cuatro condiciones de cada conciencia"), rp(5, 6, 7, 8, 9, 10, 11, 12, 13, 1, 2, 3, 4, 19, 16) + ct(7)),
+    ("c8.pati", "c8", "Paṭisandhārammaṇa", L("O objeto do renascimento", "The object of rebirth", "El objeto del renacimiento"), None),
+    ("c8.tad", "c8", "Tadārammaṇa", L("Quando há e quando não há registro", "When there is and is not registering", "Cuándo hay y cuándo no hay registro"), None),
+    ("c8.aku", "c8", "Akusalavipāka", L("Os resultantes do akusala", "The resultants of akusala", "Los resultantes del akusala"), None),
+    ("c8.kir", "c8", "Kiriya", L("Funcionais: ação sem fruto", "Functional: action without fruit", "Funcionales: acción sin fruto"), None),
+    ("c8.hetu", "c8", "Paccaya · hetu", L("Condição e raiz (hetu)", "Condition and root (hetu)", "Condición y raíz (hetu)"), ct(18, 21, 14, 32, 33, 52)),
+    ("c8.adhi", "c8", "Adhipati", L("Os quatro predominantes", "The four predominants", "Los cuatro predominantes"), ct(13, 11, 52)),
+    ("c8.end", "c8", "Nigamana", L("Conclusão do capítulo", "Chapter conclusion", "Conclusión del capítulo"), None),
+]
+
+# Chapter 5
+put("c5.intro", [182, 189])
+put("c5.bhumi", [183], cue="5 gati · 3 bhava")
+put("c5.bhumi", [184], cue="30 bhūmi")
+put("c5.puggala", [185], cue="19 paṭisandhicitta")
+put("c5.puggala", [186], cue="19 sacittaka + 1 acittaka")
+put("c5.puggala", [187], cue="19 + 1 = 20")
+put("c5.puggala", [188], cue="3 puthujjana + 8 ariya = 11")
+put("c5.bh.count", [190], cue="14 → 30 bhūmi")
+put("c5.bh.count", [191], cue="20 kāma · 5 rūpa · 4 arūpa")
+put("c5.bh.count", [192], cue="20 + 5 + 4 + 18 + 42 = 89")
+put("c5.bh.count", [193], cue="13 → 30 − 4 = 26")
+put("c5.bh.count", [194], cue="6 → 30 − 4 = 26")
+put("c5.bh.count", [195], cue="5 → 30 − 5 = 25")
+put("c5.bh.count", [196], cue="2 → 30 − 1 − 4 = 25")
+put("c5.bh.count", [197], cue="2 → 30 − 2 − 4 = 24")
+put("c5.bh.count", [198], cue="2 → 30 − 4 − 3 = 23")
+put("c5.bh.count", [199], cue="11 → 30 − 8 = 22")
+put("c5.bh.count", [200], cue="4 → 30 − 9 = 21")
+put("c5.bh.count", [201], cue="1 → 30 − 5 − 4 − 4 = 17")
+put("c5.bh.count", [202], cue="12 → 30 − 19 = 11")
+put("c5.bh.count", [203], cue="8 → 6 deva + 1 manussa = 7")
+put("c5.bh.count", [204], cue="1 → 6 · 4 → 3")
+put("c5.bh.count", [205], cue="14 + 13 + 6 + 5 + 2 + 2 + 2 + 11 + 4 + 1 + 12 + 8 + 1 + 4 + 4 = 89")
+put("c5.bh.where", [206], cue="37 → apāya")
+put("c5.bh.where", [207], cue="37 + 52 = 89")
+put("c5.bh.where", [208], cue="89 − 9 = 80")
+put("c5.bh.where", [209, 210])
+put("c5.bh.where", [211], cue="4 + 1 + 4 = 9")
+put("c5.bh.where", [212], cue="51")
+put("c5.bh.where", [213], cue="43 ✕ arūpa")
+put("c5.bh.where", [214])
+put("c5.pg.kama", [215], cue="37")
+put("c5.pg.kama", [216], cue="37 + 52 = 89")
+put("c5.pg.kama", [217], cue="37 + 4 = 41")
+put("c5.pg.kama", [218])
+put("c5.pg.kama", [219], cue="27 + 8 + 4 + 9 = 48 · 41 + 48 = 89")
+put("c5.pg.kama", [220, 221], cue="41 + 4 + 9 = 54")
+put("c5.pg.kama", [222], cue="54 + 35 = 89")
+put("c5.pg.kama", [223], cue="50 + 39 = 89")
+put("c5.pg.kama", [224, 225])
+put("c5.pg.kama", [226], cue="44")
+put("c5.pg.kama", [227], cue="4 magga · 1 citta")
+put("c5.pg.jh1", [228, 229, 230])
+put("c5.pg.jh1", [231], cue="35 + 54 = 89")
+put("c5.pg.jh1", [232], cue="35 − 5 + 1 = 31")
+put("c5.pg.jh1", [233, 234], cue="31")
+put("c5.pg.jh1", [235])
+put("c5.pg.jh1", [236], cue="2 + 1 + 2 + 20 + 1 + 1 = 27")
+put("c5.pg.jh2", [237], cue="36")
+put("c5.pg.jh2", [238], cue="36 − 5 + 1 = 32")
+put("c5.pg.jh2", [239, 240], cue="32")
+put("c5.pg.jh2", [241], cue="28")
+put("c5.pg.jh3", [242], cue="35")
+put("c5.pg.jh3", [243], cue="31")
+put("c5.pg.jh3", [244], cue="27")
+put("c5.pg.jh3", [245], cue="31")
+put("c5.pg.jh3", [246], cue="27")
+put("c5.pg.aru", [247], cue="24")
+put("c5.pg.aru", [248], cue="24 − 5 + 1 = 20")
+put("c5.pg.aru", [249], cue="20")
+put("c5.pg.aru", [250], cue="15 · 23")
+put("c5.pg.aru", [251], cue="23 · 19")
+put("c5.pg.aru", [252], cue="12 + 1 + 1 = 14")
+put("c5.pg.aru", [253], cue="22")
+put("c5.pg.aru", [254, 255], cue="18")
+put("c5.pg.aru", [256], cue="13")
+put("c5.pg.aru", [257], cue="21")
+put("c5.pg.aru", [258, 259], cue="17")
+put("c5.pg.aru", [260], cue="12")
+put("c5.aru", [261, 262, 263, 264])
+put("c5.aru", [265], cue="3 + 8 + 10 + 4 + 4 + 1 + 9 + 4 = 43")
+put("c5.aru", [266])
+put("c5.aru", [267], cue="43 + 46 = 89")
+put("c5.aru", [268])
+put("c5.aru", [269], cue="40")
+put("c5.aru", [270])
+put("c5.aru", [271], cue="1 + 8 + 4 = 13")
+put("c5.aru", [272], cue="13 · 12")
+put("c5.aru", [273], cue="11 · 10")
+put("c5.aru", [274], cue="19")
+put("c5.kind", [275])
+put("c5.kind", [276], cue="4 + 9 = 13")
+put("c5.kind", [277], cue="4")
+put("c5.kind", [278])
+put("c5.kind", [279], cue="10 + 3 + 3 + 1 = 17")
+put("c5.kind", [280], cue="9")
+put("c5.kind", [281])
+put("c5.kind", [282], cue="8 + 4 + 1 = 13")
+put("c5.kind", [283], cue="2")
+put("c5.kind", [284], cue="4 + 1 = 5")
+put("c5.kind", [285], cue="1")
+put("c5.end", range(286, 291))
+
+# Chapter 6
+put("c6.intro", [291])
+put("c6.six", [292], tiles=SENSE_OBJECTS, cue="rūpa · sadda · gandha · rasa · phoṭṭhabba · dhamma = 6")
+put("c6.six", [293], tiles=rp(10))
+put("c6.six", [294], tiles=rp(11), cue="cittaja + utuja = 2")
+put("c6.six", [295], tiles=rp(11))
+put("c6.six", [296], tiles=rp(12))
+put("c6.six", [297], tiles=rp(13))
+put("c6.six", [298], tiles=rp(1, 3, 4), cue="pathavī · tejo · vāyo = 3")
+put("c6.six", [299])
+put("c6.six", [300], cue="kāma 6 · rūpa 3 · arūpa 1")
+put("c6.vada", range(301, 306))
+put("c6.tika", [306])
+put("c6.tika", [307], cue="23 + 2 = 25")
+put("c6.tika", [308])
+put("c6.tika", [309], cue="10 + 3 = 13")
+put("c6.tika", [310])
+put("c6.tika", [311], cue="13 kāma · 4 rūpa · 0 arūpa")
+put("c6.tika", [312], cue="8 + 3 = 11")
+put("c6.tika", [313])
+put("c6.tika", [314], cue="2 × 3 = 6")
+put("c6.tika", [315], cue="8 → Nibbāna")
+put("c6.tika", [316])
+put("c6.tika", [317], cue="4 + 4 + 12 = 20")
+put("c6.tika", [318])
+put("c6.tika", [319], cue="4 + 4 + 2 + 1 = 11")
+put("c6.tika", [320])
+put("c6.time", [321], cue="2 × 3 = 6")
+put("c6.time", [322], cue="10 + 3 = 13")
+put("c6.time", [323], cue="8 + 3 + 1 = 12")
+put("c6.time", [324, 325, 326])
+put("c6.all", [327], cue="5 + 1 = 6")
+put("c6.all", [328])
+put("c6.all", [329])
+put("c6.all", [330], cue="4 + 4 + 2 + 1 = 11")
+put("c6.all", [331])
+put("c6.all", [332], cue="6")
+put("c6.all", [333], cue="4 + 1 + 1 = 6")
+put("c6.all", [334], cue="4 + 1 = 5")
+put("c6.all", range(335, 339))
+put("c6.which", [339, 340])
+put("c6.which", [341], cue="kāmakusala → 6")
+put("c6.which", [342], cue="rūpakusala → 5")
+put("c6.which", [343])
+put("c6.which", [344], cue="arūpakusala → 8")
+put("c6.which", [345])
+put("c6.which", [346], cue="lokuttarakusala → 4")
+put("c6.which", [347], cue="akusala → 6")
+put("c6.which", [348])
+put("c6.which", [349], cue="kāmavipāka → 6")
+put("c6.which", [350])
+put("c6.which", [351], cue="rūpavipāka → 5")
+put("c6.which", [352])
+put("c6.which", [353])
+put("c6.which", [354], cue="kāmakiriya → 6")
+put("c6.which", [355], cue="rūpakiriya → 5")
+put("c6.which", [356], cue="arūpakiriya → 5 + 1 = 6")
+put("c6.which", [357], tiles=rp(10))
+put("c6.which", [358], cue="rūpa → 6")
+put("c6.which", [359])
+put("c6.which", [360], cue="Nibbāna → 6")
+put("c6.which", [361])
+put("c6.which", [362], cue="paññatti → 9")
+put("c6.kama", [363], cue="2 × 5 = 10 · 3 pañcārammaṇa")
+put("c6.kama", [364], cue="10 + 3 + 41 = 54")
+put("c6.kama", [365])
+put("c6.aru", range(366, 375))
+put("c6.aru", [370], cue="puthujjana, sekha: 2")
+put("c6.aru", [371, 372], cue="khīṇāsava: 3")
+put("c6.end", [375])
+
+# Chapter 7
+put("c7.intro", [376])
+put("c7.intro", [377], cue="29 kamma · 32 vipāka · 3 dvāra · 6 dvāra")
+put("c7.rules", [378, 379])
+put("c7.rules", [380], cue="tihetuka → 3 · 2 · 0 hetu")
+put("c7.rules", [381], cue="dvihetuka → 2 · 0 hetu")
+put("c7.rules", [382], cue="tihetuka → paṭisandhi 3 · 2")
+put("c7.rules", [383], cue="dvihetuka → paṭisandhi 2 · 0")
+put("c7.rules", [384])
+put("c7.rules", [385], cue="1 cetanā → 16 vipāka")
+put("c7.rules", [386])
+put("c7.ti", range(387, 392))
+put("c7.ti", [392], cue="4")
+put("c7.ti", [393, 394, 395])
+put("c7.ti", [396], cue="5 + 1 = 6")
+put("c7.ti", [397])
+put("c7.ti", [398], cue="6 + 1 = 7")
+put("c7.ti", range(399, 403))
+put("c7.ti", [403], cue="7 + 5 = 12")
+put("c7.ti", [404], cue="12 × 5 = 60")
+put("c7.ti", [405], cue="60")
+put("c7.ti", [406], cue="12 + 4 = 16")
+put("c7.ti", range(407, 411))
+put("c7.ti", [411], cue="16")
+put("c7.ti", [412])
+put("c7.ti", [413, 414], cue="1 kamma → 1 paṭisandhi · bahū vipāka")
+put("c7.dvi", range(415, 424))
+put("c7.dvi", [424], cue="2 + 1 + 1 + 4 = 8")
+put("c7.dvi", [425], cue="8 × 5 = 40")
+put("c7.dvi", [426], cue="8 + 4 = 12")
+put("c7.dvi", [427], cue="12")
+put("c7.dvi", [428, 429])
+put("c7.ahetu", range(430, 438))
+put("c7.ahetu", [438], cue="3")
+put("c7.ahetu", [439])
+put("c7.ahetu", [440], cue="3 + 1 = 4")
+put("c7.ahetu", [441], cue="4 × 5 = 20")
+put("c7.ahetu", [442], cue="4 + 4 = 8")
+put("c7.ahetu", [445, 446, 447])
+put("c7.ahetu", [448], cue="5 + 2 + 1 = 8")
+put("c7.tad", [443, 444])
+put("c7.tad", range(449, 456))
+put("c7.tad", [456], cue="5")
+put("c7.tad", [457], cue="6")
+put("c7.tad", range(458, 468))
+put("c7.niyama", [468], cue="utu · bīja · kamma · dhamma · citta = 5")
+put("c7.niyama", range(469, 474))
+put("c7.end", [474])
+
+# Chapter 8
+put("c8.intro", [475])
+put("c8.makkata", range(476, 488))
+put("c8.makkata", [480], cue="5 pasāda = 5 tantu · citta = makkaṭaka")
+put("c8.dvara", range(488, 498))
+put("c8.dvara", [495], cue="āvajjana · dassana · sampaṭicchana · santīraṇa · voṭṭhabbana · javana")
+put("c8.paccaya", [498], tiles=rp(5, 10) + ct(7))
+put("c8.paccaya", [499], cue="cakkhu + rūpa + āloka + manasikāra = 4")
+put("c8.paccaya", [500], tiles=rp(6, 11, 19) + ct(7))
+put("c8.paccaya", [501], cue="sota + sadda + ākāsa + manasikāra = 4")
+put("c8.paccaya", [502], tiles=rp(7, 12, 4) + ct(7))
+put("c8.paccaya", [503], cue="ghāna + gandha + vāyo + manasikāra = 4")
+put("c8.paccaya", [504], tiles=rp(8, 13, 2) + ct(7))
+put("c8.paccaya", [505], cue="jivhā + rasa + āpo + manasikāra = 4")
+put("c8.paccaya", [506], tiles=rp(9, 1, 3, 4) + ct(7))
+put("c8.paccaya", [507], cue="kāya + phoṭṭhabba + pathavī + manasikāra = 4")
+put("c8.paccaya", [508], tiles=rp(16) + ct(7))
+put("c8.paccaya", [509], cue="mano + dhamma + vatthu + manasikāra = 4")
+put("c8.paccaya", [510, 511])
+put("c8.pati", [512], cue="10 + 5 + 4 = 19")
+put("c8.pati", [513], cue="kamma · kammanimitta · gatinimitta = 3")
+put("c8.pati", [514])
+put("c8.tad", [515], cue="8 + 3 = 11")
+put("c8.tad", [516], cue="10 + 1 = 11")
+put("c8.tad", range(517, 535))
+put("c8.aku", [535], cue="12 akusala → 77 · 84")
+put("c8.aku", [536], cue="12 − 1 = 11")
+put("c8.kir", [537, 538])
+put("c8.hetu", range(539, 542))
+put("c8.hetu", [542], tiles=ct(18, 21, 14, 32, 33, 52), cue="3 + 3 = 6 hetu · 9 jāti")
+put("c8.hetu", range(543, 556))
+put("c8.adhi", [556], tiles=ct(13, 11, 52), cue="chanda · citta · vīriya · vīmaṃsā = 4")
+put("c8.adhi", [557, 558])
+put("c8.end", [559])
+
+
 def main() -> int:
     ids = {n[0] for n in NODES}
     for nid, parent, *_ in NODES:
@@ -237,7 +548,7 @@ def main() -> int:
     payload = {
         "schemaVersion": 1,
         "work": "abhidhammavatara",
-        "status": "chapters 1-4 hand-curated",
+        "status": "chapters 1-8 hand-curated",
         "nodes": [
             {k: v for k, v in {"id": i, "parent": p, "pali": pali, "label": label, "tiles": tiles}.items() if v is not None or k == "parent"}
             for i, p, pali, label, tiles in NODES
