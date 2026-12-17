@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Source of the Abhidhammāvatāra verse skeleton (chapters 1–8), hand-curated.
+"""Source of the Abhidhammāvatāra verse skeleton (chapters 1–12), hand-curated.
 
 Writes data/srs/abhidhammavatara_skeleton.json, read by the reading mode of Verse Quest.
 
   - NODES: each chapter is a tree. A node has an id, a parent (None for the chapter root), a Pāli label, a
     localized label, and optionally the Synthesis tiles (cetasika ids ct_01..ct_52) that make up that group.
-  - VERSES: each verse of chapters 1–8 hangs on exactly one node. A verse may name tiles (highlighted in the
+  - VERSES: each verse of chapters 1–12 hangs on exactly one node. A verse may name tiles (highlighted in the
     group) and carry a cue: the arithmetic or structure the verse encodes, written in Pāli terms and numbers
     so it reads the same in every language.
 
@@ -539,6 +539,169 @@ put("c8.adhi", [557, 558])
 put("c8.end", [559])
 
 
+NODES += [
+    # ── Chapter 9 · Vipākacittappavatti · paṭisandhi ──
+    ("c9", None, "Saṅkhārapaccaya · paṭisandhi", L("Formações, resultantes e renascimento", "Formations, resultants and rebirth", "Formaciones, resultantes y renacimiento"), None),
+    ("c9.intro", "c9", "Uddesa", L("Apresentação", "Introduction", "Presentación"), None),
+    ("c9.places", "c9", "Bhava · yoni · gati · ṭhiti · āvāsa", L("Existências, gerações, destinos, estações e moradas", "Existences, generations, destinies, stations and abodes", "Existencias, generaciones, destinos, estaciones y moradas"), None),
+    ("c9.punna", "c9", "Puññābhisaṅkhāra", L("Formação meritória: para quais resultantes", "Meritorious formation: for which resultants", "Formación meritoria: para qué resultantes"), None),
+    ("c9.apunna", "c9", "Apuññābhisaṅkhāra", L("Formação demeritória: para quais resultantes", "Demeritorious formation: for which resultants", "Formación demeritoria: para qué resultantes"), None),
+    ("c9.anenja", "c9", "Āneñjābhisaṅkhāra", L("Formação imperturbável", "Imperturbable formation", "Formación imperturbable"), None),
+    ("c9.yoni", "c9", "Yoniādi", L("O mesmo pelas gerações, destinos e moradas", "The same by generations, destinies and abodes", "Lo mismo por generaciones, destinos y moradas"), None),
+    ("c9.sankanti", "c9", "Asaṅkanti", L("Sem transmigração: como ocorre o renascimento", "No transmigration: how rebirth happens", "Sin transmigración: cómo ocurre el renacimiento"), None),
+    ("c9.ekatta", "c9", "Na ekattaṃ na nānattaṃ", L("Nem identidade nem diferença", "Neither identity nor difference", "Ni identidad ni diferencia"), None),
+    ("c9.kamma", "c9", "Kammaphala", L("O fruto do kamma na mesma continuidade", "Kamma's fruit in the same continuity", "El fruto del kamma en la misma continuidad"), None),
+    ("c9.end", "c9", "Nigamana", L("Conclusão do capítulo", "Chapter conclusion", "Conclusión del capítulo"), None),
+    # ── Chapter 10 · Rūpavibhāga ──
+    ("c10", None, "Rūpavibhāga", L("As 28 matérias", "The 28 kinds of matter", "Las 28 materias"), rp(*range(1, 29))),
+    ("c10.intro", "c10", "Uddesa", L("Apresentação e definição", "Introduction and definition", "Presentación y definición"), None),
+    ("c10.bhuta", "c10", "Mahābhūta (4)", L("Os 4 grandes elementos", "The 4 great elements", "Los 4 grandes elementos"), rp(1, 2, 3, 4)),
+    ("c10.upada", "c10", "Upādārūpa (24)", L("As 24 matérias derivadas", "The 24 derived kinds of matter", "Las 24 materias derivadas"), rp(*range(5, 29))),
+    ("c10.lak", "c10", "Lakkhaṇādi", L("Característica, função, manifestação, causa próxima", "Characteristic, function, manifestation, proximate cause", "Característica, función, manifestación, causa próxima"), None),
+    ("c10.cakkhu", "c10.upada", "Cakkhu", L("O olho: de sabedoria e de carne", "The eye: of wisdom and of flesh", "El ojo: de sabiduría y de carne"), rp(5)),
+    ("c10.pasada", "c10.upada", "Pasāda (5)", L("As cinco sensibilidades", "The five sensitivities", "Las cinco sensibilidades"), rp(5, 6, 7, 8, 9)),
+    ("c10.bhava", "c10.upada", "Bhāva (2)", L("Feminilidade e masculinidade", "Femininity and masculinity", "Feminidad y masculinidad"), rp(14, 15)),
+    ("c10.jivita", "c10.upada", "Jīvita · hadaya · āhāra", L("Vida, base do coração e nutrição", "Life, heart-base and nutriment", "Vida, base del corazón y nutrición"), rp(17, 16, 18)),
+    ("c10.vinn", "c10.upada", "Viññatti (2)", L("As duas intimações", "The two intimations", "Las dos intimaciones"), rp(20, 21)),
+    ("c10.anip", "c10.upada", "Ākāsa · vikāra · lakkhaṇa", L("Espaço, leveza…, acumulação, continuidade, velhice, impermanência", "Space, lightness…, growth, continuity, decay, impermanence", "Espacio, ligereza…, acumulación, continuidad, vejez, impermanencia"), rp(*range(19, 29))),
+    ("c10.total", "c10", "Aṭṭhavīsati", L("Total: 28 matérias", "Total: 28 kinds of matter", "Total: 28 materias"), None),
+    ("c10.samu", "c10", "Samuṭṭhāna", L("As origens da matéria", "The origins of matter", "Los orígenes de la materia"), None),
+    ("c10.nipph", "c10", "Nipphanna · anipphanna", L("Concretas e não concretas", "Concrete and non-concrete", "Concretas y no concretas"), None),
+    ("c10.mix", "c10", "Asaṅkara", L("Sem mistura no corpo", "No mixing in the body", "Sin mezcla en el cuerpo"), None),
+    ("c10.kinds", "c10", "Ekavidhādi", L("Classificações: interna, faculdade, grosseira…", "Classifications: internal, faculty, gross…", "Clasificaciones: interna, facultad, burda…"), None),
+    ("c10.kalapa", "c10", "Kalāpa · pavatti", L("Grupos de matéria no renascimento, por existência", "Groups of matter at rebirth, by existence", "Grupos de materia en el renacimiento, por existencia"), None),
+    ("c10.end", "c10", "Nigamana", L("Conclusão do capítulo", "Chapter conclusion", "Conclusión del capítulo"), None),
+    # ── Chapter 11 · Nibbāna ──
+    ("c11", None, "Nibbānaniddesa", L("O Nibbāna", "Nibbāna", "El Nibbāna"), ["nb_01"]),
+    ("c11.intro", "c11", "Uddesa", L("Apresentação", "Introduction", "Presentación"), None),
+    ("c11.def", "c11", "Nibbāna", L("O que é o Nibbāna", "What Nibbāna is", "Qué es el Nibbāna"), None),
+    ("c11.names", "c11", "Nibbānanāma", L("Os nomes do Nibbāna", "The names of Nibbāna", "Los nombres del Nibbāna"), None),
+    ("c11.end", "c11", "Nigamana", L("Conclusão do capítulo", "Chapter conclusion", "Conclusión del capítulo"), None),
+    # ── Chapter 12 · Paññatti ──
+    ("c12", None, "Paññattiniddesa", L("Realidade última e conceito", "Ultimate reality and concept", "Realidad última y concepto"), None),
+]
+
+# Chapter 9
+put("c9.intro", [560, 561])
+put("c9.places", [562], cue="3 bhava · 4 yoni · 5 gati · 7 viññāṇaṭṭhiti · 9 sattāvāsa")
+put("c9.punna", [563], cue="8 cetanā → 9 vipāka")
+put("c9.punna", [564], cue="nānākkhaṇikakamma + upanissaya = 2")
+put("c9.punna", [565])
+put("c9.punna", [566], cue="5 rūpa")
+put("c9.punna", [567], cue="8")
+put("c9.punna", [568], cue="8 + 8 = 16")
+put("c9.punna", [569], cue="5")
+put("c9.apunna", [570], cue="1")
+put("c9.apunna", [571], cue="6 · 7")
+put("c9.apunna", [572], cue="7")
+put("c9.apunna", [573], cue="4")
+put("c9.apunna", [574])
+put("c9.anenja", [575], cue="4 arūpa")
+put("c9.anenja", [576])
+put("c9.yoni", range(577, 581))
+put("c9.yoni", [581], cue="8 + 8 + 5 = 21")
+put("c9.yoni", [582])
+put("c9.yoni", [583], cue="7")
+put("c9.yoni", [584])
+put("c9.yoni", [585], cue="4")
+put("c9.yoni", [586])
+put("c9.sankanti", range(587, 600))
+put("c9.sankanti", [599], cue="cuti → paṭisandhi")
+put("c9.ekatta", range(600, 607))
+put("c9.ekatta", [602], cue="paṭighosa · dīpa · muddā")
+put("c9.ekatta", [604, 605], cue="khīra → dadhi")
+put("c9.kamma", range(607, 621))
+put("c9.kamma", [619, 620], cue="kaṭattā")
+put("c9.end", [621])
+
+# Chapter 10
+put("c10.intro", [622, 623])
+put("c10.intro", [624], cue="4 bhūta + 24 upādā = 28")
+put("c10.bhuta", [625], tiles=rp(1, 2, 3, 4), cue="pathavī · āpo · tejo · vāyo = 4")
+put("c10.bhuta", [626])
+put("c10.upada", [627], tiles=rp(5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17))
+put("c10.upada", [628], tiles=rp(16, 18, 20, 21, 19, 22, 23, 24))
+put("c10.upada", [629], tiles=rp(25, 26, 27, 28), cue="24")
+put("c10.upada", [630])
+put("c10.bhuta", [631], tiles=rp(1, 4, 3, 2))
+put("c10.lak", [632])
+put("c10.lak", [633], cue="lakkhaṇa · rasa")
+put("c10.lak", [634], cue="paccupaṭṭhāna · padaṭṭhāna")
+put("c10.cakkhu", range(635, 657), tiles=rp(5))
+put("c10.cakkhu", [635], tiles=rp(5), cue="paññācakkhu + maṃsacakkhu = 2")
+put("c10.cakkhu", [636], cue="buddha · dhamma · samanta · ñāṇa · dibba = 5")
+put("c10.cakkhu", [640], tiles=rp(5), cue="sasambhāra + pasāda = 2")
+put("c10.cakkhu", [646], cue="14")
+put("c10.cakkhu", [647], cue="10 × 4 = 40")
+put("c10.cakkhu", [648], cue="40 + 4 = 44")
+put("c10.pasada", range(657, 664), tiles=rp(5, 6, 7, 8, 9))
+put("c10.pasada", [663], tiles=rp(5, 6, 7, 8, 9), cue="asampatta 2 · sampatta 3")
+put("c10.bhava", range(664, 673), tiles=rp(14, 15))
+put("c10.jivita", [673], tiles=rp(17))
+put("c10.jivita", [674], tiles=rp(16))
+put("c10.jivita", range(675, 678), tiles=rp(18))
+put("c10.vinn", range(678, 683), tiles=rp(20))
+put("c10.vinn", [682], tiles=rp(20), cue="6 citta → vāyo · 7 → calana")
+put("c10.vinn", range(683, 688), tiles=rp(21))
+put("c10.vinn", [686], tiles=rp(20, 21))
+put("c10.vinn", [687], tiles=rp(20, 21))
+put("c10.anip", [688], tiles=rp(19))
+put("c10.anip", [689, 690], tiles=rp(22, 23, 24))
+put("c10.anip", [691], tiles=rp(22, 23, 24), cue="āhāra · utu · citta = 3")
+put("c10.anip", [692, 693], tiles=rp(25, 26))
+put("c10.anip", [694], tiles=rp(27))
+put("c10.total", [695], cue="4 + 24 = 28")
+put("c10.total", [696, 697, 698])
+put("c10.samu", [699], cue="kamma · utu · citta · āhāra = 4")
+put("c10.samu", [700], cue="8 indriya + 1 hadaya + 2 viññatti = 11")
+put("c10.samu", [701])
+put("c10.samu", [702], cue="sadda 2 · lahutādi 3")
+put("c10.samu", [703], cue="11 → 4")
+put("c10.samu", [704], cue="11 + 1 + 3 + 11 + 2 = 28")
+put("c10.samu", [705], cue="kamma 20 · citta 17 · utu 15 · āhāra 14")
+put("c10.samu", [706], cue="20 + 17 + 15 + 14 = 66 · 66 + 2 = 68")
+put("c10.samu", range(707, 724))
+put("c10.nipph", [724], cue="18 nipphanna + 10 anipphanna = 28")
+put("c10.nipph", [725])
+put("c10.mix", range(726, 733))
+put("c10.kinds", [733], cue="1")
+put("c10.kinds", [734])
+put("c10.kinds", [735], cue="5 ajjhattika + 23 bāhira = 28")
+put("c10.kinds", [736], cue="8 indriya + 20 = 28")
+put("c10.kinds", [737], cue="9 + 3 = 12 oḷārika")
+put("c10.kinds", [738], cue="12 + 16 = 28")
+put("c10.kinds", [739], cue="11 ekaja")
+put("c10.kinds", [740], cue="1 dvija · 3 tija · 11 catuja")
+put("c10.kinds", [741, 742])
+put("c10.kalapa", [743, 744, 745])
+put("c10.kalapa", [746], cue="kāya + vatthu + bhāva = 3 × 10 = 30")
+put("c10.kalapa", [747], cue="2 × 10 = 20")
+put("c10.kalapa", [748], cue="11")
+put("c10.kalapa", [749], cue="8 + 1 = 9")
+put("c10.kalapa", [750], cue="9 + 1 = 10")
+put("c10.kalapa", [751], cue="7 dasaka")
+put("c10.kalapa", [752, 753], cue="7 × 10 = 70")
+put("c10.kalapa", [754, 755], cue="3 × 10 + 9 = 39")
+put("c10.kalapa", [756], cue="9")
+put("c10.kalapa", [757], cue="3 × 10 = 30")
+put("c10.kalapa", [758])
+put("c10.kalapa", [759], cue="28 − 1 = 27")
+put("c10.kalapa", [760], cue="5")
+put("c10.kalapa", [761], cue="kāma 4 · rūpa 3 · asañña 2 · bahiddhā 1")
+put("c10.kalapa", [762, 763])
+put("c10.kalapa", [764], cue="30 · 30 · 30")
+put("c10.end", range(765, 768))
+
+# Chapter 11
+put("c11.intro", [768, 769])
+put("c11.def", [770, 771], tiles=["nb_01"])
+put("c11.names", range(772, 776), tiles=["nb_01"])
+put("c11.end", [776, 777])
+
+# Chapter 12
+put("c12", [778], cue="paramattha + paññatti = 2")
+
+
 def main() -> int:
     ids = {n[0] for n in NODES}
     for nid, parent, *_ in NODES:
@@ -548,7 +711,7 @@ def main() -> int:
     payload = {
         "schemaVersion": 1,
         "work": "abhidhammavatara",
-        "status": "chapters 1-8 hand-curated",
+        "status": "chapters 1-12 hand-curated",
         "nodes": [
             {k: v for k, v in {"id": i, "parent": p, "pali": pali, "label": label, "tiles": tiles}.items() if v is not None or k == "parent"}
             for i, p, pali, label, tiles in NODES
