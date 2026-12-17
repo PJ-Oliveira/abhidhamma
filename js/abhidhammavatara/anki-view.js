@@ -1,6 +1,8 @@
-import { previewAnkiIntervals } from "../abhidhamma-srs/scheduler.js?v=700cdbfd";
-import { lookupPaliWordInOpenDictionary } from "../selection.js?v=700cdbfd";
-import { applyAvataraAnkiRating, buildAvataraAnkiQueue, cardStateOf, isDueInSession, summarizeChapter, summarizeDeck, } from "./anki-engine.js?v=700cdbfd";
+import { previewAnkiIntervals } from "../abhidhamma-srs/scheduler.js?v=4d1af7c1";
+import { lookupPaliWordInOpenDictionary } from "../selection.js?v=4d1af7c1";
+import { interlinearHtml, readingCopy, structureHtml } from "./reading-view.js?v=4d1af7c1";
+import { glossOf, nodePath } from "./skeleton-engine.js?v=4d1af7c1";
+import { applyAvataraAnkiRating, buildAvataraAnkiQueue, cardStateOf, isDueInSession, summarizeChapter, summarizeDeck, } from "./anki-engine.js?v=4d1af7c1";
 export const ANKI_STRINGS = {
     pt: {
         title: "Anki — Abhidhammāvatāra",
@@ -91,7 +93,7 @@ export const ANKI_STRINGS = {
     },
 };
 const PALI_WORD_SRC = "[A-Za-zāīūṃṁṅñṭḍṇḷĀĪŪṂṀṄÑṬḌṆḶçÇéáíóúüãõâêôÁÉÍÓÚÜÃÕÂÊÔ]+(?:[’'][A-Za-zāīūṃṁṅñṭḍṇḷĀĪŪṂṀṄÑṬḌṆḶçÇéáíóúüãõâêôÁÉÍÓÚÜÃÕÂÊÔ]+)*";
-function paliLineHtml(line) {
+function paliLineHtml(line, words, lang) {
     const re = new RegExp(PALI_WORD_SRC, "g");
     let html = "";
     let last = 0;
@@ -99,7 +101,9 @@ function paliLineHtml(line) {
         const word = m[0];
         const at = m.index ?? 0;
         html += esc(line.slice(last, at));
-        html += `<span class="pali-word" data-word="${esc(word)}" role="button" tabindex="0">${esc(word)}</span>`;
+        const g = words && lang ? glossOf(words, word) : null;
+        const gloss = g ? ` data-gloss="${esc(g.text[lang])}"` : "";
+        html += `<span class="pali-word" data-word="${esc(word)}"${gloss} role="button" tabindex="0">${esc(word)}</span>`;
         last = at + word.length;
     }
     return html + esc(line.slice(last));
@@ -211,6 +215,25 @@ export class AvataraAnkiView {
                 .map((h) => `<li><span class="av-anki-hint-word" lang="pi">${esc(h.word)}</span> <span class="av-anki-hint-gloss">${esc(h.gloss[data.lang])}</span></li>`)
                 .join("")}</ul>
           </div>`;
+        const words = data.aids?.words ?? null;
+        const sk = data.aids?.skeleton ?? null;
+        const sv = sk?.verses.get(card.n);
+        const rc = readingCopy(data.lang);
+        const cueHtml = sk && sv
+            ? `<div class="av-anki-structure" data-anki-structure>
+            <div class="av-anki-hints-label">${esc(rc.cue)}</div>
+            <p class="av-anki-path">${nodePath(sk, sv.node).map((n) => esc(n.pali)).join(" › ")}</p>
+            ${sv.cue ? `<p class="av-anki-cue" lang="pi">${esc(sv.cue)}</p>` : ""}
+          </div>`
+            : "";
+        const verseItem = { n: card.n, chapter: card.chapter, lines: card.lines, tr: card.tr };
+        const backAids = words || (sk && sv)
+            ? `<div class="av-anki-aids" data-anki-aids>
+            <div class="av-anki-label">${esc(rc.afterTitle)}</div>
+            <div class="av-rd-root is-interlinear"><div class="av-rd-verse">${interlinearHtml(verseItem, words, data.lang)}</div>
+            ${structureHtml(verseItem, sk, data.lang, false)}</div>
+          </div>`
+            : "";
         const intervals = previewAnkiIntervals(cardStateOf(data.state, id), data.lang, now, data.state.config);
         const back = session.revealed
             ? `
@@ -218,6 +241,7 @@ export class AvataraAnkiView {
           <div class="av-anki-label">${esc(s.backLabel)}</div>
           <p class="av-anki-translation">${esc(card.tr[data.lang])}</p>
           <div class="av-anki-ref">${esc(s.verseRef(card.n, card.chapter, s.prologue))}</div>
+          ${backAids}
         </div>
         <div class="av-anki-ratings" role="group" aria-label="${esc(s.backLabel)}">
           ${RATINGS.map((r) => `<button type="button" class="av-anki-rate av-anki-rate-${r}" data-anki-rate="${r}">
@@ -234,8 +258,9 @@ export class AvataraAnkiView {
         </div>
         <article class="av-anki-card">
           <div class="av-anki-label">${esc(s.frontLabel)}</div>
-          <div class="av-anki-pali" lang="pi">${card.lines.map((l) => paliLineHtml(l)).join("<br>")}</div>
+          <div class="av-anki-pali" lang="pi">${card.lines.map((l) => paliLineHtml(l, words, data.lang)).join("<br>")}</div>
           ${hintsHtml}
+          ${cueHtml}
           ${back}
         </article>
       </section>`;
@@ -266,6 +291,8 @@ export class AvataraAnkiView {
             const sel = window.getSelection();
             if (sel && !sel.isCollapsed && sel.toString().trim() !== word.dataset.word)
                 return;
+            if (word.dataset.gloss)
+                word.classList.toggle("is-open");
             lookupPaliWordInOpenDictionary(word.dataset.word);
         });
         container.querySelector(".av-anki-pali")?.addEventListener("keydown", (e) => {
@@ -274,6 +301,10 @@ export class AvataraAnkiView {
             const word = e.target?.closest(".pali-word");
             if (!word?.dataset.word)
                 return;
+            if (word.dataset.gloss) {
+                word.classList.toggle("is-open");
+                e.preventDefault();
+            }
             if (lookupPaliWordInOpenDictionary(word.dataset.word))
                 e.preventDefault();
         });

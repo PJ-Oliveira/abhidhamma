@@ -196,6 +196,7 @@ export class AbhidhammavataraUI {
         skeleton: skeleton.status === "fulfilled" ? parseSkeleton(skeleton.value) : null,
       };
       this.verseQuestView.setAids(this.studyAids);
+      if (this.activeTab === "anki") this.render();
     });
   }
 
@@ -371,6 +372,7 @@ export class AbhidhammavataraUI {
     } else if (this.activeTab === "anki") {
       this.ensureVerseBank();
       this.ensureVerseHints();
+      this.ensureStudyAids();
       if (this.verseBank && !this.ankiDeck) this.ankiDeck = buildAvataraAnkiDeck(this.verseBank);
       const chapterInfo = new Map<number, AnkiChapterInfo>();
       for (const ch of dataset.chapters) {
@@ -384,6 +386,7 @@ export class AbhidhammavataraUI {
           lang: this.lang,
           chapterInfo,
           hints: this.verseHints ?? undefined,
+          aids: this.studyAids,
           loadFailed: this.verseBankState === "failed",
         },
         { onUpdate: (next) => this.persistAnki(next) }
