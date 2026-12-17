@@ -1,6 +1,6 @@
-import { lookupPali } from "./dictionary.js?v=ed9bcafc";
-import { settings } from "./state.js?v=ed9bcafc";
-import { t } from "./i18n.js?v=ed9bcafc";
+import { lookupPali } from "./dictionary.js?v=4dab0a4b";
+import { settings } from "./state.js?v=4dab0a4b";
+import { t } from "./i18n.js?v=4dab0a4b";
 let selectedWordSpans = [];
 let popoverEl = null;
 let contentEl = null;
@@ -130,11 +130,9 @@ async function handleMouseUp(e) {
                         start--;
                     while (end < text.length && wordRegex.test(text[end]))
                         end++;
-                    if (start < end) {
-                        range.setStart(range.startContainer, start);
-                        range.setEnd(range.startContainer, end);
-                        selectedText = range.toString().trim();
-                    }
+                    range.setStart(range.startContainer, start);
+                    range.setEnd(range.startContainer, end);
+                    selectedText = range.toString().trim();
                 }
             }
         }

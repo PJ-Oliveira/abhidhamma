@@ -1,7 +1,7 @@
-import { t } from '../i18n.js?v=ed9bcafc';
-import { settings } from '../state.js?v=ed9bcafc';
-import { CanonicalScenarios } from './debate-scenarios.js?v=ed9bcafc';
-import { evaluateScenario } from '../ontology/kathavatthu_logic.js?v=ed9bcafc';
+import { t } from '../i18n.js?v=4dab0a4b';
+import { settings } from '../state.js?v=4dab0a4b';
+import { CanonicalScenarios } from './debate-scenarios.js?v=4dab0a4b';
+import { evaluateScenario } from '../ontology/kathavatthu_logic.js?v=4dab0a4b';
 let isListenerAdded = false;
 let activeContainer = null;
 let pendingTimer = null;
@@ -178,8 +178,7 @@ export function initInterlocutorPanel(container) {
     });
     if (!isListenerAdded) {
         window.addEventListener("languageChanged", () => {
-            if (activeContainer)
-                initInterlocutorPanel(activeContainer);
+            initInterlocutorPanel(activeContainer);
         });
         isListenerAdded = true;
     }

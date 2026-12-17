@@ -1,6 +1,6 @@
-import { t } from "./i18n.js?v=ed9bcafc";
-import { settings } from "./state.js?v=ed9bcafc";
-import { createLogger } from "./logger.js?v=ed9bcafc";
+import { t } from "./i18n.js?v=4dab0a4b";
+import { settings } from "./state.js?v=4dab0a4b";
+import { createLogger } from "./logger.js?v=4dab0a4b";
 function localDayString(ms) {
     const d = new Date(ms);
     return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -255,8 +255,6 @@ export function initSrsPanel(container) {
         backEl.style.display = "none";
     }
     function flipCard() {
-        if (isFlipped || currentIndex >= queue.length || !queue[currentIndex])
-            return;
         isFlipped = true;
         frontEl.style.display = "none";
         backEl.style.display = "block";
@@ -360,7 +358,7 @@ export function initSrsPanel(container) {
         else if (viewState === "nodata") {
             emptyEl.textContent = t("srsNoData", settings.uiLang);
         }
-        else if (viewState === "loading") {
+        else {
             showLoading();
         }
     });

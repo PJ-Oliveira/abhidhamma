@@ -1,18 +1,18 @@
-import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=ed9bcafc";
-import { AvataraGameView } from "./game-view.js?v=ed9bcafc";
-import { getAvataraStrings } from "./i18n.js?v=ed9bcafc";
-import { buildAvataraAnkiDeck, loadAvataraAnkiState, parseVerseHints, saveAvataraAnkiState, } from "./anki-engine.js?v=ed9bcafc";
-import { AvataraAnkiView } from "./anki-view.js?v=ed9bcafc";
-import { avataraDatasetLoader } from "./loader.js?v=ed9bcafc";
-import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=ed9bcafc";
-import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=ed9bcafc";
-import { AvataraStudyView } from "./study-view.js?v=ed9bcafc";
-import { AvataraSynthesisView } from "./synthesis-view.js?v=ed9bcafc";
-import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js?v=ed9bcafc";
-import { AvataraVerseQuestView } from "./verse-quest-view.js?v=ed9bcafc";
-import { parseSkeleton, parseWordGloss } from "./skeleton-engine.js?v=ed9bcafc";
+import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=4dab0a4b";
+import { AvataraGameView } from "./game-view.js?v=4dab0a4b";
+import { getAvataraStrings } from "./i18n.js?v=4dab0a4b";
+import { buildAvataraAnkiDeck, loadAvataraAnkiState, parseVerseHints, saveAvataraAnkiState, } from "./anki-engine.js?v=4dab0a4b";
+import { AvataraAnkiView } from "./anki-view.js?v=4dab0a4b";
+import { avataraDatasetLoader } from "./loader.js?v=4dab0a4b";
+import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=4dab0a4b";
+import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=4dab0a4b";
+import { AvataraStudyView } from "./study-view.js?v=4dab0a4b";
+import { AvataraSynthesisView } from "./synthesis-view.js?v=4dab0a4b";
+import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js?v=4dab0a4b";
+import { AvataraVerseQuestView } from "./verse-quest-view.js?v=4dab0a4b";
+import { parseSkeleton, parseWordGloss } from "./skeleton-engine.js?v=4dab0a4b";
 function esc(s) {
-    return (s ?? "")
+    return s
         .replace(/&/g, "&amp;")
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;")

@@ -726,11 +726,9 @@ export function computeAllChapterProgress(chapters, cards, states, nowMs = Date.
         if (i > 0) {
             const prevMeta = ordered[i - 1];
             const prevProgress = result.get(prevMeta.chapter);
-            if (prevProgress) {
-                const requiredAtoms = Math.ceil((prevProgress.atomTotal * meta.unlockPrevAtomPct) / 100);
-                unlocked = prevProgress.unlocked && prevProgress.atomMemorized >= requiredAtoms;
-                lockedRemainingPrevAtoms = Math.max(0, requiredAtoms - prevProgress.atomMemorized);
-            }
+            const requiredAtoms = Math.ceil((prevProgress.atomTotal * meta.unlockPrevAtomPct) / 100);
+            unlocked = prevProgress.unlocked && prevProgress.atomMemorized >= requiredAtoms;
+            lockedRemainingPrevAtoms = Math.max(0, requiredAtoms - prevProgress.atomMemorized);
         }
         const houseUnlocked = unlocked && atomMasteryPct >= meta.houseUnlockAtomPct;
         let newAvailableCount = 0;

@@ -1,6 +1,6 @@
-import { t } from "./i18n.js?v=ed9bcafc";
-import { settings } from "./state.js?v=ed9bcafc";
-import { createLogger } from "./logger.js?v=ed9bcafc";
+import { t } from "./i18n.js?v=4dab0a4b";
+import { settings } from "./state.js?v=4dab0a4b";
+import { createLogger } from "./logger.js?v=4dab0a4b";
 const log = createLogger("export");
 let glossaryData = null;
 async function loadGlossary() {
@@ -405,7 +405,7 @@ export function linkifyText(text, termsMap, linkPrefix = "glossary.xhtml", isTra
             out += escHtml(parts[i] || "");
         }
         else {
-            const word = parts[i] || "";
+            const word = parts[i];
             const lower = word.toLowerCase().normalize("NFC");
             const termId = (!isTranslation || isSafeTranslationGlossaryTerm(lower)) ? termsMap.get(lower) : undefined;
             if (termId) {
