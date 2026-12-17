@@ -1,6 +1,6 @@
-import { t } from "./i18n.js?v=6429eadb";
-import { settings } from "./state.js?v=6429eadb";
-import { createLogger } from "./logger.js?v=6429eadb";
+import { t } from "./i18n.js?v=ed9bcafc";
+import { settings } from "./state.js?v=ed9bcafc";
+import { createLogger } from "./logger.js?v=ed9bcafc";
 const log = createLogger("graph");
 const GROUP_COLORS = {
     citta: "#c96b32",
@@ -360,9 +360,7 @@ export function initGraphPanel(container) {
         sankhara: { en: "Formations", pt: "Formações", es: "Formaciones" },
         vinnana: { en: "Consciousness", pt: "Consciência", es: "Conciencia" },
     };
-    function populateFilters() {
-        if (!data)
-            return;
+    function populateFilters(data) {
         const lang = settings.translationLang;
         khandhaSel.innerHTML = "";
         const allOpt = document.createElement("option");
@@ -401,23 +399,21 @@ export function initGraphPanel(container) {
             pattSel.appendChild(opt);
         }
     }
-    function startSimulation() {
+    function startSimulation(d) {
         simIterations = 0;
         cancelAnimationFrame(animFrame);
-        tick();
+        tick(d);
     }
-    function tick() {
-        if (!data)
-            return;
+    function tick(d) {
         const ctx = canvas.getContext("2d");
         if (!ctx)
             return;
         if (simIterations < MAX_SIM) {
-            simulateForces(data, getW(), getH());
+            simulateForces(d, getW(), getH());
             simIterations++;
         }
-        drawGraph(ctx, data, getW(), getH(), hoveredNode, zoom, panX, panY);
-        animFrame = requestAnimationFrame(tick);
+        drawGraph(ctx, d, getW(), getH(), hoveredNode, zoom, panX, panY);
+        animFrame = requestAnimationFrame(() => tick(d));
     }
     function findNodeAt(mx, my) {
         if (!data)
@@ -477,14 +473,14 @@ export function initGraphPanel(container) {
         if (data) {
             applyFilters(data, filterState);
             initPositions(data.nodes, getW(), getH());
-            startSimulation();
+            startSimulation(data);
         }
     });
     pattSel.addEventListener("change", () => {
         filterState.patthana = pattSel.value;
         if (data) {
             applyFilters(data, filterState);
-            startSimulation();
+            startSimulation(data);
         }
     });
     let hasInitialized = false;
@@ -498,7 +494,7 @@ export function initGraphPanel(container) {
                         hasInitialized = true;
                         initPositions(data.nodes, getW(), getH());
                     }
-                    startSimulation();
+                    startSimulation(data);
                 }
             }
         }
@@ -507,19 +503,19 @@ export function initGraphPanel(container) {
     window.addEventListener("resize", () => {
         resize();
         if (data)
-            startSimulation();
+            startSimulation(data);
     });
     void loadGraphData().then((d) => {
         if (!d)
             return;
         data = d;
-        populateFilters();
+        populateFilters(d);
         const rect = canvasWrap.getBoundingClientRect();
         if (rect.width > 100 && rect.height > 100) {
             resize();
             hasInitialized = true;
             initPositions(data.nodes, getW(), getH());
-            startSimulation();
+            startSimulation(d);
         }
     });
 }

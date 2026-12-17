@@ -36,8 +36,7 @@ import type {
 } from "./types.js";
 
 function esc(s: string | undefined | null): string {
-  if (!s) return "";
-  return s
+  return (s ?? "")
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")

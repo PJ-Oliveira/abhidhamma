@@ -680,7 +680,7 @@ export function computeAllChapterProgress(chapters, cards, states, nowMs = Date.
     const result = new Map();
     for (let i = 0; i < ordered.length; i++) {
         const meta = ordered[i];
-        const chCards = byChapter.get(meta.chapter) ?? [];
+        const chCards = byChapter.get(meta.chapter);
         let atomTotal = 0;
         let atomMemorized = 0;
         let structureTotal = 0;
@@ -840,10 +840,10 @@ export function buildStudyQueue(chapters, cards, states, stats, config = DEFAULT
     const newUnlocked = [];
     for (const card of scopedCards) {
         const prog = progressMap.get(card.chapter);
-        const meta = metaByChapter.get(card.chapter);
-        const chCards = cardsByChapter.get(card.chapter) ?? [];
-        if (!prog || !meta || !prog.unlocked)
+        if (!prog?.unlocked)
             continue;
+        const meta = metaByChapter.get(card.chapter);
+        const chCards = cardsByChapter.get(card.chapter);
         const st = states[card.id];
         if (filterMode === "leeches") {
             dueReview.push({ card, dueAt: st?.dueAt ?? nowMs });
@@ -934,10 +934,10 @@ export function computeProportionalExtraBatch(chapters, cards, states, scopeChap
     let fragile = 0;
     for (const card of scoped) {
         const prog = progressMap.get(card.chapter);
-        const meta = metaByChapter.get(card.chapter);
-        const chCards = cardsByChapter.get(card.chapter) ?? [];
-        if (!prog || !meta || !prog.unlocked)
+        if (!prog?.unlocked)
             continue;
+        const meta = metaByChapter.get(card.chapter);
+        const chCards = cardsByChapter.get(card.chapter);
         const st = states[card.id];
         if (!st || st.phase === "new") {
             if (isCardUnlocked(card, chCards, meta, states, prog.unlocked))

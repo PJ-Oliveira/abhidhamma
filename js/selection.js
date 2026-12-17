@@ -1,6 +1,6 @@
-import { lookupPali } from "./dictionary.js?v=6429eadb";
-import { settings } from "./state.js?v=6429eadb";
-import { t } from "./i18n.js?v=6429eadb";
+import { lookupPali } from "./dictionary.js?v=ed9bcafc";
+import { settings } from "./state.js?v=ed9bcafc";
+import { t } from "./i18n.js?v=ed9bcafc";
 let selectedWordSpans = [];
 let popoverEl = null;
 let contentEl = null;
@@ -126,9 +126,9 @@ async function handleMouseUp(e) {
                 if (wordRegex.test(text[offset] || text[offset - 1] || "")) {
                     let start = offset;
                     let end = offset;
-                    while (start > 0 && wordRegex.test(text[start - 1] || ""))
+                    while (start > 0 && wordRegex.test(text[start - 1]))
                         start--;
-                    while (end < text.length && wordRegex.test(text[end] || ""))
+                    while (end < text.length && wordRegex.test(text[end]))
                         end++;
                     if (start < end) {
                         range.setStart(range.startContainer, start);
@@ -316,7 +316,7 @@ async function buildPopover(rect, segDiv, selectedInPali, selectedText) {
     }
     popoverEl.style.visibility = "hidden";
     popoverEl.classList.remove("hidden");
-    positionPopover(rect);
+    positionPopover(popoverEl, rect);
     popoverEl.style.visibility = "";
 }
 function renderDictHit(entry) {
@@ -347,9 +347,7 @@ function renderDictHit(entry) {
 function isCoreEntry(entry) {
     return "senses" in entry;
 }
-function positionPopover(rect) {
-    if (!popoverEl)
-        return;
+function positionPopover(popoverEl, rect) {
     const vpW = window.innerWidth;
     const vpH = window.innerHeight;
     const popW = popoverEl.offsetWidth || 320;

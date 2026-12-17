@@ -1,5 +1,5 @@
-import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, ONTOLOGICAL_COLLISION_RULES, PERIODIC_ELEMENTS_72, } from "./data.js?v=6429eadb";
-import { CHAPTER_2_ITEMS, CHAPTER_3_ITEMS, CHAPTER_4_ITEMS, CHAPTER_5_ITEMS, CHAPTER_6_ITEMS, CHAPTER_7_ITEMS, CHAPTER_8_ITEMS, CHAPTER_9_ITEMS, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=6429eadb";
+import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, ONTOLOGICAL_COLLISION_RULES, PERIODIC_ELEMENTS_72, } from "./data.js?v=ed9bcafc";
+import { CHAPTER_2_ITEMS, CHAPTER_3_ITEMS, CHAPTER_4_ITEMS, CHAPTER_5_ITEMS, CHAPTER_6_ITEMS, CHAPTER_7_ITEMS, CHAPTER_8_ITEMS, CHAPTER_9_ITEMS, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=ed9bcafc";
 export const MNEMONIC_STORAGE_KEY = "abhidhamma_mnemonic_lab_v1";
 function createEmptyLevelMastery() {
     return { 1: {}, 2: {}, 3: {} };
@@ -92,7 +92,7 @@ export function mergeMnemonicProgress(a, b) {
     const primary = sa.totalAttempts >= sb.totalAttempts ? sa : sb;
     const totalCorrect = Math.max(sa.totalCorrect, sb.totalCorrect);
     const totalAttempts = Math.max(sa.totalAttempts, sb.totalAttempts, totalCorrect);
-    const mergedMissed = Array.from(new Set([...(sa.missedQueue ?? []), ...(sb.missedQueue ?? [])])).slice(0, 40);
+    const mergedMissed = Array.from(new Set([...sa.missedQueue, ...sb.missedQueue])).slice(0, 40);
     return {
         level: primary.level,
         streak: primary.streak,
@@ -102,9 +102,9 @@ export function mergeMnemonicProgress(a, b) {
         masteredBinary: mergeMasteredMap(sa.masteredBinary, sb.masteredBinary),
         masteredPeriodic: mergeMasteredMap(sa.masteredPeriodic, sb.masteredPeriodic),
         masteredByLevel: {
-            1: mergeMasteredMap(sa.masteredByLevel?.[1] ?? {}, sb.masteredByLevel?.[1] ?? {}),
-            2: mergeMasteredMap(sa.masteredByLevel?.[2] ?? {}, sb.masteredByLevel?.[2] ?? {}),
-            3: mergeMasteredMap(sa.masteredByLevel?.[3] ?? {}, sb.masteredByLevel?.[3] ?? {}),
+            1: mergeMasteredMap(sa.masteredByLevel[1], sb.masteredByLevel[1]),
+            2: mergeMasteredMap(sa.masteredByLevel[2], sb.masteredByLevel[2]),
+            3: mergeMasteredMap(sa.masteredByLevel[3], sb.masteredByLevel[3]),
         },
         missedQueue: mergedMissed,
     };

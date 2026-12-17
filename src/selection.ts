@@ -143,8 +143,8 @@ async function handleMouseUp(e: MouseEvent): Promise<void> {
         if (wordRegex.test(text[offset] || text[offset - 1] || "")) {
           let start = offset;
           let end = offset;
-          while (start > 0 && wordRegex.test(text[start - 1] || "")) start--;
-          while (end < text.length && wordRegex.test(text[end] || "")) end++;
+          while (start > 0 && wordRegex.test(text[start - 1]!)) start--;
+          while (end < text.length && wordRegex.test(text[end]!)) end++;
           if (start < end) {
             range.setStart(range.startContainer, start);
             range.setEnd(range.startContainer, end);
@@ -354,7 +354,7 @@ async function buildPopover(
 
   popoverEl.style.visibility = "hidden";
   popoverEl.classList.remove("hidden");
-  positionPopover(rect);
+  positionPopover(popoverEl, rect);
   popoverEl.style.visibility = "";
 }
 
@@ -393,8 +393,7 @@ function isCoreEntry(entry: CoreDictEntry | DictEntry): entry is CoreDictEntry {
   return "senses" in entry;
 }
 
-function positionPopover(rect: DOMRect): void {
-  if (!popoverEl) return;
+function positionPopover(popoverEl: HTMLElement, rect: DOMRect): void {
   const vpW = window.innerWidth;
   const vpH = window.innerHeight;
   const popW = popoverEl.offsetWidth || 320;

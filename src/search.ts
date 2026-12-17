@@ -26,9 +26,9 @@ async function ensureManifest(): Promise<void> {
   }
 }
 
+// Tokens come from splitting on non-letters, so the first character is always a letter.
 function shardKeyFor(token: string): string {
-  const ch = token.normalize("NFC")[0] ?? "";
-  return /\p{L}/u.test(ch) ? ch.toLowerCase() : "misc";
+  return token.normalize("NFC")[0]!.toLowerCase();
 }
 
 async function loadShard(key: string): Promise<SearchShard | null> {

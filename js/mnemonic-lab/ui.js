@@ -1,9 +1,9 @@
-import { settings } from "../state.js?v=6429eadb";
-import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, } from "./data.js?v=6429eadb";
-import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=6429eadb";
-import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=6429eadb";
-import { buildReverseChoices, computeChapterScopeProgress, computeMnemonicProgressSummary, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, pickNextBinaryChallenge, pickNextPeriodicChallenge, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=6429eadb";
-import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=6429eadb";
+import { settings } from "../state.js?v=ed9bcafc";
+import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, } from "./data.js?v=ed9bcafc";
+import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=ed9bcafc";
+import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=ed9bcafc";
+import { buildReverseChoices, computeChapterScopeProgress, computeMnemonicProgressSummary, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, pickNextBinaryChallenge, pickNextPeriodicChallenge, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=ed9bcafc";
+import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=ed9bcafc";
 const LAB_STRINGS = {
     pt: {
         title: "🧮 Abhi-Saṅgaha Mnemonic Lab",
@@ -2487,8 +2487,7 @@ export class MnemonicLabUI {
     `;
     }
     renderNaryChapterDecoder(s, summary) {
-        const meta = CANONICAL_CHAPTERS_META.find((m) => m.num === this.binActiveChapter) ??
-            CANONICAL_CHAPTERS_META[1];
+        const meta = CANONICAL_CHAPTERS_META.find((m) => m.num === this.binActiveChapter);
         const submatrices = getSubmatricesForChapter(this.binActiveChapter);
         const allChapterItems = getNaryItemsForChapter(this.binActiveChapter);
         const chapterItems = getNaryItemsForChapter(this.binActiveChapter, this.narySubmatrixScope);
@@ -2784,7 +2783,7 @@ export class MnemonicLabUI {
         </div>
       `;
         }
-        const meta = CANONICAL_CHAPTERS_META.find((m) => m.num === this.binActiveChapter) ?? CANONICAL_CHAPTERS_META[1];
+        const meta = CANONICAL_CHAPTERS_META.find((m) => m.num === this.binActiveChapter);
         const allItems = getNaryItemsForChapter(this.binActiveChapter);
         const scopeItems = getNaryItemsForChapter(this.binActiveChapter, this.narySubmatrixScope);
         let target = this.binTargetNaryItem;
@@ -2878,7 +2877,7 @@ export class MnemonicLabUI {
             if (idx >= 0)
                 return active[(idx + 1) % active.length];
         }
-        return active[this.progress.totalAttempts % active.length] ?? pool[0];
+        return active[this.progress.totalAttempts % active.length];
     }
     renderSynthesisMode(s, summary) {
         const pool = this.getSynthesisPool();
@@ -3102,7 +3101,7 @@ export class MnemonicLabUI {
                         { val: "panna", label: clean ? "Paññindriya" : this.loc("Paññindriya (1 Faculdade da Paññā)", "Paññindriya (1 Wisdom Faculty)", "Paññindriya (1 Facultad de Paññā)") },
                     ];
                 }
-                const currentSub = String(sw.sub ?? (subOptions[0]?.val ?? "sabbacitta"));
+                const currentSub = String(sw.sub ?? subOptions[0].val);
                 let maxSlots = 7;
                 if (currentSub === "sabbacitta")
                     maxSlots = 7;
