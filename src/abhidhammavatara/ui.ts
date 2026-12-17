@@ -26,6 +26,8 @@ import { AvataraSynthesisView } from "./synthesis-view.js";
 import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js";
 import type { VerseItem } from "./verse-quest-types.js";
 import { AvataraVerseQuestView } from "./verse-quest-view.js";
+import type { StudyAids } from "./reading-view.js";
+import { parseSkeleton, parseWordGloss } from "./skeleton-engine.js";
 import type {
   AvataraDataset,
   AvataraLang,
@@ -65,6 +67,9 @@ export class AbhidhammavataraUI {
   /** Key-word hints for the Anki cards; optional, so a failure leaves the cards without hints. */
   private verseHints: ReadonlyMap<number, readonly AvataraAnkiHint[]> | null = null;
   private verseHintsRequested = false;
+  /** Word-by-word meanings and verse skeleton for Verse Quest's reading mode; optional like the hints. */
+  private studyAids: StudyAids = { words: null, skeleton: null };
+  private studyAidsRequested = false;
   private readonly onRouteTabChange: ((tab: AvataraSectionTab) => void) | undefined;
 
   private lang: AvataraLang;
@@ -176,6 +181,22 @@ export class AbhidhammavataraUI {
       .finally(() => {
         if (this.activeTab === "quest" || this.activeTab === "anki") this.render();
       });
+  }
+
+  private ensureStudyAids(): void {
+    if (this.studyAidsRequested) return;
+    this.studyAidsRequested = true;
+    const get = (url: string) => fetch(url).then((r) => (r.ok ? r.json() : Promise.reject(new Error("http"))));
+    void Promise.allSettled([
+      get("./data/srs/abhidhammavatara_words.json"),
+      get("./data/srs/abhidhammavatara_skeleton.json"),
+    ]).then(([words, skeleton]) => {
+      this.studyAids = {
+        words: words.status === "fulfilled" ? parseWordGloss(words.value) : null,
+        skeleton: skeleton.status === "fulfilled" ? parseSkeleton(skeleton.value) : null,
+      };
+      this.verseQuestView.setAids(this.studyAids);
+    });
   }
 
   private ensureVerseHints(): void {
@@ -337,6 +358,7 @@ export class AbhidhammavataraUI {
       });
     } else if (this.activeTab === "quest") {
       this.ensureVerseBank();
+      this.ensureStudyAids();
       const labels: Record<number, string> = {};
       for (const ch of dataset.chapters) labels[ch.chapter] = `${ch.chapter}. ${ch.paliSubhead}`;
       this.verseQuestView.render(
@@ -344,7 +366,7 @@ export class AbhidhammavataraUI {
         this.progress.verseQuest ?? createEmptyVerseQuest(),
         this.lang,
         { onUpdate: (next) => this.persistQuiet({ ...this.progress, verseQuest: next }) },
-        { bank: this.verseBank, loadFailed: this.verseBankState === "failed", chapterLabels: labels }
+        { bank: this.verseBank, loadFailed: this.verseBankState === "failed", chapterLabels: labels, aids: this.studyAids }
       );
     } else if (this.activeTab === "anki") {
       this.ensureVerseBank();

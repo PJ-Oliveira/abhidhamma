@@ -1,0 +1,2163 @@
+{
+ "_doc": "Hand-reviewed word-by-word glosses for the Abhidhammāvatāra (chapters 1–4), keyed by the exact surface form in the verse. Value: [pt, en, es]. Checked before the dictionary by scripts/build_avatara_wordgloss.py. Compounds are glossed by their parts in reading order, joined with ' + ' only when the parts are clearer apart.",
+ "catusaccappakāsano": [
+  "proclamador das quatro verdades",
+  "proclaimer of the four truths",
+  "proclamador de las cuatro verdades"
+ ],
+ "niruttaro": [
+  "o Insuperável",
+  "the Unsurpassed",
+  "el Insuperable"
+ ],
+ "salanato": [
+  "por abalar",
+  "by shaking",
+  "por sacudir"
+ ],
+ "anavajjake": [
+  "no irrepreensível",
+  "in the blameless",
+  "en lo irreprochable"
+ ],
+ "iṭṭhavipākepi": [
+  "e no resultado desejável",
+  "and in desirable result",
+  "y en el resultado deseable"
+ ],
+ "anavajjādike": [
+  "no irrepreensível etc.",
+  "in the blameless etc.",
+  "en lo irreprochable etc."
+ ],
+ "klesavatthuvasā": [
+  "por kilesa e por objeto",
+  "by defilement and by object",
+  "por kilesa y por objeto"
+ ],
+ "tebhūmavaṭṭakaṃ": [
+  "o ciclo dos três planos",
+  "the round of the three planes",
+  "el ciclo de los tres planos"
+ ],
+ "duvidhopesa": [
+  "este, de dois tipos",
+  "this, twofold",
+  "este, de dos tipos"
+ ],
+ "kārakadvaye": [
+  "nos dois casos (agente e objeto)",
+  "in the two cases (agent and object)",
+  "en los dos casos (agente y objeto)"
+ ],
+ "kāmīyatīti": [
+  "é desejado",
+  "is desired",
+  "es deseado"
+ ],
+ "kāmoyaṃ": [
+  "este kāma",
+  "this kāma",
+  "este kāma"
+ ],
+ "catupāyānaṃ": [
+  "dos quatro estados de privação",
+  "of the four states of deprivation",
+  "de los cuatro estados de privación"
+ ],
+ "Kāmovacaratītettha": [
+  "'o kāma transita aqui'",
+  "'kāma moves about here'",
+  "'el kāma transita aquí'"
+ ],
+ "kāmāvacarasaññito": [
+  "chamado kāmāvacara",
+  "called kāmāvacara",
+  "llamado kāmāvacara"
+ ],
+ "Assābhilakkhitattā": [
+  "por ser marcado por ele",
+  "because it is marked by it",
+  "por estar marcado por él"
+ ],
+ "kāmaghātinā": [
+  "pelo Destruidor do kāma",
+  "by the Destroyer of kāma",
+  "por el Destructor del kāma"
+ ],
+ "sadāvacaratīti": [
+  "sempre transita",
+  "always moves about",
+  "siempre transita"
+ ],
+ "Kāmāvacaramiccevaṃ": [
+  "assim, kāmāvacara",
+  "thus, kāmāvacara",
+  "así, kāmāvacara"
+ ],
+ "avacārayatīti": [
+  "faz ocorrer",
+  "makes occur",
+  "hace ocurrir"
+ ],
+ "kāmāvacarasaññitaṃ": [
+  "chamado kāmāvacara",
+  "called kāmāvacara",
+  "llamado kāmāvacara"
+ ],
+ "Dasapuññakriyavatthu": [
+  "dez bases de ação meritória",
+  "ten bases of meritorious action",
+  "diez bases de acción meritoria"
+ ],
+ "cānumodo": [
+  "e o regozijo",
+  "and rejoicing",
+  "y el regocijo"
+ ],
+ "Diṭṭhijjuttaṃ": [
+  "retificação das visões",
+  "straightening of views",
+  "rectificación de las visiones"
+ ],
+ "saṃsuticcāpacāyo": [
+  "escuta e reverência",
+  "listening and reverence",
+  "escucha y reverencia"
+ ],
+ "puññavatthuppabhedo": [
+  "divisão das bases de mérito",
+  "division of the bases of merit",
+  "división de las bases de mérito"
+ ],
+ "veyyāvaccāpacāyanā": [
+  "serviço e reverência",
+  "service and reverence",
+  "servicio y reverencia"
+ ],
+ "pattidānānumodanā": [
+  "partilha e regozijo de méritos",
+  "sharing and rejoicing in merit",
+  "compartir y regocijarse en méritos"
+ ],
+ "puññakriyāpi": [
+  "também as ações meritórias",
+  "also the meritorious actions",
+  "también las acciones meritorias"
+ ],
+ "Sabbānussatipuññañca": [
+  "e o mérito de todas as recordações",
+  "and the merit of all recollections",
+  "y el mérito de todos los recuerdos"
+ ],
+ "saraṇattayaṃ": [
+  "o refúgio tríplice",
+  "the threefold refuge",
+  "el triple refugio"
+ ],
+ "Dasapuññakriyādīnaṃ": [
+  "das dez ações meritórias etc.",
+  "of the ten meritorious actions etc.",
+  "de las diez acciones meritorias etc."
+ ],
+ "Kāmāvacarapuññāni": [
+  "os méritos da esfera sensorial",
+  "the sense-sphere merits",
+  "los méritos de la esfera sensorial"
+ ],
+ "cattārirūpisu": [
+  "quatro nos imateriais",
+  "four in the immaterial",
+  "cuatro en los inmateriales"
+ ],
+ "Cattārānuttarānevaṃ": [
+  "quatro supramundanos, assim",
+  "four supramundane, thus",
+  "cuatro supramundanos, así"
+ ],
+ "Catubhūmigataṃ": [
+  "dos quatro planos",
+  "of the four planes",
+  "de los cuatro planos"
+ ],
+ "Lobhamūlavasenaṭṭha": [
+  "oito pela raiz da ganância",
+  "eight by the root of greed",
+  "ocho por la raíz de la codicia"
+ ],
+ "dosamūlavasā": [
+  "pela raiz da aversão",
+  "by the root of aversion",
+  "por la raíz de la aversión"
+ ],
+ "Mohamūlavasena": [
+  "pela raiz da ilusão",
+  "by the root of delusion",
+  "por la raíz de la ilusión"
+ ],
+ "dvādasadhā": [
+  "de doze tipos",
+  "twelvefold",
+  "de doce tipos"
+ ],
+ "Pāpāpāpesvapāpena": [
+  "pelo sem-mal, quanto ao mal e ao não-mal",
+  "by the one without evil, about evil and non-evil",
+  "por el sin-mal, sobre el mal y el no-mal"
+ ],
+ "pāpamānasaṃ": [
+  "o citta mau",
+  "the evil citta",
+  "el citta malo"
+ ],
+ "Pāpāpāpappahīnena": [
+  "por quem abandonou mal e não-mal",
+  "by one who abandoned evil and non-evil",
+  "por quien abandonó el mal y el no-mal"
+ ],
+ "Duhetukatihetūnaṃ": [
+  "dos de duas e três raízes",
+  "of those with two and three roots",
+  "de los de dos y tres raíces"
+ ],
+ "Balavārammaṇe": [
+  "diante de objeto forte",
+  "with a strong object",
+  "ante un objeto fuerte"
+ ],
+ "balavārammaṇe": [
+  "diante de objeto forte",
+  "with a strong object",
+  "ante un objeto fuerte"
+ ],
+ "catūsu": [
+  "em quatro",
+  "in four",
+  "en cuatro"
+ ],
+ "mahāpākā": [
+  "os grandes resultantes",
+  "the great resultants",
+  "los grandes resultantes"
+ ],
+ "kriyavatthukaṃ": [
+  "a base de ação",
+  "the basis of action",
+  "la base de acción"
+ ],
+ "Aviññattijanattā": [
+  "por não gerar intimação",
+  "because it does not produce intimation",
+  "por no generar intimación"
+ ],
+ "avipākasabhāvato": [
+  "por natureza sem resultado",
+  "by being without result by nature",
+  "por naturaleza sin resultado"
+ ],
+ "Parittārammaṇattā": [
+  "por ter objeto limitado",
+  "because of having a limited object",
+  "por tener objeto limitado"
+ ],
+ "tesamekantato": [
+  "deles, exclusivamente",
+  "of them, exclusively",
+  "de ellos, exclusivamente"
+ ],
+ "Karuṇāmuditā": [
+  "compaixão e alegria altruísta",
+  "compassion and sympathetic joy",
+  "compasión y alegría altruista"
+ ],
+ "karuṇāmuditā": [
+  "compaixão e alegria altruísta",
+  "compassion and sympathetic joy",
+  "compasión y alegría altruista"
+ ],
+ "panetesu": [
+  "porém, nestes",
+  "but in these",
+  "pero en estos"
+ ],
+ "Tathādhipatinopettha": [
+  "assim, fatores predominantes aqui",
+  "likewise, predominant factors here",
+  "así, factores predominantes aquí"
+ ],
+ "Chandādīni": [
+  "o desejo de agir etc.",
+  "desire-to-act etc.",
+  "el deseo de actuar etc."
+ ],
+ "Asaṅkhārasasaṅkhāra": [
+  "não induzido e induzido",
+  "unprompted and prompted",
+  "no inducido e inducido"
+ ],
+ "Hīnādīnaṃ": [
+  "dos inferiores etc.",
+  "of the inferior etc.",
+  "de los inferiores etc."
+ ],
+ "hīnādīnañca": [
+  "e dos inferiores etc.",
+  "and of the inferior etc.",
+  "y de los inferiores etc."
+ ],
+ "puññavādinā": [
+  "por Aquele que ensina o mérito",
+  "by the teacher of merit",
+  "por Aquel que enseña el mérito"
+ ],
+ "Hīnādayo": [
+  "inferiores etc.",
+  "inferior etc.",
+  "inferiores etc."
+ ],
+ "paridīpitā": [
+  "foram explicados",
+  "were explained",
+  "fueron explicados"
+ ],
+ "savatthukaṃ": [
+  "com base física",
+  "with a physical base",
+  "con base física"
+ ],
+ "savatthukā": [
+  "com base física",
+  "with a physical base",
+  "con base física"
+ ],
+ "ekantena": [
+  "exclusivamente",
+  "exclusively",
+  "exclusivamente"
+ ],
+ "panaññattha": [
+  "porém, em outro lugar",
+  "but elsewhere",
+  "pero en otro lugar"
+ ],
+ "Kāmāvacarapuññassa": [
+  "do mérito da esfera sensorial",
+  "of sense-sphere merit",
+  "del mérito de la esfera sensorial"
+ ],
+ "tihetukapuññassa": [
+  "do mérito de três raízes",
+  "of merit with three roots",
+  "del mérito de tres raíces"
+ ],
+ "Kāmāvacarapuññaṃva": [
+  "como o mérito da esfera sensorial",
+  "like sense-sphere merit",
+  "como el mérito de la esfera sensorial"
+ ],
+ "nāsamānaphalaṃ": [
+  "não tem fruto desigual",
+  "has no unequal fruit",
+  "no tiene fruto desigual"
+ ],
+ "Gajādīnaṃ": [
+  "de elefantes etc.",
+  "of elephants etc.",
+  "de elefantes etc."
+ ],
+ "gajādisadisā": [
+  "semelhante a elefantes etc.",
+  "like elephants etc.",
+  "semejante a elefantes etc."
+ ],
+ "Ñāpanatthaṃ": [
+  "para dar a conhecer",
+  "to make known",
+  "para dar a conocer"
+ ],
+ "panetassa": [
+  "porém, deste",
+  "but of this",
+  "pero de este"
+ ],
+ "Paṭippadākkamo": [
+  "a ordem da prática",
+  "the order of practice",
+  "el orden de la práctica"
+ ],
+ "Abhāvodhipatīnañca": [
+  "e a ausência de fatores predominantes",
+  "and the absence of predominant factors",
+  "y la ausencia de factores predominantes"
+ ],
+ "tathāpaṇihitantipi": [
+  "e também o sem desejos",
+  "and also the desireless",
+  "y también el sin deseos"
+ ],
+ "maggassānantare": [
+  "imediatamente após o caminho",
+  "right after the path",
+  "inmediatamente después del camino"
+ ],
+ "vaḷañjanaphalesu": [
+  "nos frutos de fruição comum",
+  "in the fruits of ordinary attainment",
+  "en los frutos de fruición común"
+ ],
+ "lokuttaraphalāni": [
+  "os frutos supramundanos",
+  "the supramundane fruits",
+  "los frutos supramundanos"
+ ],
+ "Vipākedhipatī": [
+  "fator predominante nos resultantes",
+  "predominant factor in resultants",
+  "factor predominante en los resultantes"
+ ],
+ "sādhipatīneva": [
+  "com fatores predominantes",
+  "with predominant factors",
+  "con factores predominantes"
+ ],
+ "maggabhāvena": [
+  "pela natureza de caminho",
+  "by being a path",
+  "por la naturaleza de camino"
+ ],
+ "maggamupādāya": [
+  "em dependência do caminho",
+  "depending on the path",
+  "en dependencia del camino"
+ ],
+ "Aniṭṭhāniṭṭhamajjhattagocare": [
+  "em objeto indesejável ou indesejável-neutro",
+  "in an undesirable or undesirable-neutral object",
+  "en objeto indeseable o indeseable-neutro"
+ ],
+ "Sukhādittayayuttā": [
+  "associados à tríade do prazer",
+  "associated with the pleasure triad",
+  "asociados a la tríada del placer"
+ ],
+ "chattiṃsadhā": [
+  "de trinta e seis tipos",
+  "thirty-sixfold",
+  "de treinta y seis tipos"
+ ],
+ "Savipākāvipākesu": [
+  "quanto ao que tem e não tem resultado",
+  "about what has and has no result",
+  "sobre lo que tiene y no tiene resultado"
+ ],
+ "sugatobravi": [
+  "o Sugata disse",
+  "the Sugata said",
+  "el Sugata dijo"
+ ],
+ "pākasāsanapūjito": [
+  "venerado por Sakka",
+  "honoured by Sakka",
+  "venerado por Sakka"
+ ],
+ "Somanassayutānaṭṭha": [
+  "oito associados à alegria",
+  "eight joined with joy",
+  "ocho asociados a la alegría"
+ ],
+ "Kriyato": [
+  "do lado funcional",
+  "on the functional side",
+  "del lado funcional"
+ ],
+ "hasantettha": [
+  "riem aqui",
+  "laugh here",
+  "ríen aquí"
+ ],
+ "puthujjanakālasmiṃ": [
+  "no tempo de pessoa comum",
+  "in the time of being a worldling",
+  "en el tiempo de persona común"
+ ],
+ "abhinibbattitā": [
+  "produzida",
+  "produced",
+  "producida"
+ ],
+ "Rūpārūpasamāpatti": [
+  "realização material ou imaterial",
+  "fine-material or immaterial attainment",
+  "realización material o inmaterial"
+ ],
+ "khīṇāsavo": [
+  "cujos influxos se extinguiram",
+  "whose taints are destroyed",
+  "cuyos influjos se extinguieron"
+ ],
+ "kriyā": [
+  "funcional",
+  "functional",
+  "funcional"
+ ],
+ "Kriyā": [
+  "funcionais",
+  "functional",
+  "funcionales"
+ ],
+ "kriyāpi": [
+  "e também o funcional",
+  "and also the functional",
+  "y también el funcional"
+ ],
+ "Kriyākriyāpattivibhāgadesako": [
+  "expositor das ofensas por ação e por omissão",
+  "expounder of offences by doing and not doing",
+  "expositor de las ofensas por acción y omisión"
+ ],
+ "Kriyākriyaṃ": [
+  "o citta funcional",
+  "the functional citta",
+  "el citta funcional"
+ ],
+ "Hitāhitānaṃ": [
+  "do benéfico e do nocivo",
+  "of the beneficial and the harmful",
+  "de lo benéfico y lo nocivo"
+ ],
+ "sakriyākriyārato": [
+  "que se deleita em fazer e abster-se",
+  "who delights in doing and refraining",
+  "que se deleita en hacer y abstenerse"
+ ],
+ "Ekūnanavuti": [
+  "oitenta e nove (90 − 1)",
+  "eighty-nine (90 − 1)",
+  "ochenta y nueve (90 − 1)"
+ ],
+ "pāṭavatthino": [
+  "que buscam proficiência",
+  "who seek proficiency",
+  "que buscan pericia"
+ ],
+ "Tehāyaṃ": [
+  "por eles, este",
+  "by them, this",
+  "por ellos, este"
+ ],
+ "parañceva": [
+  "e também o outro",
+  "and also the other",
+  "y también el otro"
+ ],
+ "vibhājanamito": [
+  "a classificação, daqui",
+  "the classification, from here",
+  "la clasificación, desde aquí"
+ ],
+ "catuttiṃsa": [
+  "trinta e quatro",
+  "thirty-four",
+  "treinta y cuatro"
+ ],
+ "Karuṇāmuditekena": [
+  "com uma delas, compaixão ou alegria altruísta",
+  "with one of compassion or sympathetic joy",
+  "con una de ellas, compasión o alegría altruista"
+ ],
+ "yevāpanā": [
+  "os 'também ocorrem' (yevāpanaka)",
+  "the 'whatever else' (yevāpanaka)",
+  "los 'también ocurren' (yevāpanaka)"
+ ],
+ "Yevāpanā": [
+  "os 'também ocorrem' (yevāpanaka)",
+  "the 'whatever else' (yevāpanaka)",
+  "los 'también ocurren' (yevāpanaka)"
+ ],
+ "munivarena": [
+  "pelo Nobre Sábio",
+  "by the noble Sage",
+  "por el Noble Sabio"
+ ],
+ "Chandādhimokkhamuditā": [
+  "desejo de agir, decisão, alegria altruísta",
+  "desire-to-act, decision, sympathetic joy",
+  "deseo de actuar, decisión, alegría altruista"
+ ],
+ "Paṭhamābhinipātattā": [
+  "por ser o primeiro impacto",
+  "for being the first impact",
+  "por ser el primer impacto"
+ ],
+ "Balavapaccayattā": [
+  "por ser uma condição forte",
+  "for being a strong condition",
+  "por ser una condición fuerte"
+ ],
+ "Balavapaccayattepi": [
+  "mesmo sendo condição forte",
+  "even as a strong condition",
+  "aun siendo condición fuerte"
+ ],
+ "Akāraṇamidaṃ": [
+  "isto não é razão",
+  "this is no reason",
+  "esto no es razón"
+ ],
+ "Ekuppādādibhāvena": [
+  "por surgirem juntos etc.",
+  "by arising together etc.",
+  "por surgir juntos etc."
+ ],
+ "paṭhamuppanno": [
+  "surgido primeiro",
+  "arisen first",
+  "surgido primero"
+ ],
+ "natthidaṃ": [
+  "isto não existe",
+  "this does not exist",
+  "esto no existe"
+ ],
+ "pubbāparakkamo": [
+  "a ordem de antes e depois",
+  "the order of before and after",
+  "el orden de antes y después"
+ ],
+ "pariyesitabboyaṃ": [
+  "isto deve ser investigado",
+  "this should be investigated",
+  "esto debe investigarse"
+ ],
+ "Vacanatthalakkhaṇādīhi": [
+  "pelo sentido dos nomes, características etc.",
+  "by word-meaning, characteristic etc.",
+  "por el sentido de los nombres, características etc."
+ ],
+ "karuṇāmuditādayo": [
+  "compaixão, alegria altruísta etc.",
+  "compassion, sympathetic joy etc.",
+  "compasión, alegría altruista etc."
+ ],
+ "hatapāpena": [
+  "por quem destruiu o mal",
+  "by one who destroyed evil",
+  "por quien destruyó el mal"
+ ],
+ "Tettiṃsādidvaye": [
+  "trinta e três, nos dois primeiros",
+  "thirty-three, in the first two",
+  "treinta y tres, en los dos primeros"
+ ],
+ "cakkhuviññāṇakādisu": [
+  "na consciência visual etc.",
+  "in eye-consciousness etc.",
+  "en la conciencia visual etc."
+ ],
+ "Iṭṭhārammaṇayogasmiṃ": [
+  "havendo conexão com objeto desejável",
+  "when joined with a desirable object",
+  "habiendo conexión con objeto deseable"
+ ],
+ "upādārūpake": [
+  "na matéria derivada",
+  "in derived matter",
+  "en la materia derivada"
+ ],
+ "picupiṇḍakaṃ": [
+  "um chumaço de algodão",
+  "a tuft of cotton",
+  "un copo de algodón"
+ ],
+ "sukhādikaṃ": [
+  "o prazer etc.",
+  "pleasure etc.",
+  "el placer etc."
+ ],
+ "panatikkamma": [
+  "porém, ultrapassando",
+  "but going beyond",
+  "pero sobrepasando"
+ ],
+ "Bhūtarūpena": [
+  "pela matéria primária",
+  "by primary matter",
+  "por la materia primaria"
+ ],
+ "vipākakriyā": [
+  "resultantes e funcionais",
+  "resultant and functional",
+  "resultantes y funcionales"
+ ],
+ "Hadayehi": [
+  "com as mentes",
+  "with the minds",
+  "con las mentes"
+ ],
+ "dūrāsade": [
+  "difícil de alcançar",
+  "hard to reach",
+  "difícil de alcanzar"
+ ],
+ "Atigambhīraṭhāne": [
+  "no lugar profundíssimo",
+  "in the very deep place",
+  "en el lugar profundísimo"
+ ],
+ "anunaṃ": [
+  "plenamente",
+  "fully",
+  "plenamente"
+ ],
+ "Nāmasāmaññatoyeva": [
+  "pela designação comum",
+  "by their common name",
+  "por la designación común"
+ ],
+ "pañcadaseritā": [
+  "quinze são ditos",
+  "fifteen are stated",
+  "quince se dicen"
+ ],
+ "dvādasārūpe": [
+  "doze no imaterial",
+  "twelve in the immaterial",
+  "doce en lo inmaterial"
+ ],
+ "cattālīsamanāsavā": [
+  "quarenta livres de influxos",
+  "forty free of taints",
+  "cuarenta libres de influjos"
+ ],
+ "Ekavīsasataṃ": [
+  "cento e vinte e um (100 + 21)",
+  "one hundred twenty-one (100 + 21)",
+  "ciento veintiuno (100 + 21)"
+ ],
+ "tesamuppattiṃ": [
+  "o surgimento deles",
+  "their arising",
+  "el surgimiento de ellos"
+ ],
+ "panekakaṃ": [
+  "um por um",
+  "one by one",
+  "uno por uno"
+ ],
+ "Phassādīnaṃ": [
+  "do contato etc.",
+  "of contact etc.",
+  "del contacto etc."
+ ],
+ "Pāṭavatthāya": [
+  "para a proficiência",
+  "for proficiency",
+  "para la pericia"
+ ],
+ "ekuppādā": [
+  "de surgimento comum",
+  "arising together",
+  "de surgimiento común"
+ ],
+ "avinibbhogā": [
+  "inseparáveis",
+  "inseparable",
+  "inseparables"
+ ],
+ "sahakkhayā": [
+  "de cessação comum",
+  "ceasing together",
+  "de cesación común"
+ ],
+ "sabbasādhāraṇā": [
+  "comuns a todos",
+  "common to all",
+  "comunes a todos"
+ ],
+ "tīsu": [
+  "em três",
+  "in three",
+  "en tres"
+ ],
+ "Tīsu": [
+  "em três",
+  "in three",
+  "en tres"
+ ],
+ "dvīsu": [
+  "em dois",
+  "in two",
+  "en dos"
+ ],
+ "panekasmiṃ": [
+  "porém, em um",
+  "but in one",
+  "pero en uno"
+ ],
+ "tathekamhi": [
+  "assim também, em um",
+  "likewise, in one",
+  "así también, en uno"
+ ],
+ "Pañcuttarasate": [
+  "em cento e cinco (100 + 5)",
+  "in one hundred and five (100 + 5)",
+  "en ciento cinco (100 + 5)"
+ ],
+ "Catuttarasate": [
+  "em cento e quatro (100 + 4)",
+  "in one hundred and four (100 + 4)",
+  "en ciento cuatro (100 + 4)"
+ ],
+ "Ekuttarasate": [
+  "em cento e um (100 + 1)",
+  "in one hundred and one (100 + 1)",
+  "en ciento uno (100 + 1)"
+ ],
+ "Dasuttarasate": [
+  "em cento e dez (100 + 10)",
+  "in one hundred and ten (100 + 10)",
+  "en ciento diez (100 + 10)"
+ ],
+ "cekahetuke": [
+  "e os de uma raiz",
+  "and those with one root",
+  "y los de una raíz"
+ ],
+ "chandassuppattimuddise": [
+  "indique o surgimento do desejo de agir",
+  "point out the arising of desire-to-act",
+  "indique el surgimiento del deseo de actuar"
+ ],
+ "vicikicchāyutampi": [
+  "e também o associado à dúvida",
+  "and also the one with doubt",
+  "y también el asociado a la duda"
+ ],
+ "alobhādosamajjhatā": [
+  "não-cobiça, não-aversão, neutralidade",
+  "non-greed, non-hatred, neutrality",
+  "no-codicia, no-aversión, neutralidad"
+ ],
+ "hirottappaṃ": [
+  "hiri e ottappa",
+  "hiri and ottappa",
+  "hiri y ottappa"
+ ],
+ "sabbalokuttaresu": [
+  "em todos os supramundanos",
+  "in all the supramundane",
+  "en todos los supramundanos"
+ ],
+ "Cattālīsavidhe": [
+  "de quarenta tipos",
+  "of forty kinds",
+  "de cuarenta tipos"
+ ],
+ "sāṭṭhake": [
+  "com mais oito (40 + 8)",
+  "with eight more (40 + 8)",
+  "con ocho más (40 + 8)"
+ ],
+ "Kāmāvacarapuññesu": [
+  "nos méritos da esfera sensorial",
+  "in the sense-sphere merits",
+  "en los méritos de la esfera sensorial"
+ ],
+ "viratittayaṃ": [
+  "as três abstenções",
+  "the three abstinences",
+  "las tres abstenciones"
+ ],
+ "alobhādittayampi": [
+  "e a tríade da não-cobiça etc.",
+  "and the non-greed triad",
+  "y la tríada de la no-codicia etc."
+ ],
+ "karuṇāmuditāpi": [
+  "e também compaixão e alegria altruísta",
+  "and also compassion and sympathetic joy",
+  "y también compasión y alegría altruista"
+ ],
+ "Ahirīkamanottappaṃ": [
+  "falta de hiri e falta de ottappa",
+  "lack of hiri and lack of ottappa",
+  "falta de hiri y falta de ottappa"
+ ],
+ "Middhamuddhaccakukkuccaṃ": [
+  "torpor, agitação, arrependimento",
+  "torpor, restlessness, remorse",
+  "torpor, agitación, arrepentimiento"
+ ],
+ "domanassakaṃ": [
+  "o descontentamento mental",
+  "mental displeasure",
+  "el descontento mental"
+ ],
+ "diṭṭhitu": [
+  "mas a visão incorreta",
+  "but wrong view",
+  "pero la visión incorrecta"
+ ],
+ "diṭṭhiviyuttesu": [
+  "nos dissociados da visão incorreta",
+  "in those without wrong view",
+  "en los disociados de la visión incorrecta"
+ ],
+ "dosodvīsveva": [
+  "a aversão, só em dois",
+  "aversion, only in two",
+  "la aversión, solo en dos"
+ ],
+ "Issāmaccherakukkuccā": [
+  "inveja, avareza e arrependimento",
+  "envy, avarice and remorse",
+  "envidia, avaricia y arrepentimiento"
+ ],
+ "vīriyasamādhi": [
+  "energia e samādhi",
+  "energy and samādhi",
+  "energía y samādhi"
+ ],
+ "cevādhimokkho": [
+  "e a decisão",
+  "and decision",
+  "y la decisión"
+ ],
+ "Catujhānaṅgayuttāni": [
+  "com quatro fatores de jhāna",
+  "with four jhāna factors",
+  "con cuatro factores de jhāna"
+ ],
+ "tivaṅgikamudīritaṃ": [
+  "dito de três fatores",
+  "said to have three factors",
+  "dicho de tres factores"
+ ],
+ "Catutiṃsavidhaṃ": [
+  "de trinta e quatro tipos",
+  "of thirty-four kinds",
+  "de treinta y cuatro tipos"
+ ],
+ "duvaṅgikamudīritaṃ": [
+  "dito de dois fatores",
+  "said to have two factors",
+  "dicho de dos factores"
+ ],
+ "Sabhāvenāvitakkesu": [
+  "nos sem vitakka por natureza",
+  "in those without vitakka by nature",
+  "en los sin vitakka por naturaleza"
+ ],
+ "maggaṅgāni": [
+  "fatores do caminho",
+  "path factors",
+  "factores del camino"
+ ],
+ "terasasuddhare": [
+  "destaque em treze",
+  "pick out in thirteen",
+  "destaque en trece"
+ ],
+ "jinobravi": [
+  "o Vitorioso disse",
+  "the Victor said",
+  "el Victorioso dijo"
+ ],
+ "cattālīsamanesu": [
+  "em quarenta menos um",
+  "in forty less one",
+  "en cuarenta menos uno"
+ ],
+ "nāyakobravi": [
+  "o Guia disse",
+  "the Guide said",
+  "el Guía dijo"
+ ],
+ "indriyayogopi": [
+  "também a associação das faculdades",
+  "also the association of faculties",
+  "también la asociación de las facultades"
+ ],
+ "dvipañcasu": [
+  "nas duas séries de cinco",
+  "in the two sets of five",
+  "en las dos series de cinco"
+ ],
+ "Amaggaṅgāni": [
+  "sem fatores do caminho",
+  "without path factors",
+  "sin factores del camino"
+ ],
+ "timaggaṅgāni": [
+  "com três fatores do caminho",
+  "with three path factors",
+  "con tres factores del camino"
+ ],
+ "dumaggaṅgaṃ": [
+  "com dois fatores do caminho",
+  "with two path factors",
+  "con dos factores del camino"
+ ],
+ "Pañcaddasasu": [
+  "em quinze",
+  "in fifteen",
+  "en quince"
+ ],
+ "sattaṅgikopi": [
+  "também de sete fatores",
+  "also with seven factors",
+  "también de siete factores"
+ ],
+ "samuddhare": [
+  "deve destacar",
+  "should pick out",
+  "debe destacar"
+ ],
+ "soḷasevābalāni": [
+  "dezesseis sem forças",
+  "sixteen without powers",
+  "dieciséis sin fuerzas"
+ ],
+ "samāsena": [
+  "em resumo",
+  "in brief",
+  "en resumen"
+ ],
+ "samuddharitvā": [
+  "tendo destacado",
+  "having picked out",
+  "habiendo destacado"
+ ],
+ "nayamekavidhādikaṃ": [
+  "o método 'de um tipo' etc.",
+  "the 'onefold' method etc.",
+  "el método 'de un tipo' etc."
+ ],
+ "vijānanasabhāvato": [
+  "por natureza de conhecer",
+  "by its nature of cognizing",
+  "por naturaleza de conocer"
+ ],
+ "ahetukasahetuto": [
+  "sem raiz e com raiz",
+  "rootless and with roots",
+  "sin raíz y con raíz"
+ ],
+ "Sabbamekavidhaṃ": [
+  "todo é de um tipo",
+  "all is onefold",
+  "todo es de un tipo"
+ ],
+ "Puññāpuññavipākā": [
+  "resultantes de mérito e demérito",
+  "results of merit and demerit",
+  "resultantes de mérito y demérito"
+ ],
+ "hetuvādinā": [
+  "pelo Ensinador das causas",
+  "by the Teacher of causes",
+  "por el Maestro de las causas"
+ ],
+ "Savatthukāvatthukato": [
+  "com e sem base física",
+  "with and without physical base",
+  "con y sin base física"
+ ],
+ "tathobhayavasena": [
+  "e também de ambos os modos",
+  "and also in both ways",
+  "y también de ambos modos"
+ ],
+ "kāmavipāko": [
+  "resultante da esfera sensorial",
+  "sense-sphere resultant",
+  "resultante de la esfera sensorial"
+ ],
+ "Ādimaggo": [
+  "o primeiro caminho",
+  "the first path",
+  "el primer camino"
+ ],
+ "situppādo": [
+  "o que produz o sorriso",
+  "the smile-producing",
+  "el que produce la sonrisa"
+ ],
+ "Domanassadvayañcāpi": [
+  "e também os dois com desprazer",
+  "and also the two with displeasure",
+  "y también los dos con desagrado"
+ ],
+ "Arūpāvacarapākā": [
+  "resultantes da esfera imaterial",
+  "immaterial-sphere resultants",
+  "resultantes de la esfera inmaterial"
+ ],
+ "Ekekārammaṇaṃ": [
+  "de um único objeto",
+  "with a single object",
+  "de un único objeto"
+ ],
+ "ekekārammaṇaṃ": [
+  "de um único objeto",
+  "with a single object",
+  "de un único objeto"
+ ],
+ "ekekārammaṇā": [
+  "de um único objeto",
+  "with a single object",
+  "de un único objeto"
+ ],
+ "pañcārammaṇameva": [
+  "e de cinco objetos",
+  "and with five objects",
+  "y de cinco objetos"
+ ],
+ "Chaḷārammaṇakañceti": [
+  "e de seis objetos",
+  "and with six objects",
+  "y de seis objetos"
+ ],
+ "dvepañca": [
+  "duas vezes cinco",
+  "twice five",
+  "dos veces cinco"
+ ],
+ "mahaggatañceva": [
+  "e todo o sublime",
+  "and all the sublime",
+  "y todo lo sublime"
+ ],
+ "ṭhapetvābhiññamānasaṃ": [
+  "exceto o citta de abhiññā",
+  "except the abhiññā citta",
+  "excepto el citta de abhiññā"
+ ],
+ "pañcārammaṇamīritaṃ": [
+  "dito de cinco objetos",
+  "said to have five objects",
+  "dicho de cinco objetos"
+ ],
+ "chaḷārammaṇikā": [
+  "de seis objetos",
+  "with six objects",
+  "de seis objetos"
+ ],
+ "ekahetuñca": [
+  "e de uma raiz",
+  "and with one root",
+  "y de una raíz"
+ ],
+ "dvihetuñca": [
+  "e de duas raízes",
+  "and with two roots",
+  "y de dos raíces"
+ ],
+ "Vicikicchuddhaccasaṃyuttaṃ": [
+  "associado à dúvida e à agitação",
+  "joined with doubt and restlessness",
+  "asociado a la duda y a la agitación"
+ ],
+ "ekahetumudīritaṃ": [
+  "dito de uma raiz",
+  "said to have one root",
+  "dicho de una raíz"
+ ],
+ "vipākakriyato": [
+  "por resultante e funcional",
+  "by resultant and functional",
+  "por resultante y funcional"
+ ],
+ "Rūpīriyāpathaviññatti": [
+  "matéria, postura e intimação",
+  "matter, posture and intimation",
+  "materia, postura e intimación"
+ ],
+ "Evañcāpi": [
+  "e assim também",
+  "and so also",
+  "y así también"
+ ],
+ "abhiññāmānasaṃ": [
+  "citta de abhiññā",
+  "abhiññā citta",
+  "citta de abhiññā"
+ ],
+ "mahaggatamānasā": [
+  "os cittas sublimes",
+  "the sublime cittas",
+  "los cittas sublimes"
+ ],
+ "dvikiccā": [
+  "de duas funções",
+  "with two functions",
+  "de dos funciones"
+ ],
+ "imānekūnavīsati": [
+  "estes dezenove",
+  "these nineteen",
+  "estos diecinueve"
+ ],
+ "karontitaradvayaṃ": [
+  "fazem o outro par",
+  "do the other two",
+  "hacen el otro par"
+ ],
+ "dvepañcaviññāṇā": [
+  "as duas séries de cinco consciências",
+  "the two sets of five consciousnesses",
+  "las dos series de cinco conciencias"
+ ],
+ "tikiccāni": [
+  "as três funções",
+  "the three functions",
+  "las tres funciones"
+ ],
+ "Ekadviticatuṭṭhāna": [
+  "um, dois, três e quatro lugares",
+  "one, two, three and four places",
+  "uno, dos, tres y cuatro lugares"
+ ],
+ "pañcaṭṭhānapabhedato": [
+  "e pela divisão em cinco lugares",
+  "and by the division into five places",
+  "y por la división en cinco lugares"
+ ],
+ "pañcanimmalalocano": [
+  "o dos cinco olhos imaculados",
+  "the one with five spotless eyes",
+  "el de los cinco ojos inmaculados"
+ ],
+ "phalamānasā": [
+  "cittas de fruição",
+  "fruition cittas",
+  "cittas de fruición"
+ ],
+ "mahākriyā": [
+  "os grandes funcionais",
+  "the great functional",
+  "los grandes funcionales"
+ ],
+ "Javanaṭṭhānatoyeva": [
+  "só pelo lugar da impulsão",
+  "only by the javana place",
+  "solo por el lugar del javana"
+ ],
+ "Ghāyane": [
+  "no cheirar",
+  "in smelling",
+  "en el oler"
+ ],
+ "paṭicchane": [
+  "no receber",
+  "in receiving",
+  "en el recibir"
+ ],
+ "ekaṭṭhānikataṃ": [
+  "a condição de um lugar",
+  "the state of one place",
+  "la condición de un lugar"
+ ],
+ "bhavantete": [
+  "estes são",
+  "these are",
+  "estos son"
+ ],
+ "dviṭṭhānikaṃ": [
+  "de dois lugares",
+  "with two places",
+  "de dos lugares"
+ ],
+ "Somanassayutaṃ": [
+  "associado à alegria",
+  "joined with joy",
+  "asociado a la alegría"
+ ],
+ "voṭṭhabo": [
+  "a determinação",
+  "determining",
+  "la determinación"
+ ],
+ "Mahaggatavipākā": [
+  "os resultantes sublimes",
+  "the sublime resultants",
+  "los resultantes sublimes"
+ ],
+ "Paṭisandhibhavaṅgassa": [
+  "de renascimento e bhavaṅga",
+  "of rebirth and bhavaṅga",
+  "de renacimiento y bhavaṅga"
+ ],
+ "paṭisandhibhavaṅgato": [
+  "por renascimento e bhavaṅga",
+  "by rebirth and bhavaṅga",
+  "por renacimiento y bhavaṅga"
+ ],
+ "cutiṭṭhānavasena": [
+  "pelo lugar da morte",
+  "by the place of death",
+  "por el lugar de la muerte"
+ ],
+ "pekkhāsahagatadvayaṃ": [
+  "o par com equanimidade",
+  "the pair with equanimity",
+  "el par con ecuanimidad"
+ ],
+ "chadvārikesu": [
+  "nos de seis portas",
+  "in those of six doors",
+  "en los de seis puertas"
+ ],
+ "Tadārammaṇataṃ": [
+  "a condição de registro",
+  "the state of registering",
+  "la condición de registro"
+ ],
+ "dvayamudīritaṃ": [
+  "este par é dito",
+  "this pair is said",
+  "este par se dice"
+ ],
+ "Paṭisandhibhavaṅgānaṃ": [
+  "de renascimento e bhavaṅga",
+  "of rebirth and bhavaṅga",
+  "de renacimiento y bhavaṅga"
+ ],
+ "Pañcakiccaṃ": [
+  "de cinco funções",
+  "with five functions",
+  "de cinco funciones"
+ ],
+ "catukiccaṃ": [
+  "de quatro funções",
+  "with four functions",
+  "de cuatro funciones"
+ ],
+ "Tikiccaṃ": [
+  "de três funções",
+  "with three functions",
+  "de tres funciones"
+ ],
+ "sesamekakaṃ": [
+  "o resto, de uma",
+  "the rest, with one",
+  "el resto, de una"
+ ],
+ "panaṭṭhakaṃ": [
+  "porém, os oito",
+  "but the eight",
+  "pero los ocho"
+ ],
+ "Bhavaṅgāvajjanañceva": [
+  "bhavaṅga e advertência",
+  "bhavaṅga and adverting",
+  "bhavaṅga y advertencia"
+ ],
+ "sattaviññāṇa": [
+  "dos sete elementos de consciência",
+  "of the seven consciousness elements",
+  "de los siete elementos de conciencia"
+ ],
+ "pañcārammaṇabhedato": [
+  "pela divisão de cinco objetos",
+  "by the five-object division",
+  "por la división de cinco objetos"
+ ],
+ "Chaḷārammaṇato": [
+  "pelo de seis objetos",
+  "by the six-object one",
+  "por el de seis objetos"
+ ],
+ "ekekagocarā": [
+  "de um só domínio",
+  "with a single field",
+  "de un solo dominio"
+ ],
+ "saddādigocarā": [
+  "domínio do som etc.",
+  "the field of sound etc.",
+  "dominio del sonido etc."
+ ],
+ "Rūpārammaṇikā": [
+  "com a forma visível por objeto",
+  "with visible form as object",
+  "con la forma visible por objeto"
+ ],
+ "pañcābhiññāvivajjitaṃ": [
+  "exceto as cinco abhiññās",
+  "except the five abhiññās",
+  "excepto las cinco abhiññās"
+ ],
+ "lokuttarañceti": [
+  "e o supramundano",
+  "and the supramundane",
+  "y lo supramundano"
+ ],
+ "Pañcārammaṇikaṃ": [
+  "de cinco objetos",
+  "with five objects",
+  "de cinco objetos"
+ ],
+ "tathekakaṃ": [
+  "e mais um",
+  "and one more",
+  "y uno más"
+ ],
+ "Abhiññāni": [
+  "as abhiññās",
+  "the abhiññās",
+  "las abhiññās"
+ ],
+ "chaḷārammaṇikāniti": [
+  "são de seis objetos",
+  "have six objects",
+  "son de seis objetos"
+ ],
+ "sattaviññāṇadhātusu": [
+  "nos sete elementos de consciência",
+  "in the seven consciousness elements",
+  "en los siete elementos de conciencia"
+ ],
+ "Chasattatividho": [
+  "de setenta e seis tipos",
+  "seventy-sixfold",
+  "de setenta y seis tipos"
+ ],
+ "Puññāpuññavaseneva": [
+  "por mérito e demérito",
+  "by merit and demerit",
+  "por mérito y demérito"
+ ],
+ "vipākakriyabhedato": [
+  "pela divisão em resultante e funcional",
+  "by the resultant/functional division",
+  "por la división en resultante y funcional"
+ ],
+ "Navadhā": [
+  "de nove tipos",
+  "ninefold",
+  "de nueve tipos"
+ ],
+ "pubbavuttehi": [
+  "com os ditos antes",
+  "with those said before",
+  "con los dichos antes"
+ ],
+ "Dhātudvayaṃ": [
+  "os dois elementos",
+  "the two elements",
+  "los dos elementos"
+ ],
+ "vibhajitvāna": [
+  "tendo dividido",
+  "having divided",
+  "habiendo dividido"
+ ],
+ "cuddasaṭṭhānabhedato": [
+  "pela divisão em quatorze funções",
+  "by the fourteen-function division",
+  "por la división en catorce funciones"
+ ],
+ "cutiyāvajjanassa": [
+  "de morte e advertência",
+  "of death and adverting",
+  "de muerte y advertencia"
+ ],
+ "dassanādīnaṃ": [
+  "do ver etc.",
+  "of seeing etc.",
+  "del ver etc."
+ ],
+ "sampaṭicchanacetaso": [
+  "do citta de recepção",
+  "of the receiving citta",
+  "del citta de recepción"
+ ],
+ "voṭṭhabba": [
+  "determinação",
+  "determining",
+  "determinación"
+ ],
+ "ṭhānabhedato": [
+  "pela divisão das funções",
+  "by the division of functions",
+  "por la división de funciones"
+ ],
+ "Bhūmipuggalanānātta": [
+  "diversidade de planos e pessoas",
+  "diversity of planes and persons",
+  "diversidad de planos y personas"
+ ],
+ "Ekavidhādinaye": [
+  "no método 'de um tipo' etc.",
+  "in the 'onefold' method etc.",
+  "en el método 'de un tipo' etc."
+ ],
+ "panimasmiṃ": [
+  "porém, neste",
+  "but in this",
+  "pero en este"
+ ],
+ "Hatthagatāmalakā": [
+  "como āmalaka na palma da mão",
+  "like an āmalaka in the hand",
+  "como āmalaka en la palma de la mano"
+ ],
+ "Ekūnatiṃsacittesu": [
+  "em vinte e nove cittas (30 − 1)",
+  "in twenty-nine cittas (30 − 1)",
+  "en veintinueve cittas (30 − 1)"
+ ],
+ "Ekūnāsītiyā": [
+  "setenta e nove (80 − 1)",
+  "seventy-nine (80 − 1)",
+  "setenta y nueve (80 − 1)"
+ ],
+ "ekūnavīsati": [
+  "dezenove (20 − 1)",
+  "nineteen (20 − 1)",
+  "diecinueve (20 − 1)"
+ ],
+ "Chaḷeva": [
+  "somente seis",
+  "just six",
+  "solo seis"
+ ],
+ "Ekenūnesu": [
+  "em [quarenta] menos um",
+  "in [forty] less one",
+  "en [cuarenta] menos uno"
+ ],
+ "ca": [
+  "e",
+  "and",
+  "y"
+ ],
+ "satāni": [
+  "centenas",
+  "hundreds",
+  "centenas"
+ ],
+ "nāmāni": [
+  "nomes",
+  "names",
+  "nombres"
+ ],
+ "nāmāti": [
+  "pelo nome",
+  "by name",
+  "por el nombre"
+ ],
+ "navakaṃ": [
+  "grupo de nove",
+  "group of nine",
+  "grupo de nueve"
+ ],
+ "nāmettha": [
+  "chamados aqui",
+  "called here",
+  "llamados aquí"
+ ],
+ "Cāro": [
+  "(vi)cāra: pensamento sustentado",
+  "(vi)cāra: sustained thought",
+  "(vi)cāra: pensamiento sostenido"
+ ],
+ "sabalaṃ": [
+  "com forças",
+  "with powers",
+  "con fuerzas"
+ ],
+ "abalampi": [
+  "e sem forças",
+  "and without powers",
+  "y sin fuerzas"
+ ],
+ "Uttarassa": [
+  "da [palavra] seguinte",
+  "of the following [word]",
+  "de la [palabra] siguiente"
+ ],
+ "padasseva": [
+  "da palavra",
+  "of the word",
+  "de la palabra"
+ ],
+ "vijambhate": [
+  "expande-se",
+  "expands",
+  "se expande"
+ ],
+ "kūṭaṃva": [
+  "como um martelo",
+  "like a hammer",
+  "como un martillo"
+ ],
+ "dhātūnaṃ": [
+  "dos elementos",
+  "of the elements",
+  "de los elementos"
+ ],
+ "bhedo": [
+  "divisão",
+  "division",
+  "división"
+ ],
+ "bhedato": [
+  "pela divisão",
+  "by division",
+  "por la división"
+ ],
+ "Dānaṃ": [
+  "generosidade",
+  "generosity",
+  "generosidad"
+ ],
+ "savanaṃ": [
+  "a escuta",
+  "listening",
+  "la escucha"
+ ],
+ "savane": [
+  "no ouvir",
+  "in hearing",
+  "en el oír"
+ ],
+ "dassane": [
+  "no ver",
+  "in seeing",
+  "en el ver"
+ ],
+ "dassanaṃ": [
+  "o ver",
+  "seeing",
+  "el ver"
+ ],
+ "indriyāni": [
+  "faculdades",
+  "faculties",
+  "facultades"
+ ],
+ "viratiyo": [
+  "abstenções",
+  "abstinences",
+  "abstenciones"
+ ],
+ "Balāni": [
+  "forças",
+  "powers",
+  "fuerzas"
+ ],
+ "chadvāre": [
+  "na porta sêxtupla",
+  "in the six-door process",
+  "en la puerta séxtuple"
+ ],
+ "kappenti": [
+  "sustentam",
+  "sustain",
+  "sostienen"
+ ],
+ "pāpenti": [
+  "produzem",
+  "produce",
+  "producen"
+ ],
+ "abyākatāpi": [
+  "e também indeterminados",
+  "and also indeterminate",
+  "y también indeterminados"
+ ],
+ "majjhattaṃ": [
+  "neutralidade",
+  "neutrality",
+  "neutralidad"
+ ],
+ "tantu": [
+  "isso, porém",
+  "that, however",
+  "eso, sin embargo"
+ ],
+ "vasenāva": [
+  "por meio de",
+  "by means of",
+  "por medio de"
+ ],
+ "Sugatena": [
+  "pelo Sugata",
+  "by the Sugata",
+  "por el Sugata"
+ ],
+ "vo": [
+  "(partícula)",
+  "(particle)",
+  "(partícula)"
+ ],
+ "samaṃ": [
+  "igual",
+  "equal",
+  "igual"
+ ],
+ "Yā": [
+  "a qual",
+  "which",
+  "la cual"
+ ],
+ "ṭhāne": [
+  "na função",
+  "in the function",
+  "en la función"
+ ],
+ "upekkhāva": [
+  "só a equanimidade",
+  "only equanimity",
+  "solo la ecuanimidad"
+ ],
+ "dubbalattāti": [
+  "por ser fraco",
+  "because of weakness",
+  "por ser débil"
+ ],
+ "Copanaṃ": [
+  "a intimação (movimento)",
+  "intimation (movement)",
+  "la intimación (movimiento)"
+ ],
+ "kāro": [
+  "(manasi)kāra: atenção",
+  "(manasi)kāra: attention",
+  "(manasi)kāra: atención"
+ ],
+ "Yugaḷāni": [
+  "pares",
+  "pairs",
+  "pares"
+ ],
+ "chakkaṃ": [
+  "grupo de seis",
+  "group of six",
+  "grupo de seis"
+ ],
+ "chakka": [
+  "grupo de seis",
+  "group of six",
+  "grupo de seis"
+ ],
+ "dhuraṃ": [
+  "guia, liderança",
+  "lead",
+  "guía"
+ ],
+ "bhūmisu": [
+  "nos planos",
+  "in the planes",
+  "en los planos"
+ ],
+ "dvāre": [
+  "na porta",
+  "in the door",
+  "en la puerta"
+ ],
+ "Pasādaṃ": [
+  "a sensibilidade",
+  "sensitivity",
+  "la sensibilidad"
+ ],
+ "Ahetuṃ": [
+  "sem raiz",
+  "rootless",
+  "sin raíz"
+ ],
+ "tihetukaṃ": [
+  "de três raízes",
+  "with three roots",
+  "de tres raíces"
+ ],
+ "duhetukā": [
+  "de duas raízes",
+  "with two roots",
+  "de dos raíces"
+ ],
+ "Sahetukāti": [
+  "com raízes",
+  "with roots",
+  "con raíces"
+ ],
+ "Ahetukesu": [
+  "nos sem raiz",
+  "in the rootless",
+  "en los sin raíz"
+ ],
+ "ahetukā": [
+  "sem raiz",
+  "rootless",
+  "sin raíz"
+ ],
+ "apuññesu": [
+  "nos demeritórios",
+  "in the unmeritorious",
+  "en los demeritorios"
+ ],
+ "nāma": [
+  "chamado",
+  "called",
+  "llamado"
+ ],
+ "pāpacittesu": [
+  "nos cittas maus",
+  "in the evil cittas",
+  "en los cittas malos"
+ ],
+ "Vicittakaraṇā": [
+  "por tornar variado",
+  "by making varied",
+  "por hacer variado"
+ ],
+ "cittakammake": [
+  "e no sentido de pintura",
+  "and in the sense of painting",
+  "y en el sentido de pintura"
+ ],
+ "Cittasammuti": [
+  "a convenção 'citta'",
+  "the convention 'citta'",
+  "la convención 'citta'"
+ ],
+ "kusalasaddoyaṃ": [
+  "esta palavra 'kusala'",
+  "this word 'kusala'",
+  "esta palabra 'kusala'"
+ ],
+ "kusalānekavīsati": [
+  "os kusala são vinte e um",
+  "the kusala are twenty-one",
+  "los kusala son veintiuno"
+ ],
+ "Kusalākusalāpagatena": [
+  "por quem foi além de kusala e akusala",
+  "by one gone beyond kusala and akusala",
+  "por quien fue más allá de kusala y akusala"
+ ],
+ "Sabhūmikusaleheva": [
+  "com os kusala do seu próprio plano",
+  "with the kusala of their own plane",
+  "con los kusala de su propio plano"
+ ],
+ "Kusalānugataṃ": [
+  "seguindo o kusala",
+  "following the kusala",
+  "siguiendo el kusala"
+ ],
+ "kusalānugataṃ": [
+  "seguindo o kusala",
+  "following the kusala",
+  "siguiendo el kusala"
+ ],
+ "nāparāpariyavedanaṃ": [
+  "não experimentado em existências posteriores",
+  "not experienced in later existences",
+  "no experimentado en existencias posteriores"
+ ],
+ "Kusalānantaraṃyeva": [
+  "logo após o kusala",
+  "right after the kusala",
+  "justo después del kusala"
+ ],
+ "Jhānāgamanato": [
+  "pela obtenção do jhāna",
+  "by the attaining of jhāna",
+  "por la obtención del jhāna"
+ ],
+ "dukkhupekkhāyutā": [
+  "associados a dukkha e equanimidade",
+  "joined with dukkha and equanimity",
+  "asociados a dukkha y ecuanimidad"
+ ],
+ "hāsacittāni": [
+  "cittas do riso",
+  "laughter cittas",
+  "cittas de la risa"
+ ],
+ "khīṇāsavabhikkhuno": [
+  "para o bhikkhu de influxos extintos",
+  "for the bhikkhu whose taints are destroyed",
+  "para el bhikkhu de influjos extinguidos"
+ ],
+ "kriyācittāni": [
+  "os cittas funcionais",
+  "the functional cittas",
+  "los cittas funcionales"
+ ],
+ "Lokuttarakriyacittaṃ": [
+  "citta funcional supramundano",
+  "supramundane functional citta",
+  "citta funcional supramundano"
+ ],
+ "Ekacittakkhaṇattā": [
+  "por durar um único momento de citta",
+  "for lasting a single citta-moment",
+  "por durar un único momento de citta"
+ ],
+ "cittamavoca": [
+  "o citta que disse",
+  "the citta he spoke of",
+  "el citta que dijo"
+ ],
+ "dvādasākusalāni": [
+  "doze akusala",
+  "twelve akusala",
+  "doce akusala"
+ ],
+ "kriyacittāni": [
+  "cittas funcionais",
+  "functional cittas",
+  "cittas funcionales"
+ ],
+ "abhidhammamahodadhiṃ": [
+  "o grande oceano do Abhidhamma",
+  "the great ocean of Abhidhamma",
+  "el gran océano del Abhidhamma"
+ ],
+ "Cittānantaramuddiṭṭhā": [
+  "mencionados logo após o citta",
+  "mentioned right after the citta",
+  "mencionados justo después del citta"
+ ],
+ "puññacittena": [
+  "com o citta meritório",
+  "with the meritorious citta",
+  "con el citta meritorio"
+ ],
+ "Yevāpanakadhammesu": [
+  "entre os dhammas yevāpanaka",
+  "among the yevāpanaka dhammas",
+  "entre los dhammas yevāpanaka"
+ ],
+ "buddhenādiccabandhunā": [
+  "pelo Buda, Parente do Sol",
+  "by the Buddha, Kinsman of the Sun",
+  "por el Buda, Pariente del Sol"
+ ],
+ "cittassārammaṇe": [
+  "do citta no objeto",
+  "of the citta on the object",
+  "del citta en el objeto"
+ ],
+ "Upekkhāyuttacittesu": [
+  "nos cittas com equanimidade",
+  "in the cittas with equanimity",
+  "en los cittas con ecuanimidad"
+ ],
+ "dukkhasukhapītiyo": [
+  "dukkha, prazer e pīti",
+  "dukkha, pleasure and pīti",
+  "dukkha, placer y pīti"
+ ],
+ "Saṅghaṭṭanānighaṃsassa": [
+  "do impacto e do atrito",
+  "of the impact and friction",
+  "del impacto y la fricción"
+ ],
+ "Abhidhammanaye": [
+  "no método do Abhidhamma",
+  "in the Abhidhamma method",
+  "en el método del Abhidhamma"
+ ],
+ "Catupaññāsadhā": [
+  "de cinquenta e quatro tipos",
+  "fifty-fourfold",
+  "de cincuenta y cuatro tipos"
+ ],
+ "cittacetasikesvahaṃ": [
+  "eu, no citta e nos cetasikas",
+  "I, in citta and cetasikas",
+  "yo, en el citta y los cetasikas"
+ ],
+ "chasaṭṭhicittesu": [
+  "em sessenta e seis cittas",
+  "in sixty-six cittas",
+  "en sesenta y seis cittas"
+ ],
+ "Ekapaññāsacittesu": [
+  "em cinquenta e um cittas",
+  "in fifty-one cittas",
+  "en cincuenta y un cittas"
+ ],
+ "dvāsaṭṭhicittesu": [
+  "em sessenta e dois cittas",
+  "in sixty-two cittas",
+  "en sesenta y dos cittas"
+ ],
+ "samādhindriyamabravi": [
+  "declarou a faculdade do samādhi",
+  "declared the samādhi faculty",
+  "declaró la facultad del samādhi"
+ ],
+ "Sabbāhetukacittāni": [
+  "todos os cittas sem raiz",
+  "all the rootless cittas",
+  "todos los cittas sin raíz"
+ ],
+ "Kusalābyākatā": [
+  "kusala e indeterminados",
+  "kusala and indeterminate",
+  "kusala e indeterminados"
+ ],
+ "Dvādasāpuññacittesu": [
+  "nos doze cittas demeritórios",
+  "in the twelve unmeritorious cittas",
+  "en los doce cittas demeritorios"
+ ],
+ "Sabbāhetukacittesu": [
+  "em todos os cittas sem raiz",
+  "in all the rootless cittas",
+  "en todos los cittas sin raíz"
+ ],
+ "soḷasacittesu": [
+  "em dezesseis cittas",
+  "in sixteen cittas",
+  "en dieciséis cittas"
+ ],
+ "dvādasacittesu": [
+  "em doze cittas",
+  "in twelve cittas",
+  "en doce cittas"
+ ],
+ "dvattiṃsacittesu": [
+  "em trinta e dois cittas",
+  "in thirty-two cittas",
+  "en treinta y dos cittas"
+ ],
+ "sabbacittesu": [
+  "em todos os cittas",
+  "in all cittas",
+  "en todos los cittas"
+ ],
+ "dvicittesu": [
+  "em dois cittas",
+  "in two cittas",
+  "en dos cittas"
+ ],
+ "Jhānaṅgamaggaṅgabalindriyāni": [
+  "fatores de jhāna, do caminho, forças e faculdades",
+  "jhāna factors, path factors, powers and faculties",
+  "factores de jhāna, del camino, fuerzas y facultades"
+ ],
+ "Ābhidhammikabhikkhūnaṃ": [
+  "dos bhikkhus estudiosos do Abhidhamma",
+  "of the Abhidhamma bhikkhus",
+  "de los bhikkhus estudiosos del Abhidhamma"
+ ],
+ "cittānubhayathā": [
+  "cittas de ambas as formas",
+  "cittas in both ways",
+  "cittas de ambas formas"
+ ],
+ "Manodhātuttayaṃ": [
+  "a tríade do elemento mente",
+  "the mind-element triad",
+  "la tríada del elemento mente"
+ ],
+ "manodhātuttayaṃ": [
+  "a tríade do elemento mente",
+  "the mind-element triad",
+  "la tríada del elemento mente"
+ ],
+ "Manodhātuttikaṃ": [
+  "a tríade do elemento mente",
+  "the mind-element triad",
+  "la tríada del elemento mente"
+ ],
+ "kusalākusalādito": [
+  "por kusala, akusala etc.",
+  "by kusala, akusala etc.",
+  "por kusala, akusala etc."
+ ],
+ "Dasadhākusalā": [
+  "e dez akusala",
+  "and ten akusala",
+  "y diez akusala"
+ ],
+ "janakājanakādito": [
+  "por produzir ou não produzir",
+  "by producing or not producing",
+  "por producir o no producir"
+ ],
+ "Dvādasākusalā": [
+  "os doze akusala",
+  "the twelve akusala",
+  "los doce akusala"
+ ],
+ "Aṭṭhānāsavacittāni": [
+  "os oito cittas livres de influxos",
+  "the eight taint-free cittas",
+  "los ocho cittas libres de influjos"
+ ],
+ "sandhicittañca": [
+  "e o citta de renascimento",
+  "and the rebirth citta",
+  "y el citta de renacimiento"
+ ],
+ "cuticittañcārahato": [
+  "e o citta de morte do Arahant",
+  "and the Arahant's death citta",
+  "y el citta de muerte del Arahant"
+ ],
+ "cittamakkhāsi": [
+  "declarou o citta",
+  "declared the citta",
+  "declaró el citta"
+ ],
+ "cittadvayamudīritaṃ": [
+  "um par de cittas é dito",
+  "a pair of cittas is said",
+  "un par de cittas se dice"
+ ],
+ "cittadvayaṃ": [
+  "o par de cittas",
+  "the pair of cittas",
+  "el par de cittas"
+ ],
+ "Catuṭṭhānikacittāni": [
+  "cittas de quatro lugares",
+  "four-place cittas",
+  "cittas de cuatro lugares"
+ ],
+ "Kusalākusalapākaṃ": [
+  "resultante de kusala e akusala",
+  "resultant of kusala and akusala",
+  "resultante de kusala y akusala"
+ ],
+ "Pañcaṭṭhānikacittanti": [
+  "citta de cinco lugares",
+  "five-place citta",
+  "citta de cinco lugares"
+ ],
+ "Kāmāvacaracittāni": [
+  "os cittas da esfera sensorial",
+  "the sense-sphere cittas",
+  "los cittas de la esfera sensorial"
+ ],
+ "cuddasadhā": [
+  "de quatorze tipos",
+  "fourteenfold",
+  "de catorce tipos"
+ ],
+ "Tadārammaṇacittassa": [
+  "do citta de registro",
+  "of the registering citta",
+  "del citta de registro"
+ ],
+ "Tassabhidhammagatā": [
+  "para ele, [os sentidos] do Abhidhamma",
+  "for him, [the meanings] in the Abhidhamma",
+  "para él, [los sentidos] del Abhidhamma"
+ ],
+ "yugaḷā": [
+  "pares",
+  "pairs",
+  "pares"
+ ]
+}
