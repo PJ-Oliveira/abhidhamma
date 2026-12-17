@@ -2300,7 +2300,7 @@ export class MnemonicLabUI {
       }
 
       const getFamLabel = (f: CittaFamilyId): string => familyLabels[f]?.[this.lang] ?? f;
-      const getFamShortLabel = (f: CittaFamilyId): string => getFamLabel(f).split("(")[0]?.trim() ?? f;
+      const getFamShortLabel = (f: CittaFamilyId): string => getFamLabel(f).split("(")[0]!.trim();
 
       let mismatchHtml = "";
       if (sw.family !== target.family && (lvl === 1 || isChallengeRevealed)) {
@@ -2897,9 +2897,8 @@ export class MnemonicLabUI {
       }
     }
 
-    const submatrixBarHtml =
-      submatrices.length > 0
-        ? `
+    // Chapters 2–9 (the n-ary decoder) all have submatrices, so the bar is always shown.
+    const submatrixBarHtml = `
       <div class="mnem-scope-bar" style="margin-bottom:14px;">
         <span class="mnem-switch-label">${esc(s.narySubmatrixScopeLabel)}</span>
         <div class="mnem-switch-row">
@@ -2918,8 +2917,7 @@ export class MnemonicLabUI {
             })
             .join("")}
         </div>
-      </div>`
-        : "";
+      </div>`;
 
     const promptHtml =
       lvl === 3

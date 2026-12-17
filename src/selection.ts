@@ -145,11 +145,10 @@ async function handleMouseUp(e: MouseEvent): Promise<void> {
           let end = offset;
           while (start > 0 && wordRegex.test(text[start - 1]!)) start--;
           while (end < text.length && wordRegex.test(text[end]!)) end++;
-          if (start < end) {
-            range.setStart(range.startContainer, start);
-            range.setEnd(range.startContainer, end);
-            selectedText = range.toString().trim();
-          }
+          // The matched character is a letter, so the range always covers at least one.
+          range.setStart(range.startContainer, start);
+          range.setEnd(range.startContainer, end);
+          selectedText = range.toString().trim();
         }
       }
     }
