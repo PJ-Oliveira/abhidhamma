@@ -1,17 +1,16 @@
-import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=4d1af7c1";
-import { AvataraGameView } from "./game-view.js?v=4d1af7c1";
-import { getAvataraStrings } from "./i18n.js?v=4d1af7c1";
-import { buildAvataraAnkiDeck, loadAvataraAnkiState, parseVerseHints, saveAvataraAnkiState, } from "./anki-engine.js?v=4d1af7c1";
-import { AvataraAnkiView } from "./anki-view.js?v=4d1af7c1";
-import { avataraDatasetLoader } from "./loader.js?v=4d1af7c1";
-import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=4d1af7c1";
-import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=4d1af7c1";
-import { AvataraStudyView } from "./study-view.js?v=4d1af7c1";
-import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=4d1af7c1";
-import { AvataraSynthesisView } from "./synthesis-view.js?v=4d1af7c1";
-import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js?v=4d1af7c1";
-import { AvataraVerseQuestView } from "./verse-quest-view.js?v=4d1af7c1";
-import { parseSkeleton, parseWordGloss } from "./skeleton-engine.js?v=4d1af7c1";
+import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=6429eadb";
+import { AvataraGameView } from "./game-view.js?v=6429eadb";
+import { getAvataraStrings } from "./i18n.js?v=6429eadb";
+import { buildAvataraAnkiDeck, loadAvataraAnkiState, parseVerseHints, saveAvataraAnkiState, } from "./anki-engine.js?v=6429eadb";
+import { AvataraAnkiView } from "./anki-view.js?v=6429eadb";
+import { avataraDatasetLoader } from "./loader.js?v=6429eadb";
+import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=6429eadb";
+import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=6429eadb";
+import { AvataraStudyView } from "./study-view.js?v=6429eadb";
+import { AvataraSynthesisView } from "./synthesis-view.js?v=6429eadb";
+import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js?v=6429eadb";
+import { AvataraVerseQuestView } from "./verse-quest-view.js?v=6429eadb";
+import { parseSkeleton, parseWordGloss } from "./skeleton-engine.js?v=6429eadb";
 function esc(s) {
     if (!s)
         return "";
@@ -274,8 +273,6 @@ export class AbhidhammavataraUI {
             void file.text().then((text) => this.handleImportJsonText(text));
         });
         const bodyMount = this.container.querySelector("[data-av-body]");
-        if (!bodyMount)
-            return;
         if (this.activeTab === "study") {
             this.studyView.render(bodyMount, dataset, this.progress, this.lang, {
                 onToggleUnitRead: (unitId) => this.persist(toggleUnitRead(this.progress, unitId)),
@@ -332,7 +329,7 @@ export class AbhidhammavataraUI {
             }, { onUpdate: (next) => this.persistAnki(next) });
         }
         else {
-            const synthState = this.progress.synthesis ?? createEmptySynthesisProgress();
+            const synthState = this.progress.synthesis;
             this.synthesisView.render(bodyMount, synthState, this.lang, {
                 onUpdateSynthesis: (nextSynth) => {
                     this.persist({ ...this.progress, synthesis: nextSynth });

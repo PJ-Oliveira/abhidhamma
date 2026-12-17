@@ -92,7 +92,7 @@ export function tokenizeLine(line) {
     const out = [];
     let last = 0;
     for (const m of line.matchAll(re)) {
-        const at = m.index ?? 0;
+        const at = m.index;
         if (at > last)
             out.push({ text: line.slice(last, at), word: false });
         out.push({ text: m[0], word: true });
