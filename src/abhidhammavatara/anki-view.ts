@@ -180,7 +180,7 @@ function paliLineHtml(line: string, words?: WordGlossMap | null, lang?: AvataraL
   let last = 0;
   for (const m of line.matchAll(re)) {
     const word = m[0];
-    const at = m.index ?? 0;
+    const at = m.index as number; // matchAll always sets the index
     html += esc(line.slice(last, at));
     const g = words && lang ? glossOf(words, word) : null;
     const gloss = g ? ` data-gloss="${esc(g.text[lang!])}"` : "";

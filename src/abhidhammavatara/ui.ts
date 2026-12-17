@@ -21,7 +21,6 @@ import {
 } from "./storage.js";
 import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js";
 import { AvataraStudyView } from "./study-view.js";
-import { createEmptySynthesisProgress } from "./synthesis-engine.js";
 import { AvataraSynthesisView } from "./synthesis-view.js";
 import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js";
 import type { VerseItem } from "./verse-quest-types.js";
@@ -329,8 +328,8 @@ export class AbhidhammavataraUI {
       void file.text().then((text) => this.handleImportJsonText(text));
     });
 
-    const bodyMount = this.container.querySelector<HTMLElement>("[data-av-body]");
-    if (!bodyMount) return;
+    // the template above always renders the body mount
+    const bodyMount = this.container.querySelector<HTMLElement>("[data-av-body]")!;
 
     if (this.activeTab === "study") {
       this.studyView.render(bodyMount, dataset, this.progress, this.lang, {
@@ -392,7 +391,7 @@ export class AbhidhammavataraUI {
         { onUpdate: (next) => this.persistAnki(next) }
       );
     } else {
-      const synthState = this.progress.synthesis ?? createEmptySynthesisProgress();
+      const synthState = this.progress.synthesis!;
       this.synthesisView.render(bodyMount, synthState, this.lang, {
         onUpdateSynthesis: (nextSynth) => {
           this.persist({ ...this.progress, synthesis: nextSynth });

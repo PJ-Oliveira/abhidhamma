@@ -47,11 +47,6 @@ function highlightPaliWords(words: HTMLElement[]): void {
   }
 }
 
-/** Opens the dictionary panel and searches one Pāli word. Used by the reader and the Anki cards. */
-export function lookupPaliWordInDictionary(word: string): void {
-  activateDictionaryTabWithWord(word);
-}
-
 /** True while the side panel is expanded on the dictionary tab. */
 export function isDictionaryPanelOpen(): boolean {
   const sidePanel = document.getElementById("side-panel");
