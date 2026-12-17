@@ -11,7 +11,7 @@ Before memorising, the learner reads a chapter verse by verse:
   shows all meanings at once (remembered in `localStorage`, key `av.read.interlinear`); with it off, tapping a word
   shows only that word's meaning. Terms the project never translates (sati, vedanā, citta, …) show the term itself in
   italics. A word with no trustworthy meaning shows `·` and can be looked up in the dictionary panel.
-- **Verse skeleton** (chapters 1–12). The chapter is drawn as a tree of groups (e.g. *Cetasika › Sobhana (25) ›
+- **Verse skeleton** (chapters 1–20). The chapter is drawn as a tree of groups (e.g. *Cetasika › Sobhana (25) ›
   Sobhanasādhāraṇa (19)*) with each verse number hung on its branch; numbers turn green once the verse has passed
   exercise 1 (*Understand*). Each verse card shows where it sits, a **structure cue** (the arithmetic the verse
   encodes, e.g. `7 + 6 × 2 = 19`, `vīriya 105 = 121 − 16`), the Synthesis tiles of its group with the ones the
@@ -25,7 +25,7 @@ Before memorising, the learner reads a chapter verse by verse:
 | `data/srs/abhidhammavatara_words.json` | Surface form → `[pt, en, es, flag]`. Flags: `r` reviewed by hand, `t` Pāli term kept, `d` dictionary sense. |
 | `data/srs/abhidhammavatara_skeleton.json` | `nodes` (id, parent, Pāli label, localized label, optional Synthesis tile ids) and `verses` (n, node, named tiles, cue). |
 | `scripts/build_avatara_wordgloss.py` | Builds the word file from the verse bank, the dictionary and the overrides. Fails if a word of a reviewed chapter has no meaning. |
-| `scripts/avatara_wordgloss_overrides.json` | Hand-reviewed meanings keyed by surface form; every compound and unresolved word of chapters 1–12, plus corrections that apply everywhere (`ca` = "and", `satāni` = "hundreds", …). |
+| `scripts/avatara_wordgloss_overrides.json` | Hand-reviewed meanings keyed by surface form; every compound and unresolved word of chapters 1–20, plus corrections that apply everywhere (`ca` = "and", `satāni` = "hundreds", …). |
 | `scripts/avatara_skeleton_source.py` | Hand-curated source of the skeleton; writes the JSON and checks every link. |
 | `scripts/build_avatara_hints.py` | Its `Resolver` class (word → lemma → gloss) is shared with the word builder. |
 | `src/abhidhammavatara/skeleton-engine.ts` | Tolerant readers for both files, path and group lookups, line tokenizer. |
@@ -42,10 +42,10 @@ python3 scripts/avatara_skeleton_source.py
 
 ## Current coverage
 
-- Word by word: every word of chapters 1–12 (reviewed); 92% of all words in the work. Outside chapters 1–12,
+- Word by word: every word of chapters 1–20 (reviewed); 98% of all words in the work. Outside chapters 1–20,
   compounds the dictionary splits on its own are left without a meaning, because its splits are often wrong
   (`pañcuttarasate` → "five + said + tastes" instead of 105).
-- Skeleton: chapters 1–12 (771 verses on 139 nodes, 314 structure cues). Other chapters show "skeleton not built yet".
+- Skeleton: chapters 1–20 (1290 verses on 240 nodes, 495 structure cues). Other chapters show "skeleton not built yet".
 
 ## Extending to another chapter
 
