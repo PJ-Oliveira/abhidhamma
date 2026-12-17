@@ -275,12 +275,11 @@ function lookupPaliSync(word: string): CoreDictEntry | DictEntry | null {
     .trim();
   if (!raw) return null;
 
-  const cleaned = raw.replace(/^[’']+|[’']+$/g, "") || raw;
-  if (cleaned.length < 2) {
-    return coreByHeadword.get(cleaned) ?? null;
+  if (raw.length < 2) {
+    return coreByHeadword.get(raw) ?? null;
   }
 
-  const candidates = normalizePali(cleaned);
+  const candidates = normalizePali(raw);
 
   // Phase 1: O(1) exact headword match across candidate forms
   for (const q of candidates) {
@@ -293,7 +292,7 @@ function lookupPaliSync(word: string): CoreDictEntry | DictEntry | null {
     // Own-property check: a query such as "constructor" must not resolve to Object.prototype members.
     const target = Object.hasOwn(formsMap, q) ? formsMap[q] : undefined;
     if (target) {
-      const resolved = resolveFormTarget(cleaned, target);
+      const resolved = resolveFormTarget(raw, target);
       if (resolved) return resolved;
     }
   }
@@ -317,10 +316,10 @@ function lookupPaliSync(word: string): CoreDictEntry | DictEntry | null {
   }
 
   // Phase 5: prefix match on original form (headword starts with raw selection)
-  if (cleaned.length >= 3) {
+  if (raw.length >= 3) {
     let bestPrefix: CoreDictEntry | null = null;
     for (const e of coreData) {
-      if (e.h.toLowerCase().startsWith(cleaned)) {
+      if (e.h.toLowerCase().startsWith(raw)) {
         if (!bestPrefix || e.freq > bestPrefix.freq) bestPrefix = e;
       }
     }
@@ -346,11 +345,11 @@ export async function lookupPali(word: string): Promise<CoreDictEntry | DictEntr
 }
 
 export function showWordInDictionaryPanel(word: string): void {
-  const cleaned = word
+  const raw = word
     .normalize("NFC")
     .replace(/[.,;:!?()\[\]"'«»“”‘’—–\-]/g, "")
     .trim();
-  if (!cleaned) return;
+  if (!raw) return;
 
   const sidePanel = document.getElementById("side-panel");
   const collapseBtn = document.getElementById("panel-collapse");
@@ -371,7 +370,7 @@ export function showWordInDictionaryPanel(word: string): void {
 
   const inputEl = activeDictInput ?? (document.getElementById("dict-search") as HTMLInputElement | null);
   if (inputEl) {
-    inputEl.value = cleaned;
+    inputEl.value = raw;
     if (activeDictRender) {
       activeDictRender();
     } else {

@@ -1,9 +1,9 @@
-import { settings } from "../state.js?v=4d1af7c1";
-import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, } from "./data.js?v=4d1af7c1";
-import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=4d1af7c1";
-import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=4d1af7c1";
-import { buildReverseChoices, computeChapterScopeProgress, computeMnemonicProgressSummary, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, pickNextBinaryChallenge, pickNextPeriodicChallenge, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=4d1af7c1";
-import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=4d1af7c1";
+import { settings } from "../state.js?v=4dab0a4b";
+import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, } from "./data.js?v=4dab0a4b";
+import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=4dab0a4b";
+import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=4dab0a4b";
+import { buildReverseChoices, computeChapterScopeProgress, computeMnemonicProgressSummary, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, pickNextBinaryChallenge, pickNextPeriodicChallenge, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=4dab0a4b";
+import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=4dab0a4b";
 const LAB_STRINGS = {
     pt: {
         title: "🧮 Abhi-Saṅgaha Mnemonic Lab",
@@ -2042,7 +2042,7 @@ export class MnemonicLabUI {
                 }
             }
             const getFamLabel = (f) => familyLabels[f]?.[this.lang] ?? f;
-            const getFamShortLabel = (f) => getFamLabel(f).split("(")[0]?.trim() ?? f;
+            const getFamShortLabel = (f) => getFamLabel(f).split("(")[0].trim();
             let mismatchHtml = "";
             if (sw.family !== target.family && (lvl === 1 || isChallengeRevealed)) {
                 mismatchHtml = `
@@ -2487,8 +2487,7 @@ export class MnemonicLabUI {
     `;
     }
     renderNaryChapterDecoder(s, summary) {
-        const meta = CANONICAL_CHAPTERS_META.find((m) => m.num === this.binActiveChapter) ??
-            CANONICAL_CHAPTERS_META[1];
+        const meta = CANONICAL_CHAPTERS_META.find((m) => m.num === this.binActiveChapter);
         const submatrices = getSubmatricesForChapter(this.binActiveChapter);
         const allChapterItems = getNaryItemsForChapter(this.binActiveChapter);
         const chapterItems = getNaryItemsForChapter(this.binActiveChapter, this.narySubmatrixScope);
@@ -2556,8 +2555,7 @@ export class MnemonicLabUI {
         `;
             }
         }
-        const submatrixBarHtml = submatrices.length > 0
-            ? `
+        const submatrixBarHtml = `
       <div class="mnem-scope-bar" style="margin-bottom:14px;">
         <span class="mnem-switch-label">${esc(s.narySubmatrixScopeLabel)}</span>
         <div class="mnem-switch-row">
@@ -2565,19 +2563,18 @@ export class MnemonicLabUI {
             ${esc(s.narySubmatrixAll(allChapterItems.length))}
           </button>
           ${submatrices
-                .map((sm) => {
-                const smItems = getNaryItemsForChapter(this.binActiveChapter, sm.id);
-                const mastered = smItems.filter((it) => (this.progress.masteredBinary[`nary:${it.id}`] ?? 0) >= 1).length;
-                const isActive = this.narySubmatrixScope === sm.id;
-                return `
+            .map((sm) => {
+            const smItems = getNaryItemsForChapter(this.binActiveChapter, sm.id);
+            const mastered = smItems.filter((it) => (this.progress.masteredBinary[`nary:${it.id}`] ?? 0) >= 1).length;
+            const isActive = this.narySubmatrixScope === sm.id;
+            return `
                 <button type="button" class="mnem-bit-btn ${isActive ? "active" : ""}" data-nary-submatrix="${esc(sm.id)}" aria-pressed="${isActive}">
                   ${esc(sm.label[this.lang])} (${mastered}/${smItems.length})
                 </button>`;
-            })
-                .join("")}
+        })
+            .join("")}
         </div>
-      </div>`
-            : "";
+      </div>`;
         const promptHtml = lvl === 3
             ? `<span lang="pi" class="mnem-pali-badge" style="font-weight:700;">${esc(this.stripPromptSpoilers(target.pali))}</span>`
             : lvl === 2
@@ -2784,7 +2781,7 @@ export class MnemonicLabUI {
         </div>
       `;
         }
-        const meta = CANONICAL_CHAPTERS_META.find((m) => m.num === this.binActiveChapter) ?? CANONICAL_CHAPTERS_META[1];
+        const meta = CANONICAL_CHAPTERS_META.find((m) => m.num === this.binActiveChapter);
         const allItems = getNaryItemsForChapter(this.binActiveChapter);
         const scopeItems = getNaryItemsForChapter(this.binActiveChapter, this.narySubmatrixScope);
         let target = this.binTargetNaryItem;
@@ -2878,7 +2875,7 @@ export class MnemonicLabUI {
             if (idx >= 0)
                 return active[(idx + 1) % active.length];
         }
-        return active[this.progress.totalAttempts % active.length] ?? pool[0];
+        return active[this.progress.totalAttempts % active.length];
     }
     renderSynthesisMode(s, summary) {
         const pool = this.getSynthesisPool();
@@ -3102,7 +3099,7 @@ export class MnemonicLabUI {
                         { val: "panna", label: clean ? "Paññindriya" : this.loc("Paññindriya (1 Faculdade da Paññā)", "Paññindriya (1 Wisdom Faculty)", "Paññindriya (1 Facultad de Paññā)") },
                     ];
                 }
-                const currentSub = String(sw.sub ?? (subOptions[0]?.val ?? "sabbacitta"));
+                const currentSub = String(sw.sub ?? subOptions[0].val);
                 let maxSlots = 7;
                 if (currentSub === "sabbacitta")
                     maxSlots = 7;
@@ -4785,10 +4782,8 @@ export class MnemonicLabUI {
                 const incoming = parseProgressBackup(text);
                 const hydrated = await hydrateOfflineVault();
                 const merged = mergeSnapshots(hydrated.snapshot, incoming);
-                if (merged.mnemonicLab) {
-                    this.progress = mergeMnemonicProgress(this.progress, merged.mnemonicLab);
-                    saveMnemonicProgress(this.progress);
-                }
+                this.progress = mergeMnemonicProgress(this.progress, merged.mnemonicLab);
+                saveMnemonicProgress(this.progress);
                 await persistOfflineProgress(merged.states, merged.stats, merged.config, merged.mnemonics, merged.recentLog, undefined, Date.now());
                 alert((LAB_STRINGS[this.lang] ?? LAB_STRINGS.pt).vaultImportOk);
             }

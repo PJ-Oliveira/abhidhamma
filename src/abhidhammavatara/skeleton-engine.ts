@@ -143,7 +143,7 @@ export function tokenizeLine(line: string): readonly { readonly text: string; re
   const out: { text: string; word: boolean }[] = [];
   let last = 0;
   for (const m of line.matchAll(re)) {
-    const at = m.index ?? 0;
+    const at = m.index as number; // matchAll always sets the index
     if (at > last) out.push({ text: line.slice(last, at), word: false });
     out.push({ text: m[0], word: true });
     last = at + m[0].length;

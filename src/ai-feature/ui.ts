@@ -203,7 +203,8 @@ export function initInterlocutorPanel(container: HTMLElement): void {
 
     if (!isListenerAdded) {
         window.addEventListener("languageChanged", () => {
-            if (activeContainer) initInterlocutorPanel(activeContainer);
+            // The listener is only registered after activeContainer has been set.
+            initInterlocutorPanel(activeContainer!);
         });
         isListenerAdded = true;
     }

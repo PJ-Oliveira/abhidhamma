@@ -1,17 +1,17 @@
-import { t } from "./i18n.js?v=4d1af7c1";
-import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, } from "./state.js?v=4d1af7c1";
-import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=4d1af7c1";
-import { loadChunk, renderSegments } from "./reader.js?v=4d1af7c1";
-import { makeActivatable } from "./a11y.js?v=4d1af7c1";
-import { findDossier, loadAndRenderDossier } from "./dossier.js?v=4d1af7c1";
-import { initDictionaryPanel } from "./dictionary.js?v=4d1af7c1";
-import { initSearchPanel } from "./search.js?v=4d1af7c1";
-import { initExportPanel } from "./export.js?v=4d1af7c1";
-import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=4d1af7c1";
-import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=4d1af7c1";
-import { AbhidhammavataraUI } from "./abhidhammavatara/ui.js?v=4d1af7c1";
-import { initSelectionHandler, clearSelection } from "./selection.js?v=4d1af7c1";
-import { createLogger } from "./logger.js?v=4d1af7c1";
+import { t } from "./i18n.js?v=4dab0a4b";
+import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, } from "./state.js?v=4dab0a4b";
+import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=4dab0a4b";
+import { loadChunk, renderSegments } from "./reader.js?v=4dab0a4b";
+import { makeActivatable } from "./a11y.js?v=4dab0a4b";
+import { findDossier, loadAndRenderDossier } from "./dossier.js?v=4dab0a4b";
+import { initDictionaryPanel } from "./dictionary.js?v=4dab0a4b";
+import { initSearchPanel } from "./search.js?v=4dab0a4b";
+import { initExportPanel } from "./export.js?v=4dab0a4b";
+import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=4dab0a4b";
+import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=4dab0a4b";
+import { AbhidhammavataraUI } from "./abhidhammavatara/ui.js?v=4dab0a4b";
+import { initSelectionHandler, clearSelection } from "./selection.js?v=4dab0a4b";
+import { createLogger } from "./logger.js?v=4dab0a4b";
 const log = createLogger("app");
 function el(id) {
     const found = document.getElementById(id);
@@ -29,8 +29,6 @@ const state = {
     dossierCtrl: null,
 };
 function findWork(workId) {
-    if (!state.manifest)
-        return null;
     for (const group of Object.values(state.manifest.groups)) {
         const found = group.find((w) => w.id === workId);
         if (found)
@@ -39,9 +37,8 @@ function findWork(workId) {
     return null;
 }
 function getWorkGroup(workId) {
-    if (!state.manifest)
-        return null;
-    return (Object.keys(state.manifest.groups).find((g) => state.manifest?.groups[g]?.some((w) => w.id === workId)) ?? null);
+    const groups = state.manifest.groups;
+    return Object.keys(groups).find((g) => groups[g].some((w) => w.id === workId));
 }
 function workSupportsEs(work) {
     return Boolean(work?.languages?.includes("es"));
@@ -203,11 +200,7 @@ function renderPartTabs() {
     }
 }
 function renderChunkIndicator() {
-    if (!state.work || !state.partKey)
-        return;
     const part = state.work.parts[state.partKey];
-    if (!part)
-        return;
     const total = part.files.length;
     el("chunk-indicator").textContent = `${state.chunkIndex + 1} / ${total}`;
     el("prev-chunk").disabled = state.chunkIndex <= 0;
@@ -328,10 +321,6 @@ function renderChapterNav() {
         return;
     }
     const part = state.work.parts[state.partKey];
-    if (!part) {
-        navEl.hidden = true;
-        return;
-    }
     const chapters = part.toc.filter((e) => e.rend === "chapter");
     if (chapters.length === 0) {
         navEl.hidden = true;
@@ -647,13 +636,9 @@ function wireIconRail() {
         tocNav.style.display = isFullscreen || state.dossierId ? "none" : "";
         const isSrsOverlay = target === "srs" || target === "abhidhamma-srs" || target === "mnemonic-srs";
         readerSrs.style.display = isSrsOverlay ? "flex" : "none";
-        if (readerAvatara) {
-            readerAvatara.style.display = target === "study-abhidhammavatara" ? "flex" : "none";
-        }
+        readerAvatara.style.display = target === "study-abhidhammavatara" ? "flex" : "none";
     }
     switchPanel = (target, skipHashUpdate = false) => {
-        if (!target)
-            return;
         const isMobile = window.innerWidth <= 860;
         const isFullscreen = FULLSCREEN_PANELS.has(target);
         const keepAvatara = COMPANION_PANELS.has(target) && !!readerAvatara && readerAvatara.style.display === "flex";
@@ -678,9 +663,7 @@ function wireIconRail() {
         panels.forEach((p) => p.classList.toggle("active", p.id === panelIdTarget));
         if (keepAvatara) {
             document.querySelector('.rail-btn[data-panel="study-abhidhammavatara"]')?.classList.add("companion-of");
-            if (target === "dictionary") {
-                setTimeout(() => document.getElementById("dict-search")?.focus({ preventScroll: true }), 0);
-            }
+            setTimeout(() => document.getElementById("dict-search")?.focus({ preventScroll: true }), 0);
             return;
         }
         document.querySelectorAll(".rail-btn.companion-of").forEach((b) => b.classList.remove("companion-of"));
@@ -907,13 +890,11 @@ async function cacheAllForOffline(btn) {
             './js/abhidhammavatara/synthesis-view.js',
             './js/abhidhammavatara/ui.js',
         ];
-        if (state.manifest?.groups) {
-            for (const group of Object.values(state.manifest.groups)) {
-                for (const work of group) {
-                    for (const part of Object.values(work.parts || {})) {
-                        for (const file of part.files || []) {
-                            urls.push(`./data/works/${work.id}/${file}`);
-                        }
+        for (const group of Object.values(state.manifest.groups)) {
+            for (const work of group) {
+                for (const part of Object.values(work.parts)) {
+                    for (const file of part.files || []) {
+                        urls.push(`./data/works/${work.id}/${file}`);
                     }
                 }
             }
@@ -1089,8 +1070,6 @@ function ensureAvataraMounted() {
     if (avataraStudyInstance)
         return avataraStudyInstance;
     const avataraMount = document.getElementById("reader-avatara");
-    if (!avataraMount)
-        return null;
     avataraStudyInstance = new AbhidhammavataraUI(avataraMount, settings.uiLang, {
         onRouteTabChange: (tab) => {
             history.replaceState(null, "", `#/study-abhidhammavatara/${tab}`);
@@ -1123,8 +1102,6 @@ function refreshLocalizedUI() {
     if (state.dossierCtrl) {
         state.dossierCtrl.localize(settings.uiLang);
     }
-    if (!state.manifest)
-        return;
     renderTree(state.manifest, el("tree"), (workId, partKey, chunkIndex) => void selectWork(workId, partKey, chunkIndex), (dossierId) => void selectDossier(dossierId));
     if (state.work && state.partKey) {
         markActiveLeaf(el("tree"), state.work.id, state.partKey);
@@ -1400,7 +1377,7 @@ if (toggleInterlocutorBtn && interlocutorContainer) {
         if (!isInterlocutorLoaded) {
             toggleInterlocutorBtn.textContent = t('debate_btn_loading', settings.uiLang);
             try {
-                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=4d1af7c1');
+                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=4dab0a4b');
                 initInterlocutorPanel(interlocutorContainer);
                 isInterlocutorLoaded = true;
                 interlocutorContainer.addEventListener('interlocutor-submit', (e) => {

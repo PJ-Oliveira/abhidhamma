@@ -162,7 +162,8 @@ export function mergeMnemonicProgress(
   const totalCorrect = Math.max(sa.totalCorrect, sb.totalCorrect);
   const totalAttempts = Math.max(sa.totalAttempts, sb.totalAttempts, totalCorrect);
 
-  const mergedMissed = Array.from(new Set([...(sa.missedQueue ?? []), ...(sb.missedQueue ?? [])])).slice(0, 40);
+  // normalizeMnemonicProgress always fills the per-level maps and the missed queue.
+  const mergedMissed = Array.from(new Set([...sa.missedQueue!, ...sb.missedQueue!])).slice(0, 40);
 
   return {
     level: primary.level,
@@ -173,9 +174,9 @@ export function mergeMnemonicProgress(
     masteredBinary: mergeMasteredMap(sa.masteredBinary, sb.masteredBinary),
     masteredPeriodic: mergeMasteredMap(sa.masteredPeriodic, sb.masteredPeriodic),
     masteredByLevel: {
-      1: mergeMasteredMap(sa.masteredByLevel?.[1] ?? {}, sb.masteredByLevel?.[1] ?? {}),
-      2: mergeMasteredMap(sa.masteredByLevel?.[2] ?? {}, sb.masteredByLevel?.[2] ?? {}),
-      3: mergeMasteredMap(sa.masteredByLevel?.[3] ?? {}, sb.masteredByLevel?.[3] ?? {}),
+      1: mergeMasteredMap(sa.masteredByLevel![1], sb.masteredByLevel![1]),
+      2: mergeMasteredMap(sa.masteredByLevel![2], sb.masteredByLevel![2]),
+      3: mergeMasteredMap(sa.masteredByLevel![3], sb.masteredByLevel![3]),
     },
     missedQueue: mergedMissed,
   };

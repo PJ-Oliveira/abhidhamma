@@ -347,8 +347,9 @@ export function initSrsPanel(container: HTMLElement): void {
     backEl.style.display = "none";
   }
 
+  // Callers flip only a card that is face-down: the click and keyboard handlers check
+  // isFlipped, and a re-rendered card is always face-down.
   function flipCard(): void {
-    if (isFlipped || currentIndex >= queue.length || !queue[currentIndex]) return;
     isFlipped = true;
     frontEl.style.display = "none";
     backEl.style.display = "block";
@@ -452,8 +453,8 @@ export function initSrsPanel(container: HTMLElement): void {
       showComplete();
     } else if (viewState === "nodata") {
       emptyEl.textContent = t("srsNoData", settings.uiLang);
-    } else if (viewState === "loading") {
-      showLoading();
+    } else {
+      showLoading(); // the only state left is "loading"
     }
   });
 

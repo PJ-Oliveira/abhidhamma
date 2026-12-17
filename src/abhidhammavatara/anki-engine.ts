@@ -97,7 +97,7 @@ export function buildAvataraAnkiDeck(verses: readonly VerseItem[]): AvataraAnkiD
   const byChapter = new Map<number, readonly AvataraAnkiCard[]>();
   const cards: AvataraAnkiCard[] = [];
   for (const ch of chapters) {
-    const sorted = (groups.get(ch) ?? []).slice().sort(compareDifficulty);
+    const sorted = groups.get(ch)!.slice().sort(compareDifficulty); // chapters come from the map's own keys
     byChapter.set(ch, sorted);
     cards.push(...sorted);
   }

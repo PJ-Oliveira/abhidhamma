@@ -55,22 +55,19 @@ const state: AppState = {
   dossierCtrl: null,
 };
 
+// Only called once the manifest is loaded (the router is wired after it).
 function findWork(workId: string): WorkEntry | null {
-  if (!state.manifest) return null;
-  for (const group of Object.values(state.manifest.groups)) {
+  for (const group of Object.values(state.manifest!.groups)) {
     const found = group.find((w) => w.id === workId);
     if (found) return found;
   }
   return null;
 }
 
-function getWorkGroup(workId: string): string | null {
-  if (!state.manifest) return null;
-  return (
-    Object.keys(state.manifest.groups).find((g) =>
-      state.manifest?.groups[g]?.some((w) => w.id === workId)
-    ) ?? null
-  );
+// Only called for the work being shown, which exists in the manifest.
+function getWorkGroup(workId: string): string | undefined {
+  const groups = state.manifest!.groups;
+  return Object.keys(groups).find((g) => groups[g]!.some((w) => w.id === workId));
 }
 
 function workSupportsEs(work: WorkEntry | null): boolean {
@@ -245,10 +242,9 @@ function renderPartTabs(): void {
   }
 }
 
+// Called by selectWork right after it has validated the work and the part.
 function renderChunkIndicator(): void {
-  if (!state.work || !state.partKey) return;
-  const part = state.work.parts[state.partKey];
-  if (!part) return;
+  const part = state.work!.parts[state.partKey!]!;
   const total = part.files.length;
   el("chunk-indicator").textContent = `${state.chunkIndex + 1} / ${total}`;
   el<HTMLButtonElement>("prev-chunk").disabled = state.chunkIndex <= 0;
@@ -365,8 +361,8 @@ function renderChapterNav(): void {
   }
 
   if (!state.work || !state.partKey) { navEl.hidden = true; return; }
-  const part = state.work.parts[state.partKey];
-  if (!part) { navEl.hidden = true; return; }
+  // selectWork has validated the part before setting partKey.
+  const part = state.work.parts[state.partKey]!;
 
   const chapters = part.toc.filter((e) => e.rend === "chapter");
   if (chapters.length === 0) { navEl.hidden = true; return; }
@@ -714,13 +710,10 @@ function wireIconRail(): void {
     const isSrsOverlay =
       target === "srs" || target === "abhidhamma-srs" || target === "mnemonic-srs";
     readerSrs.style.display = isSrsOverlay ? "flex" : "none";
-    if (readerAvatara) {
-      readerAvatara.style.display = target === "study-abhidhammavatara" ? "flex" : "none";
-    }
+    readerAvatara!.style.display = target === "study-abhidhammavatara" ? "flex" : "none";
   }
 
   switchPanel = (target: string, skipHashUpdate = false) => {
-      if (!target) return;
       const isMobile = window.innerWidth <= 860;
       const isFullscreen = FULLSCREEN_PANELS.has(target);
       // Companion panels (e.g. the dictionary) open beside the Abhidhammāvatāra
@@ -751,9 +744,8 @@ function wireIconRail(): void {
       if (keepAvatara) {
         // Keep the study overlay visible and the rail hinting where the reader is.
         document.querySelector('.rail-btn[data-panel="study-abhidhammavatara"]')?.classList.add("companion-of");
-        if (target === "dictionary") {
-          setTimeout(() => document.getElementById("dict-search")?.focus({ preventScroll: true }), 0);
-        }
+        // The only companion panel is the dictionary, so focus its search box.
+        setTimeout(() => document.getElementById("dict-search")?.focus({ preventScroll: true }), 0);
         // Leave the hash on #/study-abhidhammavatara/... so reloads and the
         // hashchange router keep the study view.
         return;
@@ -987,13 +979,12 @@ async function cacheAllForOffline(btn: HTMLButtonElement): Promise<void> {
       './js/abhidhammavatara/synthesis-view.js',
       './js/abhidhammavatara/ui.js',
     ];
-    if (state.manifest?.groups) {
-      for (const group of Object.values(state.manifest.groups)) {
-        for (const work of group) {
-          for (const part of Object.values(work.parts || {})) {
-            for (const file of part.files || []) {
-              urls.push(`./data/works/${work.id}/${file}`);
-            }
+    // The offline button is only shown once the manifest has loaded.
+    for (const group of Object.values(state.manifest!.groups)) {
+      for (const work of group) {
+        for (const part of Object.values(work.parts)) {
+          for (const file of part.files || []) {
+            urls.push(`./data/works/${work.id}/${file}`);
           }
         }
       }
@@ -1162,8 +1153,7 @@ let avataraStudyInstance: AbhidhammavataraUI | null = null;
 
 function ensureAvataraMounted(): AbhidhammavataraUI | null {
   if (avataraStudyInstance) return avataraStudyInstance;
-  const avataraMount = document.getElementById("reader-avatara");
-  if (!avataraMount) return null;
+  const avataraMount = document.getElementById("reader-avatara")!; // always in index.html
   avataraStudyInstance = new AbhidhammavataraUI(avataraMount, settings.uiLang, {
     onRouteTabChange: (tab) => {
       history.replaceState(null, "", `#/study-abhidhammavatara/${tab}`);
@@ -1197,9 +1187,9 @@ function refreshLocalizedUI(): void {
   if (state.dossierCtrl) {
     state.dossierCtrl.localize(settings.uiLang);
   }
-  if (!state.manifest) return;
+  // Only reached from the language handler, which is attached once the manifest has loaded.
   renderTree(
-    state.manifest,
+    state.manifest!,
     el("tree"),
     (workId, partKey, chunkIndex) => void selectWork(workId, partKey, chunkIndex),
     (dossierId) => void selectDossier(dossierId)
@@ -1217,7 +1207,7 @@ function refreshLocalizedUI(): void {
   const exportBody = document.getElementById("export-panel-body");
   if (exportBody) {
     exportBody.innerHTML = "";
-    initExportPanel(state.manifest, exportBody, () => state.work?.id ?? null);
+    initExportPanel(state.manifest!, exportBody, () => state.work?.id ?? null);
   }
 }
 

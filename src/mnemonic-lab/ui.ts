@@ -2300,7 +2300,7 @@ export class MnemonicLabUI {
       }
 
       const getFamLabel = (f: CittaFamilyId): string => familyLabels[f]?.[this.lang] ?? f;
-      const getFamShortLabel = (f: CittaFamilyId): string => getFamLabel(f).split("(")[0]?.trim() ?? f;
+      const getFamShortLabel = (f: CittaFamilyId): string => getFamLabel(f).split("(")[0]!.trim();
 
       let mismatchHtml = "";
       if (sw.family !== target.family && (lvl === 1 || isChallengeRevealed)) {
@@ -2813,9 +2813,8 @@ export class MnemonicLabUI {
   // ── RENDER N-ARY CHAPTER DECODER (CAPÍTULOS 2 A 9 DO ABHIDHAMMATTHASAṄGAHA) ──
 
   private renderNaryChapterDecoder(s: LabStrings, summary: MnemonicProgressSummary): string {
-    const meta =
-      CANONICAL_CHAPTERS_META.find((m) => m.num === this.binActiveChapter) ??
-      CANONICAL_CHAPTERS_META[1]!;
+    // binActiveChapter only ever holds a number taken from CANONICAL_CHAPTERS_META.
+    const meta = CANONICAL_CHAPTERS_META.find((m) => m.num === this.binActiveChapter)!;
     const submatrices = getSubmatricesForChapter(this.binActiveChapter);
     const allChapterItems = getNaryItemsForChapter(this.binActiveChapter);
     const chapterItems = getNaryItemsForChapter(this.binActiveChapter, this.narySubmatrixScope);
@@ -2898,9 +2897,8 @@ export class MnemonicLabUI {
       }
     }
 
-    const submatrixBarHtml =
-      submatrices.length > 0
-        ? `
+    // Chapters 2–9 (the n-ary decoder) all have submatrices, so the bar is always shown.
+    const submatrixBarHtml = `
       <div class="mnem-scope-bar" style="margin-bottom:14px;">
         <span class="mnem-switch-label">${esc(s.narySubmatrixScopeLabel)}</span>
         <div class="mnem-switch-row">
@@ -2919,8 +2917,7 @@ export class MnemonicLabUI {
             })
             .join("")}
         </div>
-      </div>`
-        : "";
+      </div>`;
 
     const promptHtml =
       lvl === 3
@@ -3171,7 +3168,7 @@ export class MnemonicLabUI {
       `;
     }
 
-    const meta = CANONICAL_CHAPTERS_META.find((m) => m.num === this.binActiveChapter) ?? CANONICAL_CHAPTERS_META[1]!;
+    const meta = CANONICAL_CHAPTERS_META.find((m) => m.num === this.binActiveChapter)!;
     const allItems = getNaryItemsForChapter(this.binActiveChapter);
     const scopeItems = getNaryItemsForChapter(this.binActiveChapter, this.narySubmatrixScope);
     let target = this.binTargetNaryItem;
@@ -3276,7 +3273,7 @@ export class MnemonicLabUI {
       const idx = active.findIndex((it) => it.id === currentId);
       if (idx >= 0) return active[(idx + 1) % active.length]!;
     }
-    return active[this.progress.totalAttempts % active.length] ?? pool[0]!;
+    return active[this.progress.totalAttempts % active.length]!;
   }
 
   private renderSynthesisMode(s: LabStrings, summary: MnemonicProgressSummary): string {
@@ -3525,7 +3522,7 @@ export class MnemonicLabUI {
           ];
         }
 
-        const currentSub = String(sw.sub ?? (subOptions[0]?.val ?? "sabbacitta"));
+        const currentSub = String(sw.sub ?? subOptions[0]!.val);
         let maxSlots = 7;
         if (currentSub === "sabbacitta") maxSlots = 7;
         else if (currentSub === "pakinnaka") maxSlots = 6;
@@ -5259,10 +5256,9 @@ export class MnemonicLabUI {
         const incoming = parseProgressBackup(text);
         const hydrated = await hydrateOfflineVault();
         const merged = mergeSnapshots(hydrated.snapshot, incoming);
-        if (merged.mnemonicLab) {
-          this.progress = mergeMnemonicProgress(this.progress, merged.mnemonicLab);
-          saveMnemonicProgress(this.progress);
-        }
+        // mergeSnapshots always returns a Mnemonic Lab state (possibly empty).
+        this.progress = mergeMnemonicProgress(this.progress, merged.mnemonicLab);
+        saveMnemonicProgress(this.progress);
         await persistOfflineProgress(
           merged.states,
           merged.stats,

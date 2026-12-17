@@ -1,4 +1,4 @@
-import { t } from "./i18n.js?v=4d1af7c1";
+import { t } from "./i18n.js?v=4dab0a4b";
 export const DOSSIERS = [
     {
         id: "sukkhavipassaka",
@@ -18,7 +18,7 @@ const LANG_BLOCK_FALLBACK = "en";
 export function localizeDossierLangBlocks(root, uiLang) {
     const groups = new Map();
     root.querySelectorAll("[data-dossier-lang]").forEach((node) => {
-        const parent = node.parentElement ?? root;
+        const parent = node.parentElement;
         const name = node.dataset.dossierLangGroup ?? "";
         const byName = groups.get(parent) ?? new Map();
         const group = byName.get(name) ?? [];

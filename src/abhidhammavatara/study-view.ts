@@ -214,7 +214,7 @@ export class AvataraStudyView {
 
     container.querySelectorAll<HTMLButtonElement>('[data-action="open-chapter"]').forEach((btn) => {
       btn.addEventListener("click", () => {
-        this.activeChapter = Number(btn.dataset.chapter || 1);
+        this.activeChapter = Number(btn.dataset.chapter);
         this.screen = "chapter";
         this.render(container, dataset, progress, lang, callbacks);
       });
@@ -222,7 +222,7 @@ export class AvataraStudyView {
 
     container.querySelectorAll<HTMLButtonElement>('[data-action="chapter-srs"]').forEach((btn) => {
       btn.addEventListener("click", () => {
-        const ch = Number(btn.dataset.chapter || 1);
+        const ch = Number(btn.dataset.chapter);
         this.startSrsSession(dataset, progress, ch);
         this.render(container, dataset, progress, lang, callbacks);
       });
@@ -230,7 +230,7 @@ export class AvataraStudyView {
 
     container.querySelectorAll<HTMLButtonElement>('[data-action="chapter-game"]').forEach((btn) => {
       btn.addEventListener("click", () => {
-        const ch = Number(btn.dataset.chapter || 1);
+        const ch = Number(btn.dataset.chapter);
         callbacks.onJumpToGameChapter(ch);
       });
     });
@@ -371,18 +371,16 @@ export class AvataraStudyView {
 
     container.querySelectorAll<HTMLButtonElement>('[data-action="toggle-read"]').forEach((btn) => {
       btn.addEventListener("click", () => {
-        const uid = btn.dataset.unitId;
-        if (uid) callbacks.onToggleUnitRead(uid);
+        callbacks.onToggleUnitRead(btn.dataset.unitId!); // every toggle button carries its unit id
       });
     });
 
     container.querySelectorAll<HTMLButtonElement>('[data-action="save-note"]').forEach((btn) => {
       btn.addEventListener("click", () => {
-        const uid = btn.dataset.unitId;
-        if (!uid) return;
-        const input = container.querySelector<HTMLTextAreaElement>(`textarea[data-note-input="${uid}"]`);
+        const uid = btn.dataset.unitId!; // every save button carries its unit id
+        const input = container.querySelector<HTMLTextAreaElement>(`textarea[data-note-input="${uid}"]`)!;
         this.savedNoteUnitId = uid;
-        callbacks.onSaveNote(uid, input?.value ?? "");
+        callbacks.onSaveNote(uid, input.value);
       });
     });
   }
