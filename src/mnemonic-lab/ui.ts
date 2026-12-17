@@ -5256,10 +5256,9 @@ export class MnemonicLabUI {
         const incoming = parseProgressBackup(text);
         const hydrated = await hydrateOfflineVault();
         const merged = mergeSnapshots(hydrated.snapshot, incoming);
-        if (merged.mnemonicLab) {
-          this.progress = mergeMnemonicProgress(this.progress, merged.mnemonicLab);
-          saveMnemonicProgress(this.progress);
-        }
+        // mergeSnapshots always returns a Mnemonic Lab state (possibly empty).
+        this.progress = mergeMnemonicProgress(this.progress, merged.mnemonicLab);
+        saveMnemonicProgress(this.progress);
         await persistOfflineProgress(
           merged.states,
           merged.stats,

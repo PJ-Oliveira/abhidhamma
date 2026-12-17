@@ -477,6 +477,12 @@ describe('abhidhamma-srs offline-store.ts (all 4 layers & edge cases)', () => {
     // When both network and cache miss -> throws
     await expect(fetchDeckWithOfflineCache('data/srs/missing.json')).rejects.toThrow(/Failed to load/);
 
+    // A cached copy that is not ok (e.g. a stored error page) is ignored, and the network is still the only source
+    const prevCaches = (globalThis as any).caches;
+    (globalThis as any).caches = { match: async () => ({ ok: false }) };
+    await expect(fetchDeckWithOfflineCache('data/srs/missing.json')).rejects.toThrow(/Failed to load/);
+    (globalThis as any).caches = prevCaches;
+
     // Error resilience when IDB fails to open / tx errors
     (globalThis as any).indexedDB = createMockIdb({ failOpen: true }).idb;
     expect((await hydrateOfflineVault()).status.hasIdb).toBe(false);

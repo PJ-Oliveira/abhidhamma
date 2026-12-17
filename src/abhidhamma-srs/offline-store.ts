@@ -639,9 +639,7 @@ export async function fetchDeckWithOfflineCache<T>(url = "data/srs/abhidhamma_ca
       const cached =
         (await caches.match(url, { ignoreSearch: true })) ??
         (await caches.match(`./${url}`, { ignoreSearch: true }));
-      if (cached && cached.ok) {
-        return (await cached.json()) as T;
-      }
+      return cached?.ok ? ((await cached.json()) as T) : null;
     } catch {
       // ignore
     }
