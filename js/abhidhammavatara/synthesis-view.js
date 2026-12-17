@@ -1,7 +1,7 @@
-import { CATEGORY_LABELS, filterCatalogTiles, getCascadeFilterOptions, L, PARAMATTHA_TILE_MAP, PARAMATTHA_TILES_170, } from "./synthesis-catalog.js?v=700cdbfd";
-import { computeActiveBonds, detectSynthesisMilestones, evaluateEdgeCompatibility, clampToBoard, findFreeSpawnSlot, findMagneticSnapCandidate, getClusterSpecsForInstance, TILE_HEIGHT, TILE_WIDTH, } from "./synthesis-engine.js?v=700cdbfd";
-import { AvataraSynthesisChallengeView } from "./synthesis-challenge-view.js?v=700cdbfd";
-import { createEmptyChallengeStats } from "./synthesis-challenge.js?v=700cdbfd";
+import { CATEGORY_LABELS, filterCatalogTiles, getCascadeFilterOptions, L, PARAMATTHA_TILE_MAP, PARAMATTHA_TILES_170, } from "./synthesis-catalog.js?v=4d1af7c1";
+import { computeActiveBonds, detectSynthesisMilestones, evaluateEdgeCompatibility, clampToBoard, findFreeSpawnSlot, findMagneticSnapCandidate, getClusterSpecsForInstance, TILE_HEIGHT, TILE_WIDTH, } from "./synthesis-engine.js?v=4d1af7c1";
+import { AvataraSynthesisChallengeView } from "./synthesis-challenge-view.js?v=4d1af7c1";
+import { createEmptyChallengeStats } from "./synthesis-challenge.js?v=4d1af7c1";
 const COPY = {
     pt: {
         title: "Combinatória — Síntese Abhidhámmica (170 Realidades Últimas)",

@@ -2,6 +2,8 @@ import { previewAnkiIntervals } from "../abhidhamma-srs/scheduler.js";
 import { lookupPaliWordInOpenDictionary } from "../selection.js";
 import type { AnkiRating } from "../abhidhamma-srs/types.js";
 import type { AvataraLang } from "./types.js";
+import { interlinearHtml, readingCopy, structureHtml, type StudyAids } from "./reading-view.js";
+import { glossOf, nodePath, type WordGlossMap } from "./skeleton-engine.js";
 import {
   type AvataraAnkiHint,
   applyAvataraAnkiRating,
@@ -148,6 +150,8 @@ export interface AvataraAnkiViewData {
   readonly hints?: ReadonlyMap<number, readonly AvataraAnkiHint[]> | undefined;
   readonly loadFailed: boolean;
   readonly nowMs?: number;
+  /** Word-by-word meanings and verse skeleton (optional: the cards work without them). */
+  readonly aids?: StudyAids | undefined;
 }
 
 export interface AvataraAnkiViewCallbacks {
@@ -166,8 +170,11 @@ interface Session {
 const PALI_WORD_SRC =
   "[A-Za-zāīūṃṁṅñṭḍṇḷĀĪŪṂṀṄÑṬḌṆḶçÇéáíóúüãõâêôÁÉÍÓÚÜÃÕÂÊÔ]+(?:[’'][A-Za-zāīūṃṁṅñṭḍṇḷĀĪŪṂṀṄÑṬḌṆḶçÇéáíóúüãõâêôÁÉÍÓÚÜÃÕÂÊÔ]+)*";
 
-/** Escapes one Pāli line, wrapping each word in a `.pali-word` span so it can be looked up on its own. */
-function paliLineHtml(line: string): string {
+/**
+ * Escapes one Pāli line, wrapping each word in a `.pali-word` span so it can be looked up on its own.
+ * With word meanings loaded, each span carries its meaning in `data-gloss`, shown under the word on tap.
+ */
+function paliLineHtml(line: string, words?: WordGlossMap | null, lang?: AvataraLang): string {
   const re = new RegExp(PALI_WORD_SRC, "g");
   let html = "";
   let last = 0;
@@ -175,7 +182,9 @@ function paliLineHtml(line: string): string {
     const word = m[0];
     const at = m.index ?? 0;
     html += esc(line.slice(last, at));
-    html += `<span class="pali-word" data-word="${esc(word)}" role="button" tabindex="0">${esc(word)}</span>`;
+    const g = words && lang ? glossOf(words, word) : null;
+    const gloss = g ? ` data-gloss="${esc(g.text[lang!])}"` : "";
+    html += `<span class="pali-word" data-word="${esc(word)}"${gloss} role="button" tabindex="0">${esc(word)}</span>`;
     last = at + word.length;
   }
   return html + esc(line.slice(last));
@@ -311,6 +320,28 @@ export class AvataraAnkiView {
               )
               .join("")}</ul>
           </div>`;
+    const words = data.aids?.words ?? null;
+    const sk = data.aids?.skeleton ?? null;
+    const sv = sk?.verses.get(card.n);
+    const rc = readingCopy(data.lang);
+    // Front: where the verse sits and the arithmetic it encodes — a cue to its meaning, not the meaning itself.
+    const cueHtml =
+      sk && sv
+        ? `<div class="av-anki-structure" data-anki-structure>
+            <div class="av-anki-hints-label">${esc(rc.cue)}</div>
+            <p class="av-anki-path">${nodePath(sk, sv.node).map((n) => esc(n.pali)).join(" › ")}</p>
+            ${sv.cue ? `<p class="av-anki-cue" lang="pi">${esc(sv.cue)}</p>` : ""}
+          </div>`
+        : "";
+    const verseItem = { n: card.n, chapter: card.chapter, lines: card.lines, tr: card.tr };
+    const backAids =
+      words || (sk && sv)
+        ? `<div class="av-anki-aids" data-anki-aids>
+            <div class="av-anki-label">${esc(rc.afterTitle)}</div>
+            <div class="av-rd-root is-interlinear"><div class="av-rd-verse">${interlinearHtml(verseItem, words, data.lang)}</div>
+            ${structureHtml(verseItem, sk, data.lang, false)}</div>
+          </div>`
+        : "";
     const intervals = previewAnkiIntervals(cardStateOf(data.state, id), data.lang, now, data.state.config);
     const back = session.revealed
       ? `
@@ -318,6 +349,7 @@ export class AvataraAnkiView {
           <div class="av-anki-label">${esc(s.backLabel)}</div>
           <p class="av-anki-translation">${esc(card.tr[data.lang])}</p>
           <div class="av-anki-ref">${esc(s.verseRef(card.n, card.chapter, s.prologue))}</div>
+          ${backAids}
         </div>
         <div class="av-anki-ratings" role="group" aria-label="${esc(s.backLabel)}">
           ${RATINGS.map(
@@ -337,8 +369,9 @@ export class AvataraAnkiView {
         </div>
         <article class="av-anki-card">
           <div class="av-anki-label">${esc(s.frontLabel)}</div>
-          <div class="av-anki-pali" lang="pi">${card.lines.map((l) => paliLineHtml(l)).join("<br>")}</div>
+          <div class="av-anki-pali" lang="pi">${card.lines.map((l) => paliLineHtml(l, words, data.lang)).join("<br>")}</div>
           ${hintsHtml}
+          ${cueHtml}
           ${back}
         </article>
       </section>`;
@@ -368,13 +401,19 @@ export class AvataraAnkiView {
       // Only a single word looks up the dictionary; a dragged multi-word selection is ignored.
       const sel = window.getSelection();
       if (sel && !sel.isCollapsed && sel.toString().trim() !== word.dataset.word) return;
-      // The dictionary opens only from its own button; a word only feeds it once open.
+      // Tapping shows the word's meaning under it; the dictionary opens only from its own button,
+      // and a word only feeds it once open.
+      if (word.dataset.gloss) word.classList.toggle("is-open");
       lookupPaliWordInOpenDictionary(word.dataset.word);
     });
     container.querySelector<HTMLElement>(".av-anki-pali")?.addEventListener("keydown", (e) => {
       if (e.key !== "Enter" && e.key !== " ") return;
       const word = (e.target as Element | null)?.closest<HTMLElement>(".pali-word");
       if (!word?.dataset.word) return;
+      if (word.dataset.gloss) {
+        word.classList.toggle("is-open");
+        e.preventDefault();
+      }
       if (lookupPaliWordInOpenDictionary(word.dataset.word)) e.preventDefault();
     });
   }
