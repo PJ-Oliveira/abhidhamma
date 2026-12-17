@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "work": "abhidhammavatara",
- "status": "chapters 1-16 hand-curated",
+ "status": "chapters 1-20 hand-curated",
  "nodes": [
   {
    "id": "c1",
@@ -2182,6 +2182,689 @@
   {
    "id": "c16.end",
    "parent": "c16",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão do capítulo",
+    "en": "Chapter conclusion",
+    "es": "Conclusión del capítulo"
+   }
+  },
+  {
+   "id": "c17",
+   "parent": null,
+   "pali": "Abhiññāvibhāga",
+   "label": {
+    "pt": "A ordem dos objetos dos sete conhecimentos",
+    "en": "The order of objects of the seven knowledges",
+    "es": "El orden de los objetos de los siete conocimientos"
+   }
+  },
+  {
+   "id": "c17.intro",
+   "parent": "c17",
+   "pali": "Uddesa",
+   "label": {
+    "pt": "Apresentação e as quatro tríades",
+    "en": "Introduction and the four triads",
+    "es": "Presentación y las cuatro tríadas"
+   }
+  },
+  {
+   "id": "c17.iddhi",
+   "parent": "c17",
+   "pali": "Iddhividha",
+   "label": {
+    "pt": "Os poderes supranormais: objeto limitado, sublime, interno, externo",
+    "en": "Supernormal powers: limited, sublime, internal, external",
+    "es": "Los poderes supranormales: limitado, sublime, interno, externo"
+   }
+  },
+  {
+   "id": "c17.sota",
+   "parent": "c17",
+   "pali": "Dibbasota",
+   "label": {
+    "pt": "O ouvido divino: presente, limitado, externo, interno",
+    "en": "The divine ear: present, limited, external, internal",
+    "es": "El oído divino: presente, limitado, externo, interno"
+   }
+  },
+  {
+   "id": "c17.ceto",
+   "parent": "c17",
+   "pali": "Cetopariyañāṇa",
+   "label": {
+    "pt": "Conhecer o citta alheio: a ordem dos objetos",
+    "en": "Knowing others' citta: the order of objects",
+    "es": "Conocer el citta ajeno: el orden de los objetos"
+   }
+  },
+  {
+   "id": "c17.present",
+   "parent": "c17.ceto",
+   "pali": "Paccuppanna",
+   "label": {
+    "pt": "O presente: por momento, por continuidade, por período",
+    "en": "The present: by moment, continuity, period",
+    "es": "El presente: por momento, continuidad, período"
+   }
+  },
+  {
+   "id": "c17.pubbe",
+   "parent": "c17",
+   "pali": "Pubbenivāsānussati",
+   "label": {
+    "pt": "Recordar as vidas passadas",
+    "en": "Recollecting past lives",
+    "es": "Recordar las vidas pasadas"
+   }
+  },
+  {
+   "id": "c17.dibba",
+   "parent": "c17",
+   "pali": "Dibbacakkhu",
+   "label": {
+    "pt": "O olho divino",
+    "en": "The divine eye",
+    "es": "El ojo divino"
+   }
+  },
+  {
+   "id": "c17.anagata",
+   "parent": "c17",
+   "pali": "Anāgata",
+   "label": {
+    "pt": "O conhecimento do futuro",
+    "en": "Knowledge of the future",
+    "es": "El conocimiento del futuro"
+   }
+  },
+  {
+   "id": "c17.kamma",
+   "parent": "c17",
+   "pali": "Yathākammūpaga",
+   "label": {
+    "pt": "Como os seres vão conforme o kamma",
+    "en": "How beings go according to kamma",
+    "es": "Cómo los seres van según el kamma"
+   }
+  },
+  {
+   "id": "c17.end",
+   "parent": "c17",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão do capítulo",
+    "en": "Chapter conclusion",
+    "es": "Conclusión del capítulo"
+   }
+  },
+  {
+   "id": "c18",
+   "parent": null,
+   "pali": "Paññābhāvanā",
+   "label": {
+    "pt": "O desenvolvimento da paññā",
+    "en": "The development of paññā",
+    "es": "El desarrollo de la paññā"
+   },
+   "tiles": [
+    "ct_52"
+   ]
+  },
+  {
+   "id": "c18.intro",
+   "parent": "c18",
+   "pali": "Uddesa",
+   "label": {
+    "pt": "Apresentação e definição da paññā",
+    "en": "Introduction and definition of paññā",
+    "es": "Presentación y definición de la paññā"
+   }
+  },
+  {
+   "id": "c18.dist",
+   "parent": "c18",
+   "pali": "Saññā · viññāṇa · paññā",
+   "label": {
+    "pt": "A diferença entre saññā, consciência e paññā",
+    "en": "The difference between saññā, consciousness and paññā",
+    "es": "La diferencia entre saññā, conciencia y paññā"
+   },
+   "tiles": [
+    "ct_03",
+    "ct_52"
+   ]
+  },
+  {
+   "id": "c18.kinds",
+   "parent": "c18",
+   "pali": "Tividhā paññā",
+   "label": {
+    "pt": "Paññā de pensamento, de ouvir e de desenvolvimento",
+    "en": "Paññā of thought, of hearing and of development",
+    "es": "Paññā de pensamiento, de escucha y de desarrollo"
+   }
+  },
+  {
+   "id": "c18.patisam",
+   "parent": "c18",
+   "pali": "Paṭisambhidā (4)",
+   "label": {
+    "pt": "As quatro discriminações analíticas",
+    "en": "The four analytical discriminations",
+    "es": "Las cuatro discriminaciones analíticas"
+   }
+  },
+  {
+   "id": "c18.soil",
+   "parent": "c18",
+   "pali": "Pathavī · visuddhi",
+   "label": {
+    "pt": "O solo da paññā e as cinco purificações",
+    "en": "The soil of paññā and the five purifications",
+    "es": "El suelo de la paññā y las cinco purificaciones"
+   }
+  },
+  {
+   "id": "c18.khandha",
+   "parent": "c18",
+   "pali": "Pañcakkhandha",
+   "label": {
+    "pt": "Os cinco agregados",
+    "en": "The five aggregates",
+    "es": "Los cinco agregados"
+   }
+  },
+  {
+   "id": "c18.rupa",
+   "parent": "c18.khandha",
+   "pali": "Rūpakkhandha",
+   "label": {
+    "pt": "Agregado da matéria: 28 tipos",
+    "en": "Aggregate of matter: 28 kinds",
+    "es": "Agregado de la materia: 28 tipos"
+   },
+   "tiles": [
+    "rp_01",
+    "rp_02",
+    "rp_03",
+    "rp_04",
+    "rp_05",
+    "rp_06",
+    "rp_07",
+    "rp_08",
+    "rp_09",
+    "rp_10",
+    "rp_11",
+    "rp_12",
+    "rp_13",
+    "rp_14",
+    "rp_15",
+    "rp_16",
+    "rp_17",
+    "rp_18",
+    "rp_19",
+    "rp_20",
+    "rp_21",
+    "rp_22",
+    "rp_23",
+    "rp_24",
+    "rp_25",
+    "rp_26",
+    "rp_27",
+    "rp_28"
+   ]
+  },
+  {
+   "id": "c18.vedana",
+   "parent": "c18.khandha",
+   "pali": "Vedanākkhandha",
+   "label": {
+    "pt": "Agregado da vedanā",
+    "en": "Aggregate of feeling",
+    "es": "Agregado de la sensación"
+   },
+   "tiles": [
+    "ct_02"
+   ]
+  },
+  {
+   "id": "c18.sanna",
+   "parent": "c18.khandha",
+   "pali": "Saññākkhandha",
+   "label": {
+    "pt": "Agregado da saññā",
+    "en": "Aggregate of perception",
+    "es": "Agregado de la percepción"
+   },
+   "tiles": [
+    "ct_03"
+   ]
+  },
+  {
+   "id": "c18.sankhara",
+   "parent": "c18.khandha",
+   "pali": "Saṅkhārakkhandha",
+   "label": {
+    "pt": "Agregado das formações",
+    "en": "Aggregate of formations",
+    "es": "Agregado de las formaciones"
+   },
+   "tiles": [
+    "ct_04",
+    "ct_05",
+    "ct_06",
+    "ct_07",
+    "ct_08",
+    "ct_09",
+    "ct_10",
+    "ct_11",
+    "ct_12",
+    "ct_13"
+   ]
+  },
+  {
+   "id": "c18.vinn",
+   "parent": "c18.khandha",
+   "pali": "Viññāṇakkhandha",
+   "label": {
+    "pt": "Agregado da consciência",
+    "en": "Aggregate of consciousness",
+    "es": "Agregado de la conciencia"
+   }
+  },
+  {
+   "id": "c18.nama",
+   "parent": "c18",
+   "pali": "Nāmarūpa",
+   "label": {
+    "pt": "Mente e matéria, e nenhum ser",
+    "en": "Mind and matter, and no being",
+    "es": "Mente y materia, y ningún ser"
+   }
+  },
+  {
+   "id": "c18.convention",
+   "parent": "c18",
+   "pali": "Saññā 'satta'",
+   "label": {
+    "pt": "'Ser' como convenção, como o carro",
+    "en": "'Being' as convention, like the chariot",
+    "es": "'Ser' como convención, como el carro"
+   }
+  },
+  {
+   "id": "c18.puppet",
+   "parent": "c18",
+   "pali": "Dārupuppalaka",
+   "label": {
+    "pt": "O boneco de madeira e as cordas",
+    "en": "The wooden puppet and the strings",
+    "es": "El muñeco de madera y las cuerdas"
+   }
+  },
+  {
+   "id": "c18.stakes",
+   "parent": "c18",
+   "pali": "Dve daṇḍā",
+   "label": {
+    "pt": "As duas estacas que se apoiam",
+    "en": "The two stakes leaning on each other",
+    "es": "Las dos estacas que se apoyan"
+   }
+  },
+  {
+   "id": "c18.mutual",
+   "parent": "c18",
+   "pali": "Nāma-rūpa paccaya",
+   "label": {
+    "pt": "Mente e matéria dependem uma da outra",
+    "en": "Mind and matter depend on each other",
+    "es": "Mente y materia dependen una de la otra"
+   }
+  },
+  {
+   "id": "c18.blind",
+   "parent": "c18",
+   "pali": "Andha · paṅgu · barco",
+   "label": {
+    "pt": "O cego, o paralítico e o barco no oceano",
+    "en": "The blind man, the lame man and the boat on the ocean",
+    "es": "El ciego, el paralítico y el barco en el océano"
+   }
+  },
+  {
+   "id": "c18.purity",
+   "parent": "c18",
+   "pali": "Diṭṭhivisuddhi",
+   "label": {
+    "pt": "A purificação da visão",
+    "en": "The purification of view",
+    "es": "La purificación de la visión"
+   }
+  },
+  {
+   "id": "c18.end",
+   "parent": "c18",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão do capítulo",
+    "en": "Chapter conclusion",
+    "es": "Conclusión del capítulo"
+   }
+  },
+  {
+   "id": "c19",
+   "parent": null,
+   "pali": "Kaṅkhāvitaraṇa",
+   "label": {
+    "pt": "A superação da dúvida",
+    "en": "Overcoming doubt",
+    "es": "La superación de la duda"
+   }
+  },
+  {
+   "id": "c19.intro",
+   "parent": "c19",
+   "pali": "Uddesa",
+   "label": {
+    "pt": "Apresentação",
+    "en": "Introduction",
+    "es": "Presentación"
+   }
+  },
+  {
+   "id": "c19.body",
+   "parent": "c19",
+   "pali": "Dvattiṃsakoṭṭhāsa",
+   "label": {
+    "pt": "As trinta e duas partes do corpo",
+    "en": "The thirty-two parts of the body",
+    "es": "Las treinta y dos partes del cuerpo"
+   }
+  },
+  {
+   "id": "c19.causes",
+   "parent": "c19",
+   "pali": "Hetupaccaya",
+   "label": {
+    "pt": "As quatro causas e a condição",
+    "en": "The four causes and the condition",
+    "es": "Las cuatro causas y la condición"
+   },
+   "tiles": [
+    "ct_14",
+    "ct_18",
+    "ct_19",
+    "ct_04"
+   ]
+  },
+  {
+   "id": "c19.roles",
+   "parent": "c19",
+   "pali": "Jananaka · upatthambhaka",
+   "label": {
+    "pt": "A causa como mãe e pai; o alimento como ama",
+    "en": "The cause as mother and father; the food as nurse",
+    "es": "La causa como madre y padre; el alimento como nodriza"
+   }
+  },
+  {
+   "id": "c19.visual",
+   "parent": "c19",
+   "pali": "Paṭiccasamuppāda do olho",
+   "label": {
+    "pt": "Dependendo do olho e das formas, surge a visão",
+    "en": "Depending on eye and forms, seeing arises",
+    "es": "Dependiendo del ojo y las formas, surge la visión"
+   }
+  },
+  {
+   "id": "c19.three",
+   "parent": "c19",
+   "pali": "Tikāla",
+   "label": {
+    "pt": "As três épocas",
+    "en": "The three times",
+    "es": "Los tres tiempos"
+   }
+  },
+  {
+   "id": "c19.doubts",
+   "parent": "c19",
+   "pali": "Kaṅkhā (16)",
+   "label": {
+    "pt": "As dúvidas superadas: 5 + 5 + 6",
+    "en": "The doubts overcome: 5 + 5 + 6",
+    "es": "Las dudas superadas: 5 + 5 + 6"
+   }
+  },
+  {
+   "id": "c19.kamma",
+   "parent": "c19",
+   "pali": "Kamma",
+   "label": {
+    "pt": "Kamma por tempo, por peso, por função",
+    "en": "Kamma by time, by weight, by function",
+    "es": "Kamma por tiempo, por peso, por función"
+   }
+  },
+  {
+   "id": "c19.noagent",
+   "parent": "c19",
+   "pali": "Nirattaka",
+   "label": {
+    "pt": "Nenhum realizador, nenhum experienciador",
+    "en": "No doer, no experiencer",
+    "es": "Ningún hacedor, ningún experimentador"
+   }
+  },
+  {
+   "id": "c19.seeds",
+   "parent": "c19",
+   "pali": "Sāsana-upamā",
+   "label": {
+    "pt": "O início não se conhece: sementes e árvores",
+    "en": "The beginning is unknown: seeds and trees",
+    "es": "El inicio no se conoce: semillas y árboles"
+   }
+  },
+  {
+   "id": "c19.views",
+   "parent": "c19",
+   "pali": "Diṭṭhigata",
+   "label": {
+    "pt": "As sessenta e duas visões",
+    "en": "The sixty-two views",
+    "es": "Las sesenta y dos visiones"
+   }
+  },
+  {
+   "id": "c19.fire",
+   "parent": "c19",
+   "pali": "Aggi-upamā",
+   "label": {
+    "pt": "O fogo que não está no sol nem na gema",
+    "en": "The fire not in the sun nor the gem",
+    "es": "El fuego que no está en el sol ni en la gema"
+   }
+  },
+  {
+   "id": "c19.emptiness",
+   "parent": "c19",
+   "pali": "Suññatā",
+   "label": {
+    "pt": "Vazio um do outro: sem fruto sem kamma",
+    "en": "Empty of each other: no fruit without kamma",
+    "es": "Vacíos uno del otro: no hay fruto sin kamma"
+   }
+  },
+  {
+   "id": "c19.end",
+   "parent": "c19",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão do capítulo",
+    "en": "Chapter conclusion",
+    "es": "Conclusión del capítulo"
+   }
+  },
+  {
+   "id": "c20",
+   "parent": null,
+   "pali": "Udayabbayañāṇa",
+   "label": {
+    "pt": "Surgimento e desaparecimento: a visão profunda",
+    "en": "Arising and passing away: insight",
+    "es": "Surgimiento y desaparición: la visión profunda"
+   }
+  },
+  {
+   "id": "c20.intro",
+   "parent": "c20",
+   "pali": "Uddesa",
+   "label": {
+    "pt": "Apresentação e o caminho e o não-caminho",
+    "en": "Introduction and the path and non-path",
+    "es": "Presentación y el camino y el no-camino"
+   }
+  },
+  {
+   "id": "c20.udaya",
+   "parent": "c20",
+   "pali": "Udaya · vaya",
+   "label": {
+    "pt": "Surgimento e desaparecimento de um dhamma",
+    "en": "Arising and passing of a dhamma",
+    "es": "Surgimiento y desaparición de un dhamma"
+   }
+  },
+  {
+   "id": "c20.nothing",
+   "parent": "c20",
+   "pali": "Ākāsa · āluṭa",
+   "label": {
+    "pt": "Nada se acumula: o símile do alaúde",
+    "en": "Nothing accumulates: the lute simile",
+    "es": "Nada se acumula: el símil del laúd"
+   }
+  },
+  {
+   "id": "c20.fifty",
+   "parent": "c20",
+   "pali": "Paññāsa lakkhaṇa",
+   "label": {
+    "pt": "As cinquenta características",
+    "en": "The fifty characteristics",
+    "es": "Las cincuenta características"
+   }
+  },
+  {
+   "id": "c20.similes",
+   "parent": "c20",
+   "pali": "Dasa upamā",
+   "label": {
+    "pt": "Linha na água, bananeira, sonho, ilusão",
+    "en": "Line on water, banana tree, dream, illusion",
+    "es": "Línea en el agua, bananero, sueño, ilusión"
+   }
+  },
+  {
+   "id": "c20.first",
+   "parent": "c20",
+   "pali": "Taruṇavipassanā",
+   "label": {
+    "pt": "O primeiro conhecimento, ainda tenro",
+    "en": "The first knowledge, still tender",
+    "es": "El primer conocimiento, aún tierno"
+   }
+  },
+  {
+   "id": "c20.upakkilesa",
+   "parent": "c20",
+   "pali": "Vipassanūpakkilesa (10)",
+   "label": {
+    "pt": "As dez imperfeições da visão profunda",
+    "en": "The ten imperfections of insight",
+    "es": "Las diez imperfecciones de la visión profunda"
+   },
+   "tiles": [
+    "ct_12",
+    "ct_35",
+    "ct_36",
+    "ct_52",
+    "ct_28",
+    "ct_29",
+    "ct_02",
+    "ct_34",
+    "ct_11"
+   ]
+  },
+  {
+   "id": "c20.obhasa",
+   "parent": "c20",
+   "pali": "Obhāsa",
+   "label": {
+    "pt": "O brilho, e o engano de 'alcancei o caminho'",
+    "en": "Radiance, and the mistake 'I attained the path'",
+    "es": "El brillo, y el error 'he alcanzado el camino'"
+   }
+  },
+  {
+   "id": "c20.piti",
+   "parent": "c20",
+   "pali": "Pīti",
+   "label": {
+    "pt": "A pīti da visão profunda",
+    "en": "The pīti of insight",
+    "es": "La pīti de la visión profunda"
+   },
+   "tiles": [
+    "ct_12"
+   ]
+  },
+  {
+   "id": "c20.passaddhi",
+   "parent": "c20",
+   "pali": "Passaddhi",
+   "label": {
+    "pt": "A tranquilidade, a leveza, a maleabilidade",
+    "en": "Tranquility, lightness, pliancy",
+    "es": "Tranquilidad, ligereza, maleabilidad"
+   },
+   "tiles": [
+    "ct_35",
+    "ct_36",
+    "ct_37",
+    "ct_38",
+    "ct_39",
+    "ct_40"
+   ]
+  },
+  {
+   "id": "c20.bliss",
+   "parent": "c20",
+   "pali": "Sukha lokuttara",
+   "label": {
+    "pt": "O deleite sobre-humano e o cabana vazia",
+    "en": "Superhuman delight and the empty hut",
+    "es": "El deleite sobrehumano y la cabaña vacía"
+   }
+  },
+  {
+   "id": "c20.path",
+   "parent": "c20",
+   "pali": "Maggāmagga",
+   "label": {
+    "pt": "O caminho e o não-caminho",
+    "en": "Path and non-path",
+    "es": "Camino y no-camino"
+   }
+  },
+  {
+   "id": "c20.end",
+   "parent": "c20",
    "pali": "Nigamana",
    "label": {
     "pt": "Conclusão do capítulo",
@@ -7598,6 +8281,930 @@
   {
    "n": 1103,
    "node": "c16.end"
+  },
+  {
+   "n": 1104,
+   "node": "c17.intro",
+   "cue": "5 + 2 = 7 abhiññā"
+  },
+  {
+   "n": 1105,
+   "node": "c17.intro"
+  },
+  {
+   "n": 1106,
+   "node": "c17.intro"
+  },
+  {
+   "n": 1107,
+   "node": "c17.intro"
+  },
+  {
+   "n": 1108,
+   "node": "c17.iddhi",
+   "cue": "corpo invisível (limitado) · visível (sublime) · tempo · interno · externo"
+  },
+  {
+   "n": 1109,
+   "node": "c17.iddhi",
+   "cue": "corpo invisível (limitado) · visível (sublime) · tempo · interno · externo"
+  },
+  {
+   "n": 1110,
+   "node": "c17.iddhi",
+   "cue": "corpo invisível (limitado) · visível (sublime) · tempo · interno · externo"
+  },
+  {
+   "n": 1111,
+   "node": "c17.iddhi",
+   "cue": "corpo invisível (limitado) · visível (sublime) · tempo · interno · externo"
+  },
+  {
+   "n": 1112,
+   "node": "c17.iddhi",
+   "cue": "corpo invisível (limitado) · visível (sublime) · tempo · interno · externo"
+  },
+  {
+   "n": 1113,
+   "node": "c17.iddhi",
+   "cue": "presente"
+  },
+  {
+   "n": 1114,
+   "node": "c17.iddhi",
+   "cue": "corpo invisível (limitado) · visível (sublime) · tempo · interno · externo"
+  },
+  {
+   "n": 1115,
+   "node": "c17.iddhi",
+   "cue": "corpo invisível (limitado) · visível (sublime) · tempo · interno · externo"
+  },
+  {
+   "n": 1116,
+   "node": "c17.sota",
+   "cue": "4 dhamma: presente, limitado, externo, interno"
+  },
+  {
+   "n": 1117,
+   "node": "c17.sota",
+   "cue": "4 dhamma: presente, limitado, externo, interno"
+  },
+  {
+   "n": 1118,
+   "node": "c17.sota",
+   "cue": "4 dhamma: presente, limitado, externo, interno"
+  },
+  {
+   "n": 1119,
+   "node": "c17.ceto",
+   "cue": "limitado · sublime · caminho · imensurável"
+  },
+  {
+   "n": 1120,
+   "node": "c17.ceto",
+   "cue": "limitado / sublime"
+  },
+  {
+   "n": 1121,
+   "node": "c17.ceto",
+   "cue": "imensurável"
+  },
+  {
+   "n": 1122,
+   "node": "c17.ceto",
+   "cue": "limitado · sublime · caminho · imensurável"
+  },
+  {
+   "n": 1123,
+   "node": "c17.ceto",
+   "cue": "sete dias · passado · futuro"
+  },
+  {
+   "n": 1124,
+   "node": "c17.ceto",
+   "cue": "sete dias · passado · futuro"
+  },
+  {
+   "n": 1125,
+   "node": "c17.present",
+   "cue": "momento (3) · continuidade (1–2) · período (1 existência)"
+  },
+  {
+   "n": 1126,
+   "node": "c17.present",
+   "cue": "momento (3) · continuidade (1–2) · período (1 existência)"
+  },
+  {
+   "n": 1127,
+   "node": "c17.present",
+   "cue": "momento (3) · continuidade (1–2) · período (1 existência)"
+  },
+  {
+   "n": 1128,
+   "node": "c17.ceto"
+  },
+  {
+   "n": 1129,
+   "node": "c17.ceto"
+  },
+  {
+   "n": 1130,
+   "node": "c17.ceto"
+  },
+  {
+   "n": 1131,
+   "node": "c17.ceto"
+  },
+  {
+   "n": 1132,
+   "node": "c17.ceto"
+  },
+  {
+   "n": 1133,
+   "node": "c17.ceto"
+  },
+  {
+   "n": 1134,
+   "node": "c17.ceto"
+  },
+  {
+   "n": 1135,
+   "node": "c17.ceto",
+   "cue": "javana 4 ou 5 · último = abhiññā"
+  },
+  {
+   "n": 1136,
+   "node": "c17.ceto",
+   "cue": "javana 4 ou 5 · último = abhiññā"
+  },
+  {
+   "n": 1137,
+   "node": "c17.ceto",
+   "cue": "javana 4 ou 5 · último = abhiññā"
+  },
+  {
+   "n": 1138,
+   "node": "c17.ceto",
+   "cue": "javana 4 ou 5 · último = abhiññā"
+  },
+  {
+   "n": 1139,
+   "node": "c17.ceto",
+   "cue": "javana 4 ou 5 · último = abhiññā"
+  },
+  {
+   "n": 1140,
+   "node": "c17.ceto",
+   "cue": "javana 4 ou 5 · último = abhiññā"
+  },
+  {
+   "n": 1141,
+   "node": "c17.ceto",
+   "cue": "javana 4 ou 5 · último = abhiññā"
+  },
+  {
+   "n": 1142,
+   "node": "c17.ceto",
+   "cue": "externo"
+  },
+  {
+   "n": 1143,
+   "node": "c17.pubbe"
+  },
+  {
+   "n": 1144,
+   "node": "c17.pubbe"
+  },
+  {
+   "n": 1145,
+   "node": "c17.pubbe"
+  },
+  {
+   "n": 1146,
+   "node": "c17.pubbe"
+  },
+  {
+   "n": 1147,
+   "node": "c17.pubbe",
+   "cue": "passado exclusivo"
+  },
+  {
+   "n": 1148,
+   "node": "c17.pubbe"
+  },
+  {
+   "n": 1149,
+   "node": "c17.pubbe"
+  },
+  {
+   "n": 1150,
+   "node": "c17.pubbe"
+  },
+  {
+   "n": 1151,
+   "node": "c17.pubbe"
+  },
+  {
+   "n": 1152,
+   "node": "c17.pubbe"
+  },
+  {
+   "n": 1153,
+   "node": "c17.dibba",
+   "cue": "4 dhamma"
+  },
+  {
+   "n": 1154,
+   "node": "c17.dibba",
+   "cue": "4 dhamma"
+  },
+  {
+   "n": 1155,
+   "node": "c17.anagata"
+  },
+  {
+   "n": 1156,
+   "node": "c17.anagata"
+  },
+  {
+   "n": 1157,
+   "node": "c17.anagata"
+  },
+  {
+   "n": 1158,
+   "node": "c17.anagata"
+  },
+  {
+   "n": 1159,
+   "node": "c17.anagata",
+   "cue": "futuro exclusivo"
+  },
+  {
+   "n": 1160,
+   "node": "c17.anagata"
+  },
+  {
+   "n": 1161,
+   "node": "c17.anagata"
+  },
+  {
+   "n": 1162,
+   "node": "c17.anagata"
+  },
+  {
+   "n": 1163,
+   "node": "c17.anagata"
+  },
+  {
+   "n": 1164,
+   "node": "c17.kamma",
+   "cue": "5 divisões"
+  },
+  {
+   "n": 1165,
+   "node": "c17.kamma",
+   "cue": "5 divisões"
+  },
+  {
+   "n": 1166,
+   "node": "c17.kamma",
+   "cue": "5 divisões"
+  },
+  {
+   "n": 1167,
+   "node": "c17.kamma",
+   "cue": "5 divisões"
+  },
+  {
+   "n": 1168,
+   "node": "c17.end"
+  },
+  {
+   "n": 1169,
+   "node": "c17.end"
+  },
+  {
+   "n": 1170,
+   "node": "c18.intro"
+  },
+  {
+   "n": 1171,
+   "node": "c18.intro"
+  },
+  {
+   "n": 1172,
+   "node": "c18.intro"
+  },
+  {
+   "n": 1173,
+   "node": "c18.dist",
+   "tiles": [
+    "ct_52"
+   ],
+   "cue": "paññā de visão profunda, com o citta meritório"
+  },
+  {
+   "n": 1174,
+   "node": "c18.dist",
+   "tiles": [
+    "ct_03",
+    "ct_52"
+   ]
+  },
+  {
+   "n": 1175,
+   "node": "c18.dist",
+   "tiles": [
+    "ct_03"
+   ],
+   "cue": "saññā: apenas percebe"
+  },
+  {
+   "n": 1176,
+   "node": "c18.dist",
+   "tiles": [
+    "ct_03",
+    "ct_52"
+   ]
+  },
+  {
+   "n": 1177,
+   "node": "c18.dist",
+   "tiles": [
+    "ct_03",
+    "ct_52"
+   ]
+  },
+  {
+   "n": 1178,
+   "node": "c18.dist",
+   "tiles": [
+    "ct_03",
+    "ct_52"
+   ]
+  },
+  {
+   "n": 1179,
+   "node": "c18.dist",
+   "tiles": [
+    "ct_52"
+   ],
+   "cue": "paññā: destrói a escuridão da ilusão"
+  },
+  {
+   "n": 1180,
+   "node": "c18.dist",
+   "tiles": [
+    "ct_52"
+   ]
+  },
+  {
+   "n": 1181,
+   "node": "c18.kinds",
+   "cue": "1 · 2 (mundana, supramundana) · 3 (pensamento, ouvir, desenvolvimento)"
+  },
+  {
+   "n": 1182,
+   "node": "c18.kinds",
+   "cue": "1 · 2 (mundana, supramundana) · 3 (pensamento, ouvir, desenvolvimento)"
+  },
+  {
+   "n": 1183,
+   "node": "c18.kinds",
+   "cue": "1 · 2 (mundana, supramundana) · 3 (pensamento, ouvir, desenvolvimento)"
+  },
+  {
+   "n": 1184,
+   "node": "c18.kinds",
+   "cue": "1 · 2 (mundana, supramundana) · 3 (pensamento, ouvir, desenvolvimento)"
+  },
+  {
+   "n": 1185,
+   "node": "c18.kinds",
+   "cue": "1 · 2 (mundana, supramundana) · 3 (pensamento, ouvir, desenvolvimento)"
+  },
+  {
+   "n": 1186,
+   "node": "c18.patisam",
+   "cue": "4 paṭisambhidā"
+  },
+  {
+   "n": 1187,
+   "node": "c18.patisam",
+   "cue": "5 atthā"
+  },
+  {
+   "n": 1188,
+   "node": "c18.patisam",
+   "cue": "5 dhammā"
+  },
+  {
+   "n": 1189,
+   "node": "c18.patisam",
+   "cue": "4 paṭisambhidā"
+  },
+  {
+   "n": 1190,
+   "node": "c18.patisam",
+   "cue": "4 paṭisambhidā"
+  },
+  {
+   "n": 1191,
+   "node": "c18.patisam",
+   "cue": "4 paṭisambhidā"
+  },
+  {
+   "n": 1192,
+   "node": "c18.soil",
+   "cue": "5 visuddhi"
+  },
+  {
+   "n": 1193,
+   "node": "c18.soil",
+   "cue": "5 visuddhi"
+  },
+  {
+   "n": 1194,
+   "node": "c18.soil",
+   "cue": "5 visuddhi"
+  },
+  {
+   "n": 1195,
+   "node": "c18.khandha",
+   "cue": "5 khandha"
+  },
+  {
+   "n": 1196,
+   "node": "c18.rupa",
+   "cue": "passado, futuro, presente · interno, externo"
+  },
+  {
+   "n": 1197,
+   "node": "c18.rupa",
+   "cue": "28"
+  },
+  {
+   "n": 1198,
+   "node": "c18.vedana",
+   "tiles": [
+    "ct_02"
+   ]
+  },
+  {
+   "n": 1199,
+   "node": "c18.sanna",
+   "tiles": [
+    "ct_03"
+   ]
+  },
+  {
+   "n": 1200,
+   "node": "c18.sankhara",
+   "tiles": [
+    "ct_04",
+    "ct_05",
+    "ct_06",
+    "ct_07",
+    "ct_08",
+    "ct_09",
+    "ct_10",
+    "ct_11",
+    "ct_12",
+    "ct_13"
+   ]
+  },
+  {
+   "n": 1201,
+   "node": "c18.vinn"
+  },
+  {
+   "n": 1202,
+   "node": "c18.rupa",
+   "cue": "4 + 24 = 28"
+  },
+  {
+   "n": 1203,
+   "node": "c18.vinn",
+   "cue": "81 cittas mundanos"
+  },
+  {
+   "n": 1204,
+   "node": "c18.nama",
+   "cue": "nāma: 4 · rūpa: 1"
+  },
+  {
+   "n": 1205,
+   "node": "c18.nama",
+   "cue": "nāma: 4 · rūpa: 1"
+  },
+  {
+   "n": 1206,
+   "node": "c18.nama",
+   "cue": "nāma: 4 · rūpa: 1"
+  },
+  {
+   "n": 1207,
+   "node": "c18.nama",
+   "cue": "nāma: 4 · rūpa: 1"
+  },
+  {
+   "n": 1208,
+   "node": "c18.nama",
+   "cue": "nāma: 4 · rūpa: 1"
+  },
+  {
+   "n": 1209,
+   "node": "c18.nama",
+   "cue": "nāma: 4 · rūpa: 1"
+  },
+  {
+   "n": 1210,
+   "node": "c18.convention",
+   "cue": "carro = partes · ser = agregados"
+  },
+  {
+   "n": 1211,
+   "node": "c18.puppet"
+  },
+  {
+   "n": 1212,
+   "node": "c18.puppet"
+  },
+  {
+   "n": 1213,
+   "node": "c18.puppet"
+  },
+  {
+   "n": 1214,
+   "node": "c18.stakes"
+  },
+  {
+   "n": 1215,
+   "node": "c18.stakes"
+  },
+  {
+   "n": 1216,
+   "node": "c18.mutual"
+  },
+  {
+   "n": 1217,
+   "node": "c18.mutual"
+  },
+  {
+   "n": 1218,
+   "node": "c18.mutual"
+  },
+  {
+   "n": 1219,
+   "node": "c18.mutual"
+  },
+  {
+   "n": 1220,
+   "node": "c18.mutual"
+  },
+  {
+   "n": 1221,
+   "node": "c18.blind"
+  },
+  {
+   "n": 1222,
+   "node": "c18.blind"
+  },
+  {
+   "n": 1223,
+   "node": "c18.blind"
+  },
+  {
+   "n": 1224,
+   "node": "c18.purity"
+  },
+  {
+   "n": 1225,
+   "node": "c18.purity"
+  },
+  {
+   "n": 1226,
+   "node": "c18.end"
+  },
+  {
+   "n": 1227,
+   "node": "c19.intro"
+  },
+  {
+   "n": 1228,
+   "node": "c19.intro"
+  },
+  {
+   "n": 1229,
+   "node": "c19.body",
+   "cue": "32 partes"
+  },
+  {
+   "n": 1230,
+   "node": "c19.body",
+   "cue": "32 partes"
+  },
+  {
+   "n": 1231,
+   "node": "c19.body",
+   "cue": "32 partes"
+  },
+  {
+   "n": 1232,
+   "node": "c19.causes",
+   "cue": "avijjā · taṇhā · upādāna · kamma = 4 + āhāra"
+  },
+  {
+   "n": 1233,
+   "node": "c19.roles"
+  },
+  {
+   "n": 1234,
+   "node": "c19.roles"
+  },
+  {
+   "n": 1235,
+   "node": "c19.roles"
+  },
+  {
+   "n": 1236,
+   "node": "c19.visual",
+   "cue": "olho + forma + luz → consciência"
+  },
+  {
+   "n": 1237,
+   "node": "c19.visual",
+   "cue": "olho + forma + luz → consciência"
+  },
+  {
+   "n": 1238,
+   "node": "c19.three",
+   "cue": "passado · presente · futuro"
+  },
+  {
+   "n": 1239,
+   "node": "c19.three",
+   "cue": "passado · presente · futuro"
+  },
+  {
+   "n": 1240,
+   "node": "c19.doubts",
+   "cue": "5 + 5"
+  },
+  {
+   "n": 1241,
+   "node": "c19.doubts",
+   "cue": "6 (presente) → total 16"
+  },
+  {
+   "n": 1242,
+   "node": "c19.kamma",
+   "cue": "vidas: esta, próxima, subsequentes, ineficaz"
+  },
+  {
+   "n": 1243,
+   "node": "c19.kamma",
+   "cue": "4 por tempo"
+  },
+  {
+   "n": 1244,
+   "node": "c19.kamma",
+   "cue": "4 por peso"
+  },
+  {
+   "n": 1245,
+   "node": "c19.kamma",
+   "cue": "4 por função"
+  },
+  {
+   "n": 1246,
+   "node": "c19.noagent"
+  },
+  {
+   "n": 1247,
+   "node": "c19.noagent"
+  },
+  {
+   "n": 1248,
+   "node": "c19.noagent"
+  },
+  {
+   "n": 1249,
+   "node": "c19.seeds"
+  },
+  {
+   "n": 1250,
+   "node": "c19.seeds"
+  },
+  {
+   "n": 1251,
+   "node": "c19.views",
+   "cue": "62"
+  },
+  {
+   "n": 1252,
+   "node": "c19.views"
+  },
+  {
+   "n": 1253,
+   "node": "c19.views"
+  },
+  {
+   "n": 1254,
+   "node": "c19.fire"
+  },
+  {
+   "n": 1255,
+   "node": "c19.fire"
+  },
+  {
+   "n": 1256,
+   "node": "c19.fire"
+  },
+  {
+   "n": 1257,
+   "node": "c19.fire"
+  },
+  {
+   "n": 1258,
+   "node": "c19.emptiness"
+  },
+  {
+   "n": 1259,
+   "node": "c19.end"
+  },
+  {
+   "n": 1260,
+   "node": "c19.end"
+  },
+  {
+   "n": 1261,
+   "node": "c19.end"
+  },
+  {
+   "n": 1262,
+   "node": "c19.end"
+  },
+  {
+   "n": 1263,
+   "node": "c20.intro"
+  },
+  {
+   "n": 1264,
+   "node": "c20.udaya",
+   "cue": "udaya · vaya"
+  },
+  {
+   "n": 1265,
+   "node": "c20.intro"
+  },
+  {
+   "n": 1266,
+   "node": "c20.nothing"
+  },
+  {
+   "n": 1267,
+   "node": "c20.nothing"
+  },
+  {
+   "n": 1268,
+   "node": "c20.nothing"
+  },
+  {
+   "n": 1269,
+   "node": "c20.nothing"
+  },
+  {
+   "n": 1270,
+   "node": "c20.fifty",
+   "cue": "5 × 10 = 50"
+  },
+  {
+   "n": 1271,
+   "node": "c20.fifty",
+   "cue": "5 × 10 = 50"
+  },
+  {
+   "n": 1272,
+   "node": "c20.fifty",
+   "cue": "ocorrência e cessação de cada agregado"
+  },
+  {
+   "n": 1273,
+   "node": "c20.fifty",
+   "cue": "ocorrência e cessação de cada agregado"
+  },
+  {
+   "n": 1274,
+   "node": "c20.similes",
+   "cue": "4 símiles"
+  },
+  {
+   "n": 1275,
+   "node": "c20.similes",
+   "cue": "4 símiles"
+  },
+  {
+   "n": 1276,
+   "node": "c20.first"
+  },
+  {
+   "n": 1277,
+   "node": "c20.first"
+  },
+  {
+   "n": 1278,
+   "node": "c20.upakkilesa",
+   "cue": "10"
+  },
+  {
+   "n": 1279,
+   "node": "c20.upakkilesa",
+   "cue": "brilho · pīti · passaddhi · ñāṇa · saddhā · sati · sukha · upekkhā · viriya · nikanti = 10"
+  },
+  {
+   "n": 1280,
+   "node": "c20.upakkilesa",
+   "cue": "só para quem pratica corretamente"
+  },
+  {
+   "n": 1281,
+   "node": "c20.upakkilesa",
+   "cue": "só para quem pratica corretamente"
+  },
+  {
+   "n": 1282,
+   "node": "c20.obhasa"
+  },
+  {
+   "n": 1283,
+   "node": "c20.obhasa"
+  },
+  {
+   "n": 1284,
+   "node": "c20.obhasa"
+  },
+  {
+   "n": 1285,
+   "node": "c20.piti",
+   "cue": "5 tipos de pīti"
+  },
+  {
+   "n": 1286,
+   "node": "c20.passaddhi",
+   "cue": "kāya + citta"
+  },
+  {
+   "n": 1287,
+   "node": "c20.passaddhi",
+   "cue": "kāya + citta"
+  },
+  {
+   "n": 1288,
+   "node": "c20.bliss"
+  },
+  {
+   "n": 1289,
+   "node": "c20.bliss"
+  },
+  {
+   "n": 1290,
+   "node": "c20.bliss"
+  },
+  {
+   "n": 1291,
+   "node": "c20.path",
+   "cue": "caminho = conhecimento de visão profunda"
+  },
+  {
+   "n": 1292,
+   "node": "c20.path",
+   "cue": "caminho = conhecimento de visão profunda"
+  },
+  {
+   "n": 1293,
+   "node": "c20.path",
+   "cue": "caminho = conhecimento de visão profunda"
+  },
+  {
+   "n": 1294,
+   "node": "c20.path",
+   "cue": "caminho = conhecimento de visão profunda"
+  },
+  {
+   "n": 1295,
+   "node": "c20.path",
+   "cue": "caminho = conhecimento de visão profunda"
+  },
+  {
+   "n": 1296,
+   "node": "c20.path",
+   "cue": "caminho = conhecimento de visão profunda"
+  },
+  {
+   "n": 1297,
+   "node": "c20.path",
+   "cue": "caminho = conhecimento de visão profunda"
   }
  ]
 }

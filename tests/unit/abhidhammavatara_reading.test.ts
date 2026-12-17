@@ -38,13 +38,13 @@ const verse = (n: number): VerseItem => BANK.find((v) => v.n === n)!;
 const NOW = new Date(2026, 0, 10, 12, 0, 0).getTime();
 
 describe("study aid data files", () => {
-  it("hang every verse of chapters 1–16 on exactly one node of its own chapter", () => {
-    const want = BANK.filter((v) => v.chapter >= 1 && v.chapter <= 16).map((v) => v.n);
+  it("hang every verse of chapters 1–20 on exactly one node of its own chapter", () => {
+    const want = BANK.filter((v) => v.chapter >= 1 && v.chapter <= 20).map((v) => v.n);
     expect([...SK.verses.keys()].sort((a, b) => a - b)).toEqual(want);
     for (const n of want) {
       expect(SK.verses.get(n)!.node.split(".")[0]).toBe(`c${verse(n).chapter}`);
     }
-    expect([...SK.roots.keys()].sort((a, b) => a - b)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]);
+    expect([...SK.roots.keys()].sort((a, b) => a - b)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]);
   });
 
   it("only name Synthesis tiles that exist, and a verse's tiles sit in its group where it has one", () => {
@@ -59,9 +59,9 @@ describe("study aid data files", () => {
     }
   });
 
-  it("give every word of chapters 1–16 a meaning", () => {
+  it("give every word of chapters 1–20 a meaning", () => {
     const missing: string[] = [];
-    for (const v of BANK.filter((x) => x.chapter >= 1 && x.chapter <= 16)) {
+    for (const v of BANK.filter((x) => x.chapter >= 1 && x.chapter <= 20)) {
       for (const line of v.lines) {
         for (const tok of tokenizeLine(line)) if (tok.word && !glossOf(WORDS, tok.text)) missing.push(`${v.n}:${tok.text}`);
       }
@@ -160,7 +160,7 @@ describe("reading view pieces", () => {
     div.innerHTML = structureHtml(verse(29), SK, "pt", false);
     expect(div.querySelector(".av-rd-cue")).toBeNull();
     expect(div.querySelector(".av-rd-tiles")).toBeNull();
-    expect(structureHtml(verse(1200), SK, "pt", true)).toBe("");
+    expect(structureHtml(verse(1300), SK, "pt", true)).toBe("");
     expect(structureHtml(verse(101), null, "pt", true)).toBe("");
   });
 
@@ -169,7 +169,7 @@ describe("reading view pieces", () => {
     div.innerHTML = chapterTreeHtml(SK, 3, "es", (n) => n === 101);
     expect(div.querySelectorAll("[data-rd-goto]")).toHaveLength(38);
     expect(div.querySelector('[data-rd-goto="101"]')!.classList.contains("is-ok")).toBe(true);
-    expect(chapterTreeHtml(SK, 17, "pt", () => false)).toContain(readingCopy("pt").noTree);
+    expect(chapterTreeHtml(SK, 21, "pt", () => false)).toContain(readingCopy("pt").noTree);
     div.innerHTML = chapterTreeHtml(SK, 5, "pt", () => false);
     expect(div.querySelectorAll("[data-rd-goto]")).toHaveLength(109);
     expect(chapterTreeHtml(null, 3, "en", () => false)).toContain(readingCopy("en").noTree);
@@ -348,7 +348,7 @@ describe("Anki cards · stronger cues", () => {
     expect(host.querySelector(".pali-word.is-open")).toBeNull();
     host.querySelector<HTMLElement>("[data-anki-reveal]")!.click();
     expect(host.querySelector("[data-anki-aids]")).toBeNull();
-    host = open({ words: WORDS, skeleton: null }, 17);
+    host = open({ words: WORDS, skeleton: null }, 21);
     expect(host.querySelector("[data-anki-structure]")).toBeNull();
     host.querySelector<HTMLElement>("[data-anki-reveal]")!.click();
     expect(host.querySelector("[data-anki-aids] .av-rd-structure")).toBeNull();
