@@ -169,7 +169,7 @@ describe("reading view pieces", () => {
     div.innerHTML = chapterTreeHtml(SK, 3, "es", (n) => n === 101);
     expect(div.querySelectorAll("[data-rd-goto]")).toHaveLength(38);
     expect(div.querySelector('[data-rd-goto="101"]')!.classList.contains("is-ok")).toBe(true);
-    expect(chapterTreeHtml(SK, 9, "pt", () => false)).toContain(readingCopy("pt").noTree);
+    expect(chapterTreeHtml(SK, 14, "pt", () => false)).toContain(readingCopy("pt").noTree);
     div.innerHTML = chapterTreeHtml(SK, 5, "pt", () => false);
     expect(div.querySelectorAll("[data-rd-goto]")).toHaveLength(109);
     expect(chapterTreeHtml(null, 3, "en", () => false)).toContain(readingCopy("en").noTree);
