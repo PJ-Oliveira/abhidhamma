@@ -1,6 +1,7 @@
-import { localDayString } from "./study-engine.js?v=5666c1ce";
-import { allTetradItems, applyTetradOutcome, buildTetradSession, countTetradMastered, evaluateTetradChoose, evaluateTetradType, tetradChoices, tetradKey, tetradKeyForText, tetradModeFor, tetradTile, TETRAD_CHOOSE_LEVEL, TETRAD_LABELS, TETRAD_TYPE_LEVEL, } from "./tetrad-engine.js?v=5666c1ce";
-import { CHECKPOINTS, buildCheckpointSession, checkpointReadiness, meanSeconds, recordCheckpointResult, recordMetrics, sureErrorRate, buildBossSession, buildDailySession, buildExercise, chapterStatus, evaluateCloze2, clozeConfusionTarget, evaluateMeaning, evaluateTypedExercise, isBossUnlocked, isDue, masteredCount, playerLevel, recordBossResult, recordVerseAnswer, typedConfusionTarget, verseWords, wordsOf, } from "./verse-quest-engine.js?v=5666c1ce";
+import { localDayString } from "./study-engine.js?v=700cdbfd";
+import { allTetradItems, applyTetradOutcome, buildTetradSession, countTetradMastered, evaluateTetradChoose, evaluateTetradType, tetradChoices, tetradKey, tetradKeyForText, tetradModeFor, tetradTile, TETRAD_CHOOSE_LEVEL, TETRAD_LABELS, TETRAD_TYPE_LEVEL, } from "./tetrad-engine.js?v=700cdbfd";
+import { CHECKPOINTS, buildCheckpointSession, checkpointReadiness, meanSeconds, recordCheckpointResult, recordMetrics, sureErrorRate, buildBossSession, buildDailySession, buildExercise, chapterStatus, evaluateCloze2, clozeConfusionTarget, evaluateMeaning, evaluateTypedExercise, isBossUnlocked, isDue, masteredCount, playerLevel, recordBossResult, recordVerseAnswer, typedConfusionTarget, verseWords, wordsOf, } from "./verse-quest-engine.js?v=700cdbfd";
+import { chapterTreeHtml, interlinearHtml, loadInterlinearPref, readingCopy, structureHtml, verseCardHtml, wireReading, } from "./reading-view.js?v=700cdbfd";
 const BADGE_EMOJI = {
     first_verse: "🌱", mastered_10: "📿", mastered_100: "📚", mastered_500: "🏛️", mastered_all: "👑",
     streak_7: "🔥", streak_30: "🌋", streak_100: "☀️", combo_10: "⚡", boss_first: "🛡️", boss_all: "🏆",
@@ -190,6 +191,8 @@ export class AvataraVerseQuestView {
     callbacks;
     host;
     now;
+    aids = { words: null, skeleton: null };
+    readChapter = 1;
     nowMs() {
         return this.now ?? Date.now();
     }
@@ -201,6 +204,8 @@ export class AvataraVerseQuestView {
         this.callbacks = callbacks;
         this.labels = options.chapterLabels;
         this.now = options.now;
+        if (options.aids)
+            this.aids = options.aids;
         if (!options.bank) {
             container.innerHTML = `<div class="av-vq"><h2>${esc(c.title)}</h2><p class="av-vq-msg" role="status">${esc(options.loadFailed ? c.failed : c.loading)}</p></div>`;
             return;
@@ -220,8 +225,17 @@ export class AvataraVerseQuestView {
     verseOf(n) {
         return this.bank.find((v) => v.n === n);
     }
+    setAids(aids) {
+        this.aids = aids;
+        if (!this.host || this.bank.length === 0)
+            return;
+        if (this.phase === "read")
+            this.drawRead(true);
+    }
     draw() {
-        if (this.phase === "home")
+        if (this.phase === "read")
+            this.drawRead(true);
+        else if (this.phase === "home")
             this.drawHome();
         else if (this.phase === "play")
             this.drawPlay();
@@ -257,6 +271,7 @@ export class AvataraVerseQuestView {
             <span class="av-vq-chmeta">${s.mastered}/${s.total} ${esc(c.mastered.toLowerCase())}</span>
             <span class="av-vq-bar" aria-hidden="true"><span style="width:${pct}%"></span></span>
             <span class="av-vq-chactions">
+              <button type="button" class="av-btn av-btn-ghost" data-vq-read="${ch}">📖 ${esc(readingCopy(this.lang).read)}</button>
               <button type="button" class="av-btn av-btn-ghost" data-vq-train="${ch}">${esc(c.train)}</button>
               <button type="button" class="av-btn av-btn-ghost" data-vq-boss="${ch}"${unlocked ? "" : " disabled"} title="${esc(unlocked ? c.boss : c.bossLocked)}">${won ? "🏆 " : "🛡️ "}${esc(c.boss)}</button>
             </span>
@@ -308,6 +323,13 @@ export class AvataraVerseQuestView {
                     return;
                 this.checkpoint = cp;
                 this.startSession(items, null);
+            });
+        });
+        this.host.querySelectorAll("[data-vq-read]").forEach((btn) => {
+            btn.addEventListener("click", () => {
+                this.readChapter = Number(btn.dataset.vqRead);
+                this.phase = "read";
+                this.drawRead(false);
             });
         });
         this.host.querySelectorAll("[data-vq-train]").forEach((btn) => {
@@ -584,7 +606,65 @@ export class AvataraVerseQuestView {
         <p class="av-vq-answer"><em>${esc(c.answerWas)} (${esc(c.verse)} ${verse.n}):</em></p>
         <div class="av-vq-verse is-answer">${this.pali(verse)}</div>
         <p class="av-vq-meaning"><em>${esc(c.meaning)}:</em> ${esc(verse.tr[this.lang])}</p>
+        ${this.afterAnswerAidsHtml(verse)}
       </div>`;
+    }
+    afterAnswerAidsHtml(verse) {
+        if (!this.aids.words && !this.aids.skeleton)
+            return "";
+        const r = readingCopy(this.lang);
+        return `
+      <details class="av-rd-after" data-vq-aids>
+        <summary>${esc(r.afterTitle)}</summary>
+        <div class="av-rd-root is-interlinear">
+          <div class="av-rd-verse">${interlinearHtml(verse, this.aids.words, this.lang)}</div>
+          ${structureHtml(verse, this.aids.skeleton, this.lang, false)}
+        </div>
+      </details>`;
+    }
+    drawRead(keepScroll) {
+        const r = readingCopy(this.lang);
+        const c = COPY[this.lang];
+        const ch = this.readChapter;
+        const verses = this.bank.filter((v) => v.chapter === ch);
+        const understood = (n) => (this.progress.verses[String(n)]?.level ?? 0) >= 1;
+        const interlinear = loadInterlinearPref();
+        const scrolled = [];
+        if (keepScroll) {
+            for (let el = this.host; el; el = el.parentElement) {
+                if (el.scrollTop > 0)
+                    scrolled.push([el, el.scrollTop]);
+            }
+        }
+        const cards = verses.map((v) => verseCardHtml(v, this.aids, this.lang, understood(v.n), false)).join("");
+        this.host.innerHTML = `
+      <div class="av-vq av-rd-root${interlinear ? " is-interlinear" : ""}" data-vq-reading="${ch}">
+        <header class="av-vq-head">
+          <h2>${esc(r.readTitle(this.chapterName(ch)))}</h2>
+          <p class="av-vq-help">${esc(r.readHelp)}</p>
+          <div class="av-rd-toolbar">
+            <button type="button" class="av-btn av-btn-ghost" data-vq-back>← ${esc(c.back)}</button>
+            <button type="button" class="av-btn av-btn-ghost" data-rd-interlinear aria-pressed="${interlinear}">${esc(r.interlinear)}</button>
+            <button type="button" class="av-btn av-btn-ghost" data-rd-alltr aria-pressed="false">${esc(r.translations)}</button>
+          </div>
+          ${this.aids.words || this.aids.skeleton ? "" : `<p class="av-vq-msg" role="status">${esc(r.loadingAids)}</p>`}
+        </header>
+        ${chapterTreeHtml(this.aids.skeleton, ch, this.lang, understood)}
+        <div class="av-rd-list">${cards}</div>
+        <div class="av-vq-actions"><button type="button" class="av-btn av-btn-primary" data-vq-read-train="${ch}">${esc(c.train)}</button></div>
+      </div>`;
+        const root = this.host.querySelector(".av-rd-root");
+        wireReading(root);
+        this.host.querySelector("[data-vq-back]")?.addEventListener("click", () => {
+            this.phase = "home";
+            this.drawHome();
+        });
+        this.host.querySelector("[data-vq-read-train]")?.addEventListener("click", () => {
+            const s = buildDailySession(this.bank, this.progress, this.nowMs(), { size: 20, chapter: ch, newLimit: 20 });
+            this.startSession(s, null);
+        });
+        for (const [el, top] of scrolled)
+            el.scrollTop = top;
     }
     drawPlay() {
         const c = COPY[this.lang];
