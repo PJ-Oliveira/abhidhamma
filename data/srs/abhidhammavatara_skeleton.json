@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "work": "abhidhammavatara",
- "status": "chapters 1-12 hand-curated",
+ "status": "chapters 1-16 hand-curated",
  "nodes": [
   {
    "id": "c1",
@@ -1730,6 +1730,463 @@
     "pt": "Realidade última e conceito",
     "en": "Ultimate reality and concept",
     "es": "Realidad última y concepto"
+   }
+  },
+  {
+   "id": "c13",
+   "parent": null,
+   "pali": "Sammuti · paramattha",
+   "label": {
+    "pt": "A pessoa como convenção",
+    "en": "The person as convention",
+    "es": "La persona como convención"
+   }
+  },
+  {
+   "id": "c13.vohara",
+   "parent": "c13",
+   "pali": "Puggalavohāra",
+   "label": {
+    "pt": "Falas convencionais sobre 'pessoa'",
+    "en": "Conventional talk of a 'person'",
+    "es": "Hablas convencionales sobre 'persona'"
+   }
+  },
+  {
+   "id": "c13.ratha",
+   "parent": "c13",
+   "pali": "Ratha-upamā",
+   "label": {
+    "pt": "Só agregados: o símile da carroça",
+    "en": "Only aggregates: the chariot simile",
+    "es": "Solo agregados: el símil del carro"
+   }
+  },
+  {
+   "id": "c13.end",
+   "parent": "c13",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão do capítulo",
+    "en": "Chapter conclusion",
+    "es": "Conclusión del capítulo"
+   }
+  },
+  {
+   "id": "c14",
+   "parent": null,
+   "pali": "Rūpāvacarabhāvanā",
+   "label": {
+    "pt": "Do preparo ao quarto jhāna",
+    "en": "From preparation to the fourth jhāna",
+    "es": "De la preparación al cuarto jhāna"
+   }
+  },
+  {
+   "id": "c14.intro",
+   "parent": "c14",
+   "pali": "Uddesa",
+   "label": {
+    "pt": "Apresentação",
+    "en": "Introduction",
+    "es": "Presentación"
+   }
+  },
+  {
+   "id": "c14.sila",
+   "parent": "c14",
+   "pali": "Sīlavisuddhi",
+   "label": {
+    "pt": "Primeiro, a virtude purificada",
+    "en": "First, purified virtue",
+    "es": "Primero, la virtud purificada"
+   }
+  },
+  {
+   "id": "c14.palibodha",
+   "parent": "c14",
+   "pali": "Dasa palibodhā",
+   "label": {
+    "pt": "Os dez impedimentos",
+    "en": "The ten impediments",
+    "es": "Los diez impedimentos"
+   }
+  },
+  {
+   "id": "c14.mitta",
+   "parent": "c14",
+   "pali": "Kalyāṇamitta",
+   "label": {
+    "pt": "O bom amigo que dá o tema",
+    "en": "The good friend who gives the subject",
+    "es": "El buen amigo que da el tema"
+   }
+  },
+  {
+   "id": "c14.carita",
+   "parent": "c14",
+   "pali": "Cha caritā",
+   "label": {
+    "pt": "Os seis temperamentos e o tema adequado",
+    "en": "The six temperaments and the fitting subject",
+    "es": "Los seis temperamentos y el tema adecuado"
+   }
+  },
+  {
+   "id": "c14.kamma",
+   "parent": "c14",
+   "pali": "Cattālīsa kammaṭṭhānāni",
+   "label": {
+    "pt": "Os 40 temas de meditação",
+    "en": "The 40 meditation subjects",
+    "es": "Los 40 temas de meditación"
+   }
+  },
+  {
+   "id": "c14.kasina",
+   "parent": "c14",
+   "pali": "Pathavīkasiṇa",
+   "label": {
+    "pt": "Lugar, preparo e o kasiṇa de terra",
+    "en": "Place, preparation and the earth kasiṇa",
+    "es": "Lugar, preparación y el kasiṇa de tierra"
+   }
+  },
+  {
+   "id": "c14.uggaha",
+   "parent": "c14",
+   "pali": "Uggahanimitta",
+   "label": {
+    "pt": "O sinal de aprendizagem",
+    "en": "The learning sign",
+    "es": "El signo de aprendizaje"
+   }
+  },
+  {
+   "id": "c14.patibhaga",
+   "parent": "c14",
+   "pali": "Paṭibhāganimitta · upacāra",
+   "label": {
+    "pt": "O sinal de contrapartida e o acesso",
+    "en": "The counterpart sign and access",
+    "es": "El signo de contrapartida y el acceso"
+   },
+   "tiles": [
+    "ct_18",
+    "ct_21",
+    "ct_25",
+    "ct_26",
+    "ct_17",
+    "ct_24",
+    "ct_27"
+   ]
+  },
+  {
+   "id": "c14.rakkha",
+   "parent": "c14",
+   "pali": "Nimittarakkhā",
+   "label": {
+    "pt": "Proteger o sinal",
+    "en": "Guarding the sign",
+    "es": "Proteger el signo"
+   }
+  },
+  {
+   "id": "c14.appana",
+   "parent": "c14",
+   "pali": "Appanāvīthi",
+   "label": {
+    "pt": "A absorção no processo cognitivo",
+    "en": "Absorption in the cognitive process",
+    "es": "La absorción en el proceso cognitivo"
+   }
+  },
+  {
+   "id": "c14.jh1",
+   "parent": "c14",
+   "pali": "Paṭhamajjhāna",
+   "label": {
+    "pt": "O primeiro jhāna: 5 fatores contra 5 impedimentos",
+    "en": "First jhāna: 5 factors against 5 hindrances",
+    "es": "Primer jhāna: 5 factores contra 5 impedimentos"
+   },
+   "tiles": [
+    "ct_08",
+    "ct_09",
+    "ct_12",
+    "ct_02",
+    "ct_05",
+    "ct_18",
+    "ct_21",
+    "ct_25",
+    "ct_26",
+    "ct_17",
+    "ct_24",
+    "ct_27"
+   ]
+  },
+  {
+   "id": "c14.jh2",
+   "parent": "c14",
+   "pali": "Dutiyajjhāna",
+   "label": {
+    "pt": "O segundo jhāna",
+    "en": "The second jhāna",
+    "es": "El segundo jhāna"
+   },
+   "tiles": [
+    "ct_08",
+    "ct_09",
+    "ct_12",
+    "ct_02",
+    "ct_05"
+   ]
+  },
+  {
+   "id": "c14.jh3",
+   "parent": "c14",
+   "pali": "Tatiyajjhāna",
+   "label": {
+    "pt": "O terceiro jhāna",
+    "en": "The third jhāna",
+    "es": "El tercer jhāna"
+   },
+   "tiles": [
+    "ct_08",
+    "ct_09",
+    "ct_12",
+    "ct_02",
+    "ct_05"
+   ]
+  },
+  {
+   "id": "c14.jh4",
+   "parent": "c14",
+   "pali": "Catutthajjhāna",
+   "label": {
+    "pt": "O quarto jhāna",
+    "en": "The fourth jhāna",
+    "es": "El cuarto jhāna"
+   },
+   "tiles": [
+    "ct_08",
+    "ct_09",
+    "ct_12",
+    "ct_02",
+    "ct_05"
+   ]
+  },
+  {
+   "id": "c14.five",
+   "parent": "c14",
+   "pali": "Pañcakanaya",
+   "label": {
+    "pt": "O método quíntuplo",
+    "en": "The fivefold method",
+    "es": "El método quíntuple"
+   }
+  },
+  {
+   "id": "c14.end",
+   "parent": "c14",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão do capítulo",
+    "en": "Chapter conclusion",
+    "es": "Conclusión del capítulo"
+   }
+  },
+  {
+   "id": "c15",
+   "parent": null,
+   "pali": "Arūpāvacarabhāvanā",
+   "label": {
+    "pt": "Os quatro imateriais",
+    "en": "The four immaterial attainments",
+    "es": "Los cuatro inmateriales"
+   }
+  },
+  {
+   "id": "c15.intro",
+   "parent": "c15",
+   "pali": "Uddesa",
+   "label": {
+    "pt": "Apresentação",
+    "en": "Introduction",
+    "es": "Presentación"
+   }
+  },
+  {
+   "id": "c15.why",
+   "parent": "c15",
+   "pali": "Rūpe ādīnava",
+   "label": {
+    "pt": "Por que deixar a matéria",
+    "en": "Why leave matter behind",
+    "es": "Por qué dejar la materia"
+   }
+  },
+  {
+   "id": "c15.a1",
+   "parent": "c15",
+   "pali": "Ākāsānañcāyatana",
+   "label": {
+    "pt": "Espaço infinito",
+    "en": "Infinite space",
+    "es": "Espacio infinito"
+   }
+  },
+  {
+   "id": "c15.a2",
+   "parent": "c15",
+   "pali": "Viññāṇañcāyatana",
+   "label": {
+    "pt": "Consciência infinita",
+    "en": "Infinite consciousness",
+    "es": "Conciencia infinita"
+   }
+  },
+  {
+   "id": "c15.a3",
+   "parent": "c15",
+   "pali": "Ākiñcaññāyatana",
+   "label": {
+    "pt": "Nada",
+    "en": "Nothingness",
+    "es": "Nada"
+   }
+  },
+  {
+   "id": "c15.a4",
+   "parent": "c15",
+   "pali": "Nevasaññānāsaññāyatana",
+   "label": {
+    "pt": "Nem-saññā-nem-não-saññā",
+    "en": "Neither-saññā-nor-non-saññā",
+    "es": "Ni-saññā-ni-no-saññā"
+   },
+   "tiles": [
+    "ct_03"
+   ]
+  },
+  {
+   "id": "c15.sum",
+   "parent": "c15",
+   "pali": "Ārammaṇātikkama",
+   "label": {
+    "pt": "Superação do objeto, não dos fatores",
+    "en": "Surmounting the object, not the factors",
+    "es": "Superación del objeto, no de los factores"
+   }
+  },
+  {
+   "id": "c15.end",
+   "parent": "c15",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão do capítulo",
+    "en": "Chapter conclusion",
+    "es": "Conclusión del capítulo"
+   }
+  },
+  {
+   "id": "c16",
+   "parent": null,
+   "pali": "Abhiññāniddesa",
+   "label": {
+    "pt": "Os cinco conhecimentos diretos",
+    "en": "The five direct knowledges",
+    "es": "Los cinco conocimientos directos"
+   }
+  },
+  {
+   "id": "c16.intro",
+   "parent": "c16",
+   "pali": "Uddesa",
+   "label": {
+    "pt": "Apresentação",
+    "en": "Introduction",
+    "es": "Presentación"
+   }
+  },
+  {
+   "id": "c16.list",
+   "parent": "c16",
+   "pali": "Pañca abhiññā",
+   "label": {
+    "pt": "As cinco abhiññās",
+    "en": "The five abhiññās",
+    "es": "Las cinco abhiññās"
+   }
+  },
+  {
+   "id": "c16.prep",
+   "parent": "c16",
+   "pali": "Cittadamana",
+   "label": {
+    "pt": "Domar o citta: 14 modos e 8 fatores",
+    "en": "Taming the citta: 14 modes and 8 factors",
+    "es": "Domar el citta: 14 modos y 8 factores"
+   }
+  },
+  {
+   "id": "c16.iddhi",
+   "parent": "c16",
+   "pali": "Iddhividha",
+   "label": {
+    "pt": "Os poderes supranormais",
+    "en": "Supernormal powers",
+    "es": "Los poderes supranormales"
+   }
+  },
+  {
+   "id": "c16.sota",
+   "parent": "c16",
+   "pali": "Dibbasota",
+   "label": {
+    "pt": "O ouvido divino",
+    "en": "The divine ear",
+    "es": "El oído divino"
+   }
+  },
+  {
+   "id": "c16.ceto",
+   "parent": "c16",
+   "pali": "Cetopariyañāṇa",
+   "label": {
+    "pt": "Conhecer o citta alheio",
+    "en": "Knowing others' citta",
+    "es": "Conocer el citta ajeno"
+   }
+  },
+  {
+   "id": "c16.pubbe",
+   "parent": "c16",
+   "pali": "Pubbenivāsānussati",
+   "label": {
+    "pt": "Recordar vidas passadas",
+    "en": "Recollecting past lives",
+    "es": "Recordar vidas pasadas"
+   }
+  },
+  {
+   "id": "c16.dibba",
+   "parent": "c16",
+   "pali": "Dibbacakkhu",
+   "label": {
+    "pt": "O olho divino",
+    "en": "The divine eye",
+    "es": "El ojo divino"
+   }
+  },
+  {
+   "id": "c16.end",
+   "parent": "c16",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão do capítulo",
+    "en": "Chapter conclusion",
+    "es": "Conclusión del capítulo"
    }
   }
  ],
@@ -5683,6 +6140,1464 @@
    "n": 778,
    "node": "c12",
    "cue": "paramattha + paññatti = 2"
+  },
+  {
+   "n": 779,
+   "node": "c13.vohara"
+  },
+  {
+   "n": 780,
+   "node": "c13.vohara"
+  },
+  {
+   "n": 781,
+   "node": "c13.vohara"
+  },
+  {
+   "n": 782,
+   "node": "c13.vohara"
+  },
+  {
+   "n": 783,
+   "node": "c13.vohara"
+  },
+  {
+   "n": 784,
+   "node": "c13.vohara"
+  },
+  {
+   "n": 785,
+   "node": "c13.ratha"
+  },
+  {
+   "n": 786,
+   "node": "c13.ratha",
+   "cue": "aṅga → ratha · khandha → satta"
+  },
+  {
+   "n": 787,
+   "node": "c13.end"
+  },
+  {
+   "n": 788,
+   "node": "c13.end"
+  },
+  {
+   "n": 789,
+   "node": "c14.intro"
+  },
+  {
+   "n": 790,
+   "node": "c14.sila"
+  },
+  {
+   "n": 791,
+   "node": "c14.sila"
+  },
+  {
+   "n": 792,
+   "node": "c14.sila",
+   "cue": "cāritta + vāritta = 2"
+  },
+  {
+   "n": 793,
+   "node": "c14.sila"
+  },
+  {
+   "n": 794,
+   "node": "c14.sila"
+  },
+  {
+   "n": 795,
+   "node": "c14.sila"
+  },
+  {
+   "n": 796,
+   "node": "c14.sila"
+  },
+  {
+   "n": 797,
+   "node": "c14.sila"
+  },
+  {
+   "n": 798,
+   "node": "c14.palibodha"
+  },
+  {
+   "n": 799,
+   "node": "c14.palibodha",
+   "cue": "āvāsa · kula · lābha · gaṇa · kamma · addhāna · ñāti · ābādha · gantha · iddhi = 10"
+  },
+  {
+   "n": 800,
+   "node": "c14.palibodha"
+  },
+  {
+   "n": 801,
+   "node": "c14.mitta"
+  },
+  {
+   "n": 802,
+   "node": "c14.mitta"
+  },
+  {
+   "n": 803,
+   "node": "c14.mitta"
+  },
+  {
+   "n": 804,
+   "node": "c14.carita",
+   "cue": "rāga · dosa · moha · saddhā · buddhi · vitakka = 6"
+  },
+  {
+   "n": 805,
+   "node": "c14.carita",
+   "cue": "64"
+  },
+  {
+   "n": 806,
+   "node": "c14.carita",
+   "cue": "rāga → 10 + 1 = 11"
+  },
+  {
+   "n": 807,
+   "node": "c14.carita",
+   "cue": "dosa → 4 + 4 = 8"
+  },
+  {
+   "n": 808,
+   "node": "c14.carita",
+   "cue": "moha, vitakka → ānāpāna"
+  },
+  {
+   "n": 809,
+   "node": "c14.carita"
+  },
+  {
+   "n": 810,
+   "node": "c14.carita",
+   "cue": "saddhā → 6 · buddhi → 4"
+  },
+  {
+   "n": 811,
+   "node": "c14.carita"
+  },
+  {
+   "n": 812,
+   "node": "c14.carita"
+  },
+  {
+   "n": 813,
+   "node": "c14.kamma"
+  },
+  {
+   "n": 814,
+   "node": "c14.kamma",
+   "cue": "10 + 10 + 10 + 4 + 4 + 1 + 1 = 40"
+  },
+  {
+   "n": 815,
+   "node": "c14.kamma"
+  },
+  {
+   "n": 816,
+   "node": "c14.kamma",
+   "cue": "13 upacāra + 27 appanā = 40"
+  },
+  {
+   "n": 817,
+   "node": "c14.kamma",
+   "cue": "10 + 1 → 4 jhāna"
+  },
+  {
+   "n": 818,
+   "node": "c14.kamma",
+   "cue": "10 + 1 = 11 → 1 jhāna"
+  },
+  {
+   "n": 819,
+   "node": "c14.kamma",
+   "cue": "3 → 3 jhāna · 1 + 4 → 4 jhāna"
+  },
+  {
+   "n": 820,
+   "node": "c14.kamma",
+   "cue": "ārammaṇa · aṅga"
+  },
+  {
+   "n": 821,
+   "node": "c14.kamma",
+   "cue": "10 kasiṇa"
+  },
+  {
+   "n": 822,
+   "node": "c14.kamma"
+  },
+  {
+   "n": 823,
+   "node": "c14.kamma",
+   "cue": "10 + 10 + 1 + 1 = 22"
+  },
+  {
+   "n": 824,
+   "node": "c14.kamma",
+   "cue": "10 + 1 + 1 = 12"
+  },
+  {
+   "n": 825,
+   "node": "c14.kamma",
+   "cue": "12 + 1 = 13"
+  },
+  {
+   "n": 826,
+   "node": "c14.kamma"
+  },
+  {
+   "n": 827,
+   "node": "c14.kamma",
+   "cue": "9 + 10 = 19"
+  },
+  {
+   "n": 828,
+   "node": "c14.kamma"
+  },
+  {
+   "n": 829,
+   "node": "c14.kamma"
+  },
+  {
+   "n": 830,
+   "node": "c14.kamma"
+  },
+  {
+   "n": 831,
+   "node": "c14.kamma",
+   "cue": "5 + 35 = 40"
+  },
+  {
+   "n": 832,
+   "node": "c14.kamma",
+   "cue": "10 − 1 = 9"
+  },
+  {
+   "n": 833,
+   "node": "c14.kamma"
+  },
+  {
+   "n": 834,
+   "node": "c14.kamma"
+  },
+  {
+   "n": 835,
+   "node": "c14.kamma"
+  },
+  {
+   "n": 836,
+   "node": "c14.kasina"
+  },
+  {
+   "n": 837,
+   "node": "c14.kasina"
+  },
+  {
+   "n": 838,
+   "node": "c14.kasina"
+  },
+  {
+   "n": 839,
+   "node": "c14.kasina",
+   "cue": "5 aṅga"
+  },
+  {
+   "n": 840,
+   "node": "c14.kasina"
+  },
+  {
+   "n": 841,
+   "node": "c14.kasina"
+  },
+  {
+   "n": 842,
+   "node": "c14.kasina"
+  },
+  {
+   "n": 843,
+   "node": "c14.kasina"
+  },
+  {
+   "n": 844,
+   "node": "c14.kasina"
+  },
+  {
+   "n": 845,
+   "node": "c14.kasina"
+  },
+  {
+   "n": 846,
+   "node": "c14.kasina"
+  },
+  {
+   "n": 847,
+   "node": "c14.kasina"
+  },
+  {
+   "n": 848,
+   "node": "c14.kasina"
+  },
+  {
+   "n": 849,
+   "node": "c14.kasina",
+   "cue": "1 vidatthi + 4 aṅgula"
+  },
+  {
+   "n": 850,
+   "node": "c14.kasina"
+  },
+  {
+   "n": 851,
+   "node": "c14.kasina"
+  },
+  {
+   "n": 852,
+   "node": "c14.kasina"
+  },
+  {
+   "n": 853,
+   "node": "c14.kasina"
+  },
+  {
+   "n": 854,
+   "node": "c14.kasina"
+  },
+  {
+   "n": 855,
+   "node": "c14.uggaha"
+  },
+  {
+   "n": 856,
+   "node": "c14.uggaha"
+  },
+  {
+   "n": 857,
+   "node": "c14.uggaha",
+   "cue": "pathavī, pathavī"
+  },
+  {
+   "n": 858,
+   "node": "c14.uggaha"
+  },
+  {
+   "n": 859,
+   "node": "c14.uggaha"
+  },
+  {
+   "n": 860,
+   "node": "c14.uggaha"
+  },
+  {
+   "n": 861,
+   "node": "c14.uggaha"
+  },
+  {
+   "n": 862,
+   "node": "c14.uggaha"
+  },
+  {
+   "n": 863,
+   "node": "c14.uggaha"
+  },
+  {
+   "n": 864,
+   "node": "c14.uggaha"
+  },
+  {
+   "n": 865,
+   "node": "c14.uggaha"
+  },
+  {
+   "n": 866,
+   "node": "c14.uggaha"
+  },
+  {
+   "n": 867,
+   "node": "c14.uggaha"
+  },
+  {
+   "n": 868,
+   "node": "c14.uggaha"
+  },
+  {
+   "n": 869,
+   "node": "c14.patibhaga",
+   "tiles": [
+    "ct_18",
+    "ct_21",
+    "ct_25",
+    "ct_26",
+    "ct_17",
+    "ct_24",
+    "ct_27"
+   ],
+   "cue": "5 nīvaraṇa"
+  },
+  {
+   "n": 870,
+   "node": "c14.patibhaga"
+  },
+  {
+   "n": 871,
+   "node": "c14.patibhaga"
+  },
+  {
+   "n": 872,
+   "node": "c14.patibhaga"
+  },
+  {
+   "n": 873,
+   "node": "c14.patibhaga"
+  },
+  {
+   "n": 874,
+   "node": "c14.patibhaga"
+  },
+  {
+   "n": 875,
+   "node": "c14.patibhaga"
+  },
+  {
+   "n": 876,
+   "node": "c14.patibhaga"
+  },
+  {
+   "n": 877,
+   "node": "c14.patibhaga",
+   "cue": "upacāra + appanā = 2"
+  },
+  {
+   "n": 878,
+   "node": "c14.patibhaga"
+  },
+  {
+   "n": 879,
+   "node": "c14.patibhaga"
+  },
+  {
+   "n": 880,
+   "node": "c14.patibhaga"
+  },
+  {
+   "n": 881,
+   "node": "c14.rakkha"
+  },
+  {
+   "n": 882,
+   "node": "c14.rakkha"
+  },
+  {
+   "n": 883,
+   "node": "c14.rakkha"
+  },
+  {
+   "n": 884,
+   "node": "c14.rakkha"
+  },
+  {
+   "n": 885,
+   "node": "c14.rakkha",
+   "cue": "āvāsa · gocara · bhassa · puggala · bhojana · utu · iriyāpatha = 7"
+  },
+  {
+   "n": 886,
+   "node": "c14.rakkha"
+  },
+  {
+   "n": 887,
+   "node": "c14.rakkha"
+  },
+  {
+   "n": 888,
+   "node": "c14.rakkha",
+   "cue": "10"
+  },
+  {
+   "n": 889,
+   "node": "c14.rakkha"
+  },
+  {
+   "n": 890,
+   "node": "c14.rakkha"
+  },
+  {
+   "n": 891,
+   "node": "c14.appana"
+  },
+  {
+   "n": 892,
+   "node": "c14.appana"
+  },
+  {
+   "n": 893,
+   "node": "c14.appana"
+  },
+  {
+   "n": 894,
+   "node": "c14.appana"
+  },
+  {
+   "n": 895,
+   "node": "c14.appana"
+  },
+  {
+   "n": 896,
+   "node": "c14.appana",
+   "cue": "1 āvajjana + 4 / 5 javana"
+  },
+  {
+   "n": 897,
+   "node": "c14.appana"
+  },
+  {
+   "n": 898,
+   "node": "c14.appana"
+  },
+  {
+   "n": 899,
+   "node": "c14.appana"
+  },
+  {
+   "n": 900,
+   "node": "c14.appana",
+   "cue": "parikamma · upacāra · anuloma · gotrabhū · appanā"
+  },
+  {
+   "n": 901,
+   "node": "c14.appana",
+   "cue": "parikamma · upacāra · anuloma · gotrabhū · appanā"
+  },
+  {
+   "n": 902,
+   "node": "c14.appana",
+   "cue": "appanā → 4 / 5"
+  },
+  {
+   "n": 903,
+   "node": "c14.appana"
+  },
+  {
+   "n": 904,
+   "node": "c14.appana"
+  },
+  {
+   "n": 905,
+   "node": "c14.appana"
+  },
+  {
+   "n": 906,
+   "node": "c14.appana"
+  },
+  {
+   "n": 907,
+   "node": "c14.appana"
+  },
+  {
+   "n": 908,
+   "node": "c14.appana"
+  },
+  {
+   "n": 909,
+   "node": "c14.jh1",
+   "tiles": [
+    "ct_18",
+    "ct_21",
+    "ct_25",
+    "ct_26",
+    "ct_17",
+    "ct_24",
+    "ct_27"
+   ],
+   "cue": "5 nīvaraṇa"
+  },
+  {
+   "n": 910,
+   "node": "c14.jh1",
+   "tiles": [
+    "ct_08",
+    "ct_09",
+    "ct_12",
+    "ct_02",
+    "ct_05"
+   ],
+   "cue": "vitakka · vicāra · pīti · sukha · ekaggatā = 5"
+  },
+  {
+   "n": 911,
+   "node": "c14.jh1"
+  },
+  {
+   "n": 912,
+   "node": "c14.jh1",
+   "tiles": [
+    "ct_05",
+    "ct_18"
+   ],
+   "cue": "samādhi ✕ kāmacchanda"
+  },
+  {
+   "n": 913,
+   "node": "c14.jh1",
+   "tiles": [
+    "ct_12",
+    "ct_21"
+   ],
+   "cue": "pīti ✕ byāpāda"
+  },
+  {
+   "n": 914,
+   "node": "c14.jh1",
+   "tiles": [
+    "ct_08",
+    "ct_25",
+    "ct_26"
+   ],
+   "cue": "vitakka ✕ thīnamiddha"
+  },
+  {
+   "n": 915,
+   "node": "c14.jh1",
+   "tiles": [
+    "ct_02",
+    "ct_17",
+    "ct_24"
+   ],
+   "cue": "sukha ✕ uddhaccakukkucca"
+  },
+  {
+   "n": 916,
+   "node": "c14.jh1",
+   "tiles": [
+    "ct_09",
+    "ct_27"
+   ],
+   "cue": "vicāra ✕ vicikicchā"
+  },
+  {
+   "n": 917,
+   "node": "c14.jh1",
+   "cue": "− 5 · + 5"
+  },
+  {
+   "n": 918,
+   "node": "c14.jh1"
+  },
+  {
+   "n": 919,
+   "node": "c14.jh1"
+  },
+  {
+   "n": 920,
+   "node": "c14.jh1"
+  },
+  {
+   "n": 921,
+   "node": "c14.jh1"
+  },
+  {
+   "n": 922,
+   "node": "c14.jh1"
+  },
+  {
+   "n": 923,
+   "node": "c14.jh1"
+  },
+  {
+   "n": 924,
+   "node": "c14.jh1"
+  },
+  {
+   "n": 925,
+   "node": "c14.jh1",
+   "cue": "āvajjana · samāpajjana · adhiṭṭhāna · vuṭṭhāna · paccavekkhaṇa = 5"
+  },
+  {
+   "n": 926,
+   "node": "c14.jh1"
+  },
+  {
+   "n": 927,
+   "node": "c14.jh1"
+  },
+  {
+   "n": 928,
+   "node": "c14.jh1",
+   "cue": "hānabhāgiya"
+  },
+  {
+   "n": 929,
+   "node": "c14.jh1",
+   "cue": "ṭhitibhāgiya"
+  },
+  {
+   "n": 930,
+   "node": "c14.jh1",
+   "cue": "visesabhāgiya"
+  },
+  {
+   "n": 931,
+   "node": "c14.jh1",
+   "cue": "nibbedhabhāgiya"
+  },
+  {
+   "n": 932,
+   "node": "c14.jh1"
+  },
+  {
+   "n": 933,
+   "node": "c14.jh2"
+  },
+  {
+   "n": 934,
+   "node": "c14.jh2"
+  },
+  {
+   "n": 935,
+   "node": "c14.jh2"
+  },
+  {
+   "n": 936,
+   "node": "c14.jh2"
+  },
+  {
+   "n": 937,
+   "node": "c14.jh2",
+   "tiles": [
+    "ct_08"
+   ],
+   "cue": "vitakka ✕"
+  },
+  {
+   "n": 938,
+   "node": "c14.jh2"
+  },
+  {
+   "n": 939,
+   "node": "c14.jh2"
+  },
+  {
+   "n": 940,
+   "node": "c14.jh2"
+  },
+  {
+   "n": 941,
+   "node": "c14.jh2"
+  },
+  {
+   "n": 942,
+   "node": "c14.jh2"
+  },
+  {
+   "n": 943,
+   "node": "c14.jh2",
+   "tiles": [
+    "ct_12",
+    "ct_02",
+    "ct_05"
+   ],
+   "cue": "pīti · sukha · ekaggatā = 3"
+  },
+  {
+   "n": 944,
+   "node": "c14.jh2",
+   "cue": "5 − 2 = 3"
+  },
+  {
+   "n": 945,
+   "node": "c14.jh2"
+  },
+  {
+   "n": 946,
+   "node": "c14.jh3"
+  },
+  {
+   "n": 947,
+   "node": "c14.jh3"
+  },
+  {
+   "n": 948,
+   "node": "c14.jh3"
+  },
+  {
+   "n": 949,
+   "node": "c14.jh3"
+  },
+  {
+   "n": 950,
+   "node": "c14.jh3"
+  },
+  {
+   "n": 951,
+   "node": "c14.jh3",
+   "tiles": [
+    "ct_12"
+   ],
+   "cue": "pīti ✕"
+  },
+  {
+   "n": 952,
+   "node": "c14.jh3"
+  },
+  {
+   "n": 953,
+   "node": "c14.jh3"
+  },
+  {
+   "n": 954,
+   "node": "c14.jh3"
+  },
+  {
+   "n": 955,
+   "node": "c14.jh3"
+  },
+  {
+   "n": 956,
+   "node": "c14.jh3"
+  },
+  {
+   "n": 957,
+   "node": "c14.jh3",
+   "tiles": [
+    "ct_02",
+    "ct_05"
+   ],
+   "cue": "sukha · ekaggatā = 2"
+  },
+  {
+   "n": 958,
+   "node": "c14.jh3",
+   "cue": "3 − 1 = 2"
+  },
+  {
+   "n": 959,
+   "node": "c14.jh3"
+  },
+  {
+   "n": 960,
+   "node": "c14.jh4"
+  },
+  {
+   "n": 961,
+   "node": "c14.jh4"
+  },
+  {
+   "n": 962,
+   "node": "c14.jh4"
+  },
+  {
+   "n": 963,
+   "node": "c14.jh4"
+  },
+  {
+   "n": 964,
+   "node": "c14.jh4"
+  },
+  {
+   "n": 965,
+   "node": "c14.jh4"
+  },
+  {
+   "n": 966,
+   "node": "c14.jh4",
+   "tiles": [
+    "ct_02",
+    "ct_05"
+   ],
+   "cue": "sukha ✕ · upekkhā, ekaggatā"
+  },
+  {
+   "n": 967,
+   "node": "c14.jh4"
+  },
+  {
+   "n": 968,
+   "node": "c14.jh4"
+  },
+  {
+   "n": 969,
+   "node": "c14.jh4"
+  },
+  {
+   "n": 970,
+   "node": "c14.jh4"
+  },
+  {
+   "n": 971,
+   "node": "c14.jh4"
+  },
+  {
+   "n": 972,
+   "node": "c14.jh4",
+   "tiles": [
+    "ct_02",
+    "ct_05"
+   ],
+   "cue": "upekkhā · ekaggatā = 2"
+  },
+  {
+   "n": 973,
+   "node": "c14.jh4"
+  },
+  {
+   "n": 974,
+   "node": "c14.jh4"
+  },
+  {
+   "n": 975,
+   "node": "c14.jh4"
+  },
+  {
+   "n": 976,
+   "node": "c14.five",
+   "cue": "2 → 2 + 3"
+  },
+  {
+   "n": 977,
+   "node": "c14.five",
+   "cue": "4 → 5"
+  },
+  {
+   "n": 978,
+   "node": "c14.end"
+  },
+  {
+   "n": 979,
+   "node": "c14.end"
+  },
+  {
+   "n": 980,
+   "node": "c15.intro"
+  },
+  {
+   "n": 981,
+   "node": "c15.intro"
+  },
+  {
+   "n": 982,
+   "node": "c15.why"
+  },
+  {
+   "n": 983,
+   "node": "c15.why"
+  },
+  {
+   "n": 984,
+   "node": "c15.why"
+  },
+  {
+   "n": 985,
+   "node": "c15.why"
+  },
+  {
+   "n": 986,
+   "node": "c15.why"
+  },
+  {
+   "n": 987,
+   "node": "c15.why"
+  },
+  {
+   "n": 988,
+   "node": "c15.a1"
+  },
+  {
+   "n": 989,
+   "node": "c15.a1",
+   "cue": "ananto ākāso"
+  },
+  {
+   "n": 990,
+   "node": "c15.a1"
+  },
+  {
+   "n": 991,
+   "node": "c15.a1"
+  },
+  {
+   "n": 992,
+   "node": "c15.a1"
+  },
+  {
+   "n": 993,
+   "node": "c15.a1"
+  },
+  {
+   "n": 994,
+   "node": "c15.a1"
+  },
+  {
+   "n": 995,
+   "node": "c15.a1",
+   "cue": "3 / 4 javana · 4 / 5 appanā"
+  },
+  {
+   "n": 996,
+   "node": "c15.a1",
+   "cue": "3 / 4 javana · 4 / 5 appanā"
+  },
+  {
+   "n": 997,
+   "node": "c15.a2"
+  },
+  {
+   "n": 998,
+   "node": "c15.a2"
+  },
+  {
+   "n": 999,
+   "node": "c15.a2"
+  },
+  {
+   "n": 1000,
+   "node": "c15.a2",
+   "cue": "viññāṇaṃ, viññāṇaṃ"
+  },
+  {
+   "n": 1001,
+   "node": "c15.a2",
+   "cue": "ananto, ananto"
+  },
+  {
+   "n": 1002,
+   "node": "c15.a2"
+  },
+  {
+   "n": 1003,
+   "node": "c15.a2"
+  },
+  {
+   "n": 1004,
+   "node": "c15.a2"
+  },
+  {
+   "n": 1005,
+   "node": "c15.a2"
+  },
+  {
+   "n": 1006,
+   "node": "c15.a2"
+  },
+  {
+   "n": 1007,
+   "node": "c15.a3"
+  },
+  {
+   "n": 1008,
+   "node": "c15.a3"
+  },
+  {
+   "n": 1009,
+   "node": "c15.a3"
+  },
+  {
+   "n": 1010,
+   "node": "c15.a3"
+  },
+  {
+   "n": 1011,
+   "node": "c15.a3",
+   "cue": "natthi kiñci · suññaṃ"
+  },
+  {
+   "n": 1012,
+   "node": "c15.a3"
+  },
+  {
+   "n": 1013,
+   "node": "c15.a3"
+  },
+  {
+   "n": 1014,
+   "node": "c15.a3"
+  },
+  {
+   "n": 1015,
+   "node": "c15.a3"
+  },
+  {
+   "n": 1016,
+   "node": "c15.a3"
+  },
+  {
+   "n": 1017,
+   "node": "c15.a3"
+  },
+  {
+   "n": 1018,
+   "node": "c15.a3"
+  },
+  {
+   "n": 1019,
+   "node": "c15.a3"
+  },
+  {
+   "n": 1020,
+   "node": "c15.a4"
+  },
+  {
+   "n": 1021,
+   "node": "c15.a4"
+  },
+  {
+   "n": 1022,
+   "node": "c15.a4"
+  },
+  {
+   "n": 1023,
+   "node": "c15.a4"
+  },
+  {
+   "n": 1024,
+   "node": "c15.a4",
+   "cue": "santaṃ, santaṃ"
+  },
+  {
+   "n": 1025,
+   "node": "c15.a4"
+  },
+  {
+   "n": 1026,
+   "node": "c15.a4"
+  },
+  {
+   "n": 1027,
+   "node": "c15.a4"
+  },
+  {
+   "n": 1028,
+   "node": "c15.a4"
+  },
+  {
+   "n": 1029,
+   "node": "c15.a4"
+  },
+  {
+   "n": 1030,
+   "node": "c15.a4"
+  },
+  {
+   "n": 1031,
+   "node": "c15.a4"
+  },
+  {
+   "n": 1032,
+   "node": "c15.a4"
+  },
+  {
+   "n": 1033,
+   "node": "c15.a4",
+   "tiles": [
+    "ct_03"
+   ],
+   "cue": "n'eva saññā · nāsaññā"
+  },
+  {
+   "n": 1034,
+   "node": "c15.a4"
+  },
+  {
+   "n": 1035,
+   "node": "c15.a4"
+  },
+  {
+   "n": 1036,
+   "node": "c15.a4",
+   "tiles": [
+    "ct_03"
+   ],
+   "cue": "nevasaññā"
+  },
+  {
+   "n": 1037,
+   "node": "c15.a4",
+   "tiles": [
+    "ct_03"
+   ],
+   "cue": "nāsaññā"
+  },
+  {
+   "n": 1038,
+   "node": "c15.sum",
+   "cue": "rūpa → ākāsa → viññāṇa → natthibhāva"
+  },
+  {
+   "n": 1039,
+   "node": "c15.sum",
+   "cue": "ārammaṇātikkama"
+  },
+  {
+   "n": 1040,
+   "node": "c15.sum"
+  },
+  {
+   "n": 1041,
+   "node": "c15.end"
+  },
+  {
+   "n": 1042,
+   "node": "c15.end"
+  },
+  {
+   "n": 1043,
+   "node": "c16.intro"
+  },
+  {
+   "n": 1044,
+   "node": "c16.intro",
+   "cue": "8 samāpatti"
+  },
+  {
+   "n": 1045,
+   "node": "c16.intro"
+  },
+  {
+   "n": 1046,
+   "node": "c16.intro"
+  },
+  {
+   "n": 1047,
+   "node": "c16.intro"
+  },
+  {
+   "n": 1048,
+   "node": "c16.list",
+   "cue": "dibbacakkhu · dibbasota · iddhividha · cetopariya · pubbenivāsa = 5"
+  },
+  {
+   "n": 1049,
+   "node": "c16.prep",
+   "cue": "14"
+  },
+  {
+   "n": 1050,
+   "node": "c16.prep",
+   "cue": "8 aṅga"
+  },
+  {
+   "n": 1051,
+   "node": "c16.prep",
+   "cue": "8 aṅga"
+  },
+  {
+   "n": 1052,
+   "node": "c16.iddhi"
+  },
+  {
+   "n": 1053,
+   "node": "c16.iddhi",
+   "cue": "sataṃ · sahassaṃ"
+  },
+  {
+   "n": 1054,
+   "node": "c16.iddhi",
+   "cue": "sataṃ · sahassaṃ"
+  },
+  {
+   "n": 1055,
+   "node": "c16.iddhi"
+  },
+  {
+   "n": 1056,
+   "node": "c16.iddhi"
+  },
+  {
+   "n": 1057,
+   "node": "c16.iddhi"
+  },
+  {
+   "n": 1058,
+   "node": "c16.sota"
+  },
+  {
+   "n": 1059,
+   "node": "c16.sota"
+  },
+  {
+   "n": 1060,
+   "node": "c16.sota"
+  },
+  {
+   "n": 1061,
+   "node": "c16.sota"
+  },
+  {
+   "n": 1062,
+   "node": "c16.sota"
+  },
+  {
+   "n": 1063,
+   "node": "c16.sota",
+   "cue": "parikamma · upacāra · anuloma · gotrabhū · appanā"
+  },
+  {
+   "n": 1064,
+   "node": "c16.sota"
+  },
+  {
+   "n": 1065,
+   "node": "c16.sota"
+  },
+  {
+   "n": 1066,
+   "node": "c16.sota"
+  },
+  {
+   "n": 1067,
+   "node": "c16.sota"
+  },
+  {
+   "n": 1068,
+   "node": "c16.sota"
+  },
+  {
+   "n": 1069,
+   "node": "c16.ceto"
+  },
+  {
+   "n": 1070,
+   "node": "c16.ceto"
+  },
+  {
+   "n": 1071,
+   "node": "c16.ceto",
+   "cue": "somanassa → ratta · domanassa → kāḷa · upekkhā → tela"
+  },
+  {
+   "n": 1072,
+   "node": "c16.ceto",
+   "cue": "somanassa → ratta · domanassa → kāḷa · upekkhā → tela"
+  },
+  {
+   "n": 1073,
+   "node": "c16.ceto"
+  },
+  {
+   "n": 1074,
+   "node": "c16.ceto"
+  },
+  {
+   "n": 1075,
+   "node": "c16.ceto"
+  },
+  {
+   "n": 1076,
+   "node": "c16.pubbe"
+  },
+  {
+   "n": 1077,
+   "node": "c16.pubbe"
+  },
+  {
+   "n": 1078,
+   "node": "c16.pubbe"
+  },
+  {
+   "n": 1079,
+   "node": "c16.pubbe"
+  },
+  {
+   "n": 1080,
+   "node": "c16.pubbe"
+  },
+  {
+   "n": 1081,
+   "node": "c16.pubbe"
+  },
+  {
+   "n": 1082,
+   "node": "c16.pubbe"
+  },
+  {
+   "n": 1083,
+   "node": "c16.pubbe"
+  },
+  {
+   "n": 1084,
+   "node": "c16.pubbe"
+  },
+  {
+   "n": 1085,
+   "node": "c16.pubbe"
+  },
+  {
+   "n": 1086,
+   "node": "c16.dibba"
+  },
+  {
+   "n": 1087,
+   "node": "c16.dibba",
+   "cue": "tejo · odāta · āloka = 3"
+  },
+  {
+   "n": 1088,
+   "node": "c16.dibba"
+  },
+  {
+   "n": 1089,
+   "node": "c16.dibba"
+  },
+  {
+   "n": 1090,
+   "node": "c16.dibba"
+  },
+  {
+   "n": 1091,
+   "node": "c16.dibba"
+  },
+  {
+   "n": 1092,
+   "node": "c16.dibba"
+  },
+  {
+   "n": 1093,
+   "node": "c16.dibba"
+  },
+  {
+   "n": 1094,
+   "node": "c16.dibba"
+  },
+  {
+   "n": 1095,
+   "node": "c16.dibba"
+  },
+  {
+   "n": 1096,
+   "node": "c16.dibba"
+  },
+  {
+   "n": 1097,
+   "node": "c16.dibba"
+  },
+  {
+   "n": 1098,
+   "node": "c16.dibba"
+  },
+  {
+   "n": 1099,
+   "node": "c16.dibba"
+  },
+  {
+   "n": 1100,
+   "node": "c16.dibba"
+  },
+  {
+   "n": 1101,
+   "node": "c16.dibba"
+  },
+  {
+   "n": 1102,
+   "node": "c16.dibba"
+  },
+  {
+   "n": 1103,
+   "node": "c16.end"
   }
  ]
 }
