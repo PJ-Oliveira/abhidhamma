@@ -495,7 +495,7 @@ export function linkifyText(
     if (i % 2 === 0) {
       out += escHtml(parts[i] || "");
     } else {
-      const word = parts[i] || "";
+      const word = parts[i]!; // odd indexes of a split with a capturing group are always words
       const lower = word.toLowerCase().normalize("NFC");
       const termId = (!isTranslation || isSafeTranslationGlossaryTerm(lower)) ? termsMap.get(lower) : undefined;
       if (termId) {

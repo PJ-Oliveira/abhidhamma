@@ -876,12 +876,11 @@ export function computeAllChapterProgress(
     let lockedRemainingPrevAtoms = 0;
     if (i > 0) {
       const prevMeta = ordered[i - 1]!;
-      const prevProgress = result.get(prevMeta.chapter);
-      if (prevProgress) {
-        const requiredAtoms = Math.ceil((prevProgress.atomTotal * meta.unlockPrevAtomPct) / 100);
-        unlocked = prevProgress.unlocked && prevProgress.atomMemorized >= requiredAtoms;
-        lockedRemainingPrevAtoms = Math.max(0, requiredAtoms - prevProgress.atomMemorized);
-      }
+      // The previous chapter was computed on the previous iteration.
+      const prevProgress = result.get(prevMeta.chapter)!;
+      const requiredAtoms = Math.ceil((prevProgress.atomTotal * meta.unlockPrevAtomPct) / 100);
+      unlocked = prevProgress.unlocked && prevProgress.atomMemorized >= requiredAtoms;
+      lockedRemainingPrevAtoms = Math.max(0, requiredAtoms - prevProgress.atomMemorized);
     }
 
     const houseUnlocked = unlocked && atomMasteryPct >= meta.houseUnlockAtomPct;
