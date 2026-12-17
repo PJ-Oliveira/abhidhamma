@@ -1,6 +1,6 @@
-import { buildEarlyReviewQueue, buildProgressiveCloze, buildStudyQueue, computeAllChapterProgress, computeDailyNewQuota, computePlan90Summary, computeProportionalExtraBatch, countLeeches, createInitialAnkiCardState, defaultClozeStage, ensurePaceTarget, getMaxIntervalForHorizon, getReserveDaysForHorizon, isLeech, isRecitationCard, loadAnkiCardStates, loadAnkiConfig, loadAnkiStats, loadMnemonicNotes, localDayString, MAX_NEW_CARDS_PER_DAY, MAX_REVIEWS_PER_DAY, PACE_HORIZON_OPTIONS, previewAnkiIntervals, saveAnkiCardStates, saveAnkiConfig, saveAnkiStats, saveMnemonicNote, scheduleAnkiCard, setPaceHorizon, } from "./scheduler.js?v=6429eadb";
-import { buildLocalStorageSnapshot, fetchDeckWithOfflineCache, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistOfflineProgress, resetOfflineVault, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "./offline-store.js?v=6429eadb";
-import { settings } from "../state.js?v=6429eadb";
+import { buildEarlyReviewQueue, buildProgressiveCloze, buildStudyQueue, computeAllChapterProgress, computeDailyNewQuota, computePlan90Summary, computeProportionalExtraBatch, countLeeches, createInitialAnkiCardState, defaultClozeStage, ensurePaceTarget, getMaxIntervalForHorizon, getReserveDaysForHorizon, isLeech, isRecitationCard, loadAnkiCardStates, loadAnkiConfig, loadAnkiStats, loadMnemonicNotes, localDayString, MAX_NEW_CARDS_PER_DAY, MAX_REVIEWS_PER_DAY, PACE_HORIZON_OPTIONS, previewAnkiIntervals, saveAnkiCardStates, saveAnkiConfig, saveAnkiStats, saveMnemonicNote, scheduleAnkiCard, setPaceHorizon, } from "./scheduler.js?v=ed9bcafc";
+import { buildLocalStorageSnapshot, fetchDeckWithOfflineCache, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistOfflineProgress, resetOfflineVault, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "./offline-store.js?v=ed9bcafc";
+import { settings } from "../state.js?v=ed9bcafc";
 const UI_STRINGS = {
     pt: {
         moduleTitle: "Abhidhammatthasaṅgaha — Repetição Espaçada (Anki SRS)",
@@ -386,7 +386,7 @@ function esc(s) {
         .replace(/"/g, "&quot;");
 }
 function fmt(template, vars) {
-    return template.replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? ""));
+    return template.replace(/\{(\w+)\}/g, (_, k) => String(vars[k]));
 }
 function tierBadge(card, lang) {
     const s = UI_STRINGS[lang];
@@ -864,7 +864,7 @@ export class AbhidhammaSrsUI {
         const activeHorizon = plan90.totalDays;
         const horizonButtonsHtml = PACE_HORIZON_OPTIONS.map((h) => {
             const selected = h === activeHorizon;
-            const q = horizonQuotas.get(h) ?? MAX_NEW_CARDS_PER_DAY;
+            const q = horizonQuotas.get(h);
             const cap = getMaxIntervalForHorizon(h);
             const res = getReserveDaysForHorizon(h);
             const sub = fmt(s.horizonSubFmt, { quota: q, cap });
@@ -957,7 +957,7 @@ export class AbhidhammaSrsUI {
               <span>${esc(s.newPerDay)}:</span>
               <select id="abhi-limit-select" class="abhi-limit-select">
                 ${PACE_HORIZON_OPTIONS.map((h) => {
-            const q = horizonQuotas.get(h) ?? MAX_NEW_CARDS_PER_DAY;
+            const q = horizonQuotas.get(h);
             const sel = this.config.adaptivePace && this.config.paceHorizonDays === h;
             return `<option value="auto-${h}" ${sel ? "selected" : ""}>${esc(s.paceAuto)} · ${h}${esc(s.daysUnit)} (${q}/d)</option>`;
         }).join("")}

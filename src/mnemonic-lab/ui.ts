@@ -2813,9 +2813,8 @@ export class MnemonicLabUI {
   // ── RENDER N-ARY CHAPTER DECODER (CAPÍTULOS 2 A 9 DO ABHIDHAMMATTHASAṄGAHA) ──
 
   private renderNaryChapterDecoder(s: LabStrings, summary: MnemonicProgressSummary): string {
-    const meta =
-      CANONICAL_CHAPTERS_META.find((m) => m.num === this.binActiveChapter) ??
-      CANONICAL_CHAPTERS_META[1]!;
+    // binActiveChapter only ever holds a number taken from CANONICAL_CHAPTERS_META.
+    const meta = CANONICAL_CHAPTERS_META.find((m) => m.num === this.binActiveChapter)!;
     const submatrices = getSubmatricesForChapter(this.binActiveChapter);
     const allChapterItems = getNaryItemsForChapter(this.binActiveChapter);
     const chapterItems = getNaryItemsForChapter(this.binActiveChapter, this.narySubmatrixScope);
@@ -3171,7 +3170,7 @@ export class MnemonicLabUI {
       `;
     }
 
-    const meta = CANONICAL_CHAPTERS_META.find((m) => m.num === this.binActiveChapter) ?? CANONICAL_CHAPTERS_META[1]!;
+    const meta = CANONICAL_CHAPTERS_META.find((m) => m.num === this.binActiveChapter)!;
     const allItems = getNaryItemsForChapter(this.binActiveChapter);
     const scopeItems = getNaryItemsForChapter(this.binActiveChapter, this.narySubmatrixScope);
     let target = this.binTargetNaryItem;
@@ -3276,7 +3275,7 @@ export class MnemonicLabUI {
       const idx = active.findIndex((it) => it.id === currentId);
       if (idx >= 0) return active[(idx + 1) % active.length]!;
     }
-    return active[this.progress.totalAttempts % active.length] ?? pool[0]!;
+    return active[this.progress.totalAttempts % active.length]!;
   }
 
   private renderSynthesisMode(s: LabStrings, summary: MnemonicProgressSummary): string {
@@ -3525,7 +3524,7 @@ export class MnemonicLabUI {
           ];
         }
 
-        const currentSub = String(sw.sub ?? (subOptions[0]?.val ?? "sabbacitta"));
+        const currentSub = String(sw.sub ?? subOptions[0]!.val);
         let maxSlots = 7;
         if (currentSub === "sabbacitta") maxSlots = 7;
         else if (currentSub === "pakinnaka") maxSlots = 6;

@@ -552,6 +552,15 @@ describe('panel: languageChanged re-rendering', () => {
     window.dispatchEvent(new Event('languageChanged'));
     expect(q(nodata.container, '.srs-empty').textContent).toBe(nodata.t('srsNoData', 'es'));
   });
+  it('ignores a click on the card once the deck is finished', async () => {
+    const { container } = await mount([vocab('a', 1)]);
+    await flush();
+    q(container, '.srs-card').click();
+    q<HTMLButtonElement>(container, '.srs-btn-good').click();
+    expect(q(container, '.srs-complete-text').textContent).toBeTruthy();
+    q(container, '.srs-card').click();
+    expect(q(container, '.srs-complete-text').textContent).toBeTruthy();
+  });
   it('re-renders the loading placeholder while the deck is still loading', async () => {
     const pending = new Promise(() => {});
     const { container, settings, t } = await mount(pending);

@@ -588,7 +588,7 @@ function esc(s: string): string {
 }
 
 function fmt(template: string, vars: Record<string, string | number>): string {
-  return template.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? ""));
+  return template.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k]!)); // templates are fixed in code
 }
 
 function tierBadge(card: AbhidhammaCard, lang: Lang): string {
@@ -1145,7 +1145,7 @@ export class AbhidhammaSrsUI {
     const activeHorizon = plan90.totalDays;
     const horizonButtonsHtml = PACE_HORIZON_OPTIONS.map((h) => {
       const selected = h === activeHorizon;
-      const q = horizonQuotas.get(h) ?? MAX_NEW_CARDS_PER_DAY;
+      const q = horizonQuotas.get(h)!;
       const cap = getMaxIntervalForHorizon(h);
       const res = getReserveDaysForHorizon(h);
       const sub = fmt(s.horizonSubFmt, { quota: q, cap });
@@ -1248,7 +1248,7 @@ export class AbhidhammaSrsUI {
               <span>${esc(s.newPerDay)}:</span>
               <select id="abhi-limit-select" class="abhi-limit-select">
                 ${PACE_HORIZON_OPTIONS.map((h) => {
-                  const q = horizonQuotas.get(h) ?? MAX_NEW_CARDS_PER_DAY;
+                  const q = horizonQuotas.get(h)!;
                   const sel = this.config.adaptivePace && this.config.paceHorizonDays === h;
                   return `<option value="auto-${h}" ${sel ? "selected" : ""}>${esc(s.paceAuto)} · ${h}${esc(s.daysUnit)} (${q}/d)</option>`;
                 }).join("")}

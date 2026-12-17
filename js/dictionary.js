@@ -1,6 +1,6 @@
-import { t } from "./i18n.js?v=6429eadb";
-import { settings } from "./state.js?v=6429eadb";
-import { createLogger } from "./logger.js?v=6429eadb";
+import { t } from "./i18n.js?v=ed9bcafc";
+import { settings } from "./state.js?v=ed9bcafc";
+import { createLogger } from "./logger.js?v=ed9bcafc";
 const log = createLogger("dictionary");
 let dictData = [];
 let coreData = [];
@@ -231,11 +231,10 @@ function lookupPaliSync(word) {
         .trim();
     if (!raw)
         return null;
-    const cleaned = raw.replace(/^[’']+|[’']+$/g, "") || raw;
-    if (cleaned.length < 2) {
-        return coreByHeadword.get(cleaned) ?? null;
+    if (raw.length < 2) {
+        return coreByHeadword.get(raw) ?? null;
     }
-    const candidates = normalizePali(cleaned);
+    const candidates = normalizePali(raw);
     for (const q of candidates) {
         const exact = coreByHeadword.get(q);
         if (exact)
@@ -244,7 +243,7 @@ function lookupPaliSync(word) {
     for (const q of candidates) {
         const target = Object.hasOwn(formsMap, q) ? formsMap[q] : undefined;
         if (target) {
-            const resolved = resolveFormTarget(cleaned, target);
+            const resolved = resolveFormTarget(raw, target);
             if (resolved)
                 return resolved;
         }
@@ -266,10 +265,10 @@ function lookupPaliSync(word) {
         if (best)
             return best;
     }
-    if (cleaned.length >= 3) {
+    if (raw.length >= 3) {
         let bestPrefix = null;
         for (const e of coreData) {
-            if (e.h.toLowerCase().startsWith(cleaned)) {
+            if (e.h.toLowerCase().startsWith(raw)) {
                 if (!bestPrefix || e.freq > bestPrefix.freq)
                     bestPrefix = e;
             }
@@ -289,11 +288,11 @@ export async function lookupPali(word) {
     return lookupPaliSync(word);
 }
 export function showWordInDictionaryPanel(word) {
-    const cleaned = word
+    const raw = word
         .normalize("NFC")
         .replace(/[.,;:!?()\[\]"'«»“”‘’—–\-]/g, "")
         .trim();
-    if (!cleaned)
+    if (!raw)
         return;
     const sidePanel = document.getElementById("side-panel");
     const collapseBtn = document.getElementById("panel-collapse");
@@ -313,7 +312,7 @@ export function showWordInDictionaryPanel(word) {
     });
     const inputEl = activeDictInput ?? document.getElementById("dict-search");
     if (inputEl) {
-        inputEl.value = cleaned;
+        inputEl.value = raw;
         if (activeDictRender) {
             activeDictRender();
         }

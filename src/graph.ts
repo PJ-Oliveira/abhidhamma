@@ -499,8 +499,7 @@ export function initGraphPanel(container: HTMLElement): void {
     vinnana: { en: "Consciousness", pt: "Consciência", es: "Conciencia" },
   };
 
-  function populateFilters(): void {
-    if (!data) return;
+  function populateFilters(data: GraphData): void {
     const lang = settings.translationLang;
 
     // Khandha
@@ -542,24 +541,23 @@ export function initGraphPanel(container: HTMLElement): void {
     }
   }
 
-  function startSimulation(): void {
+  function startSimulation(d: GraphData): void {
     simIterations = 0;
     cancelAnimationFrame(animFrame);
-    tick();
+    tick(d);
   }
 
-  function tick(): void {
-    if (!data) return;
+  function tick(d: GraphData): void {
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
 
     if (simIterations < MAX_SIM) {
-      simulateForces(data, getW(), getH());
+      simulateForces(d, getW(), getH());
       simIterations++;
     }
 
-    drawGraph(ctx, data, getW(), getH(), hoveredNode, zoom, panX, panY);
-    animFrame = requestAnimationFrame(tick);
+    drawGraph(ctx, d, getW(), getH(), hoveredNode, zoom, panX, panY);
+    animFrame = requestAnimationFrame(() => tick(d));
   }
 
   function findNodeAt(mx: number, my: number): GraphNode | null {
@@ -626,7 +624,7 @@ export function initGraphPanel(container: HTMLElement): void {
     if (data) {
       applyFilters(data, filterState);
       initPositions(data.nodes, getW(), getH());
-      startSimulation();
+      startSimulation(data);
     }
   });
 
@@ -634,7 +632,7 @@ export function initGraphPanel(container: HTMLElement): void {
     filterState.patthana = pattSel.value;
     if (data) {
       applyFilters(data, filterState);
-      startSimulation();
+      startSimulation(data);
     }
   });
 
@@ -650,7 +648,7 @@ export function initGraphPanel(container: HTMLElement): void {
             hasInitialized = true;
             initPositions(data.nodes, getW(), getH());
           }
-          startSimulation();
+          startSimulation(data);
         }
       }
     }
@@ -659,21 +657,21 @@ export function initGraphPanel(container: HTMLElement): void {
 
   window.addEventListener("resize", () => {
     resize();
-    if (data) startSimulation();
+    if (data) startSimulation(data);
   });
 
   // Load
   void loadGraphData().then((d) => {
     if (!d) return;
     data = d;
-    populateFilters();
+    populateFilters(d);
     // If canvas already has dimensions, init immediately
     const rect = canvasWrap.getBoundingClientRect();
     if (rect.width > 100 && rect.height > 100) {
       resize();
       hasInitialized = true;
       initPositions(data.nodes, getW(), getH());
-      startSimulation();
+      startSimulation(d);
     }
     // Otherwise ResizeObserver will trigger when overlay becomes visible
   });
