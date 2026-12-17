@@ -24,6 +24,8 @@ import { PARAMATTHA_TILE_MAP } from "../../src/abhidhammavatara/synthesis-catalo
 import { mulberry32 } from "../../src/abhidhammavatara/synthesis-challenge.js";
 import { createEmptyVerseQuest, parseVerseBank } from "../../src/abhidhammavatara/verse-quest-engine.js";
 import { AvataraVerseQuestView } from "../../src/abhidhammavatara/verse-quest-view.js";
+import { buildAvataraAnkiDeck, createEmptyAvataraAnkiState } from "../../src/abhidhammavatara/anki-engine.js";
+import { AvataraAnkiView, type AvataraAnkiViewData } from "../../src/abhidhammavatara/anki-view.js";
 import type { VerseItem, VerseQuestProgress } from "../../src/abhidhammavatara/verse-quest-types.js";
 
 const read = (p: string) => JSON.parse(readFileSync(p, "utf-8")) as unknown;
@@ -298,5 +300,57 @@ describe("verse quest · read & understand", () => {
     host.querySelector<HTMLElement>("[data-vq-giveup]")!.click();
     const aids = host.querySelector<HTMLElement>("[data-vq-aids]")!;
     expect(aids.querySelectorAll("[data-rd-word]").length).toBeGreaterThan(0);
+  });
+});
+
+describe("Anki cards · stronger cues", () => {
+  const deck = buildAvataraAnkiDeck(BANK);
+  const data = (aids?: AvataraAnkiViewData["aids"]): AvataraAnkiViewData => ({
+    deck, state: createEmptyAvataraAnkiState(NOW), lang: "pt", chapterInfo: new Map(), loadFailed: false, nowMs: NOW, aids,
+  });
+  const open = (aids?: AvataraAnkiViewData["aids"], chapter = 3) => {
+    const host = document.createElement("div");
+    document.body.appendChild(host);
+    new AvataraAnkiView().render(host, data(aids), { onUpdate: vi.fn() });
+    host.querySelector<HTMLElement>(`[data-anki-start="${chapter}"]`)!.click();
+    return host;
+  };
+  afterEach(() => { document.body.innerHTML = ""; });
+
+  it("puts each word's meaning on the card and shows it under the word on tap or Enter", () => {
+    const host = open({ words: WORDS, skeleton: SK });
+    const words = [...host.querySelectorAll<HTMLElement>(".av-anki-pali .pali-word")];
+    expect(words.every((w) => w.dataset.gloss)).toBe(true);
+    words[0]!.click();
+    expect(words[0]!.classList.contains("is-open")).toBe(true);
+    const ev = new KeyboardEvent("keydown", { key: "Enter", bubbles: true, cancelable: true });
+    words[1]!.dispatchEvent(ev);
+    expect(words[1]!.classList.contains("is-open")).toBe(true);
+    expect(ev.defaultPrevented).toBe(true);
+  });
+
+  it("shows the structure cue on the front and the full aids on the back", () => {
+    const host = open({ words: WORDS, skeleton: SK });
+    const front = host.querySelector<HTMLElement>("[data-anki-structure]")!;
+    expect(front.querySelector(".av-anki-path")!.textContent).toMatch(/^Cetasikavibhāga › /);
+    expect(host.querySelector("[data-anki-aids]")).toBeNull();
+    host.querySelector<HTMLElement>("[data-anki-reveal]")!.click();
+    const back = host.querySelector<HTMLElement>("[data-anki-aids]")!;
+    expect(back.querySelectorAll("[data-rd-word]").length).toBeGreaterThan(0);
+    expect(back.querySelector(".av-rd-structure")).not.toBeNull();
+  });
+
+  it("works as before without aids, and with words only outside the skeleton", () => {
+    let host = open();
+    expect(host.querySelector(".pali-word[data-gloss]")).toBeNull();
+    expect(host.querySelector("[data-anki-structure]")).toBeNull();
+    host.querySelector<HTMLElement>(".av-anki-pali .pali-word")!.click();
+    expect(host.querySelector(".pali-word.is-open")).toBeNull();
+    host.querySelector<HTMLElement>("[data-anki-reveal]")!.click();
+    expect(host.querySelector("[data-anki-aids]")).toBeNull();
+    host = open({ words: WORDS, skeleton: null }, 10);
+    expect(host.querySelector("[data-anki-structure]")).toBeNull();
+    host.querySelector<HTMLElement>("[data-anki-reveal]")!.click();
+    expect(host.querySelector("[data-anki-aids] .av-rd-structure")).toBeNull();
   });
 });
