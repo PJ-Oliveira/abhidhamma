@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Source of the Abhidhammāvatāra verse skeleton (chapters 1–12), hand-curated.
+"""Source of the Abhidhammāvatāra verse skeleton (chapters 1–16), hand-curated.
 
 Writes data/srs/abhidhammavatara_skeleton.json, read by the reading mode of Verse Quest.
 
   - NODES: each chapter is a tree. A node has an id, a parent (None for the chapter root), a Pāli label, a
     localized label, and optionally the Synthesis tiles (cetasika ids ct_01..ct_52) that make up that group.
-  - VERSES: each verse of chapters 1–12 hangs on exactly one node. A verse may name tiles (highlighted in the
+  - VERSES: each verse of chapters 1–16 hangs on exactly one node. A verse may name tiles (highlighted in the
     group) and carry a cue: the arithmetic or structure the verse encodes, written in Pāli terms and numbers
     so it reads the same in every language.
 
@@ -702,6 +702,184 @@ put("c11.end", [776, 777])
 put("c12", [778], cue="paramattha + paññatti = 2")
 
 
+JHANA_FACTORS = ct(8, 9, 12, 2, 5)
+HINDRANCES = ct(18, 21, 25, 26, 17, 24, 27)
+
+NODES += [
+    # ── Chapter 13 · Sammuti ──
+    ("c13", None, "Sammuti · paramattha", L("A pessoa como convenção", "The person as convention", "La persona como convención"), None),
+    ("c13.vohara", "c13", "Puggalavohāra", L("Falas convencionais sobre 'pessoa'", "Conventional talk of a 'person'", "Hablas convencionales sobre 'persona'"), None),
+    ("c13.ratha", "c13", "Ratha-upamā", L("Só agregados: o símile da carroça", "Only aggregates: the chariot simile", "Solo agregados: el símil del carro"), None),
+    ("c13.end", "c13", "Nigamana", L("Conclusão do capítulo", "Chapter conclusion", "Conclusión del capítulo"), None),
+    # ── Chapter 14 · Rūpāvacarabhāvanā ──
+    ("c14", None, "Rūpāvacarabhāvanā", L("Do preparo ao quarto jhāna", "From preparation to the fourth jhāna", "De la preparación al cuarto jhāna"), None),
+    ("c14.intro", "c14", "Uddesa", L("Apresentação", "Introduction", "Presentación"), None),
+    ("c14.sila", "c14", "Sīlavisuddhi", L("Primeiro, a virtude purificada", "First, purified virtue", "Primero, la virtud purificada"), None),
+    ("c14.palibodha", "c14", "Dasa palibodhā", L("Os dez impedimentos", "The ten impediments", "Los diez impedimentos"), None),
+    ("c14.mitta", "c14", "Kalyāṇamitta", L("O bom amigo que dá o tema", "The good friend who gives the subject", "El buen amigo que da el tema"), None),
+    ("c14.carita", "c14", "Cha caritā", L("Os seis temperamentos e o tema adequado", "The six temperaments and the fitting subject", "Los seis temperamentos y el tema adecuado"), None),
+    ("c14.kamma", "c14", "Cattālīsa kammaṭṭhānāni", L("Os 40 temas de meditação", "The 40 meditation subjects", "Los 40 temas de meditación"), None),
+    ("c14.kasina", "c14", "Pathavīkasiṇa", L("Lugar, preparo e o kasiṇa de terra", "Place, preparation and the earth kasiṇa", "Lugar, preparación y el kasiṇa de tierra"), None),
+    ("c14.uggaha", "c14", "Uggahanimitta", L("O sinal de aprendizagem", "The learning sign", "El signo de aprendizaje"), None),
+    ("c14.patibhaga", "c14", "Paṭibhāganimitta · upacāra", L("O sinal de contrapartida e o acesso", "The counterpart sign and access", "El signo de contrapartida y el acceso"), HINDRANCES),
+    ("c14.rakkha", "c14", "Nimittarakkhā", L("Proteger o sinal", "Guarding the sign", "Proteger el signo"), None),
+    ("c14.appana", "c14", "Appanāvīthi", L("A absorção no processo cognitivo", "Absorption in the cognitive process", "La absorción en el proceso cognitivo"), None),
+    ("c14.jh1", "c14", "Paṭhamajjhāna", L("O primeiro jhāna: 5 fatores contra 5 impedimentos", "First jhāna: 5 factors against 5 hindrances", "Primer jhāna: 5 factores contra 5 impedimentos"), JHANA_FACTORS + HINDRANCES),
+    ("c14.jh2", "c14", "Dutiyajjhāna", L("O segundo jhāna", "The second jhāna", "El segundo jhāna"), JHANA_FACTORS),
+    ("c14.jh3", "c14", "Tatiyajjhāna", L("O terceiro jhāna", "The third jhāna", "El tercer jhāna"), JHANA_FACTORS),
+    ("c14.jh4", "c14", "Catutthajjhāna", L("O quarto jhāna", "The fourth jhāna", "El cuarto jhāna"), JHANA_FACTORS),
+    ("c14.five", "c14", "Pañcakanaya", L("O método quíntuplo", "The fivefold method", "El método quíntuple"), None),
+    ("c14.end", "c14", "Nigamana", L("Conclusão do capítulo", "Chapter conclusion", "Conclusión del capítulo"), None),
+    # ── Chapter 15 · Arūpāvacarabhāvanā ──
+    ("c15", None, "Arūpāvacarabhāvanā", L("Os quatro imateriais", "The four immaterial attainments", "Los cuatro inmateriales"), None),
+    ("c15.intro", "c15", "Uddesa", L("Apresentação", "Introduction", "Presentación"), None),
+    ("c15.why", "c15", "Rūpe ādīnava", L("Por que deixar a matéria", "Why leave matter behind", "Por qué dejar la materia"), None),
+    ("c15.a1", "c15", "Ākāsānañcāyatana", L("Espaço infinito", "Infinite space", "Espacio infinito"), None),
+    ("c15.a2", "c15", "Viññāṇañcāyatana", L("Consciência infinita", "Infinite consciousness", "Conciencia infinita"), None),
+    ("c15.a3", "c15", "Ākiñcaññāyatana", L("Nada", "Nothingness", "Nada"), None),
+    ("c15.a4", "c15", "Nevasaññānāsaññāyatana", L("Nem-saññā-nem-não-saññā", "Neither-saññā-nor-non-saññā", "Ni-saññā-ni-no-saññā"), ct(3)),
+    ("c15.sum", "c15", "Ārammaṇātikkama", L("Superação do objeto, não dos fatores", "Surmounting the object, not the factors", "Superación del objeto, no de los factores"), None),
+    ("c15.end", "c15", "Nigamana", L("Conclusão do capítulo", "Chapter conclusion", "Conclusión del capítulo"), None),
+    # ── Chapter 16 · Abhiññā ──
+    ("c16", None, "Abhiññāniddesa", L("Os cinco conhecimentos diretos", "The five direct knowledges", "Los cinco conocimientos directos"), None),
+    ("c16.intro", "c16", "Uddesa", L("Apresentação", "Introduction", "Presentación"), None),
+    ("c16.list", "c16", "Pañca abhiññā", L("As cinco abhiññās", "The five abhiññās", "Las cinco abhiññās"), None),
+    ("c16.prep", "c16", "Cittadamana", L("Domar o citta: 14 modos e 8 fatores", "Taming the citta: 14 modes and 8 factors", "Domar el citta: 14 modos y 8 factores"), None),
+    ("c16.iddhi", "c16", "Iddhividha", L("Os poderes supranormais", "Supernormal powers", "Los poderes supranormales"), None),
+    ("c16.sota", "c16", "Dibbasota", L("O ouvido divino", "The divine ear", "El oído divino"), None),
+    ("c16.ceto", "c16", "Cetopariyañāṇa", L("Conhecer o citta alheio", "Knowing others' citta", "Conocer el citta ajeno"), None),
+    ("c16.pubbe", "c16", "Pubbenivāsānussati", L("Recordar vidas passadas", "Recollecting past lives", "Recordar vidas pasadas"), None),
+    ("c16.dibba", "c16", "Dibbacakkhu", L("O olho divino", "The divine eye", "El ojo divino"), None),
+    ("c16.end", "c16", "Nigamana", L("Conclusão do capítulo", "Chapter conclusion", "Conclusión del capítulo"), None),
+]
+
+# Chapter 13
+put("c13.vohara", range(779, 785))
+put("c13.ratha", [785])
+put("c13.ratha", [786], cue="aṅga → ratha · khandha → satta")
+put("c13.end", [787, 788])
+
+# Chapter 14
+put("c14.intro", [789])
+put("c14.sila", range(790, 798))
+put("c14.sila", [792], cue="cāritta + vāritta = 2")
+put("c14.palibodha", [798, 800])
+put("c14.palibodha", [799], cue="āvāsa · kula · lābha · gaṇa · kamma · addhāna · ñāti · ābādha · gantha · iddhi = 10")
+put("c14.mitta", range(801, 804))
+put("c14.carita", [804], cue="rāga · dosa · moha · saddhā · buddhi · vitakka = 6")
+put("c14.carita", [805], cue="64")
+put("c14.carita", [806], cue="rāga → 10 + 1 = 11")
+put("c14.carita", [807], cue="dosa → 4 + 4 = 8")
+put("c14.carita", [808], cue="moha, vitakka → ānāpāna")
+put("c14.carita", [809])
+put("c14.carita", [810], cue="saddhā → 6 · buddhi → 4")
+put("c14.carita", [811, 812])
+put("c14.kamma", [813])
+put("c14.kamma", [814], cue="10 + 10 + 10 + 4 + 4 + 1 + 1 = 40")
+put("c14.kamma", [815])
+put("c14.kamma", [816], cue="13 upacāra + 27 appanā = 40")
+put("c14.kamma", [817], cue="10 + 1 → 4 jhāna")
+put("c14.kamma", [818], cue="10 + 1 = 11 → 1 jhāna")
+put("c14.kamma", [819], cue="3 → 3 jhāna · 1 + 4 → 4 jhāna")
+put("c14.kamma", [820], cue="ārammaṇa · aṅga")
+put("c14.kamma", [821], cue="10 kasiṇa")
+put("c14.kamma", [822])
+put("c14.kamma", [823], cue="10 + 10 + 1 + 1 = 22")
+put("c14.kamma", [824], cue="10 + 1 + 1 = 12")
+put("c14.kamma", [825], cue="12 + 1 = 13")
+put("c14.kamma", [826])
+put("c14.kamma", [827], cue="9 + 10 = 19")
+put("c14.kamma", [828, 829])
+put("c14.kamma", [830])
+put("c14.kamma", [831], cue="5 + 35 = 40")
+put("c14.kamma", [832], cue="10 − 1 = 9")
+put("c14.kamma", [833, 834, 835])
+put("c14.kasina", range(836, 855))
+put("c14.kasina", [839], cue="5 aṅga")
+put("c14.kasina", [849], cue="1 vidatthi + 4 aṅgula")
+put("c14.uggaha", range(855, 869))
+put("c14.uggaha", [857], cue="pathavī, pathavī")
+put("c14.patibhaga", range(869, 881))
+put("c14.patibhaga", [869], tiles=HINDRANCES, cue="5 nīvaraṇa")
+put("c14.patibhaga", [877], cue="upacāra + appanā = 2")
+put("c14.rakkha", range(881, 891))
+put("c14.rakkha", [885], cue="āvāsa · gocara · bhassa · puggala · bhojana · utu · iriyāpatha = 7")
+put("c14.rakkha", [888], cue="10")
+put("c14.appana", range(891, 909))
+put("c14.appana", [896], cue="1 āvajjana + 4 / 5 javana")
+put("c14.appana", [900, 901], cue="parikamma · upacāra · anuloma · gotrabhū · appanā")
+put("c14.appana", [902], cue="appanā → 4 / 5")
+put("c14.jh1", [909], tiles=HINDRANCES, cue="5 nīvaraṇa")
+put("c14.jh1", [910], tiles=JHANA_FACTORS, cue="vitakka · vicāra · pīti · sukha · ekaggatā = 5")
+put("c14.jh1", [911])
+put("c14.jh1", [912], tiles=ct(5, 18), cue="samādhi ✕ kāmacchanda")
+put("c14.jh1", [913], tiles=ct(12, 21), cue="pīti ✕ byāpāda")
+put("c14.jh1", [914], tiles=ct(8, 25, 26), cue="vitakka ✕ thīnamiddha")
+put("c14.jh1", [915], tiles=ct(2, 17, 24), cue="sukha ✕ uddhaccakukkucca")
+put("c14.jh1", [916], tiles=ct(9, 27), cue="vicāra ✕ vicikicchā")
+put("c14.jh1", [917], cue="− 5 · + 5")
+put("c14.jh1", range(918, 925))
+put("c14.jh1", [925], cue="āvajjana · samāpajjana · adhiṭṭhāna · vuṭṭhāna · paccavekkhaṇa = 5")
+put("c14.jh1", [926, 927])
+put("c14.jh1", [928], cue="hānabhāgiya")
+put("c14.jh1", [929], cue="ṭhitibhāgiya")
+put("c14.jh1", [930], cue="visesabhāgiya")
+put("c14.jh1", [931], cue="nibbedhabhāgiya")
+put("c14.jh1", [932])
+put("c14.jh2", range(933, 946))
+put("c14.jh2", [937], tiles=ct(8), cue="vitakka ✕")
+put("c14.jh2", [943], tiles=ct(12, 2, 5), cue="pīti · sukha · ekaggatā = 3")
+put("c14.jh2", [944], cue="5 − 2 = 3")
+put("c14.jh3", range(946, 960))
+put("c14.jh3", [951], tiles=ct(12), cue="pīti ✕")
+put("c14.jh3", [957], tiles=ct(2, 5), cue="sukha · ekaggatā = 2")
+put("c14.jh3", [958], cue="3 − 1 = 2")
+put("c14.jh4", range(960, 976))
+put("c14.jh4", [966], tiles=ct(2, 5), cue="sukha ✕ · upekkhā, ekaggatā")
+put("c14.jh4", [972], tiles=ct(2, 5), cue="upekkhā · ekaggatā = 2")
+put("c14.five", [976], cue="2 → 2 + 3")
+put("c14.five", [977], cue="4 → 5")
+put("c14.end", [978, 979])
+
+# Chapter 15
+put("c15.intro", [980, 981])
+put("c15.why", range(982, 988))
+put("c15.a1", range(988, 997))
+put("c15.a1", [989], cue="ananto ākāso")
+put("c15.a1", [995, 996], cue="3 / 4 javana · 4 / 5 appanā")
+put("c15.a2", range(997, 1007))
+put("c15.a2", [1000], cue="viññāṇaṃ, viññāṇaṃ")
+put("c15.a2", [1001], cue="ananto, ananto")
+put("c15.a3", range(1007, 1020))
+put("c15.a3", [1011], cue="natthi kiñci · suññaṃ")
+put("c15.a4", range(1020, 1038))
+put("c15.a4", [1024], cue="santaṃ, santaṃ")
+put("c15.a4", [1033], tiles=ct(3), cue="n'eva saññā · nāsaññā")
+put("c15.a4", [1036], tiles=ct(3), cue="nevasaññā")
+put("c15.a4", [1037], tiles=ct(3), cue="nāsaññā")
+put("c15.sum", [1038], cue="rūpa → ākāsa → viññāṇa → natthibhāva")
+put("c15.sum", [1039], cue="ārammaṇātikkama")
+put("c15.sum", [1040])
+put("c15.end", [1041, 1042])
+
+# Chapter 16
+put("c16.intro", range(1043, 1048))
+put("c16.intro", [1044], cue="8 samāpatti")
+put("c16.list", [1048], cue="dibbacakkhu · dibbasota · iddhividha · cetopariya · pubbenivāsa = 5")
+put("c16.prep", [1049], cue="14")
+put("c16.prep", [1050, 1051], cue="8 aṅga")
+put("c16.iddhi", range(1052, 1058))
+put("c16.iddhi", [1053, 1054], cue="sataṃ · sahassaṃ")
+put("c16.sota", range(1058, 1069))
+put("c16.sota", [1063], cue="parikamma · upacāra · anuloma · gotrabhū · appanā")
+put("c16.ceto", range(1069, 1076))
+put("c16.ceto", [1071, 1072], cue="somanassa → ratta · domanassa → kāḷa · upekkhā → tela")
+put("c16.pubbe", range(1076, 1086))
+put("c16.dibba", range(1086, 1103))
+put("c16.dibba", [1087], cue="tejo · odāta · āloka = 3")
+put("c16.end", [1103])
+
+
 def main() -> int:
     ids = {n[0] for n in NODES}
     for nid, parent, *_ in NODES:
@@ -711,7 +889,7 @@ def main() -> int:
     payload = {
         "schemaVersion": 1,
         "work": "abhidhammavatara",
-        "status": "chapters 1-12 hand-curated",
+        "status": "chapters 1-16 hand-curated",
         "nodes": [
             {k: v for k, v in {"id": i, "parent": p, "pali": pali, "label": label, "tiles": tiles}.items() if v is not None or k == "parent"}
             for i, p, pali, label, tiles in NODES
