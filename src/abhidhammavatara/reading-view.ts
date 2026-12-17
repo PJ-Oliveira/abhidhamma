@@ -171,7 +171,7 @@ export function structureHtml(verse: VerseItem, sk: Skeleton | null, lang: Avata
         })
         .join("")
     : "";
-  const siblings = (sk.versesByNode.get(sv.node) ?? []).filter((n) => n !== verse.n);
+  const siblings = sk.versesByNode.get(sv.node)!.filter((n) => n !== verse.n); // the verse itself is on its node
   const sibHtml = siblings.length
     ? `<p class="av-rd-siblings">${esc(c.sameBranch)}: ${siblings
         .map((n) => (linkSiblings ? `<button type="button" class="av-rd-chip" data-rd-goto="${n}">${n}</button>` : `<span class="av-rd-chip">${n}</span>`))
