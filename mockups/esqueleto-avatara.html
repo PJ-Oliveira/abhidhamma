@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Maquete · Esqueleto do Abhidhammāvatāra</title>
+<style>
+  :root {
+    --bg: #f7f1e8; --panel: #fffaf3; --text: #33261a; --muted: #7a6650;
+    --accent: #85431f; --accent-soft: #efdcc4; --border: #e3d3bd;
+    --sobhana: #2f7d4f; --sobhana-soft: #dcefe2;
+    --univ: #2c5d8f; --univ-soft: #dbe7f3;
+    --citta: #8a5a12; --citta-soft: #f5e6c8;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 1.4rem; margin: 0 0 4px; color: var(--accent); }
+  .lede { color: var(--muted); margin: 0 0 24px; }
+  .tag { display: inline-block; font-size: .8rem; font-weight: 600; padding: 2px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); margin-right: 6px; }
+  section.card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 28px; }
+  .card > h2 { font-size: 1rem; margin: 0 0 12px; color: var(--muted); font-weight: 600; }
+  .verse { border-left: 4px solid #8b1a1a; padding: 8px 0 8px 16px; font-family: Georgia, serif; font-size: 1.3rem; line-height: 2.4; }
+  .w { cursor: pointer; border-bottom: 2px solid transparent; position: relative; display: inline-block; line-height: 1.3; padding: 0 1px; }
+  .w small { display: none; font: 600 .7rem/1.2 system-ui, sans-serif; color: var(--muted); text-align: center; }
+  .interlinear .w small, .w.open small { display: block; }
+  .w.sob { color: var(--sobhana); border-bottom-color: var(--sobhana); }
+  .w.cit { color: var(--citta); border-bottom-color: var(--citta); }
+  .w.num { color: var(--univ); border-bottom-color: var(--univ); }
+  .toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0 4px; }
+  button { font: inherit; font-size: .9rem; border: 1px solid var(--border); background: #fff; border-radius: 8px; padding: 6px 12px; cursor: pointer; color: var(--text); }
+  button[aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .tr { color: var(--muted); font-style: italic; margin: 8px 0 0; }
+  .legend { font-size: .8rem; color: var(--muted); display: flex; gap: 14px; flex-wrap: wrap; margin-top: 6px; }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+
+  .cue { margin-top: 18px; padding: 14px; border-radius: 10px; background: var(--univ-soft); }
+  .cue b { color: var(--univ); }
+  .eq { font: 700 1.25rem/1.4 Georgia, serif; margin: 4px 0; }
+
+  .skel { margin-top: 18px; }
+  .path { font-size: .85rem; color: var(--muted); margin-bottom: 8px; }
+  .path b { color: var(--text); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 6px; }
+  .tile { border: 1px solid var(--border); border-radius: 8px; padding: 6px 8px; font-size: .85rem; background: #fff; opacity: .55; }
+  .tile.on { opacity: 1; border-color: var(--sobhana); background: var(--sobhana-soft); }
+  .tile.pair { opacity: 1; border-color: var(--sobhana); border-style: dashed; background: #f1f8f3; }
+  .tile em { display: block; font-style: normal; color: var(--muted); font-size: .75rem; }
+  .group-lbl { grid-column: 1 / -1; font-size: .75rem; font-weight: 700; color: var(--muted); margin-top: 6px; text-transform: uppercase; letter-spacing: .04em; }
+  .next { margin-top: 16px; font-size: .9rem; padding: 10px 12px; border: 1px dashed var(--border); border-radius: 8px; }
+  .next a { color: var(--accent); font-weight: 600; }
+
+  .fact { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; align-items: center; margin-top: 16px; }
+  .bar { height: 16px; border-radius: 4px; background: #eee3d3; overflow: hidden; display: flex; }
+  .bar span { display: block; height: 100%; }
+  .bar .in { background: var(--citta); }
+  .bar .out { background: repeating-linear-gradient(45deg, #e8d9c4, #e8d9c4 4px, #f3e9db 4px, #f3e9db 8px); }
+  .fact small { color: var(--muted); grid-column: 2; margin-top: -4px; }
+
+  .tree { list-style: none; padding-left: 0; margin: 0; font-size: .95rem; }
+  .tree ul { list-style: none; padding-left: 20px; border-left: 2px solid var(--border); margin: 4px 0 4px 6px; }
+  .tree li { margin: 4px 0; }
+  .vs { display: inline-flex; gap: 4px; margin-left: 6px; flex-wrap: wrap; }
+  .vs a { font-size: .75rem; padding: 1px 7px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); text-decoration: none; font-weight: 600; }
+  .vs a.done { background: var(--sobhana); color: #fff; }
+  .note { font-size: .85rem; color: var(--muted); margin-top: 10px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Esqueleto primeiro: maquete</h1>
+  <p class="lede">Como os versos ficariam no passo <b>1 · Entender</b> do Verse Quest. São versos reais do capítulo 3; os dados são de exemplo, ainda não revisados. Toque nas palavras.</p>
+
+  <!-- ───────────── Exemplo 1: verso-lista ───────────── -->
+  <section class="card">
+    <h2><span class="tag">Verso 101</span> Um verso que é uma lista</h2>
+    <div class="verse" id="v101">
+      <span class="w sob">Saddhā<small>fé</small></span>
+      <span class="w sob">sati<small>atenção plena</small></span>
+      <span class="w sob">hirottappaṃ<small>vergonha + temor moral</small></span>,
+      <span class="w sob">alobhādosamajjhatā<small>não-cobiça · não-aversão · neutralidade</small></span>;<br />
+      <span class="w num">Chaḷ</span><span class="w">eva<small>somente</small></span>
+      <span class="w num">yugaḷā<small>pares</small></span>
+      <span class="w">cāti<small>e assim</small></span>,
+      <span class="w">dhammā<small>fenômenos</small></span>
+      <span class="w num">ekūnavīsati<small>dezenove (20 − 1)</small></span>.
+    </div>
+    <div class="toolbar">
+      <button type="button" data-inter="v101" aria-pressed="false">Significado palavra a palavra</button>
+      <button type="button" data-tr="t101" aria-pressed="false">Mostrar tradução</button>
+    </div>
+    <p class="tr" id="t101" hidden>Fé, sati, hiri, ottappa, não-cobiça, não-aversão, neutralidade e os seis pares: estes são dezenove dhammas.</p>
+    <div class="legend"><span><i style="background:var(--sobhana)"></i>cetasika belo</span><span><i style="background:var(--univ)"></i>número / estrutura</span></div>
+
+    <div class="cue">
+      <b>Pista de estrutura:</b> o verso conta até 19.
+      <div class="eq">7 nomeados + 6 pares × 2 = 19</div>
+      Se você sabe os 19 sobhanasādhāraṇa, o verso é só a lista na ordem.
+    </div>
+
+    <div class="skel">
+      <div class="path">Onde fica: Paramattha › Cetasika (52) › Sobhana (25) › <b>Sobhanasādhāraṇa (19)</b></div>
+      <div class="grid">
+        <div class="group-lbl">7 nomeados um a um</div>
+        <div class="tile on">Saddhā<em>fé</em></div>
+        <div class="tile on">Sati<em>atenção plena</em></div>
+        <div class="tile on">Hiri<em>vergonha moral</em></div>
+        <div class="tile on">Ottappa<em>temor moral</em></div>
+        <div class="tile on">Alobha<em>não-cobiça</em></div>
+        <div class="tile on">Adosa<em>não-aversão</em></div>
+        <div class="tile on">Tatramajjhattatā<em>neutralidade</em></div>
+        <div class="group-lbl">6 pares (kāya / citta): "chaḷeva yugaḷā"</div>
+        <div class="tile pair">Passaddhi<em>tranquilidade ×2</em></div>
+        <div class="tile pair">Lahutā<em>leveza ×2</em></div>
+        <div class="tile pair">Mudutā<em>maleabilidade ×2</em></div>
+        <div class="tile pair">Kammaññatā<em>adaptabilidade ×2</em></div>
+        <div class="tile pair">Pāguññatā<em>proficiência ×2</em></div>
+        <div class="tile pair">Ujukatā<em>retidão ×2</em></div>
+      </div>
+    </div>
+
+    <div class="next">
+      O verso seguinte continua a ideia: <a href="#v102">102 · "Ekanavutiyā citte…"</a>, onde estes 19 surgem (em 91 cittas).
+    </div>
+  </section>
+
+  <!-- ───────────── Exemplo 2: fato combinatório ───────────── -->
+  <section class="card">
+    <h2><span class="tag">Verso 98</span> Um verso que afirma um número</h2>
+    <div class="verse">
+      <span class="w num">Pañcuttarasate<small>cento e cinco (100 + 5)</small></span>
+      <span class="w cit">citte<small>em cittas</small></span>,
+      <span class="w sob" style="color:var(--univ);border-color:var(--univ)">vīriyaṃ<small>energia</small></span>
+      <span class="w">āha<small>disse</small></span>
+      <span class="w">nāyako<small>o Guia</small></span>;<br />
+      <span class="w num">Catuttarasate<small>cento e quatro (100 + 4)</small></span>
+      <span class="w cit">citte<small>em cittas</small></span>,
+      <span class="w sob" style="color:var(--univ);border-color:var(--univ)">samādhindriyam<small>faculdade de concentração</small></span><span class="w">abravi<small>declarou</small></span>.
+    </div>
+
+    <div class="cue">
+      <b>Pista de estrutura:</b> os números saem da matriz, não precisam ser decorados soltos.
+      <div class="fact">
+        <strong>Vīriya</strong>
+        <div class="bar" title="105 de 121"><span class="in" style="width:86.8%"></span><span class="out" style="width:13.2%"></span></div>
+        <small>105 de 121: falta nos 16 cittas fracos (10 viññāṇa, 2 sampaṭicchana, 3 santīraṇa, pañcadvārāvajjana).</small>
+        <strong>Samādhindriya</strong>
+        <div class="bar" title="104 de 121"><span class="in" style="width:86%"></span><span class="out" style="width:14%"></span></div>
+        <small>104: os mesmos 105 menos o citta com vicikicchā, onde a concentração não chega a ser faculdade.</small>
+      </div>
+    </div>
+    <p class="note">O app pode calcular essas contagens com as mesmas regras de combinação que a Abhidhammic Synthesis já usa para encaixar os blocos.</p>
+  </section>
+
+  <!-- ───────────── Exemplo 3: esqueleto do capítulo ───────────── -->
+  <section class="card">
+    <h2><span class="tag">Capítulo 3</span> O esqueleto do capítulo, com os versos pendurados</h2>
+    <ul class="tree">
+      <li><b>52 cetasikas · 121 cittas</b> <span class="vs"><a class="done">89</a><a class="done">90</a><a class="done">91</a></span>
+        <ul>
+          <li>Aññasamāna (13)
+            <ul>
+              <li>Sabbacittasādhāraṇa (7) <span class="vs"><a class="done">93</a><a class="done">94</a></span></li>
+              <li>Pakiṇṇaka (6) <span class="vs"><a class="done">95</a><a>98</a><a>99</a><a>100</a></span></li>
+              <li>Vedanā em detalhe (pīti, sukha, upekkhā…) <span class="vs"><a class="done">96</a><a>97</a></span></li>
+            </ul>
+          </li>
+          <li>Sobhana (25) <span class="vs"><a>105</a><a>106</a></span>
+            <ul>
+              <li>Sobhanasādhāraṇa (19) <span class="vs"><a>101</a><a>102</a></span></li>
+              <li>Paññindriya · Appamaññā (1 + 2) <span class="vs"><a>103</a></span></li>
+              <li>Virati (3) <span class="vs"><a>104</a></span></li>
+            </ul>
+          </li>
+          <li>Akusala (14) <span class="vs"><a>107</a><a>108</a><a>109</a><a>110</a><a>…</a></span></li>
+        </ul>
+      </li>
+    </ul>
+    <p class="note">Verde = versos já entendidos. Você estuda a árvore de cima para baixo, e cada verso entra no galho certo. Os números são os versos reais do capítulo 3; as marcas verdes são só de exemplo.</p>
+  </section>
+</main>
+<script>
+  document.querySelectorAll(".w").forEach((w) => w.addEventListener("click", () => w.classList.toggle("open")));
+  document.querySelectorAll("[data-inter]").forEach((b) => b.addEventListener("click", () => {
+    const on = b.getAttribute("aria-pressed") !== "true";
+    b.setAttribute("aria-pressed", String(on));
+    document.getElementById(b.dataset.inter).classList.toggle("interlinear", on);
+  }));
+  document.querySelectorAll("[data-tr]").forEach((b) => b.addEventListener("click", () => {
+    const on = b.getAttribute("aria-pressed") !== "true";
+    b.setAttribute("aria-pressed", String(on));
+    document.getElementById(b.dataset.tr).hidden = !on;
+  }));
+</script>
+</body>
+</html>

@@ -1,5 +1,5 @@
-import { computeModeSummary, evaluateCodanaArena, evaluateEkavidhadiMatrix, evaluateGathaForge, evaluateLakkhanaUpama, selectGameQueue, } from "./game-engine.js?v=5666c1ce";
-import { getAvataraStrings } from "./i18n.js?v=5666c1ce";
+import { computeModeSummary, evaluateCodanaArena, evaluateEkavidhadiMatrix, evaluateGathaForge, evaluateLakkhanaUpama, selectGameQueue, } from "./game-engine.js?v=700cdbfd";
+import { getAvataraStrings } from "./i18n.js?v=700cdbfd";
 const MODES = [
     "gatha_forge",
     "ekavidhadi_matrix",
