@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Source of the Abhidhammāvatāra verse skeleton (chapters 1–16), hand-curated.
+"""Source of the Abhidhammāvatāra verse skeleton (chapters 1–20), hand-curated.
 
 Writes data/srs/abhidhammavatara_skeleton.json, read by the reading mode of Verse Quest.
 
   - NODES: each chapter is a tree. A node has an id, a parent (None for the chapter root), a Pāli label, a
     localized label, and optionally the Synthesis tiles (cetasika ids ct_01..ct_52) that make up that group.
-  - VERSES: each verse of chapters 1–16 hangs on exactly one node. A verse may name tiles (highlighted in the
+  - VERSES: each verse of chapters 1–20 hangs on exactly one node. A verse may name tiles (highlighted in the
     group) and carry a cue: the arithmetic or structure the verse encodes, written in Pāli terms and numbers
     so it reads the same in every language.
 
@@ -880,6 +880,166 @@ put("c16.dibba", [1087], cue="tejo · odāta · āloka = 3")
 put("c16.end", [1103])
 
 
+NODES += [
+    # ── Chapter 17 · Abhiññāniddesa (os sete conhecimentos e seus objetos) ──
+    ("c17", None, "Abhiññāvibhāga", L("A ordem dos objetos dos sete conhecimentos", "The order of objects of the seven knowledges", "El orden de los objetos de los siete conocimientos"), None),
+    ("c17.intro", "c17", "Uddesa", L("Apresentação e as quatro tríades", "Introduction and the four triads", "Presentación y las cuatro tríadas"), None),
+    ("c17.iddhi", "c17", "Iddhividha", L("Os poderes supranormais: objeto limitado, sublime, interno, externo", "Supernormal powers: limited, sublime, internal, external", "Los poderes supranormales: limitado, sublime, interno, externo"), None),
+    ("c17.sota", "c17", "Dibbasota", L("O ouvido divino: presente, limitado, externo, interno", "The divine ear: present, limited, external, internal", "El oído divino: presente, limitado, externo, interno"), None),
+    ("c17.ceto", "c17", "Cetopariyañāṇa", L("Conhecer o citta alheio: a ordem dos objetos", "Knowing others' citta: the order of objects", "Conocer el citta ajeno: el orden de los objetos"), None),
+    ("c17.present", "c17.ceto", "Paccuppanna", L("O presente: por momento, por continuidade, por período", "The present: by moment, continuity, period", "El presente: por momento, continuidad, período"), None),
+    ("c17.pubbe", "c17", "Pubbenivāsānussati", L("Recordar as vidas passadas", "Recollecting past lives", "Recordar las vidas pasadas"), None),
+    ("c17.dibba", "c17", "Dibbacakkhu", L("O olho divino", "The divine eye", "El ojo divino"), None),
+    ("c17.anagata", "c17", "Anāgata", L("O conhecimento do futuro", "Knowledge of the future", "El conocimiento del futuro"), None),
+    ("c17.kamma", "c17", "Yathākammūpaga", L("Como os seres vão conforme o kamma", "How beings go according to kamma", "Cómo los seres van según el kamma"), None),
+    ("c17.end", "c17", "Nigamana", L("Conclusão do capítulo", "Chapter conclusion", "Conclusión del capítulo"), None),
+    # ── Chapter 18 · Paññābhāvanāniddesa ──
+    ("c18", None, "Paññābhāvanā", L("O desenvolvimento da paññā", "The development of paññā", "El desarrollo de la paññā"), ct(52)),
+    ("c18.intro", "c18", "Uddesa", L("Apresentação e definição da paññā", "Introduction and definition of paññā", "Presentación y definición de la paññā"), None),
+    ("c18.dist", "c18", "Saññā · viññāṇa · paññā", L("A diferença entre saññā, consciência e paññā", "The difference between saññā, consciousness and paññā", "La diferencia entre saññā, conciencia y paññā"), ct(3, 52)),
+    ("c18.kinds", "c18", "Tividhā paññā", L("Paññā de pensamento, de ouvir e de desenvolvimento", "Paññā of thought, of hearing and of development", "Paññā de pensamiento, de escucha y de desarrollo"), None),
+    ("c18.patisam", "c18", "Paṭisambhidā (4)", L("As quatro discriminações analíticas", "The four analytical discriminations", "Las cuatro discriminaciones analíticas"), None),
+    ("c18.soil", "c18", "Pathavī · visuddhi", L("O solo da paññā e as cinco purificações", "The soil of paññā and the five purifications", "El suelo de la paññā y las cinco purificaciones"), None),
+    ("c18.khandha", "c18", "Pañcakkhandha", L("Os cinco agregados", "The five aggregates", "Los cinco agregados"), None),
+    ("c18.rupa", "c18.khandha", "Rūpakkhandha", L("Agregado da matéria: 28 tipos", "Aggregate of matter: 28 kinds", "Agregado de la materia: 28 tipos"), rp(*range(1, 29))),
+    ("c18.vedana", "c18.khandha", "Vedanākkhandha", L("Agregado da vedanā", "Aggregate of feeling", "Agregado de la sensación"), ct(2)),
+    ("c18.sanna", "c18.khandha", "Saññākkhandha", L("Agregado da saññā", "Aggregate of perception", "Agregado de la percepción"), ct(3)),
+    ("c18.sankhara", "c18.khandha", "Saṅkhārakkhandha", L("Agregado das formações", "Aggregate of formations", "Agregado de las formaciones"), ct(4, 5, 6, 7, 8, 9, 10, 11, 12, 13)),
+    ("c18.vinn", "c18.khandha", "Viññāṇakkhandha", L("Agregado da consciência", "Aggregate of consciousness", "Agregado de la conciencia"), None),
+    ("c18.nama", "c18", "Nāmarūpa", L("Mente e matéria, e nenhum ser", "Mind and matter, and no being", "Mente y materia, y ningún ser"), None),
+    ("c18.convention", "c18", "Saññā 'satta'", L("'Ser' como convenção, como o carro", "'Being' as convention, like the chariot", "'Ser' como convención, como el carro"), None),
+    ("c18.puppet", "c18", "Dārupuppalaka", L("O boneco de madeira e as cordas", "The wooden puppet and the strings", "El muñeco de madera y las cuerdas"), None),
+    ("c18.stakes", "c18", "Dve daṇḍā", L("As duas estacas que se apoiam", "The two stakes leaning on each other", "Las dos estacas que se apoyan"), None),
+    ("c18.mutual", "c18", "Nāma-rūpa paccaya", L("Mente e matéria dependem uma da outra", "Mind and matter depend on each other", "Mente y materia dependen una de la otra"), None),
+    ("c18.blind", "c18", "Andha · paṅgu · barco", L("O cego, o paralítico e o barco no oceano", "The blind man, the lame man and the boat on the ocean", "El ciego, el paralítico y el barco en el océano"), None),
+    ("c18.purity", "c18", "Diṭṭhivisuddhi", L("A purificação da visão", "The purification of view", "La purificación de la visión"), None),
+    ("c18.end", "c18", "Nigamana", L("Conclusão do capítulo", "Chapter conclusion", "Conclusión del capítulo"), None),
+    # ── Chapter 19 · Kaṅkhāvitaraṇa ──
+    ("c19", None, "Kaṅkhāvitaraṇa", L("A superação da dúvida", "Overcoming doubt", "La superación de la duda"), None),
+    ("c19.intro", "c19", "Uddesa", L("Apresentação", "Introduction", "Presentación"), None),
+    ("c19.body", "c19", "Dvattiṃsakoṭṭhāsa", L("As trinta e duas partes do corpo", "The thirty-two parts of the body", "Las treinta y dos partes del cuerpo"), None),
+    ("c19.causes", "c19", "Hetupaccaya", L("As quatro causas e a condição", "The four causes and the condition", "Las cuatro causas y la condición"), ct(14, 18, 19, 4)),
+    ("c19.roles", "c19", "Jananaka · upatthambhaka", L("A causa como mãe e pai; o alimento como ama", "The cause as mother and father; the food as nurse", "La causa como madre y padre; el alimento como nodriza"), None),
+    ("c19.visual", "c19", "Paṭiccasamuppāda do olho", L("Dependendo do olho e das formas, surge a visão", "Depending on eye and forms, seeing arises", "Dependiendo del ojo y las formas, surge la visión"), None),
+    ("c19.three", "c19", "Tikāla", L("As três épocas", "The three times", "Los tres tiempos"), None),
+    ("c19.doubts", "c19", "Kaṅkhā (16)", L("As dúvidas superadas: 5 + 5 + 6", "The doubts overcome: 5 + 5 + 6", "Las dudas superadas: 5 + 5 + 6"), None),
+    ("c19.kamma", "c19", "Kamma", L("Kamma por tempo, por peso, por função", "Kamma by time, by weight, by function", "Kamma por tiempo, por peso, por función"), None),
+    ("c19.noagent", "c19", "Nirattaka", L("Nenhum realizador, nenhum experienciador", "No doer, no experiencer", "Ningún hacedor, ningún experimentador"), None),
+    ("c19.seeds", "c19", "Sāsana-upamā", L("O início não se conhece: sementes e árvores", "The beginning is unknown: seeds and trees", "El inicio no se conoce: semillas y árboles"), None),
+    ("c19.views", "c19", "Diṭṭhigata", L("As sessenta e duas visões", "The sixty-two views", "Las sesenta y dos visiones"), None),
+    ("c19.fire", "c19", "Aggi-upamā", L("O fogo que não está no sol nem na gema", "The fire not in the sun nor the gem", "El fuego que no está en el sol ni en la gema"), None),
+    ("c19.emptiness", "c19", "Suññatā", L("Vazio um do outro: sem fruto sem kamma", "Empty of each other: no fruit without kamma", "Vacíos uno del otro: no hay fruto sin kamma"), None),
+    ("c19.end", "c19", "Nigamana", L("Conclusão do capítulo", "Chapter conclusion", "Conclusión del capítulo"), None),
+    # ── Chapter 20 · Udayabbayañāṇa ──
+    ("c20", None, "Udayabbayañāṇa", L("Surgimento e desaparecimento: a visão profunda", "Arising and passing away: insight", "Surgimiento y desaparición: la visión profunda"), None),
+    ("c20.intro", "c20", "Uddesa", L("Apresentação e o caminho e o não-caminho", "Introduction and the path and non-path", "Presentación y el camino y el no-camino"), None),
+    ("c20.udaya", "c20", "Udaya · vaya", L("Surgimento e desaparecimento de um dhamma", "Arising and passing of a dhamma", "Surgimiento y desaparición de un dhamma"), None),
+    ("c20.nothing", "c20", "Ākāsa · āluṭa", L("Nada se acumula: o símile do alaúde", "Nothing accumulates: the lute simile", "Nada se acumula: el símil del laúd"), None),
+    ("c20.fifty", "c20", "Paññāsa lakkhaṇa", L("As cinquenta características", "The fifty characteristics", "Las cincuenta características"), None),
+    ("c20.similes", "c20", "Dasa upamā", L("Linha na água, bananeira, sonho, ilusão", "Line on water, banana tree, dream, illusion", "Línea en el agua, bananero, sueño, ilusión"), None),
+    ("c20.first", "c20", "Taruṇavipassanā", L("O primeiro conhecimento, ainda tenro", "The first knowledge, still tender", "El primer conocimiento, aún tierno"), None),
+    ("c20.upakkilesa", "c20", "Vipassanūpakkilesa (10)", L("As dez imperfeições da visão profunda", "The ten imperfections of insight", "Las diez imperfecciones de la visión profunda"), ct(12, 35, 36, 52, 28, 29, 2, 34, 11)),
+    ("c20.obhasa", "c20", "Obhāsa", L("O brilho, e o engano de 'alcancei o caminho'", "Radiance, and the mistake 'I attained the path'", "El brillo, y el error 'he alcanzado el camino'"), None),
+    ("c20.piti", "c20", "Pīti", L("A pīti da visão profunda", "The pīti of insight", "La pīti de la visión profunda"), ct(12)),
+    ("c20.passaddhi", "c20", "Passaddhi", L("A tranquilidade, a leveza, a maleabilidade", "Tranquility, lightness, pliancy", "Tranquilidad, ligereza, maleabilidad"), ct(35, 36, 37, 38, 39, 40)),
+    ("c20.bliss", "c20", "Sukha lokuttara", L("O deleite sobre-humano e o cabana vazia", "Superhuman delight and the empty hut", "El deleite sobrehumano y la cabaña vacía"), None),
+    ("c20.path", "c20", "Maggāmagga", L("O caminho e o não-caminho", "Path and non-path", "Camino y no-camino"), None),
+    ("c20.end", "c20", "Nigamana", L("Conclusão do capítulo", "Chapter conclusion", "Conclusión del capítulo"), None),
+]
+
+# Chapter 17
+put("c17.intro", range(1104, 1108))
+put("c17.intro", [1104], cue="5 + 2 = 7 abhiññā")
+put("c17.iddhi", range(1108, 1116), cue="corpo invisível (limitado) · visível (sublime) · tempo · interno · externo")
+put("c17.iddhi", [1113], cue="presente")
+put("c17.sota", range(1116, 1119), cue="4 dhamma: presente, limitado, externo, interno")
+put("c17.ceto", range(1119, 1123), cue="limitado · sublime · caminho · imensurável")
+put("c17.ceto", [1120], cue="limitado / sublime")
+put("c17.ceto", [1121], cue="imensurável")
+put("c17.ceto", [1123, 1124], cue="sete dias · passado · futuro")
+put("c17.present", range(1125, 1128), cue="momento (3) · continuidade (1–2) · período (1 existência)")
+put("c17.ceto", range(1128, 1135))
+put("c17.ceto", range(1135, 1143), cue="javana 4 ou 5 · último = abhiññā")
+put("c17.ceto", [1142], cue="externo")
+put("c17.pubbe", range(1143, 1153))
+put("c17.pubbe", [1147], cue="passado exclusivo")
+put("c17.dibba", range(1153, 1155), cue="4 dhamma")
+put("c17.anagata", range(1155, 1164))
+put("c17.anagata", [1159], cue="futuro exclusivo")
+put("c17.kamma", range(1164, 1168), cue="5 divisões")
+put("c17.end", [1168, 1169])
+
+# Chapter 18
+put("c18.intro", [1170, 1171, 1172])
+put("c18.dist", [1173], tiles=ct(52), cue="paññā de visão profunda, com o citta meritório")
+put("c18.dist", range(1174, 1179), tiles=ct(3, 52))
+put("c18.dist", [1175], tiles=ct(3), cue="saññā: apenas percebe")
+put("c18.dist", [1179], tiles=ct(52), cue="paññā: destrói a escuridão da ilusão")
+put("c18.dist", [1180], tiles=ct(52))
+put("c18.kinds", range(1181, 1186), cue="1 · 2 (mundana, supramundana) · 3 (pensamento, ouvir, desenvolvimento)")
+put("c18.patisam", range(1186, 1192), cue="4 paṭisambhidā")
+put("c18.patisam", [1187], cue="5 atthā")
+put("c18.patisam", [1188], cue="5 dhammā")
+put("c18.soil", range(1192, 1195), cue="5 visuddhi")
+put("c18.khandha", [1195], cue="5 khandha")
+put("c18.rupa", [1197], cue="28")
+put("c18.rupa", [1202], cue="4 + 24 = 28")
+put("c18.vedana", [1198], tiles=ct(2))
+put("c18.sanna", [1199], tiles=ct(3))
+put("c18.sankhara", [1200], tiles=ct(4, 5, 6, 7, 8, 9, 10, 11, 12, 13))
+put("c18.vinn", [1201])
+put("c18.vinn", [1203], cue="81 cittas mundanos")
+put("c18.nama", [1204, 1205, 1206, 1207, 1208, 1209], cue="nāma: 4 · rūpa: 1")
+put("c18.convention", [1210], cue="carro = partes · ser = agregados")
+put("c18.puppet", range(1211, 1214))
+put("c18.stakes", [1214, 1215])
+put("c18.mutual", range(1216, 1224))
+put("c18.blind", [1221, 1222, 1223])
+put("c18.purity", [1224])
+put("c18.purity", [1225, 1226])
+put("c18.end", [1226])
+
+# Chapter 19
+put("c19.intro", [1227, 1228])
+put("c19.body", range(1229, 1232), cue="32 partes")
+put("c19.causes", [1232], cue="avijjā · taṇhā · upādāna · kamma = 4 + āhāra")
+put("c19.roles", [1233, 1234, 1235])
+put("c19.visual", range(1236, 1239), cue="olho + forma + luz → consciência")
+put("c19.three", [1238, 1239], cue="passado · presente · futuro")
+put("c19.doubts", [1240], cue="5 + 5")
+put("c19.doubts", [1241], cue="6 (presente) → total 16")
+put("c19.kamma", [1243], cue="4 por tempo")
+put("c19.kamma", [1244], cue="4 por peso")
+put("c19.kamma", [1245], cue="4 por função")
+put("c19.noagent", range(1246, 1252))
+put("c19.views", [1251], cue="62")
+put("c19.seeds", [1249, 1250])
+put("c19.fire", [1254, 1255, 1256, 1257])
+put("c19.emptiness", [1258])
+put("c19.end", [1259, 1260, 1261, 1262])
+
+# Chapter 20
+put("c20.intro", [1263, 1264, 1265])
+put("c20.udaya", [1264], cue="udaya · vaya")
+put("c20.nothing", range(1266, 1270))
+put("c20.fifty", range(1270, 1272), cue="5 × 10 = 50")
+put("c20.similes", range(1274, 1276), cue="4 símiles")
+put("c20.first", [1276, 1277])
+put("c20.upakkilesa", [1278], cue="10")
+put("c20.upakkilesa", [1279], cue="brilho · pīti · passaddhi · ñāṇa · saddhā · sati · sukha · upekkhā · viriya · nikanti = 10")
+put("c20.obhasa", [1282, 1283, 1284])
+put("c20.piti", [1285], cue="5 tipos de pīti")
+put("c20.passaddhi", [1286, 1287], cue="kāya + citta")
+put("c20.bliss", [1288, 1289, 1290])
+put("c20.path", [1291, 1292, 1293, 1294, 1295, 1296, 1297], cue="caminho = conhecimento de visão profunda")
+put("c18.rupa", [1196], cue="passado, futuro, presente · interno, externo")
+put("c19.kamma", [1242], cue="vidas: esta, próxima, subsequentes, ineficaz")
+put("c19.views", [1252, 1253])
+put("c20.fifty", [1272, 1273], cue="ocorrência e cessação de cada agregado")
+put("c20.upakkilesa", [1280, 1281], cue="só para quem pratica corretamente")
+put("c20.end", [])
+
+
 def main() -> int:
     ids = {n[0] for n in NODES}
     for nid, parent, *_ in NODES:
@@ -889,7 +1049,7 @@ def main() -> int:
     payload = {
         "schemaVersion": 1,
         "work": "abhidhammavatara",
-        "status": "chapters 1-16 hand-curated",
+        "status": "chapters 1-20 hand-curated",
         "nodes": [
             {k: v for k, v in {"id": i, "parent": p, "pali": pali, "label": label, "tiles": tiles}.items() if v is not None or k == "parent"}
             for i, p, pali, label, tiles in NODES
