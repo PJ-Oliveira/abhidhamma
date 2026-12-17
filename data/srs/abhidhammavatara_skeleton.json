@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "work": "abhidhammavatara",
- "status": "chapters 1-20 hand-curated",
+ "status": "chapters 1-24 hand-curated",
  "nodes": [
   {
    "id": "c1",
@@ -2870,6 +2870,366 @@
     "pt": "Conclusão do capítulo",
     "en": "Chapter conclusion",
     "es": "Conclusión del capítulo"
+   }
+  },
+  {
+   "id": "c21",
+   "parent": null,
+   "pali": "Vipassanāvīthi · ñāṇa",
+   "label": {
+    "pt": "O ápice da visão profunda e os nove conhecimentos",
+    "en": "The peak of insight and the nine knowledges",
+    "es": "El ápice de la visión profunda y los nueve conocimientos"
+   }
+  },
+  {
+   "id": "c21.intro",
+   "parent": "c21",
+   "pali": "Uddesa",
+   "label": {
+    "pt": "Apresentação",
+    "en": "Introduction",
+    "es": "Presentación"
+   }
+  },
+  {
+   "id": "c21.eight",
+   "parent": "c21",
+   "pali": "Aṭṭha ñāṇāni",
+   "label": {
+    "pt": "Os oito conhecimentos, e o nono",
+    "en": "The eight knowledges, and the ninth",
+    "es": "Los ocho conocimientos, y el noveno"
+   }
+  },
+  {
+   "id": "c21.anuloma",
+   "parent": "c21",
+   "pali": "Saccānulomañāṇa",
+   "label": {
+    "pt": "O conhecimento de conformidade com a verdade",
+    "en": "The knowledge of conformity to truth",
+    "es": "El conocimiento de conformidad con la verdad"
+   }
+  },
+  {
+   "id": "c21.upekkha",
+   "parent": "c21",
+   "pali": "Saṅkhārupekkhā",
+   "label": {
+    "pt": "A equanimidade em relação às formações",
+    "en": "Equanimity towards formations",
+    "es": "La ecuanimidad hacia las formaciones"
+   }
+  },
+  {
+   "id": "c21.javana",
+   "parent": "c21",
+   "pali": "Parikamma · upacāra · anuloma",
+   "label": {
+    "pt": "Preparação, acesso e conformidade",
+    "en": "Preparation, access and conformity",
+    "es": "Preparación, acceso y conformidad"
+   }
+  },
+  {
+   "id": "c21.names",
+   "parent": "c21",
+   "pali": "Nomes do ápice",
+   "label": {
+    "pt": "Os nomes louvados pelo Sábio",
+    "en": "The names praised by the Sage",
+    "es": "Los nombres alabados por el Sabio"
+   }
+  },
+  {
+   "id": "c21.gotrabhu",
+   "parent": "c21",
+   "pali": "Gotrabhū",
+   "label": {
+    "pt": "A mudança de linhagem, rumo ao Nibbāna",
+    "en": "Change of lineage, towards Nibbāna",
+    "es": "El cambio de linaje, hacia el Nibbāna"
+   }
+  },
+  {
+   "id": "c21.end",
+   "parent": "c21",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão do capítulo",
+    "en": "Chapter conclusion",
+    "es": "Conclusión del capítulo"
+   }
+  },
+  {
+   "id": "c22",
+   "parent": null,
+   "pali": "Maggañāṇa · phala",
+   "label": {
+    "pt": "Os quatro caminhos e seus frutos",
+    "en": "The four paths and their fruits",
+    "es": "Los cuatro caminos y sus frutos"
+   }
+  },
+  {
+   "id": "c22.intro",
+   "parent": "c22",
+   "pali": "Uddesa",
+   "label": {
+    "pt": "Apresentação",
+    "en": "Introduction",
+    "es": "Presentación"
+   }
+  },
+  {
+   "id": "c22.gotrabhu",
+   "parent": "c22",
+   "pali": "Gotrabhū · entre ambos",
+   "label": {
+    "pt": "A mudança de linhagem, entre o mundano e o caminho",
+    "en": "Change of lineage, between the worldly and the path",
+    "es": "El cambio de linaje, entre lo mundano y el camino"
+   }
+  },
+  {
+   "id": "c22.maggo",
+   "parent": "c22",
+   "pali": "Ñāṇadassana · magga",
+   "label": {
+    "pt": "O conhecimento e visão do caminho",
+    "en": "The knowledge and vision of the path",
+    "es": "El conocimiento y visión del camino"
+   }
+  },
+  {
+   "id": "c22.phala",
+   "parent": "c22",
+   "pali": "Phalacitta",
+   "label": {
+    "pt": "Os cittas de fruição",
+    "en": "The fruition cittas",
+    "es": "Los cittas de fruición"
+   }
+  },
+  {
+   "id": "c22.sotapanna",
+   "parent": "c22",
+   "pali": "Sotāpanna",
+   "label": {
+    "pt": "A entrada na corrente",
+    "en": "Stream-entry",
+    "es": "La entrada en la corriente"
+   }
+  },
+  {
+   "id": "c22.review",
+   "parent": "c22",
+   "pali": "Paccavekkhaṇā",
+   "label": {
+    "pt": "A revisão: dezenove conhecimentos e cinco campos",
+    "en": "Reviewing: nineteen knowledges and five fields",
+    "es": "La revisión: diecinueve conocimientos y cinco campos"
+   }
+  },
+  {
+   "id": "c22.sakadagami",
+   "parent": "c22",
+   "pali": "Sakadāgāmī",
+   "label": {
+    "pt": "O uma-vez-retornante",
+    "en": "The once-returner",
+    "es": "El que vuelve una vez"
+   }
+  },
+  {
+   "id": "c22.anagami",
+   "parent": "c22",
+   "pali": "Anāgāmī",
+   "label": {
+    "pt": "O não-retornante",
+    "en": "The non-returner",
+    "es": "El no retornante"
+   }
+  },
+  {
+   "id": "c22.arahant",
+   "parent": "c22",
+   "pali": "Arahatta",
+   "label": {
+    "pt": "O Arahant, o campo supremo de mérito",
+    "en": "The Arahant, the supreme field of merit",
+    "es": "El Arahant, el campo supremo de mérito"
+   }
+  },
+  {
+   "id": "c22.end",
+   "parent": "c22",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão das quatro purificações",
+    "en": "Conclusion of the four purifications",
+    "es": "Conclusión de las cuatro purificaciones"
+   }
+  },
+  {
+   "id": "c23",
+   "parent": null,
+   "pali": "Pahānakicca",
+   "label": {
+    "pt": "O que cada conhecimento abandona e realiza",
+    "en": "What each knowledge abandons and realises",
+    "es": "Lo que cada conocimiento abandona y realiza"
+   }
+  },
+  {
+   "id": "c23.intro",
+   "parent": "c23",
+   "pali": "Uddesa",
+   "label": {
+    "pt": "Apresentação",
+    "en": "Introduction",
+    "es": "Presentación"
+   }
+  },
+  {
+   "id": "c23.kicca",
+   "parent": "c23",
+   "pali": "Kicca (4)",
+   "label": {
+    "pt": "As quatro funções: compreender, abandonar, realizar, desenvolver",
+    "en": "The four functions: comprehending, abandoning, realising, developing",
+    "es": "Las cuatro funciones: comprender, abandonar, realizar, desarrollar"
+   }
+  },
+  {
+   "id": "c23.lamp",
+   "parent": "c23",
+   "pali": "Dīpa-upamā",
+   "label": {
+    "pt": "O símile da lâmpada",
+    "en": "The lamp simile",
+    "es": "El símil de la lámpara"
+   }
+  },
+  {
+   "id": "c23.sun",
+   "parent": "c23",
+   "pali": "Sūriya-upamā",
+   "label": {
+    "pt": "O símile do sol",
+    "en": "The sun simile",
+    "es": "El símil del sol"
+   }
+  },
+  {
+   "id": "c23.ship",
+   "parent": "c23",
+   "pali": "Nāvā-upamā",
+   "label": {
+    "pt": "O símile do grande navio",
+    "en": "The great ship simile",
+    "es": "El símil del gran barco"
+   }
+  },
+  {
+   "id": "c23.lokut",
+   "parent": "c23",
+   "pali": "Lokuttara bhāvanā",
+   "label": {
+    "pt": "O desenvolvimento supramundano",
+    "en": "Supramundane development",
+    "es": "El desarrollo supramundano"
+   }
+  },
+  {
+   "id": "c23.end",
+   "parent": "c23",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Conclusão do capítulo",
+    "en": "Chapter conclusion",
+    "es": "Conclusión del capítulo"
+   }
+  },
+  {
+   "id": "c24",
+   "parent": null,
+   "pali": "Paccayaniddesa · colofão",
+   "label": {
+    "pt": "As condições e o colofão do tratado",
+    "en": "The conditions and the colophon",
+    "es": "Las condiciones y el colofón"
+   }
+  },
+  {
+   "id": "c24.intro",
+   "parent": "c24",
+   "pali": "Uddesa",
+   "label": {
+    "pt": "Apresentação das condições",
+    "en": "Introduction to the conditions",
+    "es": "Presentación de las condiciones"
+   }
+  },
+  {
+   "id": "c24.paccaya",
+   "parent": "c24",
+   "pali": "Paccaya (24)",
+   "label": {
+    "pt": "As condições entre matéria, mente e misto",
+    "en": "Conditions among matter, mind and the mixed",
+    "es": "Las condiciones entre materia, mente y mixto"
+   }
+  },
+  {
+   "id": "c24.time",
+   "parent": "c24",
+   "pali": "Kāla",
+   "label": {
+    "pt": "As condições quanto ao tempo",
+    "en": "The conditions by time",
+    "es": "Las condiciones según el tiempo"
+   }
+  },
+  {
+   "id": "c24.colophon",
+   "parent": "c24",
+   "pali": "Colofão",
+   "label": {
+    "pt": "Louvor, dedicatória e local de composição",
+    "en": "Praise, dedication and place of composition",
+    "es": "Alabanza, dedicatoria y lugar de composición"
+   }
+  },
+  {
+   "id": "c24.wish",
+   "parent": "c24",
+   "pali": "Pattidāna",
+   "label": {
+    "pt": "Dedicação do mérito a todos os seres",
+    "en": "Dedication of merit to all beings",
+    "es": "Dedicación del mérito a todos los seres"
+   }
+  },
+  {
+   "id": "c24.bless",
+   "parent": "c24",
+   "pali": "Maṅgala",
+   "label": {
+    "pt": "Bênçãos: chuva, reis, mosteiro",
+    "en": "Blessings: rain, kings, the monastery",
+    "es": "Bendiciones: lluvia, reyes, monasterio"
+   }
+  },
+  {
+   "id": "c24.end",
+   "parent": "c24",
+   "pali": "Nigamana",
+   "label": {
+    "pt": "Final do tratado",
+    "en": "End of the treatise",
+    "es": "Fin del tratado"
    }
   }
  ],
@@ -9205,6 +9565,590 @@
    "n": 1297,
    "node": "c20.path",
    "cue": "caminho = conhecimento de visão profunda"
+  },
+  {
+   "n": 1298,
+   "node": "c21.intro",
+   "cue": "8 + 1 = 9"
+  },
+  {
+   "n": 1299,
+   "node": "c21.eight",
+   "cue": "8 ñāṇa"
+  },
+  {
+   "n": 1300,
+   "node": "c21.eight",
+   "cue": "udayabbaya · bhaṅga · bhaya · ādīnava · nibbidā · muñcitukamyatā · paṭisaṅkhā · saṅkhārupekkhā"
+  },
+  {
+   "n": 1301,
+   "node": "c21.eight",
+   "cue": "saṅkhārupekkhā = 8º"
+  },
+  {
+   "n": 1302,
+   "node": "c21.anuloma",
+   "cue": "anuloma · ápice = mudança de linhagem"
+  },
+  {
+   "n": 1303,
+   "node": "c21.anuloma",
+   "cue": "anuloma · ápice = mudança de linhagem"
+  },
+  {
+   "n": 1304,
+   "node": "c21.anuloma",
+   "cue": "anuloma · ápice = mudança de linhagem"
+  },
+  {
+   "n": 1305,
+   "node": "c21.anuloma",
+   "cue": "anuloma · ápice = mudança de linhagem"
+  },
+  {
+   "n": 1306,
+   "node": "c21.anuloma",
+   "cue": "anuloma · ápice = mudança de linhagem"
+  },
+  {
+   "n": 1307,
+   "node": "c21.upekkha",
+   "cue": "formações como impermanentes"
+  },
+  {
+   "n": 1308,
+   "node": "c21.upekkha",
+   "cue": "formações como impermanentes"
+  },
+  {
+   "n": 1309,
+   "node": "c21.upekkha",
+   "cue": "formações como impermanentes"
+  },
+  {
+   "n": 1310,
+   "node": "c21.upekkha",
+   "cue": "formações como impermanentes"
+  },
+  {
+   "n": 1311,
+   "node": "c21.javana",
+   "cue": "parikamma → upacāra → anuloma"
+  },
+  {
+   "n": 1312,
+   "node": "c21.javana",
+   "cue": "parikamma → upacāra → anuloma"
+  },
+  {
+   "n": 1313,
+   "node": "c21.javana",
+   "cue": "parikamma → upacāra → anuloma"
+  },
+  {
+   "n": 1314,
+   "node": "c21.names",
+   "cue": "8 conhecimentos anteriores"
+  },
+  {
+   "n": 1315,
+   "node": "c21.names",
+   "cue": "8 conhecimentos anteriores"
+  },
+  {
+   "n": 1316,
+   "node": "c21.gotrabhu",
+   "cue": "gotrabhū · Nibbāna como linhagem"
+  },
+  {
+   "n": 1317,
+   "node": "c21.names",
+   "cue": "8 conhecimentos anteriores"
+  },
+  {
+   "n": 1318,
+   "node": "c21.end"
+  },
+  {
+   "n": 1319,
+   "node": "c22.gotrabhu",
+   "cue": "entre o mundano e o caminho"
+  },
+  {
+   "n": 1320,
+   "node": "c22.gotrabhu",
+   "cue": "entre o mundano e o caminho"
+  },
+  {
+   "n": 1321,
+   "node": "c22.gotrabhu",
+   "cue": "entre o mundano e o caminho"
+  },
+  {
+   "n": 1322,
+   "node": "c22.gotrabhu",
+   "cue": "entre o mundano e o caminho"
+  },
+  {
+   "n": 1323,
+   "node": "c22.maggo",
+   "cue": "sem-sinal · incondicionado · Nibbāna · 6 condições"
+  },
+  {
+   "n": 1324,
+   "node": "c22.maggo",
+   "cue": "sem-sinal · incondicionado · Nibbāna · 6 condições"
+  },
+  {
+   "n": 1325,
+   "node": "c22.maggo",
+   "cue": "sem-sinal · incondicionado · Nibbāna · 6 condições"
+  },
+  {
+   "n": 1326,
+   "node": "c22.maggo",
+   "cue": "sem-sinal · incondicionado · Nibbāna · 6 condições"
+  },
+  {
+   "n": 1327,
+   "node": "c22.maggo",
+   "cue": "sem-sinal · incondicionado · Nibbāna · 6 condições"
+  },
+  {
+   "n": 1328,
+   "node": "c22.maggo",
+   "cue": "sem-sinal · incondicionado · Nibbāna · 6 condições"
+  },
+  {
+   "n": 1329,
+   "node": "c22.maggo",
+   "cue": "sem-sinal · incondicionado · Nibbāna · 6 condições"
+  },
+  {
+   "n": 1330,
+   "node": "c22.maggo",
+   "cue": "conformidade e mudança de linhagem: um só processo"
+  },
+  {
+   "n": 1331,
+   "node": "c22.maggo",
+   "cue": "conformidade e mudança de linhagem: um só processo"
+  },
+  {
+   "n": 1332,
+   "node": "c22.maggo",
+   "cue": "conformidade e mudança de linhagem: um só processo"
+  },
+  {
+   "n": 1333,
+   "node": "c22.maggo",
+   "cue": "destrói cobiça, ódio e ilusão · fecha os apāya"
+  },
+  {
+   "n": 1334,
+   "node": "c22.maggo",
+   "cue": "destrói cobiça, ódio e ilusão · fecha os apāya"
+  },
+  {
+   "n": 1335,
+   "node": "c22.maggo",
+   "cue": "destrói cobiça, ódio e ilusão · fecha os apāya"
+  },
+  {
+   "n": 1336,
+   "node": "c22.maggo",
+   "cue": "destrói cobiça, ódio e ilusão · fecha os apāya"
+  },
+  {
+   "n": 1337,
+   "node": "c22.maggo",
+   "cue": "destrói cobiça, ódio e ilusão · fecha os apāya"
+  },
+  {
+   "n": 1338,
+   "node": "c22.maggo",
+   "cue": "ñāṇadassana"
+  },
+  {
+   "n": 1339,
+   "node": "c22.phala",
+   "cue": "2 ou 3 fruições"
+  },
+  {
+   "n": 1340,
+   "node": "c22.phala",
+   "cue": "2 ou 3 fruições"
+  },
+  {
+   "n": 1341,
+   "node": "c22.phala",
+   "cue": "2 ou 3 fruições"
+  },
+  {
+   "n": 1342,
+   "node": "c22.phala",
+   "cue": "2 ou 3 fruições"
+  },
+  {
+   "n": 1343,
+   "node": "c22.phala",
+   "cue": "2 ou 3 fruições"
+  },
+  {
+   "n": 1344,
+   "node": "c22.sotapanna",
+   "cue": "sotāpanna"
+  },
+  {
+   "n": 1345,
+   "node": "c22.review",
+   "cue": "19 conhecimentos de revisão · 5 campos"
+  },
+  {
+   "n": 1346,
+   "node": "c22.review",
+   "cue": "19 conhecimentos de revisão · 5 campos"
+  },
+  {
+   "n": 1347,
+   "node": "c22.review",
+   "cue": "19 conhecimentos de revisão · 5 campos"
+  },
+  {
+   "n": 1348,
+   "node": "c22.review",
+   "cue": "19 conhecimentos de revisão · 5 campos"
+  },
+  {
+   "n": 1349,
+   "node": "c22.review",
+   "cue": "19 conhecimentos de revisão · 5 campos"
+  },
+  {
+   "n": 1350,
+   "node": "c22.sakadagami",
+   "cue": "atenuação da má-vontade e do desejo sensual"
+  },
+  {
+   "n": 1351,
+   "node": "c22.sakadagami",
+   "cue": "atenuação da má-vontade e do desejo sensual"
+  },
+  {
+   "n": 1352,
+   "node": "c22.sakadagami",
+   "cue": "atenuação da má-vontade e do desejo sensual"
+  },
+  {
+   "n": 1353,
+   "node": "c22.sakadagami",
+   "cue": "atenuação da má-vontade e do desejo sensual"
+  },
+  {
+   "n": 1354,
+   "node": "c22.sakadagami",
+   "cue": "atenuação da má-vontade e do desejo sensual"
+  },
+  {
+   "n": 1355,
+   "node": "c22.sakadagami",
+   "cue": "atenuação da má-vontade e do desejo sensual"
+  },
+  {
+   "n": 1356,
+   "node": "c22.anagami",
+   "cue": "destruição total da má-vontade e do desejo sensual"
+  },
+  {
+   "n": 1357,
+   "node": "c22.anagami",
+   "cue": "destruição total da má-vontade e do desejo sensual"
+  },
+  {
+   "n": 1358,
+   "node": "c22.anagami",
+   "cue": "destruição total da má-vontade e do desejo sensual"
+  },
+  {
+   "n": 1359,
+   "node": "c22.anagami",
+   "cue": "destruição total da má-vontade e do desejo sensual"
+  },
+  {
+   "n": 1360,
+   "node": "c22.anagami",
+   "cue": "destruição total da má-vontade e do desejo sensual"
+  },
+  {
+   "n": 1361,
+   "node": "c22.anagami",
+   "cue": "destruição total da má-vontade e do desejo sensual"
+  },
+  {
+   "n": 1362,
+   "node": "c22.anagami",
+   "cue": "destruição total da má-vontade e do desejo sensual"
+  },
+  {
+   "n": 1363,
+   "node": "c22.anagami",
+   "cue": "destruição total da má-vontade e do desejo sensual"
+  },
+  {
+   "n": 1364,
+   "node": "c22.anagami",
+   "cue": "destruição total da má-vontade e do desejo sensual"
+  },
+  {
+   "n": 1365,
+   "node": "c22.anagami",
+   "cue": "destruição total da má-vontade e do desejo sensual"
+  },
+  {
+   "n": 1366,
+   "node": "c22.arahant",
+   "cue": "8ª pessoa nobre"
+  },
+  {
+   "n": 1367,
+   "node": "c22.arahant",
+   "cue": "8ª pessoa nobre"
+  },
+  {
+   "n": 1368,
+   "node": "c22.arahant",
+   "cue": "8ª pessoa nobre"
+  },
+  {
+   "n": 1369,
+   "node": "c22.arahant",
+   "cue": "8ª pessoa nobre"
+  },
+  {
+   "n": 1370,
+   "node": "c22.arahant",
+   "cue": "8ª pessoa nobre"
+  },
+  {
+   "n": 1371,
+   "node": "c22.arahant",
+   "cue": "8ª pessoa nobre"
+  },
+  {
+   "n": 1372,
+   "node": "c22.arahant",
+   "cue": "8ª pessoa nobre"
+  },
+  {
+   "n": 1373,
+   "node": "c22.end"
+  },
+  {
+   "n": 1374,
+   "node": "c22.end"
+  },
+  {
+   "n": 1375,
+   "node": "c23.intro"
+  },
+  {
+   "n": 1376,
+   "node": "c23.intro"
+  },
+  {
+   "n": 1377,
+   "node": "c23.intro"
+  },
+  {
+   "n": 1378,
+   "node": "c23.kicca",
+   "cue": "compreender · abandonar · realizar · desenvolver = 4"
+  },
+  {
+   "n": 1379,
+   "node": "c23.kicca",
+   "cue": "compreender · abandonar · realizar · desenvolver = 4"
+  },
+  {
+   "n": 1380,
+   "node": "c23.lamp",
+   "cue": "4 funções num único momento"
+  },
+  {
+   "n": 1381,
+   "node": "c23.lamp",
+   "cue": "4 funções num único momento"
+  },
+  {
+   "n": 1382,
+   "node": "c23.lamp",
+   "cue": "4 funções num único momento"
+  },
+  {
+   "n": 1383,
+   "node": "c23.kicca",
+   "cue": "dukkha · origem · caminho · cessação"
+  },
+  {
+   "n": 1384,
+   "node": "c23.kicca",
+   "cue": "dukkha · origem · caminho · cessação"
+  },
+  {
+   "n": 1385,
+   "node": "c23.sun",
+   "cue": "4 funções"
+  },
+  {
+   "n": 1386,
+   "node": "c23.sun",
+   "cue": "4 funções"
+  },
+  {
+   "n": 1387,
+   "node": "c23.ship",
+   "cue": "4 funções"
+  },
+  {
+   "n": 1388,
+   "node": "c23.ship",
+   "cue": "4 funções"
+  },
+  {
+   "n": 1389,
+   "node": "c23.ship",
+   "cue": "4 funções"
+  },
+  {
+   "n": 1390,
+   "node": "c23.ship",
+   "cue": "4 funções"
+  },
+  {
+   "n": 1391,
+   "node": "c23.ship",
+   "cue": "4 funções"
+  },
+  {
+   "n": 1392,
+   "node": "c23.lokut"
+  },
+  {
+   "n": 1393,
+   "node": "c23.lokut"
+  },
+  {
+   "n": 1394,
+   "node": "c23.end"
+  },
+  {
+   "n": 1395,
+   "node": "c24.intro"
+  },
+  {
+   "n": 1396,
+   "node": "c24.paccaya",
+   "cue": "7 · 11 · 21 · 15 · 13 · 4 · 6 maneiras"
+  },
+  {
+   "n": 1397,
+   "node": "c24.paccaya",
+   "cue": "7 · 11 · 21 · 15 · 13 · 4 · 6 maneiras"
+  },
+  {
+   "n": 1398,
+   "node": "c24.paccaya",
+   "cue": "7 · 11 · 21 · 15 · 13 · 4 · 6 maneiras"
+  },
+  {
+   "n": 1399,
+   "node": "c24.time",
+   "cue": "15 presente · 5 passado · 1 dois · 3"
+  },
+  {
+   "n": 1400,
+   "node": "c24.colophon",
+   "cue": "Sumati · Kāverapaṭṭana · Mahāvihāra"
+  },
+  {
+   "n": 1401,
+   "node": "c24.colophon",
+   "cue": "Sumati · Kāverapaṭṭana · Mahāvihāra"
+  },
+  {
+   "n": 1402,
+   "node": "c24.colophon",
+   "cue": "Sumati · Kāverapaṭṭana · Mahāvihāra"
+  },
+  {
+   "n": 1403,
+   "node": "c24.colophon",
+   "cue": "Sumati · Kāverapaṭṭana · Mahāvihāra"
+  },
+  {
+   "n": 1404,
+   "node": "c24.colophon",
+   "cue": "Sumati · Kāverapaṭṭana · Mahāvihāra"
+  },
+  {
+   "n": 1405,
+   "node": "c24.colophon",
+   "cue": "Sumati · Kāverapaṭṭana · Mahāvihāra"
+  },
+  {
+   "n": 1406,
+   "node": "c24.colophon",
+   "cue": "Sumati · Kāverapaṭṭana · Mahāvihāra"
+  },
+  {
+   "n": 1407,
+   "node": "c24.colophon",
+   "cue": "Sumati · Kāverapaṭṭana · Mahāvihāra"
+  },
+  {
+   "n": 1408,
+   "node": "c24.wish",
+   "cue": "todos os seres"
+  },
+  {
+   "n": 1409,
+   "node": "c24.wish",
+   "cue": "todos os seres"
+  },
+  {
+   "n": 1410,
+   "node": "c24.bless",
+   "cue": "Kāverapaṭṭana · Kelāsa · Kaṇhadāsa"
+  },
+  {
+   "n": 1411,
+   "node": "c24.bless",
+   "cue": "Kāverapaṭṭana · Kelāsa · Kaṇhadāsa"
+  },
+  {
+   "n": 1412,
+   "node": "c24.bless",
+   "cue": "Kāverapaṭṭana · Kelāsa · Kaṇhadāsa"
+  },
+  {
+   "n": 1413,
+   "node": "c24.bless",
+   "cue": "Kāverapaṭṭana · Kelāsa · Kaṇhadāsa"
+  },
+  {
+   "n": 1414,
+   "node": "c24.bless",
+   "cue": "Kāverapaṭṭana · Kelāsa · Kaṇhadāsa"
+  },
+  {
+   "n": 1415,
+   "node": "c24.bless",
+   "cue": "Kāverapaṭṭana · Kelāsa · Kaṇhadāsa"
+  },
+  {
+   "n": 1416,
+   "node": "c24.end"
   }
  ]
 }

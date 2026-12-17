@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Source of the Abhidhammāvatāra verse skeleton (chapters 1–20), hand-curated.
+"""Source of the Abhidhammāvatāra verse skeleton (chapters 1–24), hand-curated.
 
 Writes data/srs/abhidhammavatara_skeleton.json, read by the reading mode of Verse Quest.
 
   - NODES: each chapter is a tree. A node has an id, a parent (None for the chapter root), a Pāli label, a
     localized label, and optionally the Synthesis tiles (cetasika ids ct_01..ct_52) that make up that group.
-  - VERSES: each verse of chapters 1–20 hangs on exactly one node. A verse may name tiles (highlighted in the
+  - VERSES: each verse of chapters 1–24 hangs on exactly one node. A verse may name tiles (highlighted in the
     group) and carry a cue: the arithmetic or structure the verse encodes, written in Pāli terms and numbers
     so it reads the same in every language.
 
@@ -1040,6 +1040,96 @@ put("c20.upakkilesa", [1280, 1281], cue="só para quem pratica corretamente")
 put("c20.end", [])
 
 
+NODES += [
+    # ── Chapter 21 · Vipassanā ápice e conformidade ──
+    ("c21", None, "Vipassanāvīthi · ñāṇa", L("O ápice da visão profunda e os nove conhecimentos", "The peak of insight and the nine knowledges", "El ápice de la visión profunda y los nueve conocimientos"), None),
+    ("c21.intro", "c21", "Uddesa", L("Apresentação", "Introduction", "Presentación"), None),
+    ("c21.eight", "c21", "Aṭṭha ñāṇāni", L("Os oito conhecimentos, e o nono", "The eight knowledges, and the ninth", "Los ocho conocimientos, y el noveno"), None),
+    ("c21.anuloma", "c21", "Saccānulomañāṇa", L("O conhecimento de conformidade com a verdade", "The knowledge of conformity to truth", "El conocimiento de conformidad con la verdad"), None),
+    ("c21.upekkha", "c21", "Saṅkhārupekkhā", L("A equanimidade em relação às formações", "Equanimity towards formations", "La ecuanimidad hacia las formaciones"), None),
+    ("c21.javana", "c21", "Parikamma · upacāra · anuloma", L("Preparação, acesso e conformidade", "Preparation, access and conformity", "Preparación, acceso y conformidad"), None),
+    ("c21.names", "c21", "Nomes do ápice", L("Os nomes louvados pelo Sábio", "The names praised by the Sage", "Los nombres alabados por el Sabio"), None),
+    ("c21.gotrabhu", "c21", "Gotrabhū", L("A mudança de linhagem, rumo ao Nibbāna", "Change of lineage, towards Nibbāna", "El cambio de linaje, hacia el Nibbāna"), None),
+    ("c21.end", "c21", "Nigamana", L("Conclusão do capítulo", "Chapter conclusion", "Conclusión del capítulo"), None),
+    # ── Chapter 22 · Maggañāṇa · phala · paccavekkhaṇā ──
+    ("c22", None, "Maggañāṇa · phala", L("Os quatro caminhos e seus frutos", "The four paths and their fruits", "Los cuatro caminos y sus frutos"), None),
+    ("c22.intro", "c22", "Uddesa", L("Apresentação", "Introduction", "Presentación"), None),
+    ("c22.gotrabhu", "c22", "Gotrabhū · entre ambos", L("A mudança de linhagem, entre o mundano e o caminho", "Change of lineage, between the worldly and the path", "El cambio de linaje, entre lo mundano y el camino"), None),
+    ("c22.maggo", "c22", "Ñāṇadassana · magga", L("O conhecimento e visão do caminho", "The knowledge and vision of the path", "El conocimiento y visión del camino"), None),
+    ("c22.phala", "c22", "Phalacitta", L("Os cittas de fruição", "The fruition cittas", "Los cittas de fruición"), None),
+    ("c22.sotapanna", "c22", "Sotāpanna", L("A entrada na corrente", "Stream-entry", "La entrada en la corriente"), None),
+    ("c22.review", "c22", "Paccavekkhaṇā", L("A revisão: dezenove conhecimentos e cinco campos", "Reviewing: nineteen knowledges and five fields", "La revisión: diecinueve conocimientos y cinco campos"), None),
+    ("c22.sakadagami", "c22", "Sakadāgāmī", L("O uma-vez-retornante", "The once-returner", "El que vuelve una vez"), None),
+    ("c22.anagami", "c22", "Anāgāmī", L("O não-retornante", "The non-returner", "El no retornante"), None),
+    ("c22.arahant", "c22", "Arahatta", L("O Arahant, o campo supremo de mérito", "The Arahant, the supreme field of merit", "El Arahant, el campo supremo de mérito"), None),
+    ("c22.end", "c22", "Nigamana", L("Conclusão das quatro purificações", "Conclusion of the four purifications", "Conclusión de las cuatro purificaciones"), None),
+    # ── Chapter 23 · Pahāna e kicca dos conhecimentos ──
+    ("c23", None, "Pahānakicca", L("O que cada conhecimento abandona e realiza", "What each knowledge abandons and realises", "Lo que cada conocimiento abandona y realiza"), None),
+    ("c23.intro", "c23", "Uddesa", L("Apresentação", "Introduction", "Presentación"), None),
+    ("c23.kicca", "c23", "Kicca (4)", L("As quatro funções: compreender, abandonar, realizar, desenvolver", "The four functions: comprehending, abandoning, realising, developing", "Las cuatro funciones: comprender, abandonar, realizar, desarrollar"), None),
+    ("c23.lamp", "c23", "Dīpa-upamā", L("O símile da lâmpada", "The lamp simile", "El símil de la lámpara"), None),
+    ("c23.sun", "c23", "Sūriya-upamā", L("O símile do sol", "The sun simile", "El símil del sol"), None),
+    ("c23.ship", "c23", "Nāvā-upamā", L("O símile do grande navio", "The great ship simile", "El símil del gran barco"), None),
+    ("c23.lokut", "c23", "Lokuttara bhāvanā", L("O desenvolvimento supramundano", "Supramundane development", "El desarrollo supramundano"), None),
+    ("c23.end", "c23", "Nigamana", L("Conclusão do capítulo", "Chapter conclusion", "Conclusión del capítulo"), None),
+    # ── Chapter 24 · Paccaya e colofão ──
+    ("c24", None, "Paccayaniddesa · colofão", L("As condições e o colofão do tratado", "The conditions and the colophon", "Las condiciones y el colofón"), None),
+    ("c24.intro", "c24", "Uddesa", L("Apresentação das condições", "Introduction to the conditions", "Presentación de las condiciones"), None),
+    ("c24.paccaya", "c24", "Paccaya (24)", L("As condições entre matéria, mente e misto", "Conditions among matter, mind and the mixed", "Las condiciones entre materia, mente y mixto"), None),
+    ("c24.time", "c24", "Kāla", L("As condições quanto ao tempo", "The conditions by time", "Las condiciones según el tiempo"), None),
+    ("c24.colophon", "c24", "Colofão", L("Louvor, dedicatória e local de composição", "Praise, dedication and place of composition", "Alabanza, dedicatoria y lugar de composición"), None),
+    ("c24.wish", "c24", "Pattidāna", L("Dedicação do mérito a todos os seres", "Dedication of merit to all beings", "Dedicación del mérito a todos los seres"), None),
+    ("c24.bless", "c24", "Maṅgala", L("Bênçãos: chuva, reis, mosteiro", "Blessings: rain, kings, the monastery", "Bendiciones: lluvia, reyes, monasterio"), None),
+    ("c24.end", "c24", "Nigamana", L("Final do tratado", "End of the treatise", "Fin del tratado"), None),
+]
+
+# Chapter 21
+put("c21.intro", [1298, 1299, 1300, 1301], cue="8 + 1 = 9")
+put("c21.eight", [1299], cue="8 ñāṇa")
+put("c21.eight", [1300], cue="udayabbaya · bhaṅga · bhaya · ādīnava · nibbidā · muñcitukamyatā · paṭisaṅkhā · saṅkhārupekkhā")
+put("c21.eight", [1301], cue="saṅkhārupekkhā = 8º")
+put("c21.anuloma", [1302, 1303, 1304, 1305, 1306], cue="anuloma · ápice = mudança de linhagem")
+put("c21.upekkha", [1307, 1308, 1309, 1310], cue="formações como impermanentes")
+put("c21.javana", [1311, 1312, 1313], cue="parikamma → upacāra → anuloma")
+put("c21.names", [1314, 1315, 1316, 1317], cue="8 conhecimentos anteriores")
+put("c21.gotrabhu", [1316, 1318], cue="gotrabhū · Nibbāna como linhagem")
+put("c21.end", [1318])
+
+# Chapter 22
+put("c22.intro", [1319])
+put("c22.gotrabhu", [1319, 1320, 1321, 1322], cue="entre o mundano e o caminho")
+put("c22.maggo", [1323, 1324, 1325, 1326, 1327, 1328, 1329], cue="sem-sinal · incondicionado · Nibbāna · 6 condições")
+put("c22.maggo", [1330, 1331, 1332], cue="conformidade e mudança de linhagem: um só processo")
+put("c22.maggo", [1333, 1334, 1335, 1336, 1337], cue="destrói cobiça, ódio e ilusão · fecha os apāya")
+put("c22.maggo", [1338], cue="ñāṇadassana")
+put("c22.phala", [1339, 1340, 1341, 1342, 1343], cue="2 ou 3 fruições")
+put("c22.sotapanna", [1344], cue="sotāpanna")
+put("c22.review", [1345, 1346, 1347, 1348, 1349], cue="19 conhecimentos de revisão · 5 campos")
+put("c22.sakadagami", [1350, 1351, 1352, 1353, 1354, 1355], cue="atenuação da má-vontade e do desejo sensual")
+put("c22.anagami", [1356, 1357, 1358, 1359, 1360, 1361, 1362, 1363, 1364, 1365], cue="destruição total da má-vontade e do desejo sensual")
+put("c22.arahant", [1366, 1367, 1368, 1369, 1370, 1371, 1372], cue="8ª pessoa nobre")
+put("c22.end", [1373, 1374])
+
+# Chapter 23
+put("c23.intro", [1375, 1376, 1377])
+put("c23.kicca", [1378, 1379], cue="compreender · abandonar · realizar · desenvolver = 4")
+put("c23.lamp", [1380, 1381, 1382], cue="4 funções num único momento")
+put("c23.sun", [1385, 1386], cue="4 funções")
+put("c23.ship", [1387, 1388, 1389, 1390, 1391], cue="4 funções")
+put("c23.lokut", [1392, 1393, 1394])
+put("c23.end", [1394])
+put("c23.kicca", [1383, 1384], cue="dukkha · origem · caminho · cessação")
+
+# Chapter 24
+put("c24.intro", [1395])
+put("c24.paccaya", [1396, 1397, 1398], cue="7 · 11 · 21 · 15 · 13 · 4 · 6 maneiras")
+put("c24.time", [1399], cue="15 presente · 5 passado · 1 dois · 3")
+put("c24.colophon", [1400, 1401, 1402, 1403, 1404, 1405, 1406, 1407], cue="Sumati · Kāverapaṭṭana · Mahāvihāra")
+put("c24.wish", [1408, 1409], cue="todos os seres")
+put("c24.bless", [1410, 1411, 1412, 1413, 1414, 1415, 1416], cue="Kāverapaṭṭana · Kelāsa · Kaṇhadāsa")
+put("c24.end", [1416])
+
+
 def main() -> int:
     ids = {n[0] for n in NODES}
     for nid, parent, *_ in NODES:
@@ -1049,7 +1139,7 @@ def main() -> int:
     payload = {
         "schemaVersion": 1,
         "work": "abhidhammavatara",
-        "status": "chapters 1-20 hand-curated",
+        "status": "chapters 1-24 hand-curated",
         "nodes": [
             {k: v for k, v in {"id": i, "parent": p, "pali": pali, "label": label, "tiles": tiles}.items() if v is not None or k == "parent"}
             for i, p, pali, label, tiles in NODES
