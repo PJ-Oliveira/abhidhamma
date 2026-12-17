@@ -1,4 +1,4 @@
-import { CITTA_TILES_89, L, PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=4d1af7c1";
+import { CITTA_TILES_89, L, PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=4dab0a4b";
 export const TILE_WIDTH = 220;
 export const TILE_HEIGHT = 160;
 export const SNAP_THRESHOLD_PX = 34;

@@ -1,5 +1,5 @@
-import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=4d1af7c1";
-import { glossOf, groupNodeOf, nodePath, tokenizeLine, } from "./skeleton-engine.js?v=4d1af7c1";
+import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=4dab0a4b";
+import { glossOf, groupNodeOf, nodePath, tokenizeLine, } from "./skeleton-engine.js?v=4dab0a4b";
 const COPY = {
     pt: {
         read: "Ler e entender",
@@ -131,7 +131,7 @@ export function structureHtml(verse, sk, lang, linkSiblings) {
         })
             .join("")
         : "";
-    const siblings = (sk.versesByNode.get(sv.node) ?? []).filter((n) => n !== verse.n);
+    const siblings = sk.versesByNode.get(sv.node).filter((n) => n !== verse.n);
     const sibHtml = siblings.length
         ? `<p class="av-rd-siblings">${esc(c.sameBranch)}: ${siblings
             .map((n) => (linkSiblings ? `<button type="button" class="av-rd-chip" data-rd-goto="${n}">${n}</button>` : `<span class="av-rd-chip">${n}</span>`))

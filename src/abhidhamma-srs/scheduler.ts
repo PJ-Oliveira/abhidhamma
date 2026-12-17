@@ -834,7 +834,7 @@ export function computeAllChapterProgress(
 
   for (let i = 0; i < ordered.length; i++) {
     const meta = ordered[i]!;
-    const chCards = byChapter.get(meta.chapter) ?? [];
+    const chCards = byChapter.get(meta.chapter)!; // every listed chapter was registered above
 
     let atomTotal = 0;
     let atomMemorized = 0;
@@ -876,12 +876,11 @@ export function computeAllChapterProgress(
     let lockedRemainingPrevAtoms = 0;
     if (i > 0) {
       const prevMeta = ordered[i - 1]!;
-      const prevProgress = result.get(prevMeta.chapter);
-      if (prevProgress) {
-        const requiredAtoms = Math.ceil((prevProgress.atomTotal * meta.unlockPrevAtomPct) / 100);
-        unlocked = prevProgress.unlocked && prevProgress.atomMemorized >= requiredAtoms;
-        lockedRemainingPrevAtoms = Math.max(0, requiredAtoms - prevProgress.atomMemorized);
-      }
+      // The previous chapter was computed on the previous iteration.
+      const prevProgress = result.get(prevMeta.chapter)!;
+      const requiredAtoms = Math.ceil((prevProgress.atomTotal * meta.unlockPrevAtomPct) / 100);
+      unlocked = prevProgress.unlocked && prevProgress.atomMemorized >= requiredAtoms;
+      lockedRemainingPrevAtoms = Math.max(0, requiredAtoms - prevProgress.atomMemorized);
     }
 
     const houseUnlocked = unlocked && atomMasteryPct >= meta.houseUnlockAtomPct;
@@ -1031,10 +1030,11 @@ export function buildStudyQueue(
   const newUnlocked: AbhidhammaCard[] = [];
 
   for (const card of scopedCards) {
+    // A card whose chapter is not in the list has no progress entry and is skipped.
     const prog = progressMap.get(card.chapter);
-    const meta = metaByChapter.get(card.chapter);
-    const chCards = cardsByChapter.get(card.chapter) ?? [];
-    if (!prog || !meta || !prog.unlocked) continue;
+    if (!prog?.unlocked) continue;
+    const meta = metaByChapter.get(card.chapter)!;
+    const chCards = cardsByChapter.get(card.chapter)!;
 
     const st = states[card.id];
     if (filterMode === "leeches") {
@@ -1151,10 +1151,11 @@ export function computeProportionalExtraBatch(
   let studied = 0;
   let fragile = 0;
   for (const card of scoped) {
+    // A card whose chapter is not in the list has no progress entry and is skipped.
     const prog = progressMap.get(card.chapter);
-    const meta = metaByChapter.get(card.chapter);
-    const chCards = cardsByChapter.get(card.chapter) ?? [];
-    if (!prog || !meta || !prog.unlocked) continue;
+    if (!prog?.unlocked) continue;
+    const meta = metaByChapter.get(card.chapter)!;
+    const chCards = cardsByChapter.get(card.chapter)!;
     const st = states[card.id];
     if (!st || st.phase === "new") {
       if (isCardUnlocked(card, chCards, meta, states, prog.unlocked)) unlockedNew++;

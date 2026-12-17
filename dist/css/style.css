@@ -6029,8 +6029,9 @@ progress.mnem-progress-bar::-moz-progress-bar {
 .av-anki-hint-gloss { color: #5a4636; }
 .av-anki-back { border-top: 1px dashed #d5c5ae; padding-top: 16px; margin-bottom: 16px; }
 /* Anki · stronger cues: a word's meaning under it on tap, the structure cue on the front, word by word on the back */
-.av-anki-pali .pali-word.is-open { display: inline-flex; flex-direction: column; align-items: center; vertical-align: top; line-height: 1.5; }
-.av-anki-pali .pali-word.is-open::after {
+/* Every word that has a meaning shows it under the word; the one word without a meaning is explained by the hints. */
+.av-anki-pali .pali-word[data-gloss] { display: inline-flex; flex-direction: column; align-items: center; vertical-align: top; line-height: 1.5; }
+.av-anki-pali .pali-word[data-gloss]::after {
   content: attr(data-gloss); max-width: 16ch; font-family: "Segoe UI", Roboto, "Noto Sans", sans-serif;
   font-size: 0.68rem; font-weight: 600; line-height: 1.2; color: #3e5a43; text-align: center; overflow-wrap: anywhere;
 }

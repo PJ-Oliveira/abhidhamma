@@ -1,4 +1,4 @@
-import { DEFAULT_ANKI_CONFIG, DEFAULT_LEARN_AHEAD_MS, createInitialAnkiCardState, isCardMemorized, localDayString, normalizeAnkiConfig, scheduleAnkiCard, } from "../abhidhamma-srs/scheduler.js?v=4d1af7c1";
+import { DEFAULT_ANKI_CONFIG, DEFAULT_LEARN_AHEAD_MS, createInitialAnkiCardState, isCardMemorized, localDayString, normalizeAnkiConfig, scheduleAnkiCard, } from "../abhidhamma-srs/scheduler.js?v=4dab0a4b";
 export const AVATARA_ANKI_STORAGE_KEY = "abhidhammavatara.anki.v1";
 const WORD_RE = /[\p{L}\p{M}]+/gu;
 export function paliDifficulty(lines) {
@@ -34,7 +34,7 @@ export function buildAvataraAnkiDeck(verses) {
     const byChapter = new Map();
     const cards = [];
     for (const ch of chapters) {
-        const sorted = (groups.get(ch) ?? []).slice().sort(compareDifficulty);
+        const sorted = groups.get(ch).slice().sort(compareDifficulty);
         byChapter.set(ch, sorted);
         cards.push(...sorted);
     }

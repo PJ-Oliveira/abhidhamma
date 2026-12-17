@@ -1,7 +1,7 @@
-import { t } from "./i18n.js?v=4d1af7c1";
-import { settings } from "./state.js?v=4d1af7c1";
-import { createLogger } from "./logger.js?v=4d1af7c1";
-import { makeActivatable } from "./a11y.js?v=4d1af7c1";
+import { t } from "./i18n.js?v=4dab0a4b";
+import { settings } from "./state.js?v=4dab0a4b";
+import { createLogger } from "./logger.js?v=4dab0a4b";
+import { makeActivatable } from "./a11y.js?v=4dab0a4b";
 const log = createLogger("search");
 const MAX_RESULTS = 50;
 let shardManifest = null;
@@ -25,8 +25,7 @@ async function ensureManifest() {
     }
 }
 function shardKeyFor(token) {
-    const ch = token.normalize("NFC")[0] ?? "";
-    return /\p{L}/u.test(ch) ? ch.toLowerCase() : "misc";
+    return token.normalize("NFC")[0].toLowerCase();
 }
 async function loadShard(key) {
     const cached = shardCache.get(key);

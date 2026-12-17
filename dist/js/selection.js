@@ -1,6 +1,6 @@
-import { lookupPali } from "./dictionary.js?v=4d1af7c1";
-import { settings } from "./state.js?v=4d1af7c1";
-import { t } from "./i18n.js?v=4d1af7c1";
+import { lookupPali } from "./dictionary.js?v=4dab0a4b";
+import { settings } from "./state.js?v=4dab0a4b";
+import { t } from "./i18n.js?v=4dab0a4b";
 let selectedWordSpans = [];
 let popoverEl = null;
 let contentEl = null;
@@ -38,9 +38,6 @@ function highlightPaliWords(words) {
     for (const span of selectedWordSpans) {
         span.classList.add("pali-word-selected");
     }
-}
-export function lookupPaliWordInDictionary(word) {
-    activateDictionaryTabWithWord(word);
 }
 export function isDictionaryPanelOpen() {
     const sidePanel = document.getElementById("side-panel");
@@ -129,15 +126,13 @@ async function handleMouseUp(e) {
                 if (wordRegex.test(text[offset] || text[offset - 1] || "")) {
                     let start = offset;
                     let end = offset;
-                    while (start > 0 && wordRegex.test(text[start - 1] || ""))
+                    while (start > 0 && wordRegex.test(text[start - 1]))
                         start--;
-                    while (end < text.length && wordRegex.test(text[end] || ""))
+                    while (end < text.length && wordRegex.test(text[end]))
                         end++;
-                    if (start < end) {
-                        range.setStart(range.startContainer, start);
-                        range.setEnd(range.startContainer, end);
-                        selectedText = range.toString().trim();
-                    }
+                    range.setStart(range.startContainer, start);
+                    range.setEnd(range.startContainer, end);
+                    selectedText = range.toString().trim();
                 }
             }
         }
@@ -319,7 +314,7 @@ async function buildPopover(rect, segDiv, selectedInPali, selectedText) {
     }
     popoverEl.style.visibility = "hidden";
     popoverEl.classList.remove("hidden");
-    positionPopover(rect);
+    positionPopover(popoverEl, rect);
     popoverEl.style.visibility = "";
 }
 function renderDictHit(entry) {
@@ -350,9 +345,7 @@ function renderDictHit(entry) {
 function isCoreEntry(entry) {
     return "senses" in entry;
 }
-function positionPopover(rect) {
-    if (!popoverEl)
-        return;
+function positionPopover(popoverEl, rect) {
     const vpW = window.innerWidth;
     const vpH = window.innerHeight;
     const popW = popoverEl.offsetWidth || 320;

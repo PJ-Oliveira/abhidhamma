@@ -252,6 +252,12 @@ describe("Core Modules Full Unit Coverage (Logger, i18n, State, Tree, Ontology, 
     expect(onNoteHover).toHaveBeenCalledWith(expect.any(MouseEvent), "Variant reading");
     sup.dispatchEvent(new MouseEvent("mouseleave"));
     expect(onNoteHover).toHaveBeenCalledWith(null);
+    // A note index with no text does not open the tooltip
+    onNoteHover.mockClear();
+    sup.dataset.note = "99";
+    sup.dispatchEvent(new MouseEvent("mouseenter"));
+    expect(onNoteHover).not.toHaveBeenCalled();
+    sup.dataset.note = "0";
 
     // Commentary en monolingual without pali & es fallback to pt
     renderSegments(

@@ -1,6 +1,6 @@
-import { t } from "./i18n.js?v=4d1af7c1";
-import { settings } from "./state.js?v=4d1af7c1";
-import { createLogger } from "./logger.js?v=4d1af7c1";
+import { t } from "./i18n.js?v=4dab0a4b";
+import { settings } from "./state.js?v=4dab0a4b";
+import { createLogger } from "./logger.js?v=4dab0a4b";
 const log = createLogger("export");
 let glossaryData = null;
 async function loadGlossary() {
@@ -405,7 +405,7 @@ export function linkifyText(text, termsMap, linkPrefix = "glossary.xhtml", isTra
             out += escHtml(parts[i] || "");
         }
         else {
-            const word = parts[i] || "";
+            const word = parts[i];
             const lower = word.toLowerCase().normalize("NFC");
             const termId = (!isTranslation || isSafeTranslationGlossaryTerm(lower)) ? termsMap.get(lower) : undefined;
             if (termId) {
@@ -2068,11 +2068,11 @@ ${glossaryInnerHtml}
     const ncxGroupPoints = [];
     for (const [grp, gData] of groupMap) {
         const grpPo = nextPlayOrder();
-        const firstGroupHref = gData.works.values().next().value?.parts[0]?.href ?? "nav.xhtml";
+        const firstGroupHref = gData.works.values().next().value.parts[0].href;
         const ncxWorkPoints = [];
         for (const [workId, wData] of gData.works) {
             const workPo = nextPlayOrder();
-            const firstWorkHref = wData.parts[0]?.href ?? "nav.xhtml";
+            const firstWorkHref = wData.parts[0].href;
             const ncxPartPoints = [];
             for (const pf of wData.parts) {
                 const partPo = nextPlayOrder();
@@ -2117,11 +2117,11 @@ ${glossNcxPoint}
     const shortNavLists = [];
     const fullNavLists = [];
     for (const [, gData] of groupMap) {
-        const firstGroupHref = gData.works.values().next().value?.parts[0]?.href ?? "nav.xhtml";
+        const firstGroupHref = gData.works.values().next().value.parts[0].href;
         const shortWorkLis = [];
         const fullWorkLis = [];
         for (const [, wData] of gData.works) {
-            const firstWorkHref = wData.parts[0]?.href ?? "nav.xhtml";
+            const firstWorkHref = wData.parts[0].href;
             const shortPartLinks = wData.parts
                 .map((pf) => `<a href="${pf.href}">${escHtml(pf.partTitle)}</a>`)
                 .join(" · ");
@@ -2600,7 +2600,7 @@ export function initExportPanel(manifest, container, getCurrentWorkId) {
             const title = partKeys.length === 1
                 ? `${work.title} — ${partLabel}`
                 : work.title;
-            const workGroup = allWorks.find((w) => w.work.id === work.id)?.group ?? "";
+            const workGroup = allWorks.find((w) => w.work.id === work.id).group;
             const isCommentaryWork = workGroup === "comentarios";
             const glossary = await loadGlossary();
             const usedTerms = collectUsedTerms(allSegs, glossary, isCommentaryWork);

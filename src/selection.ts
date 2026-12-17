@@ -47,11 +47,6 @@ function highlightPaliWords(words: HTMLElement[]): void {
   }
 }
 
-/** Opens the dictionary panel and searches one Pāli word. Used by the reader and the Anki cards. */
-export function lookupPaliWordInDictionary(word: string): void {
-  activateDictionaryTabWithWord(word);
-}
-
 /** True while the side panel is expanded on the dictionary tab. */
 export function isDictionaryPanelOpen(): boolean {
   const sidePanel = document.getElementById("side-panel");
@@ -148,13 +143,12 @@ async function handleMouseUp(e: MouseEvent): Promise<void> {
         if (wordRegex.test(text[offset] || text[offset - 1] || "")) {
           let start = offset;
           let end = offset;
-          while (start > 0 && wordRegex.test(text[start - 1] || "")) start--;
-          while (end < text.length && wordRegex.test(text[end] || "")) end++;
-          if (start < end) {
-            range.setStart(range.startContainer, start);
-            range.setEnd(range.startContainer, end);
-            selectedText = range.toString().trim();
-          }
+          while (start > 0 && wordRegex.test(text[start - 1]!)) start--;
+          while (end < text.length && wordRegex.test(text[end]!)) end++;
+          // The matched character is a letter, so the range always covers at least one.
+          range.setStart(range.startContainer, start);
+          range.setEnd(range.startContainer, end);
+          selectedText = range.toString().trim();
         }
       }
     }
@@ -359,7 +353,7 @@ async function buildPopover(
 
   popoverEl.style.visibility = "hidden";
   popoverEl.classList.remove("hidden");
-  positionPopover(rect);
+  positionPopover(popoverEl, rect);
   popoverEl.style.visibility = "";
 }
 
@@ -398,8 +392,7 @@ function isCoreEntry(entry: CoreDictEntry | DictEntry): entry is CoreDictEntry {
   return "senses" in entry;
 }
 
-function positionPopover(rect: DOMRect): void {
-  if (!popoverEl) return;
+function positionPopover(popoverEl: HTMLElement, rect: DOMRect): void {
   const vpW = window.innerWidth;
   const vpH = window.innerHeight;
   const popW = popoverEl.offsetWidth || 320;

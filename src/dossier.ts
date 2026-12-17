@@ -53,7 +53,7 @@ const LANG_BLOCK_FALLBACK: UiLang = "en";
 export function localizeDossierLangBlocks(root: HTMLElement, uiLang: UiLang): void {
   const groups = new Map<Element, Map<string, HTMLElement[]>>();
   root.querySelectorAll<HTMLElement>("[data-dossier-lang]").forEach((node) => {
-    const parent = node.parentElement ?? root;
+    const parent = node.parentElement!; // a descendant of root always has a parent
     const name = node.dataset.dossierLangGroup ?? "";
     const byName = groups.get(parent) ?? new Map<string, HTMLElement[]>();
     const group = byName.get(name) ?? [];

@@ -281,23 +281,8 @@ export class AvataraGameView {
     callbacks: GameViewCallbacks
   ): void {
     const s = getAvataraStrings(lang);
-    const challenge = this.queue[this.index];
-
-    if (!challenge) {
-      container.innerHTML = `
-        <div class="av-game-shell">
-          <div class="av-subnav">
-            <button type="button" class="av-btn av-btn-ghost" data-action="back-lobby">${esc(s.gameBackToLobby)}</button>
-          </div>
-          <div class="av-empty-card"><p>${esc(s.gameNoChallenges)}</p></div>
-        </div>
-      `;
-      container.querySelector('[data-action="back-lobby"]')?.addEventListener("click", () => {
-        this.resetToLobby();
-        this.render(container, dataset, progress, lang, callbacks);
-      });
-      return;
-    }
+    // the play button is disabled when the chosen chapter has no challenges, so a queue is never empty here
+    const challenge = this.queue[this.index]!;
 
     let bodyHtml = "";
     if (this.activeMode === "gatha_forge") {
@@ -357,8 +342,8 @@ export class AvataraGameView {
 
     this.wireChallengeInputs(container, challenge, dataset, progress, lang, callbacks);
 
+    // the button is disabled until canSubmit, and becomes the next button once answered
     container.querySelector('[data-action="submit-answer"]')?.addEventListener("click", () => {
-      if (!this.canSubmit(challenge) || this.lastEvaluation) return;
       const evalRes = this.evaluateCurrent(challenge);
       const recorded = callbacks.onRecordAttempt({
         challengeId: challenge.id,
@@ -561,7 +546,7 @@ export class AvataraGameView {
   ): void {
     const s = getAvataraStrings(lang);
     const total = this.queue.length;
-    const pct = total > 0 ? Math.round((this.sessionCorrect / total) * 100) : 0;
+    const pct = Math.round((this.sessionCorrect / total) * 100); // the summary only follows at least one challenge
 
     container.innerHTML = `
       <div class="av-game-shell">
@@ -663,20 +648,20 @@ export class AvataraGameView {
       return evaluateGathaForge(
         challenge as GathaForgeChallenge,
         this.gathaChosenTokens,
-        this.gathaChosenTika ?? -1
+        this.gathaChosenTika!
       );
     }
     if (this.activeMode === "ekavidhadi_matrix") {
-      return evaluateEkavidhadiMatrix(challenge as EkavidhadiMatrixChallenge, this.singleChoice ?? -1);
+      return evaluateEkavidhadiMatrix(challenge as EkavidhadiMatrixChallenge, this.singleChoice!);
     }
     if (this.activeMode === "codana_arena") {
       return evaluateCodanaArena(
         challenge as CodanaArenaChallenge,
-        this.codanaFallacyChoice ?? -1,
-        this.codanaRefutationChoice ?? -1
+        this.codanaFallacyChoice!,
+        this.codanaRefutationChoice!
       );
     }
-    return evaluateLakkhanaUpama(challenge as LakkhanaUpamaChallenge, this.singleChoice ?? -1);
+    return evaluateLakkhanaUpama(challenge as LakkhanaUpamaChallenge, this.singleChoice!);
   }
 
   private getExplanationText(challenge: AnyChallenge, lang: AvataraLang): string {

@@ -1,8 +1,8 @@
-import { previewAnkiIntervals } from "../abhidhamma-srs/scheduler.js?v=4d1af7c1";
-import { lookupPaliWordInOpenDictionary } from "../selection.js?v=4d1af7c1";
-import { interlinearHtml, readingCopy, structureHtml } from "./reading-view.js?v=4d1af7c1";
-import { glossOf, nodePath } from "./skeleton-engine.js?v=4d1af7c1";
-import { applyAvataraAnkiRating, buildAvataraAnkiQueue, cardStateOf, isDueInSession, summarizeChapter, summarizeDeck, } from "./anki-engine.js?v=4d1af7c1";
+import { previewAnkiIntervals } from "../abhidhamma-srs/scheduler.js?v=4dab0a4b";
+import { lookupPaliWordInOpenDictionary } from "../selection.js?v=4dab0a4b";
+import { interlinearHtml, readingCopy, structureHtml } from "./reading-view.js?v=4dab0a4b";
+import { glossOf, nodePath } from "./skeleton-engine.js?v=4dab0a4b";
+import { applyAvataraAnkiRating, buildAvataraAnkiQueue, cardStateOf, isDueInSession, summarizeChapter, summarizeDeck, } from "./anki-engine.js?v=4dab0a4b";
 export const ANKI_STRINGS = {
     pt: {
         title: "Anki — Abhidhammāvatāra",
@@ -99,7 +99,7 @@ function paliLineHtml(line, words, lang) {
     let last = 0;
     for (const m of line.matchAll(re)) {
         const word = m[0];
-        const at = m.index ?? 0;
+        const at = m.index;
         html += esc(line.slice(last, at));
         const g = words && lang ? glossOf(words, word) : null;
         const gloss = g ? ` data-gloss="${esc(g.text[lang])}"` : "";

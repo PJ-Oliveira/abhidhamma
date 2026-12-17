@@ -495,7 +495,7 @@ export function linkifyText(
     if (i % 2 === 0) {
       out += escHtml(parts[i] || "");
     } else {
-      const word = parts[i] || "";
+      const word = parts[i]!; // odd indexes of a split with a capturing group are always words
       const lower = word.toLowerCase().normalize("NFC");
       const termId = (!isTranslation || isSafeTranslationGlossaryTerm(lower)) ? termsMap.get(lower) : undefined;
       if (termId) {
@@ -2391,12 +2391,12 @@ ${glossaryInnerHtml}
 
   for (const [grp, gData] of groupMap) {
     const grpPo = nextPlayOrder();
-    const firstGroupHref = gData.works.values().next().value?.parts[0]?.href ?? "nav.xhtml";
+    const firstGroupHref = gData.works.values().next().value!.parts[0]!.href;
     const ncxWorkPoints: string[] = [];
 
     for (const [workId, wData] of gData.works) {
       const workPo = nextPlayOrder();
-      const firstWorkHref = wData.parts[0]?.href ?? "nav.xhtml";
+      const firstWorkHref = wData.parts[0]!.href;
       const ncxPartPoints: string[] = [];
 
       for (const pf of wData.parts) {
@@ -2449,12 +2449,12 @@ ${glossNcxPoint}
   const fullNavLists: string[] = [];
 
   for (const [, gData] of groupMap) {
-    const firstGroupHref = gData.works.values().next().value?.parts[0]?.href ?? "nav.xhtml";
+    const firstGroupHref = gData.works.values().next().value!.parts[0]!.href;
     const shortWorkLis: string[] = [];
     const fullWorkLis: string[] = [];
 
     for (const [, wData] of gData.works) {
-      const firstWorkHref = wData.parts[0]?.href ?? "nav.xhtml";
+      const firstWorkHref = wData.parts[0]!.href;
       const shortPartLinks = wData.parts
         .map((pf) => `<a href="${pf.href}">${escHtml(pf.partTitle)}</a>`)
         .join(" · ");
@@ -3016,7 +3016,7 @@ export function initExportPanel(
           ? `${work.title} — ${partLabel}`
           : work.title;
 
-      const workGroup = allWorks.find((w) => w.work.id === work.id)?.group ?? "";
+      const workGroup = allWorks.find((w) => w.work.id === work.id)!.group;
       const isCommentaryWork = workGroup === "comentarios";
 
       const glossary = await loadGlossary();
