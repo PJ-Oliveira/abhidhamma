@@ -1,5 +1,5 @@
-import { getAvataraStrings } from "./i18n.js?v=4d1af7c1";
-import { computeChapterStudySummary, computeGlobalStudySummary, getDueAvataraCards, } from "./study-engine.js?v=4d1af7c1";
+import { getAvataraStrings } from "./i18n.js?v=6429eadb";
+import { computeChapterStudySummary, computeGlobalStudySummary, getDueAvataraCards, } from "./study-engine.js?v=6429eadb";
 function esc(s) {
     if (!s)
         return "";
@@ -154,21 +154,21 @@ export class AvataraStudyView {
         });
         container.querySelectorAll('[data-action="open-chapter"]').forEach((btn) => {
             btn.addEventListener("click", () => {
-                this.activeChapter = Number(btn.dataset.chapter || 1);
+                this.activeChapter = Number(btn.dataset.chapter);
                 this.screen = "chapter";
                 this.render(container, dataset, progress, lang, callbacks);
             });
         });
         container.querySelectorAll('[data-action="chapter-srs"]').forEach((btn) => {
             btn.addEventListener("click", () => {
-                const ch = Number(btn.dataset.chapter || 1);
+                const ch = Number(btn.dataset.chapter);
                 this.startSrsSession(dataset, progress, ch);
                 this.render(container, dataset, progress, lang, callbacks);
             });
         });
         container.querySelectorAll('[data-action="chapter-game"]').forEach((btn) => {
             btn.addEventListener("click", () => {
-                const ch = Number(btn.dataset.chapter || 1);
+                const ch = Number(btn.dataset.chapter);
                 callbacks.onJumpToGameChapter(ch);
             });
         });
@@ -291,19 +291,15 @@ export class AvataraStudyView {
         });
         container.querySelectorAll('[data-action="toggle-read"]').forEach((btn) => {
             btn.addEventListener("click", () => {
-                const uid = btn.dataset.unitId;
-                if (uid)
-                    callbacks.onToggleUnitRead(uid);
+                callbacks.onToggleUnitRead(btn.dataset.unitId);
             });
         });
         container.querySelectorAll('[data-action="save-note"]').forEach((btn) => {
             btn.addEventListener("click", () => {
                 const uid = btn.dataset.unitId;
-                if (!uid)
-                    return;
                 const input = container.querySelector(`textarea[data-note-input="${uid}"]`);
                 this.savedNoteUnitId = uid;
-                callbacks.onSaveNote(uid, input?.value ?? "");
+                callbacks.onSaveNote(uid, input.value);
             });
         });
     }

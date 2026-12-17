@@ -1,5 +1,5 @@
-import { computeModeSummary, evaluateCodanaArena, evaluateEkavidhadiMatrix, evaluateGathaForge, evaluateLakkhanaUpama, selectGameQueue, } from "./game-engine.js?v=4d1af7c1";
-import { getAvataraStrings } from "./i18n.js?v=4d1af7c1";
+import { computeModeSummary, evaluateCodanaArena, evaluateEkavidhadiMatrix, evaluateGathaForge, evaluateLakkhanaUpama, selectGameQueue, } from "./game-engine.js?v=6429eadb";
+import { getAvataraStrings } from "./i18n.js?v=6429eadb";
 const MODES = [
     "gatha_forge",
     "ekavidhadi_matrix",
@@ -188,21 +188,6 @@ export class AvataraGameView {
     renderPlaying(container, dataset, progress, lang, callbacks) {
         const s = getAvataraStrings(lang);
         const challenge = this.queue[this.index];
-        if (!challenge) {
-            container.innerHTML = `
-        <div class="av-game-shell">
-          <div class="av-subnav">
-            <button type="button" class="av-btn av-btn-ghost" data-action="back-lobby">${esc(s.gameBackToLobby)}</button>
-          </div>
-          <div class="av-empty-card"><p>${esc(s.gameNoChallenges)}</p></div>
-        </div>
-      `;
-            container.querySelector('[data-action="back-lobby"]')?.addEventListener("click", () => {
-                this.resetToLobby();
-                this.render(container, dataset, progress, lang, callbacks);
-            });
-            return;
-        }
         let bodyHtml = "";
         if (this.activeMode === "gatha_forge") {
             bodyHtml = this.renderGathaForgeBody(challenge, lang);
@@ -258,8 +243,6 @@ export class AvataraGameView {
         });
         this.wireChallengeInputs(container, challenge, dataset, progress, lang, callbacks);
         container.querySelector('[data-action="submit-answer"]')?.addEventListener("click", () => {
-            if (!this.canSubmit(challenge) || this.lastEvaluation)
-                return;
             const evalRes = this.evaluateCurrent(challenge);
             const recorded = callbacks.onRecordAttempt({
                 challengeId: challenge.id,
@@ -445,7 +428,7 @@ export class AvataraGameView {
     renderSummary(container, dataset, progress, lang, callbacks) {
         const s = getAvataraStrings(lang);
         const total = this.queue.length;
-        const pct = total > 0 ? Math.round((this.sessionCorrect / total) * 100) : 0;
+        const pct = Math.round((this.sessionCorrect / total) * 100);
         container.innerHTML = `
       <div class="av-game-shell">
         <div class="av-summary-card">
@@ -533,15 +516,15 @@ export class AvataraGameView {
     }
     evaluateCurrent(challenge) {
         if (this.activeMode === "gatha_forge") {
-            return evaluateGathaForge(challenge, this.gathaChosenTokens, this.gathaChosenTika ?? -1);
+            return evaluateGathaForge(challenge, this.gathaChosenTokens, this.gathaChosenTika);
         }
         if (this.activeMode === "ekavidhadi_matrix") {
-            return evaluateEkavidhadiMatrix(challenge, this.singleChoice ?? -1);
+            return evaluateEkavidhadiMatrix(challenge, this.singleChoice);
         }
         if (this.activeMode === "codana_arena") {
-            return evaluateCodanaArena(challenge, this.codanaFallacyChoice ?? -1, this.codanaRefutationChoice ?? -1);
+            return evaluateCodanaArena(challenge, this.codanaFallacyChoice, this.codanaRefutationChoice);
         }
-        return evaluateLakkhanaUpama(challenge, this.singleChoice ?? -1);
+        return evaluateLakkhanaUpama(challenge, this.singleChoice);
     }
     getExplanationText(challenge, lang) {
         if (this.activeMode === "codana_arena") {
