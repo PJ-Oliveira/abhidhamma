@@ -6028,6 +6028,19 @@ progress.mnem-progress-bar::-moz-progress-bar {
 .av-anki-hint-word { font-family: 'Gentium Book Plus', Georgia, serif; font-style: italic; color: #2b1d14; }
 .av-anki-hint-gloss { color: #5a4636; }
 .av-anki-back { border-top: 1px dashed #d5c5ae; padding-top: 16px; margin-bottom: 16px; }
+/* Anki · stronger cues: a word's meaning under it on tap, the structure cue on the front, word by word on the back */
+.av-anki-pali .pali-word.is-open { display: inline-flex; flex-direction: column; align-items: center; vertical-align: top; line-height: 1.5; }
+.av-anki-pali .pali-word.is-open::after {
+  content: attr(data-gloss); max-width: 16ch; font-family: "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  font-size: 0.68rem; font-weight: 600; line-height: 1.2; color: #3e5a43; text-align: center; overflow-wrap: anywhere;
+}
+.av-anki-pali .pali-word[data-gloss] { text-decoration: underline dotted #b9a789; text-underline-offset: 4px; }
+.av-anki-structure { margin: -4px 0 16px; padding: 10px 12px; background: #eef3f8; border-left: 3px solid #1f4f7a; border-radius: 6px; }
+.av-anki-structure .av-anki-hints-label { color: #1f4f7a; }
+.av-anki-path { margin: 0; font-size: 0.86rem; color: #4d3b2c; overflow-wrap: anywhere; }
+.av-anki-cue { margin: 4px 0 0; font-family: "Gentium Book Plus", Georgia, serif; font-size: 1.05rem; font-weight: 700; color: #1f4f7a; overflow-wrap: anywhere; }
+.av-anki-aids { margin-top: 14px; display: flex; flex-direction: column; gap: 8px; }
+.av-anki-aids .av-rd-root { display: flex; flex-direction: column; gap: 8px; }
 .av-anki-translation { font-family: 'Gentium Book Plus', Georgia, serif; font-size: 1.05rem; line-height: 1.7; margin: 0 0 8px; overflow-wrap: anywhere; }
 .av-anki-ref { font-size: 0.8rem; color: #6b5a4a; }
 .av-anki-ratings { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
