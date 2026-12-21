@@ -23,6 +23,7 @@ const CORE_ASSETS = [
   './data/srs/abhidhammavatara_verses.json',
   './data/srs/abhidhammavatara_words.json',
   './data/srs/abhidhammavatara_skeleton.json',
+  './data/srs/abhidhammavatara_synonyms.json',
   './data/dossiers/sukkhavipassaka.html',
   './js/app.js',
   './js/dictionary.js',
@@ -93,6 +94,8 @@ const CORE_ASSETS = [
   './js/abhidhammavatara/ui.js',
   './js/abhidhammavatara/anki-engine.js',
   './js/abhidhammavatara/anki-view.js',
+  './js/abhidhammavatara/anki-choice.js',
+  './js/abhidhammavatara/synonyms.js',
 ];
 
 async function precacheAllData() {
