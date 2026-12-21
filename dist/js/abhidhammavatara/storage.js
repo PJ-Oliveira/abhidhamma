@@ -1,7 +1,7 @@
-import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=4dab0a4b";
-import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js?v=4dab0a4b";
-import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=4dab0a4b";
-import { mergeVerseQuest, sanitizeVerseQuest } from "./verse-quest-engine.js?v=4dab0a4b";
+import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=9d252d06";
+import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js?v=9d252d06";
+import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=9d252d06";
+import { mergeVerseQuest, sanitizeVerseQuest } from "./verse-quest-engine.js?v=9d252d06";
 export const AVATARA_IDB_NAME = "abhidhammavatara-study-vault-v1";
 export const AVATARA_IDB_VERSION = 1;
 const AVATARA_IDB_STORE = "snapshots";

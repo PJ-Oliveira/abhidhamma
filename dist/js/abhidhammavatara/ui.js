@@ -1,16 +1,17 @@
-import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=4dab0a4b";
-import { AvataraGameView } from "./game-view.js?v=4dab0a4b";
-import { getAvataraStrings } from "./i18n.js?v=4dab0a4b";
-import { buildAvataraAnkiDeck, loadAvataraAnkiState, parseVerseHints, saveAvataraAnkiState, } from "./anki-engine.js?v=4dab0a4b";
-import { AvataraAnkiView } from "./anki-view.js?v=4dab0a4b";
-import { avataraDatasetLoader } from "./loader.js?v=4dab0a4b";
-import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=4dab0a4b";
-import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=4dab0a4b";
-import { AvataraStudyView } from "./study-view.js?v=4dab0a4b";
-import { AvataraSynthesisView } from "./synthesis-view.js?v=4dab0a4b";
-import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js?v=4dab0a4b";
-import { AvataraVerseQuestView } from "./verse-quest-view.js?v=4dab0a4b";
-import { parseSkeleton, parseWordGloss } from "./skeleton-engine.js?v=4dab0a4b";
+import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=9d252d06";
+import { AvataraGameView } from "./game-view.js?v=9d252d06";
+import { getAvataraStrings } from "./i18n.js?v=9d252d06";
+import { buildAvataraAnkiDeck, loadAvataraAnkiState, parseVerseHints, saveAvataraAnkiState, } from "./anki-engine.js?v=9d252d06";
+import { AvataraAnkiView } from "./anki-view.js?v=9d252d06";
+import { parseSynonyms } from "./synonyms.js?v=9d252d06";
+import { avataraDatasetLoader } from "./loader.js?v=9d252d06";
+import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=9d252d06";
+import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=9d252d06";
+import { AvataraStudyView } from "./study-view.js?v=9d252d06";
+import { AvataraSynthesisView } from "./synthesis-view.js?v=9d252d06";
+import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js?v=9d252d06";
+import { AvataraVerseQuestView } from "./verse-quest-view.js?v=9d252d06";
+import { parseSkeleton, parseWordGloss } from "./skeleton-engine.js?v=9d252d06";
 function esc(s) {
     return s
         .replace(/&/g, "&amp;")
@@ -32,6 +33,8 @@ export class AbhidhammavataraUI {
     verseBank = null;
     verseBankState = "idle";
     verseHints = null;
+    synonyms = null;
+    synonymsRequested = false;
     verseHintsRequested = false;
     studyAids = { words: null, skeleton: null };
     studyAidsRequested = false;
@@ -148,6 +151,23 @@ export class AbhidhammavataraUI {
                 skeleton: skeleton.status === "fulfilled" ? parseSkeleton(skeleton.value) : null,
             };
             this.verseQuestView.setAids(this.studyAids);
+            if (this.activeTab === "anki")
+                this.render();
+        });
+    }
+    ensureVerseSynonyms() {
+        if (this.synonymsRequested)
+            return;
+        this.synonymsRequested = true;
+        void fetch("./data/srs/abhidhammavatara_synonyms.json")
+            .then((r) => (r.ok ? r.json() : Promise.reject(new Error("http"))))
+            .then((raw) => {
+            this.synonyms = parseSynonyms(raw);
+        })
+            .catch(() => {
+            this.synonyms = null;
+        })
+            .finally(() => {
             if (this.activeTab === "anki")
                 this.render();
         });
@@ -309,6 +329,7 @@ export class AbhidhammavataraUI {
         else if (this.activeTab === "anki") {
             this.ensureVerseBank();
             this.ensureVerseHints();
+            this.ensureVerseSynonyms();
             this.ensureStudyAids();
             if (this.verseBank && !this.ankiDeck)
                 this.ankiDeck = buildAvataraAnkiDeck(this.verseBank);
@@ -322,6 +343,7 @@ export class AbhidhammavataraUI {
                 lang: this.lang,
                 chapterInfo,
                 hints: this.verseHints ?? undefined,
+                synonyms: this.synonyms?.get(this.lang),
                 aids: this.studyAids,
                 loadFailed: this.verseBankState === "failed",
             }, { onUpdate: (next) => this.persistAnki(next) });
