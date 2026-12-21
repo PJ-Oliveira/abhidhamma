@@ -29,9 +29,10 @@ describe("Anki tab key-word hints (integration with the Abhi-Avatāra UI)", () =
   let mount: HTMLElement;
   let hintsCalls = 0;
 
-  const stubFetch = (hints: HintsBehaviour) => {
+  const stubFetch = (hints: HintsBehaviour, synonymsOk = true) => {
     hintsCalls = 0;
     vi.stubGlobal("fetch", vi.fn(async (url: string) => {
+      if (String(url).includes("abhidhammavatara_synonyms.json") && !synonymsOk) return { ok: false, json: async () => ({}) };
       if (String(url).includes("abhidhammavatara_hints.json")) {
         hintsCalls++;
         if (hints === "network-error") throw new Error("offline");
@@ -71,6 +72,14 @@ describe("Anki tab key-word hints (integration with the Abhi-Avatāra UI)", () =
     expect(box!.querySelectorAll("li").length).toBeGreaterThanOrEqual(1);
     expect(mount.querySelector("[data-anki-reveal]")).not.toBeNull();
     expect(box!.querySelector(".av-anki-hints-label")!.textContent).toBe("Key words");
+  });
+
+  it("opens the Anki cards even when the synonyms file cannot be fetched", async () => {
+    stubFetch("ok", false);
+    await boot("pt");
+    await openAnkiCard();
+    expect(mount.querySelector(".av-anki-pali")).not.toBeNull();
+    expect(mount.querySelector(".pali-alts")).toBeNull();
   });
 
   it("labels the hint box in Portuguese and Spanish", async () => {

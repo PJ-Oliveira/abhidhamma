@@ -6051,6 +6051,22 @@ progress.mnem-progress-bar::-moz-progress-bar {
 .av-anki-rate-2 { border-color: #c9893a; }
 .av-anki-rate-3 { border-color: #5f8f5f; }
 .av-anki-rate-4 { border-color: #3f7aa0; }
+/* Hover (or keyboard focus) on a Pāli word on the front: its two or three synonyms, above the word. */
+.av-anki-pali .pali-word { position: relative; }
+.av-anki-pali .pali-alts { position: absolute; left: 50%; bottom: calc(100% + 6px); transform: translateX(calc(-50% + var(--tip-shift, 0px))); display: none; z-index: 5; width: max-content; max-width: min(240px, 80vw); padding: 6px 10px; border-radius: 8px; background: #3f2f23; color: #fffaf2; font-family: system-ui, sans-serif; font-size: 0.85rem; font-weight: 500; line-height: 1.35; text-align: center; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2); pointer-events: none; white-space: normal; }
+.av-anki-pali .pali-word:hover > .pali-alts, .av-anki-pali .pali-word:focus-visible > .pali-alts { display: block; }
+.av-anki-modes { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin: 8px 0 12px; }
+.av-anki-choice-prompt { font-weight: 700; color: #3f2f23; margin: 14px 0 8px; }
+.av-anki-choices { display: grid; gap: 8px; margin-bottom: 14px; }
+.av-anki-choice { display: flex; gap: 10px; align-items: flex-start; text-align: left; padding: 10px 12px; border-radius: 10px; border: 2px solid #d3c3ab; background: #fffdf9; cursor: pointer; color: #3f2f23; font: inherit; }
+.av-anki-choice:disabled { cursor: default; }
+.av-anki-choice:focus-visible { outline: 3px solid #b3663f; outline-offset: 2px; }
+.av-anki-choice-letter { flex: none; width: 24px; height: 24px; border-radius: 50%; background: #efe3d0; display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; }
+.av-anki-choice.is-correct { border-color: #5f8f5f; background: #eef7ee; }
+.av-anki-choice.is-wrong { border-color: #b45a5a; background: #fbeeee; }
+.av-anki-choice-result { font-weight: 700; margin-bottom: 8px; }
+.av-anki-choice-result.is-right { color: #3f6f3f; }
+.av-anki-choice-result.is-wrong { color: #8a3c3c; }
 .av-anki-done { text-align: center; }
 @media (max-width: 560px) { .av-anki-ratings { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .av-workspace.is-wide {
