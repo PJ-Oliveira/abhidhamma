@@ -1,7 +1,7 @@
-import { localDayString } from "./study-engine.js?v=4dab0a4b";
-import { allTetradItems, applyTetradOutcome, buildTetradSession, countTetradMastered, evaluateTetradChoose, evaluateTetradType, tetradChoices, tetradKey, tetradKeyForText, tetradModeFor, tetradTile, TETRAD_CHOOSE_LEVEL, TETRAD_LABELS, TETRAD_TYPE_LEVEL, } from "./tetrad-engine.js?v=4dab0a4b";
-import { CHECKPOINTS, buildCheckpointSession, checkpointReadiness, meanSeconds, recordCheckpointResult, recordMetrics, sureErrorRate, buildBossSession, buildDailySession, buildExercise, chapterStatus, evaluateCloze2, clozeConfusionTarget, evaluateMeaning, evaluateTypedExercise, isBossUnlocked, isDue, masteredCount, playerLevel, recordBossResult, recordVerseAnswer, typedConfusionTarget, verseWords, wordsOf, } from "./verse-quest-engine.js?v=4dab0a4b";
-import { chapterTreeHtml, interlinearHtml, loadInterlinearPref, readingCopy, structureHtml, verseCardHtml, wireReading, } from "./reading-view.js?v=4dab0a4b";
+import { localDayString } from "./study-engine.js?v=9d252d06";
+import { allTetradItems, applyTetradOutcome, buildTetradSession, countTetradMastered, evaluateTetradChoose, evaluateTetradType, tetradChoices, tetradKey, tetradKeyForText, tetradModeFor, tetradTile, TETRAD_CHOOSE_LEVEL, TETRAD_LABELS, TETRAD_TYPE_LEVEL, } from "./tetrad-engine.js?v=9d252d06";
+import { CHECKPOINTS, buildCheckpointSession, checkpointReadiness, meanSeconds, recordCheckpointResult, recordMetrics, sureErrorRate, buildBossSession, buildDailySession, buildExercise, chapterStatus, evaluateCloze2, clozeConfusionTarget, evaluateMeaning, evaluateTypedExercise, isBossUnlocked, isDue, masteredCount, playerLevel, recordBossResult, recordVerseAnswer, typedConfusionTarget, verseWords, wordsOf, } from "./verse-quest-engine.js?v=9d252d06";
+import { chapterTreeHtml, interlinearHtml, loadInterlinearPref, readingCopy, structureHtml, verseCardHtml, wireReading, } from "./reading-view.js?v=9d252d06";
 const BADGE_EMOJI = {
     first_verse: "🌱", mastered_10: "📿", mastered_100: "📚", mastered_500: "🏛️", mastered_all: "👑",
     streak_7: "🔥", streak_30: "🌋", streak_100: "☀️", combo_10: "⚡", boss_first: "🛡️", boss_all: "🏆",
