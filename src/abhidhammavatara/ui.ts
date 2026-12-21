@@ -11,6 +11,7 @@ import {
   type AvataraAnkiState,
 } from "./anki-engine.js";
 import { AvataraAnkiView, type AnkiChapterInfo } from "./anki-view.js";
+import { parseSynonyms, type SynonymMap } from "./synonyms.js";
 import { avataraDatasetLoader, type AvataraDatasetLoader } from "./loader.js";
 import {
   applyImportedProgress,
@@ -64,6 +65,9 @@ export class AbhidhammavataraUI {
   private verseBankState: "idle" | "loading" | "failed" = "idle";
   /** Key-word hints for the Anki cards; optional, so a failure leaves the cards without hints. */
   private verseHints: ReadonlyMap<number, readonly AvataraAnkiHint[]> | null = null;
+  /** Per-language word synonyms for the hover on Pāli words; optional, so a failure leaves the cards plain. */
+  private synonyms: ReadonlyMap<AvataraLang, SynonymMap> | null = null;
+  private synonymsRequested = false;
   private verseHintsRequested = false;
   /** Word-by-word meanings and verse skeleton for Verse Quest's reading mode; optional like the hints. */
   private studyAids: StudyAids = { words: null, skeleton: null };
@@ -196,6 +200,22 @@ export class AbhidhammavataraUI {
       this.verseQuestView.setAids(this.studyAids);
       if (this.activeTab === "anki") this.render();
     });
+  }
+
+  private ensureVerseSynonyms(): void {
+    if (this.synonymsRequested) return;
+    this.synonymsRequested = true;
+    void fetch("./data/srs/abhidhammavatara_synonyms.json")
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error("http"))))
+      .then((raw: unknown) => {
+        this.synonyms = parseSynonyms(raw);
+      })
+      .catch(() => {
+        this.synonyms = null;
+      })
+      .finally(() => {
+        if (this.activeTab === "anki") this.render();
+      });
   }
 
   private ensureVerseHints(): void {
@@ -370,6 +390,7 @@ export class AbhidhammavataraUI {
     } else if (this.activeTab === "anki") {
       this.ensureVerseBank();
       this.ensureVerseHints();
+      this.ensureVerseSynonyms();
       this.ensureStudyAids();
       if (this.verseBank && !this.ankiDeck) this.ankiDeck = buildAvataraAnkiDeck(this.verseBank);
       const chapterInfo = new Map<number, AnkiChapterInfo>();
@@ -384,6 +405,7 @@ export class AbhidhammavataraUI {
           lang: this.lang,
           chapterInfo,
           hints: this.verseHints ?? undefined,
+          synonyms: this.synonyms?.get(this.lang),
           aids: this.studyAids,
           loadFailed: this.verseBankState === "failed",
         },

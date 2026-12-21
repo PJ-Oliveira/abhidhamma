@@ -4,7 +4,10 @@ import type { AnkiRating } from "../abhidhamma-srs/types.js";
 import type { AvataraLang } from "./types.js";
 import { interlinearHtml, readingCopy, structureHtml, type StudyAids } from "./reading-view.js";
 import { glossOf, nodePath, type WordGlossMap } from "./skeleton-engine.js";
+import { buildAvataraChoice, type AvataraAnkiChoice } from "./anki-choice.js";
+import { synonymsOf, type SynonymMap } from "./synonyms.js";
 import {
+  type AvataraAnkiCard,
   type AvataraAnkiHint,
   applyAvataraAnkiRating,
   buildAvataraAnkiQueue,
@@ -44,6 +47,14 @@ export interface AnkiStrings {
   readonly loading: string;
   readonly failed: string;
   readonly backToChapters: string;
+  readonly modeLabel: string;
+  readonly modeCards: string;
+  readonly modeChoice: string;
+  readonly modeChoiceNote: string;
+  readonly choicePrompt: string;
+  readonly choiceRight: string;
+  readonly choiceWrong: string;
+  readonly nextCard: string;
 }
 
 export const ANKI_STRINGS: Readonly<Record<AvataraLang, AnkiStrings>> = {
@@ -75,6 +86,14 @@ export const ANKI_STRINGS: Readonly<Record<AvataraLang, AnkiStrings>> = {
     loading: "Carregando versos…",
     failed: "Não foi possível carregar os versos. Verifique a conexão e recarregue a página.",
     backToChapters: "Voltar aos capítulos",
+    modeLabel: "Modo de estudo",
+    modeCards: "Cartões",
+    modeChoice: "Escolha (4 opções)",
+    modeChoiceNote: "Escolha a tradução certa entre quatro. Acertar conta como Bom e errar como Errei, pelas mesmas regras do Anki.",
+    choicePrompt: "Qual é a tradução certa deste verso?",
+    choiceRight: "Acertou.",
+    choiceWrong: "Errou. A tradução certa está marcada em verde.",
+    nextCard: "Próximo",
   },
   en: {
     title: "Anki — Abhidhammāvatāra",
@@ -104,6 +123,14 @@ export const ANKI_STRINGS: Readonly<Record<AvataraLang, AnkiStrings>> = {
     loading: "Loading verses…",
     failed: "The verses could not be loaded. Check your connection and reload the page.",
     backToChapters: "Back to chapters",
+    modeLabel: "Study mode",
+    modeCards: "Cards",
+    modeChoice: "Choice (4 options)",
+    modeChoiceNote: "Pick the right translation out of four. A right answer counts as Good and a wrong one as Again, using the same Anki rules.",
+    choicePrompt: "Which translation matches this verse?",
+    choiceRight: "Correct.",
+    choiceWrong: "Wrong. The correct translation is marked in green.",
+    nextCard: "Next",
   },
   es: {
     title: "Anki — Abhidhammāvatāra",
@@ -133,6 +160,14 @@ export const ANKI_STRINGS: Readonly<Record<AvataraLang, AnkiStrings>> = {
     loading: "Cargando versos…",
     failed: "No se pudieron cargar los versos. Revisa la conexión y recarga la página.",
     backToChapters: "Volver a los capítulos",
+    modeLabel: "Modo de estudio",
+    modeCards: "Tarjetas",
+    modeChoice: "Elección (4 opciones)",
+    modeChoiceNote: "Elige la traducción correcta entre cuatro. Acertar cuenta como Bien y fallar como Fallé, con las mismas reglas de Anki.",
+    choicePrompt: "¿Cuál es la traducción correcta de este verso?",
+    choiceRight: "Correcto.",
+    choiceWrong: "Incorrecto. La traducción correcta está marcada en verde.",
+    nextCard: "Siguiente",
   },
 };
 
@@ -152,18 +187,28 @@ export interface AvataraAnkiViewData {
   readonly nowMs?: number;
   /** Word-by-word meanings and verse skeleton (optional: the cards work without them). */
   readonly aids?: StudyAids | undefined;
+  /** Two or three synonyms per word, shown on hover over each Pāli word (optional). */
+  readonly synonyms?: SynonymMap | undefined;
 }
+
+/** Cards: reveal, then rate with the four Anki buttons. Choice: pick one of four translations; the answer sets the rating. */
+export type AnkiMode = "cards" | "choice";
 
 export interface AvataraAnkiViewCallbacks {
   readonly onUpdate: (next: AvataraAnkiState) => void;
 }
 
 interface Session {
+  readonly mode: AnkiMode;
   readonly chapter: number | null;
   readonly ids: string[];
   index: number;
   revealed: boolean;
   reviewed: number;
+  /** Options for the card on screen, kept for this card and language only. */
+  choice: { readonly id: string; readonly lang: AvataraLang; readonly value: AvataraAnkiChoice } | null;
+  /** Choice mode: the option picked for the card on screen, or null until the user picks. */
+  picked: number | null;
 }
 
 // Same word shape as the reader's PALI_WORD_RE (src/reader.ts), so a word here is looked up the same way.
@@ -174,7 +219,12 @@ const PALI_WORD_SRC =
  * Escapes one Pāli line, wrapping each word in a `.pali-word` span so it can be looked up on its own.
  * With word meanings loaded, each span carries its meaning in `data-gloss`, shown under the word on tap.
  */
-function paliLineHtml(line: string, words?: WordGlossMap | null, lang?: AvataraLang): string {
+function paliLineHtml(
+  line: string,
+  words?: WordGlossMap | null,
+  lang?: AvataraLang,
+  synonyms?: SynonymMap | null
+): string {
   const re = new RegExp(PALI_WORD_SRC, "g");
   let html = "";
   let last = 0;
@@ -184,7 +234,9 @@ function paliLineHtml(line: string, words?: WordGlossMap | null, lang?: AvataraL
     html += esc(line.slice(last, at));
     const g = words && lang ? glossOf(words, word) : null;
     const gloss = g ? ` data-gloss="${esc(g.text[lang!])}"` : "";
-    html += `<span class="pali-word" data-word="${esc(word)}"${gloss} role="button" tabindex="0">${esc(word)}</span>`;
+    const alts = synonymsOf(synonyms, word);
+    const tip = alts.length > 0 ? `<span class="pali-alts" aria-hidden="true">${esc(alts.join(" · "))}</span>` : "";
+    html += `<span class="pali-word" data-word="${esc(word)}"${gloss} role="button" tabindex="0">${esc(word)}${tip}</span>`;
     last = at + word.length;
   }
   return html + esc(line.slice(last));
@@ -205,11 +257,26 @@ const RATINGS: readonly AnkiRating[] = [1, 2, 3, 4];
  * Anki study surface for the Abhidhammāvatāra verses. Holds only the transient sitting
  * (which card is on screen); scheduling state lives in the parent via `onUpdate`.
  */
+
+/** Shifts a word's meaning tip sideways when it would run off the screen (words at either edge of a line). */
+function keepAltsOnScreen(word: HTMLElement): void {
+  const tip = word.querySelector<HTMLElement>(".pali-alts");
+  if (!tip) return;
+  tip.style.setProperty("--tip-shift", "0px");
+  const margin = 8;
+  const rect = tip.getBoundingClientRect();
+  const screen = document.documentElement.clientWidth;
+  const shift = rect.left < margin ? margin - rect.left : rect.right > screen - margin ? screen - margin - rect.right : 0;
+  tip.style.setProperty("--tip-shift", `${shift}px`);
+}
+
 export class AvataraAnkiView {
   private session: Session | null = null;
   private container: HTMLElement | null = null;
   private data: AvataraAnkiViewData | null = null;
   private callbacks: AvataraAnkiViewCallbacks | null = null;
+  /** Which kind of sitting the next session starts in; chosen on the overview. */
+  private mode: AnkiMode = "cards";
 
   public render(
     container: HTMLElement,
@@ -275,6 +342,11 @@ export class AvataraAnkiView {
           <div class="av-anki-stat"><span>${esc(s.statNewLeft)}</span><strong>${Math.min(total.newLeft, data.state.config.newCardsPerDay)}</strong></div>
         </div>
         <p class="av-anki-note">${esc(s.capNote(data.state.config.newCardsPerDay))}</p>
+        <div class="av-anki-modes" role="group" aria-label="${esc(s.modeLabel)}">
+          <button type="button" class="av-btn ${this.mode === "cards" ? "av-btn-primary" : "av-btn-ghost"}" data-anki-mode="cards" aria-pressed="${this.mode === "cards"}">${esc(s.modeCards)}</button>
+          <button type="button" class="av-btn ${this.mode === "choice" ? "av-btn-primary" : "av-btn-ghost"}" data-anki-mode="choice" aria-pressed="${this.mode === "choice"}">${esc(s.modeChoice)}</button>
+        </div>
+        ${this.mode === "choice" ? `<p class="av-anki-note">${esc(s.modeChoiceNote)}</p>` : ""}
         <div class="av-anki-actions">
           <button type="button" class="av-btn av-btn-accent av-btn-lg" data-anki-start="all"${todayAll.length === 0 ? " disabled" : ""}>
             🃏 ${esc(s.startDaily)} (${todayAll.length})
@@ -333,32 +405,14 @@ export class AvataraAnkiView {
             ${sv.cue ? `<p class="av-anki-cue" lang="pi">${esc(sv.cue)}</p>` : ""}
           </div>`
         : "";
-    const verseItem = { n: card.n, chapter: card.chapter, lines: card.lines, tr: card.tr };
-    const backAids =
-      words || (sk && sv)
-        ? `<div class="av-anki-aids" data-anki-aids>
-            <div class="av-anki-label">${esc(rc.afterTitle)}</div>
-            <div class="av-rd-root is-interlinear"><div class="av-rd-verse">${interlinearHtml(verseItem, words, data.lang)}</div>
-            ${structureHtml(verseItem, sk, data.lang, false)}</div>
-          </div>`
-        : "";
-    const intervals = previewAnkiIntervals(cardStateOf(data.state, id), data.lang, now, data.state.config);
-    const back = session.revealed
-      ? `
-        <div class="av-anki-back">
-          <div class="av-anki-label">${esc(s.backLabel)}</div>
-          <p class="av-anki-translation">${esc(card.tr[data.lang])}</p>
-          <div class="av-anki-ref">${esc(s.verseRef(card.n, card.chapter, s.prologue))}</div>
-          ${backAids}
-        </div>
-        <div class="av-anki-ratings" role="group" aria-label="${esc(s.backLabel)}">
-          ${RATINGS.map(
-            (r) => `<button type="button" class="av-anki-rate av-anki-rate-${r}" data-anki-rate="${r}">
-              <span>${esc(s.rate[r])}</span><small>${esc(intervals[r])}</small>
-            </button>`
-          ).join("")}
-        </div>`
-      : `<div class="av-anki-actions"><button type="button" class="av-btn av-btn-primary av-btn-lg" data-anki-reveal>${esc(s.reveal)}</button></div>`;
+    // The Pāli on top is the same in both modes; each word shows its meaning and its synonyms on hover.
+    const frontHtml = `<div class="av-anki-pali" lang="pi">${card.lines
+      .map((l) => paliLineHtml(l, words, data.lang, data.synonyms))
+      .join("<br>")}</div>`;
+    const bottom =
+      session.mode === "choice"
+        ? this.choiceBottomHtml(session, data, s, card, deck)
+        : this.cardBottomHtml(session, data, s, card, id, now);
 
     return `
       <section class="av-anki av-anki-session">
@@ -369,12 +423,101 @@ export class AvataraAnkiView {
         </div>
         <article class="av-anki-card">
           <div class="av-anki-label">${esc(s.frontLabel)}</div>
-          <div class="av-anki-pali" lang="pi">${card.lines.map((l) => paliLineHtml(l, words, data.lang)).join("<br>")}</div>
+          ${frontHtml}
           ${hintsHtml}
           ${cueHtml}
-          ${back}
+          ${bottom}
         </article>
       </section>`;
+  }
+
+  /** Translation, reference and the word-by-word and skeleton aids for the verse. */
+  private verseBackHtml(data: AvataraAnkiViewData, s: AnkiStrings, card: AvataraAnkiCard): string {
+    const words = data.aids?.words ?? null;
+    const sk = data.aids?.skeleton ?? null;
+    const sv = sk?.verses.get(card.n);
+    const rc = readingCopy(data.lang);
+    const verseItem = { n: card.n, chapter: card.chapter, lines: card.lines, tr: card.tr };
+    const backAids =
+      words || (sk && sv)
+        ? `<div class="av-anki-aids" data-anki-aids>
+            <div class="av-anki-label">${esc(rc.afterTitle)}</div>
+            <div class="av-rd-root is-interlinear"><div class="av-rd-verse">${interlinearHtml(verseItem, words, data.lang)}</div>
+            ${structureHtml(verseItem, sk, data.lang, false)}</div>
+          </div>`
+        : "";
+    return `
+        <div class="av-anki-back">
+          <div class="av-anki-label">${esc(s.backLabel)}</div>
+          <p class="av-anki-translation">${esc(card.tr[data.lang])}</p>
+          <div class="av-anki-ref">${esc(s.verseRef(card.n, card.chapter, s.prologue))}</div>
+          ${backAids}
+        </div>`;
+  }
+
+  /** Cards mode: reveal, then the four Anki ratings. */
+  private cardBottomHtml(
+    session: Session,
+    data: AvataraAnkiViewData,
+    s: AnkiStrings,
+    card: AvataraAnkiCard,
+    id: string,
+    now: number
+  ): string {
+    if (!session.revealed) {
+      return `<div class="av-anki-actions"><button type="button" class="av-btn av-btn-primary av-btn-lg" data-anki-reveal>${esc(s.reveal)}</button></div>`;
+    }
+    const intervals = previewAnkiIntervals(cardStateOf(data.state, id), data.lang, now, data.state.config);
+    return `${this.verseBackHtml(data, s, card)}
+        <div class="av-anki-ratings" role="group" aria-label="${esc(s.backLabel)}">
+          ${RATINGS.map(
+            (r) => `<button type="button" class="av-anki-rate av-anki-rate-${r}" data-anki-rate="${r}">
+              <span>${esc(s.rate[r])}</span><small>${esc(intervals[r])}</small>
+            </button>`
+          ).join("")}
+        </div>`;
+  }
+
+  /** Choice mode: four translations to pick from, then the result and the verse aids. */
+  private choiceBottomHtml(
+    session: Session,
+    data: AvataraAnkiViewData,
+    s: AnkiStrings,
+    card: AvataraAnkiCard,
+    deck: AvataraAnkiDeck
+  ): string {
+    const choice = this.choiceOf(session, card, deck, data.lang);
+    if (session.picked === null) {
+      return `<div class="av-anki-choice-prompt">${esc(s.choicePrompt)}</div>
+        <div class="av-anki-choices" role="group" aria-label="${esc(s.choicePrompt)}">
+          ${choice.options
+            .map(
+              (t, i) =>
+                `<button type="button" class="av-anki-choice" data-anki-choice="${i}" data-anki-correct="${choice.correct}"><span class="av-anki-choice-letter">${String.fromCharCode(65 + i)}</span><span>${esc(t)}</span></button>`
+            )
+            .join("")}
+        </div>`;
+    }
+    const right = session.picked === choice.correct;
+    const options = choice.options
+      .map((t, i) => {
+        const cls = i === choice.correct ? " is-correct" : i === session.picked ? " is-wrong" : "";
+        return `<button type="button" class="av-anki-choice${cls}" disabled><span class="av-anki-choice-letter">${String.fromCharCode(65 + i)}</span><span>${esc(t)}</span></button>`;
+      })
+      .join("");
+    return `<div class="av-anki-choice-result ${right ? "is-right" : "is-wrong"}" role="status">${esc(right ? s.choiceRight : s.choiceWrong)}</div>
+        <div class="av-anki-choices">${options}</div>
+        ${this.verseBackHtml(data, s, card)}
+        <div class="av-anki-actions"><button type="button" class="av-btn av-btn-primary av-btn-lg" data-anki-next>${esc(s.nextCard)}</button></div>`;
+  }
+
+  /** The four options for a card, computed once per card and language so the screen never reshuffles. */
+  private choiceOf(session: Session, card: AvataraAnkiCard, deck: AvataraAnkiDeck, lang: AvataraLang): AvataraAnkiChoice {
+    const cached = session.choice;
+    if (cached && cached.id === card.id && cached.lang === lang) return cached.value;
+    const value = buildAvataraChoice(deck, card, lang);
+    session.choice = { id: card.id, lang, value };
+    return value;
   }
 
   private bind(container: HTMLElement): void {
@@ -384,6 +527,12 @@ export class AvataraAnkiView {
         this.start(raw === "all" ? null : Number(raw));
       });
     });
+    container.querySelectorAll<HTMLButtonElement>("[data-anki-mode]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        this.mode = btn.dataset.ankiMode === "choice" ? "choice" : "cards";
+        this.redraw();
+      });
+    });
     container.querySelector<HTMLButtonElement>("[data-anki-reveal]")?.addEventListener("click", () => {
       if (this.session) this.session.revealed = true;
       this.redraw();
@@ -391,6 +540,14 @@ export class AvataraAnkiView {
     container.querySelectorAll<HTMLButtonElement>("[data-anki-rate]").forEach((btn) => {
       btn.addEventListener("click", () => this.rate(Number(btn.dataset.ankiRate) as AnkiRating));
     });
+    container.querySelectorAll<HTMLElement>(".av-anki-pali .pali-word").forEach((word) => {
+      word.addEventListener("pointerenter", () => keepAltsOnScreen(word));
+      word.addEventListener("focusin", () => keepAltsOnScreen(word));
+    });
+    container.querySelectorAll<HTMLButtonElement>("[data-anki-choice]").forEach((btn) => {
+      btn.addEventListener("click", () => this.pick(Number(btn.dataset.ankiChoice), Number(btn.dataset.ankiCorrect)));
+    });
+    container.querySelector<HTMLButtonElement>("[data-anki-next]")?.addEventListener("click", () => this.next());
     container.querySelector<HTMLButtonElement>("[data-anki-exit]")?.addEventListener("click", () => {
       this.session = null;
       this.redraw();
@@ -421,17 +578,17 @@ export class AvataraAnkiView {
   private start(chapter: number | null): void {
     if (!this.data?.deck) return;
     const ids = buildAvataraAnkiQueue(this.data.deck, this.data.state, this.nowOf(this.data), chapter);
-    this.session = { chapter, ids, index: 0, revealed: false, reviewed: 0 };
+    this.session = { mode: this.mode, chapter, ids, index: 0, revealed: false, reviewed: 0, choice: null, picked: null };
     this.redraw();
   }
 
-  private rate(rating: AnkiRating): void {
+  /** Applies one rating to the current card and keeps the sitting's bookkeeping; returns the new state. */
+  private commit(rating: AnkiRating): AvataraAnkiState | null {
     const session = this.session;
     const data = this.data;
-    const callbacks = this.callbacks;
-    if (!session || !data?.deck || !callbacks) return;
+    if (!session || !data?.deck || !this.callbacks) return null;
     const id = session.ids[session.index];
-    if (!id) return;
+    if (!id) return null;
     const now = this.nowOf(data);
     const next = applyAvataraAnkiRating(data.state, id, rating, now);
     const after = cardStateOf(next, id);
@@ -439,11 +596,36 @@ export class AvataraAnkiView {
     if ((after.phase === "learning" || after.phase === "relearning") && isDueInSession(after, now)) {
       session.ids.push(id);
     }
-    session.index++;
     session.reviewed++;
-    session.revealed = false;
     this.data = { ...data, state: next };
-    callbacks.onUpdate(next);
+    return next;
+  }
+
+  private rate(rating: AnkiRating): void {
+    const next = this.commit(rating);
+    const session = this.session;
+    if (!next || !session) return;
+    session.index++;
+    session.revealed = false;
+    this.callbacks?.onUpdate(next);
+  }
+
+  /** Choice mode: a right answer is rated Good, a wrong one Again. The card stays on screen to show the result. */
+  private pick(option: number, correct: number): void {
+    const session = this.session;
+    if (!session || session.picked !== null) return;
+    session.picked = option;
+    const next = this.commit(option === correct ? 3 : 1);
+    if (next) this.callbacks?.onUpdate(next);
+  }
+
+  private next(): void {
+    const session = this.session;
+    if (!session || session.picked === null) return;
+    session.index++;
+    session.picked = null;
+    session.revealed = false;
+    this.redraw();
   }
 
   private redraw(): void {
@@ -452,4 +634,3 @@ export class AvataraAnkiView {
     }
   }
 }
-

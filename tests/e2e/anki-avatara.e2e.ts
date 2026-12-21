@@ -93,6 +93,8 @@ const readCard = (page: Page): Promise<CardView> =>
     const lines = (document.querySelector('.av-anki-pali')!.innerHTML.split(/<br\s*\/?>/i)).map((h) => {
       const d = document.createElement('div');
       d.innerHTML = h;
+      // the hover meanings are not part of the verse text
+      d.querySelectorAll('.pali-alts').forEach((n) => n.remove());
       return (d.textContent ?? '').trim();
     });
     return {

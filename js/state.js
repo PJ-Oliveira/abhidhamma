@@ -1,4 +1,4 @@
-import { createLogger } from "./logger.js?v=4dab0a4b";
+import { createLogger } from "./logger.js?v=9d252d06";
 const log = createLogger("state");
 const SETTINGS_KEY = "atp.settings.v1";
 const HISTORY_KEY = "atp.history.v1";
