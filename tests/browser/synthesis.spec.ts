@@ -272,7 +272,7 @@ for (const size of SIZES) {
         await opts.first().check();
         await page.locator("[data-ch-check]").click();
         await expect(page.locator(".av-ch-why").first()).toBeVisible();
-        await expect(page.locator('[role="status"]')).toBeVisible();
+        await expect(page.locator('.av-synth-feedback[role="status"]')).toBeVisible();
         expect(await noOverflow()).toBeLessThanOrEqual(0);
         await page.locator("[data-ch-next]").click();
 

@@ -42,7 +42,7 @@ The reader (`reader.ts`) loads and displays aligned Pāli + translation segments
 `search.ts` implements a client-side sharded inverted-index.
 
 - Debounced input (250 ms).
-- Loads the shard manifest on panel init, then loads shards lazily per query.
+- Loads `index.json` on the first query, then only the letter and segment files a query needs.
 - Returns up to 50 results as snippet cards; clicking a result opens that chunk and scrolls to the segment.
 
 ---

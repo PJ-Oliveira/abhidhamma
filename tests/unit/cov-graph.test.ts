@@ -973,11 +973,8 @@ describe('graph.ts: pointer events before data is available', () => {
   });
 });
 
-describe('graph.ts: known defect (documented with it.fails)', () => {
-  // graph.ts:239/252/262 build `edgeColor + "66"` / `+ "88"` for every edge type, but DEFAULT_EDGE_COLOR is
-  // "rgba(100,80,60,0.5)" so unknown edge types get the invalid CSS colour "rgba(100,80,60,0.5)66";
-  // canvas silently ignores it and keeps the previous strokeStyle/fillStyle.
-  it.fails('every colour assigned while drawing an edge of unknown type is a valid CSS colour', async () => {
+describe('graph.ts: edges of an unknown type', () => {
+  it('every colour assigned while drawing an edge of unknown type is a valid CSS colour', async () => {
     const env = await boot({
       raw: {
         nodes: RAW.nodes.slice(0, 2),

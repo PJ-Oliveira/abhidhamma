@@ -26,7 +26,7 @@ import {
   type MnemonicProgressState,
 } from "../mnemonic-lab/engine.js";
 
-export const APP_OFFLINE_CACHE_NAME = "abhidhamma-cache-v35";
+export const APP_OFFLINE_CACHE_NAME = "abhidhamma-cache-v36";
 /** Permanent user progress cache — never deleted by Service Worker updates. */
 export const VAULT_CACHE_NAME = "abhidhamma-anki-vault-v1";
 export const VAULT_SNAPSHOT_PATH = "/_offline_vault/abhidhamma-anki-progress.json";
@@ -300,7 +300,8 @@ async function readIdbSnapshot(): Promise<{ snapshot: AnkiProgressSnapshot | nul
           resolve({ snapshot: null, hasIdb: true });
         }
       };
-      tx.onerror = () => {
+      // A full disk aborts the transaction without an error event.
+      tx.onabort = tx.onerror = () => {
         db.close();
         resolve({ snapshot: null, hasIdb: true });
       };
@@ -328,7 +329,8 @@ async function writeIdbSnapshot(
         db.close();
         resolve(true);
       };
-      tx.onerror = () => {
+      // A full disk aborts the transaction without an error event.
+      tx.onabort = tx.onerror = () => {
         db.close();
         resolve(false);
       };
@@ -351,7 +353,8 @@ async function clearIdbVault(): Promise<void> {
         db.close();
         resolve();
       };
-      tx.onerror = () => {
+      // A full disk aborts the transaction without an error event.
+      tx.onabort = tx.onerror = () => {
         db.close();
         resolve();
       };

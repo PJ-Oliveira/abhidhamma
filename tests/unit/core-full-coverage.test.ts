@@ -1,4 +1,5 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
+import { searchIndexFiles, searchResponse } from "./search-index-helper.js";
 import { createLogger } from "../../src/logger.js";
 import { t } from "../../src/i18n.js";
 import { renderTree, markActiveLeaf } from "../../src/tree.js";
@@ -277,36 +278,11 @@ describe("Core Modules Full Unit Coverage (Logger, i18n, State, Tree, Ontology, 
   it("search.ts: covers multi-token intersection, prefix match, missing shard, and languageChanged", async () => {
     vi.resetModules();
     const { initSearchPanel: initSearchFresh } = await import("../../src/search.js");
-    global.fetch = vi.fn(async (url: any) => {
-      const u = String(url);
-      if (u.includes("manifest.json")) {
-        return { ok: true, json: async () => ({ shards: { c: "shard_c.json", d: "shard_d.json" } }) } as any;
-      }
-      if (u.includes("shard_c.json")) {
-        return {
-          ok: true,
-          json: async () => ({
-            postings: { citta: [0], cittuppāda: [1] },
-            segments: [
-              { workId: "dhammasangani", partKey: "mula", chunk: 0, segId: 1, snippet: "citta dhamma" },
-              { workId: "dhammasangani", partKey: "mula", chunk: 0, segId: 2, snippet: "cittuppāda" },
-            ],
-          }),
-        } as any;
-      }
-      if (u.includes("shard_d.json")) {
-        return {
-          ok: true,
-          json: async () => ({
-            postings: { dhamma: [0] },
-            segments: [
-              { workId: "dhammasangani", partKey: "mula", chunk: 0, segId: 1, snippet: "citta dhamma" },
-            ],
-          }),
-        } as any;
-      }
-      return { ok: false, status: 404 } as any;
-    }) as any;
+    const files = searchIndexFiles([
+      { words: "citta dhamma", workId: "dhammasangani", partKey: "mula", segId: 1 },
+      { words: "cittuppāda", workId: "dhammasangani", partKey: "mula", segId: 2 },
+    ]);
+    global.fetch = vi.fn(async (url: any) => searchResponse(String(url), files)) as any;
 
     const input = document.createElement("input");
     const results = document.createElement("div");

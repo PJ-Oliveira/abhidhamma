@@ -2,6 +2,7 @@
  * Regression tests for the December-2026 technical/philological audit.
  * Each describe block maps to one entry of docs/AUDIT_2026-12_en.md.
  */
+import { searchIndexFiles, searchResponse } from "./search-index-helper.js";
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import * as fs from "node:fs";
 import * as path from "node:path";
@@ -269,15 +270,8 @@ describe("dossier loader does not clobber the reader after navigation", () => {
 // ── 7. Prototype-key lookups ────────────────────────────────────────────────
 describe("prototype member names are treated as ordinary (missing) words", () => {
   it("search: a query equal to an Object.prototype member does not throw", async () => {
-    vi.stubGlobal(
-      "fetch",
-      vi.fn().mockImplementation((url: string) => {
-        const u = decodeURIComponent(url);
-        if (u.includes("manifest.json")) return Promise.resolve({ ok: true, json: () => Promise.resolve({ shards: { c: "shard_c.json" } }) });
-        if (u.includes("shard_c.json")) return Promise.resolve({ ok: true, json: () => Promise.resolve({ postings: { citta: [0] }, segments: [{ snippet: "Citta", workId: "w", partKey: "p", chunk: 0, segId: 1 }] }) });
-        return Promise.resolve({ ok: false, status: 404 });
-      })
-    );
+    const files = searchIndexFiles([{ words: "citta" }]);
+    vi.stubGlobal("fetch", async (url: string) => searchResponse(url, files));
     const input = document.createElement("input");
     const results = document.createElement("div");
     initSearchPanel(input, results, vi.fn());
@@ -309,7 +303,7 @@ describe("prototype member names are treated as ordinary (missing) words", () =>
 describe("router guards against a non-numeric chunk index", () => {
   it("parseHash coerces NaN to chunk 0", () => {
     const src = read("src/app.ts");
-    expect(src).toMatch(/Number\.isFinite\(parsedChunk\)\s*\?\s*parsedChunk\s*:\s*0/);
+    expect(src).toMatch(/Number\.isFinite\(parsedChunk\)\s*\?\s*Math\.trunc\(parsedChunk\)\s*:\s*0/);
   });
 });
 

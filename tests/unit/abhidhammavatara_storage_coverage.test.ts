@@ -18,7 +18,7 @@ import type { AvataraProgressSnapshot, GameChallengeRecord, GameSessionHistoryEn
 // ── A minimal IndexedDB double: one object store, async callbacks like the real API ──
 type Req = { result?: unknown; onsuccess?: () => void; onerror?: () => void; onupgradeneeded?: () => void };
 
-function fakeIndexedDb(mode: "ok" | "open-throws" | "open-error" | "tx-throws" | "tx-error" | "get-error" | "put-error") {
+function fakeIndexedDb(mode: "ok" | "open-throws" | "open-error" | "tx-throws" | "tx-error" | "get-error" | "put-error" | "abort") {
   const data = new Map<string, unknown>();
   const db = {
     objectStoreNames: { contains: () => true },
@@ -26,10 +26,11 @@ function fakeIndexedDb(mode: "ok" | "open-throws" | "open-error" | "tx-throws" |
     close: () => undefined,
     transaction: () => {
       if (mode === "tx-throws") throw new Error("boom");
-      const tx: { oncomplete?: () => void; onerror?: () => void; objectStore: () => unknown } = {
+      const tx: { oncomplete?: () => void; onerror?: () => void; onabort?: () => void; objectStore: () => unknown } = {
         objectStore: () => ({
           get: (key: string) => {
             const req: Req = {};
+            if (mode === "abort") return req; // only the transaction reports it
             setTimeout(() => {
               if (mode === "get-error") req.onerror?.();
               else {
@@ -40,6 +41,7 @@ function fakeIndexedDb(mode: "ok" | "open-throws" | "open-error" | "tx-throws" |
             return req;
           },
           put: (value: unknown, key: string) => {
+            if (mode === "abort") return;
             if (mode === "put-error") {
               setTimeout(() => tx.onerror?.(), 0);
               return;
@@ -50,6 +52,7 @@ function fakeIndexedDb(mode: "ok" | "open-throws" | "open-error" | "tx-throws" |
         }),
       };
       if (mode === "tx-error") setTimeout(() => tx.onerror?.(), 0);
+      if (mode === "abort") setTimeout(() => tx.onabort?.(), 0);
       return tx;
     },
   };
@@ -347,7 +350,7 @@ describe("AvataraProgressStore with IndexedDB and BroadcastChannel", () => {
   });
 
   it("treats open errors, transaction errors, and failed writes as no IndexedDB", async () => {
-    for (const mode of ["open-error", "tx-throws", "tx-error", "get-error", "put-error"] as const) {
+    for (const mode of ["open-error", "tx-throws", "tx-error", "get-error", "put-error", "abort"] as const) {
       vi.stubGlobal("indexedDB", fakeIndexedDb(mode));
       const st = memoryStorage();
       const store = new AvataraProgressStore(st);

@@ -1,6 +1,11 @@
 {
   "id": "buddhism-in-daily-life",
   "title": "Buddhism in Daily Life",
+  "languages": [
+    "en",
+    "pt",
+    "es"
+  ],
   "parts": {
     "texto": {
       "label": "Text",
@@ -87,194 +92,49 @@
           "text": "10 Life"
         },
         {
-          "id": 194,
+          "id": 196,
           "rend": "chapter",
-          "text": "70 Buddhism in Daily Life"
-        },
-        {
-          "id": 200,
-          "rend": "chapter",
-          "text": "72 Buddhism in Daily Life"
-        },
-        {
-          "id": 204,
-          "rend": "chapter",
-          "text": "74 Buddhism in Daily Life"
-        },
-        {
-          "id": 209,
-          "rend": "chapter",
-          "text": "76 Buddhism in Daily Life"
+          "text": "Chapter 11: The Development of Calm"
         },
         {
           "id": 211,
-          "rend": "subhead",
-          "text": "Chapter 12: Vipassanā 77"
-        },
-        {
-          "id": 213,
           "rend": "chapter",
-          "text": "78 Buddhism in Daily Life"
-        },
-        {
-          "id": 215,
-          "rend": "subhead",
-          "text": "Chapter 12: Vipassanā 79"
-        },
-        {
-          "id": 217,
-          "rend": "chapter",
-          "text": "80 Buddhism in Daily Life"
-        },
-        {
-          "id": 219,
-          "rend": "subhead",
-          "text": "Chapter 12: Vipassanā 81"
-        },
-        {
-          "id": 221,
-          "rend": "chapter",
-          "text": "82 Buddhism in Daily Life"
-        },
-        {
-          "id": 223,
-          "rend": "subhead",
-          "text": "Chapter 12: Vipassanā 83"
+          "text": "Chapter 12: Vipassanā"
         },
         {
           "id": 225,
-          "rend": "subhead",
-          "text": "Chapter 13: The Eightfold Path 85"
-        },
-        {
-          "id": 227,
           "rend": "chapter",
-          "text": "86 Buddhism in Daily Life"
+          "text": "Chapter 13: The Eightfold Path"
         },
         {
-          "id": 229,
-          "rend": "subhead",
-          "text": "Chapter 13: The Eightfold Path 87"
-        },
-        {
-          "id": 231,
+          "id": 237,
           "rend": "chapter",
-          "text": "88 Buddhism in Daily Life"
-        },
-        {
-          "id": 233,
-          "rend": "subhead",
-          "text": "Chapter 13: The Eightfold Path 89"
-        },
-        {
-          "id": 235,
-          "rend": "chapter",
-          "text": "90 Buddhism in Daily Life"
-        },
-        {
-          "id": 239,
-          "rend": "chapter",
-          "text": "92 Buddhism in Daily Life"
-        },
-        {
-          "id": 243,
-          "rend": "chapter",
-          "text": "94 Buddhism in Daily Life"
-        },
-        {
-          "id": 247,
-          "rend": "chapter",
-          "text": "96 Buddhism in Daily Life"
-        },
-        {
-          "id": 251,
-          "rend": "chapter",
-          "text": "98 Buddhism in Daily Life"
+          "text": "Chapter 14: Factors of the Eightfold Path"
         },
         {
           "id": 253,
-          "rend": "subhead",
-          "text": "Chapter 15: Right Effort 99"
-        },
-        {
-          "id": 257,
-          "rend": "subhead",
-          "text": "Chapter 15: Right Effort 101"
-        },
-        {
-          "id": 261,
-          "rend": "subhead",
-          "text": "Chapter 15: Right Effort 103"
+          "rend": "chapter",
+          "text": "Chapter 15: Right Effort"
         },
         {
           "id": 267,
-          "rend": "subhead",
-          "text": "Chapter 16: Right Mindfulness 105"
-        },
-        {
-          "id": 271,
-          "rend": "subhead",
-          "text": "Chapter 16: Right Mindfulness 107"
-        },
-        {
-          "id": 275,
-          "rend": "subhead",
-          "text": "Chapter 16: Right Mindfulness 109"
-        },
-        {
-          "id": 280,
-          "rend": "subhead",
-          "text": "Chapter 16: Right Mindfulness 111"
+          "rend": "chapter",
+          "text": "Chapter 16: Right Mindfulness"
         },
         {
           "id": 282,
-          "rend": "subhead",
-          "text": "Chapter 17: Right Concentration 113"
+          "rend": "chapter",
+          "text": "Chapter 17: Right Concentration"
         },
         {
-          "id": 286,
-          "rend": "subhead",
-          "text": "Chapter 17: Right Concentration 115"
-        },
-        {
-          "id": 290,
-          "rend": "subhead",
-          "text": "Chapter 17: Right Concentration 117"
-        },
-        {
-          "id": 295,
-          "rend": "subhead",
-          "text": "Chapter 17: Right Concentration 119"
-        },
-        {
-          "id": 313,
-          "rend": "subhead",
-          "text": "Glossary 129"
+          "id": 297,
+          "rend": "chapter",
+          "text": "Chapter 18: The Highest Blessings"
         },
         {
           "id": 314,
           "rend": "chapter",
           "text": "Glossary"
-        },
-        {
-          "id": 318,
-          "rend": "subhead",
-          "text": "Glossary 131"
-        },
-        {
-          "id": 322,
-          "rend": "subhead",
-          "text": "Glossary 133"
-        },
-        {
-          "id": 326,
-          "rend": "subhead",
-          "text": "Glossary 135"
-        },
-        {
-          "id": 328,
-          "rend": "subhead",
-          "text": "Books 137"
         },
         {
           "id": 329,

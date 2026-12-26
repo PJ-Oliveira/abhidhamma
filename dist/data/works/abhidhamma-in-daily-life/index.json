@@ -1,6 +1,11 @@
 {
   "id": "abhidhamma-in-daily-life",
   "title": "Abhidhamma in Daily Life",
+  "languages": [
+    "en",
+    "pt",
+    "es"
+  ],
   "parts": {
     "texto": {
       "label": "Text",

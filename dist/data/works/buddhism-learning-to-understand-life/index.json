@@ -1,6 +1,11 @@
 {
   "id": "buddhism-learning-to-understand-life",
   "title": "Buddhism: Learning to Understand Life",
+  "languages": [
+    "en",
+    "pt",
+    "es"
+  ],
   "parts": {
     "texto": {
       "label": "Text",

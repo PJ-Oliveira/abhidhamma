@@ -76,6 +76,8 @@ function nl2brEsc(s: string): string {
   return esc(s).replace(/\n/g, "<br/>");
 }
 
+const DATE_LOCALES: Readonly<Record<AvataraLang, string>> = { pt: "pt-BR", en: "en", es: "es" };
+
 export class AvataraGameView {
   private screen: GameScreen = "lobby";
   private chapterFilter: number | null = null;
@@ -89,6 +91,7 @@ export class AvataraGameView {
   private singleChoice: number | null = null;
   private codanaFallacyChoice: number | null = null;
   private codanaRefutationChoice: number | null = null;
+  private readonly optionOrders = new Map<string, readonly number[]>();
   private lastEvaluation: (GameEvaluationResult & { awardedScore: number; newStreak: number }) | null = null;
 
   // Current match telemetry
@@ -106,7 +109,24 @@ export class AvataraGameView {
     this.clearStepState();
   }
 
+  /**
+   * Order in which the options of a question are shown, drawn once per question. In the data the right
+   * answer of most modes comes first, so showing them as stored would give it away.
+   */
+  private displayOrder(group: string, count: number): readonly number[] {
+    const known = this.optionOrders.get(group);
+    if (known) return known;
+    const order = Array.from({ length: count }, (_, i) => i);
+    for (let i = count - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [order[i], order[j]] = [order[j]!, order[i]!];
+    }
+    this.optionOrders.set(group, order);
+    return order;
+  }
+
   private clearStepState(): void {
+    this.optionOrders.clear();
     this.gathaChosenTokens = [];
     this.gathaChosenTika = null;
     this.singleChoice = null;
@@ -213,7 +233,7 @@ export class AvataraGameView {
       .map((entry) => {
         const pct = entry.total > 0 ? Math.round((entry.correct / entry.total) * 100) : 0;
         const scope = entry.chapterFilter == null ? s.gameChapterFilterAll : `Pariccheda ${entry.chapterFilter}`;
-        const dateStr = new Date(entry.playedAt).toLocaleDateString();
+        const dateStr = new Date(entry.playedAt).toLocaleDateString(DATE_LOCALES[lang]);
         return `
           <tr>
             <td>${MODE_ICONS[entry.mode]} ${esc(s.gameModeNames[entry.mode])}</td>
@@ -392,8 +412,9 @@ export class AvataraGameView {
       })
       .join("");
 
-    const tikaBtns = ch.tikaOptions
-      .map((opt, idx) => {
+    const tikaBtns = this.displayOrder("tika", ch.tikaOptions.length)
+      .map((idx) => {
+        const opt = ch.tikaOptions[idx]!;
         const selected = this.gathaChosenTika === idx;
         const statusCls = locked
           ? idx === ch.correctTikaIndex
@@ -431,8 +452,9 @@ export class AvataraGameView {
   private renderMatrixBody(ch: EkavidhadiMatrixChallenge, lang: AvataraLang): string {
     const s = getAvataraStrings(lang);
     const locked = this.lastEvaluation !== null;
-    const opts = ch.options
-      .map((opt, idx) => {
+    const opts = this.displayOrder("single", ch.options.length)
+      .map((idx) => {
+        const opt = ch.options[idx]!;
         const selected = this.singleChoice === idx;
         const statusCls = locked
           ? idx === ch.correctIndex
@@ -460,8 +482,9 @@ export class AvataraGameView {
     const s = getAvataraStrings(lang);
     const locked = this.lastEvaluation !== null;
 
-    const fallacyBtns = ch.fallacyDiagnosisOptions
-      .map((opt, idx) => {
+    const fallacyBtns = this.displayOrder("fallacy", ch.fallacyDiagnosisOptions.length)
+      .map((idx) => {
+        const opt = ch.fallacyDiagnosisOptions[idx]!;
         const selected = this.codanaFallacyChoice === idx;
         const statusCls = locked
           ? idx === ch.correctFallacyIndex
@@ -476,8 +499,9 @@ export class AvataraGameView {
       })
       .join("");
 
-    const refutationBtns = ch.refutationOptions
-      .map((opt, idx) => {
+    const refutationBtns = this.displayOrder("refutation", ch.refutationOptions.length)
+      .map((idx) => {
+        const opt = ch.refutationOptions[idx]!;
         const selected = this.codanaRefutationChoice === idx;
         const statusCls = locked
           ? idx === ch.correctRefutationIndex
@@ -513,8 +537,9 @@ export class AvataraGameView {
 
   private renderLakkhanaBody(ch: LakkhanaUpamaChallenge, lang: AvataraLang): string {
     const locked = this.lastEvaluation !== null;
-    const opts = ch.options
-      .map((opt, idx) => {
+    const opts = this.displayOrder("single", ch.options.length)
+      .map((idx) => {
+        const opt = ch.options[idx]!;
         const selected = this.singleChoice === idx;
         const statusCls = locked
           ? idx === ch.correctIndex

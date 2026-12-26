@@ -107,14 +107,19 @@ export function renderSegments(segments: Segment[], container: HTMLElement, opti
 
     const bookmarkBtn = document.createElement("button");
     bookmarkBtn.className = "bookmark-toggle";
+    bookmarkBtn.type = "button";
     bookmarkBtn.title = t("bookmarkParagraph", settings.uiLang);
+    bookmarkBtn.setAttribute("aria-label", bookmarkBtn.title);
     bookmarkBtn.style.cssText =
       "border:none;background:none;cursor:pointer;color:var(--text-muted);float:right;font-size:.85em;";
-    bookmarkBtn.textContent = isBookmarked?.(seg.id) ? "★" : "☆";
+    const showBookmarked = (active: boolean): void => {
+      bookmarkBtn.textContent = active ? "★" : "☆";
+      bookmarkBtn.setAttribute("aria-pressed", String(active));
+    };
+    showBookmarked(isBookmarked?.(seg.id) ?? false);
     bookmarkBtn.addEventListener("click", () => {
       if (!onBookmarkToggle) return;
-      const active = onBookmarkToggle(seg);
-      bookmarkBtn.textContent = active ? "★" : "☆";
+      showBookmarked(onBookmarkToggle(seg));
     });
     if (showPali) paliLine.appendChild(bookmarkBtn);
 

@@ -65,8 +65,9 @@ abhidhamma-pitaka-trilingue-site/
 │   │   ├── pali_core.json      ← 721 Pāli lemmas (711 KB)
 │   │   └── common_pali.json    ← 182 common entries (42 KB)
 │   └── search/
-│       ├── manifest.json       ← Shard map
-│       └── shard_*.json        ← ~50 inverted index files
+│       ├── index.json          ← Parts and file map
+│       ├── tokens_*.json       ← Postings by first letter
+│       └── segments_*.json     ← Segment records and snippets
 │
 ├── docs/                   ← Architectural documentation
 │   ├── 01_architecture.md
@@ -124,7 +125,7 @@ abhidhamma-pitaka-trilingue-site/
 ### 5. `scripts/build_search_index.py` — Search Index
 - Iterates over all works in the manifest
 - Tokenizes text (Pāli, EN, PT, ES)
-- Generates shards by initial letter (50 files)
+- Generates token files by initial letter (26) and segment files (94)
 
 ---
 
@@ -177,7 +178,7 @@ flowchart TD
     A["Book PDF"] -->|integrate_books.py| B["data/works/{id}/texto__*.json + index.json"]
     B -->|translate_books.py OR manual translation| C["'pt' fields populated in JSONs"]
     C -->|update_translated_index.py| D["index.json and manifest.json updated"]
-    D -->|build_search_index.py| E["data/search/shard_*.json regenerated"]
+    D -->|build_search_index.py| E["data/search/ regenerated"]
     E -->|npm run build| F["Compiled JS + cache busting"]
     F --> G["Site ready for static deploy"]
 ```

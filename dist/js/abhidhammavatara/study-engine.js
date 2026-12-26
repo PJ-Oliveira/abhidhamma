@@ -1,4 +1,4 @@
-import { applyVerseOutcome, MASTERED_INTERVAL_DAYS } from "./verse-quest-engine.js?v=9d252d06";
+import { applyVerseOutcome, MASTERED_INTERVAL_DAYS } from "./verse-quest-engine.js?v=1ee95724";
 export function localDayString(ms) {
     const d = new Date(ms);
     const y = d.getFullYear();
@@ -168,6 +168,11 @@ export function computeChapterStudySummary(dataset, progress, chapter, now = Dat
         progressPct,
     };
 }
+export function currentStudyStreak(stats, now = Date.now()) {
+    const today = localDayString(now);
+    const yesterday = previousLocalDayString(now);
+    return stats.lastStudyDate === today || stats.lastStudyDate === yesterday ? stats.streakDays : 0;
+}
 export function computeGlobalStudySummary(dataset, progress, now = Date.now()) {
     const readSet = new Set(progress.readUnitIds);
     const readUnits = dataset.units.filter((u) => readSet.has(u.id)).length;
@@ -179,7 +184,7 @@ export function computeGlobalStudySummary(dataset, progress, now = Date.now()) {
         totalCards: dataset.cards.length,
         masteredCards,
         dueCards,
-        streakDays: progress.studyStats.streakDays,
+        streakDays: currentStudyStreak(progress.studyStats, now),
         totalReviews: progress.studyStats.totalReviews,
     };
 }

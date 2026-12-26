@@ -1,9 +1,9 @@
-import { settings } from "../state.js?v=9d252d06";
-import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, } from "./data.js?v=9d252d06";
-import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=9d252d06";
-import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=9d252d06";
-import { buildReverseChoices, computeChapterScopeProgress, computeMnemonicProgressSummary, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, pickNextBinaryChallenge, pickNextPeriodicChallenge, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=9d252d06";
-import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=9d252d06";
+import { settings } from "../state.js?v=1ee95724";
+import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, } from "./data.js?v=1ee95724";
+import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=1ee95724";
+import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=1ee95724";
+import { buildReverseChoices, cittaProgressKey, naryProgressKey, computeChapterScopeProgress, computeMnemonicProgressSummary, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, pickNextBinaryChallenge, pickNextPeriodicChallenge, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=1ee95724";
+import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=1ee95724";
 const LAB_STRINGS = {
     pt: {
         title: "🧮 Abhi-Saṅgaha Mnemonic Lab",
@@ -518,6 +518,9 @@ export class MnemonicLabUI {
     narySubmatrixScope = "all";
     narySwitches;
     naryFeedback = null;
+    solvedBinary = null;
+    solvedPeriodic = null;
+    drawnChoices = null;
     reverseFeedback = null;
     synthesisAxis = "all";
     synthesisTarget = MULA_SYNTHESIS_ITEMS[0];
@@ -850,7 +853,7 @@ export class MnemonicLabUI {
         const stripped = text
             .replace(/\s*\([^)]*(?:\d|→|−|Vatthuto|Cittas?|Rūpas?|Jhāna|Sabhāva|Real|Reais|Reales|Niyata|Aniyata|Akusala|Sobhana|Kāma|Rūpa|Arūpa|Ahetuka|Tihetuka|Dvihetuka|Upacāra|Appanā|Suttanta|Abhidhamma|Excl\.|Sem |Sin |No |Só |Solo |Only)[^)]*\)/gi, "")
             .replace(/\s*\[[^\]]*\d[^\]]*\]/g, "")
-            .replace(/\s+—\s*(?:\d.*|Tríade.*|Triad.*|Tríada.*)/gi, "")
+            .replace(/\s+—\s*(?:\d.*|Tríade.*|Triad.*|Tríada.*|Tika.*)/gi, "")
             .replace(/\s{2,}/g, " ")
             .trim();
         return stripped.length >= 3 ? stripped : text;
@@ -2011,7 +2014,7 @@ export class MnemonicLabUI {
         let challengeHtml = "";
         if (isChallengeActive) {
             const target = this.binTargetCitta;
-            const isSrsTarget = (this.progress.missedQueue ?? []).includes(`citta:${target.id}`);
+            const isSrsTarget = (this.progress.missedQueue ?? []).includes(cittaProgressKey(target.id, this.binEnumMode));
             const showCh1Cues = lvl === 1 || isChallengeRevealed;
             const promptTitle = lvl === 3
                 ? `<span lang="pi" class="mnem-pali-badge">${esc(target.pali)}</span>`
@@ -2114,7 +2117,7 @@ export class MnemonicLabUI {
             ${ch1RelCuesHtml}
           </div>
           <div class="mnem-challenge-actions">
-            <button type="button" class="mnem-btn mnem-btn-primary" id="mnem-bin-verify">${esc(s.binVerifyBtn)}</button>
+            <button type="button" class="mnem-btn mnem-btn-primary" id="mnem-bin-verify"${this.solvedBinary === this.binaryQuestionKey() ? " disabled" : ""}>${esc(s.binVerifyBtn)}</button>
             <button type="button" class="mnem-btn mnem-btn-secondary" id="mnem-bin-next">${esc(s.binNextBtn)}</button>
             <label class="mnem-autoalign-label" title="${esc(s.autoAlignToggleLabel)}">
               <input type="checkbox" id="mnem-bin-autoalign-toggle" ${this.autoAlignFamily ? "checked" : ""} />
@@ -2132,7 +2135,7 @@ export class MnemonicLabUI {
           ${familyCittas
             .map((c) => {
             const isSelected = currentCitta?.id === c.id;
-            const isMastered = (this.progress.masteredBinary[`citta:${c.id}`] ?? 0) >= 1;
+            const isMastered = (this.progress.masteredBinary[cittaProgressKey(c.id, this.binEnumMode)] ?? 0) >= 1;
             return `
                 <button type="button" class="mnem-matrix-cell ${isSelected ? "selected" : ""} ${isMastered ? "mastered" : ""}" data-load-citta="${c.id}">
                   <span class="mnem-cell-top">
@@ -2665,7 +2668,7 @@ export class MnemonicLabUI {
           ${cuesHtml}
         </div>
         <div class="mnem-challenge-actions">
-          <button type="button" class="mnem-btn mnem-btn-primary" id="mnem-nary-verify">${esc(s.binVerifyBtn)}</button>
+          <button type="button" class="mnem-btn mnem-btn-primary" id="mnem-nary-verify"${this.solvedBinary === this.binaryQuestionKey() ? " disabled" : ""}>${esc(s.binVerifyBtn)}</button>
           <button type="button" class="mnem-btn mnem-btn-secondary" id="mnem-nary-next">${esc(s.binNextBtn)}</button>
         </div>
         ${feedbackHtml}
@@ -2710,14 +2713,100 @@ export class MnemonicLabUI {
       ${catalogueSectionHtml}
     `;
     }
+    targetProgressKey(drill) {
+        return this.binActiveChapter === 1
+            ? cittaProgressKey(this.binTargetCitta.id, this.binEnumMode, drill)
+            : naryProgressKey(this.binTargetNaryItem.id, drill);
+    }
+    binaryQuestionKey() {
+        return `${this.targetProgressKey("encode")}@${this.progress.level}`;
+    }
+    periodicQuestionKey() {
+        return `chem:${this.chemTargetCitta.id}@${this.progress.level}`;
+    }
+    drillDirection() {
+        return this.naryDrillMode === "reverse" ? "reverse" : "encode";
+    }
+    pickCitta(currentId) {
+        return pickNextBinaryChallenge(this.progress, this.binFamilyScope, currentId, this.binEnumMode, this.drillDirection());
+    }
+    pickNaryItem(chapter, currentId, submatrixId = this.narySubmatrixScope) {
+        return pickNextNaryChapterChallenge(chapter, this.progress, currentId, submatrixId, this.drillDirection());
+    }
+    advanceTarget() {
+        this.reverseFeedback = null;
+        this.drawnChoices = null;
+        if (this.binActiveChapter === 1)
+            this.binTargetCitta = this.pickCitta(this.binTargetCitta.id);
+        else
+            this.binTargetNaryItem = this.pickNaryItem(this.binActiveChapter, this.binTargetNaryItem.id);
+    }
+    advanceSynthesis() {
+        this.synthesisFeedback = null;
+        this.drawnChoices = null;
+        this.synthesisTarget = this.pickNextSynthesisItem(this.synthesisTarget.id);
+    }
+    leaveAnswered() {
+        if (this.reverseFeedback)
+            this.advanceTarget();
+        if (this.synthesisFeedback)
+            this.advanceSynthesis();
+    }
+    setLevel(level) {
+        this.progress = { ...this.progress, level };
+        this.binFeedback = null;
+        this.naryFeedback = null;
+        this.leaveAnswered();
+        saveMnemonicProgress(this.progress);
+        this.syncVault();
+        this.render();
+    }
+    choicesFor(key, pool, idOf, draw) {
+        if (this.drawnChoices?.key !== key)
+            this.drawnChoices = { key, ids: draw().map(idOf) };
+        return this.drawnChoices.ids.map((id) => pool.find((item) => idOf(item) === id));
+    }
+    reverseClueChips(c, s) {
+        const vedana = c.bitVedana === 1 ? "Somanassa" : c.bitVedana === "domanassa" ? "Domanassa" : c.bitVedana === "dukkha" ? "Dukkha" : c.bitVedana === "sukha" ? "Sukha" : "Upekkhā";
+        const chips = [
+            `<span class="mnem-rel-chip">🏛️ <strong>${esc(s.binRelBhumi)}:</strong> <span lang="pi">${esc(this.formatBhumiPali(c.bhumi))}</span></span>`,
+            `<span class="mnem-rel-chip">⚖️ <strong>${esc(s.binRelJati)}:</strong> <span lang="pi">${esc(this.formatJatiPali(c.jati))}</span></span>`,
+            `<span class="mnem-rel-chip">🌊 <strong>${esc(s.binRelVedana)}:</strong> <span lang="pi">${vedana}</span></span>`,
+        ];
+        if (c.bitCognitive === 1 || c.bitCognitive === 0) {
+            const pair = c.family === "lobha" ? ["Diṭṭhi-vippayutta", "Diṭṭhi-sampayutta"] : ["Ñāṇa-vippayutta", "Ñāṇa-sampayutta"];
+            chips.push(`<span class="mnem-rel-chip">🧠 <strong>${esc(s.binBit2Label)}</strong> <span lang="pi">${pair[c.bitCognitive]}</span></span>`);
+        }
+        else {
+            const name = { patigha: "Paṭigha", vicikiccha: "Vicikicchā", uddhacca: "Uddhacca" }[c.bitCognitive];
+            if (name)
+                chips.push(`<span class="mnem-rel-chip">🧠 <span lang="pi">${name}-sampayutta</span></span>`);
+        }
+        if (c.bitSankhara !== "fixed") {
+            chips.push(`<span class="mnem-rel-chip">⚡ <strong>Saṅkhāra:</strong> <span lang="pi">${c.bitSankhara === 1 ? "Asaṅkhārika" : "Sasaṅkhārika"}</span></span>`);
+        }
+        if (c.jhanaStage)
+            chips.push(`<span class="mnem-rel-chip">🧘 <strong>Jhāna:</strong> ${c.jhanaStage}</span>`);
+        if (c.arupaBase)
+            chips.push(`<span class="mnem-rel-chip">🌌 <strong>Arūpa:</strong> #${c.arupaBase}</span>`);
+        if (c.maggaStage)
+            chips.push(`<span class="mnem-rel-chip">✨ <strong>Magga/Phala:</strong> #${c.maggaStage}</span>`);
+        if (c.hetuType)
+            chips.push(`<span class="mnem-rel-chip">🌱 <strong>${esc(s.binRelHetu)}:</strong> <span lang="pi">${esc(this.formatHetuPali(c.hetuType))}</span></span>`);
+        chips.push(`<span class="mnem-rel-chip highlight">🧪 <strong>${esc(s.binRelSangaha)}:</strong> ${c.totalSangahaCount} cetasikas</span>`);
+        return chips;
+    }
     renderReverseChallenge(s, summary) {
         const lvl = this.progress.level;
         const choiceCount = lvl === 3 ? 6 : 4;
         const seed = this.progress.totalAttempts + this.binActiveChapter * 97 + lvl * 31;
         if (this.binActiveChapter === 1) {
-            const pool = getSynthesizableCittas(this.binFamilyScope, this.binEnumMode);
             const target = this.binTargetCitta;
-            const choices = buildReverseChoices(target, pool.length >= choiceCount ? pool : this.binEnumMode === 121 ? CANONICAL_CITTAS_121 : CANONICAL_CITTAS_89, choiceCount, (c) => String(c.id), (cand, tgt) => {
+            const clues = this.reverseClueChips(target, s);
+            const all = this.binEnumMode === 121 ? CANONICAL_CITTAS_121 : CANONICAL_CITTAS_89;
+            const distinct = (c) => c.id !== target.id && this.reverseClueChips(c, s).join("") !== clues.join("");
+            const scoped = getSynthesizableCittas(this.binFamilyScope, this.binEnumMode).filter(distinct);
+            const draw = () => buildReverseChoices(target, scoped.length >= choiceCount - 1 ? scoped : all.filter(distinct), choiceCount, (c) => String(c.id), (cand, tgt) => {
                 let score = 0;
                 if (cand.family === tgt.family)
                     score += 4;
@@ -2729,6 +2818,7 @@ export class MnemonicLabUI {
                     score += 1;
                 return score;
             }, seed);
+            const choices = this.choicesFor(`${this.targetProgressKey("reverse")}@${lvl}/${this.binFamilyScope}/${this.binEnumMode}`, all, (c) => String(c.id), draw);
             const fb = this.reverseFeedback;
             return `
         <div class="mnem-challenge-card mnem-reverse-card">
@@ -2741,16 +2831,7 @@ export class MnemonicLabUI {
             <p class="mnem-reverse-instruction">${esc(s.reverseInstruction)}</p>
           </div>
           <div class="mnem-reverse-vector-card">
-            <span class="mnem-rel-chip">🏛️ <strong>${esc(s.binRelBhumi)}:</strong> <span lang="pi">${esc(this.formatBhumiPali(target.bhumi))}</span></span>
-            <span class="mnem-rel-chip">⚖️ <strong>${esc(s.binRelJati)}:</strong> <span lang="pi">${esc(this.formatJatiPali(target.jati))}</span></span>
-            <span class="mnem-rel-chip">🌊 <strong>${esc(s.binRelVedana)}:</strong> <span lang="pi">${target.bitVedana === 1 ? "Somanassa" : target.bitVedana === "domanassa" ? "Domanassa" : target.bitVedana === "dukkha" ? "Dukkha" : target.bitVedana === "sukha" ? "Sukha" : "Upekkhā"}</span></span>
-            ${target.bitCognitive === 1 || target.bitCognitive === 0 ? `<span class="mnem-rel-chip">🧠 <strong>${esc(s.binBit2Label)}</strong> <span lang="pi">${target.family === "lobha" ? (target.bitCognitive === 1 ? "Diṭṭhi-sampayutta" : "Diṭṭhi-vippayutta") : (target.bitCognitive === 1 ? "Ñāṇa-sampayutta" : "Ñāṇa-vippayutta")}</span></span>` : target.bitCognitive === "patigha" ? `<span class="mnem-rel-chip">🧠 <span lang="pi">Paṭigha-sampayutta</span></span>` : target.bitCognitive === "vicikiccha" ? `<span class="mnem-rel-chip">🧠 <span lang="pi">Vicikicchā-sampayutta</span></span>` : target.bitCognitive === "uddhacca" ? `<span class="mnem-rel-chip">🧠 <span lang="pi">Uddhacca-sampayutta</span></span>` : ""}
-            ${target.bitSankhara === 1 || target.bitSankhara === 0 ? `<span class="mnem-rel-chip">⚡ <strong>Saṅkhāra:</strong> <span lang="pi">${target.bitSankhara === 1 ? "Asaṅkhārika" : "Sasaṅkhārika"}</span></span>` : ""}
-            ${target.jhanaStage ? `<span class="mnem-rel-chip">🧘 <strong>Jhāna:</strong> ${target.jhanaStage}</span>` : ""}
-            ${target.arupaBase ? `<span class="mnem-rel-chip">🌌 <strong>Arūpa:</strong> #${target.arupaBase}</span>` : ""}
-            ${target.maggaStage ? `<span class="mnem-rel-chip">✨ <strong>Magga/Phala:</strong> #${target.maggaStage}</span>` : ""}
-            ${target.hetuType ? `<span class="mnem-rel-chip">🌱 <strong>${esc(s.binRelHetu)}:</strong> <span lang="pi">${esc(this.formatHetuPali(target.hetuType))}</span></span>` : ""}
-            <span class="mnem-rel-chip highlight">🧪 <strong>${esc(s.binRelSangaha)}:</strong> ${target.totalSangahaCount} cetasikas</span>
+            ${clues.join("\n            ")}
           </div>
           <div class="mnem-choice-grid" role="group" aria-label="${esc(s.reverseKicker)}">
             ${choices
@@ -2786,12 +2867,12 @@ export class MnemonicLabUI {
         const scopeItems = getNaryItemsForChapter(this.binActiveChapter, this.narySubmatrixScope);
         let target = this.binTargetNaryItem;
         if (!target || target.chapter !== this.binActiveChapter) {
-            target = pickNextNaryChapterChallenge(this.binActiveChapter, this.progress, undefined, this.narySubmatrixScope);
+            target = this.pickNaryItem(this.binActiveChapter);
             this.binTargetNaryItem = target;
             this.reverseFeedback = null;
         }
         const choicePool = scopeItems.length >= choiceCount ? scopeItems : allItems;
-        const choices = buildReverseChoices(target, choicePool, choiceCount, (it) => it.id, (cand, tgt) => {
+        const draw = () => buildReverseChoices(target, choicePool, choiceCount, (it) => it.id, (cand, tgt) => {
             let score = 0;
             if (cand.submatrix === tgt.submatrix)
                 score += 4;
@@ -2801,6 +2882,7 @@ export class MnemonicLabUI {
                 score += 2;
             return score;
         }, seed);
+        const choices = this.choicesFor(`${this.targetProgressKey("reverse")}@${lvl}/${this.narySubmatrixScope}`, allItems, (it) => it.id, draw);
         const fb = this.reverseFeedback;
         return `
       <div class="mnem-challenge-card mnem-reverse-card">
@@ -2888,7 +2970,8 @@ export class MnemonicLabUI {
         const synMastered = MULA_SYNTHESIS_ITEMS.filter((it) => (this.progress.masteredBinary[it.id] ?? 0) >= 1).length;
         const synMetric = computeProgressMetric(synMastered, MULA_SYNTHESIS_ITEMS.length);
         const choiceCount = lvl === 3 ? 5 : 4;
-        const choices = buildReverseChoices(target, MULA_SYNTHESIS_ITEMS, choiceCount, (it) => it.id, (cand, tgt) => (cand.axis === tgt.axis ? 5 : 1), this.progress.totalAttempts + lvl * 17);
+        const draw = () => buildReverseChoices(target, MULA_SYNTHESIS_ITEMS, choiceCount, (it) => it.id, (cand, tgt) => (cand.axis === tgt.axis ? 5 : 1), this.progress.totalAttempts + lvl * 17);
+        const choices = this.choicesFor(`${target.id}@${lvl}`, MULA_SYNTHESIS_ITEMS, (it) => it.id, draw);
         const fb = this.synthesisFeedback;
         return `
       <div class="mnem-challenge-card mnem-synthesis-card">
@@ -4688,7 +4771,7 @@ export class MnemonicLabUI {
             : `<div class="mnem-alchemy-counter">${esc(s.perActiveCount)} <strong>${this.activeChemSet.size}</strong></div>`}
         </div>
         <div class="mnem-alchemy-actions">
-          <button type="button" class="mnem-btn mnem-btn-primary" id="mnem-chem-verify">${esc(s.perVerifyMix)}</button>
+          <button type="button" class="mnem-btn mnem-btn-primary" id="mnem-chem-verify"${this.solvedPeriodic === this.periodicQuestionKey() ? " disabled" : ""}>${esc(s.perVerifyMix)}</button>
           <button type="button" class="mnem-btn mnem-btn-secondary" id="mnem-chem-hint">${esc(s.perFillFixedHint)}</button>
           <button type="button" class="mnem-btn mnem-btn-secondary" id="mnem-chem-clear">${esc(s.perClearMix)}</button>
           <button type="button" class="mnem-btn mnem-btn-secondary" id="mnem-chem-next">${esc(s.perNextChallenge)}</button>
@@ -4732,28 +4815,14 @@ export class MnemonicLabUI {
         rigorSel?.addEventListener("change", () => {
             const val = Number(rigorSel.value);
             if (val === 1 || val === 2 || val === 3) {
-                this.progress = { ...this.progress, level: val };
-                this.binFeedback = null;
-                this.naryFeedback = null;
-                this.reverseFeedback = null;
-                this.synthesisFeedback = null;
-                saveMnemonicProgress(this.progress);
-                this.syncVault();
-                this.render();
+                this.setLevel(val);
             }
         });
         this.container.querySelectorAll("[data-set-level]").forEach((btn) => {
             btn.addEventListener("click", () => {
                 const val = Number(btn.dataset.setLevel);
                 if ((val === 1 || val === 2 || val === 3) && val !== this.progress.level) {
-                    this.progress = { ...this.progress, level: val };
-                    this.binFeedback = null;
-                    this.naryFeedback = null;
-                    this.reverseFeedback = null;
-                    this.synthesisFeedback = null;
-                    saveMnemonicProgress(this.progress);
-                    this.syncVault();
-                    this.render();
+                    this.setLevel(val);
                 }
             });
         });
@@ -4821,7 +4890,7 @@ export class MnemonicLabUI {
         });
         this.container.querySelector("#mnem-bin-mode-toggle")?.addEventListener("click", () => {
             this.binEnumMode = this.binEnumMode === 121 ? 89 : 121;
-            this.binTargetCitta = pickNextBinaryChallenge(this.progress, this.binFamilyScope, undefined, this.binEnumMode);
+            this.binTargetCitta = this.pickCitta();
             this.binFeedback = null;
             if (this.autoAlignFamily) {
                 this.switches = defaultSwitchStateForFamily(this.binTargetCitta.family);
@@ -4849,7 +4918,7 @@ export class MnemonicLabUI {
                 const sc = btn.dataset.binScope;
                 if (sc) {
                     this.binFamilyScope = sc;
-                    this.binTargetCitta = pickNextBinaryChallenge(this.progress, this.binFamilyScope, undefined, this.binEnumMode);
+                    this.binTargetCitta = this.pickCitta();
                     this.binFeedback = null;
                     if (this.autoAlignFamily) {
                         this.switches = defaultSwitchStateForFamily(this.binTargetCitta.family);
@@ -4993,13 +5062,16 @@ export class MnemonicLabUI {
             const synth = resolveCittaFromSwitches(this.switches, this.binEnumMode);
             const isCorrect = synth?.id === this.binTargetCitta.id;
             this.binFeedback = { isCorrect, synthesized: synth };
-            this.progress = recordMnemonicAttempt(this.progress, "binary", `citta:${this.binTargetCitta.id}`, isCorrect);
+            this.progress = recordMnemonicAttempt(this.progress, "binary", this.targetProgressKey("encode"), isCorrect);
+            if (isCorrect)
+                this.solvedBinary = this.binaryQuestionKey();
             this.syncVault();
             this.render();
         });
         this.container.querySelector("#mnem-bin-next")?.addEventListener("click", () => {
-            this.binTargetCitta = pickNextBinaryChallenge(this.progress, this.binFamilyScope, this.binTargetCitta.id, this.binEnumMode);
+            this.binTargetCitta = this.pickCitta(this.binTargetCitta.id);
             this.binFeedback = null;
+            this.solvedBinary = null;
             if (this.autoAlignFamily) {
                 this.switches = defaultSwitchStateForFamily(this.binTargetCitta.family);
             }
@@ -5010,8 +5082,7 @@ export class MnemonicLabUI {
                 const dm = btn.dataset.naryDrill;
                 if (dm && dm !== this.naryDrillMode) {
                     this.naryDrillMode = dm;
-                    this.reverseFeedback = null;
-                    this.synthesisFeedback = null;
+                    this.leaveAnswered();
                     this.render();
                 }
             });
@@ -5020,14 +5091,13 @@ export class MnemonicLabUI {
             btn.addEventListener("click", () => {
                 const ch = Number(btn.dataset.binChapter);
                 if (ch >= 1 && ch <= 9 && (ch !== this.binActiveChapter || this.naryDrillMode === "synthesis")) {
-                    if (this.naryDrillMode === "synthesis") {
+                    this.leaveAnswered();
+                    if (this.naryDrillMode === "synthesis")
                         this.naryDrillMode = "encode";
-                    }
                     this.binActiveChapter = ch;
                     this.narySubmatrixScope = "all";
-                    this.reverseFeedback = null;
                     if (ch > 1) {
-                        this.binTargetNaryItem = pickNextNaryChapterChallenge(ch, this.progress, undefined, "all");
+                        this.binTargetNaryItem = this.pickNaryItem(ch);
                         this.narySwitches = defaultNarySwitchesForChapter(ch);
                         this.naryFeedback = null;
                     }
@@ -5045,20 +5115,13 @@ export class MnemonicLabUI {
                 const targetId = this.binActiveChapter === 1 ? String(this.binTargetCitta.id) : this.binTargetNaryItem.id;
                 const isCorrect = selectedId === targetId;
                 this.reverseFeedback = { isCorrect, selectedId, targetId };
-                const key = this.binActiveChapter === 1 ? `rev:citta:${targetId}` : `rev:nary:${targetId}`;
-                this.progress = recordMnemonicAttempt(this.progress, "binary", key, isCorrect);
+                this.progress = recordMnemonicAttempt(this.progress, "binary", this.targetProgressKey("reverse"), isCorrect);
                 this.syncVault();
                 this.render();
             });
         });
         this.container.querySelector("#mnem-reverse-next")?.addEventListener("click", () => {
-            this.reverseFeedback = null;
-            if (this.binActiveChapter === 1) {
-                this.binTargetCitta = pickNextBinaryChallenge(this.progress, this.binFamilyScope, this.binTargetCitta.id, this.binEnumMode);
-            }
-            else {
-                this.binTargetNaryItem = pickNextNaryChapterChallenge(this.binActiveChapter, this.progress, this.binTargetNaryItem?.id, this.narySubmatrixScope);
-            }
+            this.advanceTarget();
             this.render();
         });
         this.container.querySelectorAll("[data-syn-axis]").forEach((btn) => {
@@ -5087,8 +5150,7 @@ export class MnemonicLabUI {
             });
         });
         this.container.querySelector("#mnem-syn-next")?.addEventListener("click", () => {
-            this.synthesisTarget = this.pickNextSynthesisItem(this.synthesisTarget.id);
-            this.synthesisFeedback = null;
+            this.advanceSynthesis();
             this.render();
         });
         this.container.querySelectorAll("[data-nary-submatrix]").forEach((btn) => {
@@ -5097,7 +5159,7 @@ export class MnemonicLabUI {
                 if (!smId || smId === this.narySubmatrixScope)
                     return;
                 this.narySubmatrixScope = smId;
-                this.binTargetNaryItem = pickNextNaryChapterChallenge(this.binActiveChapter, this.progress, undefined, smId);
+                this.binTargetNaryItem = this.pickNaryItem(this.binActiveChapter);
                 this.narySwitches = defaultNarySwitchesForSubmatrix(this.binActiveChapter, smId);
                 this.naryFeedback = null;
                 this.render();
@@ -5120,14 +5182,16 @@ export class MnemonicLabUI {
                 return;
             const res = evaluateNaryChallenge(this.binTargetNaryItem, this.narySwitches);
             this.naryFeedback = res;
-            const itemId = this.binTargetNaryItem.id;
-            this.progress = recordMnemonicAttempt(this.progress, "binary", `nary:${itemId}`, res.isCorrect);
+            this.progress = recordMnemonicAttempt(this.progress, "binary", this.targetProgressKey("encode"), res.isCorrect);
+            if (res.isCorrect)
+                this.solvedBinary = this.binaryQuestionKey();
             this.syncVault();
             this.render();
         });
         this.container.querySelector("#mnem-nary-next")?.addEventListener("click", () => {
-            this.binTargetNaryItem = pickNextNaryChapterChallenge(this.binActiveChapter, this.progress, this.binTargetNaryItem?.id, this.narySubmatrixScope);
+            this.binTargetNaryItem = this.pickNaryItem(this.binActiveChapter, this.binTargetNaryItem?.id);
             this.naryFeedback = null;
+            this.solvedBinary = null;
             this.render();
         });
         this.container.querySelectorAll("[data-nary-load-item]").forEach((btn) => {
@@ -5218,11 +5282,14 @@ export class MnemonicLabUI {
             const res = evaluateChemicalSynthesis(this.chemTargetCitta, this.activeChemSet);
             this.chemVerified = true;
             this.progress = recordMnemonicAttempt(this.progress, "periodic", `chem:${this.chemTargetCitta.id}`, res.isValidConfiguration);
+            if (res.isValidConfiguration)
+                this.solvedPeriodic = this.periodicQuestionKey();
             this.syncVault();
             this.render();
         });
         this.container.querySelector("#mnem-chem-next")?.addEventListener("click", () => {
             this.chemTargetCitta = pickNextPeriodicChallenge(this.progress, this.chemTargetCitta.id);
+            this.solvedPeriodic = null;
             this.activeChemSet = new Set([1, 2, 3, 4, 5, 6, 7]);
             this.chemVerified = false;
             this.render();

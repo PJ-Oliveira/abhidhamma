@@ -1,3 +1,4 @@
+import type { AvataraAnkiState } from "./anki-engine.js";
 import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js";
 import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js";
 import { createEmptySynthesisProgress } from "./synthesis-engine.js";
@@ -305,8 +306,9 @@ export function normalizeAvataraProgress(raw: unknown): AvataraProgressSnapshot 
   };
 }
 
-export function serializeAvataraBackupJson(snapshot: AvataraProgressSnapshot): string {
-  return JSON.stringify(normalizeAvataraProgress(snapshot), null, 2);
+/** `anki` is optional and ignored by older versions, so the schema version stays the same. */
+export function serializeAvataraBackupJson(snapshot: AvataraProgressSnapshot, anki?: AvataraAnkiState): string {
+  return JSON.stringify({ ...normalizeAvataraProgress(snapshot), ...(anki ? { anki } : {}) }, null, 2);
 }
 
 export function parseAvataraBackupJson(jsonText: string): AvataraProgressSnapshot {
@@ -536,6 +538,10 @@ async function readIdbSnapshot(): Promise<AvataraProgressSnapshot | null> {
         db.close();
         resolve(null);
       };
+      tx.onabort = () => {
+        db.close();
+        resolve(null);
+      };
     } catch {
       db.close();
       resolve(null);
@@ -555,6 +561,11 @@ async function writeIdbSnapshot(snapshot: AvataraProgressSnapshot): Promise<bool
         resolve(true);
       };
       tx.onerror = () => {
+        db.close();
+        resolve(false);
+      };
+      // A full disk aborts the transaction without an error event; without this, saving would never end.
+      tx.onabort = () => {
         db.close();
         resolve(false);
       };

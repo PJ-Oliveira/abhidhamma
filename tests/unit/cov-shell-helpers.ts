@@ -172,7 +172,7 @@ export function json(body: unknown, status = 200): Response {
 /** Default router: manifest + works + dossier + benign empties; everything unknown is 404. */
 export function defaultRoute(url: string, manifest: unknown = MANIFEST): Response {
   if (url.endsWith('data/manifest.json') && !url.includes('search')) return json(manifest);
-  if (url.endsWith('data/search/manifest.json')) return json({ shards: {} });
+  if (url.endsWith('data/search/index.json')) return json({ version: 2, blockSize: 1024, blocks: 0, parts: [], shards: {} });
   if (url.includes('data/dossiers/sukkhavipassaka.html')) return new Response(dossierHtml, { status: 200 });
   if (url.includes('data/works/dhammasangani/mula__0.json')) return json(chunk(1));
   if (url.includes('data/works/dhammasangani/mula__1.json')) return json(chunk(11));

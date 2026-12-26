@@ -58,7 +58,7 @@ const snap = (over: Partial<AnkiProgressSnapshot> = {}): AnkiProgressSnapshot =>
 });
 
 // ── fakes ───────────────────────────────────────────────────────────────────
-interface IdbOpts { existing?: string[]; throwOpen?: boolean; failOpen?: boolean; throwTx?: boolean; txError?: boolean; countResult?: unknown }
+interface IdbOpts { existing?: string[]; throwOpen?: boolean; failOpen?: boolean; throwTx?: boolean; txError?: boolean; txAbort?: boolean; countResult?: unknown }
 function makeIdb(opts: IdbOpts = {}) {
   const stores: Record<string, Map<string, unknown>> = { snapshots: new Map(), review_log: new Map() };
   const rec = { opens: [] as unknown[][], createStore: [] as unknown[][], createIndex: [] as unknown[][], closes: 0, txModes: [] as string[] };
@@ -70,7 +70,7 @@ function makeIdb(opts: IdbOpts = {}) {
     transaction: (_names: string[], mode: string) => {
       if (opts.throwTx) throw new Error('tx boom');
       rec.txModes.push(mode);
-      const tx: any = { oncomplete: null, onerror: null };
+      const tx: any = { oncomplete: null, onerror: null, onabort: null };
       tx.objectStore = (name: string) => {
         const map = stores[name]!;
         return {
@@ -80,7 +80,7 @@ function makeIdb(opts: IdbOpts = {}) {
           clear: () => { map.clear(); },
         };
       };
-      queueMicrotask(() => (opts.txError ? tx.onerror?.() : tx.oncomplete?.()));
+      queueMicrotask(() => (opts.txError ? tx.onerror?.() : opts.txAbort ? tx.onabort?.() : tx.oncomplete?.()));
       return tx;
     },
   };
@@ -183,7 +183,7 @@ afterEach(() => {
 
 describe('exported constants', () => {
   it('expose the documented vault identifiers', () => {
-    expect(APP_OFFLINE_CACHE_NAME).toBe('abhidhamma-cache-v35');
+    expect(APP_OFFLINE_CACHE_NAME).toBe('abhidhamma-cache-v36');
     expect(VAULT_CACHE_NAME).toBe('abhidhamma-anki-vault-v1');
     expect(VAULT_SNAPSHOT_PATH).toBe('/_offline_vault/abhidhamma-anki-progress.json');
     expect(VAULT_OPFS_FILENAME).toBe('abhidhamma-anki-progress.json');
@@ -518,12 +518,14 @@ describe('IndexedDB layer', () => {
     g.indexedDB = t.idb;
     expect((await hydrateOfflineVault(NOW)).status.hasIdb).toBe(false);
     expect(t.rec.closes).toBeGreaterThan(0);
-    const e = makeIdb({ txError: true });
-    g.indexedDB = e.idb;
-    e.stores.snapshots.set('latest', snap({ states: { a: cardState('a') } }));
-    const h = await hydrateOfflineVault(NOW);
-    expect(h.status).toMatchObject({ hasIdb: true, recoveredFrom: null });
-    expect(e.rec.closes).toBeGreaterThan(0);
+    for (const opts of [{ txError: true }, { txAbort: true }]) {
+      const e = makeIdb(opts);
+      g.indexedDB = e.idb;
+      e.stores.snapshots.set('latest', snap({ states: { a: cardState('a') } }));
+      const h = await hydrateOfflineVault(NOW);
+      expect(h.status).toMatchObject({ hasIdb: true, recoveredFrom: null });
+      expect(e.rec.closes).toBeGreaterThan(0);
+    }
   });
   it('read: snapshots with another schemaVersion are ignored; a non-numeric count is treated as 0', async () => {
     const a = makeIdb();
@@ -548,14 +550,14 @@ describe('IndexedDB layer', () => {
     await persistOfflineProgress({}, stats(), DEFAULT_ANKI_CONFIG, {}, [], undefined, NOW);
     expect(idb.stores.review_log.size).toBe(1);
   });
-  it('write failures (tx throws / tx error) do not corrupt other layers and close the DB', async () => {
+  it('write failures (tx throws / tx error / disk full) do not corrupt other layers and close the DB', async () => {
     const o = makeOpfs();
     setStorage(o.storage);
-    for (const opts of [{ throwTx: true }, { txError: true }]) {
+    for (const opts of [{ throwTx: true }, { txError: true }, { txAbort: true }]) {
       const idb = makeIdb(opts);
       g.indexedDB = idb.idb;
       const s = await persistOfflineProgress({ a: cardState('a') }, stats(), DEFAULT_ANKI_CONFIG, {}, [], undefined, NOW);
-      expect(idb.stores.snapshots.size).toBe(0 + (opts.txError ? 1 : 0)); // tx error fires after put in the fake; throwTx never reaches put
+      expect(idb.stores.snapshots.size).toBe('throwTx' in opts ? 0 : 1); // a failing tx fires after put in the fake; throwTx never reaches put
       expect(idb.rec.closes).toBe(1);
       expect(JSON.parse(o.files.get(VAULT_OPFS_FILENAME)!).updatedAt).toBe(s.updatedAt);
     }
@@ -567,7 +569,7 @@ describe('IndexedDB layer', () => {
     idb.stores.review_log.set('x', logEntry('x', 1));
     await resetOfflineVault();
     expect(idb.stores.snapshots.size + idb.stores.review_log.size).toBe(0);
-    for (const opts of [{ throwTx: true }, { txError: true }]) {
+    for (const opts of [{ throwTx: true }, { txError: true }, { txAbort: true }]) {
       const f = makeIdb(opts);
       g.indexedDB = f.idb;
       await resetOfflineVault();

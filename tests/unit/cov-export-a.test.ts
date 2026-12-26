@@ -51,21 +51,28 @@ describe('binary helpers: crc32, writeUint*LE, buildZip', () => {
 
   it('exact byte layout of a one-entry ASCII archive (stored, flags 0, crc, sizes, offsets)', () => {
     const data = enc.encode('hello');
-    const z = buildZip([{ name: 'a.txt', data }]);
+    const z = buildZip([{ name: 'a.txt', data }], new Date(2026, 11, 26, 13, 45, 31));
+    const time = (13 << 11) | (45 << 5) | 15; // two-second steps
+    const date = (46 << 9) | (12 << 5) | 26; // years from 1980
     const crc = crc32(data);
     const w16 = (n: number) => [n & 255, (n >>> 8) & 255];
     const w32 = (n: number) => [n & 255, (n >>> 8) & 255, (n >>> 16) & 255, (n >>> 24) & 255];
     const name = Array.from(enc.encode('a.txt'));
-    const local = [...w32(0x04034b50), ...w16(20), ...w16(0), ...w16(0), ...w16(0), ...w16(0), ...w32(crc), ...w32(5), ...w32(5), ...w16(5), ...w16(0), ...name, ...Array.from(data)];
+    const local = [...w32(0x04034b50), ...w16(20), ...w16(0), ...w16(0), ...w16(time), ...w16(date), ...w32(crc), ...w32(5), ...w32(5), ...w16(5), ...w16(0), ...name, ...Array.from(data)];
     expect(local).toHaveLength(30 + 5 + 5);
     const central = [
-      ...w32(0x02014b50), ...w16(20), ...w16(20), ...w16(0), ...w16(0), ...w16(0), ...w16(0),
+      ...w32(0x02014b50), ...w16(20), ...w16(20), ...w16(0), ...w16(0), ...w16(time), ...w16(date),
       ...w32(crc), ...w32(5), ...w32(5), ...w16(5), ...w16(0), ...w16(0), ...w16(0), ...w16(0), ...w32(0), ...w32(0),
       ...name,
     ];
     expect(central).toHaveLength(46 + 5);
     const eocd = [...w32(0x06054b50), ...w16(0), ...w16(0), ...w16(1), ...w16(1), ...w32(central.length), ...w32(local.length), ...w16(0)];
     expect(Array.from(z)).toEqual([...local, ...central, ...eocd]);
+  });
+
+  it('a clock set before 1980 gives the first year ZIP can express, not a negative one', () => {
+    const z = buildZip([{ name: 'a', data: enc.encode('x') }], new Date(1975, 0, 2, 0, 0, 0));
+    expect([z[12]! | (z[13]! << 8), z[10]! | (z[11]! << 8)]).toEqual([(1 << 5) | 2, 0]);
   });
 
   it('round-trips multiple entries in order, with correct CRCs and offsets', () => {
@@ -283,7 +290,7 @@ describe('display titles', () => {
     expect(getPartDisplayTitle('tika', undefined, 'pt')).toBe('Ṭīkā (Subcomentário)');
     expect(getPartDisplayTitle('anutika', undefined, 'en')).toBe('Anuṭīkā (Sub-subcommentary)');
     expect(getPartDisplayTitle('texto', undefined, 'en')).toBe('Full Text');
-    expect(getPartDisplayTitle('texto', undefined, 'es')).toBe('Texto Integral');
+    expect(getPartDisplayTitle('texto', undefined, 'es')).toBe('Texto Completo');
     expect(getPartDisplayTitle('custom', 'Custom Label', 'en')).toBe('part_custom');
     settings.uiLang = 'pt';
     expect(getPartDisplayTitle('mula')).toBe('Mūla (Texto Raiz)');
@@ -425,6 +432,20 @@ describe('segToHtml', () => {
   const line = (cls: string, lang: string, inner: string, tag = 'span') => `<${tag} class="line ${cls}" lang="${lang}">${inner}</${tag}>`;
   const badge = (n: string) => `<span class="paranum-badge">${n}.</span> `;
 
+  it('the Spanish modes print the Spanish notes, the others the Portuguese ones', () => {
+    const seg = base({ es: 'Estados saludables', notes: ['Nota em português'], notes_es: ['Nota en español'] });
+    expect(segToHtml(seg, 'es')).toContain('Nota en español');
+    expect(segToHtml(seg, 'es')).not.toContain('Nota em português');
+    expect(segToHtml(seg, 'pt')).toContain('Nota em português');
+  });
+
+  it('the Spanish line shows the paragraph number only when it is the first line', () => {
+    const seg = base({ paranum: '5', es: 'Estados saludables' });
+    const numbered = (mode: Parameters<typeof segToHtml>[1]) => segToHtml(seg, mode).split('lang="es"')[1]!.includes('5');
+    expect(numbered('es')).toBe(true);
+    expect(numbered('pali+es')).toBe(false);
+  });
+
   it('body text, pali+en+pt: three lines, paranum badge only on the first visible line, wrapped in <p class="seg bodytext">', () => {
     expect(segToHtml(base({ paranum: '5' }), 'pali+en+pt')).toBe(
       `<p class="seg bodytext"><span class="seg-inner">${line('pali', 'pi', badge('5') + 'Kusalā dhammā')}${line('en', 'en', 'Wholesome states')}${line('pt', 'pt', 'Estados benéficos')}</span></p>`
@@ -475,15 +496,14 @@ describe('segToHtml', () => {
     expect(segToHtml(same, 'en')).toContain(line('en', 'en', 'Same'));
   });
 
-  it('English-base detection: commentary flag, pali===en, or missing en with English function words in the Pāli field', () => {
+  it('the Pāli field is marked as English in modern books or when it equals the English text; its words are not used to guess', () => {
     expect(segToHtml(base({}), 'pali+pt', undefined, 'glossary.xhtml', undefined, '', true)).toContain(line('pali', 'en', 'Kusalā dhammā'));
     expect(segToHtml(base({}), 'pali+pt')).toContain(line('pali', 'pi', 'Kusalā dhammā'));
-    expect(segToHtml(base({ pali: 'The Preface', en: '' }), 'pali+pt')).toContain(line('pali', 'en', 'The Preface'));
-    expect(segToHtml(base({ pali: 'Introduction', en: undefined as any }), 'pali+pt')).toContain(line('pali', 'en', 'Introduction'));
+    expect(segToHtml(base({ pali: 'The Preface', en: '' }), 'pali+pt', undefined, 'glossary.xhtml', undefined, '', true)).toContain(line('pali', 'en', 'The Preface'));
+    // "a" and "so" are Pāli words too
+    expect(segToHtml(base({ pali: 'So vata a', en: '' }), 'pali+pt')).toContain(line('pali', 'pi', 'So vata a'));
     expect(segToHtml(base({ pali: 'Nidānakathā', en: '' }), 'pali+pt')).toContain(line('pali', 'pi', 'Nidānakathā'));
-    // function word must be a whole word
-    expect(segToHtml(base({ pali: 'Theory', en: '' }), 'pali+pt')).toContain(line('pali', 'pi', 'Theory'));
-    // en present and different => not English base even with a function word
+    // en present and different => not English base
     expect(segToHtml(base({ pali: 'The Preface', en: 'Prefácio' }), 'pali+pt')).toContain(line('pali', 'pi', 'The Preface'));
     // no Pāli text => no English-base flag, no pali line
     expect(segToHtml(base({ pali: '', en: '' }), 'pali+pt')).toContain('class="line pt"');

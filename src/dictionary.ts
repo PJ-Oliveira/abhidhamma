@@ -1,6 +1,7 @@
 import { t } from "./i18n.js";
 import { settings } from "./state.js";
 import { createLogger } from "./logger.js";
+import { expandSidePanel } from "./side-panel.js";
 import type { CommonDictData, CoreDictData, CoreDictEntry, DictEntry, DictRootInfo } from "./types.js";
 
 const log = createLogger("dictionary");
@@ -115,6 +116,8 @@ const SUPPLETIVE: Record<string, string> = {
   tayo: "ti", tīṇi: "ti", tīhi: "ti", tiṇṇaṃ: "ti", tīsu: "ti",
   cattāro: "catu", cattāri: "catu", catunnaṃ: "catu", catūsu: "catu",
   dve: "dvi", dvinnaṃ: "dvi", dvīhi: "dvi", dvīsu: "dvi",
+  // nava (nine): the forms map cannot tell these from nava (new)
+  navahi: "nava", navasu: "nava", navannaṃ: "nava", navadhā: "nava",
 };
 
 // Generate candidate lemma forms by stripping standard Pali inflectional endings.
@@ -131,9 +134,19 @@ export function normalizePali(token: string): string[] {
   if (token.endsWith("o") && token.length > 2)
     forms.add(token.slice(0, -1) + "a");
 
-  // a-stem gen. pl.: dhammānaṃ → dhamma
-  if (token.endsWith("ānaṃ") && token.length > 5)
+  // Gen. pl. of a- and ā-stems: dhammānaṃ → dhamma, vedanānaṃ → vedanā
+  if (token.endsWith("ānaṃ") && token.length > 5) {
     forms.add(token.slice(0, -4) + "a");
+    forms.add(token.slice(0, -4) + "ā");
+  }
+
+  // a-stem acc. sg. / nt. nom. sg.: jhānaṃ → jhāna, kilesaṃ → kilesa
+  if (token.endsWith("aṃ") && token.length > 4)
+    forms.add(token.slice(0, -1));
+
+  // i-stem oblique sg.: jātiyā → jāti
+  if (token.endsWith("iyā") && token.length > 4)
+    forms.add(token.slice(0, -2));
 
   // a-stem nom./voc. pl.: dhammā → dhamma
   if (token.endsWith("ā") && token.length > 3)
@@ -280,6 +293,23 @@ function lookupPaliSync(word: string): CoreDictEntry | DictEntry | null {
   }
 
   const candidates = normalizePali(raw);
+  const mapped = Object.hasOwn(formsMap, raw) ? formsMap[raw] : undefined;
+
+  // Phase 0: "jhānaṃ" is jhāna + -ṃ but also looks like a gen. pl. of "jha", and only the forms map knows whether
+  // -aṃ comes from an a-stem or an ā-stem (kilesaṃ, vedanaṃ). For these endings the map wins when its lemma keeps
+  // the whole stem of the word. The same goes for a negated term (naupanissaye → na + upanissaya), which must not
+  // open the positive term.
+  if (mapped && !coreByHeadword.has(raw) && !Object.hasOwn(SUPPLETIVE, raw)) {
+    const keepsStem = mapped.length >= Math.max(4, raw.length - 3) && raw.startsWith(mapped.slice(0, -1));
+    if (/(?:ṃ|iyā)$/.test(raw) && keepsStem) {
+      const resolved = resolveFormTarget(raw, mapped);
+      if (resolved) return resolved;
+    }
+    if (raw.startsWith("na") && mapped.startsWith("na+")) {
+      const positive = normalizePali(raw.slice(2)).find((q) => coreByHeadword.has(q));
+      return resolveFormTarget(raw, positive ? `na+${positive}` : mapped);
+    }
+  }
 
   // Phase 1: O(1) exact headword match across candidate forms
   for (const q of candidates) {
@@ -352,14 +382,7 @@ export function showWordInDictionaryPanel(word: string): void {
   if (!raw) return;
 
   const sidePanel = document.getElementById("side-panel");
-  const collapseBtn = document.getElementById("panel-collapse");
-  if (sidePanel && sidePanel.classList.contains("collapsed")) {
-    const saved = localStorage.getItem("panelW");
-    const w = saved ? Math.max(120, parseInt(saved, 10)) : 280;
-    document.documentElement.style.setProperty("--panel-w", `${w}px`);
-    sidePanel.classList.remove("collapsed");
-    if (collapseBtn) collapseBtn.textContent = "‹";
-  }
+  if (sidePanel?.classList.contains("collapsed")) expandSidePanel();
 
   document.querySelectorAll<HTMLElement>(".rail-btn").forEach((b) => {
     b.classList.toggle("active", b.dataset.panel === "dictionary");

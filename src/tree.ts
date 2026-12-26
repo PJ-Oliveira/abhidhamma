@@ -105,6 +105,13 @@ function buildCommentaryNodes(works: WorkEntry[], onSelect: SelectHandler): HTML
   return nodes;
 }
 
+/** Shows or hides the list under a tree label and tells assistive technology which it is. */
+function setOpen(label: HTMLElement, list: HTMLElement, open: boolean): void {
+  list.style.display = open ? "block" : "none";
+  label.setAttribute("aria-expanded", String(open));
+  label.querySelector(".caret")!.classList.toggle("open", open);
+}
+
 function buildCollapsibleNode(title: string, children: HTMLLIElement[]): HTMLLIElement {
   const li = document.createElement("li");
   const label = document.createElement("div");
@@ -121,13 +128,11 @@ function buildCollapsibleNode(title: string, children: HTMLLIElement[]): HTMLLIE
   label.appendChild(text);
 
   const childUl = document.createElement("ul");
-  childUl.style.display = "none";
+  setOpen(label, childUl, false);
   for (const child of children) childUl.appendChild(child);
 
   label.addEventListener("click", () => {
-    const open = childUl.style.display !== "none";
-    childUl.style.display = open ? "none" : "block";
-    caret.classList.toggle("open", !open);
+    setOpen(label, childUl, childUl.style.display === "none");
   });
 
   li.appendChild(label);
@@ -151,7 +156,7 @@ function buildWorkNode(work: WorkEntry, onSelect: SelectHandler): HTMLLIElement 
   label.appendChild(text);
 
   const partsUl = document.createElement("ul");
-  partsUl.style.display = "none";
+  setOpen(label, partsUl, false);
 
   const partKeys = Object.keys(work.parts);
   for (const partKey of partKeys) {
@@ -170,10 +175,9 @@ function buildWorkNode(work: WorkEntry, onSelect: SelectHandler): HTMLLIElement 
   }
 
   label.addEventListener("click", () => {
-    const open = partsUl.style.display !== "none";
-    partsUl.style.display = open ? "none" : "block";
-    caret.classList.toggle("open", !open);
-    if (!open && partKeys.length === 1 && partKeys[0]) {
+    const opening = partsUl.style.display === "none";
+    setOpen(label, partsUl, opening);
+    if (opening && partKeys.length === 1 && partKeys[0]) {
       onSelect(work.id, partKeys[0], 0, null);
     }
   });
@@ -193,12 +197,12 @@ export function markActiveLeaf(container: HTMLElement, workId: string, partKey: 
   if (!el) return;
 
   el.classList.add("leaf-active");
-  let parent = el.closest("ul");
+  let parent: HTMLElement | null = el.closest("ul");
   while (parent && parent !== container) {
-    parent.style.display = "block";
-    const parentLi = parent.closest("li");
-    const parentCaret = parentLi?.querySelector(".caret");
-    parentCaret?.classList.add("open");
+    const parentLi: HTMLLIElement | null = parent.closest("li");
+    // Group headings are always open and have no caret of their own.
+    const label = parentLi?.querySelector<HTMLElement>(":scope > .node-label");
+    if (label?.querySelector(".caret")) setOpen(label, parent, true);
     parent = parentLi?.parentElement?.closest("ul") ?? null;
   }
 }

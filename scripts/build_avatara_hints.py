@@ -216,6 +216,10 @@ def main() -> int:
         if n in curated:
             hints = []
             for h in curated[n]:
+                reviewed = word_overrides.get(h["word"])
+                if reviewed:
+                    hints.append({"line": h["line"], "word": h["word"], "gloss": dict(reviewed)})
+                    continue
                 lem = lemma_of(h["word"])
                 dict_gloss = gloss_of(lem) if lem else None
                 gloss = {"en": h["gloss"]}

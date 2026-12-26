@@ -149,35 +149,22 @@ Lookup phases:
 
 ## 4. Search Index
 
-### Sharding
+### Files (`data/search/`)
 
-The search index is split into per-initial-character shards. `data/search/manifest.json`:
+| File | Content |
+|---|---|
+| `index.json` | `{ version, blockSize, blocks, parts: [[workId, partKey]], shards: { letter: file } }` |
+| `tokens_<letter>.json` | token → first segment number, then the distance to each next one |
+| `segments_<n>.json` | `[part number, chunk, segment id, snippet]` for `blockSize` consecutive segments |
 
-```json
-{ "shards": { "a": "shard_a.json", "b": "shard_b.json", ... "misc": "shard_misc.json" } }
-```
-
-Shards exist for `a-z`, extended Latin letters with diacritics (`ā`, `ī`, `ū`, etc.), and `misc` for anything else.
-
-### Shard Format
-
-```typescript
-interface SearchShard {
-  postings: Record<string, number[]>  // token → array of segment indexes
-  segments: SearchHit[]               // flat array of hit metadata
-}
-
-interface SearchHit {
-  workId: string; partKey: string; chunk: number; segId: number; snippet: string
-}
-```
+A token is filed under its first letter without diacritics. Every posting is kept.
 
 ### Search Logic (`search.ts`)
 
-1. Normalize query to lowercase.
-2. Load shard for `query[0]`.
-3. Collect exact-match postings, then prefix-match postings (up to 50 results).
-4. Map indexes to `SearchHit` objects; render in results list.
+1. Split the query into words; a result must match all of them.
+2. Load the token file of each word's first letter.
+3. Rank exact spelling first, then the word without diacritics, then prefixes.
+4. Show the total and the first 50 results, loading only the segment files they are in.
 
 ---
 
@@ -223,5 +210,5 @@ Cards are sorted by `vibFreq` (corpus frequency in Vibhaṅga) for priority.
 | All corpus chunks | ~140 MB total |
 | pali_core.json | ~400 KB |
 | common_pali.json | ~80 KB |
-| All search shards | ~5 MB |
+| Search index | ~38 MB, loaded by letter and block |
 | Tools data | ~1 MB |

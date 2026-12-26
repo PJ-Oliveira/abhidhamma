@@ -1,6 +1,7 @@
-import { t } from "./i18n.js?v=9d252d06";
-import { settings } from "./state.js?v=9d252d06";
-import { createLogger } from "./logger.js?v=9d252d06";
+import { t } from "./i18n.js?v=1ee95724";
+import { settings } from "./state.js?v=1ee95724";
+import { createLogger } from "./logger.js?v=1ee95724";
+import { expandSidePanel } from "./side-panel.js?v=1ee95724";
 const log = createLogger("dictionary");
 let dictData = [];
 let coreData = [];
@@ -98,6 +99,7 @@ const SUPPLETIVE = {
     tayo: "ti", tīṇi: "ti", tīhi: "ti", tiṇṇaṃ: "ti", tīsu: "ti",
     cattāro: "catu", cattāri: "catu", catunnaṃ: "catu", catūsu: "catu",
     dve: "dvi", dvinnaṃ: "dvi", dvīhi: "dvi", dvīsu: "dvi",
+    navahi: "nava", navasu: "nava", navannaṃ: "nava", navadhā: "nava",
 };
 export function normalizePali(token) {
     const forms = new Set([token]);
@@ -106,8 +108,14 @@ export function normalizePali(token) {
         forms.add(supp);
     if (token.endsWith("o") && token.length > 2)
         forms.add(token.slice(0, -1) + "a");
-    if (token.endsWith("ānaṃ") && token.length > 5)
+    if (token.endsWith("ānaṃ") && token.length > 5) {
         forms.add(token.slice(0, -4) + "a");
+        forms.add(token.slice(0, -4) + "ā");
+    }
+    if (token.endsWith("aṃ") && token.length > 4)
+        forms.add(token.slice(0, -1));
+    if (token.endsWith("iyā") && token.length > 4)
+        forms.add(token.slice(0, -2));
     if (token.endsWith("ā") && token.length > 3)
         forms.add(token.slice(0, -1) + "a");
     if (token.endsWith("e") && token.length > 3)
@@ -235,6 +243,19 @@ function lookupPaliSync(word) {
         return coreByHeadword.get(raw) ?? null;
     }
     const candidates = normalizePali(raw);
+    const mapped = Object.hasOwn(formsMap, raw) ? formsMap[raw] : undefined;
+    if (mapped && !coreByHeadword.has(raw) && !Object.hasOwn(SUPPLETIVE, raw)) {
+        const keepsStem = mapped.length >= Math.max(4, raw.length - 3) && raw.startsWith(mapped.slice(0, -1));
+        if (/(?:ṃ|iyā)$/.test(raw) && keepsStem) {
+            const resolved = resolveFormTarget(raw, mapped);
+            if (resolved)
+                return resolved;
+        }
+        if (raw.startsWith("na") && mapped.startsWith("na+")) {
+            const positive = normalizePali(raw.slice(2)).find((q) => coreByHeadword.has(q));
+            return resolveFormTarget(raw, positive ? `na+${positive}` : mapped);
+        }
+    }
     for (const q of candidates) {
         const exact = coreByHeadword.get(q);
         if (exact)
@@ -295,15 +316,8 @@ export function showWordInDictionaryPanel(word) {
     if (!raw)
         return;
     const sidePanel = document.getElementById("side-panel");
-    const collapseBtn = document.getElementById("panel-collapse");
-    if (sidePanel && sidePanel.classList.contains("collapsed")) {
-        const saved = localStorage.getItem("panelW");
-        const w = saved ? Math.max(120, parseInt(saved, 10)) : 280;
-        document.documentElement.style.setProperty("--panel-w", `${w}px`);
-        sidePanel.classList.remove("collapsed");
-        if (collapseBtn)
-            collapseBtn.textContent = "‹";
-    }
+    if (sidePanel?.classList.contains("collapsed"))
+        expandSidePanel();
     document.querySelectorAll(".rail-btn").forEach((b) => {
         b.classList.toggle("active", b.dataset.panel === "dictionary");
     });

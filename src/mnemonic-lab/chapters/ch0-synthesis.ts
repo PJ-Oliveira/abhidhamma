@@ -75,7 +75,7 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
       en: "Which of the 4 Paramattha-dhammas is conditioned, mental (Nāma), single in intrinsic nature, and unfolds into 89 or 121 types?",
       es: "¿Cuál de los 4 Paramattha-dhammas es condicionado, mental (Nāma), único en naturaleza intrínseca y se despliega en 89 o 121 tipos?",
     },
-    answerPali: "Cittaṃ (Consciência · 1 Sabhāva)",
+    answerPali: "Cittaṃ (1 Sabhāva)",
     answer: {
       pt: "Citta (1 realidade intrínseca · 89 / 121 modos)",
       en: "Citta — Consciousness (1 intrinsic reality · 89 / 121 modes)",
@@ -100,7 +100,7 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
       en: "Which of the 4 Paramattha-dhammas arises/ceases with Citta, shares its object and base, and numbers 52 realities?",
       es: "¿Cuál de los 4 Paramattha-dhammas surge/cesa con Citta, comparte objeto y base, y suma 52 realidades?",
     },
-    answerPali: "Cetasikaṃ (52 Fatores Mentais)",
+    answerPali: "Cetasikaṃ (52 Cetasikā Dhammā)",
     answer: {
       pt: "Cetasika (52 = 13 + 14 + 25)",
       en: "Cetasika — Mental Factors (52 = 13 + 14 + 25)",
@@ -125,7 +125,7 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
       en: "Which Paramattha is always rootless, objectless, conditioned, and sense-sphere, dividing into 18 concrete + 10 non-concrete?",
       es: "¿Cuál Paramattha es siempre sin raíz, sin objeto, condicionado y de la esfera sensual, dividiéndose en 18 concretos + 10 no concretos?",
     },
-    answerPali: "Rūpaṃ (28 Matérias: 18 Nipphanna + 10 Anipphanna)",
+    answerPali: "Rūpaṃ (28: 18 Nipphanna + 10 Anipphanna)",
     answer: {
       pt: "Rūpa — Materialidade (28 = 18 Nipphanna + 10 Anipphanna)",
       en: "Rūpa — Materiality (28 = 18 Nipphanna + 10 Anipphanna)",
@@ -150,7 +150,7 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
       en: "Which is the sole unconditioned Paramattha (Asaṅkhata), outside the 5 Aggregates (Khandhavimutta), yet included in Nāma and Dhammāyatana?",
       es: "¿Cuál es el único Paramattha incondicionado (Asaṅkhata), fuera de los 5 Agregados, pero incluido en Nāma y Dhammāyatana?",
     },
-    answerPali: "Nibbānaṃ (1 Asaṅkhata · 2 Modos · 3 Aspectos)",
+    answerPali: "Nibbānaṃ (1 Sabhāva · 2 Pariyāya · 3 Ākāra)",
     answer: {
       pt: "Nibbāna — O Incondicionado (1 natureza · 2 modos · 3 aspectos)",
       en: "Nibbāna — The Unconditioned (1 nature · 2 modes · 3 aspects)",
@@ -270,7 +270,7 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     axis: "citta_sums",
     asRef: "AS I.14",
     code: "Sum-03",
-    pali: "Sobhanacittaṃ: 59 (em 89) / 91 (em 121)",
+    pali: "Sobhanacittaṃ: 59 (89) / 91 (121)",
     promptPali: "Pāpāhetukamuttāni sobhanānīti vuccare: kati saṅkhepato, kati vitthārato?",
     prompt: {
       pt: "Excluindo as 12 Akusalas e as 18 Ahetukas (= 30 Asobhanas), quantas são as Sobhana Cittas em 89 e em 121?",
@@ -325,7 +325,7 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     prompt: {
       pt: "No modo detalhado de 121 Cittas (AS I.42), quantas Cittas pertencem a cada um dos 5 Jhānas (1.º, 2.º, 3.º, 4.º e 5.º)?",
       en: "In the detailed 121-Citta system (AS I.42), how many Cittas belong to each of the 5 Jhānas (1st, 2nd, 3rd, 4th, and 5th)?",
-      es: "En el sistema detallado de 121 Cittas (AS I.42), ¿cuántas Cittas pertenecen a cada uno de los 5 Jhānas?",
+      es: "En el sistema detallado de 121 Cittas (AS I.42), ¿cuántas Cittas pertenecen a cada uno de los 5 Jhānas (1.º, 2.º, 3.º, 4.º y 5.º)?",
     },
     answerPali: "11 + 11 + 11 + 11 + 23 = 67 Jhānacittas (+ 54 Kāma = 121)",
     answer: {
@@ -373,7 +373,7 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     asRef: "AS III.65, IV.49, V.4–5, VI.52, 61",
     code: "Brg-01",
     pali: "Kāmaloka: 11 Bhūmi · 80 Citta · 28 Rūpa · 6 Vatthu · 7 Dhātu",
-    promptPali: "11 Planos · 80 Vīthicitta · 28 Rūpa · 6 Vatthu · 7 Viññāṇadhātu → Qual plano?",
+    promptPali: "11 Bhūmi · 80 Vīthicitta · 28 Rūpa · 6 Vatthu · 7 Viññāṇadhātu → Katamo loko?",
     prompt: {
       pt: "Qual esfera cosmológica possui 11 planos, 80 Cittas (excl. 9 Mahaggata-vipāka), todos os 28 Rūpas, 6 Vatthus e 7 Viññāṇadhātus?",
       en: "Which cosmological sphere has 11 planes, 80 Cittas (excl. 9 Sublime resultants), all 28 Rūpas, 6 Vatthus, and 7 Viññāṇadhātus?",
@@ -404,7 +404,7 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
       en: "Which sphere has 64 Cittas (no Dosa, no nose/tongue/body, no Tadārammaṇa), 23 Rūpas, 3 Vatthus, and 4 Viññāṇadhātus?",
       es: "¿Qué esfera posee 64 Cittas (sin Dosa, sin olfato/gusto/tacto, sin Tadārammaṇa), 23 Rūpas, 3 Vatthus y 4 Viññāṇadhātus?",
     },
-    answerPali: "Rūpaloka (15 planos com mente; +1 Asañña = 16)",
+    answerPali: "Rūpaloka (15 Bhūmi + 1 Asaññasatta = 16)",
     answer: {
       pt: "Rūpaloka — Esfera da Matéria Sutil (64 cittas · 23 rūpas · 3 bases · 4 dhātus)",
       en: "Rūpaloka — Fine-Material Realm (64 cittas · 23 rūpas · 3 bases · 4 dhātus)",
@@ -413,7 +413,7 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     explanation: {
       pt: "Em Rūpaloka faltam 5 Rūpas (Ghāna, Jivhā, Kāya, Itthibhāva, Pumbhāva → 28 − 5 = 23), restando apenas 3 bases (Olho, Ouvido, Coração) e 4 dhātus.",
       en: "In Rūpaloka 5 Rūpas are absent (Nose, Tongue, Body, 2 Sexes → 28 − 5 = 23), leaving 3 bases (Eye, Ear, Heart) and 4 dhātus.",
-      es: "En Rūpaloka faltan 5 Rūpas (Nariz, Lengua, Cuerpo, 2 Sexos → 23), quedando 3 bases y 4 dhātus.",
+      es: "En Rūpaloka faltan 5 Rūpas (Ghāna, Jivhā, Kāya, Itthibhāva, Pumbhāva → 28 − 5 = 23), quedando solo 3 bases (Ojo, Oído, Corazón) y 4 dhātus.",
     },
     chaptersLinked: [3, 4, 5, 6],
   },
@@ -423,13 +423,13 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     asRef: "AS III.67, IV.51, V.12, VI.61",
     code: "Brg-03",
     pali: "Arūpaloka (Catuvokāra): 4 Bhūmi · 42 Citta · 0 Rūpa · 0 Vatthu · 1 Dhātu",
-    promptPali: "4 Planos · 42 Citta · 0 Rūpa · 0 Vatthu · 1 Manoviññāṇadhātu (sem Sotāpattimagga)?",
+    promptPali: "4 Bhūmi · 42 Citta · 0 Rūpa · 0 Vatthu · 1 Manoviññāṇadhātu (Sotāpattimagga-vajjita)?",
     prompt: {
       pt: "Qual esfera puramente mental tem 4 planos, 42 Cittas (sem 5 sentidos, sem Rūpa-jhāna, sem Sotāpattimagga), 0 Rūpa, 0 Vatthu e 1 Dhātu?",
       en: "Which purely mental sphere has 4 planes, 42 Cittas (no 5 senses, no Rūpa-jhāna, no Sotāpattimagga), 0 Rūpa, 0 Vatthu, and 1 Dhātu?",
       es: "¿Qué esfera puramente mental tiene 4 planos, 42 Cittas (sin 5 sentidos, sin Rūpa-jhāna, sin Sotāpattimagga), 0 Rūpa, 0 Vatthu y 1 Dhātu?",
     },
-    answerPali: "Arūpaloka (4 planos · 42 Cittas · 0 Rūpa · 1 Dhātu)",
+    answerPali: "Arūpaloka (4 Bhūmi · 42 Citta · 0 Rūpa · 1 Dhātu)",
     answer: {
       pt: "Arūpaloka — Esfera Imaterial (4 planos · 42 cittas · 0 rūpas · 0 bases · 1 dhātu)",
       en: "Arūpaloka — Immaterial Realm (4 planes · 42 cittas · 0 rūpas · 0 bases · 1 dhātu)",
@@ -448,7 +448,7 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     asRef: "AS IV.53, V.10, 28, 85, VI.59, 61",
     code: "Brg-04",
     pali: "Asaññasattabhūmi (Ekavokāra): 0 Citta · 17 Rūpa · Jīvitanavaka · 500 Kappas",
-    promptPali: "0 Citta · 17 Rūpa · 1 Kalāpa (Jīvitanavaka) · Saññāvirāga 5.º Jhāna · 500 Kappas?",
+    promptPali: "0 Citta · 17 Rūpa · 1 Kalāpa (Jīvitanavaka) · Saññāvirāga Pañcamajjhāna · 500 Kappa?",
     prompt: {
       pt: "Qual plano possui 0 Cittas, 17 Rūpas (apenas Jīvitanavaka + Utuja), dura 500 kappas, proíbe Ariyas e resulta do 5.º Jhāna com aversão à saññā?",
       en: "Which plane has 0 Cittas, 17 Rūpas (only Jīvitanavaka + Utuja), lasts 500 kappas, excludes Ariyas, and results from 5th Jhāna with aversion to perception?",
@@ -549,14 +549,14 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     axis: "doctrinal_laws",
     asRef: "AS III.70–71, IV.51",
     code: "Law-04",
-    pali: "Sotāpattimagga: Único Lokuttara Ekantena Vatthunissita",
+    pali: "Sotāpattimagga: Ekameva Lokuttaraṃ Ekantena Vatthunissitaṃ",
     promptPali: "Aṭṭhasu lokuttaresu katamaṃ ekameva ekantena hadayavatthunissitaṃ (Arūpaloke na labbhati)?",
     prompt: {
       pt: "Entre as 8 [40] Cittas Lokuttara, qual é a ÚNICA que depende exclusivamente do Hadayavatthu (e nunca surge pela 1.ª vez em Arūpaloka)?",
       en: "Among the 8 [40] Lokuttara Cittas, which is the ONLY one strictly dependent on Hadayavatthu (and never first arises in Arūpaloka)?",
       es: "Entre los 8 [40] Cittas Lokuttara, ¿cuál es la ÚNICA que depende exclusivamente de Hadayavatthu (ausente en Arūpaloka)?",
     },
-    answerPali: "Paṭhamamagga / Sotāpattimagga (1 em 8 · 5 em 40)",
+    answerPali: "Paṭhamamagga / Sotāpattimagga (1/8 · 5/40)",
     answer: {
       pt: "Sotāpattimagga (Caminho do Entrante na Corrente) — requer ouvir o Dhamma (Paratoghosa)",
       en: "Sotāpattimagga (Stream-Entry Path) — requires hearing the Dhamma via physical ear",
@@ -574,14 +574,14 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     axis: "doctrinal_laws",
     asRef: "AS V.69, I.6",
     code: "Law-05",
-    pali: "Uddhacca-sahagata (#12): Único Akusala que NÃO dá Paṭisandhi",
+    pali: "Uddhacca-sahagata (#12): Paṭisandhiṃ na janeti",
     promptPali: "Dvādasasu akusalesu katamaṃ ekameva paṭisandhiṃ na janeti (pavattiyameva 7 vipāke deti)?",
     prompt: {
       pt: "Entre as 12 Cittas Akusala, qual é a ÚNICA incapaz de gerar Paṭisandhi nos Apāyas (gerando apenas os 7 Vipākas durante a vida)?",
       en: "Among the 12 Akusala Cittas, which is the ONLY one unable to produce rebirth in Apāya (producing only the 7 Vipākas during life)?",
       es: "Entre los 12 Cittas Akusala, ¿cuál es la ÚNICA incapaz de generar Paṭisandhi en Apāya (dando solo 7 Vipākas en pavatti)?",
     },
-    answerPali: "Uddhacca-sampayutta (#12 Mohamūla · 11 dão Paṭisandhi)",
+    answerPali: "Uddhacca-sampayutta (#12 Mohamūla · 12 − 1 = 11)",
     answer: {
       pt: "Uddhacca-sampayutta (#12) — apenas 11 Akusalas geram Paṭisandhi; todas as 12 geram os 7 Akusala-vipākas em pavatti",
       en: "Uddhacca-sampayutta (#12) — only 11 Akusalas link rebirth; all 12 yield the 7 Akusala-vipākas during life",
@@ -599,14 +599,14 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     axis: "doctrinal_laws",
     asRef: "AS IV.8–11, VI.56",
     code: "Law-06",
-    pali: "Constante 17 Cittakkhaṇa (51 Submomentos): Rūpa = Atimahanta = Morte",
-    promptPali: "Sattarasa cittakkhaṇāni (51 khaṇa) — qual é o triplo análogo entre Cap. 4 e Cap. 6?",
+    pali: "17 Cittakkhaṇa (51 Khaṇa): Rūpāyu = Atimahanta = Maraṇa",
+    promptPali: "Sattarasa cittakkhaṇāni (51 khaṇa) — vīthiyañca rūpe ca kā samānatā (AS IV · AS VI)?",
     prompt: {
       pt: "Qual constante temporal de 17 momentos mentais (51 submomentos) unifica a vida do Rūpa, o curso Atimahanta e a cessação da matéria na morte?",
       en: "Which temporal constant of 17 mind-moments (51 sub-moments) unifies Rūpa's lifespan, the Atimahanta course, and death-cessation of matter?",
       es: "¿Qué constante temporal de 17 momentos mentales (51 submomentos) unifica la vida del Rūpa, Atimahanta y el cese material en la muerte?",
     },
-    answerPali: "17 Cittakkhaṇa = Vida do Rūpa = 1+2+14 (Atimahanta) = 17.º Citta antes de Cuti",
+    answerPali: "17 Cittakkhaṇa = Rūpāyu = 1+2+14 (Atimahanta) = Cuticittopari Sattarasamacitta",
     answer: {
       pt: "17 Cittakkhaṇas: duração de 1 Rūpa (AS IV.8), 1+2+14 no curso Atimahanta (AS IV.11) e fim do Kammaja-rūpa no 17.º citta antes de Cuti (AS VI.56)",
       en: "17 Cittakkhaṇas: lifespan of 1 Rūpa (AS IV.8), 1+2+14 in Atimahanta (AS IV.11), and halt of Kammaja-rūpa at the 17th citta before Cuti (AS VI.56)",
@@ -624,7 +624,7 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     axis: "doctrinal_laws",
     asRef: "AS VI.31, 34",
     code: "Law-07",
-    pali: "Cittaja-rūpa (75) · Viññatti (32) · Hasana / Riso (13)",
+    pali: "Cittaja-rūpa (75) · Viññatti (32) · Hasana (13)",
     promptPali: "75 Cittaja-rūpa · 32 Viññatti · 13 Hasana (4 Lobha + 4 Kusala + 4 Kiriya + Hasituppāda)?",
     prompt: {
       pt: "Na cascata de Cittas que produzem matéria (AS VI.31–34), quais são os 3 números exatos para Cittaja-rūpa, Viññatti e Riso (Hasana)?",
@@ -649,7 +649,7 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     axis: "doctrinal_laws",
     asRef: "AS VII.7–8, 14",
     code: "Law-08",
-    pali: "Paradoxo Vatthuto: 4 Upādāna → 2 Reais vs. 6 Nīvaraṇa → 8 Reais",
+    pali: "Vatthuto: 4 Upādāna → 2 · 6 Nīvaraṇa → 8",
     promptPali: "Kasmā 4 Upādānā = 2 vatthuto, 6 Nīvaraṇāni pana = 8 vatthuto (AS VII.14)?",
     prompt: {
       pt: "No Akusala-saṅgaha (Cap. 7), qual par ilustra a contração máxima (4 → 2) e a única expansão (6 → 8) ao reduzir nomes a dhammas reais?",
@@ -665,7 +665,7 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     explanation: {
       pt: "AS VII.13–14: Todos os outros grupos Akusala contraem ou ficam iguais (10 Kilesas = 10); só Nīvaraṇa tem mais dhammas reais (8) do que nomes (6).",
       en: "AS VII.13–14: Every other Akusala group contracts or stays equal (10 Kilesas = 10); only Nīvaraṇa has more real dhammas (8) than names (6).",
-      es: "AS VII.13–14: Solo Nīvaraṇa tiene más dhammas reales (8) que nombres (6), mientras Upādāna colapsa 3 de 4 en Diṭṭhi.",
+      es: "AS VII.13–14: Todos los demás grupos Akusala se contraen o quedan iguales (10 Kilesas = 10); solo Nīvaraṇa tiene más dhammas reales (8) que nombres (6).",
     },
     chaptersLinked: [2, 7],
   },
@@ -674,14 +674,14 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     axis: "doctrinal_laws",
     asRef: "AS VII.10–11, 14",
     code: "Law-09",
-    pali: "Duelo Saṃyojana: Suttanta (7 reais) vs. Abhidhamma (8 reais) → União = 9",
-    promptPali: "Suttante Rūparāga·Arūparāga·Uddhacca vs. Abhidhamme Bhavarāga·Issā·Macchariya → União?",
+    pali: "Dasa Saṃyojanāni Vatthuto: Suttante 7 · Abhidhamme 8 → Sabbathā 9",
+    promptPali: "Suttante Rūparāga·Arūparāga·Uddhacca, Abhidhamme Bhavarāga·Issā·Macchariya → Vatthuto kati?",
     prompt: {
       pt: "Quais 3 termos mudam entre os 10 Saṃyojanas Suttanta e os 10 Abhidhamma, e qual é a redução vatthuto de cada lista e da união?",
       en: "Which 3 terms differ between the 10 Suttanta Fetters and 10 Abhidhamma Fetters, and what is the real count of each list and their union?",
       es: "¿Qué 3 términos cambian entre los 10 Saṃyojanas Suttanta y los 10 Abhidhamma, y cuál es el conteo real de cada uno y su unión?",
     },
-    answerPali: "Suttanta (7) + Abhidhamma (8: +Issā, +Macchariya, −Uddhacca) → União = 9 reais",
+    answerPali: "Suttante 7 + Abhidhamme 8 (+Issā, +Macchariya, −Uddhacca) → Vatthuto 9",
     answer: {
       pt: "Suttanta = 7 reais (+Uddhacca); Abhidhamma = 8 reais (+Issā, +Macchariya, funde Rūpa/Arūpa em Bhavarāga); União = 9 reais",
       en: "Suttanta = 7 real (+Uddhacca); Abhidhamma = 8 real (+Issā, +Macchariya, merges Rūpa/Arūpa into Bhavarāga); Union = 9 real",
@@ -699,14 +699,14 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     axis: "doctrinal_laws",
     asRef: "AS VII.47, 52–53",
     code: "Law-10",
-    pali: "Dhammāyatana = 69 (52+16+1) & Excluídos das 4 Verdades (AS VII.53)",
+    pali: "Dhammāyatana = 69 (52+16+1) & Catusacca-vinissaṭa (AS VII.53)",
     promptPali: "Ekūnasattati Dhammāyatanaṃ (52+16+1) & Catusacca-vinissaṭā dhammā (AS VII.53)?",
     prompt: {
       pt: "Quais 69 dhammas formam Dhammāyatana/Dhammadhātu, e quais dhammas ficam FORA das 4 Nobres Verdades em AS VII.53?",
       en: "Which 69 dhammas form Dhammāyatana/Dhammadhātu, and which dhammas stand OUTSIDE the 4 Noble Truths in AS VII.53?",
       es: "¿Qué 69 dhammas forman Dhammāyatana/Dhammadhātu, y cuáles quedan FUERA de las 4 Nobles Verdades en AS VII.53?",
     },
-    answerPali: "69 = 52 Cetasikas + 16 Sukhumarūpas + 1 Nibbāna · Fora das 4 Verdades: 29 associados ao Magga + 4 Phalas",
+    answerPali: "69 = 52 Cetasika + 16 Sukhumarūpa + 1 Nibbāna · Catusacca-vinissaṭa: 29 Maggasampayutta + 4 Phala",
     answer: {
       pt: "69 = 52 Cetasikas + 16 Rūpas sutis + 1 Nibbāna · Fora das 4 Verdades: 29 associados ao Magga (incl. Maggacitta) e os 4 Phalas (+36 cetasikas)",
       en: "69 = 52 Cetasikas + 16 Subtle Rūpas + 1 Nibbāna · Outside 4 Truths: 29 Path-conjoined states (incl. Path-citta) and 4 Fruits (+36 cetasikas)",
@@ -729,7 +729,7 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     prompt: {
       pt: "Como os 37 Fatores da Iluminação (4+4+4+5+5+7+8) se reduzem a 14 Sabhāva-dhammas, e qual deles é o único Citta?",
       en: "How do the 37 Wings to Awakening (4+4+4+5+5+7+8) reduce to 14 Sabhāva-dhammas, and which single one is Citta?",
-      es: "¿Cómo se reducen los 37 Factores del Despertar a 14 Sabhāva-dhammas, y cuál de ellos es el único Citta?",
+      es: "¿Cómo se reducen los 37 Factores del Despertar (4+4+4+5+5+7+8) a 14 Sabhāva-dhammas, y cuál de ellos es el único Citta?",
     },
     answerPali: "14 Sabhāva (Vīriya 9, Sati 8, Paññā 5, Samādhi 4, Saddhā 2, 9×1) · Citta = Cittiddhipāda",
     answer: {
@@ -740,7 +740,7 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     explanation: {
       pt: "AS VII.39–40: Todos os demais 13 são Cetasikas (incluindo os 3 Viratis). Em Lokuttara J2–J5 faltam Sammāsaṅkappa (Vitakka) e/ou Pīti (AS VII.41).",
       en: "AS VII.39–40: The other 13 are Cetasikas (including 3 Viratis). In higher Lokuttara Jhānas Vitakka and/or Pīti are absent (AS VII.41).",
-      es: "AS VII.39–40: Los otros 13 son Cetasikas. En Lokuttara J2–J5 faltan Vitakka y/o Pīti (AS VII.41).",
+      es: "AS VII.39–40: Los otros 13 son Cetasikas (incluidos los 3 Viratis). En Lokuttara J2–J5 faltan Sammāsaṅkappa (Vitakka) y/o Pīti (AS VII.41).",
     },
     chaptersLinked: [2, 7, 9],
   },
@@ -749,14 +749,14 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     axis: "doctrinal_laws",
     asRef: "AS VIII.11",
     code: "Law-12",
-    pali: "Bhava (Elo #10): Único Elo em 2 Vaṭṭas (Kammabhava + Upapattibhava)",
+    pali: "Bhava (#10): Dvīsu Vaṭṭesu (Kammabhava + Upapattibhava)",
     promptPali: "Dvādasaṅgesu katamaṃ ekameva ubhayavaṭṭagataṃ (Kammavaṭṭañca Vipākavaṭṭañca)?",
     prompt: {
       pt: "Nos 12 elos de Paṭiccasamuppāda, qual é o ÚNICO elo que se divide entre duas Rodas (Kammavaṭṭa e Vipākavaṭṭa) e abre Sandhi #3?",
       en: "Among the 12 links of Paṭiccasamuppāda, which is the ONLY link split across two Rounds (Kammavaṭṭa and Vipākavaṭṭa) and opening Sandhi #3?",
       es: "Entre los 12 eslabones de Paṭiccasamuppāda, ¿cuál es el ÚNICO dividido en dos Ruedas (Kammavaṭṭa y Vipākavaṭṭa) abriendo Sandhi #3?",
     },
-    answerPali: "Bhava (Elo #10: Kammabhava ∈ Kamma · Upapattibhava ∈ Vipāka)",
+    answerPali: "Bhava (#10: Kammabhava ∈ Kamma · Upapattibhava ∈ Vipāka)",
     answer: {
       pt: "Bhava (Elo #10): Kammabhava pertence ao Kammavaṭṭa e Upapattibhava ao Vipākavaṭṭa",
       en: "Bhava (Link #10): Kammabhava belongs to Kammavaṭṭa and Upapattibhava to Vipākavaṭṭa",
@@ -774,8 +774,8 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     axis: "doctrinal_laws",
     asRef: "AS VIII.18–19",
     code: "Law-13",
-    pali: "Dualidade Única do Paṭṭhāna: Pacchājāta (#11, Nāma→Rūpa) vs. Purejāta (#10, Rūpa→Nāma)",
-    promptPali: "Ekadhā nāmaṃ rūpassa (#11) vs. Ekadhā rūpaṃ nāmassa (#10) — quais 2 condições?",
+    pali: "Ekadhā Paccayā: Pacchājāta (#11, Nāma→Rūpa) & Purejāta (#10, Rūpa→Nāma)",
+    promptPali: "Ekadhā nāmaṃ rūpassa (#11), ekadhā rūpaṃ nāmassa (#10) — katame dve paccayā?",
     prompt: {
       pt: "Na matriz direcional 6+5+1+1+2+9 do Paṭṭhāna, qual par de condições simétricas ocupa sozinho Nāma → Rūpa (1) e Rūpa → Nāma (1)?",
       en: "In the 6+5+1+1+2+9 Paṭṭhāna directional matrix, which symmetric pair uniquely occupies Nāma → Rūpa (1) and Rūpa → Nāma (1)?",
@@ -790,7 +790,7 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     explanation: {
       pt: "AS VIII.18–19: Mente posterior sustenta matéria anterior (#11 Pacchājāta); matéria pré-nascida (6 bases + 5 objetos) condiciona mente posterior (#10 Purejāta).",
       en: "AS VIII.18–19: Later mind supports earlier body (#11 Postnascence); prenascent matter (6 bases + 5 objects) conditions later mind (#10 Prenascence).",
-      es: "AS VIII.18–19: Mente posterior sostiene materia previa (#11 Pacchājāta); materia prenascente condiciona mente posterior (#10 Purejāta).",
+      es: "AS VIII.18–19: La mente posterior sostiene la materia previa (#11 Pacchājāta); la materia prenacida (6 bases + 5 objetos) condiciona la mente posterior (#10 Purejāta).",
     },
     chaptersLinked: [6, 8],
   },
@@ -799,7 +799,7 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     axis: "doctrinal_laws",
     asRef: "AS VI.64, IX.44–48, 61–67",
     code: "Law-14",
-    pali: "Espelho Cap. 6 ↔ Cap. 9: Anattā→Suññata · Anicca→Animitta · Dukkha→Appaṇihita",
+    pali: "Vimokkha (AS VI ↔ AS IX): Anattā→Suññata · Anicca→Animitta · Dukkha→Appaṇihita",
     promptPali: "Tilakkhaṇa (Anattā · Anicca · Dukkha) ↔ Tayo Nibbānākārā / Vimokkhā?",
     prompt: {
       pt: "Como as 3 Marcas da Existência (Cap. 9) se espelham nos 3 Aspectos de Nibbāna (Cap. 6) e nos 3 Vimokkhas do Magga?",
@@ -824,14 +824,14 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     axis: "doctrinal_laws",
     asRef: "AS IV.22–24, IX.21–25",
     code: "Law-15",
-    pali: "Matriz Appanā (32 + 12 + 8 + 6 = 58) & 30 Objetos de Appanā (11+11+3+1+4)",
-    promptPali: "32 + 12 + 8 + 6 = 58 Appanā-cittas (Cap. 4) ↔ 30 Samatha Appanā (Cap. 9)?",
+    pali: "Appanā (32 + 12 + 8 + 6 = 58) & 30 Appanā-kammaṭṭhāna (11+11+3+1+4)",
+    promptPali: "32 + 12 + 8 + 6 = 58 Appanā-citta (AS IV) ↔ 30 Appanā-kammaṭṭhāna (AS IX)?",
     prompt: {
       pt: "Como se conectam as 58 Cittas de Appanā (32+12+8+6 no Cap. 4) e os 30 objetos de Samatha que atingem Appanā (Cap. 9)?",
       en: "How do the 58 Appanā Cittas (32+12+8+6 in Ch. 4) connect to the 30 Samatha subjects reaching Appanā (Ch. 9)?",
       es: "¿Cómo se conectan los 58 Cittas de Appanā (32+12+8+6 en Cap. 4) con los 30 objetos de Samatha que alcanzan Appanā (Cap. 9)?",
     },
-    answerPali: "58 Appanā (32 Som-Kus + 12 Upe-Kus + 8 Som-Kir + 6 Upe-Kir) · 30 Objetos = 11(5J) + 11(1J) + 3(4J) + 1(5J) + 4(Arūpa)",
+    answerPali: "58 Appanā (32 Som-Kus + 12 Upe-Kus + 8 Som-Kir + 6 Upe-Kir) · 30 Kammaṭṭhāna = 11(5J) + 11(1J) + 3(4J) + 1(5J) + 4(Arūpa)",
     answer: {
       pt: "58 Appanās (32+12+8+6 por vedanā e Jāti) e 30 objetos Appanā (11 cinco-jhānas + 11 1.º-jhāna + 3 quatro-jhānas + 1 só-5.º + 4 Āruppas)",
       en: "58 Appanās (32+12+8+6 by feeling & Jāti) and 30 Appanā subjects (11 five-jhāna + 11 1st-jhāna + 3 four-jhāna + 1 fifth-only + 4 Āruppas)",
@@ -849,14 +849,14 @@ export const MULA_SYNTHESIS_ITEMS: readonly SynthesisChallengeItem[] = [
     axis: "doctrinal_laws",
     asRef: "AS IX.60, 71",
     code: "Law-16",
-    pali: "19 Paccavekkhaṇā-ñāṇas (5 + 5 + 5 + 4 nos 4 Caminhos)",
-    promptPali: "Magga · Phala · Nibbāna (3 fixas) + Pahīna-kilesa · Avasesa-kilesa (2 opcionais) → Total nos 4 Maggas?",
+    pali: "19 Paccavekkhaṇā-ñāṇa (5 + 5 + 5 + 4)",
+    promptPali: "Magga · Phala · Nibbāna (3 Niyata) + Pahīna-kilesa · Avasesa-kilesa (2 Aniyata) → Catūsu Maggesu kati?",
     prompt: {
       pt: "Por que os 4 Caminhos Nobres geram no máximo 19 Conhecimentos de Revisão (Paccavekkhaṇā) em vez de 20 (AS IX.60)?",
       en: "Why do the 4 Noble Paths yield at most 19 Reviewing Knowledges (Paccavekkhaṇā) instead of 20 (AS IX.60)?",
       es: "¿Por qué los 4 Caminos Nobles generan como máximo 19 Conocimientos de Revisión (Paccavekkhaṇā) en vez de 20 (AS IX.60)?",
     },
-    answerPali: "5 + 5 + 5 + 4 = 19 (Arahant não tem Avasesa-kilesa / impurezas restantes!)",
+    answerPali: "5 + 5 + 5 + 4 = 19 (Arahato Avasesa-kilesā na santi)",
     answer: {
       pt: "19 (5 + 5 + 5 + 4): o Arahant erradicou todos os kilesas, logo não existe revisão de kilesas remanescentes (Avasesa-kilesa)",
       en: "19 (5 + 5 + 5 + 4): the Arahant has eradicated all defilements, so there is no reviewing of remaining defilements (Avasesa-kilesa)",

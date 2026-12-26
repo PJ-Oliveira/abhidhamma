@@ -96,8 +96,8 @@ Configuración predeterminada: `{ translationLang: "en", uiLang: "en", fontSize:
 |---|---|---|
 | `data/manifest.json` | Init de la app (falla fatal si falla) | `AppState.manifest` |
 | `data/works/{id}/{file}` | En cada `selectWork()` | `Map<string, Segment[]>` en `reader.ts` |
-| `data/search/manifest.json` | Al inicializar el panel de búsqueda | `shardManifest` a nivel de módulo |
-| `data/search/shard_{ch}.json` | En la primera consulta con ese carácter | `Map<string, SearchShard>` en `search.ts` |
+| `data/search/index.json` | En la primera consulta | mapa `files` en `search.ts` |
+| `data/search/tokens_{letra}.json`, `segments_{n}.json` | Cuando una consulta los necesita | mapa `files` en `search.ts` |
 | `data/dictionary/pali_core.json` | En el primer evento de input del dict | `coreData[]` en `dictionary.ts` |
 | `data/dictionary/common_pali.json` | Misma promesa de carga | `dictData[]` en `dictionary.ts` |
 

@@ -856,14 +856,16 @@ describe('5. Chunk navigation, chapter dropdown and commentary version tabs', ()
       }
     });
 
-    it('a work without Spanish (Buddhism in Daily Life) only offers En / En·Pt / Pt tabs', async () => {
+    it('Buddhism in Daily Life, once announced as bilingual, offers all five versions', async () => {
       const s = await openEn({ hash: '#/tipitaka/buddhism-in-daily-life/texto/0' });
       try {
         await waitFirstSeg(s.page, firstId('buddhism-in-daily-life', 'texto'));
         expect(await s.page.$$eval('#part-tabs .part-tab', (bs) => bs.map((b) => [(b as HTMLElement).dataset.versionMode, b.textContent, b.classList.contains('active')]))).toEqual([
           ['en', t('verEn', 'en'), false],
           ['en+pt', t('verEnPt', 'en'), true],
+          ['en+es', t('verEnEs', 'en'), false],
           ['pt', t('verPt', 'en'), false],
+          ['es', t('verEs', 'en'), false],
         ]);
         noErrors(s);
       } finally {
@@ -1006,19 +1008,20 @@ describe('6. Reading: Pāli / translation toggles, font size, language', () => {
     }
   });
 
-  it('with both unticked nothing but the (empty) segment shells remain visible; the toggles apply to the next chunk too', async () => {
+  it('hiding the second line brings the first one back; the choice applies to the next chunk too', async () => {
     const s = await openEn({ hash: '#/tipitaka/dhammasangani/mula/0' });
     try {
       await waitFirstSeg(s.page, 1);
       await openPanel(s.page, 'settings');
       await s.page.click('#setting-show-pali');
+      expect((await readSegs(s.page)).some((d) => d.paliShown)).toBe(false);
       await s.page.click('#setting-show-translation');
-      const dom = await readSegs(s.page);
-      expect(dom.every((d) => d.cls === 'seg no-translation no-pali' || d.cls === 'seg no-pali no-translation')).toBe(true);
-      expect(dom.every((d) => !d.paliShown && !d.translShown)).toBe(true);
+      const onlyPali = async () => (await readSegs(s.page)).every((d) => d.cls === 'seg no-translation' && d.paliShown && !d.translShown);
+      expect(await onlyPali()).toBe(true);
+      expect(await s.page.$eval('#setting-show-pali', (e) => (e as HTMLInputElement).checked)).toBe(true);
       await s.page.click('#next-chunk');
       await waitFirstSeg(s.page, firstId('dhammasangani', 'mula', 1));
-      expect((await readSegs(s.page)).every((d) => !d.paliShown && !d.translShown)).toBe(true);
+      expect(await onlyPali()).toBe(true);
       noErrors(s);
     } finally {
       await s.dispose();
@@ -1173,7 +1176,7 @@ describe('6. Reading: Pāli / translation toggles, font size, language', () => {
       }
     });
 
-    it('commentary without Spanish (Buddhism in Daily Life) falls back to the Portuguese version when the language is Spanish', async () => {
+    it('Buddhism in Daily Life is read in Spanish when the language is Spanish', async () => {
       const segs = chunkOf('buddhism-in-daily-life', 'texto', 0);
       const s = await openEn({ hash: '#/tipitaka/buddhism-in-daily-life/texto/0' });
       try {
@@ -1181,8 +1184,8 @@ describe('6. Reading: Pāli / translation toggles, font size, language', () => {
         await openPanel(s.page, 'settings');
         await s.page.select('#setting-lang', 'es');
         await s.page.waitForFunction((txt) => document.querySelector('#part-tabs .part-tab')?.textContent === txt, {}, t('verEn', 'es'));
-        expect(await s.page.$$eval('#part-tabs .part-tab', (bs) => bs.map((b) => [(b as HTMLElement).dataset.versionMode, b.classList.contains('active')]))).toEqual([['en', false], ['en+pt', true], ['pt', false]]);
-        expect((await readSegs(s.page)).map((d) => norm(d.transl))).toEqual(segs.map((x) => strip(x.pt)));
+        expect(await s.page.$$eval('#part-tabs .part-tab', (bs) => bs.map((b) => [(b as HTMLElement).dataset.versionMode, b.classList.contains('active')]))).toEqual([['en', false], ['en+pt', false], ['en+es', true], ['pt', false], ['es', false]]);
+        expect((await readSegs(s.page)).map((d) => norm(d.transl))).toEqual(segs.map((x) => strip(x.es)));
         noErrors(s);
       } finally {
         await s.dispose();
@@ -1215,9 +1218,8 @@ describe('7. Persisted settings survive a reload', () => {
       await openPanel(s.page, 'settings');
       await s.page.select('#setting-lang', 'es');
       for (let i = 0; i < 3; i++) await s.page.click('#font-inc');
-      await s.page.click('#setting-show-pali');
       await s.page.click('#setting-show-translation');
-      expect(await stored(s.page, SETTINGS_KEY)).toMatchObject({ translationLang: 'es', uiLang: 'es', fontSize: 20, showPali: false, showTranslation: false });
+      expect(await stored(s.page, SETTINGS_KEY)).toMatchObject({ translationLang: 'es', uiLang: 'es', fontSize: 20, showPali: true, showTranslation: false });
 
       await s.page.reload();
       await waitFirstSeg(s.page, 1);
@@ -1234,13 +1236,13 @@ describe('7. Persisted settings survive a reload', () => {
       expect(r.lang).toBe('es');
       expect(r.html).toBe('es');
       expect(parseFloat(r.scale)).toBeCloseTo(20 / 17, 10);
-      expect(r.pali).toBe(false);
+      expect(r.pali).toBe(true);
       expect(r.tr).toBe(false);
       expect(r.labels).toEqual([t('settingShowPali', 'es'), t('settingShowTranslation', 'es')]);
       expect(r.group).toBe(t('groupTitle_abhidhamma', 'es'));
       const dom = await readSegs(s.page);
-      expect(dom.every((d) => !d.paliShown && !d.translShown)).toBe(true);
-      expect(await stored(s.page, SETTINGS_KEY)).toMatchObject({ translationLang: 'es', fontSize: 20, showPali: false, showTranslation: false });
+      expect(dom.every((d) => d.paliShown && !d.translShown)).toBe(true);
+      expect(await stored(s.page, SETTINGS_KEY)).toMatchObject({ translationLang: 'es', fontSize: 20, showPali: true, showTranslation: false });
       noErrors(s);
     } finally {
       await s.dispose();
@@ -1461,9 +1463,8 @@ describe('8. History (#history-list) and bookmarks (#bookmark-list)', () => {
     }
   });
 
-  // Confirmed bug (see report): segment ids repeat across chunks of the same part (Paṭṭhāna mula/0 and mula/4 both
-  // contain ids 1..219) but bookmarks are keyed by work/part/segId only, so bookmarking one star-marks the other.
-  it.fails('BUG: bookmarking segment 1 of Paṭṭhāna chunk 1 does not star the unrelated segment 1 of chunk 5', async () => {
+  // Segment ids repeat across chunks of the same part: Paṭṭhāna mula/0 and mula/4 both contain ids 1..219.
+  it('bookmarking segment 1 of Paṭṭhāna chunk 1 does not star the unrelated segment 1 of chunk 5', async () => {
     const dup = chunkOf('patthana', 'mula', 4).filter((x, i) => i > 600 && String(x.id) === '1');
     expect(dup.length).toBe(1);
     const s = await openEn({ hash: '#/tipitaka/patthana/mula/0' });
@@ -1479,9 +1480,7 @@ describe('8. History (#history-list) and bookmarks (#bookmark-list)', () => {
     }
   });
 
-  // Confirmed bug (see report): the bookmark snippet is the first 80 chars of the RAW html of the segment,
-  // so segments containing <sup class="var-note"> show markup literally in the bookmarks list.
-  it.fails('BUG: bookmark snippet of a segment with a footnote marker shows plain text, not raw HTML', async () => {
+  it('bookmark snippet of a segment with a footnote marker shows plain text, not raw HTML', async () => {
     const s = await openEn({ hash: '#/tipitaka/dhammasangani/mula/0' });
     try {
       await waitFirstSeg(s.page, 1);
@@ -1801,7 +1800,11 @@ describe('10. Note tooltip (#note-tooltip)', () => {
     try {
       await waitFirstSeg(s.page, 1);
       const sel = '.seg[data-seg-id="15"] .var-note';
-      await s.page.evaluate((q) => document.querySelector(q)!.scrollIntoView({ block: 'end' }), sel);
+      // without the bar under the text, a marker can be at the very bottom of the window
+      await s.page.evaluate((q) => {
+        document.getElementById('toc-nav')!.style.display = 'none';
+        document.querySelector(q)!.scrollIntoView({ block: 'end' });
+      }, sel);
       await s.page.hover(sel);
       const pos = await s.page.evaluate((q) => {
         const r = document.querySelector(q)!.getBoundingClientRect();

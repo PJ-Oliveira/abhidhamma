@@ -137,7 +137,7 @@ describe('selection.ts: click on a Pāli word', () => {
     expect($('#panel-collapse').textContent).toBe('‹');
   });
 
-  it('uses saved panelW when >= 120 and 280px when nothing is saved', async () => {
+  it('uses the saved panelW, and the width of the stylesheet when nothing is saved', async () => {
     localStorage.setItem('panelW', '333');
     mount();
     await up($('#w1'));
@@ -145,7 +145,7 @@ describe('selection.ts: click on a Pāli word', () => {
     localStorage.clear();
     mount();
     await up($('#w1'));
-    expect(document.documentElement.style.getPropertyValue('--panel-w')).toBe('280px');
+    expect(document.documentElement.style.getPropertyValue('--panel-w')).toBe('');
   });
 
   it('does not touch an already expanded panel width', async () => {

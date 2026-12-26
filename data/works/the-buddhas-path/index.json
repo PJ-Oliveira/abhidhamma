@@ -1,6 +1,11 @@
 {
   "id": "the-buddhas-path",
   "title": "The Buddha's Path",
+  "languages": [
+    "en",
+    "pt",
+    "es"
+  ],
   "parts": {
     "texto": {
       "label": "Text",

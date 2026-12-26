@@ -30,8 +30,8 @@ Browser
       │     ├── common_pali.json   ← 182 general Pāli entries (single-sense)
       │     └── vocabulary_blocks.md ← reference glossary (10 terminology blocks)
       └── search/
-            ├── manifest.json      ← shard key → filename map
-            └── shard_{key}.json   ← 50 shards keyed by token initial
+            ├── index.json         ← parts, letter → token file
+            └── tokens_{letter}.json, segments_{n}.json
 ```
 
 ## 2. Module Dependency Graph
@@ -120,7 +120,7 @@ Fetched once at `init()` time from `data/manifest.json`. Failure is fatal (conte
 Fetched on demand via `loadChunk(workId, partKey, fileName)`. Results are held in a `Map<string, Segment[]>` in-memory cache (no TTL; cache lives for the browser session). Size of largest work (Paṭṭhāna mūla) is ~27,746 segments split into 31 chunk files.
 
 ### Search index
-Shards are fetched lazily — only the shard matching the first character of the query. `shardManifest` is loaded once on panel init; individual shards are cached in `shardCache: Map<string, SearchShard | null>`.
+Index files are fetched when a query needs them: the token file of each word's first letter, then the segment files of the results shown. Loaded files are kept in the `files` map of `search.ts`.
 
 ### Dictionary
 Loaded once on first input event: `pali_core.json` → `common_pali.json` → `dpd.json` (optional, not present in current build). A single `loadPromise` prevents double-fetching.

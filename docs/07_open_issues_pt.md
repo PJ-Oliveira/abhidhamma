@@ -90,13 +90,17 @@ Severity: **CRITICAL** (data integrity or complete feature failure) · **HIGH** 
 **Remaining:** 40 segments still carry inline notes: 131, 133, 135, 141, 142, 144, 147, 149, 151, 152, 173, 175, 176, 187, 211, 216, 217, 222, 232, 239, 240, 247, 255, 269, 270, 275, 280, 291, 348, 349, 350, 351, 354, 355, 357, 358, 368, 374, 375, 379.
 **Next action:** Work page by page against the PDF image. The marker is often in an earlier segment than the note block (the block sits where the page broke), and some notes run into the next segment. After each chapter, check that every segment has as many markers as notes.
 
-### OI-008 · OPEN (LOW) · Content · Running page headers in *Physical Phenomena*
-**Nature:** 45 segments are page headers copied into the text ("8 CHAPTER 1. THE FOUR GREAT ELEMENTS", "vi PREFACE"), and some are listed as chapters in `index.json`: 24, 29, 34, 38, 42, 51, 57, 71, 80, 87, 96, 104, 109, 116, 124, 132, 136, 148, 153, 157, 172, 181, 189, 198, 207, 212, 219, 234, 238, 244, 249, 256, 264, 274, 281, 292, 296, 307, 339, 344, 347, 353, 360, 372, 376.
-**Next action:** Remove these segments, drop them from the `index.json` TOC, update the manifest `count`, rebuild the search index.
+### OI-008 · RESOLVED (LOW, 2026-12) · Content · Running page headers in the printed books
+**Resolution:** `scripts/repair_corpus_2026_12.py` removes them from *Physical Phenomena* and the other five books taken from a PDF, repairs the contents lists and the counts. Segment ids are unchanged, so a bookmark on a removed header no longer resolves.
+**Remaining:** a sentence that ran over a page break is still two segments.
 
 ### OI-009 · OPEN (MEDIUM) · Content/Philology · Sense review of the older PT/ES translations
 **Nature:** *Path Without Ownership* and *Buddhism in Daily Life* had a style and quotation-mark pass only; the other older works had length and number checks only. No segment-by-segment comparison of meaning with the English/Pāli source has been done.
 **Next action:** Review segment by segment against the source, one work per commit. A native speaker or the teacher should review before publication.
+
+### OI-012 · OPEN (MEDIUM) · Terminology · Masculine renderings of dosa, moha and lobha
+**Nature:** Feminine forms were corrected by script where the Pāli has the matching term. Words whose replacement changes the agreement of the sentence were not: roughly 280 *engaño*, 156 *odio* and 50 *delirio* in Spanish, and 185 *ódio* in Portuguese. Some translate other terms (*māyā*, *vera*, *kodha*) and are right as they are.
+**Next action:** Sentence-level review by a person who reads Pāli.
 
 ### OI-010 · OPEN (LOW) · Terminology · Pending decisions
 **Nature:** (1) "insalutaridade" (3 PT occurrences, *Path Without Ownership*) has no established Pāli-policy rendering. (2) Spanish paragraph numbers use two spaces ("1384.  Ahora"); browsers collapse the extra space, so it is invisible to readers.

@@ -13,9 +13,9 @@ MACRO_ACTS = [
             "es": "Acto I — Conciencia, Factores Mentales y Matrices Operativas (Caps. 1–9)",
         },
         "description": {
-            "pt": "Dos 89/121 cittas e 52 cetasikas aos métodos de 1 a 14 dobras (ekavidhādi), planos × indivíduos, objetos, vipāka, processo cognitivo e continuidade cármica.",
-            "en": "From 89/121 cittas and 52 cetasikas through 1-to-14-fold methods (ekavidhādi), planes × individuals, objects, vipāka, cognitive process, and karmic continuity.",
-            "es": "De los 89/121 cittas y 52 cetasikas a los métodos de 1 a 14 divisiones (ekavidhādi), planos × individuos, objetos, vipāka, proceso cognitivo y continuidad kármica.",
+            "pt": "Dos 89/121 cittas e 52 cetasikas aos métodos de 1 a 14 dobras (ekavidhādi), planos × indivíduos, objetos, vipāka, processo cognitivo e continuidade do kamma.",
+            "en": "From 89/121 cittas and 52 cetasikas through 1-to-14-fold methods (ekavidhādi), planes × individuals, objects, vipāka, cognitive process, and the continuity of kamma.",
+            "es": "De los 89/121 cittas y 52 cetasikas a los métodos de 1 a 14 divisiones (ekavidhādi), planos × individuos, objetos, vipāka, proceso cognitivo y continuidad del kamma.",
         },
     },
     {
@@ -32,7 +32,7 @@ MACRO_ACTS = [
         "description": {
             "pt": "As 28 qualidades materiais e kalāpas, a defesa dialética da realidade de Nibbāna, a taxonomia das paññattis e a refutação de um agente permanente (Kārakapaṭivedha).",
             "en": "The 28 material phenomena and kalāpas, dialectical defense of Nibbāna's reality, taxonomy of paññattis, and refutation of a permanent agent (Kārakapaṭivedha).",
-            "es": "Los 28 fenómenos materiales y kalāpas, defensa dialéctica de la realidad de Nibbāna, taxonomía de paññattis y refutación de un agente permanente (Kārakapaṭivedha).",
+            "es": "Las 28 realidades materiales y los kalāpas, defensa dialéctica de la realidad de Nibbāna, taxonomía de paññattis y refutación de un agente permanente (Kārakapaṭivedha).",
         },
     },
     {
@@ -225,7 +225,7 @@ CHAPTERS_META = [
         "verseRange": "vv. 779–788 + prosa",
         "mulaSegStart": 1800, "mulaSegEnd": 1832, "puranaSegStart": 543, "puranaSegEnd": 557, "abhinavaSegStart": 1850, "abhinavaSegEnd": 1878,
         "keyFeatures": [
-            {"pt": "Apenas fenômenos condicionam fenômenos — nenhum agente separado", "en": "Only phenomena condition phenomena — no separate agent", "es": "Solo fenómenos condicionan fenómenos — ningún agente separado"},
+            {"pt": "Apenas dhammas condicionam dhammas — nenhum agente separado", "en": "Only phenomena condition phenomena — no separate agent", "es": "Solo dhammas condicionan dhammas — ningún agente separado"},
             {"pt": "Sammuti-sacca vs. paramattha-sacca na Vikāsinī", "en": "Sammuti-sacca vs. paramattha-sacca in Vikāsinī", "es": "Sammuti-sacca vs. paramattha-sacca en Vikāsinī"},
         ],
     },

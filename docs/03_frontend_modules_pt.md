@@ -185,19 +185,12 @@ let loadPromise: Promise<void> | null = null;  // singleton guard
 
 **Purpose:** Sharded inverted-index search across all corpus segments (Pāli + EN + PT + ES).
 
-**Key internal state:**
-```typescript
-let shardManifest: SearchManifest | null = null;
-const shardCache = new Map<string, SearchShard | null>();
-```
-
 **Algorithm:**
-1. Normalize query to lowercase
-2. Determine shard key: first char if `[a-z]`, else `"misc"`
-3. Load shard from `data/search/shard_{key}.json` (cached)
-4. Exact match: `shard.postings[token]` → set of segment indices
-5. Prefix expansion: iterate `shard.postings` for tokens starting with query, union indices (stops at `MAX_RESULTS = 50`)
-6. Map indices → `SearchHit` objects from `shard.segments`
+1. Load `data/search/index.json` (list of parts, letter → token file, block size); every file is kept once loaded, a failed one is tried again
+2. Split the query into words (up to 6); a result must match all of them
+3. Load `tokens_<letter>.json` for each word, by its first letter without diacritics
+4. Rank: exact spelling, then the same word without diacritics, then words that start with it
+5. Show the total and the first 50 results, reading only the `segments_<n>.json` files they are in
 
 Clicking a result calls `onOpenResult(hit)` which triggers `selectWork(hit.workId, hit.partKey, hit.chunk, hit.segId)`. The reader then scrolls to the matching segment and applies a `seg-flash` animation.
 

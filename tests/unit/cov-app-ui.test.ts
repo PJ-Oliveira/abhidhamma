@@ -1,4 +1,5 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
+import { searchIndexFiles, searchResponse } from './search-index-helper.js';
 import { t } from '../../src/i18n.js';
 import { APP_OFFLINE_CACHE_NAME } from '../../src/abhidhamma-srs/offline-store.js';
 import { bootApp, disposeBoot, MANIFEST, json, $, $$, waitUntil, setWidth, setHeight, openWorkByTree, indexHtml } from './cov-shell-helpers.js';
@@ -132,11 +133,11 @@ describe('app.ts bookmarks and content re-render', () => {
       [4, 'x'.repeat(80)],
       [3, ''],
       [2, 'Só tradução PT'],
-      [1, NOTE_CHUNK[0]!.pali.slice(0, 80)],
+      [1, 'Kusalā 1 dhammā 2'],
     ]);
     expect(bm[0]).toMatchObject({ workId: 'dhammasangani', partKey: 'mula', chunk: 0 });
     const items = $$('#bookmark-list .side-item').map((e) => e.textContent);
-    expect(items).toEqual(['x'.repeat(80), 'dhammasangani / mula', 'Só tradução PT', NOTE_CHUNK[0]!.pali.slice(0, 80)]);
+    expect(items).toEqual(['x'.repeat(80), 'Dhammasaṅgaṇī — Mūla', 'Só tradução PT', 'Kusalā 1 dhammā 2']);
     btn(1).click();
     expect(btn(1).textContent).toBe('☆');
     expect($$('#bookmark-list .side-item')).toHaveLength(3);
@@ -148,6 +149,19 @@ describe('app.ts bookmarks and content re-render', () => {
     await bootApp({ ...readerOn(), router: (u) => (u.includes('mula__0.json') ? json([{ id: 1, rend: 'x', paranum: null, pali: '', en: 'English words', pt: 'Palavras', es: 'Palabras' }]) : undefined), storage: settingsOf({ translationLang: 'es' }) });
     $<HTMLButtonElement>('.bookmark-toggle').click();
     expect(JSON.parse(localStorage.getItem('atp.bookmarks.v1')!)[0].snippet).toBe('Palabras');
+  });
+
+  it('history and bookmarks of a work that is no longer in the library keep a readable label', async () => {
+    const gone = { workId: 'gone-work', partKey: 'mula', chunk: 0, ts: 1 };
+    await bootApp({
+      storage: {
+        'atp.history.v1': JSON.stringify([{ ...gone, title: 'Old title' }]),
+        'atp.bookmarks.v1': JSON.stringify([{ ...gone, segId: 1, snippet: '' }]),
+      },
+      waitFor: () => expect($$('#bookmark-list .side-item')).toHaveLength(1),
+    });
+    expect($('#history-list .side-item').textContent).toBe('Old title');
+    expect($('#bookmark-list .side-item').textContent).toBe('gone-work');
   });
 
   it('clicking a bookmark opens its chunk and segment', async () => {
@@ -316,11 +330,14 @@ describe('app.ts icon rail, side panel and resizer', () => {
   const panelRect = (w: number) => vi.spyOn($('#side-panel'), 'getBoundingClientRect').mockReturnValue({ width: w } as DOMRect);
   const root = () => document.documentElement.style;
 
-  it('initial panelW: applied when >= 120, ignored below', async () => {
+  it('initial panelW: at least 120 px', async () => {
     await bootApp({ storage: { panelW: '300' } });
     expect(root().getPropertyValue('--panel-w')).toBe('300px');
     await bootApp({ storage: { panelW: '119' } });
-    expect(root().getPropertyValue('--panel-w')).toBe('');
+    expect(root().getPropertyValue('--panel-w')).toBe('120px');
+    root().removeProperty('--panel-w');
+    await bootApp({ storage: { panelW: 'wide' } });
+    expect(root().getPropertyValue('--panel-w')).toBe(''); // the stylesheet's own width
   });
 
   it('clicking the active rail button collapses, stores rounded width and zeroes --panel-w after 160ms; collapse button re-expands with the saved width', async () => {
@@ -343,11 +360,11 @@ describe('app.ts icon rail, side panel and resizer', () => {
     expect($('#side-panel').classList.contains('collapsed')).toBe(true);
   });
 
-  it('expand uses 280px when nothing is saved and at least 120px when the saved width is smaller', async () => {
+  it('expand uses the default width when nothing is saved and at least 120px when the saved width is smaller', async () => {
     await bootApp();
     $('#panel-collapse').click();
     $('#panel-collapse').click();
-    expect(root().getPropertyValue('--panel-w')).toBe('280px');
+    expect(root().getPropertyValue('--panel-w')).toBe('');
     localStorage.setItem('panelW', '50');
     $('#panel-collapse').click();
     $('#panel-collapse').click();
@@ -750,24 +767,12 @@ describe('app.ts settings panel', () => {
     expect(s.translationLang).toBe(target);
     expect(s.uiLang).toBe(target);
     if (mode === undefined || mode === null) {
-      // initial settings already carried the detected default (en+pt) for undefined, null stays null for pt/en
-      expect(s.commentaryMode).toBe(target === 'es' ? 'en+es' : mode === null ? null : 'en+pt');
+      expect(s.commentaryMode).toBe(target === 'es' ? 'en+es' : 'en+pt');
     } else {
       expect(s.commentaryMode).toBe(expected);
     }
     expect(evt).toHaveBeenCalledTimes(1);
     window.removeEventListener('languageChanged', evt);
-  });
-
-  it('null stored commentaryMode is not overwritten when switching to pt/en', async () => {
-    await bootApp({ storage: settingsOf({ translationLang: 'es', commentaryMode: null }) });
-    const sel = $<HTMLSelectElement>('#setting-lang');
-    sel.value = 'pt';
-    sel.dispatchEvent(new Event('change'));
-    expect(stored().commentaryMode).toBeNull();
-    sel.value = 'en';
-    sel.dispatchEvent(new Event('change'));
-    expect(stored().commentaryMode).toBeNull();
   });
 
   it('language switch re-renders the open text, UI strings, document lang, tree, history, bookmarks and export panel', async () => {
@@ -829,33 +834,26 @@ describe('app.ts settings panel', () => {
     expect(stored().fontSize).toBe(12);
   });
 
-  it('plain texts: show-Pāli / show-translation checkboxes persist and re-render', async () => {
-    await bootApp(readerOn());
+  it.each([['with an open text', true], ['without one', false]])('plain texts, %s: hiding one line keeps or brings back the other', async (_n, open) => {
+    await bootApp(open ? readerOn() : {});
     const p = $<HTMLInputElement>('#setting-show-pali');
     const tr = $<HTMLInputElement>('#setting-show-translation');
-    p.checked = false;
-    p.dispatchEvent(new Event('change'));
-    expect(stored().showPali).toBe(false);
-    expect($('.seg').classList.contains('no-pali')).toBe(true);
-    tr.checked = false;
-    tr.dispatchEvent(new Event('change'));
-    expect(stored().showTranslation).toBe(false);
-    expect($('.seg').classList.contains('no-translation')).toBe(true);
-    p.checked = true;
-    p.dispatchEvent(new Event('change'));
-    expect($('.seg').classList.contains('no-pali')).toBe(false);
-  });
-
-  it('checkboxes without an open text still persist', async () => {
-    await bootApp();
-    const p = $<HTMLInputElement>('#setting-show-pali');
-    p.checked = false;
-    p.dispatchEvent(new Event('change'));
-    expect(stored().showPali).toBe(false);
-    const tr = $<HTMLInputElement>('#setting-show-translation');
-    tr.checked = false;
-    tr.dispatchEvent(new Event('change'));
-    expect(stored().showTranslation).toBe(false);
+    const toggle = (box: HTMLInputElement, on: boolean) => {
+      box.checked = on;
+      box.dispatchEvent(new Event('change'));
+      const { showPali, showTranslation } = stored();
+      expect([p.checked, tr.checked]).toEqual([showPali, showTranslation]);
+      for (const seg of $$('.seg')) {
+        expect([seg.classList.contains('no-pali'), seg.classList.contains('no-translation')]).toEqual([!showPali, !showTranslation]);
+      }
+      return [showPali, showTranslation];
+    };
+    expect(toggle(p, false)).toEqual([false, true]);
+    expect(toggle(tr, false)).toEqual([true, false]);
+    expect(toggle(p, false)).toEqual([false, true]);
+    expect(toggle(p, true)).toEqual([true, true]);
+    expect(toggle(tr, false)).toEqual([true, false]);
+    expect(toggle(tr, true)).toEqual([true, true]);
   });
 
   describe('commentary checkboxes derive the version', () => {
@@ -920,25 +918,18 @@ describe('app.ts settings panel', () => {
 });
 
 describe('app.ts search panel and routing', () => {
-  it('search result click opens the hit chunk/segment; hits without chunk open chunk 0', async () => {
-    await bootApp({
-      router: (u) => {
-        if (u.endsWith('data/search/manifest.json')) return json({ shards: { c: 'shard_c.json' } });
-        if (u.endsWith('data/search/shard_c.json'))
-          return json({
-            postings: { citta: [0, 1] },
-            segments: [
-              { workId: 'dhammasangani', partKey: 'mula', chunk: 1, segId: 12, snippet: 'citta one' },
-              { workId: 'dhammasangani', partKey: 'mula', segId: 2, snippet: 'citta two' },
-            ],
-          });
-        return undefined;
-      },
-    });
+  it('a search result says which text it is from, and opens its chunk and segment', async () => {
+    const files = searchIndexFiles([
+      { words: 'citta', workId: 'dhammasangani', partKey: 'mula', chunk: 1, segId: 12, snippet: 'citta one' },
+      { words: 'citta', workId: 'dhammasangani', partKey: 'mula', chunk: 0, segId: 2, snippet: 'citta two' },
+      { words: 'citta', workId: 'removed-work', partKey: 'mula', snippet: 'citta three' },
+    ]);
+    await bootApp({ router: (u) => searchResponse(u, files) });
     const input = $<HTMLInputElement>('#search-input');
     input.value = 'citta';
     input.dispatchEvent(new Event('input'));
-    await waitUntil(() => expect($$('#search-results .side-item')).toHaveLength(2));
+    await waitUntil(() => expect($$('#search-results .side-item')).toHaveLength(3));
+    expect($$('#search-results .meta').map((m) => m.textContent)).toEqual(['Dhammasaṅgaṇī — Mūla', 'Dhammasaṅgaṇī — Mūla', 'removed-work']);
     $$('#search-results .side-item')[0]!.click();
     await waitUntil(() => expect($('#chunk-indicator').textContent).toBe('2 / 3'));
     await waitUntil(() => expect($('.seg[data-seg-id="12"]').classList.contains('seg-flash')).toBe(true));
@@ -969,9 +960,22 @@ describe('app.ts search panel and routing', () => {
     await vi.waitFor(() => expect(JSON.stringify((console.warn as any).mock.calls)).toContain('obra desconhecida: foo'));
   });
 
-  it('query: bad seg / p values are ignored, q is accepted', async () => {
+  it('query: bad seg / p values are ignored, q fills the search or dictionary box', async () => {
     await bootApp({ hash: '#/search?q=citta' });
     expect($('#panel-search').classList.contains('active')).toBe(true);
+    expect($<HTMLInputElement>('#search-input').value).toBe('citta');
+    // another link to the same panel searches again; the same word, or none, leaves the box alone
+    const typed = vi.fn();
+    $('#search-input').addEventListener('input', typed);
+    hashTo('#/search?q=dhamma');
+    expect($<HTMLInputElement>('#search-input').value).toBe('dhamma');
+    hashTo('#/search?q=dhamma&x=1');
+    hashTo('#/search');
+    expect($<HTMLInputElement>('#search-input').value).toBe('dhamma');
+    expect(typed).toHaveBeenCalledTimes(1);
+    hashTo('#/dictionary?q=rūpa');
+    expect($<HTMLInputElement>('#dict-search').value).toBe('rūpa');
+    expect($<HTMLInputElement>('#search-input').value).toBe('dhamma');
     await bootApp({ hash: '#/tipitaka/dhammasangani/mula/0?seg=abc', waitFor: () => expect($$('#content .seg')).toHaveLength(2) });
     expect(document.querySelector('.seg-flash')).toBeNull();
     await bootApp({ hash: '#/dossier/sukkhavipassaka?p=zz', waitFor: () => expect(document.querySelector('.dossier-passage-card')).not.toBeNull() });
@@ -1026,6 +1030,8 @@ describe('app.ts search panel and routing', () => {
 });
 
 describe('app.ts PWA install and offline caching', () => {
+  /** Every file of the site can be downloaded. */
+  const wholeSite = (u: string) => (/^\.\/(?!data\/)/.test(u) ? new Response('file') : undefined);
   const noGhost = () => {
     const m = JSON.parse(JSON.stringify(MANIFEST));
     delete m.groups.abhidhamma[0].parts.ghost;
@@ -1117,7 +1123,7 @@ describe('app.ts PWA install and offline caching', () => {
     const ev = promptEvt('dismissed');
     const nav = vi.fn();
     Object.defineProperty(navigator, 'storage', { value: { persisted: async () => false, persist: nav }, configurable: true });
-    const h = await bootApp({ manifest: noGhost(), beforeImport: () => ((window as any).__deferredPwaPrompt = ev) });
+    const h = await bootApp({ router: wholeSite, manifest: noGhost(), beforeImport: () => ((window as any).__deferredPwaPrompt = ev) });
     const btn = $<HTMLButtonElement>('#btn-install-pwa');
     const orig = btn.innerHTML;
     btn.click();
@@ -1156,7 +1162,7 @@ describe('app.ts PWA install and offline caching', () => {
       if (calls > 6) await gate;
       return undefined;
     });
-    await bootApp({ manifest: noGhost() });
+    await bootApp({ router: wholeSite, manifest: noGhost() });
     window.dispatchEvent(promptEvt('dismissed'));
     const btn = $<HTMLButtonElement>('#btn-install-pwa');
     btn.click();
@@ -1168,7 +1174,7 @@ describe('app.ts PWA install and offline caching', () => {
     await waitUntil(() => expect(btn.innerHTML).toContain('Offline 100%'));
   });
 
-  it('only missing, successfully fetched resources are stored; fetch errors are ignored per file', async () => {
+  it('only missing, successfully fetched resources are stored; when some fail, the button does not claim that all is offline', async () => {
     const cached = new Set(['./index.html']);
     const c = fakeCache({ cached });
     await bootApp({
@@ -1177,12 +1183,13 @@ describe('app.ts PWA install and offline caching', () => {
         if (u === './css/style.css') return new Response('x', { status: 404 });
         if (u === './img/logo.png') throw new Error('offline');
         if (u === './js/state.js') return new Response('state-ok');
-        return undefined;
+        return wholeSite(u);
       },
     });
     // no prompt: the click goes straight to caching
     $('#btn-install-pwa').click();
-    await waitUntil(() => expect($<HTMLButtonElement>('#btn-install-pwa').innerHTML).toContain('Offline 100%'));
+    await waitUntil(() => expect($<HTMLButtonElement>('#btn-install-pwa').innerHTML).toContain(t('offlineIncomplete', 'en')));
+    expect(JSON.stringify((console.warn as any).mock.calls)).toContain('./css/style.css');
     const putUrls = c.put.mock.calls.map((x: any[]) => x[0]);
     expect(putUrls).not.toContain('./index.html'); // already cached
     expect(putUrls).not.toContain('./css/style.css'); // 404
@@ -1196,11 +1203,20 @@ describe('app.ts PWA install and offline caching', () => {
     const c = fakeCache();
     const m = noGhost();
     m.groups.abhidhamma.push({ id: 'nofiles', title: 'No Files', parts: { mula: { label: 'x', count: 1, toc: [] } } });
-    await bootApp({ manifest: m });
+    await bootApp({ router: wholeSite, manifest: m });
     $('#btn-install-pwa').click();
     await waitUntil(() => expect($<HTMLButtonElement>('#btn-install-pwa').innerHTML).toContain('Offline 100%'));
     expect(c.matched.some((u) => u.includes('nofiles'))).toBe(false);
     expect(c.matched).toContain('./data/works/dhammasangani/mula__0.json');
+  });
+
+  it('the search index is stored as well', async () => {
+    const c = fakeCache();
+    const files = searchIndexFiles([{ words: 'citta' }, { words: 'dhamma' }, { words: 'rūpa' }]);
+    await bootApp({ manifest: noGhost(), router: (u) => searchResponse(u, files) ?? wholeSite(u) });
+    $('#btn-install-pwa').click();
+    await waitUntil(() => expect($('#btn-install-pwa').innerHTML).toContain('Offline 100%'));
+    expect(c.matched.filter((u) => u.includes('/search/')).sort()).toEqual(Object.keys(files).map((f) => `./data/search/${f}`).sort());
   });
 
   it('a malformed manifest part aborts caching and restores the button', async () => {
@@ -1211,7 +1227,8 @@ describe('app.ts PWA install and offline caching', () => {
     const muts: MutationRecord[] = [];
     new MutationObserver((r) => muts.push(...r)).observe(btn, { attributes: true, attributeFilter: ['disabled'] });
     btn.click();
-    await waitUntil(() => expect(muts).toHaveLength(2)); // disabled on, then restored
+    await waitUntil(() => expect(btn.textContent).toContain(t('offlineIncomplete', 'en')));
+    await vi.waitFor(() => expect(muts).toHaveLength(2), 5000); // disabled on, then restored
     expect(btn.disabled).toBe(false);
     expect(btn.innerHTML).toBe(orig);
     expect(c.matched).toEqual([]);
@@ -1224,7 +1241,8 @@ describe('app.ts PWA install and offline caching', () => {
     const btn = $<HTMLButtonElement>('#btn-install-pwa');
     const orig = btn.innerHTML;
     btn.click();
-    await vi.waitFor(() => expect(btn.disabled).toBe(false));
+    await waitUntil(() => expect(btn.textContent).toContain(t('offlineIncomplete', 'en')));
+    await vi.waitFor(() => expect(btn.disabled).toBe(false), 5000);
     expect(btn.innerHTML).toBe(orig);
   });
 
@@ -1245,7 +1263,7 @@ describe('app.ts PWA install and offline caching', () => {
 });
 
 describe('app.ts interlocutor (debate) toggle', () => {
-  it('lazy-loads the panel on first open, toggles visibility/aria/label, logs submit events, and never re-initialises', async () => {
+  it('lazy-loads the panel on first open, toggles visibility/aria/label, and never re-initialises', async () => {
     await bootApp();
     const btn = $('#btn-toggle-interlocutor');
     const box = $('#interlocutor-container');
@@ -1257,8 +1275,6 @@ describe('app.ts interlocutor (debate) toggle', () => {
     expect(btn.getAttribute('aria-expanded')).toBe('true');
     const panel = box.querySelector('.interlocutor-panel');
     expect(panel).not.toBeNull();
-    box.dispatchEvent(new CustomEvent('interlocutor-submit', { detail: { id: 'x' } }));
-    expect(log).toHaveBeenCalledWith('[Interlocutor Event Caught by App]:', { id: 'x' });
     btn.click();
     await waitUntil(() => expect(box.style.display).toBe('none'));
     expect(btn.textContent).toBe(t('debate_btn_open', 'en'));
@@ -1266,6 +1282,44 @@ describe('app.ts interlocutor (debate) toggle', () => {
     btn.click();
     await waitUntil(() => expect(box.style.display).toBe('block'));
     expect(box.querySelector('.interlocutor-panel')).toBe(panel);
+  });
+
+  it('a second click while the module loads does not close the panel again', async () => {
+    await bootApp();
+    const btn = $('#btn-toggle-interlocutor');
+    btn.click();
+    btn.click();
+    await waitUntil(() => expect($('#interlocutor-container').style.display).toBe('block'));
+    expect(btn.getAttribute('aria-expanded')).toBe('true');
+  });
+
+  it('opening the dictionary puts the word being looked up in the address', async () => {
+    await bootApp();
+    $<HTMLInputElement>('#dict-search').value = ' citta ';
+    $('.rail-btn[data-panel="dictionary"]').click();
+    await waitUntil(() => expect(location.hash).toBe('#/dictionary?q=citta'));
+  });
+
+  it.each([true, false])('asks the service worker to store the library once the page has settled (worker ready: %s)', async (works) => {
+    const postMessage = vi.fn();
+    const ready = works ? Promise.resolve({ active: { postMessage } }) : Promise.reject(new Error('no worker'));
+    ready.catch(() => {});
+    const update = vi.fn(async () => { throw new Error('offline'); });
+    const original = Object.getOwnPropertyDescriptor(navigator, 'serviceWorker');
+    Object.defineProperty(navigator, 'serviceWorker', { value: { register: async () => ({ update }), ready }, configurable: true });
+    vi.useFakeTimers({ toFake: ['setTimeout'] });
+    try {
+      await bootApp({ skipWait: true });
+      await vi.advanceTimersByTimeAsync(9_000);
+      expect(update).toHaveBeenCalledTimes(1);
+      expect(postMessage).not.toHaveBeenCalled();
+      await vi.advanceTimersByTimeAsync(1_500);
+      expect(postMessage.mock.calls).toEqual(works ? [[{ type: 'precache-corpus' }]] : []);
+    } finally {
+      vi.useRealTimers();
+      if (original) Object.defineProperty(navigator, 'serviceWorker', original);
+      else Reflect.deleteProperty(navigator, 'serviceWorker');
+    }
   });
 
   it('shows an error label and logs when the panel module cannot be loaded; a later click retries', async () => {

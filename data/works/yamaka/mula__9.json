@@ -1095,7 +1095,7 @@
     "pali": "Yassa sarāgaṃ cittaṃ uppajjati…pe… yassa vītarāgaṃ cittaṃ uppajjati… yassa sadosaṃ cittaṃ uppajjati… yassa vītadosaṃ cittaṃ uppajjati… yassa samohaṃ cittaṃ uppajjati… yassa vītamohaṃ cittaṃ uppajjati … yassa saṃkhittaṃ cittaṃ uppajjati… yassa vikkhittaṃ cittaṃ uppajjati… yassa mahaggataṃ cittaṃ uppajjati… yassa amahaggataṃ cittaṃ uppajjati… yassa sauttaraṃ cittaṃ uppajjati… yassa anuttaraṃ cittaṃ uppajjati… yassa samāhitaṃ cittaṃ uppajjati… yassa asamāhitaṃ cittaṃ uppajjati… yassa vimuttaṃ cittaṃ uppajjati… yassa avimuttaṃ cittaṃ uppajjati…?",
     "en": "61. For whom a mind with lust is arising… (etc.) … For whom a mind without lust is arising… For whom a mind with hatred is arising… For whom a mind without hatred is arising… For whom a mind with delusion is arising… For whom a mind without delusion is arising … For whom a constricted mind is arising… For whom a scattered mind is arising… For whom a sublime mind is arising… For whom a non-sublime mind is arising… For whom a surpassable mind is arising… For whom an unsurpassed mind is arising… For whom a concentrated mind is arising… For whom an unconcentrated mind is arising… For whom a liberated mind is arising… For whom an unliberated mind is arising…?",
     "pt": "61. Para quem quer que um citta com cobiça surja... pe... para quem quer que um citta sem cobiça surja... para quem quer que um citta com aversão surja... para quem quer que um citta sem aversão surja... para quem quer que um citta com ilusão surja... para quem quer que um citta sem ilusão surja... para quem quer que um citta contraído surja... para quem quer que um citta distraído surja... para quem quer que um citta sublime surja... para quem quer que um citta não sublime surja... para quem quer que um citta superável surja... para quem quer que um citta insuperável surja... para quem quer que um citta concentrado surja... para quem quer que um citta não concentrado surja... para quem quer que um citta liberto surja... para quem quer que um citta não liberto surja?",
-    "es": "61.  ¿Para aquella persona a quien le surge una mente con apego... (p)... una mente sin apego... una mente con odio... una mente sin odio... una mente con delusión... una mente sin delusión... una mente encogida... una mente dispersa... una mente expandida... una mente no expandida... una mente superable... una mente insuperable... una mente concentrada... una mente no concentrada... una mente liberada... una mente no liberada?"
+    "es": "61.  ¿Para aquella persona a quien le surge una mente con apego... (p)... una mente sin apego... una mente con aversión... una mente sin aversión... una mente con ilusión... una mente sin ilusión... una mente encogida... una mente dispersa... una mente expandida... una mente no expandida... una mente superable... una mente insuperable... una mente concentrada... una mente no concentrada... una mente liberada... una mente no liberada?"
   },
   {
     "id": 3508,
@@ -4281,7 +4281,7 @@
     "pali": "Abhidhammapiṭake",
     "en": "In the Abhidhamma Piṭaka",
     "pt": "No Abhidhamma Piṭaka",
-    "es": "En el Abhidhamma Pitaka."
+    "es": "En el Abhidhamma Piṭaka."
   },
   {
     "id": 3,
@@ -4812,7 +4812,7 @@
     "pali": "(Kha) na dhammā na akusalā?",
     "en": "(Kha) Are not-phenomena not unwholesome?",
     "pt": "(b) Aqueles que não são dhammas não são akusala?",
-    "es": "(Kha) ±Los que no son dhammas no son no kusala?"
+    "es": "(Kha) ¿Los que no son dhammas no son no kusala?"
   },
   {
     "id": 62,
@@ -4821,7 +4821,7 @@
     "pali": "(Ka) na abyākatā na dhammā?",
     "en": "(Ka) Are not-indeterminate things not phenomena?",
     "pt": "(a) Aqueles que não são indeterminados não são dhammas?",
-    "es": "(Ka) ±Los que no son indeterminados no son dhammas?"
+    "es": "(Ka) ¿Los que no son indeterminados no son dhammas?"
   },
   {
     "id": 63,
@@ -4830,7 +4830,7 @@
     "pali": "(Kha) na dhammā na abyākatā?",
     "en": "(Kha) Are not-phenomena not indeterminate?",
     "pt": "(b) Aqueles que não são dhammas não são indeterminados?",
-    "es": "(Kha) ±Los que no son dhammas no son indeterminados?"
+    "es": "(Kha) ¿Los que no son dhammas no son indeterminados?"
   },
   {
     "id": 64,
@@ -4857,7 +4857,7 @@
     "pali": "(Ka) kusalā dhammā?",
     "en": "11. (Ka) Are wholesome things phenomena?",
     "pt": "11. (a) Os kusala são dhammas?",
-    "es": "11. (Ka) ±Son los [estados] kusala dhammas?"
+    "es": "11. (Ka) ¿Son los [estados] kusala dhammas?"
   },
   {
     "id": 67,
@@ -4866,7 +4866,7 @@
     "pali": "(Kha) dhammā akusalā?",
     "en": "(Kha) Are phenomena unwholesome?",
     "pt": "(b) Os dhammas são akusala?",
-    "es": "(Kha) ±Son los dhammas no kusala?"
+    "es": "(Kha) ¿Son los dhammas no kusala?"
   },
   {
     "id": 68,
@@ -4875,7 +4875,7 @@
     "pali": "(Ka) kusalā dhammā?",
     "en": "(Ka) Are wholesome things phenomena?",
     "pt": "(a) Os kusala são dhammas?",
-    "es": "(Ka) ±Son los [estados] kusala dhammas?"
+    "es": "(Ka) ¿Son los [estados] kusala dhammas?"
   },
   {
     "id": 69,
@@ -4884,7 +4884,7 @@
     "pali": "(Kha) dhammā abyākatā?",
     "en": "(Kha) Are phenomena indeterminate?",
     "pt": "(b) Os dhammas são indeterminados?",
-    "es": "(Kha) ±Son los dhammas indeterminados?"
+    "es": "(Kha) ¿Son los dhammas indeterminados?"
   },
   {
     "id": 70,
@@ -4893,7 +4893,7 @@
     "pali": "(Ka) akusalā dhammā?",
     "en": "12. (Ka) Are unwholesome things phenomena?",
     "pt": "12. (a) Os akusala são dhammas?",
-    "es": "12. (Ka) ±Son los [estados] no kusala dhammas?"
+    "es": "12. (Ka) ¿Son los [estados] no kusala dhammas?"
   },
   {
     "id": 71,
@@ -4902,7 +4902,7 @@
     "pali": "(Kha) dhammā kusalā?",
     "en": "(Kha) Are phenomena wholesome?",
     "pt": "(b) Os dhammas são kusala?",
-    "es": "(Kha) ±Son los dhammas kusala?"
+    "es": "(Kha) ¿Son los dhammas kusala?"
   },
   {
     "id": 72,
@@ -4911,7 +4911,7 @@
     "pali": "(Ka) akusalā dhammā?",
     "en": "(Ka) Are unwholesome things phenomena?",
     "pt": "(a) Os akusala são dhammas?",
-    "es": "(Ka) ±Son los [estados] no kusala dhammas?"
+    "es": "(Ka) ¿Son los [estados] no kusala dhammas?"
   },
   {
     "id": 73,
@@ -4920,7 +4920,7 @@
     "pali": "(Kha) dhammā abyākatā?",
     "en": "(Kha) Are phenomena indeterminate?",
     "pt": "(b) Os dhammas são indeterminados?",
-    "es": "(Kha) ±Son los dhammas indeterminados?"
+    "es": "(Kha) ¿Son los dhammas indeterminados?"
   },
   {
     "id": 74,
@@ -4929,7 +4929,7 @@
     "pali": "(Ka) abyākatā dhammā?",
     "en": "13. (Ka) Are indeterminate things phenomena?",
     "pt": "13. (a) Os indeterminados são dhammas?",
-    "es": "13. (Ka) ±Son los [estados] indeterminados dhammas?"
+    "es": "13. (Ka) ¿Son los [estados] indeterminados dhammas?"
   },
   {
     "id": 75,
@@ -4938,7 +4938,7 @@
     "pali": "(Kha) dhammā kusalā?",
     "en": "(Kha) Are phenomena wholesome?",
     "pt": "(b) Os dhammas são kusala?",
-    "es": "(Kha) ±Son los dhammas kusala?"
+    "es": "(Kha) ¿Son los dhammas kusala?"
   },
   {
     "id": 76,
@@ -4947,7 +4947,7 @@
     "pali": "(Ka) abyākatā dhammā?",
     "en": "(Ka) Are indeterminate things phenomena?",
     "pt": "(a) Os indeterminados são dhammas?",
-    "es": "(Ka) ±Son los [estados] indeterminados dhammas?"
+    "es": "(Ka) ¿Son los [estados] indeterminados dhammas?"
   },
   {
     "id": 77,
@@ -4956,7 +4956,7 @@
     "pali": "(Kha) dhammā akusalā?",
     "en": "(Kha) Are phenomena unwholesome?",
     "pt": "(b) Os dhammas são akusala?",
-    "es": "(Kha) ±Son los dhammas no kusala?"
+    "es": "(Kha) ¿Son los dhammas no kusala?"
   },
   {
     "id": 78,
@@ -4974,7 +4974,7 @@
     "pali": "(Ka) na kusalā na dhammā?",
     "en": "14. (Ka) Are not-wholesome things not phenomena?",
     "pt": "14. (a) Aqueles que não são kusala não são dhammas?",
-    "es": "14. (Ka) ±Los que no son kusala no son dhammas?"
+    "es": "14. (Ka) ¿Los que no son kusala no son dhammas?"
   },
   {
     "id": 80,
@@ -4983,7 +4983,7 @@
     "pali": "(Kha) na dhammā na akusalā?",
     "en": "(Kha) Are not-phenomena not unwholesome?",
     "pt": "(b) Aqueles que não são dhammas não são akusala?",
-    "es": "(Kha) ±Los que no son dhammas no son no kusala?"
+    "es": "(Kha) ¿Los que no son dhammas no son no kusala?"
   },
   {
     "id": 81,
@@ -4992,7 +4992,7 @@
     "pali": "(Ka) na kusalā na dhammā?",
     "en": "(Ka) Are not-wholesome phenomena not dhammas?",
     "pt": "(a) Aqueles que não são kusala não são dhammas?",
-    "es": "(Ka) ±Los que no son kusala no son dhammas?"
+    "es": "(Ka) ¿Los que no son kusala no son dhammas?"
   },
   {
     "id": 82,
@@ -5001,7 +5001,7 @@
     "pali": "(Kha) na dhammā na abyākatā?",
     "en": "(Kha) Are phenomena that are not dhammas, not indeterminate?",
     "pt": "(b) Aqueles que não são dhammas não são indeterminados?",
-    "es": "(Kha) ±Los que no son dhammas no son indeterminados?"
+    "es": "(Kha) ¿Los que no son dhammas no son indeterminados?"
   },
   {
     "id": 83,
@@ -5010,7 +5010,7 @@
     "pali": "(Ka) na akusalā na dhammā?",
     "en": "15. (Ka) Are not-unwholesome phenomena not dhammas?",
     "pt": "15. (a) Aqueles que não são akusala não são dhammas?",
-    "es": "15. (Ka) ±Los que no son no kusala no son dhammas?"
+    "es": "15. (Ka) ¿Los que no son no kusala no son dhammas?"
   },
   {
     "id": 84,
@@ -5019,7 +5019,7 @@
     "pali": "(Kha) na dhammā na kusalā?",
     "en": "(Kha) Are phenomena that are not dhammas, not wholesome?",
     "pt": "(b) Aqueles que não são dhammas não são kusala?",
-    "es": "(Kha) ±Los que no son dhammas no son kusala?"
+    "es": "(Kha) ¿Los que no son dhammas no son kusala?"
   },
   {
     "id": 85,
@@ -5028,7 +5028,7 @@
     "pali": "(Ka) na akusalā na dhammā?",
     "en": "(Ka) Are not-unwholesome phenomena not dhammas?",
     "pt": "(a) Aqueles que não são akusala não são dhammas?",
-    "es": "(Ka) ±Los que no son no kusala no son dhammas?"
+    "es": "(Ka) ¿Los que no son no kusala no son dhammas?"
   },
   {
     "id": 86,
@@ -5037,7 +5037,7 @@
     "pali": "(Kha) na dhammā na abyākatā?",
     "en": "(Kha) Are phenomena that are not dhammas, not indeterminate?",
     "pt": "(b) Aqueles que não são dhammas não são indeterminados?",
-    "es": "(Kha) ±Los que no son dhammas no son indeterminados?"
+    "es": "(Kha) ¿Los que no son dhammas no son indeterminados?"
   },
   {
     "id": 87,
@@ -5046,7 +5046,7 @@
     "pali": "(Ka) na abyākatā na dhammā?",
     "en": "16. (Ka) Are not-indeterminate phenomena not dhammas?",
     "pt": "16. (a) Aqueles que não são indeterminados não são dhammas?",
-    "es": "16. (Ka) ±Los que no son indeterminados no son dhammas?"
+    "es": "16. (Ka) ¿Los que no son indeterminados no son dhammas?"
   },
   {
     "id": 88,
@@ -5055,7 +5055,7 @@
     "pali": "(Kha) na dhammā na kusalā?",
     "en": "(Kha) Are phenomena that are not dhammas, not wholesome?",
     "pt": "(b) Aqueles que não são dhammas não são kusala?",
-    "es": "(Kha) ±Los que no son dhammas no son kusala?"
+    "es": "(Kha) ¿Los que no son dhammas no son kusala?"
   },
   {
     "id": 89,
@@ -5064,7 +5064,7 @@
     "pali": "(Ka) na abyākatā na dhammā?",
     "en": "(Ka) Are not-indeterminate phenomena not dhammas?",
     "pt": "(a) Aqueles que não são indeterminados não são dhammas?",
-    "es": "(Ka) ±Los que no son indeterminados no son dhammas?"
+    "es": "(Ka) ¿Los que no son indeterminados no son dhammas?"
   },
   {
     "id": 90,
@@ -5073,7 +5073,7 @@
     "pali": "(Kha) na dhammā na akusalā?",
     "en": "(Kha) Are phenomena that are not dhammas, not unwholesome?",
     "pt": "(b) Aqueles que não são dhammas não são akusala?",
-    "es": "(Kha) ±Los que no son dhammas no son no kusala?"
+    "es": "(Kha) ¿Los que no son dhammas no son no kusala?"
   },
   {
     "id": 91,

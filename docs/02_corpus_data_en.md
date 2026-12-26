@@ -165,7 +165,7 @@ The search index is a client-side inverted index built by `scripts/build_search_
 }
 ```
 
-50 shards keyed by the first character of the token (`a`–`z`, accented characters, Burmese, Devanāgarī, and `misc`). Tokens are Unicode word characters of ≥ 3 characters. Each token's postings list is capped at 30 entries to prevent memory-heavy shards for extremely common words.
+Since index version 2 the files are `index.json`, one `tokens_<letter>.json` per first letter without diacritics, and `segments_<n>.json` with 1,024 segment records each. Tokens are Unicode words of 2 letters or more. All postings are kept: the former format stopped at the first 50 per token, so common words lost most of their results. The full layout is in the header of `scripts/build_search_index.py`.
 
 ### Snippet source priority: Pāli > PT > EN > ES
 

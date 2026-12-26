@@ -1,6 +1,6 @@
-import { DEFAULT_ANKI_CONFIG, loadAnkiCardStates, loadAnkiConfig, loadAnkiStats, loadMnemonicNotes, normalizeAnkiConfig, saveAnkiCardStates, saveAnkiConfig, saveAnkiStats, STORAGE_MNEMONICS_KEY, } from "./scheduler.js?v=9d252d06";
-import { hasMnemonicProgressData, loadMnemonicProgress, mergeMnemonicProgress, normalizeMnemonicProgress, saveMnemonicProgress, } from "../mnemonic-lab/engine.js?v=9d252d06";
-export const APP_OFFLINE_CACHE_NAME = "abhidhamma-cache-v35";
+import { DEFAULT_ANKI_CONFIG, loadAnkiCardStates, loadAnkiConfig, loadAnkiStats, loadMnemonicNotes, normalizeAnkiConfig, saveAnkiCardStates, saveAnkiConfig, saveAnkiStats, STORAGE_MNEMONICS_KEY, } from "./scheduler.js?v=1ee95724";
+import { hasMnemonicProgressData, loadMnemonicProgress, mergeMnemonicProgress, normalizeMnemonicProgress, saveMnemonicProgress, } from "../mnemonic-lab/engine.js?v=1ee95724";
+export const APP_OFFLINE_CACHE_NAME = "abhidhamma-cache-v36";
 export const VAULT_CACHE_NAME = "abhidhamma-anki-vault-v1";
 export const VAULT_SNAPSHOT_PATH = "/_offline_vault/abhidhamma-anki-progress.json";
 export const VAULT_OPFS_FILENAME = "abhidhamma-anki-progress.json";
@@ -205,7 +205,7 @@ async function readIdbSnapshot() {
                     resolve({ snapshot: null, hasIdb: true });
                 }
             };
-            tx.onerror = () => {
+            tx.onabort = tx.onerror = () => {
                 db.close();
                 resolve({ snapshot: null, hasIdb: true });
             };
@@ -231,7 +231,7 @@ async function writeIdbSnapshot(snap, logEntry) {
                 db.close();
                 resolve(true);
             };
-            tx.onerror = () => {
+            tx.onabort = tx.onerror = () => {
                 db.close();
                 resolve(false);
             };
@@ -255,7 +255,7 @@ async function clearIdbVault() {
                 db.close();
                 resolve();
             };
-            tx.onerror = () => {
+            tx.onabort = tx.onerror = () => {
                 db.close();
                 resolve();
             };

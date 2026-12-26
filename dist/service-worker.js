@@ -1,8 +1,8 @@
-const CACHE_NAME = 'abhidhamma-cache-v35';
+const CACHE_NAME = 'abhidhamma-cache-v36';
 const VAULT_CACHE_NAME = 'abhidhamma-anki-vault-v1';
 const PROTECTED_CACHES = new Set([CACHE_NAME, VAULT_CACHE_NAME]);
 
-// App shell files to cache on install
+// App shell files to cache on install. src/offline-assets.ts holds the same list; a unit test compares them.
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -14,7 +14,7 @@ const CORE_ASSETS = [
   './img/icon-192.png',
   './img/icon-512.png',
   './data/manifest.json',
-  './data/search/manifest.json',
+  './data/search/index.json',
   './data/dictionary/pali_core.json',
   './data/dictionary/common_pali.json',
   './data/srs/abhidhamma_cards.json',
@@ -24,6 +24,7 @@ const CORE_ASSETS = [
   './data/srs/abhidhammavatara_words.json',
   './data/srs/abhidhammavatara_skeleton.json',
   './data/srs/abhidhammavatara_synonyms.json',
+  './data/srs/abhidhammavatara_hints.json',
   './data/dossiers/sukkhavipassaka.html',
   './js/app.js',
   './js/dictionary.js',
@@ -32,8 +33,10 @@ const CORE_ASSETS = [
   './js/graph.js',
   './js/i18n.js',
   './js/logger.js',
+  './js/offline-assets.js',
   './js/reader.js',
   './js/search.js',
+  './js/side-panel.js',
   './js/selection.js',
   './js/srs.js',
   './js/a11y.js',
@@ -100,8 +103,6 @@ const CORE_ASSETS = [
 
 async function precacheAllData() {
   try {
-    await new Promise(resolve => setTimeout(resolve, 10000));
-
     const cache = await caches.open(CACHE_NAME);
     const res = await fetch('./data/manifest.json');
     if (!res.ok) return;
@@ -131,7 +132,7 @@ async function precacheAllData() {
         cache.match(url).then(existing => {
           if (existing) return;
           return fetch(url).then(r => {
-            if (r.ok) cache.put(url, r.clone());
+            if (r.ok) return cache.put(url, r);
           });
         }).catch(() => {})
       ));
@@ -148,8 +149,12 @@ self.addEventListener('install', (event) => {
       return cache.addAll(CORE_ASSETS).catch((err) => { console.error('[SW] Install cache failed:', err); });
     })
   );
-  // Run background precache without blocking install completion
-  void precacheAllData();
+});
+
+// The page asks for the corpus once it is idle. waitUntil keeps this worker alive for the download; started from
+// "install" without it, the browser could stop the worker half-way.
+self.addEventListener('message', (event) => {
+  if (event.data?.type === 'precache-corpus') event.waitUntil(precacheAllData());
 });
 
 self.addEventListener('activate', (event) => {
@@ -205,7 +210,8 @@ self.addEventListener('fetch', (event) => {
           }
           return networkResponse;
         })
-        .catch(() => caches.match(event.request, { ignoreSearch: true }))
+        // Exact version first: ignoring "?v=" at once could pair a module with another release's.
+        .catch(async () => (await caches.match(event.request)) ?? caches.match(event.request, { ignoreSearch: true }))
     );
     return;
   }

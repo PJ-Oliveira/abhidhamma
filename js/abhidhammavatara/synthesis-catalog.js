@@ -1,4 +1,4 @@
-import { CETASIKA_TILES_52, L, makeEdges, NIBBANA_TILE_1, RUPA_TILES_28, } from "./synthesis-catalog-dhammas.js?v=9d252d06";
+import { CETASIKA_TILES_52, L, makeEdges, NIBBANA_TILE_1, RUPA_TILES_28, } from "./synthesis-catalog-dhammas.js?v=1ee95724";
 const UNIV_7 = ["ct_01", "ct_02", "ct_03", "ct_04", "ct_05", "ct_06", "ct_07"];
 const OCC_ALL_6 = ["ct_08", "ct_09", "ct_10", "ct_11", "ct_12", "ct_13"];
 const OCC_NO_PITI_5 = ["ct_08", "ct_09", "ct_10", "ct_11", "ct_13"];
@@ -204,7 +204,7 @@ function build89CittaTiles() {
         paliName: "Upekkhāsahagataṃ santīraṇacittaṃ (akusalavipāka)",
         gloss: L("Citta investigador resultante akusala (santīraṇa / paṭisandhi apāya)", "Unwholesome-resultant investigating consciousness", "Citta investigador resultante akusala"),
         allowedCetasikas: [...UNIV_7, "ct_08", "ct_09", "ct_10"], rasaNote: "Santīraṇa / Apāya-paṭisandhi (10 cetasikas)",
-        padNote: L("Base cardíaca e fruto cármico akusala", "Heart-base & unwholesome kamma result", "Base cardíaca y resultado akusala"),
+        padNote: L("Base cardíaca e resultado de kamma akusala", "Heart-base & unwholesome kamma result", "Base cardíaca y resultado akusala"),
     });
     const subKusVipAh = L("Kusalavipāka Ahetuka (8 Sem Raiz Kusala)", "Kusalavipāka Ahetuka (8 Wholesome-Resultant Rootless)", "Kusalavipāka Ahetuka (8 Resultantes Kusala Sin Raíz)");
     const fiveSensesKus = [

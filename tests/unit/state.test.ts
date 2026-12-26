@@ -54,18 +54,18 @@ describe('State Module (localStorage & settings)', () => {
       title: 'Dhammasaṅgaṇī',
     };
 
-    expect(isBookmarked('ds', '1', 10)).toBe(false);
+    expect(isBookmarked('ds', '1', 0, 10)).toBe(false);
     
     // Add
     toggleBookmark(entry);
-    expect(isBookmarked('ds', '1', 10)).toBe(true);
+    expect(isBookmarked('ds', '1', 0, 10)).toBe(true);
     let bookmarks = getBookmarks();
     expect(bookmarks.length).toBe(1);
     expect(bookmarks[0].workId).toBe('ds');
 
     // Remove
     toggleBookmark(entry);
-    expect(isBookmarked('ds', '1', 10)).toBe(false);
+    expect(isBookmarked('ds', '1', 0, 10)).toBe(false);
     bookmarks = getBookmarks();
     expect(bookmarks.length).toBe(0);
   });

@@ -1,144 +1,150 @@
-import { t } from "./i18n.js?v=9d252d06";
-import { settings } from "./state.js?v=9d252d06";
-import { createLogger } from "./logger.js?v=9d252d06";
-import { makeActivatable } from "./a11y.js?v=9d252d06";
+import { t } from "./i18n.js?v=1ee95724";
+import { settings } from "./state.js?v=1ee95724";
+import { createLogger } from "./logger.js?v=1ee95724";
+import { makeActivatable } from "./a11y.js?v=1ee95724";
 const log = createLogger("search");
 const MAX_RESULTS = 50;
-let shardManifest = null;
-let manifestReady = false;
-const shardCache = new Map();
-async function ensureManifest() {
-    if (manifestReady)
-        return;
-    try {
-        const res = await fetch("data/search/manifest.json");
-        if (!res.ok)
-            throw new Error(`HTTP ${res.status}`);
-        shardManifest = (await res.json());
+const MAX_QUERY_TOKENS = 6;
+const files = new Map();
+function loadFile(name) {
+    let pending = files.get(name);
+    if (!pending) {
+        pending = fetch(`data/search/${name}`).then((res) => {
+            if (!res.ok)
+                throw new Error(`HTTP ${res.status}: ${name}`);
+            return res.json();
+        });
+        files.set(name, pending);
+        pending.catch(() => files.delete(name));
     }
-    catch (err) {
-        log.warn("índice de busca ainda não disponível", err);
-        shardManifest = null;
-    }
-    finally {
-        manifestReady = true;
-    }
+    return pending;
 }
-function shardKeyFor(token) {
-    return token.normalize("NFC")[0].toLowerCase();
+function fold(text) {
+    return text.normalize("NFD").replace(/\p{M}/gu, "");
 }
-async function loadShard(key) {
-    const cached = shardCache.get(key);
-    if (cached !== undefined)
-        return cached;
-    const fileName = shardManifest?.shards[key];
-    if (!fileName) {
-        shardCache.set(key, null);
-        return null;
-    }
-    try {
-        const res = await fetch(`data/search/${encodeURIComponent(fileName)}`);
-        const data = res.ok ? (await res.json()) : null;
-        shardCache.set(key, data);
-        return data;
-    }
-    catch {
-        shardCache.set(key, null);
-        return null;
-    }
-}
-async function searchSingleToken(token) {
-    const shard = await loadShard(shardKeyFor(token));
-    if (!shard)
-        return [];
-    const matchedIndexes = new Set(Object.hasOwn(shard.postings, token) ? (shard.postings[token] ?? []) : []);
-    if (matchedIndexes.size < MAX_RESULTS) {
-        for (const [candidate, postings] of Object.entries(shard.postings)) {
-            if (candidate === token || !candidate.startsWith(token))
-                continue;
-            for (const idx of postings)
-                matchedIndexes.add(idx);
-            if (matchedIndexes.size >= MAX_RESULTS)
-                break;
+var Rank;
+(function (Rank) {
+    Rank[Rank["Exact"] = 0] = "Exact";
+    Rank[Rank["ExactWithoutDiacritics"] = 1] = "ExactWithoutDiacritics";
+    Rank[Rank["Prefix"] = 2] = "Prefix";
+    Rank[Rank["PrefixWithoutDiacritics"] = 3] = "PrefixWithoutDiacritics";
+})(Rank || (Rank = {}));
+async function matchToken(index, token) {
+    const best = new Map();
+    const folded = fold(token);
+    const file = Object.hasOwn(index.shards, folded[0]) ? index.shards[folded[0]] : undefined;
+    if (!file)
+        return best;
+    const postings = await loadFile(file);
+    for (const [word, gaps] of Object.entries(postings)) {
+        const plain = fold(word);
+        if (!plain.startsWith(folded))
+            continue;
+        let rank = Rank.PrefixWithoutDiacritics;
+        if (word === token)
+            rank = Rank.Exact;
+        else if (plain === folded)
+            rank = Rank.ExactWithoutDiacritics;
+        else if (word.startsWith(token))
+            rank = Rank.Prefix;
+        let segment = 0;
+        for (const gap of gaps) {
+            segment += gap;
+            const previous = best.get(segment);
+            if (previous === undefined || rank < previous)
+                best.set(segment, rank);
         }
     }
-    return Array.from(matchedIndexes)
-        .slice(0, MAX_RESULTS)
-        .map((idx) => shard.segments[idx])
-        .filter((hit) => hit !== undefined);
+    return best;
 }
-async function searchQuery(query) {
-    const tokens = query
-        .trim()
+async function searchQuery(index, query) {
+    const words = query
         .normalize("NFC")
         .toLowerCase()
-        .split(/[^\p{L}]+/u)
-        .filter((w) => w.length > 0);
+        .split(/[^\p{L}\p{M}]+/u)
+        .filter((w) => fold(w).length > 0);
+    const long = words.filter((w) => w.length > 1);
+    const tokens = [...new Set(long.length > 0 ? long : words)].slice(0, MAX_QUERY_TOKENS);
     if (tokens.length === 0)
-        return [];
-    if (tokens.length === 1)
-        return searchSingleToken(tokens[0]);
-    const uniqueTokens = Array.from(new Set(tokens)).slice(0, 6);
-    const perTokenHits = await Promise.all(uniqueTokens.map((tok) => searchSingleToken(tok)));
-    const hitByKey = new Map();
-    for (const list of perTokenHits) {
-        const seenInToken = new Set();
-        for (const hit of list) {
-            const k = `${hit.workId}|${hit.partKey}|${hit.chunk ?? 0}|${hit.segId}`;
-            if (seenInToken.has(k))
-                continue;
-            seenInToken.add(k);
-            const prev = hitByKey.get(k);
-            if (prev)
-                prev.count += 1;
-            else
-                hitByKey.set(k, { hit, count: 1 });
+        return { hits: [], total: 0 };
+    const perToken = await Promise.all(tokens.map((token) => matchToken(index, token)));
+    const scores = new Map();
+    for (const matches of perToken) {
+        for (const [segment, rank] of matches) {
+            const score = scores.get(segment);
+            if (score) {
+                score.words += 1;
+                score.rank += rank;
+            }
+            else {
+                scores.set(segment, { words: 1, rank });
+            }
         }
     }
-    const allMatches = Array.from(hitByKey.values());
-    const exactAll = allMatches.filter((x) => x.count === uniqueTokens.length);
-    const ranked = (exactAll.length > 0 ? exactAll : allMatches).sort((a, b) => b.count - a.count);
-    return ranked.slice(0, MAX_RESULTS).map((x) => x.hit);
+    const all = [...scores].filter(([, score]) => score.words === tokens.length);
+    const ranked = (all.length > 0 ? all : [...scores]).sort(([a, x], [b, y]) => y.words - x.words || x.rank - y.rank || a - b);
+    const hits = await Promise.all(ranked.slice(0, MAX_RESULTS).map(async ([segment]) => {
+        const block = await loadFile(`segments_${Math.floor(segment / index.blockSize)}.json`);
+        const [part, chunk, segId, snippet] = block[segment % index.blockSize];
+        const [workId, partKey] = index.parts[part];
+        return { workId, partKey, chunk, segId, snippet };
+    }));
+    return { hits, total: ranked.length };
 }
-export function initSearchPanel(inputEl, resultsEl, onOpenResult) {
-    void ensureManifest();
+export function initSearchPanel(inputEl, resultsEl, onOpenResult, describeHit) {
     let debounceTimer;
     let searchSeq = 0;
-    const renderEmpty = (key) => {
+    const renderMessage = (text) => {
         resultsEl.innerHTML = "";
         const p = document.createElement("p");
         p.className = "side-empty";
-        p.textContent = t(key, settings.uiLang);
+        p.textContent = text;
         resultsEl.appendChild(p);
     };
     const run = async () => {
         const reqSeq = ++searchSeq;
         const query = inputEl.value.trim();
-        await ensureManifest();
+        const lang = settings.uiLang;
+        if (query)
+            renderMessage(t("loading", lang));
+        let results = null;
+        try {
+            const index = await loadFile("index.json");
+            if (query)
+                results = await searchQuery(index, query);
+        }
+        catch (err) {
+            log.warn("search index not available", err);
+            if (reqSeq === searchSeq)
+                renderMessage(t("searchUnavailable", lang));
+            return;
+        }
         if (reqSeq !== searchSeq)
             return;
-        if (!shardManifest) {
-            renderEmpty("dictNotReady");
-            return;
-        }
-        if (!query) {
-            renderEmpty("typeToSearch");
-            return;
-        }
-        resultsEl.innerHTML = `<p class="side-empty">${t("loading", settings.uiLang)}</p>`;
-        const hits = await searchQuery(query);
-        if (reqSeq !== searchSeq)
-            return;
-        if (!hits.length) {
-            renderEmpty("noResults");
-            return;
-        }
+        if (!results)
+            return renderMessage(t("typeToSearch", lang));
+        if (results.hits.length === 0)
+            return renderMessage(t("noResults", lang));
         resultsEl.innerHTML = "";
-        for (const hit of hits) {
+        if (results.total > results.hits.length) {
+            const count = document.createElement("p");
+            count.className = "side-count";
+            count.textContent = t("searchShowing", lang)
+                .replace("{shown}", String(results.hits.length))
+                .replace("{total}", results.total.toLocaleString(lang));
+            resultsEl.appendChild(count);
+        }
+        for (const hit of results.hits) {
             const div = document.createElement("div");
             div.className = "side-item";
             makeActivatable(div);
             div.textContent = hit.snippet;
+            if (describeHit) {
+                const meta = document.createElement("div");
+                meta.className = "meta";
+                meta.textContent = describeHit(hit);
+                div.appendChild(meta);
+            }
             div.addEventListener("click", () => onOpenResult(hit));
             resultsEl.appendChild(div);
         }
@@ -147,14 +153,7 @@ export function initSearchPanel(inputEl, resultsEl, onOpenResult) {
         clearTimeout(debounceTimer);
         debounceTimer = setTimeout(run, 250);
     });
-    window.addEventListener("languageChanged", () => {
-        if (!inputEl.value.trim()) {
-            renderEmpty(shardManifest ? "typeToSearch" : "dictNotReady");
-        }
-        else if (resultsEl.querySelector(".side-empty")) {
-            void run();
-        }
-    });
+    window.addEventListener("languageChanged", () => void run());
     void run();
 }
 //# sourceMappingURL=search.js.map

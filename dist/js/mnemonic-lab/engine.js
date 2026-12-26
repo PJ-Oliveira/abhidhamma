@@ -1,5 +1,5 @@
-import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, ONTOLOGICAL_COLLISION_RULES, PERIODIC_ELEMENTS_72, } from "./data.js?v=9d252d06";
-import { CHAPTER_2_ITEMS, CHAPTER_3_ITEMS, CHAPTER_4_ITEMS, CHAPTER_5_ITEMS, CHAPTER_6_ITEMS, CHAPTER_7_ITEMS, CHAPTER_8_ITEMS, CHAPTER_9_ITEMS, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=9d252d06";
+import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, ONTOLOGICAL_COLLISION_RULES, PERIODIC_ELEMENTS_72, } from "./data.js?v=1ee95724";
+import { CHAPTER_2_ITEMS, CHAPTER_3_ITEMS, CHAPTER_4_ITEMS, CHAPTER_5_ITEMS, CHAPTER_6_ITEMS, CHAPTER_7_ITEMS, CHAPTER_8_ITEMS, CHAPTER_9_ITEMS, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=1ee95724";
 export const MNEMONIC_STORAGE_KEY = "abhidhamma_mnemonic_lab_v1";
 function createEmptyLevelMastery() {
     return { 1: {}, 2: {}, 3: {} };
@@ -238,33 +238,36 @@ export function getSynthesizableCittas(familyFilter, mode = 121) {
         return [...pool];
     return pool.filter((c) => c.family === familyFilter);
 }
-export function pickNextBinaryChallenge(progress, familyFilter, currentId, mode = 121) {
+export function cittaProgressKey(cittaId, mode, drill = "encode") {
+    const base = mode === 121 && cittaId >= 82 && cittaId <= 89 ? `citta121:${cittaId}` : `citta:${cittaId}`;
+    return drill === "reverse" ? `rev:${base}` : base;
+}
+export function naryProgressKey(itemId, drill = "encode") {
+    return drill === "reverse" ? `rev:nary:${itemId}` : `nary:${itemId}`;
+}
+export function pickNextBinaryChallenge(progress, familyFilter, currentId, mode = 121, drill = "encode") {
+    const keyOf = (c) => cittaProgressKey(c.id, mode, drill);
     const pool = getSynthesizableCittas(familyFilter, mode);
     if (pool.length === 0)
         return CANONICAL_CITTAS_121[0];
     const missed = progress.missedQueue ?? [];
     if (missed.length > 0 && progress.totalAttempts % 2 === 1) {
         for (const key of missed) {
-            if (!key.startsWith("citta:"))
-                continue;
-            const cid = Number(key.slice(6));
-            if (cid !== currentId) {
-                const hit = pool.find((c) => c.id === cid);
-                if (hit)
-                    return hit;
-            }
+            const hit = pool.find((c) => keyOf(c) === key);
+            if (hit && hit.id !== currentId)
+                return hit;
         }
     }
     const lvl = progress.level;
     const sorted = [...pool].sort((a, b) => {
-        const scoreA = getMasteryScoreForLevel(progress, `citta:${a.id}`, lvl);
-        const scoreB = getMasteryScoreForLevel(progress, `citta:${b.id}`, lvl);
+        const scoreA = getMasteryScoreForLevel(progress, keyOf(a), lvl);
+        const scoreB = getMasteryScoreForLevel(progress, keyOf(b), lvl);
         if (scoreA !== scoreB)
             return scoreA - scoreB;
         return a.id - b.id;
     });
-    const minScore = getMasteryScoreForLevel(progress, `citta:${sorted[0].id}`, lvl);
-    const lowestPool = sorted.filter((c) => getMasteryScoreForLevel(progress, `citta:${c.id}`, lvl) === minScore);
+    const minScore = getMasteryScoreForLevel(progress, keyOf(sorted[0]), lvl);
+    const lowestPool = sorted.filter((c) => getMasteryScoreForLevel(progress, keyOf(c), lvl) === minScore);
     const activePool = lowestPool.length > 1 ? lowestPool : sorted;
     if (currentId != null) {
         const curIdx = activePool.findIndex((c) => c.id === currentId);
@@ -440,33 +443,29 @@ export function getNaryItemsForChapter(chapterNum, submatrixId) {
     const filtered = all.filter((item) => (item.submatrix ?? item.primaryGroup) === submatrixId);
     return filtered.length > 0 ? filtered : all;
 }
-export function pickNextNaryChapterChallenge(chapterNum, progress, currentItemId, submatrixId) {
+export function pickNextNaryChapterChallenge(chapterNum, progress, currentItemId, submatrixId, drill = "encode") {
+    const keyOf = (item) => naryProgressKey(item.id, drill);
     const items = getNaryItemsForChapter(chapterNum, submatrixId);
     if (items.length === 0)
         return CHAPTER_2_ITEMS[0];
     const missed = progress.missedQueue ?? [];
     if (missed.length > 0 && progress.totalAttempts % 2 === 1) {
         for (const key of missed) {
-            if (!key.startsWith("nary:"))
-                continue;
-            const nid = key.slice(5);
-            if (nid !== currentItemId) {
-                const hit = items.find((i) => i.id === nid);
-                if (hit)
-                    return hit;
-            }
+            const hit = items.find((i) => keyOf(i) === key);
+            if (hit && hit.id !== currentItemId)
+                return hit;
         }
     }
     const lvl = progress.level;
     const sorted = [...items].sort((a, b) => {
-        const scoreA = getMasteryScoreForLevel(progress, `nary:${a.id}`, lvl);
-        const scoreB = getMasteryScoreForLevel(progress, `nary:${b.id}`, lvl);
+        const scoreA = getMasteryScoreForLevel(progress, keyOf(a), lvl);
+        const scoreB = getMasteryScoreForLevel(progress, keyOf(b), lvl);
         if (scoreA !== scoreB)
             return scoreA - scoreB;
         return a.id.localeCompare(b.id);
     });
-    const minScore = getMasteryScoreForLevel(progress, `nary:${sorted[0].id}`, lvl);
-    const lowestPool = sorted.filter((i) => getMasteryScoreForLevel(progress, `nary:${i.id}`, lvl) === minScore);
+    const minScore = getMasteryScoreForLevel(progress, keyOf(sorted[0]), lvl);
+    const lowestPool = sorted.filter((i) => getMasteryScoreForLevel(progress, keyOf(i), lvl) === minScore);
     const activePool = lowestPool.length > 1 ? lowestPool : sorted;
     if (currentItemId != null) {
         const curIdx = activePool.findIndex((i) => i.id === currentItemId);
@@ -549,7 +548,7 @@ export function evaluateNaryChallenge(target, switches) {
 export function computeChapterProgressForLevel(progress, chapterNum, level, enumMode = 121) {
     if (chapterNum === 1) {
         const pool = enumMode === 121 ? CANONICAL_CITTAS_121 : CANONICAL_CITTAS_89;
-        const mastered = pool.filter((c) => getMasteryScoreForLevel(progress, `citta:${c.id}`, level) >= 1).length;
+        const mastered = pool.filter((c) => getMasteryScoreForLevel(progress, cittaProgressKey(c.id, enumMode), level) >= 1).length;
         return computeProgressMetric(mastered, pool.length);
     }
     const items = getNaryItemsForChapter(chapterNum);
@@ -572,7 +571,7 @@ export function computeProgressMetric(mastered, total) {
 export function computeChapterProgress(progress, chapterNum, enumMode = 121) {
     if (chapterNum === 1) {
         const pool = enumMode === 121 ? CANONICAL_CITTAS_121 : CANONICAL_CITTAS_89;
-        const mastered = pool.filter((c) => (progress.masteredBinary[`citta:${c.id}`] ?? 0) >= 1).length;
+        const mastered = pool.filter((c) => (progress.masteredBinary[cittaProgressKey(c.id, enumMode)] ?? 0) >= 1).length;
         return computeProgressMetric(mastered, pool.length);
     }
     const items = getNaryItemsForChapter(chapterNum);
@@ -582,7 +581,7 @@ export function computeChapterProgress(progress, chapterNum, enumMode = 121) {
 export function computeChapterScopeProgress(progress, chapterNum, scopeId, enumMode = 121) {
     if (chapterNum === 1) {
         const pool = getSynthesizableCittas(scopeId, enumMode);
-        const mastered = pool.filter((c) => (progress.masteredBinary[`citta:${c.id}`] ?? 0) >= 1).length;
+        const mastered = pool.filter((c) => (progress.masteredBinary[cittaProgressKey(c.id, enumMode)] ?? 0) >= 1).length;
         return computeProgressMetric(mastered, pool.length);
     }
     const items = getNaryItemsForChapter(chapterNum, scopeId);

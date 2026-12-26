@@ -5,6 +5,8 @@ import {
   type AvataraAnkiHint,
   buildAvataraAnkiDeck,
   loadAvataraAnkiState,
+  mergeAvataraAnkiStates,
+  parseAvataraAnkiBackup,
   parseVerseHints,
   saveAvataraAnkiState,
   type AvataraAnkiDeck,
@@ -422,15 +424,20 @@ export class AbhidhammavataraUI {
   }
 
   public exportBackupString(): string {
-    return serializeAvataraBackupJson(this.progress);
+    return serializeAvataraBackupJson(this.progress, this.ankiState);
   }
 
   public async handleImportJsonText(jsonText: string): Promise<boolean> {
     const s = getAvataraStrings(this.lang);
     try {
       const incoming = parseAvataraBackupJson(jsonText);
+      const anki = parseAvataraAnkiBackup(jsonText);
       const next = applyImportedProgress(this.progress, incoming, this.importStrategy);
       this.progress = await this.store.save(next);
+      if (anki) {
+        this.ankiState = this.importStrategy === "replace" ? anki : mergeAvataraAnkiStates(this.ankiState, anki);
+        saveAvataraAnkiState(this.ankiState);
+      }
       this.statusToast = { kind: "ok", text: s.backupImported };
       this.render();
       return true;
@@ -458,7 +465,7 @@ export class AbhidhammavataraUI {
       this.statusToast = { kind: "ok", text: s.backupExported };
       this.render();
     } catch {
-      this.statusToast = { kind: "err", text: s.backupInvalid };
+      this.statusToast = { kind: "err", text: s.backupFailed };
       this.render();
     }
   }

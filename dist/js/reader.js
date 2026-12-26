@@ -1,6 +1,6 @@
-import { settings } from "./state.js?v=9d252d06";
-import { createLogger } from "./logger.js?v=9d252d06";
-import { t } from "./i18n.js?v=9d252d06";
+import { settings } from "./state.js?v=1ee95724";
+import { createLogger } from "./logger.js?v=1ee95724";
+import { t } from "./i18n.js?v=1ee95724";
 const log = createLogger("reader");
 const chunkCache = new Map();
 export async function loadChunk(workId, partKey, fileName) {
@@ -91,15 +91,20 @@ export function renderSegments(segments, container, options = {}) {
         paliLine.appendChild(paliText);
         const bookmarkBtn = document.createElement("button");
         bookmarkBtn.className = "bookmark-toggle";
+        bookmarkBtn.type = "button";
         bookmarkBtn.title = t("bookmarkParagraph", settings.uiLang);
+        bookmarkBtn.setAttribute("aria-label", bookmarkBtn.title);
         bookmarkBtn.style.cssText =
             "border:none;background:none;cursor:pointer;color:var(--text-muted);float:right;font-size:.85em;";
-        bookmarkBtn.textContent = isBookmarked?.(seg.id) ? "★" : "☆";
+        const showBookmarked = (active) => {
+            bookmarkBtn.textContent = active ? "★" : "☆";
+            bookmarkBtn.setAttribute("aria-pressed", String(active));
+        };
+        showBookmarked(isBookmarked?.(seg.id) ?? false);
         bookmarkBtn.addEventListener("click", () => {
             if (!onBookmarkToggle)
                 return;
-            const active = onBookmarkToggle(seg);
-            bookmarkBtn.textContent = active ? "★" : "☆";
+            showBookmarked(onBookmarkToggle(seg));
         });
         if (showPali)
             paliLine.appendChild(bookmarkBtn);

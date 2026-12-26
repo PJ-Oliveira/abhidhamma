@@ -118,10 +118,11 @@ const waitPanelWidth = (page: Page, w: number): Promise<unknown> =>
     w,
   );
 
-/** Waits until the panel's rendered width has caught up with the inline --panel-w (end of the CSS transition). */
+/** Waits until the panel's rendered width has caught up with --panel-w, inline or from the stylesheet (end of the CSS transition). */
 const waitPanelSettled = (page: Page): Promise<unknown> =>
   page.waitForFunction(() => {
-    const cssW = parseFloat(document.documentElement.style.getPropertyValue('--panel-w'));
+    const inline = parseFloat(document.documentElement.style.getPropertyValue('--panel-w'));
+    const cssW = Number.isNaN(inline) ? Math.min(320, Math.max(240, window.innerWidth * 0.3)) : inline;
     return Math.abs(document.getElementById('side-panel')!.getBoundingClientRect().width - cssW) < 0.5;
   });
 
@@ -331,9 +332,7 @@ describe('1. Rail: 8 buttons, panel switching, .active, aria-*, collapse by acti
     }
   });
 
-  // Confirmed inconsistency (see report): CSS default is clamp(240px,30vw,320px) = 320px at 1280px, but
-  // doExpand() falls back to 280px when nothing is stored, so the first panel switch shrinks the panel.
-  it.fails('BUG: the first rail switch keeps the default panel width (320px at 1280px)', async () => {
+  it('the first rail switch keeps the default panel width (320px at 1280px)', async () => {
     const s = await openEn();
     try {
       const initial = (await shellState(s.page)).spW;
@@ -428,15 +427,14 @@ describe('1. Rail: 8 buttons, panel switching, .active, aria-*, collapse by acti
     }
   });
 
-  it('saved width below MIN (120) is ignored on load and clamped to 120 when the panel is expanded', async () => {
+  it('a saved width below the minimum becomes 120 px, on load and after switching panels', async () => {
     const s = await openEn();
     try {
       await s.page.evaluate(() => localStorage.setItem('panelW', '100'));
       await s.page.reload();
       await s.page.waitForSelector('.node-label.leaf');
-      expect(await s.page.evaluate(() => document.documentElement.style.getPropertyValue('--panel-w'))).toBe('');
-      expect((await shellState(s.page)).spW).toBe(320);
-      await s.page.click(railBtn('dictionary')); // switchPanel -> doExpand with saved=100 -> max(120, 100)
+      await waitPanelWidth(s.page, 120);
+      await s.page.click(railBtn('dictionary'));
       await waitPanelWidth(s.page, 120);
       expect((await shellState(s.page)).cssW).toBe('120px');
       noErrors(s);
@@ -962,6 +960,7 @@ describe('11. Hash routing', () => {
           await s.page.waitForSelector('.node-label:not(.leaf)');
           const content = await s.page.evaluate(() => document.getElementById('content')!.textContent!.trim());
           expect(content).not.toBe(t('loading', 'en'));
+          if (/does-not-exist|nope/.test(hash)) expect(content).toBe(t('textNotFound', 'en'));
           expect(await s.page.evaluate(() => document.querySelectorAll('#content .loading').length)).toBe(0);
           await openLeaf(s.page, 'dhammasangani', 'mula');
           expect(await s.page.$eval('#chunk-indicator', (n) => n.textContent)).toBe(`1 / ${lastChunk}`);
@@ -1278,10 +1277,7 @@ describe('13. Responsiveness (<= 860px drawer behaviour, no horizontal overflow)
     });
   }
 
-  // Confirmed layout bug (see report): on desktop/tablet #app is a grid with `height:100vh` but no
-  // constrained row, so a long text makes the rail, side panel and reader as tall as the whole text;
-  // the prev/next bar is then thousands of px below the fold. `it.fails` flips to red once fixed.
-  it.fails('BUG: with a long text open, the prev/next bar (#toc-nav) stays inside the viewport at DESKTOP', async () => {
+  it('with a long text open, the prev/next bar (#toc-nav) stays inside the viewport at DESKTOP', async () => {
     const s = await openEn({ viewport: DESKTOP, hash: '#/tipitaka/dhammasangani/mula/0' });
     try {
       await waitFirstSeg(s.page, 1);

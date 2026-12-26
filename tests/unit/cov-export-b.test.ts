@@ -32,14 +32,14 @@ const sectionFor = (segs: Segment[], mode: LangMode, prefix: string, map = new M
 // ─────────────────────────────────────────────────────────────────────────────
 describe('buildPrintHtml', () => {
   it('single document: cover, chapter TOC with nested subchapters, body with anchors, print script; language-specific labels (pt)', () => {
-    const html = buildPrintHtml(SEGS, 'My <Work>', 'pali+pt', '', new Map(), 'the-buddhas-path', 'abhidhamma');
+    const html = buildPrintHtml(SEGS, 'My <Work>', 'pali+pt', '', new Map(), 'Nina van Gorkom', 'abhidhamma');
     expect(html.startsWith('<!DOCTYPE html>\n<html lang="pt">')).toBe(true);
     expect(html).toContain('<meta charset="utf-8"/>');
-    expect(html).toContain('<base href="http://localhost:3000/"/>');
+    expect(html).not.toContain('<base '); // it would send the links of the contents list to the site
     expect(html).toContain('<meta name="author" content="Nina van Gorkom"/>');
     expect(html).toContain('<title>My &lt;Work&gt;</title>');
     expect(html).toContain('<div class="print-cover">\n  <h1>My &lt;Work&gt;</h1>\n  <p class="subtitle">Edição Tipiṭaka Chaṭṭha Saṅgāyana — Pāḷi &amp; Tradução</p>\n  <p class="author">Nina van Gorkom</p>\n</div>');
-    expect(html).toContain('<nav class="print-toc" id="toc_top">\n  <h1>Índice Geral (Obras, Comentários, Capítulos e Subcapítulos)</h1>');
+    expect(html).toContain('<nav class="print-toc" id="toc_top">\n  <h1>Índice Geral (Partes, Capítulos e Subcapítulos)</h1>');
     expect(html).toContain(
       '<ol>\n<li><a class="toc-ch-link" href="#doc_ch1">Ch One — Cap Um</a>\n<ol>\n<li><a class="toc-sub-link toc-sub-label" href="#doc_sub1">Sub One — Sub Um</a></li>\n</ol>\n</li>\n</ol>'
     );
@@ -64,38 +64,40 @@ describe('buildPrintHtml', () => {
   it('document language and cover/TOC labels follow the language mode (en, es)', () => {
     const en = buildPrintHtml(SEGS, 'W', 'en', '', new Map());
     expect(en).toContain('<html lang="en">');
-    expect(en).toContain('<p class="subtitle">Tipiṭaka Chaṭṭha Saṅgāyana Edition — Pāḷi &amp; Translation</p>');
+    expect(en).toContain('<p class="subtitle">Tipiṭaka Chaṭṭha Saṅgāyana Edition — Translation</p>');
     expect(en).toContain('<h1>Table of Contents (Parts, Chapters &amp; Sections)</h1>');
+    expect(buildPrintHtml(SEGS, 'W', 'pali+en', '', new Map())).toContain('Edition — Pāḷi &amp; Translation</p>');
+    expect(buildPrintHtml(SEGS, 'W', 'pt', '', new Map())).toContain('Saṅgāyana — Tradução</p>');
+    expect(buildPrintHtml(SEGS, 'W', 'es', '', new Map())).toContain('Saṅgāyana — Traducción</p>');
+    // a modern book is not an edition of the Tipiṭaka
+    expect(buildPrintHtml(SEGS, 'W', 'pali+es', '', new Map(), 'A', 'comentarios')).toContain('<p class="subtitle">Comentarios y Estudios Contemporáneos</p>');
     const es = buildPrintHtml(SEGS, 'W', 'pali+es', '', new Map());
     expect(es).toContain('<html lang="es">');
     expect(es).toContain('<p class="subtitle">Edición Tipiṭaka Chaṭṭha Saṅgāyana — Pāḷi y Traducción</p>');
     expect(es).toContain('<h1>Índice General (Partes, Capítulos y Subcapítulos)</h1>');
   });
 
-  it('author falls back from work id -> group -> default tradition', () => {
-    const a = (w?: string, g?: string) => buildPrintHtml(SEGS, 'W', 'en', '', new Map(), w, g).match(/<meta name="author" content="([^"]*)"/)![1];
-    expect(a('path-without-ownership', 'comentarios')).toBe('Robert Kirkpatrick');
-    expect(a('lessons-in-abhidhamma')).toBe('Bhikkhu Subhūti');
-    expect(a('dhamma-now', 'x')).toBe('Sarah Procter Abbott');
-    expect(a('unknown-work', 'abhidhamma')).toBe('Tipiṭaka (Chaṭṭha Saṅgāyana) · Ācariya Buddhaghosa · Ācariya Dhammapāla');
-    expect(a('unknown-work', 'visuddhimagga')).toBe('Bhadantācariya Buddhaghosa · Ācariya Dhammapāla');
-    expect(a('unknown-work', 'outros')).toBe('Ācariya Buddhadatta · Ācariya Anuruddha');
-    expect(a('unknown-work', 'comentarios')).toBe('Nina van Gorkom');
-    expect(a('unknown-work', 'nope')).toBe('Abhidhamma Piṭaka Tradition');
+  it('the author is the one of the work, else that of its group, else the tradition', () => {
+    const a = (author?: string, g?: string) => buildPrintHtml(SEGS, 'W', 'en', '', new Map(), author, g).match(/<meta name="author" content="([^"]*)"/)![1];
+    expect(a('Robert Kirkpatrick', 'comentarios')).toBe('Robert Kirkpatrick');
+    expect(a(undefined, 'abhidhamma')).toBe('Tipiṭaka (Chaṭṭha Saṅgāyana) · Ācariya Buddhaghosa · Ācariya Dhammapāla');
+    expect(a(undefined, 'visuddhimagga')).toBe('Bhadantācariya Buddhaghosa · Ācariya Dhammapāla');
+    expect(a(undefined, 'outros')).toBe('Ācariya Buddhadatta · Ācariya Anuruddha');
+    expect(a(undefined, 'nope')).toBe('Abhidhamma Piṭaka Tradition');
     expect(a()).toBe('Abhidhamma Piṭaka Tradition');
   });
 
   it('commentary group renders the Pāḷi field as English base text', () => {
-    const html = buildPrintHtml(SEGS, 'W', 'pali+pt', '', new Map(), 'x', 'comentarios');
+    const html = buildPrintHtml(SEGS, 'W', 'pali+pt', '', new Map(), undefined, 'comentarios');
     expect(html).toContain('<span class="line pali" lang="en">Ch One</span>');
-    const canon = buildPrintHtml(SEGS, 'W', 'pali+pt', '', new Map(), 'x', 'abhidhamma');
+    const canon = buildPrintHtml(SEGS, 'W', 'pali+pt', '', new Map(), undefined, 'abhidhamma');
     expect(canon).toContain('<span class="line pali" lang="pi">Ch One</span>');
   });
 
   it('chapter-less documents have an empty TOC list (only the optional glossary link)', () => {
     const noCh: Segment[] = [{ id: 1, rend: 'bodytext', pali: 'x', pt: 'y' } as Segment];
     const html = buildPrintHtml(noCh, 'W', 'pali+pt', '', new Map());
-    expect(html).toContain('<h1>Índice Geral (Obras, Comentários, Capítulos e Subcapítulos)</h1>\n  \n</nav>');
+    expect(html).toContain('<h1>Índice Geral (Partes, Capítulos e Subcapítulos)</h1>\n  \n</nav>');
     const withG = buildPrintHtml(noCh, 'W', 'pali+pt', '<section id="g"></section>', new Map());
     expect(withG).toContain('\n  \n<ol><li><a class="toc-part-title" href="#glossary_title">Glossário Pāḷi</a></li></ol>\n</nav>');
   });
@@ -107,7 +109,7 @@ describe('buildPrintHtml', () => {
       { partKey: 'mula', partTitle: 'Mūla <1>', fileId: 'part_mula', href: 'part_mula.xhtml', chapters: s1.chapters, bodyHtml: s1.bodyHtml },
       { partKey: 'attha', partTitle: 'Aṭṭhakathā', fileId: 'part_attha', href: 'part_attha.xhtml', chapters: s2.chapters, bodyHtml: s2.bodyHtml },
     ];
-    const html = buildPrintHtml([], 'Title', 'pali+pt', '', new Map(), 'w', 'abhidhamma', parts);
+    const html = buildPrintHtml([], 'Title', 'pali+pt', '', new Map(), undefined, 'abhidhamma', parts);
     expect(html).toContain(
       '<ol>\n<li><a class="toc-part-title" href="#part_mula_top">Mūla &lt;1&gt;</a>\n<ol>\n<li><a class="toc-ch-link" href="#part_mula_ch1">Ch One — Cap Um</a>\n<ol>\n<li><a class="toc-sub-link toc-sub-label" href="#part_mula_sub1">Sub One — Sub Um</a></li>\n</ol>\n</li>\n</ol></li>\n<li><a class="toc-part-title" href="#part_attha_top">Aṭṭhakathā</a></li>\n</ol>'
     );
@@ -117,7 +119,7 @@ describe('buildPrintHtml', () => {
     expect(html.indexOf('part_mula_top">\n')).toBeLessThan(html.indexOf('id="part_attha_top"'));
     expect(html).toContain('only body');
     expect(html).not.toContain('glossary_title');
-    const withG = buildPrintHtml([], 'Title', 'pali+pt', '<section id="glossary_section"><h2 id="glossary_title"></h2></section>', new Map(), 'w', 'abhidhamma', parts);
+    const withG = buildPrintHtml([], 'Title', 'pali+pt', '<section id="glossary_section"><h2 id="glossary_title"></h2></section>', new Map(), undefined, 'abhidhamma', parts);
     expect(withG).toContain('<li><a class="toc-part-title" href="#part_attha_top">Aṭṭhakathā</a></li>\n<li><a class="toc-part-title" href="#glossary_title">Glossário Pāḷi</a></li>\n</ol>');
   });
 
@@ -145,8 +147,8 @@ describe('buildPrintHtml', () => {
   });
 });
 
-describe('document base URL (getBaseHref) as seen in the generated print HTML', () => {
-  const baseOf = (html: string) => html.match(/<base href="([^"]*)"/)![1];
+describe('document base URL (getBaseHref) as seen in the font links of the print HTML', () => {
+  const baseOf = (html: string) => html.match(/url\('([^']*)fonts\/GentiumBookPlus-Regular\.ttf'\)/)![1];
   it('http(s) locations use origin + directory of the pathname', () => {
     vi.stubGlobal('window', { location: { href: 'https://example.org/a/b/index.html', origin: 'https://example.org', pathname: '/a/b/index.html' } });
     const html = buildPrintHtml(SEGS, 'T', 'en', '', new Map());
@@ -178,7 +180,7 @@ describe('buildEpub (single work)', () => {
   const NOW = new Date('2026-03-04T05:06:07.890Z');
   const parseOpf = (xml: string) => parseXml(xml, 'application/xml');
 
-  function build(over: { segs?: Segment[]; title?: string; mode?: LangMode; glossary?: string; map?: Map<string, string>; reg?: Uint8Array; ita?: Uint8Array; work?: string; group?: string; parts?: PartExportSection[] } = {}) {
+  function build(over: { segs?: Segment[]; title?: string; mode?: LangMode; glossary?: string; map?: Map<string, string>; reg?: Uint8Array; ita?: Uint8Array; author?: string; group?: string; parts?: PartExportSection[] } = {}) {
     vi.useFakeTimers({ toFake: ['Date'] });
     vi.setSystemTime(NOW);
     return buildEpub(
@@ -189,7 +191,7 @@ describe('buildEpub (single work)', () => {
       over.map ?? new Map(),
       over.reg ?? new Uint8Array(),
       over.ita ?? new Uint8Array(),
-      over.work,
+      over.author,
       over.group,
       over.parts
     );
@@ -205,7 +207,7 @@ describe('buildEpub (single work)', () => {
   });
 
   it('content.opf: metadata (title escaped, creator, language, deterministic identifier and modified timestamp), manifest and spine', () => {
-    const z = zipMap(build({ work: 'the-buddhas-path', group: 'comentarios' }));
+    const z = zipMap(build({ author: 'Nina van Gorkom', group: 'comentarios' }));
     const doc = parseOpf(z['OEBPS/content.opf']!.text);
     expect(doc.querySelector('package')!.getAttribute('version')).toBe('3.0');
     expect(doc.getElementsByTagName('dc:title')[0]!.textContent).toBe('Work "T"');
@@ -325,7 +327,7 @@ describe('buildEpub (single work)', () => {
   });
 
   it('nav.xhtml: header (group title or default, title, author), analytical TOC with chapter tree, landmarks', () => {
-    const z = zipMap(build({ work: 'unknown', group: 'visuddhimagga', mode: 'pali+en+es' }));
+    const z = zipMap(build({ group: 'visuddhimagga', mode: 'pali+en+es' }));
     const nav = parseXml(z['OEBPS/nav.xhtml']!.text);
     expect(nav.documentElement.getAttribute('lang')).toBe('es');
     expect(nav.querySelector('.breadcrumb-line')!.textContent).toBe('Visuddhimagga (El Camino de la Purificación y Mahāṭīkā)');
@@ -436,17 +438,17 @@ const WORKS: Record<string, Segment[]> = {
 const MANIFEST: any = {
   groups: {
     zzz_custom: [{ id: 'zw', title: 'Z Work', parts: { mula: { label: 'Custom Label', count: 1, files: ['z.json'], toc: [] } } }],
-    comentarios: [{ id: 'tbp', title: 'The Buddhas Path', parts: { texto: { label: 'Texto', count: 1, files: ['t.json'], toc: [] } } }],
+    comentarios: [{ id: 'tbp', title: 'The Buddhas Path', author: 'Nina van Gorkom', parts: { texto: { label: 'Texto', count: 1, files: ['t.json'], toc: [] } } }],
     outros: [],
     abhidhamma: [
       {
         id: 'dhs',
         title: 'Dhammasaṅgaṇī',
         parts: {
-          zzextra: { label: 'Extra', count: 1, files: ['broken.json', 'throws.json'], toc: [] },
+          zzextra: { label: 'Extra', count: 1, files: [], toc: [] },
           attha: { label: 'Aṭṭhakathā', count: 1, files: ['a.json'], toc: [] },
-          aaa: { label: 'Alpha', count: 1, files: ['missing.json'], toc: [] },
-          mula: { label: 'Mūla', count: 3, files: ['m1.json', 'bad.json', 'm2.json'], toc: [] },
+          aaa: { label: 'Alpha', count: 1, files: [], toc: [] },
+          mula: { label: 'Mūla', count: 2, files: ['m1.json', 'm2.json'], toc: [] },
           ghost: undefined,
         },
       },
@@ -502,7 +504,7 @@ describe('buildFullCorpusEpub', () => {
     return { bytes, z: zipMap(bytes), progress, items: unzip(bytes) };
   }
 
-  it('file layout: canonical group order, canonical part order, unknown groups/parts after, failed chunks skipped, empty parts/works omitted', async () => {
+  it('file layout: canonical group order, canonical part order, unknown groups/parts after, empty parts/works omitted', async () => {
     const { items } = await run('pali+pt');
     expect(items.map((i) => i.name)).toEqual([
       'mimetype', 'META-INF/container.xml', 'OEBPS/content.opf', 'OEBPS/toc.ncx', 'OEBPS/nav.xhtml', 'OEBPS/style.css', 'OEBPS/glossary.xhtml',
@@ -556,7 +558,7 @@ describe('buildFullCorpusEpub', () => {
     expect(Array.from(page.querySelectorAll('a.back-to-toc')).map((a) => a.textContent)).toEqual(['↑ Ir para o Índice Geral da Coleção', '↑ Voltar ao Índice Geral da Coleção']);
     expect(Array.from(page.querySelectorAll('.local-toc a')).map((a) => a.getAttribute('href'))).toEqual(['#work_001_mula_ch1', '#work_001_mula_sub1']);
     const text = page.documentElement.textContent!;
-    expect(text).toContain('second chunk'); // chunk m2 appended; m1 and m2 present, 'bad.json' (404) skipped
+    expect(text).toContain('second chunk'); // chunk m2 appended
     expect(z['OEBPS/work_001_mula.xhtml']!.text.indexOf('kusala dhamma')).toBeLessThan(z['OEBPS/work_001_mula.xhtml']!.text.indexOf('second chunk'));
     // Pāli not forced in pali modes => not linked; but translation words that are glossary terms are linked to glossary.xhtml
     const withGlossaryLinks = await run('pt');
@@ -687,7 +689,7 @@ describe('buildFullCorpusEpub', () => {
   });
 
   it('a manifest group whose works yield no content does not appear in the output', async () => {
-    const { z } = await run('pali+pt', {}, { groups: { abhidhamma: [{ id: 'nothing', title: 'N', parts: { mula: { label: 'M', count: 0, files: ['missing.json'], toc: [] } } }] } });
+    const { z } = await run('pali+pt', {}, { groups: { abhidhamma: [{ id: 'nothing', title: 'N', parts: { mula: { label: 'M', count: 0, files: [], toc: [] } } }] } });
     const nav = parseXml(z['OEBPS/nav.xhtml']!.text);
     expect(Array.from(nav.querySelectorAll('a.toc-grp-label')).map((a) => a.getAttribute('href'))).toEqual(['glossary.xhtml', 'glossary.xhtml']); // short + full lists: glossary only
     expect(z['OEBPS/content.opf']!.text).not.toContain('work_001');
@@ -701,6 +703,43 @@ describe('buildFullCorpusEpub', () => {
     expect(z['OEBPS/work_001_attha.xhtml']!.text).not.toContain('local-toc');
     const ncx = z['OEBPS/toc.ncx']!.text;
     expect(ncx).toContain('<navPoint id="ncx_work_001_attha"');
+  });
+});
+
+describe('a text file that does not load', () => {
+  const manifest: any = {
+    groups: { abhidhamma: [{ id: 'dhs', title: 'Dhammasaṅgaṇī', parts: { mula: { label: 'Mūla', count: 2, files: ['m1.json', 'm2.json'], toc: [] } } }] },
+  };
+  /** m2.json answers with `failures` first, then loads. */
+  async function build(what: 'epub' | 'print', failures: Array<() => Response>) {
+    const { exp } = await freshExport();
+    const net = stubNetwork();
+    let requests = 0;
+    vi.stubGlobal('fetch', async (url: string) => {
+      if (!url.endsWith('m2.json')) return net(url);
+      requests++;
+      return (failures[requests - 1] ?? (() => jsonResponse(WORKS['dhs/m2.json'])))();
+    });
+    const run = what === 'epub'
+      ? exp.buildFullCorpusEpub(manifest, 'en', () => {}).then((b) => zipMap(b)['OEBPS/work_001_mula.xhtml']!.text)
+      : exp.buildFullCorpusPrintHtml(manifest, 'en', () => {}, {});
+    return run.then((text) => ({ text, requests, error: undefined }), (error) => ({ text: '', requests, error }));
+  }
+  const http500 = () => new Response('x', { status: 500 });
+  const offline = () => { throw new TypeError('Failed to fetch'); };
+  const cutOff = () => new Response('[{"id": 4, "pa');
+
+  it.each(['epub', 'print'] as const)('%s: is asked for again, and the book is complete once it arrives', async (what) => {
+    const { text, requests } = await build(what, [http500, offline]);
+    expect(requests).toBe(3);
+    expect(text).toContain('second');
+  });
+
+  it.each(['epub', 'print'] as const)('%s: after three attempts the export stops and names the place, instead of leaving a gap', async (what) => {
+    const { error, requests } = await build(what, [http500, offline, cutOff]);
+    expect(requests).toBe(3);
+    expect(error).toMatchObject({ place: 'Dhammasaṅgaṇī — Mūla (Root Text)', message: expect.stringContaining('Could not load') });
+    expect(error.cause).toBeInstanceOf(SyntaxError);
   });
 });
 
@@ -723,11 +762,11 @@ describe('buildFullCorpusPrintHtml', () => {
     expect(doc.querySelector('.print-cover .subtitle')!.textContent).toBe('Textos Canônicos (Mūla), Comentários (Aṭṭhakathā), Subcomentários (Ṭīkā & Anuṭīkā), Tratados e Visuddhimagga');
     expect(doc.querySelector('.print-cover .author')!.textContent).toBe('Tipiṭaka Chaṭṭha Saṅgāyana · Buddhaghosa · Dhammapāla · Anuruddha · Buddhadatta');
     expect(doc.querySelector('nav.print-toc h1')!.textContent).toBe('Índice Geral — Tratados, Obras, Comentários, Capítulos e Subcapítulos');
-    expect(html).toContain('<base href="http://localhost:3000/"/>');
+    expect(html).not.toContain('<base '); // it would send the links of the contents list to the site
     expect(html).toContain('setTimeout(function() { window.print(); }, 500);');
   });
 
-  it('body: group banners in canonical order, work banners with sequential ids, part sections in canonical part order, failed chunks skipped', async () => {
+  it('body: group banners in canonical order, work banners with sequential ids, part sections in canonical part order', async () => {
     const { doc } = await run('pali+pt');
     const banners = Array.from(doc.querySelectorAll('main > div.group-banner, main > div.work-banner, main > section.part-section')).map((n) => n.id);
     expect(banners).toEqual([

@@ -107,6 +107,36 @@ describe("Abhi-Avatāra UI wiring", () => {
     await ui.loadAll();
     vi.stubGlobal("URL", Object.assign(URL, { createObjectURL: () => { throw new Error("blocked"); }, revokeObjectURL: () => undefined }));
     expect(() => mount.querySelector<HTMLButtonElement>('[data-action="export-json"]')!.click()).not.toThrow();
+    expect(mount.querySelector(".av-toast")!.textContent).toContain("Não foi possível salvar o arquivo de backup");
+  });
+
+  it("carries the Anki reviews in the backup: merged by default, replaced on request, untouched by older files", async () => {
+    const key = "abhidhammavatara.anki.v1";
+    const card = (id: string, lastReviewAt: number) => ({ id, phase: "review", step: 0, intervalDays: 3, lapsedIntervalDays: 0, easeFactor: 2.5, reps: 1, lapses: 0, dueAt: 1, lastReviewAt });
+    const deck = (cards: ReturnType<typeof card>[]) => JSON.stringify({ version: 1, config: {}, cards: Object.fromEntries(cards.map((c) => [c.id, c])), newDay: "2026-01-01", newToday: 0 });
+    const reviews = () => Object.fromEntries(Object.entries(JSON.parse(localStorage.getItem(key)!).cards as Record<string, { lastReviewAt: number }>).map(([id, c]) => [id, c.lastReviewAt]));
+    const open = async () => {
+      const ui = new AbhidhammavataraUI(mount, "pt", { loader: new AvataraDatasetLoader(async () => ({ ok: true, dataset: dataset() })), store: new AvataraProgressStore(storage) });
+      await ui.loadAll();
+      return ui;
+    };
+    localStorage.setItem(key, deck([card("v1", 10), card("v2", 10)]));
+    const file = (await open()).exportBackupString();
+
+    localStorage.setItem(key, deck([card("v1", 50), card("v3", 5)]));
+    const ui = await open();
+    const old = JSON.parse(file) as Record<string, unknown>;
+    delete old.anki;
+    expect(await ui.handleImportJsonText(JSON.stringify(old))).toBe(true);
+    expect(reviews()).toEqual({ v1: 50, v3: 5 });
+    expect(await ui.handleImportJsonText(file)).toBe(true);
+    expect(reviews()).toEqual({ v1: 50, v2: 10, v3: 5 });
+    const select = mount.querySelector<HTMLSelectElement>("[data-import-strategy]")!;
+    select.value = "replace";
+    select.dispatchEvent(new Event("change"));
+    expect(await ui.handleImportJsonText(file)).toBe(true);
+    expect(reviews()).toEqual({ v1: 10, v2: 10 });
+    localStorage.removeItem(key);
   });
 
   it("uses the chosen import strategy and opens the file picker", async () => {

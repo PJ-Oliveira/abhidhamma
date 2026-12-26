@@ -108,8 +108,8 @@ Default settings: `{ translationLang: "en", uiLang: "en", fontSize: 17, showPali
 |---|---|---|
 | `data/manifest.json` | App init (fatal if fails) | `AppState.manifest` |
 | `data/works/{id}/{file}` | On `selectWork()` | `Map<string, Segment[]>` in `reader.ts` |
-| `data/search/manifest.json` | On search panel init | module-level `shardManifest` |
-| `data/search/shard_{ch}.json` | On first query with that char | `Map<string, SearchShard>` in `search.ts` |
+| `data/search/index.json` | On the first query | `files` map in `search.ts` |
+| `data/search/tokens_{letter}.json`, `segments_{n}.json` | When a query needs them | `files` map in `search.ts` |
 | `data/dictionary/pali_core.json` | On first dict input | `coreData[]` in `dictionary.ts` |
 | `data/dictionary/common_pali.json` | Same load promise | `dictData[]` in `dictionary.ts` |
 

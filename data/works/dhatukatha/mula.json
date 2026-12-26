@@ -14,8 +14,8 @@
     "paranum": null,
     "pali": "Abhidhammapiṭake",
     "en": "In the Abhidhamma Piṭaka",
-    "pt": "No Abhidhamma Pitaka",
-    "es": "En el Abhidhamma Pitaka."
+    "pt": "No Abhidhamma Piṭaka",
+    "es": "En el Abhidhamma Piṭaka."
   },
   {
     "id": 3,
@@ -23,7 +23,7 @@
     "paranum": null,
     "pali": "Dhātukathāpāḷi",
     "en": "The Discourse on Elements",
-    "pt": "Dhatukatha Pali",
+    "pt": "Dhātukathā Pali",
     "es": "Texto Pali de Dhātukathā (Discurso sobre los Elementos)."
   },
   {
@@ -69,7 +69,7 @@
     "pali": "(1) Pañcakkhandhā (2) dvādasāyatanāni (3) aṭṭhārasa dhātuyo (4) cattāri saccāni (5) bāvīsatindriyāni (6) paṭiccasamuppādo (7) cattāro satipaṭṭhānā (8)cattāro sammappadhānā (9) cattāro iddhipādā (10) cattāri jhānāni (11) catasso appamaññāyo (12) pañcindriyāni (13) pañca balāni (14) satta bojjhaṅgā (15)ariyo aṭṭhaṅgiko maggo (16) phasso vedanā saññā cetanā cittaṃ adhimokkho manasikāro.",
     "en": "2. (1) The five aggregates, (2) the twelve sense bases, (3) the eighteen elements, (4) the four truths, (5) the twenty-two faculties, (6) dependent origination, (7) the four foundations of mindfulness, (8) the four right exertions, (9) the four bases of spiritual power, (10) the four jhānas, (11) the four immeasurables, (12) the five faculties, (13) the five powers, (14) the seven factors of enlightenment, (15) the Noble Eight-factored Path, (16) contact, feeling, perception, volition, consciousness, decision, attention.",
     "pt": "2. (1) Cinco agregados (2) doze bases (3) dezoito elementos (4) quatro verdades (5) vinte e duas faculdades (6) originação dependente (7) quatro estabelecimentos da sati (8) quatro esforços corretos (9) quatro bases do poder espiritual (10) quatro jhānas (11) quatro incomensuráveis (12) cinco faculdades (13) cinco poderes (14) sete fatores da iluminação (15) o nobre caminho óctuplo (16) contato, vedanā, saññā, volição, citta, determinação, atenção.",
-    "es": "2. (1)  Los cinco agregados, las doce bases, los dieciocho elementos, las cuatro verdades, las veintidós facultades, la originación dependiente, los cuatro fundamentos de la atención, los cuatro esfuerzos correctos, las cuatro bases del poder, los cuatro jhanas, los cuatro inconmensurables, las cinco facultades, los cinco poderes, los siete factores de iluminación, el noble camino óctuple, el contacto, la vedanā, la saññā, la volición, el citta, la determinación, la atención."
+    "es": "2. (1)  Los cinco agregados, las doce bases, los dieciocho elementos, las cuatro verdades, las veintidós facultades, la originación dependiente, los cuatro fundamentos de la atención, los cuatro esfuerzos correctos, las cuatro bases del poder, los cuatro jhānas, los cuatro inconmensurables, las cinco facultades, los cinco poderes, los siete factores de iluminación, el noble camino óctuple, el contacto, la vedanā, la saññā, la volición, el citta, la determinación, la atención."
   },
   {
     "id": 9,
@@ -122,7 +122,7 @@
     "paranum": "5",
     "pali": "Sabbāpi dhammasaṅgaṇī dhātukathāya mātikāti.",
     "en": "5. The entire mātikā of the Dhammasaṅgaṇī is the mātikā for the Dhātukathā.",
-    "pt": "5. Toda a matriz do Dhammasangani é também a matriz para o Dhatukatha.",
+    "pt": "5. Toda a matriz do Dhammasaṅgaṇī é também a matriz para o Dhātukathā.",
     "es": "5.  Toda la matriz del Dhammasaṅgaṇī es también la matriz de la Dhātukathā."
   },
   {
@@ -2046,7 +2046,7 @@
     "pali": "Jātiyā ye dhammā… jarāya ye dhammā… maraṇena ye dhammā… jhānena ye dhammā khandhasaṅgahena asaṅgahitā āyatanasaṅgahena saṅgahitā dhātusaṅgahena saṅgahitā…pe… te dhammā asaṅkhataṃ khandhato ṭhapetvā dvīhi khandhehi ekenāyatanena ekāya dhātuyā saṅgahitā.",
     "en": "183. With respect to birth, which phenomena… with respect to aging, which phenomena… with respect to death, which phenomena… with respect to jhāna, which phenomena are not included by the aggregate classification, but are included by the base classification and by the element classification… Those phenomena, setting aside the unconditioned from the aggregate-counting, are included by two aggregates, by one base, and by one element.",
     "pt": "183. Aqueles dhammas que, pelo nascimento... pela velhice... pela morte... por jhāna, não são incluídos na classificação de agregados, mas são incluídos na classificação de bases e incluídos na classificação de elementos... [pe]... excluindo o incondicionado da classificação de agregados, esses dhammas são incluídos por dois agregados, uma base e um elemento.",
-    "es": "183.  Aquellos estados que, respecto al nacimiento... a la vejez... a la muerte... al jhana, no están incluidos en términos de clasificación de agregados, pero están incluidos en términos de clasificación de bases y de elementos... esos estados, excluyendo lo incondicionado de los agregados, están incluidos en dos agregados, una base y un elemento."
+    "es": "183.  Aquellos estados que, respecto al nacimiento... a la vejez... a la muerte... al jhāna, no están incluidos en términos de clasificación de agregados, pero están incluidos en términos de clasificación de bases y de elementos... esos estados, excluyendo lo incondicionado de los agregados, están incluidos en dos agregados, una base y un elemento."
   },
   {
     "id": 227,
@@ -2385,7 +2385,7 @@
     "pali": "Sokena ye dhammā… dukkhena ye dhammā… domanassena ye dhammā… upāyāsena ye dhammā… satipaṭṭhānena ye dhammā… sammappadhānena ye dhammā… jhānena ye dhammā… appamaññāya ye dhammā… pañcahi indriyehi ye dhammā… pañcahi balehi ye dhammā… sattahi bojjhaṅgehi ye dhammā… ariyena aṭṭhaṅgikena maggena ye dhammā… phassena ye dhammā… vedanāya ye dhammā… saññāya ye dhammā… cetanāya ye dhammā… adhimokkhena ye dhammā … manasikārena ye dhammā khandhasaṅgahena asaṅgahitā āyatanasaṅgahena asaṅgahitā dhātusaṅgahena asaṅgahitā, tehi dhammehi ye dhammā…pe… te dhammā dvīhi khandhehi ekādasahāyatanehi sattarasahi dhātūhi asaṅgahitā.",
     "en": "208. By sorrow, which phenomena... by suffering, which phenomena... by displeasure, which phenomena... by despair, which phenomena... by the foundations of mindfulness, which phenomena... by the right efforts, which phenomena... by jhāna, which phenomena... by the immeasurables, which phenomena... by the five faculties, which phenomena... by the five powers, which phenomena... by the seven factors of enlightenment, which phenomena... by the Noble Eightfold Path, which phenomena... by contact, which phenomena... by feeling, which phenomena... by perception, which phenomena... by volition, which phenomena... by resolve, which phenomena... by attention, which phenomena are not included by the aggregate-classification, not included by the base-classification, and not included by the element-classification; by those phenomena, which phenomena... (etc.)... those phenomena are not included by two aggregates, eleven bases, and seventeen elements.",
     "pt": "208. Pelo pesar, aqueles estados... pela dor, aqueles estados... pelo descontentamento, aqueles estados... pelo desespero, aqueles estados... pelos fundamentos da sati, aqueles estados... pelos esforços corretos, aqueles estados... pelo jhāna meditativo, aqueles estados... pelos imensuráveis, aqueles estados... pelas cinco faculdades, aqueles estados... pelos cinco poderes, aqueles estados... pelos sete fatores da iluminação, aqueles estados... pelo nobre caminho óctuplo, aqueles estados... pelo contato, aqueles estados... pela vedanā, aqueles estados... pela saññā, aqueles estados... pela volição, aqueles estados... pela decisão, aqueles estados... pela atenção, aqueles estados que não estão incluídos na classificação de agregados, não estão incluídos na classificação de bases, não estão incluídos na classificação de elementos; por esses estados, aqueles estados... [pe]... esses estados não estão incluídos em dois agregados, em onze bases e em dezessete elementos.",
-    "es": "208.  Aquellos dhammas que, mediante la pena, el dukkha, el pesar, la desesperación, los fundamentos de la atención, los esfuerzos correctos, el jhana, las infinitudes, las cinco facultades, los cinco poderes, los siete factores de iluminación, el noble camino óctuple, el contacto, la vedanā, la saññā, la volición, la decisión o la atención, no están incluidos en la clasificación por agregados, bases o elementos; con respecto a aquellos dhammas, otros dhammas no están incluidos en la clasificación por dos agregados, once bases y diecisiete elementos."
+    "es": "208.  Aquellos dhammas que, mediante la pena, el dukkha, el pesar, la desesperación, los fundamentos de la atención, los esfuerzos correctos, el jhāna, las infinitudes, las cinco facultades, los cinco poderes, los siete factores de iluminación, el noble camino óctuple, el contacto, la vedanā, la saññā, la volición, la decisión o la atención, no están incluidos en la clasificación por agregados, bases o elementos; con respecto a aquellos dhammas, otros dhammas no están incluidos en la clasificación por dos agregados, once bases y diecisiete elementos."
   },
   {
     "id": 264,
@@ -2877,7 +2877,7 @@
     "pali": "Jhānaṃ dvīhi khandhehi ekenāyatanena ekāya dhātuyā sampayuttaṃ; ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttaṃ. Katihi vippayuttaṃ? Ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttaṃ; ekenāyatanena ekāya dhātuyā kehici vippayuttaṃ.",
     "en": "251. Jhāna is associated with two aggregates, one base, and one element; and with some aspects of one aggregate, one base, and one element. With how many is it dissociated? It is dissociated from one aggregate, ten bases, and sixteen elements; and from some aspects of one base and one element.",
     "pt": "251. O jhāna meditativo está associado a dois agregados, a uma base e a um elemento; está associada a um agregado, a uma base, a um elemento e a alguns [dhammas]. Está dissociada de quantos? Está dissociada de um agregado, de dez bases e de dezesseis elementos; está dissociada de uma base, de um elemento e de alguns [dhammas].",
-    "es": "251.  El jhana está asociado con dos agregados, una base y un elemento; y con un agregado, una base y un elemento respecto a algunos [realidades] está asociado. ¿De cuántos está disociado? Está disociado de un agregado, diez bases y dieciséis elementos; y está disociado de una base y un elemento respecto a algunos [realidades]."
+    "es": "251.  El jhāna está asociado con dos agregados, una base y un elemento; y con un agregado, una base y un elemento respecto a algunos [realidades] está asociado. ¿De cuántos está disociado? Está disociado de un agregado, diez bases y dieciséis elementos; y está disociado de una base y un elemento respecto a algunos [realidades]."
   },
   {
     "id": 318,
@@ -3381,7 +3381,7 @@
     "pali": "Rūpāvacarā dhammā… arūpāvacarā dhammā… niyyānikā dhammā… niyatā dhammā… saraṇā dhammā katihi khandhehi katihāyatanehi katihi dhātūhi sampayuttāti? Natthi. Katihi vippayuttā? Ekena khandhena dasahāyatanehi soḷasahi dhātūhi vippayuttā; ekenāyatanena ekāya dhātuyā kehici vippayuttā.",
     "en": "305. Phenomena of the form sphere... phenomena of the formless sphere... phenomena leading to liberation... determinate phenomena... phenomena with taints—with how many aggregates, bases, and elements are they associated? With none. With how many are they dissociated? They are dissociated from one aggregate, ten bases, and sixteen elements; and are partially dissociated from one base and one element.",
     "pt": "305. Os dhammas da esfera da forma sutil... os dhammas da esfera imaterial... os dhammas emancipadores... os dhammas de destino fixo... os dhammas associados às máculas, com quantos agregados, com quantas bases, com quantos elementos são associados? Não são associados. De quantos são dissociados? São dissociados de um agregado, de dez bases e de dezesseis elementos; e são dissociados de uma base, de um elemento e de alguns [dhammas].",
-    "es": "305.  ¿Con cuántos agregados, con cuántas bases y con cuántos elementos están asociados los estados de la esfera de la materia fina, los estados de la esfera inmaterial, los estados que conducen a la liberación, los estados de destino fijo y los estados con aflicciones? No hay asociación. ¿De cuántos están disociados? Están disociados de un agregado (el de la materia), de diez bases (las bases groseras) y de dieciséis elementos (los diez elementos groseros y los seis elementos de la conciencia, exceptuando el elemento de la conciencia de la mente); están disociados de una base (la base de los dhammas), de un elemento (el elemento de los dhammas) y de algunos estados (la materia sutil y el Nibbana incluidos en ellos)."
+    "es": "305.  ¿Con cuántos agregados, con cuántas bases y con cuántos elementos están asociados los estados de la esfera de la materia fina, los estados de la esfera inmaterial, los estados que conducen a la liberación, los estados de destino fijo y los estados con aflicciones? No hay asociación. ¿De cuántos están disociados? Están disociados de un agregado (el de la materia), de diez bases (las bases groseras) y de dieciséis elementos (los diez elementos groseros y los seis elementos de la conciencia, exceptuando el elemento de la conciencia de la mente); están disociados de una base (la base de los dhammas), de un elemento (el elemento de los dhammas) y de algunos estados (la materia sutil y el Nibbāna incluidos en ellos)."
   },
   {
     "id": 374,
@@ -3786,7 +3786,7 @@
     "pali": "Jhānena ye dhammā sampayuttā, tehi dhammehi ye dhammā sampayuttā… te dhammā dvīhi khandhehi ekenāyatanena ekāya dhātuyā sampayuttā; ekena khandhena ekenāyatanena ekāya dhātuyā kehici sampayuttā.",
     "en": "333. Those phenomena that are associated with jhāna, and those phenomena that are associated with those phenomena… those phenomena are associated with two aggregates, one base, and one element; and are associated in some respects with one aggregate, one base, and one element.",
     "pt": "333. Aqueles dhammas que estão associados ao jhāna meditativo, os dhammas que estão associados a esses dhammas... esses dhammas estão associados a dois agregados, a um meio e a um elemento; e estão associados a alguns aspectos de um agregado, de um meio e de um elemento.",
-    "es": "333.  Los estados que están asociados con el jhana; ¿con cuántos...?... Aquellos estados están asociados con dos agregados, con una base y con un elemento; están asociados con algunos [realidades de] un agregado, una base y un elemento."
+    "es": "333.  Los estados que están asociados con el jhāna; ¿con cuántos...?... Aquellos estados están asociados con dos agregados, con una base y con un elemento; están asociados con algunos [realidades de] un agregado, una base y un elemento."
   },
   {
     "id": 419,
@@ -4836,7 +4836,7 @@
     "pali": "Jhānena ye dhammā sampayuttā… te dhammā tīhi khandhehi dvīhāyatanehi dvīhi dhātūhi saṅgahitā. Katihi asaṅgahitā? Dvīhi khandhehi dasahāyatanehi soḷasahi dhātūhi asaṅgahitā.",
     "en": "431. Those phenomena associated with jhāna... these phenomena are included by three aggregates, two bases, and two elements. By how many are they not included? They are not included by two aggregates, ten bases, and sixteen elements.",
     "pt": "431. Os dhammas que estão associados ao jhāna... esses dhammas estão classificados em três agregados, duas bases e dois elementos. De quantos não estão classificados? Não estão classificados em dois agregados, dez bases e dezesseis elementos.",
-    "es": "431.  Aquellos estados que están asociados con el Jhana... esos estados están incluidos en tres agregados, en dos bases y en dos elementos. ¿En cuántos están excluidos? Están excluidos de dos agregados, de diez bases y de dieciséis elementos."
+    "es": "431.  Aquellos estados que están asociados con el Jhāna... esos estados están incluidos en tres agregados, en dos bases y en dos elementos. ¿En cuántos están excluidos? Están excluidos de dos agregados, de diez bases y de dieciséis elementos."
   },
   {
     "id": 535,

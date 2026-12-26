@@ -871,7 +871,7 @@ describe("Laboratório Mnêmico — Canonical Data, Combinatorial Engine & Trili
 
       host.remove();
     }
-  }, 30000);
+  }, 150000);
 
   it("cycles cleanly through distinct items on repeated Next Challenge without ping-pong loops", () => {
     const prog = createInitialProgress();

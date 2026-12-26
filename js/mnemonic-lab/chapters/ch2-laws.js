@@ -5,7 +5,7 @@ export const CHAPTER_2_LAWS_ITEMS = [
         submatrix: "cetasika_laws",
         asRef: "AS II.1",
         code: "Cet-L01",
-        pali: "Ekuppāda (1.ª Marca de Sampayoga)",
+        pali: "Ekuppāda (Sampayogalakkhaṇa #1)",
         name: {
             pt: "Marca 1 · Surgimento Simultâneo (Ekuppāda)",
             en: "Mark 1 · Simultaneous Arising (Ekuppāda)",
@@ -26,7 +26,7 @@ export const CHAPTER_2_LAWS_ITEMS = [
         submatrix: "cetasika_laws",
         asRef: "AS II.1",
         code: "Cet-L02",
-        pali: "Ekanirodha (2.ª Marca de Sampayoga)",
+        pali: "Ekanirodha (Sampayogalakkhaṇa #2)",
         name: {
             pt: "Marca 2 · Cessação Simultânea (Ekanirodha)",
             en: "Mark 2 · Simultaneous Cessation (Ekanirodha)",
@@ -35,7 +35,7 @@ export const CHAPTER_2_LAWS_ITEMS = [
         formulaNote: {
             pt: "AS II.1: Todo Cetasika cessa no exato submomento bhaṅga junto com seu Citta (nenhum cetasika sobrevive após o citta).",
             en: "AS II.1: Every Cetasika ceases at the exact bhaṅga sub-moment together with its Citta.",
-            es: "AS II.1: Todo Cetasika cesa en el submomento bhaṅga exacto junto con su Citta.",
+            es: "AS II.1: Todo Cetasika cesa en el submomento bhaṅga exacto junto con su Citta (ningún cetasika sobrevive al citta).",
         },
         primaryGroup: "cetasika_laws",
         secondaryGroup: "sampayoga_marks4",
@@ -47,7 +47,7 @@ export const CHAPTER_2_LAWS_ITEMS = [
         submatrix: "cetasika_laws",
         asRef: "AS II.1",
         code: "Cet-L03",
-        pali: "Ekālambaṇa (3.ª Marca de Sampayoga)",
+        pali: "Ekālambaṇa (Sampayogalakkhaṇa #3)",
         name: {
             pt: "Marca 3 · Mesmo Objeto (Ekālambaṇa)",
             en: "Mark 3 · Same Object (Ekālambaṇa)",
@@ -68,7 +68,7 @@ export const CHAPTER_2_LAWS_ITEMS = [
         submatrix: "cetasika_laws",
         asRef: "AS II.1",
         code: "Cet-L04",
-        pali: "Ekavatthuka (4.ª Marca de Sampayoga)",
+        pali: "Ekavatthuka (Sampayogalakkhaṇa #4)",
         name: {
             pt: "Marca 4 · Mesma Base Física (Ekavatthuka)",
             en: "Mark 4 · Same Physical Base (Ekavatthuka)",
@@ -89,7 +89,7 @@ export const CHAPTER_2_LAWS_ITEMS = [
         submatrix: "cetasika_laws",
         asRef: "AS II.13, 19",
         code: "Cet-L05",
-        pali: "Vitakka-vajjita (66 Excluídas · 55 Presente)",
+        pali: "Vitakka-vajjita (66 Vajjita · 55 Sahita)",
         name: {
             pt: "Exclusão 1 · Vitakka (Exclui 66 → 55 Cittas)",
             en: "Exclusion 1 · Vitakka (Excludes 66 → 55 Cittas)",
@@ -98,7 +98,7 @@ export const CHAPTER_2_LAWS_ITEMS = [
         formulaNote: {
             pt: "AS II.19 (Chasaṭṭhi): 121 − 66 (10 sentidos + 56 Jhānas 2.º–5.º) = 55 Cittas (44 Kāma + 11 do 1.º Jhāna).",
             en: "AS II.19 (Chasaṭṭhi): 121 − 66 (10 sense-cittas + 56 2nd–5th Jhānas) = 55 Cittas (44 Kāma + 11 1st-Jhāna).",
-            es: "AS II.19 (Chasaṭṭhi): 121 − 66 (10 sentidos + 56 Jhānas 2.º–5.º) = 55 Cittas.",
+            es: "AS II.19 (Chasaṭṭhi): 121 − 66 (10 sentidos + 56 Jhānas 2.º–5.º) = 55 Cittas (44 Kāma + 11 del 1.er Jhāna).",
         },
         primaryGroup: "cetasika_laws",
         secondaryGroup: "pakinnaka_excl6",
@@ -110,7 +110,7 @@ export const CHAPTER_2_LAWS_ITEMS = [
         submatrix: "cetasika_laws",
         asRef: "AS II.14, 19",
         code: "Cet-L06",
-        pali: "Vicāra-vajjita (55 Excluídas · 66 [58] Presente)",
+        pali: "Vicāra-vajjita (55 Vajjita · 66 [58] Sahita)",
         name: {
             pt: "Exclusão 2 · Vicāra (Exclui 55 → 66 [58] Cittas)",
             en: "Exclusion 2 · Vicāra (Excludes 55 → 66 [58] Cittas)",
@@ -131,7 +131,7 @@ export const CHAPTER_2_LAWS_ITEMS = [
         submatrix: "cetasika_laws",
         asRef: "AS II.15, 19",
         code: "Cet-L07",
-        pali: "Adhimokkha-vajjita (11 Excluídas · 110 [78] Presente)",
+        pali: "Adhimokkha-vajjita (11 Vajjita · 110 [78] Sahita)",
         name: {
             pt: "Exclusão 3 · Adhimokkha (Exclui 11 → 110 [78] Cittas)",
             en: "Exclusion 3 · Adhimokkha (Excludes 11 → 110 [78] Cittas)",
@@ -152,7 +152,7 @@ export const CHAPTER_2_LAWS_ITEMS = [
         submatrix: "cetasika_laws",
         asRef: "AS II.16, 19",
         code: "Cet-L08",
-        pali: "Vīriya-vajjita (16 Excluídas · 105 [73] Presente)",
+        pali: "Vīriya-vajjita (16 Vajjita · 105 [73] Sahita)",
         name: {
             pt: "Exclusão 4 · Vīriya (Exclui 16 → 105 [73] Cittas)",
             en: "Exclusion 4 · Vīriya (Excludes 16 → 105 [73] Cittas)",
@@ -161,7 +161,7 @@ export const CHAPTER_2_LAWS_ITEMS = [
         formulaNote: {
             pt: "AS II.19 (Soḷasa): Exclui 16 Avīriya (15 Ahetuka-vipāka + Pañcadvārāvajjana #28) → 105 em 121 [73 em 89].",
             en: "AS II.19 (Soḷasa): Excludes 16 energy-free (15 Ahetuka-vipāka + 5-door adverting #28) → 105 of 121 [73 of 89].",
-            es: "AS II.19 (Soḷasa): Excluye 16 Avīriya (15 Ahetuka-vipāka + #28) → 105 de 121 [73 de 89].",
+            es: "AS II.19 (Soḷasa): Excluye 16 Avīriya (15 Ahetuka-vipāka + Pañcadvārāvajjana #28) → 105 de 121 [73 de 89].",
         },
         primaryGroup: "cetasika_laws",
         secondaryGroup: "pakinnaka_excl6",
@@ -173,7 +173,7 @@ export const CHAPTER_2_LAWS_ITEMS = [
         submatrix: "cetasika_laws",
         asRef: "AS II.17, 19",
         code: "Cet-L09",
-        pali: "Pīti-vajjita (70 Excluídas · 51 [35] Presente)",
+        pali: "Pīti-vajjita (70 Vajjita · 51 [35] Sahita)",
         name: {
             pt: "Exclusão 5 · Pīti (Exclui 70 → 51 [35] Cittas)",
             en: "Exclusion 5 · Pīti (Excludes 70 → 51 [35] Cittas)",
@@ -194,7 +194,7 @@ export const CHAPTER_2_LAWS_ITEMS = [
         submatrix: "cetasika_laws",
         asRef: "AS II.18–19",
         code: "Cet-L10",
-        pali: "Chanda-vajjita (20 Excluídas · 101 [69] Presente)",
+        pali: "Chanda-vajjita (20 Vajjita · 101 [69] Sahita)",
         name: {
             pt: "Exclusão 6 · Chanda (Exclui 20 → 101 [69] Cittas)",
             en: "Exclusion 6 · Chanda (Excludes 20 → 101 [69] Cittas)",
@@ -224,7 +224,7 @@ export const CHAPTER_2_LAWS_ITEMS = [
         formulaNote: {
             pt: "AS II.33–34: 9 ocasionais separados (Issā, Macchariya, Kukkucca, 3 Viratis, 2 Appamaññās, Māna) + 2 juntos (Thīna-Middha) = 11; 41 fixos.",
             en: "AS II.33–34: 9 separate occasionals (Envy, Stinginess, Remorse, 3 Viratis, 2 Appamaññās, Conceit) + 2 together (Sloth-Torpor) = 11; 41 fixed.",
-            es: "AS II.33–34: 9 ocasionales separados + 2 juntos (Thīna-Middha) = 11 Aniyata; 41 Niyata fijos.",
+            es: "AS II.33–34: 9 ocasionales separados (Issā, Macchariya, Kukkucca, 3 Viratis, 2 Appamaññās, Māna) + 2 juntos (Thīna-Middha) = 11 Aniyata; 41 Niyata fijos.",
         },
         primaryGroup: "cetasika_laws",
         secondaryGroup: "regularity_laws",
@@ -236,7 +236,7 @@ export const CHAPTER_2_LAWS_ITEMS = [
         submatrix: "cetasika_laws",
         asRef: "AS II.42, 52",
         code: "Cet-L12",
-        pali: "Sabbākusalayogino (14) & Lei Diferencial de Saṅgaha (AS II.42, 52)",
+        pali: "Sabbākusalayogino (14) & Saṅgaha-bheda (AS II.42, 52)",
         name: {
             pt: "Lei dos 14 Cetasikas Akusala & Fatores Diferenciais",
             en: "14 All-Unwholesome Associates & Differential Factors Law",
@@ -245,7 +245,7 @@ export const CHAPTER_2_LAWS_ITEMS = [
         formulaNote: {
             pt: "AS II.52: Em todas as 12 Akusalas surgem 14 comuns (10 Aññasamānā excl. Pīti/Chanda/Adhimokkha-em-#11 + 4 Mohacatukka; em #11+#12 = 15).",
             en: "AS II.52: 14 common factors span all 12 Akusalas (10 Aññasamānā + 4 Mohacatukka); AS II.42 defines Virati/Appamaññā/Paññā/Pīti as Kāma differentiators.",
-            es: "AS II.52: 14 factores comunes surgen en los 12 Cittas Akusala; AS II.42 define los factores diferenciales de Kāmasobhana.",
+            es: "AS II.52: En los 12 Akusala surgen 14 comunes (10 Aññasamānā sin Pīti/Chanda/Adhimokkha-en-#11 + 4 Mohacatukka; en #11+#12 = 15).",
         },
         primaryGroup: "cetasika_laws",
         secondaryGroup: "regularity_laws",

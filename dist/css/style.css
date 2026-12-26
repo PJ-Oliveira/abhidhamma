@@ -46,6 +46,8 @@ html, body {
 #app {
   display: grid;
   grid-template-columns: var(--rail-w) var(--panel-w) 8px 1fr;
+  /* Without a bounded row a long text stretches the whole app and pushes the pager off the screen. */
+  grid-template-rows: minmax(0, 1fr);
   height: 100vh;
   height: 100dvh;
 }
@@ -223,6 +225,7 @@ html, body {
 }
 .side-item:hover { border-color: var(--accent); }
 .side-item .meta { color: var(--text-muted); font-size: 11px; overflow-wrap: anywhere; word-break: break-word; }
+.side-count { margin: 0 0 6px; color: var(--text-muted); font-size: 12px; }
 .side-item .snippet { margin-top: 3px; color: var(--text); overflow-wrap: anywhere; word-break: break-word; }
 .side-item mark { background: var(--accent-soft); color: var(--accent); padding: 0 2px; }
 .side-empty { color: var(--text-muted); font-size: 13px; font-style: italic; }
@@ -236,6 +239,7 @@ html, body {
   border-bottom: 1px solid var(--border);
   font-size: 14px;
 }
+.setting-row input[type="checkbox"] { width: 20px; height: 20px; flex: none; accent-color: var(--accent); }
 .setting-row select {
   background: var(--bg-content);
   color: var(--text);
@@ -513,7 +517,7 @@ sup.var-note { color: var(--accent); cursor: help; font-size: .7em; }
 }
 .note-tooltip.hidden { display: none; }
 
-.loading { color: var(--text-muted); font-style: italic; padding: 20px 0; text-align: center; }
+.loading, .message { color: var(--text-muted); font-style: italic; padding: 20px 0; text-align: center; }
 
 .welcome { max-width: min(560px, 90vw); margin: var(--pad-lg) auto; text-align: center; color: var(--text-muted); }
 .welcome-logo {
@@ -1713,7 +1717,7 @@ details[open] > summary::before { transform: rotate(90deg); }
   display: block;
   white-space: nowrap;
   padding: 5px 11px;
-  background: #ff5e5b;
+  background: #c43a37; /* 5.3:1 against white */
   color: #ffffff;
   border-radius: 15px;
   font-weight: 700;
@@ -6897,6 +6901,10 @@ progress.mnem-progress-bar::-moz-progress-bar {
 .av-vq-w.is-tolerant { background: #fff4cf; }
 .av-vq-w.is-wrong { background: #f8d9d9; text-decoration: line-through; }
 .av-vq-w.is-missing { background: #f8d9d9; }
+.av-vq-blank.is-exact { background: #e3f3e4; }
+.av-vq-blank.is-tolerant { background: #fff4cf; }
+.av-vq-blank.is-wrong, .av-vq-blank.is-missing { background: #f8d9d9; }
+.av-vq-play:focus, [data-vq-heading]:focus { outline: none; }
 .av-vq-xp, .av-vq-combo { margin-left: 8px; font-weight: 700; color: #8b1a1a; }
 .av-vq-note { margin: 4px 0; font-size: 0.82rem; color: #614e3f; }
 .av-vq-answer, .av-vq-meaning { margin: 6px 0; font-size: 0.9rem; overflow-wrap: anywhere; }

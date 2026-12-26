@@ -1,411 +1,264 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { t } from '../../src/i18n.js';
+import type { SearchHit } from '../../src/types.js';
 import { trackListeners } from './cov-shell-helpers.js';
+import { searchIndexFiles, searchResponse, type IndexedSegment } from './search-index-helper.js';
 
-type Hit = { snippet: string; workId: string; partKey: string; chunk?: number; segId: number };
-const H = (n: number, over: Partial<Hit> = {}): Hit => ({ snippet: `snip${n}`, workId: 'w', partKey: 'p', chunk: 0, segId: n, ...over });
-
-let shards: Record<string, any>;
-let manifest: any;
 let calls: string[];
 let tracker: ReturnType<typeof trackListeners>;
 let input: HTMLInputElement;
 let results: HTMLElement;
 let onOpen: ReturnType<typeof vi.fn>;
+/** Requests whose address contains this text fail (HTTP or network) or wait. */
+let trouble: { http?: string; net?: string; wait?: [string, Promise<void>] };
 
-function install(opts: { manifestStatus?: number; manifestThrows?: boolean; shardStatus?: Record<string, number>; shardThrows?: string[] } = {}) {
+function install(segments: IndexedSegment[]) {
+  const files = searchIndexFiles(segments);
   calls = [];
-  globalThis.fetch = vi.fn(async (u: any) => {
-    const url = String(u);
-    calls.push(url);
-    if (url === 'data/search/manifest.json') {
-      if (opts.manifestThrows) throw new Error('net');
-      return new Response(JSON.stringify(manifest), { status: opts.manifestStatus ?? 200 });
-    }
-    const file = decodeURIComponent(url.replace('data/search/', ''));
-    if (opts.shardThrows?.includes(file)) throw new Error('net');
-    const st = opts.shardStatus?.[file] ?? 200;
-    return new Response(JSON.stringify(shards[file]), { status: st });
-  }) as any;
+  trouble = {};
+  vi.stubGlobal('fetch', async (url: string) => {
+    calls.push(url.replace('data/search/', ''));
+    if (trouble.wait && url.includes(trouble.wait[0])) await trouble.wait[1];
+    if (trouble.net && url.includes(trouble.net)) throw new TypeError('offline');
+    if (trouble.http && url.includes(trouble.http)) return new Response('x', { status: 503 });
+    return searchResponse(url, files);
+  });
 }
 
-async function mount() {
+async function mount(describeHit?: (hit: SearchHit) => string) {
   vi.resetModules();
   const { initSearchPanel } = await import('../../src/search.js');
   input = document.createElement('input');
   results = document.createElement('div');
-  document.body.append(input, results);
   onOpen = vi.fn();
-  initSearchPanel(input, results, onOpen as any);
+  initSearchPanel(input, results, onOpen as any, describeHit);
+  await vi.advanceTimersByTimeAsync(0);
 }
-const type = async (v: string) => {
+const startTyping = (v: string) => {
   input.value = v;
   input.dispatchEvent(new Event('input'));
+};
+const type = async (v: string) => {
+  startTyping(v);
   await vi.advanceTimersByTimeAsync(250);
-  await vi.advanceTimersByTimeAsync(0);
 };
 const items = () => Array.from(results.querySelectorAll<HTMLElement>('.side-item')).map((e) => e.textContent);
+const search = async (v: string) => {
+  await type(v);
+  return items();
+};
+const gate = () => {
+  let open!: () => void;
+  return [new Promise<void>((r) => (open = r)), () => open()] as const;
+};
 
 describe('search.ts', () => {
   beforeEach(() => {
     vi.useFakeTimers();
     tracker = trackListeners();
-    manifest = { shards: { c: 'shard_c.json', ā: 'shard_ā.json', k: 'shard k.json' } };
-    shards = {};
     vi.spyOn(console, 'warn').mockImplementation(() => {});
   });
-  afterEach(() => {
+  afterEach(async () => {
+    (await import('../../src/state.js')).settings.uiLang = 'en';
     tracker.dispose();
     vi.useRealTimers();
+    vi.unstubAllGlobals();
     vi.restoreAllMocks();
   });
 
-  it('initial state with a manifest: shows typeToSearch hint; with empty query after typing too', async () => {
-    install();
+  it('starts with a hint and loads nothing but the index; a blank query shows the hint again', async () => {
+    install([{ words: 'citta' }]);
     await mount();
-    await vi.advanceTimersByTimeAsync(0);
-    expect(results.textContent).toBe(t('typeToSearch', 'en'));
-    expect(results.querySelector('p.side-empty')).not.toBeNull();
-    expect(new Set(calls)).toEqual(new Set(['data/search/manifest.json']));
+    expect(results.querySelector('p.side-empty')!.textContent).toBe(t('typeToSearch', 'en'));
     await type('   ');
-    expect(new Set(calls)).toEqual(new Set(['data/search/manifest.json']));
     expect(results.textContent).toBe(t('typeToSearch', 'en'));
+    expect(calls).toEqual(['index.json']);
   });
 
-  it.each([
-    ['HTTP error', { manifestStatus: 500 }],
-    ['network error', { manifestThrows: true }],
-  ])('manifest unavailable (%s) -> dictNotReady, warning, and manifest is not refetched', async (_n, o) => {
-    install(o as any);
+  it('waits 250 ms after the last key; the results are buttons that open the segment', async () => {
+    install([{ words: 'citta', segId: 1 }, { words: 'citta', segId: 2, workId: 'x', partKey: 'attha', chunk: 3, snippet: 'second' }, { words: 'cetanā' }]);
     await mount();
-    await vi.advanceTimersByTimeAsync(0);
-    expect(results.textContent).toBe(t('dictNotReady', 'en'));
-    const before = calls.length;
-    await type('citta');
-    expect(results.textContent).toBe(t('dictNotReady', 'en'));
-    expect(calls.length).toBe(before);
-    expect(console.warn).toHaveBeenCalled();
-  });
-
-  it('debounces input by 250ms and renders hits as activatable items that call onOpenResult(hit)', async () => {
-    shards['shard_c.json'] = { postings: { citta: [0, 1] }, segments: [H(1), H(2)] };
-    install();
-    await mount();
-    await vi.advanceTimersByTimeAsync(0);
-    input.value = 'Citta';
-    input.dispatchEvent(new Event('input'));
+    startTyping('cetana');
     await vi.advanceTimersByTimeAsync(249);
-    expect(calls.filter((c) => c.includes('shard'))).toHaveLength(0);
+    expect(calls).toEqual(['index.json']);
+    startTyping('Citta');
+    await vi.advanceTimersByTimeAsync(249);
+    expect(calls).toEqual(['index.json']);
     await vi.advanceTimersByTimeAsync(1);
-    await vi.advanceTimersByTimeAsync(0);
-    expect(items()).toEqual(['snip1', 'snip2']);
-    expect(calls).toContain('data/search/shard_c.json');
-    const first = results.querySelector<HTMLElement>('.side-item')!;
-    expect(first.getAttribute('role')).toBe('button');
-    first.click();
-    expect(onOpen).toHaveBeenCalledWith(H(1));
+    expect(items()).toEqual(['citta', 'second']);
+    const second = results.querySelectorAll<HTMLElement>('.side-item')[1]!;
+    expect(second.getAttribute('role')).toBe('button');
+    second.click();
+    expect(onOpen).toHaveBeenCalledWith({ workId: 'x', partKey: 'attha', chunk: 3, segId: 2, snippet: 'second' });
   });
 
-  it('typing twice within the window only runs the last query', async () => {
-    shards['shard_c.json'] = { postings: { citta: [0], cetana: [1] }, segments: [H(1), H(2)] };
-    install();
-    await mount();
-    await vi.advanceTimersByTimeAsync(0);
-    input.value = 'citta';
-    input.dispatchEvent(new Event('input'));
-    await vi.advanceTimersByTimeAsync(100);
-    input.value = 'cetana';
-    input.dispatchEvent(new Event('input'));
-    await vi.advanceTimersByTimeAsync(250);
-    await vi.advanceTimersByTimeAsync(0);
-    expect(items()).toEqual(['snip2']);
-  });
-
-  it('no hits -> noResults; punctuation/digit-only query -> noResults without loading a shard', async () => {
-    shards['shard_c.json'] = { postings: { citta: [0] }, segments: [H(1)] };
-    install();
-    await mount();
-    await vi.advanceTimersByTimeAsync(0);
-    await type('cxyz');
-    expect(results.textContent).toBe(t('noResults', 'en'));
-    calls.length = 0;
-    await type('123 ..');
-    expect(results.textContent).toBe(t('noResults', 'en'));
-    expect(calls).toEqual([]);
-  });
-
-  it('shows the loading text while a shard is being fetched', async () => {
-    install();
-    await mount();
-    await vi.advanceTimersByTimeAsync(0);
-    let release!: () => void;
-    const gate = new Promise<void>((r) => (release = r));
-    const orig = globalThis.fetch as any;
-    globalThis.fetch = vi.fn(async (u: any) => {
-      await gate;
-      return orig(u);
-    }) as any;
-    shards['shard_c.json'] = { postings: { citta: [0] }, segments: [H(1)] };
-    input.value = 'citta';
-    input.dispatchEvent(new Event('input'));
-    await vi.advanceTimersByTimeAsync(250);
-    expect(results.textContent).toBe(t('loading', 'en'));
-    release();
-    await vi.advanceTimersByTimeAsync(0);
-    expect(items()).toEqual(['snip1']);
-  });
-
-  it('prefix matching adds extra postings after the exact one; exact token itself is not double-counted', async () => {
-    shards['shard_c.json'] = {
-      postings: { citta: [2], cittaja: [0], cittuppada: [1], cetana: [3] },
-      segments: [H(0), H(1), H(2), H(3)],
-    };
-    install();
-    await mount();
-    await vi.advanceTimersByTimeAsync(0);
+  it('says where each result comes from when it is given a description', async () => {
+    install([{ words: 'citta', workId: 'dhs' }]);
+    await mount((hit) => `Book ${hit.workId}`);
     await type('citta');
-    expect(items()).toEqual(['snip2', 'snip0']);
+    expect(results.querySelector('.side-item .meta')!.textContent).toBe('Book dhs');
   });
 
-  it('prefix expansion stops at 50 results and exact >= 50 skips prefix expansion', async () => {
-    const segs = Array.from({ length: 120 }, (_, i) => H(i));
-    shards['shard_c.json'] = {
-      postings: { ca: Array.from({ length: 30 }, (_, i) => i), caa: Array.from({ length: 40 }, (_, i) => 30 + i), cab: [100, 101] },
-      segments: segs,
-    };
-    install();
+  it('no match, an unknown first letter and a query without words all say so', async () => {
+    install([{ words: 'citta' }]);
     await mount();
-    await vi.advanceTimersByTimeAsync(0);
-    await type('ca');
-    expect(items()).toHaveLength(50);
-    expect(items()![49]).toBe('snip49');
-    expect(items()).not.toContain('snip100');
-
-    shards['shard_c.json'] = { postings: { ca: Array.from({ length: 60 }, (_, i) => i), cab: [100] }, segments: segs };
-    await mount();
-    await vi.advanceTimersByTimeAsync(0);
-    await type('ca');
-    expect(items()).toHaveLength(50);
-    expect(items()).not.toContain('snip100');
+    for (const query of ['cxyz', 'zeta', '123 ..', '\u0301']) {
+      await type(query);
+      expect(results.textContent, query).toBe(t('noResults', 'en'));
+    }
+    expect(calls).toEqual(['index.json', 'tokens_c.json']);
   });
 
-  it('postings value null for the exact token is treated as empty; inherited keys ("constructor") are not matches', async () => {
-    shards['shard_c.json'] = { postings: { citta: null, cittaja: [0] }, segments: [H(0)] };
-    install();
+  it('names of built-in object members are ordinary words', async () => {
+    install([{ words: 'citta' }]);
     await mount();
-    await vi.advanceTimersByTimeAsync(0);
-    await type('citta');
-    expect(items()).toEqual(['snip0']);
     await type('constructor');
     expect(results.textContent).toBe(t('noResults', 'en'));
   });
 
-  it('posting indexes pointing beyond segments are dropped', async () => {
-    shards['shard_c.json'] = { postings: { citta: [0, 9] }, segments: [H(0)] };
-    install();
+  it('diacritics may be left out, and exact words come first', async () => {
+    install([{ words: 'cittassa' }, { words: 'cittā' }, { words: 'citta' }, { words: 'cittānaṃ' }]);
     await mount();
-    await vi.advanceTimersByTimeAsync(0);
-    await type('citta');
-    expect(items()).toEqual(['snip0']);
+    expect(await search('citta')).toEqual(['citta', 'cittā', 'cittassa', 'cittānaṃ']);
+    expect(await search('CITTĀ')).toEqual(['cittā', 'citta', 'cittānaṃ', 'cittassa']);
   });
 
-  it('shard key uses NFC first letter lower-cased (Ā -> ā), file name URL-encoded; shard cached across queries', async () => {
-    shards['shard k.json'] = { postings: { kusala: [0] }, segments: [H(0)] };
-    shards['shard_ā.json'] = { postings: { ārammaṇa: [0] }, segments: [H(5)] };
-    install();
+  it('longer words come in the same order: typed spelling first, then the same letters with other diacritics', async () => {
+    install([{ words: 'kālaṃ' }, { words: 'kalaha' }]);
     await mount();
-    await vi.advanceTimersByTimeAsync(0);
-    await type('Ārammaṇa');
-    expect(items()).toEqual(['snip5']);
-    expect(calls).toContain('data/search/shard_' + encodeURIComponent('ā') + '.json');
-    await type('kusala');
-    expect(calls).toContain('data/search/shard%20k.json');
-    const n = calls.length;
-    await type('kusala');
-    expect(calls.length).toBe(n);
+    expect(await search('kala')).toEqual(['kalaha', 'kālaṃ']);
+    expect(await search('kāla')).toEqual(['kālaṃ', 'kalaha']);
   });
 
-  it('missing shard in manifest, HTTP error and network error all yield noResults and are cached as null', async () => {
-    manifest.shards.d = 'shard_d.json';
-    manifest.shards.e = 'shard_e.json';
-    shards['shard_d.json'] = {};
-    install({ shardStatus: { 'shard_d.json': 404 }, shardThrows: ['shard_e.json'] });
+  it('a weaker match found later does not replace the better one', async () => {
+    install([{ words: 'citta cittassa', snippet: 'both' }, { words: 'cittassa' }]);
     await mount();
-    await vi.advanceTimersByTimeAsync(0);
-    await type('zeta'); // no 'z' entry
-    expect(results.textContent).toBe(t('noResults', 'en'));
-    expect(calls.filter((c) => c.includes('shard'))).toHaveLength(0);
-    await type('delta');
-    expect(results.textContent).toBe(t('noResults', 'en'));
-    await type('epsilon');
-    expect(results.textContent).toBe(t('noResults', 'en'));
-    const n = calls.length;
-    await type('delta');
-    await type('epsilon');
-    await type('zeta');
-    expect(calls.length).toBe(n);
+    expect(await search('citta')).toEqual(['both', 'cittassa']);
   });
 
-  describe('multi-token queries', () => {
-    beforeEach(() => {
-      manifest.shards.d = 'shard_d.json';
-      shards['shard_c.json'] = {
-        postings: { citta: [0, 1, 2, 3] },
-        segments: [H(0), H(1), H(2), H(2, { snippet: 'dup2' })],
-      };
-      shards['shard_d.json'] = { postings: { dhamma: [0, 1], dhammo: [0] }, segments: [H(1), H(3)] };
-    });
-
-    it('returns only segments containing all tokens when any exist (AND), de-duplicating within a token', async () => {
-      install();
-      await mount();
-      await vi.advanceTimersByTimeAsync(0);
-      await type('citta dhamma');
-      // c hits: segId 0,1,2,2(dup key) ; d hits: segId 1,3. Only segId 1 is in both; the duplicated key must count once.
-      expect(items()).toEqual(['snip1']);
-    });
-
-    it('falls back to ranked partial matches when no segment has all tokens; ties keep first-seen order, higher count first', async () => {
-      shards['shard_d.json'] = { postings: { dhamma: [0] }, segments: [H(9)] };
-      install();
-      await mount();
-      await vi.advanceTimersByTimeAsync(0);
-      await type('citta dhamma');
-      expect(items()).toEqual(['snip0', 'snip1', 'snip2', 'snip9']);
-    });
-
-    it('same segId in different works/chunks are distinct keys; repeated tokens count once; chunk defaults to 0', async () => {
-      shards['shard_c.json'] = {
-        postings: { citta: [0, 1] },
-        segments: [H(1, { workId: 'a', chunk: undefined }), H(1, { workId: 'b' })],
-      };
-      shards['shard_d.json'] = { postings: { dhamma: [0] }, segments: [H(1, { workId: 'a', chunk: 0 })] };
-      install();
-      await mount();
-      await vi.advanceTimersByTimeAsync(0);
-      await type('citta citta dhamma');
-      expect(items()).toEqual(['snip1']);
-      expect(results.querySelectorAll('.side-item')).toHaveLength(1);
-      results.querySelector<HTMLElement>('.side-item')!.click();
-      expect(onOpen.mock.calls[0]![0].workId).toBe('a');
-    });
-
-    it('only the first 6 unique tokens are used (7th ignored)', async () => {
-      const segs = Array.from({ length: 100 }, (_, i) => H(i));
-      shards['shard_c.json'] = {
-        postings: { ca: Array.from({ length: 10 }, (_, i) => i), cg: [90] },
-        segments: segs,
-      };
-      install();
-      await mount();
-      await vi.advanceTimersByTimeAsync(0);
-      await type('ca ca cb cc cd ce cf cg');
-      expect(items()).toHaveLength(10);
-      expect(items()).not.toContain('snip90');
-    });
-
-    it('multi-token result is capped at 50', async () => {
-      const segs = Array.from({ length: 80 }, (_, i) => H(i));
-      shards['shard_c.json'] = { postings: { ca: Array.from({ length: 80 }, (_, i) => i), cb: Array.from({ length: 80 }, (_, i) => i) }, segments: segs };
-      install();
-      await mount();
-      await vi.advanceTimersByTimeAsync(0);
-      await type('ca cb');
-      expect(items()).toHaveLength(50);
-    });
-  });
-
-  it('stale responses are discarded: a slower earlier search never overwrites a newer one', async () => {
-    shards['shard_c.json'] = { postings: { citta: [0] }, segments: [H(1, { snippet: 'OLD' })] };
-    shards['shard_d.json'] = { postings: { dhamma: [0] }, segments: [H(2, { snippet: 'NEW' })] };
-    manifest.shards.d = 'shard_d.json';
-    install();
+  it('a segment that matches in two ways is listed once, with its best match', async () => {
+    install([{ words: 'cittassa' }, { words: 'cittassa citta', snippet: 'both' }]);
     await mount();
-    await vi.advanceTimersByTimeAsync(0);
-    let release!: () => void;
-    const gate = new Promise<void>((r) => (release = r));
-    const orig = globalThis.fetch as any;
-    globalThis.fetch = vi.fn(async (u: any) => {
-      if (String(u).includes('shard_c')) await gate;
-      return orig(u);
-    }) as any;
-    input.value = 'citta';
-    input.dispatchEvent(new Event('input'));
-    await vi.advanceTimersByTimeAsync(250);
-    input.value = 'dhamma';
-    input.dispatchEvent(new Event('input'));
-    await vi.advanceTimersByTimeAsync(250);
-    await vi.advanceTimersByTimeAsync(0);
-    expect(items()).toEqual(['NEW']);
-    release();
-    await vi.advanceTimersByTimeAsync(0);
-    expect(items()).toEqual(['NEW']);
+    expect(await search('citta')).toEqual(['both', 'cittassa']);
   });
 
-  it('a search started while the manifest is loading is dropped if a newer one starts (stale after manifest)', async () => {
-    shards['shard_c.json'] = { postings: { citta: [0] }, segments: [H(1, { snippet: 'X' })] };
-    install();
-    let release!: () => void;
-    const gate = new Promise<void>((r) => (release = r));
-    const orig = globalThis.fetch as any;
-    globalThis.fetch = vi.fn(async (u: any) => {
-      await gate;
-      return orig(u);
-    }) as any;
+  it('accented and plain letters share a file, which is requested once', async () => {
+    install([{ words: 'ārammaṇa' }, { words: 'anicca' }]);
     await mount();
-    input.value = 'citta';
-    input.dispatchEvent(new Event('input'));
-    await vi.advanceTimersByTimeAsync(250); // run #2 starts, awaiting manifest; run #1 (init) also awaiting
-    release();
-    await vi.advanceTimersByTimeAsync(0);
-    await vi.advanceTimersByTimeAsync(0);
-    expect(items()).toEqual(['X']);
-    expect(results.textContent).not.toBe(t('typeToSearch', 'en'));
+    expect(await search('Arammana')).toEqual(['ārammaṇa']);
+    expect(await search('ārammaṇa')).toEqual(['ārammaṇa']);
+    expect(await search('anicca')).toEqual(['anicca']);
+    expect(calls).toEqual(['index.json', 'tokens_a.json', 'segments_0.json']);
   });
 
-  describe('languageChanged', () => {
-    it('empty query: re-renders the hint in the new UI language (manifest available)', async () => {
-      install();
+  describe('several words', () => {
+    it('lists the segments with all of them, however late they come in the corpus', async () => {
+      const many = Array.from({ length: 200 }, () => ({ words: 'citta' }));
+      install([...many, { words: 'citta dhamma', snippet: 'both' }, { words: 'dhamma' }]);
       await mount();
-      await vi.advanceTimersByTimeAsync(0);
-      const { settings } = await import('../../src/state.js');
-      settings.uiLang = 'pt';
-      window.dispatchEvent(new Event('languageChanged'));
-      expect(results.textContent).toBe(t('typeToSearch', 'pt'));
-      settings.uiLang = 'en';
+      expect(await search('citta dhamma citta')).toEqual(['both']);
     });
 
-    it('empty query without manifest: re-renders dictNotReady', async () => {
-      install({ manifestStatus: 500 });
+    it('without such a segment, lists those with most of them first', async () => {
+      install([{ words: 'citta' }, { words: 'rūpa' }, { words: 'dhamma citta', snippet: 'two' }]);
       await mount();
-      await vi.advanceTimersByTimeAsync(0);
-      const { settings } = await import('../../src/state.js');
-      settings.uiLang = 'es';
-      window.dispatchEvent(new Event('languageChanged'));
-      expect(results.textContent).toBe(t('dictNotReady', 'es'));
-      settings.uiLang = 'en';
+      expect(await search('citta dhamma rūpa')).toEqual(['two', 'citta', 'rūpa']);
     });
 
-    it('non-empty query showing an empty/notice message re-runs the search; showing results does not', async () => {
-      shards['shard_c.json'] = { postings: { citta: [0] }, segments: [H(1)] };
-      install();
+    it('single letters count only on their own, and six words are enough', async () => {
+      install([{ words: 'citta' }, { words: 'a' }, { words: 'ba ca da ea fa ga', snippet: 'six' }]);
       await mount();
-      await vi.advanceTimersByTimeAsync(0);
-      const { settings } = await import('../../src/state.js');
-      await type('cxyz');
-      expect(results.textContent).toBe(t('noResults', 'en'));
-      settings.uiLang = 'pt';
-      window.dispatchEvent(new Event('languageChanged'));
-      await vi.advanceTimersByTimeAsync(0);
-      expect(results.textContent).toBe(t('noResults', 'pt'));
+      expect(await search('a citta')).toEqual(['citta']);
+      expect(await search('a')).toEqual(['a']);
+      expect(await search('ba ca da ea fa ga zz')).toEqual(['six']);
+    });
+  });
 
+  it('shows 50 results and says how many there are', async () => {
+    install(Array.from({ length: 1234 }, (_, n) => ({ words: 'citta', segId: n })));
+    await mount();
+    expect(await search('citta')).toHaveLength(50);
+    expect(results.querySelector('.side-count')!.textContent).toContain('Showing 50 of 1,234 results');
+    // only the blocks that hold the 50 results are loaded
+    expect(calls.filter((c) => c.startsWith('segments_'))).toHaveLength(25);
+  });
+
+  describe('when the index cannot be loaded', () => {
+    it.each(['http', 'net'] as const)('%s: says so, which is not "no results", and tries again next time', async (kind) => {
+      install([{ words: 'citta' }]);
+      trouble[kind] = 'index.json';
+      await mount();
+      expect(results.textContent).toBe(t('searchUnavailable', 'en'));
+      expect(console.warn).toHaveBeenCalled();
+      trouble = {};
+      expect(await search('citta')).toEqual(['citta']);
+    });
+
+    it.each(['tokens_c', 'segments_0'])('the same for %s', async (file) => {
+      install([{ words: 'citta' }]);
+      await mount();
+      trouble.http = file;
       await type('citta');
-      expect(items()).toEqual(['snip1']);
-      const html = results.innerHTML;
+      expect(results.textContent).toBe(t('searchUnavailable', 'en'));
+      trouble = {};
+      expect(await search('citta')).toEqual(['citta']);
+    });
+  });
+
+  describe('a slow answer', () => {
+    it('shows that it is loading, and never replaces the results of a newer query', async () => {
+      install([{ words: 'citta' }, { words: 'dhamma' }]);
+      await mount();
+      const [wait, open] = gate();
+      trouble.wait = ['tokens_c', wait];
+      await type('citta');
+      expect(results.textContent).toBe(t('loading', 'en'));
+      expect(await search('dhamma')).toEqual(['dhamma']);
+      open();
+      await vi.advanceTimersByTimeAsync(0);
+      expect(items()).toEqual(['dhamma']);
+    });
+
+    it('that fails does not replace them either', async () => {
+      install([{ words: 'citta' }, { words: 'dhamma' }]);
+      await mount();
+      const [wait, open] = gate();
+      trouble = { wait: ['tokens_c', wait], net: 'tokens_c' };
+      await type('citta');
+      expect(await search('dhamma')).toEqual(['dhamma']);
+      open();
+      await vi.advanceTimersByTimeAsync(0);
+      expect(items()).toEqual(['dhamma']);
+    });
+
+    it('for the index: a query typed meanwhile is the one answered', async () => {
+      install([{ words: 'citta' }]);
+      const [wait, open] = gate();
+      trouble.wait = ['index', wait];
+      await mount();
+      await type('citta');
+      open();
+      await vi.advanceTimersByTimeAsync(0);
+      expect(items()).toEqual(['citta']);
+    });
+  });
+
+  it('a change of interface language renews the hint, the messages and the count', async () => {
+    install(Array.from({ length: 60 }, () => ({ words: 'citta' })));
+    await mount();
+    const { settings } = await import('../../src/state.js');
+    const change = async (lang: 'pt' | 'es') => {
+      settings.uiLang = lang;
       window.dispatchEvent(new Event('languageChanged'));
       await vi.advanceTimersByTimeAsync(0);
-      expect(results.innerHTML).toBe(html);
-      settings.uiLang = 'en';
-    });
+    };
+    await change('pt');
+    expect(results.textContent).toBe(t('typeToSearch', 'pt'));
+    await type('cxyz');
+    await change('es');
+    expect(results.textContent).toBe(t('noResults', 'es'));
+    await type('citta');
+    await change('pt');
+    expect(results.querySelector('.side-count')!.textContent).toContain('Mostrando 50 de 60 resultados');
   });
 });

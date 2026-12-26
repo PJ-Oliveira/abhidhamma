@@ -16,6 +16,7 @@ export interface AvataraStrings {
   readonly backupExported: string;
   readonly backupImported: string;
   readonly backupInvalid: string;
+  readonly backupFailed: string;
   readonly loadingDataset: string;
   readonly loadDatasetError: string;
   readonly retryBtn: string;
@@ -43,6 +44,8 @@ export interface AvataraStrings {
   readonly studyMarkRead: string;
   readonly studyMarkedRead: string;
   readonly studyNotePlaceholder: string;
+  readonly studyNoteLabel: string;
+  readonly studyChapterProgress: string;
   readonly studySaveNote: string;
   readonly studyNoteSaved: string;
   readonly studyNoDueCards: string;
@@ -102,6 +105,7 @@ const PT: AvataraStrings = {
   importReplace: "Substituir progresso atual",
   backupExported: "Backup JSON exportado com sucesso.",
   backupImported: "Progresso importado e salvo localmente.",
+  backupFailed: "Não foi possível salvar o arquivo de backup neste navegador.",
   backupInvalid: "Arquivo JSON inválido ou incompatível com o esquema do Abhidhammāvatāra.",
   loadingDataset: "Carregando os 24 capítulos do Abhidhammāvatāra…",
   loadDatasetError: "Não foi possível carregar o dataset do Abhidhammāvatāra.",
@@ -129,11 +133,13 @@ const PT: AvataraStrings = {
   studySimileLabel: "Símile Clássico (Upamā)",
   studyMarkRead: "Marcar unidade como estudada",
   studyMarkedRead: "Estudada ✓",
+  studyNoteLabel: "Sua nota",
+  studyChapterProgress: "Progresso do capítulo",
   studyNotePlaceholder: "Anote conexões exegéticas, dúvidas ou paralelos entre Mūla e Vikāsinī…",
   studySaveNote: "Salvar nota",
-  studyNoteSaved: "Nota salva no IndexedDB",
+  studyNoteSaved: "Nota salva neste aparelho",
   studyNoDueCards: "Nenhuma revisão pendente neste filtro. Explore outro capítulo ou pratique no modo Game.",
-  studyRevealAnswer: "Revelar Resposta & Aparato Comentarial",
+  studyRevealAnswer: "Revelar resposta e comentários",
   studyRateAgain: "De novo (1)",
   studyRateHard: "Difícil (2)",
   studyRateGood: "Bom (3)",
@@ -147,7 +153,7 @@ const PT: AvataraStrings = {
     tika_bridge: "Elo Mūla ↔ Ṭīkā",
   },
   gameLobbyTitle: "Abhidhammāvatāra Game — 4 Modos Sob Medida",
-  gameLobbySubtitle: "Mecânicas desenhadas para a estrutura própria dos 24 paricchedas, seus versos, matrizes numéricas e debates comentariais.",
+  gameLobbySubtitle: "Mecânicas desenhadas para a estrutura própria dos 24 paricchedas, seus versos, matrizes numéricas e debates dos comentários.",
   gameChapterFilterAll: "Todos os 24 capítulos",
   gameChapterFilterLabel: "Escopo do desafio",
   gameChallengeSingular: "desafio",
@@ -163,7 +169,7 @@ const PT: AvataraStrings = {
   gameFinishBtn: "Ver Resumo da Sessão",
   gameBackToLobby: "← Lobby de Jogos",
   gameCorrectFeedback: "Exato! Síntese canônica confirmada.",
-  gameWrongFeedback: "Ajuste necessário — revise a chave comentarial abaixo.",
+  gameWrongFeedback: "Ajuste necessário — revise a chave do comentário abaixo.",
   gameSessionSummary: "Resumo da Partida",
   gameNoChallenges: "Não há desafios disponíveis para o filtro atual. Selecione 'Todos os 24 capítulos' ou outro capítulo.",
   gameRecentHistory: "Histórico Recente de Partidas",
@@ -173,7 +179,7 @@ const PT: AvataraStrings = {
   gameCodanaObjection: "Tese / Objeção (Codanā)",
   gameCodanaStepFallacy: "1. Qual é o erro doutrinário ou lógico na objeção?",
   gameCodanaStepRefutation: "2. Qual é a refutação (Parihāra) canônica de Buddhadatta?",
-  gameCodanaAuthority: "Autoridade Comentarial (Purāṇa-ṭīkā / Vikāsinī)",
+  gameCodanaAuthority: "Autoridade dos comentários (Purāṇa-ṭīkā / Vikāsinī)",
   gameMatrixFormula: "Estrutura Numérica",
   gameModeNames: {
     gatha_forge: "Gāthā Forge",
@@ -204,6 +210,7 @@ const EN: AvataraStrings = {
   importReplace: "Replace current progress",
   backupExported: "JSON backup exported successfully.",
   backupImported: "Progress imported and persisted locally.",
+  backupFailed: "The backup file could not be saved in this browser.",
   backupInvalid: "Invalid JSON file or incompatible Abhidhammāvatāra backup schema.",
   loadingDataset: "Loading the 24 chapters of the Abhidhammāvatāra…",
   loadDatasetError: "Unable to load the Abhidhammāvatāra study dataset.",
@@ -231,9 +238,11 @@ const EN: AvataraStrings = {
   studySimileLabel: "Canonical Simile (Upamā)",
   studyMarkRead: "Mark unit as studied",
   studyMarkedRead: "Studied ✓",
+  studyNoteLabel: "Your note",
+  studyChapterProgress: "Progress of chapter",
   studyNotePlaceholder: "Write exegetical connections, questions, or Mūla ↔ Vikāsinī parallels…",
   studySaveNote: "Save note",
-  studyNoteSaved: "Note saved to IndexedDB",
+  studyNoteSaved: "Note saved on this device",
   studyNoDueCards: "No due reviews for this filter. Explore another chapter or practice in Game mode.",
   studyRevealAnswer: "Reveal Answer & Commentarial Apparatus",
   studyRateAgain: "Again (1)",
@@ -306,6 +315,7 @@ const ES: AvataraStrings = {
   importReplace: "Reemplazar progreso actual",
   backupExported: "Respaldo JSON exportado con éxito.",
   backupImported: "Progreso importado y guardado localmente.",
+  backupFailed: "No se pudo guardar el archivo de copia de seguridad en este navegador.",
   backupInvalid: "Archivo JSON inválido o incompatible con el esquema de Abhidhammāvatāra.",
   loadingDataset: "Cargando los 24 capítulos del Abhidhammāvatāra…",
   loadDatasetError: "No se pudo cargar el dataset del Abhidhammāvatāra.",
@@ -333,11 +343,13 @@ const ES: AvataraStrings = {
   studySimileLabel: "Símil Clásico (Upamā)",
   studyMarkRead: "Marcar unidad como estudiada",
   studyMarkedRead: "Estudiada ✓",
+  studyNoteLabel: "Tu nota",
+  studyChapterProgress: "Progreso del capítulo",
   studyNotePlaceholder: "Anota conexiones exegéticas, dudas o paralelos entre Mūla y Vikāsinī…",
   studySaveNote: "Guardar nota",
-  studyNoteSaved: "Nota guardada en IndexedDB",
+  studyNoteSaved: "Nota guardada en este dispositivo",
   studyNoDueCards: "No hay revisiones pendientes con este filtro. Explora otro capítulo o practica en modo Game.",
-  studyRevealAnswer: "Revelar Respuesta y Aparato Comentarial",
+  studyRevealAnswer: "Revelar respuesta y comentarios",
   studyRateAgain: "Otra vez (1)",
   studyRateHard: "Difícil (2)",
   studyRateGood: "Bien (3)",
@@ -351,7 +363,7 @@ const ES: AvataraStrings = {
     tika_bridge: "Vínculo Mūla ↔ Ṭīkā",
   },
   gameLobbyTitle: "Abhidhammāvatāra Game — 4 Modos a Medida",
-  gameLobbySubtitle: "Mecánicas diseñadas para la arquitectura propia de los 24 paricchedas, sus versos, matrices numéricas y debates comentariales.",
+  gameLobbySubtitle: "Mecánicas diseñadas para la arquitectura propia de los 24 paricchedas, sus versos, matrices numéricas y debates de los comentarios.",
   gameChapterFilterAll: "Todos los 24 capítulos",
   gameChapterFilterLabel: "Alcance del desafío",
   gameChallengeSingular: "desafío",
@@ -367,7 +379,7 @@ const ES: AvataraStrings = {
   gameFinishBtn: "Ver Resumen de Sesión",
   gameBackToLobby: "← Lobby de Juegos",
   gameCorrectFeedback: "¡Exacto! Síntesis canónica confirmada.",
-  gameWrongFeedback: "Requiere ajuste — revisa la clave comentarial abajo.",
+  gameWrongFeedback: "Requiere ajuste — revisa la clave del comentario abajo.",
   gameSessionSummary: "Resumen de la Partida",
   gameNoChallenges: "No hay desafíos para este filtro. Selecciona 'Todos los 24 capítulos' u otro capítulo.",
   gameRecentHistory: "Historial Reciente de Partidas",
@@ -377,7 +389,7 @@ const ES: AvataraStrings = {
   gameCodanaObjection: "Tesis / Objeción (Codanā)",
   gameCodanaStepFallacy: "1. ¿Cuál es el error doctrinal o lógico en la objeción?",
   gameCodanaStepRefutation: "2. ¿Cuál es la refutación (Parihāra) canónica de Buddhadatta?",
-  gameCodanaAuthority: "Autoridad Comentarial (Purāṇa-ṭīkā / Vikāsinī)",
+  gameCodanaAuthority: "Autoridad de los comentarios (Purāṇa-ṭīkā / Vikāsinī)",
   gameMatrixFormula: "Estructura Numérica",
   gameModeNames: {
     gatha_forge: "Gāthā Forge",

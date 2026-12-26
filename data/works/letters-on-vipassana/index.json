@@ -1,6 +1,11 @@
 {
   "id": "letters-on-vipassana",
   "title": "Letters on Vipassanā",
+  "languages": [
+    "en",
+    "pt",
+    "es"
+  ],
   "parts": {
     "texto": {
       "label": "Text",
