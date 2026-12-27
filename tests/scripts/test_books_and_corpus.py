@@ -330,7 +330,7 @@ def test_audit_finds_nothing_wrong_in_the_published_books(project):
 
 def test_the_book_fix_script_works_wherever_the_project_is(tmp_path):
     """It finds the book next to itself, so it holds no path from the computer it was written on."""
-    source = Path(__file__).resolve().parents[2] / "data" / "works" / BOOK / "fix_script.py"
+    source = REPO / "data" / "works" / BOOK / "fix_script.py"
     assert "/Users/" not in source.read_text(encoding="utf-8")
     script = tmp_path / "fix_script.py"
     script.write_text(source.read_text(encoding="utf-8"), encoding="utf-8")
@@ -339,3 +339,22 @@ def test_the_book_fix_script_works_wherever_the_project_is(tmp_path):
     done = subprocess.run([sys.executable, str(script)], cwd=tmp_path.parent, capture_output=True, text=True, check=True)
     assert done.stdout.count("Updated") == 4
     assert json.loads((tmp_path / "texto__3.json").read_text(encoding="utf-8"))[0]["pt"] == "uma realidade"
+
+
+# --- personal paths --------------------------------------------------------------------------------------------
+
+REPO = Path(__file__).resolve().parents[2]
+
+
+def test_no_file_holds_a_path_from_a_personal_computer():
+    found = subprocess.run(
+        ["git", "grep", "-lE", r"/(Users|home)/[a-z][a-z0-9_-]*/(Desktop|Documents|Downloads|\.gemini)"],
+        cwd=REPO, capture_output=True, text=True,
+    )
+    assert (found.returncode, found.stdout) == (1, "")
+
+
+@pytest.mark.parametrize("script", ["fix_dict.py", "fix_issues.py", "scripts/update_translated_index.py"])
+def test_a_migration_that_rewrites_data_asks_which_folder(script, tmp_path):
+    done = subprocess.run([sys.executable, str(REPO / script)], cwd=tmp_path, capture_output=True, text=True)
+    assert done.returncode == 1 and "SITE_FOLDER" in done.stderr

@@ -1,4 +1,5 @@
 import puppeteer from 'puppeteer';
+import { fileURLToPath } from 'url';
 
 (async () => {
   console.log('Abrindo navegador...');
@@ -15,7 +16,7 @@ import puppeteer from 'puppeteer';
   await new Promise(r => setTimeout(r, 1000));
   
   console.log('Capturando tela inicial...');
-  await page.screenshot({ path: 'screenshots/extensao_preview.png' });
+  await page.screenshot({ path: fileURLToPath(new URL('.', import.meta.url)) + 'extensao_preview.png' });
   
   // Clica no botão de Menu (☰) usando avaliação de texto, similar aos scripts anteriores
   const menuClicked = await page.evaluate(() => {
@@ -31,7 +32,7 @@ import puppeteer from 'puppeteer';
   if (menuClicked) {
     await new Promise(r => setTimeout(r, 600)); // Tempo da animação do sidebar
     console.log('Capturando sidebar aberto...');
-    await page.screenshot({ path: 'screenshots/extensao_sidebar.png' });
+    await page.screenshot({ path: fileURLToPath(new URL('.', import.meta.url)) + 'extensao_sidebar.png' });
   }
 
   await browser.close();

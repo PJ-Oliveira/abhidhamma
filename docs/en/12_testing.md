@@ -25,7 +25,7 @@ If the browser is not where the tools expect it, give its path in `PW_CHROMIUM_P
 | Suite | Tests | Coverage |
 |---|---|---|
 | Unit and integration | 2,534 passed | 100 % of statements, branches, functions and lines |
-| Python | 92 passed | 100 % of statements and branches of the scripts in use |
+| Python | 96 passed | 100 % of statements and branches of the scripts in use |
 | Unit in Chromium | 2,516 passed, 12 not run | 99.9 % of statements, branches and lines, 100 % of functions |
 | End to end | 649 passed | with the next row, at least 85 % of the lines of all compiled files |
 | Views and screenshots | 161 passed | see above |

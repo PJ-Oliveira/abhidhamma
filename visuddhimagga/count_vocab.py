@@ -3,12 +3,12 @@ import re
 import os
 
 files = [
-    "./source-folder/abhidhamma-pitaka-trilingue-site/data/works/abhidhammatthasangaha/mula__0.json",
-    "./source-folder/abhidhamma-pitaka-trilingue-site/data/works/abhidhammavatara/mula__0.json",
-    "./source-folder/abhidhamma-pitaka-trilingue-site/data/works/abhidhammavatara/tika__0.json"
+    os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "works", "abhidhammatthasangaha", "mula__0.json")),
+    os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "works", "abhidhammavatara", "mula__0.json")),
+    os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "works", "abhidhammavatara", "tika__0.json"))
 ]
 
-dict_path = "visuddhimagga/src/data/paliDictionary.json"
+dict_path = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "src", "data", "paliDictionary.json"))
 
 def clean_word(w):
     w = w.lower()

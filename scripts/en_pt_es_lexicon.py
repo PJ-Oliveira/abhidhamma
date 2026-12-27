@@ -2596,7 +2596,7 @@ STOP_ES = {
 }
 
 
-def init_lexicon(base_dir: str = "./abhidhamma") -> None:
+def init_lexicon(base_dir: str = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))) -> None:
     global _INITIALIZED
     if _INITIALIZED:
         return
@@ -2698,7 +2698,7 @@ def init_lexicon(base_dir: str = "./abhidhamma") -> None:
             pass
 
     # 4. External Abhidhamma lexicon scripts if available
-    ext_scripts = glob.glob("./abhidhammatthasangaha/scripts/abhidhamma_lexicon_part*.py")
+    ext_scripts = glob.glob(os.path.join(base_dir, "..", "abhidhammatthasangaha", "scripts", "abhidhamma_lexicon_part*.py"))
     for es_path in ext_scripts:
         try:
             ns: dict = {}

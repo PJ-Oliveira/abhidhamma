@@ -295,7 +295,7 @@ for word in words:
         unique_words.append(word)
         seen.add(word["pali"])
 
-output_path = "visuddhimagga/src/data/dict_batch1.json"
+output_path = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "visuddhimagga", "src", "data", "dict_batch1.json"))
 os.makedirs(os.path.dirname(output_path), exist_ok=True)
 with open(output_path, "w", encoding="utf-8") as f:
     json.dump(unique_words, f, ensure_ascii=False, indent=2)

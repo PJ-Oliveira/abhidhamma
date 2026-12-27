@@ -1,7 +1,8 @@
 // test-visual2.mjs — Improved visual tests with better selectors
 import puppeteer from 'puppeteer';
+import { fileURLToPath } from 'url';
 
-const DIR = 'screenshots';
+const DIR = fileURLToPath(new URL('.', import.meta.url));
 const URL = 'http://localhost:8081';
 
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));

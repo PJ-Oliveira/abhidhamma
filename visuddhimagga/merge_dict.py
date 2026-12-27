@@ -2,8 +2,8 @@ import json
 import os
 
 apps = [
-    "visuddhimagga",
-    "abhidhammatthasangaha"
+    os.path.dirname(os.path.abspath(__file__)),
+    os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "abhidhammatthasangaha"))
 ]
 
 with open("batch6.json", "r", encoding="utf-8") as f:

@@ -2,8 +2,11 @@ import json
 import os
 import glob
 import re
+import sys
 
-base_dir = './source-folder/abhidhamma-pitaka-trilingue-site'
+if len(sys.argv) != 2:
+    sys.exit("usage: scripts/update_translated_index.py SITE_FOLDER  (one-off migration: it rewrites the data of that folder)")
+base_dir = sys.argv[1]
 book_dir = os.path.join(base_dir, 'data/works/buddhism-in-daily-life')
 
 # Find all texto__*.json

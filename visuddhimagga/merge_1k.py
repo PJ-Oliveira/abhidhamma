@@ -3,8 +3,8 @@ import os
 import glob
 
 apps = [
-    "visuddhimagga",
-    "abhidhammatthasangaha"
+    os.path.dirname(os.path.abspath(__file__)),
+    os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "abhidhammatthasangaha"))
 ]
 
 new_entries = []
