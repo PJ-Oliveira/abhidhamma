@@ -4,6 +4,7 @@ import sqlite3
 import subprocess
 import sys
 import types
+from pathlib import Path
 
 import pytest
 
@@ -323,3 +324,18 @@ def test_audit_finds_nothing_wrong_in_the_published_books(project):
         project.link(f"data/works/{book}")
     printed = project.run("audit_commentaries")[1]
     assert "ERROS" not in printed and json.dumps(printed).count("Zero anomalias no Ingl") == 3
+
+
+# --- data/works/the-buddhas-path/fix_script.py -----------------------------------------------------------------
+
+def test_the_book_fix_script_works_wherever_the_project_is(tmp_path):
+    """It finds the book next to itself, so it holds no path from the computer it was written on."""
+    source = Path(__file__).resolve().parents[2] / "data" / "works" / BOOK / "fix_script.py"
+    assert "/Users/" not in source.read_text(encoding="utf-8")
+    script = tmp_path / "fix_script.py"
+    script.write_text(source.read_text(encoding="utf-8"), encoding="utf-8")
+    for n in range(4):
+        (tmp_path / f"texto__{n}.json").write_text(json.dumps([{"pali": "", "pt": "um realidade"}]), encoding="utf-8")
+    done = subprocess.run([sys.executable, str(script)], cwd=tmp_path.parent, capture_output=True, text=True, check=True)
+    assert done.stdout.count("Updated") == 4
+    assert json.loads((tmp_path / "texto__3.json").read_text(encoding="utf-8"))[0]["pt"] == "uma realidade"
