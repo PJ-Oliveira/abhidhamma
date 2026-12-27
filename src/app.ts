@@ -11,7 +11,7 @@ import {
   MAX_FONT_SIZE,
 } from "./state.js";
 import { CORE_ASSETS } from "./offline-assets.js";
-import { expandSidePanel, PANEL_MIN_W, storedPanelWidth } from "./side-panel.js";
+import { expandSidePanel, PANEL_MIN_W, storedPanelWidth, storePanelWidth } from "./side-panel.js";
 import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js";
 import { loadChunk, renderSegments } from "./reader.js";
 import { makeActivatable } from "./a11y.js";
@@ -337,6 +337,7 @@ function renderChapterNav(): void {
 
     const list = document.createElement("ul");
     list.className = "chapter-nav-list";
+    list.setAttribute("role", "group"); // its items are buttons
     list.hidden = true;
 
     for (const item of passages) {
@@ -388,6 +389,7 @@ function renderChapterNav(): void {
 
   const list = document.createElement("ul");
   list.className = "chapter-nav-list";
+  list.setAttribute("role", "group"); // its items are buttons
   list.hidden = true;
 
   const isCommentary = getWorkGroup(state.work.id) === "comentarios";
@@ -477,6 +479,8 @@ function handleNoteHover(evt: MouseEvent | null, text?: string): void {
 }
 
 let selectWorkSeq = 0;
+/** The text or dossier in `state` could not be loaded: a link to it must try again. */
+let contentFailed = false;
 
 function showMessage(key: string): void {
   el("content").innerHTML = `<p class="message" role="status">${t(key, settings.uiLang)}</p>`;
@@ -509,6 +513,7 @@ async function selectWork(workId: string, partKey: string, chunkIndex: number, s
   }
 
   const reqSeq = ++selectWorkSeq;
+  contentFailed = false;
   state.dossierId = null;
   state.dossierCtrl = null;
   state.work = work;
@@ -538,6 +543,7 @@ async function selectWork(workId: string, partKey: string, chunkIndex: number, s
     if (reqSeq !== selectWorkSeq) return;
     log.error("não foi possível carregar o fragmento", err);
     showMessage("loadFailed");
+    contentFailed = true;
     return;
   }
 
@@ -586,6 +592,7 @@ async function selectDossier(dossierId: string, passageNum?: number | null): Pro
   }
 
   const reqSeq = ++selectWorkSeq;
+  contentFailed = false;
   state.work = null;
   state.partKey = null;
   state.segments = [];
@@ -616,6 +623,7 @@ async function selectDossier(dossierId: string, passageNum?: number | null): Pro
     if (reqSeq !== selectWorkSeq) return;
     log.error("não foi possível carregar o dossiê", err);
     showMessage("loadFailed");
+    contentFailed = true;
     return;
   }
 
@@ -699,7 +707,7 @@ function wireIconRail(): void {
   function doCollapse(): void {
     clearCollapseTimer();
     const w = currentRenderedW();
-    if (w > 0) localStorage.setItem("panelW", String(Math.round(w)));
+    if (w > 0) storePanelWidth(w);
     sidePanel.classList.add("collapsed");
     collapseBtn.textContent = "›";
     collapseTimer = setTimeout(() => {
@@ -852,7 +860,7 @@ function wireIconRail(): void {
     document.body.style.cursor = "";
     document.body.style.userSelect = "";
     const finalW = currentRenderedW();
-    if (finalW >= PANEL_MIN_W) localStorage.setItem("panelW", String(Math.round(finalW)));
+    if (finalW >= PANEL_MIN_W) storePanelWidth(finalW);
   });
 }
 
@@ -1334,7 +1342,7 @@ function wireRouting(): void {
     }
 
     if (route.dossierId) {
-      if (state.dossierId === route.dossierId) {
+      if (state.dossierId === route.dossierId && !contentFailed) {
         if (route.passageNum != null) {
           if (window.innerWidth <= 860) collapseSidePanel?.();
           state.dossierCtrl?.scrollToPassage(route.passageNum);
@@ -1346,7 +1354,7 @@ function wireRouting(): void {
     }
     
     if (route.workId && route.partKey && route.chunkIndex !== undefined) {
-      if (state.work?.id === route.workId && state.partKey === route.partKey && state.chunkIndex === route.chunkIndex) {
+      if (state.work?.id === route.workId && state.partKey === route.partKey && state.chunkIndex === route.chunkIndex && !contentFailed) {
          if (route.segId != null) {
             if (window.innerWidth <= 860) {
               collapseSidePanel?.();

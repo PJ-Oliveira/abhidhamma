@@ -1104,7 +1104,7 @@ describe('6. Reading: Pāli / translation toggles, font size, language', () => {
           await s.page.waitForFunction((l) => document.documentElement.lang === l, {}, lang);
           const r = await s.page.evaluate(() => ({
             select: (document.getElementById('setting-lang') as HTMLSelectElement).value,
-            rail: [...document.querySelectorAll('.rail-btn')].map((b) => b.getAttribute('aria-label')),
+            rail: [...document.querySelectorAll('.rail-btn')].map((b) => b.getAttribute('aria-label') ?? b.getAttribute('title')),
             lbl: [...document.querySelectorAll('.rail-btn .lbl')].map((b) => b.textContent),
             groups: [...document.querySelectorAll('#tree .group-title')].map((g) => g.textContent),
             crumb: document.getElementById('breadcrumb')!.textContent,

@@ -510,6 +510,11 @@ def main() -> None:
     validate_dataset(dataset, mula_by_id, tika_by_id)
 
     OUTPUT_DATASET.parent.mkdir(parents=True, exist_ok=True)
+    if OUTPUT_DATASET.exists():
+        # The same content keeps its date, so that a rebuild without changes leaves the file as it was.
+        previous = json.loads(OUTPUT_DATASET.read_text(encoding="utf-8"))
+        if {**previous, "generatedAt": None} == {**dataset, "generatedAt": None}:
+            dataset["generatedAt"] = previous["generatedAt"]
     OUTPUT_DATASET.write_text(json.dumps(dataset, ensure_ascii=False), encoding="utf-8")
 
     kb = OUTPUT_DATASET.stat().st_size / 1024

@@ -1,17 +1,17 @@
-import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=1ee95724";
-import { AvataraGameView } from "./game-view.js?v=1ee95724";
-import { getAvataraStrings } from "./i18n.js?v=1ee95724";
-import { buildAvataraAnkiDeck, loadAvataraAnkiState, mergeAvataraAnkiStates, parseAvataraAnkiBackup, parseVerseHints, saveAvataraAnkiState, } from "./anki-engine.js?v=1ee95724";
-import { AvataraAnkiView } from "./anki-view.js?v=1ee95724";
-import { parseSynonyms } from "./synonyms.js?v=1ee95724";
-import { avataraDatasetLoader } from "./loader.js?v=1ee95724";
-import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=1ee95724";
-import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=1ee95724";
-import { AvataraStudyView } from "./study-view.js?v=1ee95724";
-import { AvataraSynthesisView } from "./synthesis-view.js?v=1ee95724";
-import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js?v=1ee95724";
-import { AvataraVerseQuestView } from "./verse-quest-view.js?v=1ee95724";
-import { parseSkeleton, parseWordGloss } from "./skeleton-engine.js?v=1ee95724";
+import { recordGameAttempt, recordGameSessionSummary } from "./game-engine.js?v=290b8929";
+import { AvataraGameView } from "./game-view.js?v=290b8929";
+import { getAvataraStrings } from "./i18n.js?v=290b8929";
+import { buildAvataraAnkiDeck, loadAvataraAnkiState, mergeAvataraAnkiStates, parseAvataraAnkiBackup, parseVerseHints, saveAvataraAnkiState, } from "./anki-engine.js?v=290b8929";
+import { AvataraAnkiView } from "./anki-view.js?v=290b8929";
+import { parseSynonyms } from "./synonyms.js?v=290b8929";
+import { avataraDatasetLoader } from "./loader.js?v=290b8929";
+import { applyImportedProgress, AvataraProgressStore, createEmptyAvataraProgress, parseAvataraBackupJson, serializeAvataraBackupJson, } from "./storage.js?v=290b8929";
+import { applyCardReview, toggleUnitRead, upsertExegeticalNote } from "./study-engine.js?v=290b8929";
+import { AvataraStudyView } from "./study-view.js?v=290b8929";
+import { AvataraSynthesisView } from "./synthesis-view.js?v=290b8929";
+import { createEmptyVerseQuest, parseVerseBank } from "./verse-quest-engine.js?v=290b8929";
+import { AvataraVerseQuestView } from "./verse-quest-view.js?v=290b8929";
+import { parseSkeleton, parseWordGloss } from "./skeleton-engine.js?v=290b8929";
 function esc(s) {
     return s
         .replace(/&/g, "&amp;")

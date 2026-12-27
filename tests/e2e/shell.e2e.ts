@@ -194,7 +194,8 @@ describe('1. Rail: 8 buttons, panel switching, .active, aria-*, collapse by acti
       expect(rows).toEqual(
         keys.map(([panel, ariaKey, lblKey]) => ({
           panel,
-          aria: t(ariaKey, 'en'),
+          // Its visible text is an abbreviation, so the text itself is the name and the title the description.
+          aria: panel === 'settings' ? null : t(ariaKey, 'en'),
           title: t(ariaKey, 'en'),
           lbl: t(lblKey, 'en'),
           iconHidden: 'true',
@@ -450,7 +451,7 @@ describe('1. Rail: 8 buttons, panel switching, .active, aria-*, collapse by acti
       await s.page.reload();
       await s.page.waitForSelector('.node-label.leaf');
       expect((await shellState(s.page)).cssW).toBe('260px');
-      expect((await shellState(s.page)).spW).toBe(260);
+      await waitPanelWidth(s.page, 260);
       await s.page.click('#panel-collapse');
       await waitPanelWidth(s.page, 0);
       expect((await shellState(s.page)).panelW).toBe('260');
@@ -1301,7 +1302,7 @@ describe('14. Debate toggle #btn-toggle-interlocutor (open/close only)', () => {
         const b = document.getElementById('btn-toggle-interlocutor')!;
         return [b.textContent, b.getAttribute('aria-expanded'), b.getAttribute('aria-label'), getComputedStyle(document.getElementById('interlocutor-container')!).display];
       });
-      expect(v).toEqual([t('debate_btn_open', 'en'), 'false', t('debateToggleAria', 'en'), 'none']);
+      expect(v).toEqual([t('debate_btn_open', 'en'), 'false', null, 'none']);
       noErrors(s);
     } finally {
       await s.dispose();
@@ -1337,7 +1338,6 @@ describe('14. Debate toggle #btn-toggle-interlocutor (open/close only)', () => {
       await s.page.click(railBtn('settings'));
       await s.page.select('#setting-lang', 'es');
       await s.page.waitForFunction((txt) => document.getElementById('btn-toggle-interlocutor')!.textContent === txt, {}, t('debate_btn_close', 'es'));
-      expect(await s.page.$eval('#btn-toggle-interlocutor', (b) => b.getAttribute('aria-label'))).toBe(t('debateToggleAria', 'es'));
       noErrors(s);
     } finally {
       await s.dispose();

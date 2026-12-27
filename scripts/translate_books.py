@@ -129,7 +129,6 @@ class GeminiTranslator:
             print(f"Edite: {ENV_FILE}")
             sys.exit(1)
 
-        print(f"  Chave API: {self.api_key[:12]}… (carregada de .env)")
         genai.configure(api_key=self.api_key)
         
         # Lista dos melhores modelos em ordem de preferência
@@ -386,16 +385,15 @@ def main():
 
     # Próximo livro na ordem
     ids = [bid for bid, _ in BOOK_ORDER]
-    if book_id in ids:
-        idx = ids.index(book_id)
-        if idx + 1 < len(ids):
-            next_id, next_title = BOOK_ORDER[idx + 1]
-            print(f"\n  Próximo livro: {next_title}")
-            print(f"  Comando:       python3 scripts/translate_books.py {next_id}")
-        else:
-            print("\n  ✅ Todos os livros concluídos!")
-            print("  Rode: python3 scripts/build_search_index.py")
-            print("  Rode: npm run build")
+    idx = ids.index(book_id)
+    if idx + 1 < len(ids):
+        next_id, next_title = BOOK_ORDER[idx + 1]
+        print(f"\n  Próximo livro: {next_title}")
+        print(f"  Comando:       python3 scripts/translate_books.py {next_id}")
+    else:
+        print("\n  ✅ Todos os livros concluídos!")
+        print("  Rode: python3 scripts/build_search_index.py")
+        print("  Rode: npm run build")
 
 
 if __name__ == "__main__":

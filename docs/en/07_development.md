@@ -21,7 +21,11 @@ Runtime dependency: @mlc-ai/web-llm (loaded lazily via dynamic import).
 
 | Command | Description |
 |---|---|
-| `npm test` | Run unit tests + generate coverage report (see `coverage/`) |
+| `npm test` | Unit and integration tests in jsdom, with coverage (must stay at 100 %) |
+| `npm run test:chromium` | The same tests in a real Chromium |
+| `npm run test:e2e` | The whole site in Chrome (Puppeteer); needs the site on port 8765 |
+| `npm run test:browser` | The Abhidhammāvatāra views at eight screen sizes (Playwright) |
+| `npm run test:python` | The data scripts in `scripts/`; first `pip install -r requirements-dev.txt` |
 | `npm run build` | Compile TypeScript (`tsc`) then stamp version hash |
 | `npm run watch` | `tsc --watch` for incremental compilation |
 | `npm run deploy` | Run `scripts/preparar_deploy.py` |
@@ -56,7 +60,9 @@ python3 scripts/version_js.py
 
 ## Tests
 
-Tests live in `tests/unit/`. Run with Vitest (jsdom environment).
+See [12_testing.md](12_testing.md) for all five suites, what each measures and what is left out.
+
+Unit tests live in `tests/unit/`. Run with Vitest (jsdom environment).
 
 Test setup: `tests/setup/setup.ts` initializes the DOM from `tests/setup/dom.html` before each test.
 

@@ -1,0 +1,3 @@
+# Tools of the Python test suite (npm run test:python)
+coverage==7.18.0
+pytest==9.2.0

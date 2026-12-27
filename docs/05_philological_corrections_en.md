@@ -150,3 +150,25 @@ A survey found 323 occurrences of "psíquico/psíquica" across the PT translatio
 Some instances of "estado" appear to translate `dhamma` in contexts where "dhamma" should be kept untranslated or rendered differently. A subset was caught by the bulk correction pass, but borderline cases where "estado" legitimately translates `bhāva` or `avasthā` were preserved.
 
 **Status:** Partially addressed. No systematic audit of borderline cases has been done.
+
+---
+
+## 7. Corrections of December 2026
+
+About 1,540 passages of the Portuguese and Spanish translations were corrected in three passes. Each pass is a script that can be run again (see `04_build_pipeline_en.md`, section 10), and `tests/scripts/test_language_policy.py` checks that nothing is left to correct.
+
+### Pāli spelling: 513 passages
+
+Forms that occur in no Pāli text of the corpus were replaced by the form in the Pāli of the same passage. Examples: "shavaṅga" → *bhavaṅga* (142 times), "sakkavādī" → *sakavādī*, "brahmajjāla" → *brahmajāla*, "vipassanūpakkilesa" → *vipassanupakkilesa*. Glosses in brackets that had lost their diacritics got them back. Legitimate variants (ṅ/ṃ, Sanskrit names, compounds made by the translator) were left alone.
+
+### Repeated terms: 453 passages
+
+An earlier pass replaced translated terms by the Pāli word, also where the sentence explained that word: "paññā, wisdom" had become "paññā, paññā". The term is now given once. Glossary entries that were left with no definition have one again, in the words of `09_abhidhamma_knowledge_base_en.md`, section 9.
+
+### Gender agreement: about 573 passages
+
+"Consciência/conciencia" had become *citta*, which is masculine, but the words around it stayed feminine: "un citta disociada" → "un citta disociado". Used as masculine: *citta, cetasika, jhāna, javana, rūpa*. Used as feminine: *vedanā, saññā, paññā, sati, taṇhā, pīti, kilesa*.
+
+### Limits
+
+The rules find known patterns only. They do not replace a human review of the translations (OI-009, OI-010 and OI-012 stay open).

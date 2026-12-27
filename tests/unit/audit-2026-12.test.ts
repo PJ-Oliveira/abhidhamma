@@ -327,8 +327,10 @@ describe("index.html / CSS accessibility", () => {
     const buttons = html.match(/<button class="rail-btn[^>]*>[\s\S]*?<\/button>/g) ?? [];
     expect(buttons.length).toBe(7);
     for (const b of buttons) {
-      expect(b).toMatch(/aria-label="[^"]+"/);
-      expect(b).toMatch(/data-i18n-aria-label="[^"]+"/);
+      // "Config." is an abbreviation of its title: there the visible text is the name (WCAG 2.5.3, label in name).
+      if (b.includes('data-panel="settings"')) expect(b).not.toContain("aria-label");
+      else expect(b).toMatch(/data-i18n-aria-label="[^"]+" aria-label="[^"]+"/);
+      expect(b).toMatch(/<span class="lbl" data-i18n="[^"]+">[^<]+<\/span>/);
       expect(b).toMatch(/<span class="icon" aria-hidden="true">/);
     }
   });

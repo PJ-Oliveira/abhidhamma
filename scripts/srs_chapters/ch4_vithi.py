@@ -96,7 +96,7 @@ def build_cards():
             "answer": {
                 "pt": "Surge uma das 10 consciências sensoriais duplas (dvipañcaviññāṇa: kusala-vipāka ou akusala-vipāka) conforme a porta e a desejabilidade do objeto. Depende da pasāda-rūpa da respectiva porta e possui apenas os 7 cetasikas universais.",
                 "en": "One of the 10 sense-consciousnesses (dvipañcaviññāṇa: kusala- or akusala-vipāka) arises according to door and object desirability. Depends on the respective pasāda-rūpa base and has only the 7 universal cetasikas.",
-                "es": "Surge una de las 10 conciencias sensoriales (dvipañcaviññāṇa) según puerta y deseabilidad del objeto. Depende de la pasāda-rūpa respectiva y tiene solo los 7 cetasikas universales.",
+                "es": "Surge una de las 10 conciencias sensoriales (dvipañcaviññāṇa) según la puerta y lo deseable que sea el objeto. Depende de la pasāda-rūpa respectiva y tiene solo los 7 cetasikas universales.",
             },
             "source": {"as": "IV.6", "cma": "IV §6", "segId": 288},
         },
@@ -154,7 +154,7 @@ def build_cards():
                 "es": "¿Cuándo ocurren los 2 momentos finales de Tadārammaṇa (momentos 16–17) y qué condiciones estrictas los rigen?",
             },
             "answer": {
-                "pt": "Tadārammaṇa (2 momentos, desempenhados por 11 cittas: 3 santīraṇas + 8 mahāvipākas) ocorre APENAS quando: (1) o ser pertence ao plano kāmāvacara, (2) os javanas são kāmāvacara, e (3) o objeto é kāmāvacara e muito intenso (atimahanta na porta física ou vibhūta na porta mental). Ao final do 17º momento, o objeto material cessa junto com o 2º tadārammaṇa e a mente retorna ao bhavaṅga.",
+                "pt": "Tadārammaṇa (2 momentos, desempenhados por 11 cittas: 3 santīraṇas + 8 mahāvipākas) ocorre APENAS quando: (1) o ser pertence ao plano kāmāvacara, (2) os javanas são kāmāvacara, e (3) o objeto é kāmāvacara e muito intenso (atimahanta na porta física ou vibhūta na porta mental). Ao final do 17º momento, o objeto material cessa junto com o 2º tadārammaṇa e o citta retorna ao bhavaṅga.",
                 "en": "Tadārammaṇa (2 moments, performed by 11 cittas: 3 santīraṇas + 8 mahāvipākas) occurs ONLY when: (1) the being is in kāma-bhūmi, (2) javanas are kāmāvacara, and (3) the object is kāmāvacara and very strong (atimahanta / vibhūta). At the end of moment 17, the material object ceases alongside the 2nd tadārammaṇa.",
                 "es": "Tadārammaṇa (2 momentos, 11 cittas) ocurre SOLO cuando: (1) el ser está en kāma-bhūmi, (2) los javanas son kāmāvacara y (3) el objeto es kāmāvacara y muy intenso. Al fin del momento 17, el objeto material cesa junto con el 2.º tadārammaṇa.",
             },
@@ -211,7 +211,7 @@ def build_cards():
             "prompt": {
                 "pt": "Qual é a sequência exata de momentos no Appanā-javana-vāra (obtenção de Jhāna ou Caminho/Fruto Supramundano)?",
                 "en": "What is the exact sequence of moments in an Appanā-javana-vāra (Jhāna absorption or Path/Fruition attainment)?",
-                "es": "¿Cuál es la secuencia exacta de momentos en el Appanā-javana-vāra (absorción Jhāna o logro de Camino/Fruto)?",
+                "es": "¿Cuál es la secuencia exacta de momentos en el Appanā-javana-vāra (Jhāna o logro de Camino/Fruto)?",
             },
             "answer": {
                 "pt": "Bhavaṅga-calana → Bhavaṅgupaccheda → Manodvārāvajjana → Javanas preparatórios (kāmāvacara tihetuka: Parikamma [preparação], Upacāra [acesso], Anuloma [conformidade], Gotrabhū [mudança de linhagem — ou Vodāna na purificação do 2º–4º caminho]) → Appanā-javana (1 momento no 1º jhāna ou 1 Magga + 2–3 Phalas; nunca há tadārammaṇa).",

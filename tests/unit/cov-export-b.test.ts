@@ -8,6 +8,7 @@ import {
   type LangMode,
 } from '../../src/export.js';
 import type { Segment } from '../../src/types.js';
+import { IN_BROWSER } from '../setup/environment.js';
 import { dec, enc, freshExport, jsonResponse, parseXml, TTF, TTF_ITA, unzip, zipMap } from './cov-export-helpers.js';
 
 const aType = (d: Document, t: string) => Array.from(d.getElementsByTagName('a')).find((a) => a.getAttribute('epub:type') === t)!;
@@ -131,23 +132,24 @@ describe('buildPrintHtml', () => {
 
   it('embedded fonts: data URIs replace file URLs individually; without them the document base is used', () => {
     const plain = buildPrintHtml(SEGS, 'T', 'en', '', new Map());
-    expect(plain).toContain("src: url('http://localhost:3000/fonts/GentiumBookPlus-Regular.ttf') format('truetype');");
-    expect(plain).toContain("src: url('http://localhost:3000/fonts/GentiumBookPlus-Italic.ttf') format('truetype');");
+    expect(plain).toContain(`src: url('${location.origin}/fonts/GentiumBookPlus-Regular.ttf') format('truetype');`);
+    expect(plain).toContain(`src: url('${location.origin}/fonts/GentiumBookPlus-Italic.ttf') format('truetype');`);
     const both = buildPrintHtml(SEGS, 'T', 'en', '', new Map(), undefined, undefined, undefined, { regDataUri: 'data:R', itaDataUri: 'data:I' });
     expect(both).toContain("src: url('data:R') format('truetype');");
     expect(both).toContain("src: url('data:I') format('truetype');");
     const regOnly = buildPrintHtml(SEGS, 'T', 'en', '', new Map(), undefined, undefined, undefined, { regDataUri: 'data:R' });
     expect(regOnly).toContain("src: url('data:R') format('truetype');");
-    expect(regOnly).toContain("src: url('http://localhost:3000/fonts/GentiumBookPlus-Italic.ttf')");
+    expect(regOnly).toContain(`src: url('${location.origin}/fonts/GentiumBookPlus-Italic.ttf')`);
     const itaOnly = buildPrintHtml(SEGS, 'T', 'en', '', new Map(), undefined, undefined, undefined, { itaDataUri: 'data:I' });
-    expect(itaOnly).toContain("src: url('http://localhost:3000/fonts/GentiumBookPlus-Regular.ttf')");
+    expect(itaOnly).toContain(`src: url('${location.origin}/fonts/GentiumBookPlus-Regular.ttf')`);
     expect(itaOnly).toContain("src: url('data:I') format('truetype');");
     const empty = buildPrintHtml(SEGS, 'T', 'en', '', new Map(), undefined, undefined, undefined, {});
-    expect(empty).toContain('http://localhost:3000/fonts/GentiumBookPlus-Regular.ttf');
+    expect(empty).toContain(`${location.origin}/fonts/GentiumBookPlus-Regular.ttf`);
   });
 });
 
-describe('document base URL (getBaseHref) as seen in the font links of the print HTML', () => {
+// A real browser does not let anyone replace `window`.
+describe.skipIf(IN_BROWSER)('document base URL (getBaseHref) as seen in the font links of the print HTML', () => {
   const baseOf = (html: string) => html.match(/url\('([^']*)fonts\/GentiumBookPlus-Regular\.ttf'\)/)![1];
   it('http(s) locations use origin + directory of the pathname', () => {
     vi.stubGlobal('window', { location: { href: 'https://example.org/a/b/index.html', origin: 'https://example.org', pathname: '/a/b/index.html' } });
@@ -337,7 +339,7 @@ describe('buildEpub (single work)', () => {
     const parts = nav.querySelectorAll('nav#toc > ol > li');
     expect(parts).toHaveLength(1);
     expect(parts[0]!.querySelector('a.toc-part-label')!.getAttribute('href')).toBe('content.xhtml');
-    expect(Array.from(parts[0]!.querySelectorAll('ol a')).map((a) => a.getAttribute('href'))).toEqual(['content.xhtml#content_ch1', 'content.xhtml#content_sub1']);
+    expect(Array.from(parts[0]!.querySelectorAll(':scope > ol a')).map((a) => a.getAttribute('href'))).toEqual(['content.xhtml#content_ch1', 'content.xhtml#content_sub1']);
     const lm = Array.from(nav.querySelectorAll('nav[hidden] a')).map((a) => [a.getAttribute('epub:type'), a.getAttribute('href'), a.textContent]);
     expect(lm).toEqual([
       ['toc', 'nav.xhtml', 'Índice'],
@@ -883,7 +885,7 @@ describe('buildFullCorpusPrintHtml', () => {
         return jsonResponse({ entries: [] });
       });
     const urlFor = (html: string, which: 'Regular' | 'Italic') => html.match(new RegExp(`src: url\\('([^']*)'\\) format\\('truetype'\\);\\n  font-weight: normal;\\n  font-style: ${which === 'Regular' ? 'normal' : 'italic'}`))![1]!;
-    const base = 'http://localhost:3000/fonts/';
+    const base = `${location.origin}/fonts/`;
 
     // wrong magic bytes on both
     let { exp } = await freshExport();

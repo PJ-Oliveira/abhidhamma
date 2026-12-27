@@ -328,6 +328,9 @@ def sync_toc(work_id, moved):
 
 
 def main():
+    unknown = set(sys.argv[1:]) - {"--check"}
+    if unknown:  # a mistyped option must not write to the corpus
+        sys.exit(f"Unknown option: {' '.join(sorted(unknown))}\nUsage: repair_corpus_2026_12.py [--check]")
     check = "--check" in sys.argv
     table = json.loads(TABLE.read_text("utf-8"))
     manifest = json.loads((WORKS.parent / "manifest.json").read_text("utf-8"))

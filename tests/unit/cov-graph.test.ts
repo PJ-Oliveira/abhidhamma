@@ -50,6 +50,8 @@ interface BootOpts {
   trLang?: string;
 }
 
+let randomCalls = 0;
+
 async function boot(o: BootOpts = {}) {
   vi.resetModules();
   window.addEventListener = ((type: string, fn: any, opts?: any) => {
@@ -97,7 +99,12 @@ async function boot(o: BootOpts = {}) {
       unobserve() {}
     }
   );
-  vi.spyOn(Math, 'random').mockReturnValue(0.5);
+  // Counts only the calls of graph.ts: in a browser the test runner uses Math.random too.
+  randomCalls = 0;
+  vi.spyOn(Math, 'random').mockImplementation(() => {
+    if (/\/src\/graph\./.test(new Error().stack!)) randomCalls++;
+    return 0.5;
+  });
   const fetchMock = vi.fn(
     o.fetchImpl ??
       (async () => ({
@@ -134,7 +141,10 @@ function centers(ops: Op[]): Array<[number, number]> {
 }
 const canvasOf = (env: Env) => env.container.querySelector('canvas')!;
 function mouse(env: Env, type: string, x: number, y: number) {
-  canvasOf(env).dispatchEvent(new MouseEvent(type, { clientX: x + env.rect.left!, clientY: y + env.rect.top! }));
+  const event = new MouseEvent(type);
+  // Set directly: a browser rounds the coordinates given to the constructor.
+  Object.defineProperties(event, { clientX: { value: x + env.rect.left! }, clientY: { value: y + env.rect.top! } });
+  canvasOf(env).dispatchEvent(event);
 }
 /** Moves the node currently drawn at `from` to `to` by dragging, then releases with mouseleave (does not restart the simulation). */
 function dragTo(env: Env, from: [number, number], to: [number, number]) {
@@ -351,7 +361,7 @@ describe('graph.ts: sizing, ResizeObserver and window resize', () => {
     env.initGraphPanel(env.container);
     await vi.waitFor(() => expect(env.container.querySelectorAll('select')[0]!.options.length).toBeGreaterThan(1));
     expect(env.raf.count).toBe(0);
-    expect(Math.random).not.toHaveBeenCalled();
+    expect(randomCalls).toBe(0);
     expect(canvasOf(env).style.width).toBe('');
     // too small (either axis, boundary 100 is exclusive) -> ignored
     env.fire([{ w: 100, h: 500 }, { w: 600, h: 100 }, { w: 50, h: 50 }]);
@@ -362,12 +372,12 @@ describe('graph.ts: sizing, ResizeObserver and window resize', () => {
     env.rect.height = 500;
     env.fire([{ w: 600, h: 500 }]);
     expect(canvasOf(env).style.width).toBe('600px');
-    expect(Math.random).toHaveBeenCalledTimes(6); // 3 nodes x (x, y)
+    expect(randomCalls).toBe(6); // 3 nodes x (x, y)
     expect(env.raf.count).toBe(1);
     expect(env.cancelRaf).toHaveBeenCalledTimes(1);
     // second observation: restarts simulation but does NOT scatter nodes again
     env.fire([{ w: 610, h: 510 }]);
-    expect(Math.random).toHaveBeenCalledTimes(6);
+    expect(randomCalls).toBe(6);
     expect(env.raf.count).toBe(2);
     expect(env.cancelRaf).toHaveBeenCalledTimes(2);
   });
@@ -386,10 +396,10 @@ describe('graph.ts: sizing, ResizeObserver and window resize', () => {
     env.fire([{ w: 700, h: 300 }]);
     expect(canvasOf(env).style.width).toBe('700px');
     expect(env.raf.count).toBe(0);
-    expect(Math.random).not.toHaveBeenCalled();
+    expect(randomCalls).toBe(0);
     release();
     await vi.waitFor(() => expect(env.raf.count).toBe(1));
-    expect(Math.random).toHaveBeenCalledTimes(6);
+    expect(randomCalls).toBe(6);
   });
 
   it('multiple observer entries each trigger a resize/restart', async () => {
@@ -417,7 +427,7 @@ describe('graph.ts: sizing, ResizeObserver and window resize', () => {
     const env = await boot();
     await loaded(env);
     expect(env.raf.count).toBe(1);
-    expect(Math.random).toHaveBeenCalledTimes(6);
+    expect(randomCalls).toBe(6);
     expect(env.cancelRaf).toHaveBeenCalledTimes(1); // startSimulation cancels the previous frame (id 0)
     expect(env.cancelRaf).toHaveBeenCalledWith(0);
     // first frame was already drawn by startSimulation->tick
@@ -889,12 +899,12 @@ describe('graph.ts: filters', () => {
   it('khandha filter shows only matching nodes and edges between visible nodes, re-scatters visible nodes and restarts the simulation', async () => {
     const { env, k } = await ready();
     const before = env.raf.count;
-    (Math.random as any).mockClear();
+    randomCalls = 0;
     k.value = 'sankhara';
     k.dispatchEvent(new Event('change'));
     expect(env.raf.count).toBe(before + 1);
     expect(env.cancelRaf).toHaveBeenCalled();
-    expect(Math.random).toHaveBeenCalledTimes(2); // only the single visible node is re-scattered (x and y)
+    expect(randomCalls).toBe(2); // only the single visible node is re-scattered (x and y)
     const ops = frame(env);
     expect(nodeLabels(ops)).toEqual(['Contact']);
     expect(edgeLabels(ops)).toEqual([]);
@@ -902,9 +912,9 @@ describe('graph.ts: filters', () => {
     k.dispatchEvent(new Event('change'));
     expect(nodeLabels(frame(env))).toEqual(['Consciousness']);
     k.value = 'all';
-    (Math.random as any).mockClear();
+    randomCalls = 0;
     k.dispatchEvent(new Event('change'));
-    expect(Math.random).toHaveBeenCalledTimes(6);
+    expect(randomCalls).toBe(6);
     const all = frame(env);
     expect(nodeLabels(all)).toEqual(['Consciousness', 'Contact', 'Matter']);
     expect(edgeLabels(all)).toEqual(['sahajata ↔', 'arammana', 'custom_edge']);
@@ -920,10 +930,10 @@ describe('graph.ts: filters', () => {
 
   it('paṭṭhāna filter keeps only edges of that type (and still only between visible nodes) without moving nodes', async () => {
     const { env, p, k } = await ready();
-    (Math.random as any).mockClear();
+    randomCalls = 0;
     p.value = 'arammana';
     p.dispatchEvent(new Event('change'));
-    expect(Math.random).not.toHaveBeenCalled();
+    expect(randomCalls).toBe(0);
     expect(edgeLabels(frame(env))).toEqual(['arammana']);
     expect(nodeLabels(frame(env))).toEqual(['Consciousness', 'Contact', 'Matter']);
     p.value = 'sahajata';

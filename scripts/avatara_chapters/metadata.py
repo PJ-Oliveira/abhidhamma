@@ -305,12 +305,12 @@ CHAPTERS_META = [
         "chapter": 20, "act": "act4_vipassana_patthana",
         "paliTitle": "20. Vīsatimo paricchedo", "paliSubhead": "Maggāmaggañāṇadassanavisuddhiniddeso",
         "title": {"pt": "Purificação do Caminho e do Não-Caminho", "en": "Purification of Path and Not-Path", "es": "Purificación del Camino y No-Camino"},
-        "focus": {"pt": "Sammasana-ñāṇa, 50 características de udayabbaya (25 surgimento + 25 cessação) e os 10 vipassanūpakkilesas.", "en": "Sammasana-ñāṇa, 50 characteristics of udayabbaya (25 rise + 25 fall), and the 10 corruptions of insight.", "es": "Sammasana-ñāṇa, 50 características de udayabbaya y las 10 corrupciones de la introspección."},
+        "focus": {"pt": "Sammasana-ñāṇa, 50 características de udayabbaya (25 surgimento + 25 cessação) e os 10 vipassanupakkilesas.", "en": "Sammasana-ñāṇa, 50 characteristics of udayabbaya (25 rise + 25 fall), and the 10 corruptions of insight.", "es": "Sammasana-ñāṇa, 50 características de udayabbaya y las 10 corrupciones de la introspección."},
         "verseRange": "vv. 1263–1297",
         "mulaSegStart": 2820, "mulaSegEnd": 2893, "puranaSegStart": 704, "puranaSegEnd": 716, "abhinavaSegStart": 2173, "abhinavaSegEnd": 2200,
         "keyFeatures": [
             {"pt": "50 aspectos de udayabbaya (5 khandhas × 5 origens × 2)", "en": "50 aspects of udayabbaya (5 khandhas × 5 causes × 2)", "es": "50 aspectos de udayabbaya (5 khandhas × 5 causas × 2)"},
-            {"pt": "10 vipassanūpakkilesas (obhāsa, ñāṇa, pīti, passaddhi…)", "en": "10 vipassanūpakkilesas (illumination, knowledge, rapture, calm…)", "es": "10 vipassanūpakkilesas (luminosidad, conocimiento, júbilo, calma…)"},
+            {"pt": "10 vipassanupakkilesas (obhāsa, ñāṇa, pīti, passaddhi…)", "en": "10 vipassanupakkilesas (illumination, knowledge, rapture, calm…)", "es": "10 vipassanupakkilesas (luminosidad, conocimiento, júbilo, calma…)"},
         ],
     },
     {

@@ -435,9 +435,10 @@ export function initDictionaryPanel(inputEl: HTMLInputElement, resultsEl: HTMLEl
     }
 
     if (!dictReady) {
-      renderHint("dictNotReady");
+      renderHint("loading");
       void ensureLoaded().then(() => {
         if (dictReady) render();
+        else renderHint("loadFailed");
       });
       return;
     }

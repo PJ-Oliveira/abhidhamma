@@ -938,7 +938,7 @@ NODES += [
     ("c20.fifty", "c20", "Paññāsa lakkhaṇa", L("As cinquenta características", "The fifty characteristics", "Las cincuenta características"), None),
     ("c20.similes", "c20", "Dasa upamā", L("Linha na água, bananeira, sonho, ilusão", "Line on water, banana tree, dream, illusion", "Línea en el agua, bananero, sueño, ilusión"), None),
     ("c20.first", "c20", "Taruṇavipassanā", L("O primeiro conhecimento, ainda tenro", "The first knowledge, still tender", "El primer conocimiento, aún tierno"), None),
-    ("c20.upakkilesa", "c20", "Vipassanūpakkilesa (10)", L("As dez imperfeições da visão profunda", "The ten imperfections of insight", "Las diez imperfecciones de la visión profunda"), ct(12, 35, 36, 52, 28, 29, 2, 34, 11)),
+    ("c20.upakkilesa", "c20", "Vipassanupakkilesa (10)", L("As dez imperfeições da visão profunda", "The ten imperfections of insight", "Las diez imperfecciones de la visión profunda"), ct(12, 35, 36, 52, 28, 29, 2, 34, 11)),
     ("c20.obhasa", "c20", "Obhāsa", L("O brilho, e o engano de 'alcancei o caminho'", "Radiance, and the mistake 'I attained the path'", "El brillo, y el error 'he alcanzado el camino'"), None),
     ("c20.piti", "c20", "Pīti", L("A pīti da visão profunda", "The pīti of insight", "La pīti de la visión profunda"), ct(12)),
     ("c20.passaddhi", "c20", "Passaddhi", L("A tranquilidade, a leveza, a maleabilidade", "Tranquility, lightness, pliancy", "Tranquilidad, ligereza, maleabilidad"), ct(35, 36, 37, 38, 39, 40)),

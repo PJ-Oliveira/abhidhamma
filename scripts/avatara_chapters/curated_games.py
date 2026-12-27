@@ -475,7 +475,7 @@ EKAVIDHADI_MATRIX_CHALLENGES = [
         "paliContext": "Pañcakkhandhesu ekekassa pañcahi paccayehi udayo ca vayo ca = paññāsa.",
         "options": [
             _loc("5 khandhas × 5 aspectos de surgimento (4 causas + momento) = 25, mais 25 de cessação = 50", "5 khandhas × 5 rise aspects (4 conditions + momentary rise) = 25, plus 25 fall aspects = 50", "5 khandhas × 5 aspectos de surgimiento = 25, más 25 de cesación = 50"),
-            _loc("10 vipassanūpakkilesas × 5 jhānas = 50", "10 corruptions of insight × 5 jhānas = 50", "10 corrupciones de insight × 5 jhānas = 50"),
+            _loc("10 vipassanupakkilesas × 5 jhānas = 50", "10 corruptions of insight × 5 jhānas = 50", "10 corrupciones de insight × 5 jhānas = 50"),
             _loc("25 sobhana cetasikas × 2 tempos = 50", "25 beautiful cetasikas × 2 times = 50", "25 cetasikas bellos × 2 tiempos = 50"),
             _loc("5 sentidos × 10 características de anicca = 50", "5 senses × 10 impermanence marks = 50", "5 sentidos × 10 marcas de anicca = 50"),
         ],
@@ -749,7 +749,7 @@ CODANA_ARENA_CHALLENGES = [
     {
         "id": "cd_ch20_upakkilesa_trap",
         "chapter": 20,
-        "debateTitle": _loc("A Armadilha dos 10 Vipassanūpakkilesas", "The Trap of the 10 Corruptions of Insight", "La Trampa de las 10 Corrupciones de Insight"),
+        "debateTitle": _loc("A Armadilha dos 10 Vipassanupakkilesas", "The Trap of the 10 Corruptions of Insight", "La Trampa de las 10 Corrupciones de Insight"),
         "opponentThesis": _loc(
             "Quando o meditador em udayabbaya experimenta intensa luminosidade (obhāsa), júbilo (pīti) e equanimidade extraordinária, isso significa que ele já atingiu o Caminho Supramundano (Magga).",
             "When a meditator in udayabbaya experiences intense radiance (obhāsa), rapture (pīti), and extraordinary equanimity, it proves attainment of the Supramundane Path.",
@@ -765,7 +765,7 @@ CODANA_ARENA_CHALLENGES = [
         "refutationOptions": [
             _loc("Os 10 estados (de obhāsa a nikanti) são 'não-caminho' (amagga) quando apropriados com apego; devem ser contemplados como impermanentes (anicca) para restabelecer o verdadeiro caminho (Maggāmaggañāṇadassana).", "The 10 phenomena (obhāsa through nikanti) are 'not-path' (amagga) when clung to; discerning them as impermanent restores the genuine path.", "Los 10 estados son 'no-camino' (amagga) si generan apego; contemplarlos como impermanentes restablece el verdadero camino."),
             _loc("O meditador deve abandonar vipassanā e cultivar apenas obhāsa.", "The meditator should drop vipassanā and cultivate radiance alone.", "El meditador debe abandonar vipassanā y cultivar solo la luminosidad."),
-            _loc("Os 10 vipassanūpakkilesas só ocorrem em não-meditadores.", "The 10 corruptions occur only in non-meditators.", "Las 10 corrupciones solo ocurren en no meditadores."),
+            _loc("Os 10 vipassanupakkilesas só ocorrem em não-meditadores.", "The 10 corruptions occur only in non-meditators.", "Las 10 corrupciones solo ocurren en no meditadores."),
         ],
         "correctRefutationIndex": 0,
         "tikaAuthority": _loc(

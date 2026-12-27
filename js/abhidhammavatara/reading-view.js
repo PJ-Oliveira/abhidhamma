@@ -1,5 +1,5 @@
-import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=1ee95724";
-import { glossOf, groupNodeOf, nodePath, tokenizeLine, } from "./skeleton-engine.js?v=1ee95724";
+import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=290b8929";
+import { glossOf, groupNodeOf, nodePath, tokenizeLine, } from "./skeleton-engine.js?v=290b8929";
 const COPY = {
     pt: {
         read: "Ler e entender",

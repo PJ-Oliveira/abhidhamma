@@ -1,4 +1,4 @@
-import { beforeEach, describe, expect, it } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vitest";
 import * as fs from "node:fs";
 import * as path from "node:path";
 import {
@@ -731,9 +731,7 @@ describe("Teto Estrito de 12 Novas/Dia e Revisão Máxima após concluir a dose 
       const mockFile = { text: async () => serializeProgressBackup(backup) } as unknown as File;
       Object.defineProperty(fileInput, "files", { value: [mockFile], configurable: true });
       fileInput.dispatchEvent(new Event("change"));
-      await new Promise((r) => setTimeout(r, 50));
-
-      expect(loadMnemonicNotes()["c0.citta_atom"]).toBe("Nota importada");
+      await vi.waitFor(() => expect(loadMnemonicNotes()["c0.citta_atom"]).toBe("Nota importada"));
       expect(localStorage.getItem("atp.abhidhamma.anki.cards.v1")).toContain("c0.citta_atom");
       expect(localStorage.getItem("abhidhamma_mnemonic_lab_v1")).toContain("citta:3");
       host.remove();

@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, vi } from 'vitest';
 import * as fs from 'node:fs';
 import * as path from 'node:path';
 import { 
@@ -357,8 +357,10 @@ describe('Export Module', () => {
     expect(pdfHtml).toContain('<html lang="es">');
 
     // 6. Full-corpus EPUB with empty manifest produces non-empty valid <ol> in nav.xhtml
+    vi.stubGlobal('fetch', async () => new Response('', { status: 404 })); // no dictionary: no glossary either
     const emptyCorpusBytes = await buildFullCorpusEpub({ groups: {} } as any, 'es', () => {});
     const emptyCorpusText = new TextDecoder().decode(emptyCorpusBytes);
+    vi.unstubAllGlobals();
     expect(emptyCorpusText).toContain('<dc:language>es</dc:language>');
     expect(emptyCorpusText).toContain('<li><a href="nav.xhtml">Índice</a></li>');
   });

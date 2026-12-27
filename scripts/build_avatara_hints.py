@@ -157,11 +157,7 @@ class Resolver:
             # Every real content part must be glossed; a part the dictionary cannot gloss makes the whole gloss unreliable.
             if not core or any(g is None for g in glosses):
                 return None
-            # One content part is fine only when the rest of the compound is particles ("tatha+eva+akusala").
-            if len(core) < 2 and any(part not in COMPOUND_PARTICLES and len(part) > 2 for part in pieces if part not in core):
-                return None
-            parts = glosses
-            joined = {lang: " + ".join(g[lang] for g in parts) for lang in ("pt", "en", "es")}
+            joined = {lang: " + ".join(g[lang] for g in glosses) for lang in ("pt", "en", "es")}
             if any(len(text) > MAX_COMPOUND_GLOSS_CHARS for text in joined.values()):
                 return None
             return joined

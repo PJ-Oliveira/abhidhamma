@@ -70,5 +70,7 @@ def prepare_dist():
     print("   API keys in .env and internal source files are excluded.\n")
 
 if __name__ == "__main__":
+    # Every path here is relative to the project, and dist/ is deleted: never use the caller's folder.
+    os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     run_build()
     prepare_dist()

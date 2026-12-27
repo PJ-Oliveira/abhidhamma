@@ -2,6 +2,7 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { searchIndexFiles, searchResponse } from './search-index-helper.js';
 import { t } from '../../src/i18n.js';
 import { APP_OFFLINE_CACHE_NAME } from '../../src/abhidhamma-srs/offline-store.js';
+import { IN_BROWSER } from '../setup/environment.js';
 import { bootApp, disposeBoot, MANIFEST, json, $, $$, waitUntil, setWidth, setHeight, openWorkByTree, indexHtml } from './cov-shell-helpers.js';
 
 let log: ReturnType<typeof vi.spyOn>;
@@ -330,6 +331,18 @@ describe('app.ts icon rail, side panel and resizer', () => {
   const panelRect = (w: number) => vi.spyOn($('#side-panel'), 'getBoundingClientRect').mockReturnValue({ width: w } as DOMRect);
   const root = () => document.documentElement.style;
 
+  it('works at the default width when the browser refuses storage', async () => {
+    const refuse = (): never => { throw new DOMException('refused', 'SecurityError'); };
+    vi.spyOn(Storage.prototype, 'getItem').mockImplementation(refuse);
+    vi.spyOn(Storage.prototype, 'setItem').mockImplementation(refuse);
+    await bootApp();
+    panelRect(260);
+    $('#panel-collapse').click();
+    expect($('#side-panel').classList.contains('collapsed')).toBe(true);
+    $('#panel-collapse').click();
+    expect($('#side-panel').classList.contains('collapsed')).toBe(false);
+  });
+
   it('initial panelW: at least 120 px', async () => {
     await bootApp({ storage: { panelW: '300' } });
     expect(root().getPropertyValue('--panel-w')).toBe('300px');
@@ -362,6 +375,7 @@ describe('app.ts icon rail, side panel and resizer', () => {
 
   it('expand uses the default width when nothing is saved and at least 120px when the saved width is smaller', async () => {
     await bootApp();
+    panelRect(0);
     $('#panel-collapse').click();
     $('#panel-collapse').click();
     expect(root().getPropertyValue('--panel-w')).toBe('');
@@ -373,6 +387,7 @@ describe('app.ts icon rail, side panel and resizer', () => {
 
   it('a zero rendered width is not saved', async () => {
     await bootApp();
+    panelRect(0);
     $('#panel-collapse').click();
     expect(localStorage.getItem('panelW')).toBeNull();
   });
@@ -1322,7 +1337,8 @@ describe('app.ts interlocutor (debate) toggle', () => {
     }
   });
 
-  it('shows an error label and logs when the panel module cannot be loaded; a later click retries', async () => {
+  // Replacing a module again after vi.resetModules() only works in Node.
+  it.skipIf(IN_BROWSER)('shows an error label and logs when the panel module cannot be loaded; a later click retries', async () => {
     vi.doMock('../../src/ai-feature/ui.js', () => {
       throw new Error('chunk failed');
     });

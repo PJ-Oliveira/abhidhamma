@@ -1,4 +1,4 @@
-import { DEFAULT_ANKI_CONFIG, DEFAULT_LEARN_AHEAD_MS, createInitialAnkiCardState, isCardMemorized, localDayString, normalizeAnkiConfig, scheduleAnkiCard, } from "../abhidhamma-srs/scheduler.js?v=1ee95724";
+import { DEFAULT_ANKI_CONFIG, DEFAULT_LEARN_AHEAD_MS, createInitialAnkiCardState, isCardMemorized, localDayString, normalizeAnkiConfig, scheduleAnkiCard, } from "../abhidhamma-srs/scheduler.js?v=290b8929";
 export const AVATARA_ANKI_STORAGE_KEY = "abhidhammavatara.anki.v1";
 const WORD_RE = /[\p{L}\p{M}]+/gu;
 export function paliDifficulty(lines) {

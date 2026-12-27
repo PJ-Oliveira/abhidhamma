@@ -1,6 +1,7 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { t } from '../../src/i18n.js';
 import { APP_OFFLINE_CACHE_NAME, VAULT_CACHE_NAME } from '../../src/abhidhamma-srs/offline-store.js';
+import { IN_BROWSER } from '../setup/environment.js';
 import { bootApp, disposeBoot, indexHtml, dossierHtml, json, chunk, $, $$, waitUntil, setWidth, openWorkByTree, COMM_CHUNK } from './cov-shell-helpers.js';
 
 let warn: ReturnType<typeof vi.spyOn>;
@@ -50,7 +51,8 @@ describe('app.ts init', () => {
     expect($('#content .welcome')).not.toBeNull();
   });
 
-  it('missing mandatory DOM element rejects init with a clear message', async () => {
+  // Listens to a rejection through Node's process.
+  it.skipIf(IN_BROWSER)('missing mandatory DOM element rejects init with a clear message', async () => {
     const saved = process.listeners('unhandledRejection');
     process.removeAllListeners('unhandledRejection');
     const got: any[] = [];
@@ -510,6 +512,22 @@ describe('app.ts dossier', () => {
     expect($('#chapter-nav').hidden).toBe(true);
   });
 
+  it.each([
+    ['dossier', 'sukkhavipassaka.html', '#/dossier/sukkhavipassaka', '#/dossier/sukkhavipassaka?p=2', '.dossier-root'],
+    ['text', 'mula__0.json', '#/tipitaka/dhammasangani/mula/0', '#/tipitaka/dhammasangani/mula/0?seg=1', '.seg'],
+  ])('a link to a %s that could not be loaded tries again; once loaded, it is not loaded twice', async (_n, file, hash, again, ready) => {
+    let failures = 1;
+    let requests = 0;
+    await bootApp({ hash, skipWait: true, router: (u) => (u.includes(file) && (requests++, failures-- > 0) ? new Response('x', { status: 500 }) : undefined) });
+    await waitUntil(() => expect($('#content').textContent).toBe(t('loadFailed', 'en')));
+    location.hash = again;
+    await waitUntil(() => expect(document.querySelector(`#content ${ready}`)).not.toBeNull());
+    const loaded = requests;
+    location.hash = `${hash}?`;
+    await new Promise((r) => setTimeout(r, 30));
+    expect(requests).toBe(loaded);
+  });
+
   it('an outdated dossier load (superseded by a work) neither renders nor errors', async () => {
     let release!: () => void;
     const gate = new Promise<void>((r) => (release = r));
@@ -792,7 +810,8 @@ describe('app.ts chapter nav for regular works (segment -> chunk mapping)', () =
   });
 
   it('without count every chapter maps to chunk 0', async () => {
-    await bootApp({ hash: '#/tipitaka/countwork/attha/1', waitFor: () => expect($('#chunk-indicator').textContent).toBe('2 / 2') });
+    await bootApp({ hash: '#/tipitaka/countwork/attha/1', waitFor: () => expect($$('#content .seg').length).toBeGreaterThan(0) });
+    expect($('#chunk-indicator').textContent).toBe('2 / 2');
     await clickChapter(0);
     await waitUntil(() => expect($('#chunk-indicator').textContent).toBe('1 / 2'));
   });

@@ -1,9 +1,9 @@
-import { settings } from "../state.js?v=1ee95724";
-import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, } from "./data.js?v=1ee95724";
-import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=1ee95724";
-import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=1ee95724";
-import { buildReverseChoices, cittaProgressKey, naryProgressKey, computeChapterScopeProgress, computeMnemonicProgressSummary, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, pickNextBinaryChallenge, pickNextPeriodicChallenge, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=1ee95724";
-import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=1ee95724";
+import { settings } from "../state.js?v=290b8929";
+import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, PERIODIC_ELEMENTS_72, } from "./data.js?v=290b8929";
+import { CANONICAL_CHAPTERS_META, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=290b8929";
+import { MULA_SYNTHESIS_ITEMS, SYNTHESIS_AXIS_META, } from "./chapters/ch0-synthesis.js?v=290b8929";
+import { buildReverseChoices, cittaProgressKey, naryProgressKey, computeChapterScopeProgress, computeMnemonicProgressSummary, computeProgressMetric, defaultNarySwitchesForChapter, defaultNarySwitchesForSubmatrix, evaluateNaryChallenge, getMasteryScoreForLevel, getNaryItemsForChapter, pickNextNaryChapterChallenge, defaultSwitchStateForFamily, evaluateChemicalSynthesis, getSynthesizableCittas, loadMnemonicProgress, mergeMnemonicProgress, nextLeastMastered, pickNextBinaryChallenge, pickNextPeriodicChallenge, recordMnemonicAttempt, resolveCittaFromSwitches, saveMnemonicProgress, } from "./engine.js?v=290b8929";
+import { buildLocalStorageSnapshot, hydrateOfflineVault, mergeSnapshots, parseProgressBackup, persistMnemonicOfflineVault, persistOfflineProgress, serializeProgressBackup, VAULT_BROADCAST_CHANNEL, } from "../abhidhamma-srs/offline-store.js?v=290b8929";
 const LAB_STRINGS = {
     pt: {
         title: "🧮 Abhi-Saṅgaha Mnemonic Lab",
@@ -2940,24 +2940,8 @@ export class MnemonicLabUI {
         return filtered.length > 0 ? filtered : MULA_SYNTHESIS_ITEMS;
     }
     pickNextSynthesisItem(currentId) {
-        const pool = this.getSynthesisPool();
-        const lvl = this.progress.level;
-        const sorted = [...pool].sort((a, b) => {
-            const sa = getMasteryScoreForLevel(this.progress, a.id, lvl);
-            const sb = getMasteryScoreForLevel(this.progress, b.id, lvl);
-            if (sa !== sb)
-                return sa - sb;
-            return a.id.localeCompare(b.id);
-        });
-        const minScore = getMasteryScoreForLevel(this.progress, sorted[0].id, lvl);
-        const lowest = sorted.filter((it) => getMasteryScoreForLevel(this.progress, it.id, lvl) === minScore);
-        const active = lowest.length > 1 ? lowest : sorted;
-        if (currentId) {
-            const idx = active.findIndex((it) => it.id === currentId);
-            if (idx >= 0)
-                return active[(idx + 1) % active.length];
-        }
-        return active[this.progress.totalAttempts % active.length];
+        const scoreOf = (it) => getMasteryScoreForLevel(this.progress, it.id, this.progress.level);
+        return nextLeastMastered(this.getSynthesisPool(), scoreOf, (a, b) => a.id.localeCompare(b.id), this.progress.totalAttempts, currentId);
     }
     renderSynthesisMode(s, summary) {
         const pool = this.getSynthesisPool();

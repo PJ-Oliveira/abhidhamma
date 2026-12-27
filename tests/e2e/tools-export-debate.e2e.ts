@@ -811,7 +811,8 @@ describe('Debate (Interlocutor)', () => {
         expect(await ariaExpanded(c.page)).toBe('false');
         expect(await boxDisplay(c.page)).toBe('none');
         expect(await c.page.$eval(BOX, (e) => e.children.length)).toBe(0);
-        expect(await c.page.$eval(BTN, (e) => e.getAttribute('aria-label'))).toBe('Toggle Canonical Debate');
+        // The visible text is the name: a different aria-label would break voice control (WCAG 2.5.3).
+        expect(await c.page.$eval(BTN, (e) => e.hasAttribute('aria-label'))).toBe(false);
         const loaded = await c.page.evaluate(() => performance.getEntriesByType('resource').map((r) => r.name).filter((n) => n.includes('ai-feature/ui.js')));
         expect(loaded).toEqual([]);
         noErrors(c);
@@ -861,15 +862,14 @@ describe('Debate (Interlocutor)', () => {
   });
 
   describe('language of the interface', () => {
-    for (const [lang, open, close, aria, title, def] of [
-      ['pt', '💬 Debate', '❌ Fechar Debate', 'Alternar Simulador de Debate Canônico', 'Simulador de Debate Abhidhamma', '-- Escolha um cenário --'],
-      ['es', '💬 Debate', '❌ Cerrar Debate', 'Alternar Simulador de Debate Canónico', 'Simulador de Debate Abhidhamma', '-- Elige un escenario --'],
+    for (const [lang, open, close, title, def] of [
+      ['pt', '💬 Debate', '❌ Fechar Debate', 'Simulador de Debate Abhidhamma', '-- Escolha um cenário --'],
+      ['es', '💬 Debate', '❌ Cerrar Debate', 'Simulador de Debate Abhidhamma', '-- Elige un escenario --'],
     ] as const) {
-      it(`${lang}: while closed the aria-label is translated; while open the button label and the panel (title, default option, scenario titles) switch language`, async () => {
+      it(`${lang}: while open the button label and the panel (title, default option, scenario titles) switch language`, async () => {
         await withSite(async (c) => {
           await setLang(c.page, lang);
           expect(await btnText(c.page)).toBe(open);
-          expect(await c.page.$eval(BTN, (e) => e.getAttribute('aria-label'))).toBe(aria);
           await openDebate(c.page);
           expect(await btnText(c.page)).toBe(close);
           expect(await c.page.$eval(`${BOX} h2`, (e) => e.textContent)).toBe(title);

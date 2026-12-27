@@ -567,20 +567,24 @@ describe('initDictionaryPanel rendering', () => {
     f.dict.initDictionaryPanel(input, results);
     expect(results.children).toHaveLength(1);
     expect(results.firstElementChild!.className).toBe('dict-hint');
-    expect(results.textContent).toBe('Dicionário ainda não disponível nesta versão do site.');
+    expect(results.textContent).toBe('Carregando…');
     await vi.waitFor(() => expect(results.textContent).toBe('Digite para pesquisar.'));
   });
 
-  it('keeps showing "not ready" when loading fails and does not render again', async () => {
+  it('says so when loading fails, and the next search tries again', async () => {
     vi.spyOn(console, 'warn').mockImplementation(() => {});
     const f = await fresh({ core: 'fail', common: 'fail' });
     const input = document.createElement('input');
     const results = document.createElement('div');
     document.body.append(input, results);
     f.dict.initDictionaryPanel(input, results);
-    await vi.waitFor(() => expect(f.fetchMock.mock.calls.length).toBeGreaterThanOrEqual(4));
-    await new Promise((r) => setTimeout(r, 0));
-    expect(results.textContent).toBe('Dictionary not available in this build yet.');
+    expect(results.textContent).toBe('Loading…');
+    await vi.waitFor(() => expect(results.textContent).toBe('Could not load. Check your connection and try again.'));
+    const before = f.fetchMock.mock.calls.length;
+    type(input, 'citta');
+    expect(results.textContent).toBe('Loading…');
+    await vi.waitFor(() => expect(results.textContent).toBe('Could not load. Check your connection and try again.'));
+    expect(f.fetchMock.mock.calls.length).toBeGreaterThan(before);
   });
 
   it('empty query (also punctuation-only) shows the type-to-search hint in each UI language', async () => {

@@ -11,7 +11,7 @@ CHAPTER_META = {
     "subtitle": {
         "pt": "Agrupamentos prejudiciais (āsava, nīvaraṇa, saṃyojana), mistos, 37 fatores da iluminação e síntese total (khandha, āyatana, dhātu, sacca).",
         "en": "Unwholesome groups (āsava, nīvaraṇa, saṃyojana), mixed categories, 37 enlightenment factors, and total compendium.",
-        "es": "Grupos insalubres, categorías mixtas, 37 factores de la iluminación y síntesis total (khandha, āyatana, dhātu, sacca).",
+        "es": "Grupos akusala, categorías mixtas, 37 factores de la iluminación y síntesis total (khandha, āyatana, dhātu, sacca).",
     },
     "unlockPrevAtomPct": 80,
     "houseUnlockAtomPct": 75,
@@ -27,7 +27,7 @@ def build_cards():
             "tier": "atom",
             "requires": [],
             "paliTerm": "4 Āsava · 4 Ogha · 4 Yoga",
-            "categoryLabel": {"pt": "Akusala-saṅgaha · Impurezas", "en": "Akusala-saṅgaha · Taints & Floods", "es": "Akusala-saṅgaha · Contaminaciones"},
+            "categoryLabel": {"pt": "Akusala-saṅgaha · Impurezas", "en": "Akusala-saṅgaha · Taints & Floods", "es": "Akusala-saṅgaha · Kilesas"},
             "prompt": {
                 "pt": "Quais são os 4 Āsavas (impurezas/fermentações), idênticos em conteúdo aos 4 Oghas (torrentes) e 4 Yogas (jugos), e quais cetasikas os constituem?",
                 "en": "What are the 4 Āsavas (taints), identical in content to the 4 Oghas (floods) and 4 Yogas (yokes), and which cetasikas constitute them?",
@@ -46,15 +46,15 @@ def build_cards():
             "axis": "samuccaya",
             "tier": "atom",
             "requires": [],
-            "paliTerm": {"pt": "4 Upādāna (Apegos)", "en": "4 Upādāna (Clingings)", "es": "4 Upādāna (Aferramientos)"},
-            "categoryLabel": {"pt": "Akusala-saṅgaha · Apegos", "en": "Akusala-saṅgaha · Clingings", "es": "Akusala-saṅgaha · Apegos"},
+            "paliTerm": {"pt": "4 Upādānas", "en": "4 Upādāna (Clingings)", "es": "4 Upādānas"},
+            "categoryLabel": {"pt": "Akusala-saṅgaha · Upādānas", "en": "Akusala-saṅgaha · Clingings", "es": "Akusala-saṅgaha · Upādānas"},
             "prompt": {
-                "pt": "Quais são os 4 Upādānas (apegos intensos) e a quais cetasikas discretos correspondem?",
+                "pt": "Quais são os 4 Upādānas e a quais cetasikas discretos correspondem?",
                 "en": "What are the 4 Upādānas (clingings) and which discrete cetasikas do they correspond to?",
-                "es": "¿Cuáles son los 4 Upādānas (apegos intensos) y a qué cetasikas discretos corresponden?",
+                "es": "¿Cuáles son los 4 Upādānas y a qué cetasikas discretos corresponden?",
             },
             "answer": {
-                "pt": "1. Kāmupādāna (apego ao prazer sensual = lobha); 2. Diṭṭhupādāna (apego a visões errôneas = diṭṭhi); 3. Sīlabbatupādāna (apego a ritos e observâncias = diṭṭhi); 4. Attavādupādāna (apego à doutrina do eu = diṭṭhi). Reduzem-se a 2 cetasikas (lobha e diṭṭhi).",
+                "pt": "1. Kāmupādāna (upādāna ao prazer sensual = lobha); 2. Diṭṭhupādāna (upādāna a visões errôneas = diṭṭhi); 3. Sīlabbatupādāna (upādāna a ritos e observâncias = diṭṭhi); 4. Attavādupādāna (upādāna à doutrina do eu = diṭṭhi). Reduzem-se a 2 cetasikas (lobha e diṭṭhi).",
                 "en": "1. Kāmupādāna (sensual clinging = lobha); 2. Diṭṭhupādāna (clinging to wrong views = diṭṭhi); 3. Sīlabbatupādāna (rites and rituals = diṭṭhi); 4. Attavādupādāna (self-doctrine = diṭṭhi). Reduced to 2 cetasikas: lobha and diṭṭhi.",
                 "es": "1. Kāmupādāna (lobha); 2. Diṭṭhupādāna (diṭṭhi); 3. Sīlabbatupādāna (diṭṭhi); 4. Attavādupādāna (diṭṭhi). Solo 2 cetasikas: lobha y diṭṭhi.",
             },
@@ -69,9 +69,9 @@ def build_cards():
             "paliTerm": {"pt": "6 Nīvaraṇa (Obstáculos Mentais)", "en": "6 Nīvaraṇa (Mental Hindrances)", "es": "6 Nīvaraṇa (Obstáculos Mentales)"},
             "categoryLabel": {"pt": "Akusala-saṅgaha · Obstáculos", "en": "Akusala-saṅgaha · Hindrances", "es": "Akusala-saṅgaha · Obstáculos"},
             "prompt": {
-                "pt": "Enumere os 6 Nīvaraṇas (obstáculos à absorção jhāna e ao insight) no Abhidhammatthasaṅgaha e seus cetasikas correspondentes.",
+                "pt": "Enumere os 6 Nīvaraṇas (obstáculos ao jhāna e à visão penetrante) no Abhidhammatthasaṅgaha e seus cetasikas correspondentes.",
                 "en": "List the 6 Nīvaraṇas (hindrances to jhāna and insight) in the Abhidhammatthasaṅgaha and their corresponding cetasikas.",
-                "es": "Enumere los 6 Nīvaraṇas (obstáculos al jhāna y al insight) y sus cetasikas correspondientes.",
+                "es": "Enumere los 6 Nīvaraṇas (obstáculos al jhāna y a la visión penetrante) y sus cetasikas correspondientes.",
             },
             "answer": {
                 "pt": "1. Kāmacchanda (desejo sensual = lobha); 2. Vyāpāda (má-vontade = dosa); 3. Thīna-middha (preguiça e torpor = 2 cetasikas); 4. Uddhacca-kukkucca (inquietação e remorso = 2 cetasikas); 5. Vicikicchā (dúvida cética); 6. Avijjā (ignorância = moha). Total: 8 cetasikas.",
@@ -106,12 +106,12 @@ def build_cards():
             "axis": "samuccaya",
             "tier": "atom",
             "requires": [],
-            "paliTerm": {"pt": "10 Kilesa (Contaminações Mentais)", "en": "10 Kilesa (Mental Defilements)", "es": "10 Kilesa (Impurezas Mentales)"},
-            "categoryLabel": {"pt": "Akusala-saṅgaha · Kilesas", "en": "Akusala-saṅgaha · Defilements", "es": "Akusala-saṅgaha · Impurezas"},
+            "paliTerm": {"pt": "10 Kilesas", "en": "10 Kilesa (Mental Defilements)", "es": "10 Kilesas"},
+            "categoryLabel": {"pt": "Akusala-saṅgaha · Kilesas", "en": "Akusala-saṅgaha · Defilements", "es": "Akusala-saṅgaha · Kilesas"},
             "prompt": {
-                "pt": "Enumere os 10 Kilesas (contaminações que atormentam e maculam a mente).",
+                "pt": "Enumere os 10 Kilesas (que atormentam e maculam a mente).",
                 "en": "Enumerate the 10 Kilesas (defilements that torment and defile the mind).",
-                "es": "Enumere los 10 Kilesas (impurezas mentales).",
+                "es": "Enumere las 10 Kilesas (que atormentan y manchan la mente).",
             },
             "answer": {
                 "pt": "1. Lobha (avidez), 2. Dosa (ódio), 3. Moha (ilusão), 4. Māna (presunção), 5. Diṭṭhi (visão errônea), 6. Vicikicchā (dúvida), 7. Thīna (preguiça), 8. Uddhacca (inquietação), 9. Ahirika (desvergonha), 10. Anottappa (destemor moral). (10 cetasikas distintos.)",

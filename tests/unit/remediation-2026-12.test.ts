@@ -5,7 +5,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import * as fs from "node:fs";
 import * as path from "node:path";
-import { execFileSync } from "node:child_process";
+import { IN_BROWSER } from "../setup/environment.js";
 
 const ROOT = path.resolve(__dirname, "../..");
 const read = (p: string): string => fs.readFileSync(path.join(ROOT, p), "utf8");
@@ -75,7 +75,8 @@ describe("C1–C8 corpus text", () => {
     expect(issues).toEqual([]);
   });
 
-  it("the repair script has nothing left to change", () => {
+  it.skipIf(IN_BROWSER)("the repair script has nothing left to change", async () => {
+    const { execFileSync } = await import("node:child_process");
     const out = execFileSync("python3", [path.join(ROOT, "scripts/repair_corpus_2026_12.py"), "--check"], { encoding: "utf8" });
     expect(out).toMatch(/^0 segments would change/);
   }, 60_000);

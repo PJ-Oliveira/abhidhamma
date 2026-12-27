@@ -45,6 +45,7 @@ import {
   getSynthesizableCittas,
   loadMnemonicProgress,
   mergeMnemonicProgress,
+  nextLeastMastered,
   pickNextBinaryChallenge,
   pickNextPeriodicChallenge,
   recordMnemonicAttempt,
@@ -3353,22 +3354,8 @@ export class MnemonicLabUI {
   }
 
   private pickNextSynthesisItem(currentId?: string): SynthesisChallengeItem {
-    const pool = this.getSynthesisPool();
-    const lvl = this.progress.level;
-    const sorted = [...pool].sort((a, b) => {
-      const sa = getMasteryScoreForLevel(this.progress, a.id, lvl);
-      const sb = getMasteryScoreForLevel(this.progress, b.id, lvl);
-      if (sa !== sb) return sa - sb;
-      return a.id.localeCompare(b.id);
-    });
-    const minScore = getMasteryScoreForLevel(this.progress, sorted[0]!.id, lvl);
-    const lowest = sorted.filter((it) => getMasteryScoreForLevel(this.progress, it.id, lvl) === minScore);
-    const active = lowest.length > 1 ? lowest : sorted;
-    if (currentId) {
-      const idx = active.findIndex((it) => it.id === currentId);
-      if (idx >= 0) return active[(idx + 1) % active.length]!;
-    }
-    return active[this.progress.totalAttempts % active.length]!;
+    const scoreOf = (it: SynthesisChallengeItem): number => getMasteryScoreForLevel(this.progress, it.id, this.progress.level);
+    return nextLeastMastered(this.getSynthesisPool(), scoreOf, (a, b) => a.id.localeCompare(b.id), this.progress.totalAttempts, currentId);
   }
 
   private renderSynthesisMode(s: LabStrings, summary: MnemonicProgressSummary): string {

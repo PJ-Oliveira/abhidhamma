@@ -234,8 +234,13 @@ export function disposeBoot(): void {
   bootTracker = null;
 }
 
+/** Bound early, so that a test with a fake clock does not stop it. */
+const realTimeout = setTimeout.bind(globalThis);
+
 export async function bootApp(opts: BootOptions = {}): Promise<FetchHarness> {
   disposeBoot();
+  // A change of address by the previous test may still have its hashchange event on the way.
+  await new Promise((done) => realTimeout(done, 0));
   bootTracker = trackListeners();
   vi.resetModules();
   document.documentElement.removeAttribute('style');

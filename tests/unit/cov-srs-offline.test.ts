@@ -36,12 +36,13 @@ import {
   STORAGE_STATES_KEY,
 } from '../../src/abhidhamma-srs/scheduler.js';
 import { MNEMONIC_STORAGE_KEY, type MnemonicProgressState } from '../../src/mnemonic-lab/engine.js';
+import { IN_BROWSER } from '../setup/environment.js';
 import type { AnkiCardState, AnkiConfig, AnkiStats } from '../../src/abhidhamma-srs/types.js';
 
 const NOW = new Date(2026, 5, 15, 12, 0, 0).getTime();
 const TODAY = '2026-06-15';
 const DAY = 86_400_000;
-const KEY_URL = `http://localhost:3000${VAULT_SNAPSHOT_PATH}`;
+const KEY_URL = `${location.origin}${VAULT_SNAPSHOT_PATH}`;
 
 const stats = (over: Partial<AnkiStats> = {}): AnkiStats => ({
   totalReviewed: 0, reviewedToday: 0, correctToday: 0, newStudiedToday: 0, streak: 0, lastSessionDate: TODAY, ...over,
@@ -183,7 +184,7 @@ afterEach(() => {
 
 describe('exported constants', () => {
   it('expose the documented vault identifiers', () => {
-    expect(APP_OFFLINE_CACHE_NAME).toBe('abhidhamma-cache-v36');
+    expect(APP_OFFLINE_CACHE_NAME).toBe('abhidhamma-cache-v37');
     expect(VAULT_CACHE_NAME).toBe('abhidhamma-anki-vault-v1');
     expect(VAULT_SNAPSHOT_PATH).toBe('/_offline_vault/abhidhamma-anki-progress.json');
     expect(VAULT_OPFS_FILENAME).toBe('abhidhamma-anki-progress.json');
@@ -424,6 +425,16 @@ describe('hydrateOfflineVault — reconciliation & self-healing', () => {
     expect(JSON.parse(localStorage.getItem(STORAGE_STATES_KEY)!).z.reps).toBe(6);
     expect(h.status.cachedAnswersCount).toBe(40);
   });
+  it('keeps what the learner saves while the other layers are still being read', async () => {
+    const c = makeCaches();
+    g.caches = c.caches;
+    c.bucket(VAULT_CACHE_NAME).set(KEY_URL, new Response(JSON.stringify(snap({ updatedAt: 5, mnemonics: { old: 'from the vault' } }))));
+    const hydrating = hydrateOfflineVault(NOW);
+    localStorage.setItem(STORAGE_MNEMONICS_KEY, JSON.stringify({ fresh: 'just written' }));
+    const h = await hydrating;
+    expect(h.snapshot.mnemonics).toEqual({ old: 'from the vault', fresh: 'just written' });
+    expect(JSON.parse(localStorage.getItem(STORAGE_MNEMONICS_KEY)!)).toEqual({ old: 'from the vault', fresh: 'just written' });
+  });
   it('recovers from the Cache API only (cacheAPI) and from OPFS only (opfs)', async () => {
     const c = makeCaches();
     g.caches = c.caches;
@@ -619,7 +630,8 @@ describe('Cache Storage vault layer', () => {
     g.caches = { open: async () => { throw new Error('x'); } };
     await resetOfflineVault();
   });
-  it('snapshot key falls back to location.href when origin is "null" and to the bare path when URL building fails', async () => {
+  // A real browser does not let anyone replace `window`.
+  it.skipIf(IN_BROWSER)('snapshot key falls back to location.href when origin is "null" and to the bare path when URL building fails', async () => {
     const fakeWin = (loc: unknown) => { const w = Object.create(window); Object.defineProperty(w, 'location', { get: () => loc }); return w; };
     const keyFor = async (loc: unknown) => {
       const c = makeCaches();

@@ -397,6 +397,25 @@ export function naryProgressKey(itemId: string, drill: DrillDirection = "encode"
   return drill === "reverse" ? `rev:nary:${itemId}` : `nary:${itemId}`;
 }
 
+/**
+ * The next question: the items that the learner knows least, in a fixed order, one after the other. When only one is
+ * left it comes next; when it is also the question on screen, the others are repeated in between.
+ */
+export function nextLeastMastered<T extends { readonly id: string | number }>(
+  items: readonly T[],
+  scoreOf: (item: T) => number,
+  compareIds: (a: T, b: T) => number,
+  attempts: number,
+  currentId?: string | number
+): T {
+  const ordered = [...items].sort((a, b) => scoreOf(a) - scoreOf(b) || compareIds(a, b));
+  const lowest = ordered.filter((item) => scoreOf(item) === scoreOf(ordered[0]!));
+  const cycle = lowest.length > 1 || lowest[0]!.id !== currentId ? lowest : ordered;
+  const current = cycle.findIndex((item) => item.id === currentId);
+  // A damaged counter (negative, not a number) points at nothing: the first item is as good as any.
+  return cycle[(current >= 0 ? current + 1 : attempts) % cycle.length] ?? items[0]!;
+}
+
 export function pickNextBinaryChallenge(
   progress: MnemonicProgressState,
   familyFilter: CittaFamilyId | "all",
@@ -415,25 +434,8 @@ export function pickNextBinaryChallenge(
       if (hit && hit.id !== currentId) return hit;
     }
   }
-  const lvl = progress.level;
-  const sorted = [...pool].sort((a, b) => {
-    const scoreA = getMasteryScoreForLevel(progress, keyOf(a), lvl);
-    const scoreB = getMasteryScoreForLevel(progress, keyOf(b), lvl);
-    if (scoreA !== scoreB) return scoreA - scoreB;
-    return a.id - b.id;
-  });
-  const minScore = getMasteryScoreForLevel(progress, keyOf(sorted[0]!), lvl);
-  const lowestPool = sorted.filter((c) => getMasteryScoreForLevel(progress, keyOf(c), lvl) === minScore);
-  const activePool = lowestPool.length > 1 ? lowestPool : sorted;
-  if (currentId != null) {
-    const curIdx = activePool.findIndex((c) => c.id === currentId);
-    if (curIdx >= 0) {
-      return activePool[(curIdx + 1) % activePool.length]!;
-    }
-  }
-  const filtered = activePool.length > 1 && currentId != null ? activePool.filter((c) => c.id !== currentId) : activePool;
-  const idx = progress.totalAttempts % filtered.length;
-  return filtered[idx] ?? pool[0]!;
+  const scoreOf = (c: CanonicalCitta): number => getMasteryScoreForLevel(progress, keyOf(c), progress.level);
+  return nextLeastMastered(pool, scoreOf, (a, b) => a.id - b.id, progress.totalAttempts, currentId);
 }
 
 // ── PILLAR 2: CHEMICAL SYNTHESIS ENGINE & ONTOLOGICAL COLLISION DETECTOR ────
@@ -607,24 +609,8 @@ export function pickNextPeriodicChallenge(
     Boolean
   );
   if (pool.length === 0) return CANONICAL_CITTAS_89[0]!;
-  const sorted = [...pool].sort((a, b) => {
-    const scoreA = progress.masteredPeriodic[`chem:${a.id}`] ?? 0;
-    const scoreB = progress.masteredPeriodic[`chem:${b.id}`] ?? 0;
-    if (scoreA !== scoreB) return scoreA - scoreB;
-    return a.id - b.id;
-  });
-  const minScore = progress.masteredPeriodic[`chem:${sorted[0]!.id}`] ?? 0;
-  const lowestPool = sorted.filter((c) => (progress.masteredPeriodic[`chem:${c.id}`] ?? 0) === minScore);
-  const activePool = lowestPool.length > 1 ? lowestPool : sorted;
-  if (currentCittaId != null) {
-    const curIdx = activePool.findIndex((c) => c.id === currentCittaId);
-    if (curIdx >= 0) {
-      return activePool[(curIdx + 1) % activePool.length]!;
-    }
-  }
-  const filtered = activePool.length > 1 && currentCittaId != null ? activePool.filter((c) => c.id !== currentCittaId) : activePool;
-  const idx = progress.totalAttempts % filtered.length;
-  return filtered[idx] ?? pool[0]!;
+  const scoreOf = (c: CanonicalCitta): number => progress.masteredPeriodic[`chem:${c.id}`] ?? 0;
+  return nextLeastMastered(pool, scoreOf, (a, b) => a.id - b.id, progress.totalAttempts, currentCittaId);
 }
 
 // ── N-ARY MULTI-CHAPTER ENGINE (NAVA PARICCHEDĀ 1..9) ────────────────────────
@@ -686,25 +672,8 @@ export function pickNextNaryChapterChallenge(
       if (hit && hit.id !== currentItemId) return hit;
     }
   }
-  const lvl = progress.level;
-  const sorted = [...items].sort((a, b) => {
-    const scoreA = getMasteryScoreForLevel(progress, keyOf(a), lvl);
-    const scoreB = getMasteryScoreForLevel(progress, keyOf(b), lvl);
-    if (scoreA !== scoreB) return scoreA - scoreB;
-    return a.id.localeCompare(b.id);
-  });
-  const minScore = getMasteryScoreForLevel(progress, keyOf(sorted[0]!), lvl);
-  const lowestPool = sorted.filter((i) => getMasteryScoreForLevel(progress, keyOf(i), lvl) === minScore);
-  const activePool = lowestPool.length > 1 ? lowestPool : sorted;
-  if (currentItemId != null) {
-    const curIdx = activePool.findIndex((i) => i.id === currentItemId);
-    if (curIdx >= 0) {
-      return activePool[(curIdx + 1) % activePool.length]!;
-    }
-  }
-  const filtered = activePool.length > 1 && currentItemId != null ? activePool.filter((i) => i.id !== currentItemId) : activePool;
-  const idx = progress.totalAttempts % filtered.length;
-  return filtered[idx] ?? items[0]!;
+  const scoreOf = (i: NaryChallengeItem): number => getMasteryScoreForLevel(progress, keyOf(i), progress.level);
+  return nextLeastMastered(items, scoreOf, (a, b) => a.id.localeCompare(b.id), progress.totalAttempts, currentItemId);
 }
 
 /** Deterministic confusable distractor builder for Reverse Decoding (Switches/Properties -> Dhamma) */

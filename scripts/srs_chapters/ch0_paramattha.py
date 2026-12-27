@@ -38,14 +38,14 @@ def build_cards():
                 "es": "¿Qué define un paramattha dhamma (realidad última) y lo distingue de paññatti?",
             },
             "answer": {
-                "pt": "Um paramattha dhamma existe por sua natureza intrínseca irredutível (sabhāva), resiste à análise conceitual sem desaparecer e pode ser verificado diretamente pela sabedoria. Paññatti (conceito convencional) é uma construção mental/linguística sem natureza intrínseca própria.",
+                "pt": "Um paramattha dhamma existe por sua natureza intrínseca irredutível (sabhāva), resiste à análise conceitual sem desaparecer e pode ser verificado diretamente pela paññā. Paññatti (conceito convencional) é uma construção mental/linguística sem natureza intrínseca própria.",
                 "en": "A paramattha dhamma exists by its own irreducible intrinsic nature (sabhāva), withstands analytical dissection, and is directly verifiable by wisdom. Paññatti (conventional concept) is a mental/linguistic construct lacking intrinsic nature.",
-                "es": "Un paramattha dhamma existe por su naturaleza intrínseca irreductible (sabhāva), resiste la disección analítica y es verificable directamente por la sabiduría. Paññatti (concepto convencional) es una construcción mental/lingüística sin naturaleza intrínseca.",
+                "es": "Un paramattha dhamma existe por su naturaleza intrínseca irreductible (sabhāva), resiste la disección analítica y es verificable directamente por la paññā. Paññatti (concepto convencional) es una construcción mental/lingüística sin naturaleza intrínseca.",
             },
             "mechanics": {
                 "pt": "Os 4 paramatthas esgotam tudo o que existe ultimamente: 72 realidades com sabhāva próprio (1 Citta + 52 Cetasikas + 18 Nipphanna-rūpas + 1 Nibbāna = 72 vatthu-dhammas) mais os 10 Anipphanna-rūpas = 82 subdivisões (AS VI.2–5 / VII.41).",
                 "en": "The 4 paramatthas exhaust everything that ultimately exists: 72 realities with intrinsic sabhāva (1 Citta + 52 Cetasikas + 18 Nipphanna-rūpas + 1 Nibbāna = 72 vatthu-dhammas) plus the 10 Anipphanna-rūpas = 82 subdivisions (AS VI.2–5 / VII.41).",
-                "es": "Los 4 paramatthas agotan todo lo que existe últimamente: 72 realidades con sabhāva propio (1 Citta + 52 Cetasikas + 18 Nipphanna-rūpas + 1 Nibbāna = 72 vatthu-dhammas) más los 10 Anipphanna-rūpas = 82 subdivisiones (AS VI.2–5 / VII.41).",
+                "es": "Los 4 paramatthas agotan todo lo que existe en sentido último: 72 realidades con sabhāva propio (1 Citta + 52 Cetasikas + 18 Nipphanna-rūpas + 1 Nibbāna = 72 vatthu-dhammas) más los 10 Anipphanna-rūpas = 82 subdivisiones (AS VI.2–5 / VII.41).",
             },
             "source": {"as": "I.2", "cma": "I §2", "segId": 7},
         },
@@ -78,9 +78,9 @@ def build_cards():
                     "es": "Conocer un objeto (vijānana).",
                 },
                 "rasa": {
-                    "pt": "Ser o precursor dos fatores mentais concomitantes (pubbaṅgama).",
+                    "pt": "Ser o precursor dos cetasikas concomitantes (pubbaṅgama).",
                     "en": "Being the forerunner of concomitant mental factors (pubbaṅgama).",
-                    "es": "Ser el precursor de los factores mentales concomitantes (pubbaṅgama).",
+                    "es": "Ser el precursor de los cetasikas concomitantes (pubbaṅgama).",
                 },
                 "paccupatthana": {
                     "pt": "Continuidade de estados sucessivos (sandhāna).",
@@ -137,14 +137,14 @@ def build_cards():
                 "es": "¿Cuál es la definición exacta de Rūpa (materialidad) y su diferencia funcional fundamental respecto a Citta y Cetasika?",
             },
             "answer": {
-                "pt": "Rūpa (28 fenômenos materiais) é a realidade última não-cognitiva caracterizada por ser alterada, deformada ou perturbada (ruppana) por condições opostas (frio, calor, etc.). Ao contrário de nāma (citta e cetasika), rūpa é incapaz de conhecer qualquer objeto (anārammaṇa).",
+                "pt": "Rūpa (28 dhammas materiais) é a realidade última não-cognitiva caracterizada por ser alterada, deformada ou perturbada (ruppana) por condições opostas (frio, calor, etc.). Ao contrário de nāma (citta e cetasika), rūpa é incapaz de conhecer qualquer objeto (anārammaṇa).",
                 "en": "Rūpa (28 material phenomena) is non-cognitive ultimate reality characterized by being molested, deformed, or altered (ruppana) by adverse physical conditions (cold, heat, etc.). Unlike nāma (citta and cetasika), rūpa cannot cognize any object (anārammaṇa).",
-                "es": "Rūpa (28 fenómenos materiales) es la realidad última no cognitiva caracterizada por ser alterada o perturbada (ruppana) por condiciones adversas (frío, calor, etc.). A diferencia de nāma (citta y cetasika), rūpa no puede conocer objeto alguno (anārammaṇa).",
+                "es": "Rūpa (28 dhammas materiales) es la realidad última no cognitiva caracterizada por ser alterada o perturbada (ruppana) por condiciones adversas (frío, calor, etc.). A diferencia de nāma (citta y cetasika), rūpa no puede conocer objeto alguno (anārammaṇa).",
             },
             "mechanics": {
-                "pt": "Assimetria temporal: 1 unidade de rūpa perdura por 17 momentos de consciência (cittakkhaṇas), iterando 17× mais devagar que a mente.",
+                "pt": "Assimetria temporal: 1 unidade de rūpa perdura por 17 momentos de citta (cittakkhaṇas), iterando 17× mais devagar que a mente.",
                 "en": "Temporal asymmetry: 1 unit of rūpa lasts for 17 consciousness-moments (cittakkhaṇas), iterating 17× slower than mind.",
-                "es": "Asimetría temporal: 1 unidad de rūpa perdura por 17 momentos de conciencia (cittakkhaṇas), iterando 17× más lento que la mente.",
+                "es": "Asimetría temporal: 1 unidad de rūpa perdura por 17 momentos de citta (cittakkhaṇas), iterando 17× más lento que la mente.",
             },
             "source": {"as": "I.2; VI", "cma": "I §2; VI §1", "segId": 8},
         },
@@ -185,9 +185,9 @@ def build_cards():
                 "es": "Dinámica Temporal Condicionada",
             },
             "prompt": {
-                "pt": "Quais são os três submomentos de todo momento de consciência (cittakkhaṇa) e como isso se relaciona ao ciclo dos saṅkhata dhammas?",
+                "pt": "Quais são os três submomentos de todo momento de citta (cittakkhaṇa) e como isso se relaciona ao ciclo dos saṅkhata dhammas?",
                 "en": "What are the three sub-moments of every consciousness-moment (cittakkhaṇa) and how does this relate to all saṅkhata dhammas?",
-                "es": "¿Cuáles son los tres submomentos de todo momento de conciencia (cittakkhaṇa) y cómo se relaciona con todos los saṅkhata dhammas?",
+                "es": "¿Cuáles son los tres submomentos de todo momento de citta (cittakkhaṇa) y cómo se relaciona con todos los saṅkhata dhammas?",
             },
             "answer": {
                 "pt": "Cada cittakkhaṇa divide-se em 3 submomentos iguais: (1) Uppāda (gênese/surgimento), (2) Ṭhiti (estabilidade/presença) e (3) Bhaṅga (dissolução/cessação). Todos os dhammas condicionados (saṅkhata: citta, cetasika, rūpa) submetem-se a esse ciclo triádico, mas em velocidades assimétricas (1 cittakkhaṇa vs. 17 cittakkhaṇas para rūpa).",
