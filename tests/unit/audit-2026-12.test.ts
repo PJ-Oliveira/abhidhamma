@@ -456,9 +456,10 @@ describe("level-2 follow-ups", () => {
     expect(src).toMatch(/!\('onbeforeinstallprompt' in window\)/);
   });
 
-  it("debate pill is lifted above the bottom navigation bar on narrow screens", () => {
+  it("debate pill is lifted above the bottom navigation bar on phones, the only screens that have one", () => {
     const css = read("css/style.css");
-    expect(css).toMatch(/@media \(max-width: 860px\) \{\s*#btn-toggle-interlocutor \{ bottom: 68px; \}/);
+    // the rail becomes a bottom bar up to 600 px; the pill is lifted at the same breakpoint
+    expect(css).toMatch(/@media \(max-width: 600px\) \{\s*#btn-toggle-interlocutor \{ bottom: 68px; \}/);
   });
 
   it("vocabulary.json: unique ids, no single-character 'compounds' arrays, no English 'common' placeholder", () => {

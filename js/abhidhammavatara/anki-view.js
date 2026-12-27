@@ -1,10 +1,10 @@
-import { previewAnkiIntervals } from "../abhidhamma-srs/scheduler.js?v=f22494e1";
-import { lookupPaliWordInOpenDictionary } from "../selection.js?v=f22494e1";
-import { interlinearHtml, readingCopy, structureHtml } from "./reading-view.js?v=f22494e1";
-import { glossOf, nodePath } from "./skeleton-engine.js?v=f22494e1";
-import { buildAvataraChoice } from "./anki-choice.js?v=f22494e1";
-import { synonymsOf } from "./synonyms.js?v=f22494e1";
-import { applyAvataraAnkiRating, buildAvataraAnkiQueue, cardStateOf, isDueInSession, summarizeChapter, summarizeDeck, } from "./anki-engine.js?v=f22494e1";
+import { previewAnkiIntervals } from "../abhidhamma-srs/scheduler.js?v=55c05526";
+import { lookupPaliWordInOpenDictionary } from "../selection.js?v=55c05526";
+import { interlinearHtml, readingCopy, structureHtml } from "./reading-view.js?v=55c05526";
+import { glossOf, nodePath } from "./skeleton-engine.js?v=55c05526";
+import { buildAvataraChoice } from "./anki-choice.js?v=55c05526";
+import { synonymsOf } from "./synonyms.js?v=55c05526";
+import { applyAvataraAnkiRating, buildAvataraAnkiQueue, cardStateOf, isDueInSession, summarizeChapter, summarizeDeck, } from "./anki-engine.js?v=55c05526";
 export const ANKI_STRINGS = {
     pt: {
         title: "Anki — Abhidhammāvatāra",

@@ -1,6 +1,6 @@
-import { t } from "./i18n.js?v=f22494e1";
-import { settings } from "./state.js?v=f22494e1";
-import { createLogger } from "./logger.js?v=f22494e1";
+import { t } from "./i18n.js?v=55c05526";
+import { settings } from "./state.js?v=55c05526";
+import { createLogger } from "./logger.js?v=55c05526";
 const log = createLogger("export");
 let glossaryData = null;
 async function loadGlossary() {
@@ -2507,7 +2507,7 @@ export function initExportPanel(manifest, container, getCurrentWorkId) {
         partsDiv.innerHTML = "";
         for (const partKey of orderedPartKeys(work.parts)) {
             const label = document.createElement("label");
-            label.style.cssText = "display:flex;align-items:center;gap:6px;margin:.25em 0;cursor:pointer;";
+            label.style.cssText = "display:flex;align-items:center;gap:6px;margin:.25em 0;min-height:24px;cursor:pointer;";
             const cb = document.createElement("input");
             cb.type = "checkbox";
             cb.value = partKey;

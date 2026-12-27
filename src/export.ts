@@ -2913,7 +2913,7 @@ export function initExportPanel(
     partsDiv.innerHTML = "";
     for (const partKey of orderedPartKeys(work.parts)) {
       const label = document.createElement("label");
-      label.style.cssText = "display:flex;align-items:center;gap:6px;margin:.25em 0;cursor:pointer;";
+      label.style.cssText = "display:flex;align-items:center;gap:6px;margin:.25em 0;min-height:24px;cursor:pointer;";
       const cb = document.createElement("input");
       cb.type = "checkbox";
       cb.value = partKey;

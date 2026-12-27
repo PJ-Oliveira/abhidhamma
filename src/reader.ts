@@ -111,7 +111,7 @@ export function renderSegments(segments: Segment[], container: HTMLElement, opti
     bookmarkBtn.title = t("bookmarkParagraph", settings.uiLang);
     bookmarkBtn.setAttribute("aria-label", bookmarkBtn.title);
     bookmarkBtn.style.cssText =
-      "border:none;background:none;cursor:pointer;color:var(--text-muted);float:right;font-size:.85em;";
+      "border:none;background:none;cursor:pointer;color:var(--text-muted);float:right;font-size:.85em;min-width:28px;min-height:24px;";
     const showBookmarked = (active: boolean): void => {
       bookmarkBtn.textContent = active ? "★" : "☆";
       bookmarkBtn.setAttribute("aria-pressed", String(active));

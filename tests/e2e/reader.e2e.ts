@@ -1473,6 +1473,7 @@ describe('8. History (#history-list) and bookmarks (#bookmark-list)', () => {
       await s.page.click('.seg[data-seg-id="1"] .bookmark-toggle');
       await s.page.goto(BASE_URL + '#/tipitaka/patthana/mula/4');
       await s.page.waitForFunction(() => document.getElementById('chunk-indicator')!.textContent === '5 / 31');
+      await s.page.waitForSelector('.seg[data-seg-id="1"] .bookmark-toggle'); // the indicator changes before the text is drawn
       const stars = await s.page.$$eval('.seg[data-seg-id="1"] .bookmark-toggle', (b) => b.map((x) => x.textContent));
       expect(stars).toEqual(['☆']);
     } finally {

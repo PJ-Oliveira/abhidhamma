@@ -65,6 +65,8 @@ html, body {
   flex-direction: column;
   align-items: stretch;
   padding-top: 10px;
+  min-height: 0;
+  overflow-y: auto; /* short screens: every button stays reachable */
 }
 
 .rail-btn {
@@ -79,7 +81,13 @@ html, body {
   gap: 4px;
   font-size: 12px;
 }
+.rail-btn { flex-shrink: 0; }
 .rail-btn .icon { font-size: clamp(18px, 2.2vw, 21px); }
+/* A phone held sideways is wide but short. */
+@media (max-height: 560px) and (min-width: 601px) {
+  #icon-rail { padding-top: 2px; scrollbar-width: thin; }
+  .rail-btn { padding: 5px 4px; gap: 1px; }
+}
 .rail-btn:hover { color: var(--text); }
 .rail-btn.active { color: var(--accent); border-left: 3px solid var(--accent); }
 /* Study view that stays open underneath a companion panel (e.g. dictionary). */
@@ -96,7 +104,7 @@ html, body {
   overflow-x: hidden;
   transition: width 0.15s ease, padding 0.15s ease;
 }
-#side-panel.collapsed { width: 0; padding: 0; overflow: hidden; border-right: none; }
+#side-panel.collapsed { width: 0; padding: 0; overflow: hidden; border-right: none; visibility: hidden; } /* hidden also from the Tab key */
 
 .side-panel-close {
   display: none;
@@ -3806,7 +3814,11 @@ body:has(#reader-avatara:not([style*="display: none"]):not([style*="display:none
 
 .mnem-autoalign-label input[type="checkbox"] {
   accent-color: var(--accent);
+  width: 20px;
+  height: 20px;
 }
+.mnem-autoalign-label { min-height: 24px; }
+#export-panel-body input[type="checkbox"] { width: 20px; height: 20px; flex: none; accent-color: var(--accent); }
 
 .mnem-btn-sm {
   padding: 4px 10px;
@@ -5459,17 +5471,13 @@ progress.mnem-progress-bar::-moz-progress-bar {
   .node-label, .side-item { display: flex; align-items: center; }
 }
 
-/* The debate pill must not cover the bottom navigation bar on narrow screens (audit 2026-12). */
-@media (max-width: 860px) {
+/* The debate pill must not cover the bottom navigation bar, which only phones have (audit 2026-12). */
+@media (max-width: 600px) {
   #btn-toggle-interlocutor { bottom: 68px; }
-}
 
-/* Nor the lists: it leaves while a side panel or the study area covers the screen, unless the debate is open. */
-@media (max-width: 860px) {
-  body:has(#side-panel:not(.collapsed)) #btn-toggle-interlocutor:not([aria-expanded="true"]),
-  body:has(#reader-avatara:not([style*="display: none"]):not([style*="display:none"])) #btn-toggle-interlocutor:not([aria-expanded="true"]) {
-    display: none;
-  }
+  /* Nor the lists: on phones the side panels and the study area end above it. */
+  #side-panel:not(.collapsed) { border-bottom: 46px solid var(--bg-panel); }
+  #reader-avatara { border-bottom: 46px solid #f8f3ea; }
 }
 
 
@@ -5605,7 +5613,7 @@ progress.mnem-progress-bar::-moz-progress-bar {
 .av-btn-success { background: #2e6b3e; color: #fff; }
 .av-btn-ghost { background: #fffdf9; border-color: #d3c3ab; color: #3f2f23; }
 .av-btn-ghost:hover:not(:disabled) { background: #f2e8d8; }
-.av-link-btn { background: none; border: none; color: #7b1414; font-weight: 600; cursor: pointer; text-decoration: underline; }
+.av-link-btn { background: none; border: none; color: #7b1414; font-weight: 600; cursor: pointer; text-decoration: underline; min-height: 24px; }
 
 .av-select {
   padding: 8px 10px;
@@ -6965,6 +6973,7 @@ progress.mnem-progress-bar::-moz-progress-bar {
   margin: 0; padding: 0 2px; border: 0; border-bottom: 2px solid transparent; border-radius: 3px;
   background: none; color: inherit; font: inherit; cursor: pointer; text-align: center;
 }
+.av-rd-w { min-width: 24px; }
 .av-rd-w:hover { border-bottom-color: #d9c3a6; }
 .av-rd-w:focus-visible { outline: 3px solid #1a56c4; outline-offset: 1px; }
 .av-rd-pali { font-family: "Gentium Book Plus", Georgia, serif; font-size: 1.15rem; line-height: 1.5; overflow-wrap: anywhere; }

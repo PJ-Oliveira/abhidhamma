@@ -213,6 +213,8 @@ describe('Abhidhammāvatāra progress', () => {
       const good = file('backup.json', backup);
       await restore(good, av.backupImported);
       expect(await readUnits(to.page)).toHaveLength(2);
+      await press(to.page, `${AV} [data-av-tab="study"]`); // clears the message, so the next one is waited for
+      await to.page.waitForFunction((sel, m) => !document.querySelector(sel)!.textContent!.includes(m), {}, AV, av.backupImported);
       await restore(good, av.backupImported, 'replace');
       expect(await readUnits(to.page)).toEqual(await readUnits(from.page));
       await to.page.reload();

@@ -91,7 +91,7 @@ export interface AvataraStrings {
 }
 
 const PT: AvataraStrings = {
-  moduleTitle: "Study Abhidhammāvatāra",
+  moduleTitle: "Estudo do Abhidhammāvatāra",
   moduleSubtitle: "Estudo Exegético em 3 Camadas (Mūla · Purāṇa-ṭīkā · Vikāsinī) & Arena de Memorização",
   navLabel: "Abhi-Avatāra",
   tabStudy: "Estudo (Study)",
@@ -301,7 +301,7 @@ const EN: AvataraStrings = {
 };
 
 const ES: AvataraStrings = {
-  moduleTitle: "Study Abhidhammāvatāra",
+  moduleTitle: "Estudio del Abhidhammāvatāra",
   moduleSubtitle: "Estudio Exegético en 3 Capas (Mūla · Purāṇa-ṭīkā · Vikāsinī) y Arena de Memorización",
   navLabel: "Abhi-Avatāra",
   tabStudy: "Estudio (Study)",

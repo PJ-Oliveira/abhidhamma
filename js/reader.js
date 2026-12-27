@@ -1,6 +1,6 @@
-import { settings } from "./state.js?v=f22494e1";
-import { createLogger } from "./logger.js?v=f22494e1";
-import { t } from "./i18n.js?v=f22494e1";
+import { settings } from "./state.js?v=55c05526";
+import { createLogger } from "./logger.js?v=55c05526";
+import { t } from "./i18n.js?v=55c05526";
 const log = createLogger("reader");
 const chunkCache = new Map();
 export async function loadChunk(workId, partKey, fileName) {
@@ -95,7 +95,7 @@ export function renderSegments(segments, container, options = {}) {
         bookmarkBtn.title = t("bookmarkParagraph", settings.uiLang);
         bookmarkBtn.setAttribute("aria-label", bookmarkBtn.title);
         bookmarkBtn.style.cssText =
-            "border:none;background:none;cursor:pointer;color:var(--text-muted);float:right;font-size:.85em;";
+            "border:none;background:none;cursor:pointer;color:var(--text-muted);float:right;font-size:.85em;min-width:28px;min-height:24px;";
         const showBookmarked = (active) => {
             bookmarkBtn.textContent = active ? "★" : "☆";
             bookmarkBtn.setAttribute("aria-pressed", String(active));

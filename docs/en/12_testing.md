@@ -24,10 +24,10 @@ If the browser is not where the tools expect it, give its path in `PW_CHROMIUM_P
 
 | Suite | Tests | Coverage |
 |---|---|---|
-| Unit and integration | 2,531 passed | 100 % of statements, branches, functions and lines |
-| Python | 91 passed | 100 % of statements and branches of the scripts in use |
-| Unit in Chromium | 2,513 passed, 12 not run | 99.9 % of statements, branches and lines, 100 % of functions |
-| End to end | 642 passed | with the next row, at least 85 % of the lines of all compiled files |
+| Unit and integration | 2,534 passed | 100 % of statements, branches, functions and lines |
+| Python | 92 passed | 100 % of statements and branches of the scripts in use |
+| Unit in Chromium | 2,516 passed, 12 not run | 99.9 % of statements, branches and lines, 100 % of functions |
+| End to end | 649 passed | with the next row, at least 85 % of the lines of all compiled files |
 | Views and screenshots | 161 passed | see above |
 
 ### Why the browser suites are not at 100 %
@@ -50,10 +50,13 @@ If the browser is not where the tools expect it, give its path in `PW_CHROMIUM_P
 | `resilience` | Files that cannot be loaded, storage refused or full, backup and restore, two open tabs, the site with no network |
 | `accessibility` | Every screen against WCAG 2.2 A and AA with axe-core, in three languages, on desktop and phone |
 | `exhaustive-lab` | Every chapter, level and drill of the Mnemonic Lab |
+| `floating-elements` | The support card, the Debate button, short screens, the closed side panel, small targets |
 | `reading-tools` | The dossier toolbar; inflected Pāli words lead to their dictionary entry |
 | `reader`, `shell` | Tree, text, notes, history, bookmarks, routing, panels, install and offline buttons |
 | `tools-dictionary-search`, `tools-export-debate` | Dictionary, search, EPUB and PDF export, debate |
 | `anki-avatara`, `avatara-study`, `avatara-games`, `srs-entry`, `srs-mnemonic` | The study areas |
+
+The interface was also explored by script and by eye at six screen sizes: [13_ui_audit.md](13_ui_audit.md).
 
 ## Python scripts
 
