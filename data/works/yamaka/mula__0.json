@@ -3806,7 +3806,7 @@
     "paranum": null,
     "pali": "(Ka) saññā khandho?",
     "en": "(Ka) Is perception an aggregate?",
-    "pt": "(Ka) A saññā é o agregado? A saññā de visões é saññā, mas não é o agregado da saññā. O agregado da saññā é tanto saññā quanto o agregado da saññā.",
+    "pt": "(Ka) A saññā é o agregado?",
     "es": "(Ka) ¿Es la saññā un agregado?"
   },
   {
@@ -3815,7 +3815,7 @@
     "paranum": null,
     "pali": "(Kha) khandhā saññā?",
     "en": "(Kha) Are the aggregates perception?",
-    "pt": "(Kha) Os agregados são a saññā? Sim.",
+    "pt": "(Kha) Os agregados são a saññā?",
     "es": "(Kha) ¿Son los agregados la saññā?"
   },
   {
@@ -3824,7 +3824,7 @@
     "paranum": null,
     "pali": "(Ka) saṅkhārā khandho?",
     "en": "(Ka) Are formations an aggregate?",
-    "pt": "(Ka) As formações são o agregado? Excluindo o agregado das formações, as formações restantes não são o agregado das formações. O agregado das formações é tanto as formações quanto o agregado das formações.",
+    "pt": "(Ka) As formações são o agregado?",
     "es": "(Ka) ¿Son las formaciones un agregado?"
   },
   {
@@ -3833,7 +3833,7 @@
     "paranum": null,
     "pali": "(Kha) khandhā saṅkhārā?",
     "en": "(Kha) Are the aggregates formations?",
-    "pt": "(Kha) Os agregados são as formações? O agregado das formações é tanto os agregados quanto as formações. Os agregados restantes não são as formações.",
+    "pt": "(Kha) Os agregados são as formações?",
     "es": "(Kha) ¿Son los agregados las formaciones?"
   },
   {
@@ -3842,7 +3842,7 @@
     "paranum": null,
     "pali": "(Ka) viññāṇaṃ khandho?",
     "en": "(Ka) Is consciousness an aggregate?",
-    "pt": "(Ka) A consciência é o agregado? Sim.",
+    "pt": "(Ka) A consciência é o agregado?",
     "es": "(Ka) ¿Es la conciencia un agregado?"
   },
   {
@@ -3851,7 +3851,7 @@
     "paranum": null,
     "pali": "(Kha) khandhā viññāṇaṃ?",
     "en": "(Kha) Are the aggregates consciousness?",
-    "pt": "(Kha) Os agregados são a consciência? Sim.",
+    "pt": "(Kha) Os agregados são a consciência?",
     "es": "(Kha) ¿Son los agregados la conciencia?"
   },
   {
@@ -3869,7 +3869,7 @@
     "paranum": "15",
     "pali": "(Ka) na rūpaṃ na khandho?",
     "en": "15. (Ka) Is it not form and not an aggregate?",
-    "pt": "15. (Ka) O que não é matéria não é o agregado? Sim.",
+    "pt": "15. (Ka) O que não é matéria não é o agregado?",
     "es": "15. (Ka) ¿Lo que no es materia no es un agregado?"
   },
   {
@@ -3878,7 +3878,7 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na rūpaṃ?",
     "en": "(Kha) Are they not aggregates and not form?",
-    "pt": "(Kha) O que não é o agregado não é matéria? O que é agradável e prazeroso não é o agregado da matéria, mas é matéria. Excluindo a matéria e o agregado da matéria, os demais dhammas não são matéria nem o agregado da matéria.",
+    "pt": "(Kha) O que não é o agregado não é matéria?",
     "es": "(Kha) ¿Lo que no es un agregado no es materia?"
   },
   {
@@ -3887,7 +3887,7 @@
     "paranum": null,
     "pali": "(Ka) na vedanā na khandho?",
     "en": "(Ka) Is it not feeling and not an aggregate?",
-    "pt": "(Ka) O que não é vedanā não é o agregado? Sim.",
+    "pt": "(Ka) O que não é vedanā não é o agregado?",
     "es": "(Ka) ¿Lo que no es vedanā no es un agregado?"
   },
   {
@@ -3896,7 +3896,7 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na vedanā?",
     "en": "(Kha) Are they not aggregates and not feeling?",
-    "pt": "(Kha) O que não é o agregado não é vedanā? Sim.",
+    "pt": "(Kha) O que não é o agregado não é vedanā?",
     "es": "(Kha) ¿Lo que no es un agregado no es vedanā?"
   },
   {
@@ -3905,7 +3905,7 @@
     "paranum": null,
     "pali": "(Ka) na saññā na khandho?",
     "en": "(Ka) Is it not perception and not an aggregate?",
-    "pt": "(Ka) O que não é saññā não é o agregado? Sim.",
+    "pt": "(Ka) O que não é saññā não é o agregado?",
     "es": "(Ka) ¿Lo que no es saññā no es un agregado?"
   },
   {
@@ -3914,7 +3914,7 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na saññā?",
     "en": "(Kha) Are they not aggregates and not perception?",
-    "pt": "(Kha) O que não é o agregado não é saññā? Sim.",
+    "pt": "(Kha) O que não é o agregado não é saññā?",
     "es": "(Kha) ¿Lo que no es un agregado no es saññā?"
   },
   {
@@ -3923,7 +3923,7 @@
     "paranum": null,
     "pali": "(Ka) na saṅkhārā na khandho?",
     "en": "(Ka) Are they not formations and not an aggregate?",
-    "pt": "(Ka) O que não são formações não é o agregado? Sim.",
+    "pt": "(Ka) O que não são formações não é o agregado?",
     "es": "(Ka) ¿Lo que no son formaciones no es un agregado?"
   },
   {
@@ -3932,7 +3932,7 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na saṅkhārā?",
     "en": "(Kha) Are they not aggregates and not formations?",
-    "pt": "(Kha) O que não é o agregado não são formações? Excluindo o agregado das formações, os demais dhammas não são o agregado das formações, mas são formações. Excluindo as formações e o agregado das formações, os demais dhammas não são formações nem o agregado das formações.",
+    "pt": "(Kha) O que não é o agregado não são formações?",
     "es": "(Kha) ¿Lo que no es un agregado no son formaciones?"
   },
   {
@@ -3941,7 +3941,7 @@
     "paranum": null,
     "pali": "(Ka) na viññāṇaṃ na khandho?",
     "en": "(Ka) Is it not consciousness and not an aggregate?",
-    "pt": "(Ka) O que não é consciência não é o agregado? Sim.",
+    "pt": "(Ka) O que não é consciência não é o agregado?",
     "es": "(Ka) ¿Lo que no es conciencia no es un agregado?"
   },
   {
@@ -3950,7 +3950,7 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na viññāṇaṃ?",
     "en": "(Kha) Are they not aggregates and not consciousness?",
-    "pt": "(Kha) O que não é o agregado não é consciência? Sim.",
+    "pt": "(Kha) O que não é o agregado não é consciência?",
     "es": "(Kha) ¿Lo que no es un agregado no es conciencia?"
   },
   {
@@ -3977,7 +3977,7 @@
     "paranum": "16",
     "pali": "(Ka) rūpaṃ khandho?",
     "en": "16. (Ka) Is form the aggregate of form?",
-    "pt": "16. (Ka) A matéria é o agregado? O que é agradável e prazeroso é matéria, mas não é o agregado da matéria. O agregado da matéria é tanto matéria quanto o agregado da matéria.",
+    "pt": "16. (Ka) A matéria é o agregado?",
     "es": "16. (Ka) ¿Es la materia un agregado?"
   },
   {
@@ -3986,7 +3986,7 @@
     "paranum": null,
     "pali": "(Kha) khandhā vedanā?",
     "en": "(Kha) Are the aggregates the aggregate of feeling?",
-    "pt": "(Kha) Os agregados são a vedanā? O agregado da vedanā é tanto o agregado quanto a vedanā. Os agregados restantes não são a vedanā.",
+    "pt": "(Kha) Os agregados são a vedanā?",
     "es": "(Kha) ¿Son los agregados la vedanā?"
   },
   {
@@ -3995,7 +3995,7 @@
     "paranum": null,
     "pali": "(Ka) rūpaṃ khandho?",
     "en": "(Ka) Is form the aggregate of form?",
-    "pt": "(Ka) A matéria é o agregado? O que é agradável e prazeroso é matéria, mas não é o agregado da matéria. O agregado da matéria é tanto matéria quanto o agregado da matéria.",
+    "pt": "(Ka) A matéria é o agregado?",
     "es": "(Ka) ¿Es la materia un agregado?"
   },
   {
@@ -4004,7 +4004,7 @@
     "paranum": null,
     "pali": "(Kha) khandhā saññā?",
     "en": "(Kha) Are the aggregates the aggregate of perception?",
-    "pt": "(Kha) Os agregados são a saññā? O agregado da saññā é tanto o agregado quanto a saññā. Os agregados restantes não são a saññā.",
+    "pt": "(Kha) Os agregados são a saññā?",
     "es": "(Kha) ¿Son los agregados la saññā?"
   },
   {
@@ -4013,7 +4013,7 @@
     "paranum": null,
     "pali": "(Ka) rūpaṃ khandho?",
     "en": "(Ka) Is form the aggregate of form?",
-    "pt": "(Ka) A matéria é o agregado? O que é agradável e prazeroso é matéria, mas não é o agregado da matéria. O agregado da matéria é tanto matéria quanto o agregado da matéria.",
+    "pt": "(Ka) A matéria é o agregado?",
     "es": "(Ka) ¿Es la materia un agregado?"
   },
   {
@@ -4022,7 +4022,7 @@
     "paranum": null,
     "pali": "(Kha) khandhā saṅkhārā?",
     "en": "(Kha) Are the aggregates the aggregate of formations?",
-    "pt": "(Kha) Os agregados são as formações? O agregado das formações é tanto o agregado quanto as formações. Os agregados restantes não são as formações.",
+    "pt": "(Kha) Os agregados são as formações?",
     "es": "(Kha) ¿Son los agregados las formaciones?"
   },
   {
@@ -4031,7 +4031,7 @@
     "paranum": null,
     "pali": "(Ka) rūpaṃ khandho?",
     "en": "(Ka) Is form the aggregate of form?",
-    "pt": "(Ka) A matéria é o agregado? O que é agradável e prazeroso é matéria, mas não é o agregado da matéria. O agregado da matéria é tanto matéria quanto o agregado da matéria.",
+    "pt": "(Ka) A matéria é o agregado?",
     "es": "(Ka) ¿Es la materia un agregado?"
   },
   {
@@ -4040,7 +4040,7 @@
     "paranum": null,
     "pali": "(Kha) khandhā viññāṇaṃ?",
     "en": "(Kha) Are the aggregates the aggregate of consciousness?",
-    "pt": "(Kha) Os agregados são a consciência? O agregado da consciência é tanto o agregado quanto a consciência. Os agregados restantes não são a consciência.",
+    "pt": "(Kha) Os agregados são a consciência?",
     "es": "(Kha) ¿Son los agregados la conciencia?"
   },
   {
@@ -4049,7 +4049,7 @@
     "paranum": "17",
     "pali": "(Ka) vedanā khandho?",
     "en": "17. (Ka) Is feeling the aggregate of feeling?",
-    "pt": "17. (Ka) A vedanā é o agregado? Sim.",
+    "pt": "17. (Ka) A vedanā é o agregado?",
     "es": "17. (Ka) ¿Es la vedanā un agregado?"
   },
   {
@@ -4058,8 +4058,8 @@
     "paranum": null,
     "pali": "(Kha) khandhā rūpaṃ?",
     "en": "(Kha) Are the aggregates the aggregate of form?",
-    "pt": "(Kha) Os agregados são a matéria? O agregado da matéria é tanto o agregado quanto a matéria. Os agregados restantes não são a matéria.",
-    "es": "(Kha) ¿Son los agregados el agregado de la forma? El agregado de la forma es tanto un agregado como el agregado de la forma. Los agregados restantes no son el agregado de la forma."
+    "pt": "(Kha) Os agregados são a matéria?",
+    "es": "(Kha) ¿Son los agregados el agregado de la forma?"
   },
   {
     "id": 452,
@@ -4067,8 +4067,8 @@
     "paranum": null,
     "pali": "(Ka) vedanā khandho?",
     "en": "(Ka) Is feeling the aggregate of feeling?",
-    "pt": "(Ka) A vedanā é o agregado? Sim.",
-    "es": "(Ka) ¿Es la vedanā el agregado de la vedanā? Sí."
+    "pt": "(Ka) A vedanā é o agregado?",
+    "es": "(Ka) ¿Es la vedanā el agregado de la vedanā?"
   },
   {
     "id": 453,
@@ -4076,8 +4076,8 @@
     "paranum": null,
     "pali": "(Kha) khandhā saññā?",
     "en": "(Kha) Are the aggregates the aggregate of perception?",
-    "pt": "(Kha) Os agregados são a saññā? O agregado da saññā é tanto o agregado quanto a saññā. Os agregados restantes não são a saññā.",
-    "es": "(Kha) ¿Son los agregados el agregado de la saññā? El agregado de la saññā es tanto un agregado como el agregado de la saññā. Los agregados restantes no son el agregado de la saññā."
+    "pt": "(Kha) Os agregados são a saññā?",
+    "es": "(Kha) ¿Son los agregados el agregado de la saññā?"
   },
   {
     "id": 454,
@@ -4085,8 +4085,8 @@
     "paranum": null,
     "pali": "(Ka) vedanā khandho?",
     "en": "(Ka) Is feeling the aggregate of feeling?",
-    "pt": "(Ka) A vedanā é o agregado? Sim.",
-    "es": "(Ka) ¿Es la vedanā el agregado de la vedanā? Sí."
+    "pt": "(Ka) A vedanā é o agregado?",
+    "es": "(Ka) ¿Es la vedanā el agregado de la vedanā?"
   },
   {
     "id": 455,
@@ -4094,8 +4094,8 @@
     "paranum": null,
     "pali": "(Kha) khandhā saṅkhārā?",
     "en": "(Kha) Are the aggregates the aggregate of formations?",
-    "pt": "(Kha) Os agregados são as formações? O agregado das formações é tanto o agregado quanto as formações. Os agregados restantes não são as formações.",
-    "es": "(Kha) ¿Son los agregados el agregado de las formaciones? El agregado de las formaciones es tanto un agregado como el agregado de las formaciones. Los agregados restantes no son el agregado de las formaciones."
+    "pt": "(Kha) Os agregados são as formações?",
+    "es": "(Kha) ¿Son los agregados el agregado de las formaciones?"
   },
   {
     "id": 456,
@@ -4103,8 +4103,8 @@
     "paranum": null,
     "pali": "(Ka) vedanā khandho?",
     "en": "(Ka) Is feeling the aggregate of feeling?",
-    "pt": "(Ka) A vedanā é o agregado? Sim.",
-    "es": "(Ka) ¿Es la vedanā el agregado de la vedanā? Sí."
+    "pt": "(Ka) A vedanā é o agregado?",
+    "es": "(Ka) ¿Es la vedanā el agregado de la vedanā?"
   },
   {
     "id": 457,
@@ -4112,8 +4112,8 @@
     "paranum": null,
     "pali": "(Kha) khandhā viññāṇaṃ?",
     "en": "(Kha) Are the aggregates the aggregate of consciousness?",
-    "pt": "(Kha) Os agregados são a consciência? O agregado da consciência é tanto o agregado quanto a consciência. Os agregados restantes não são a consciência.",
-    "es": "(Kha) ¿Son los agregados el agregado de la conciencia? El agregado de la conciencia es tanto un agregado como el agregado de la conciencia. Los agregados restantes no son el agregado de la conciencia."
+    "pt": "(Kha) Os agregados são a consciência?",
+    "es": "(Kha) ¿Son los agregados el agregado de la conciencia?"
   },
   {
     "id": 458,
@@ -4121,8 +4121,8 @@
     "paranum": "18",
     "pali": "(Ka) saññā khandho?",
     "en": "18. (Ka) Is perception the aggregate of perception?",
-    "pt": "18. (Ka) A saññā é o agregado? A saññā de visões é saññā, mas não é o agregado da saññā. O agregado da saññā é tanto saññā quanto o agregado da saññā.",
-    "es": "18. (Ka) ¿Es la saññā el agregado de la saññā? La saññā conocida como el factor mental de la visión es saññā, pero no es el agregado de la saññā. El agregado de la saññā es tanto saññā como el agregado de la saññā."
+    "pt": "18. (Ka) A saññā é o agregado?",
+    "es": "18. (Ka) ¿Es la saññā el agregado de la saññā?"
   },
   {
     "id": 459,
@@ -4130,8 +4130,8 @@
     "paranum": null,
     "pali": "(Kha) khandhā rūpaṃ?",
     "en": "(Kha) Are the aggregates the aggregate of form?",
-    "pt": "(Kha) Os agregados são a matéria? O agregado da matéria é tanto o agregado quanto a matéria. Os agregados restantes não são a matéria.",
-    "es": "(Kha) ¿Son los agregados el agregado de la forma? El agregado de la forma es tanto un agregado como el agregado de la forma. Los agregados restantes no son el agregado de la forma."
+    "pt": "(Kha) Os agregados são a matéria?",
+    "es": "(Kha) ¿Son los agregados el agregado de la forma?"
   },
   {
     "id": 460,
@@ -4139,8 +4139,8 @@
     "paranum": null,
     "pali": "(Ka) saññā khandho?",
     "en": "(Ka) Is perception the aggregate of perception?",
-    "pt": "(Ka) A saññā é o agregado? A saññā de visões é saññā, mas não é o agregado da saññā. O agregado da saññā é tanto saññā quanto o agregado da saññā.",
-    "es": "(Ka) ¿Es la saññā el agregado de la saññā? La saññā conocida como el factor mental de la visión es saññā, pero no es el agregado de la saññā. El agregado de la saññā es tanto saññā como el agregado de la saññā."
+    "pt": "(Ka) A saññā é o agregado?",
+    "es": "(Ka) ¿Es la saññā el agregado de la saññā?"
   },
   {
     "id": 461,
@@ -4148,8 +4148,8 @@
     "paranum": null,
     "pali": "(Kha) khandhā vedanā?",
     "en": "(Kha) Are the aggregates the aggregate of feeling?",
-    "pt": "(Kha) Os agregados são a vedanā? O agregado da vedanā é tanto o agregado quanto a vedanā. Os agregados restantes não são a vedanā.",
-    "es": "(Kha) ¿Son los agregados el agregado de la vedanā? El agregado de la vedanā es tanto un agregado como el agregado de la vedanā. Los agregados restantes no son el agregado de la vedanā."
+    "pt": "(Kha) Os agregados são a vedanā?",
+    "es": "(Kha) ¿Son los agregados el agregado de la vedanā?"
   },
   {
     "id": 462,
@@ -4157,8 +4157,8 @@
     "paranum": null,
     "pali": "(Ka) saññā khandho?",
     "en": "(Ka) Is perception the aggregate of perception?",
-    "pt": "(Ka) A saññā é o agregado? A saññā de visões é saññā, mas não é o agregado da saññā. O agregado da saññā é tanto saññā quanto o agregado da saññā.",
-    "es": "(Ka) ¿Es la saññā el agregado de la saññā? La saññā conocida como el factor mental de la visión es saññā, pero no es el agregado de la saññā. El agregado de la saññā es tanto saññā como el agregado de la saññā."
+    "pt": "(Ka) A saññā é o agregado?",
+    "es": "(Ka) ¿Es la saññā el agregado de la saññā?"
   },
   {
     "id": 463,
@@ -4166,8 +4166,8 @@
     "paranum": null,
     "pali": "(Kha) khandhā saṅkhārā?",
     "en": "(Kha) Are the aggregates the aggregate of formations?",
-    "pt": "(Kha) Os agregados são as formações? O agregado das formações é tanto o agregado quanto as formações. Os agregados restantes não são as formações.",
-    "es": "(Kha) ¿Son los agregados el agregado de las formaciones? El agregado de las formaciones es tanto un agregado como el agregado de las formaciones. Los agregados restantes no son el agregado de las formaciones."
+    "pt": "(Kha) Os agregados são as formações?",
+    "es": "(Kha) ¿Son los agregados el agregado de las formaciones?"
   },
   {
     "id": 464,
@@ -4175,8 +4175,8 @@
     "paranum": null,
     "pali": "(Ka) saññā khandho?",
     "en": "(Ka) Is perception the aggregate of perception?",
-    "pt": "(Ka) A saññā é o agregado? A saññā de visões é saññā, mas não é o agregado da saññā. O agregado da saññā é tanto saññā quanto o agregado da saññā.",
-    "es": "(Ka) ¿Es la saññā el agregado de la saññā? La saññā conocida como el factor mental de la visión es saññā, pero no es el agregado de la saññā. El agregado de la saññā es tanto saññā como el agregado de la saññā."
+    "pt": "(Ka) A saññā é o agregado?",
+    "es": "(Ka) ¿Es la saññā el agregado de la saññā?"
   },
   {
     "id": 465,
@@ -4184,8 +4184,8 @@
     "paranum": null,
     "pali": "(Kha) khandhā viññāṇaṃ?",
     "en": "(Kha) Are the aggregates the aggregate of consciousness?",
-    "pt": "(Kha) Os agregados são a consciência? O agregado da consciência é tanto o agregado quanto a consciência. Os agregados restantes não são a consciência.",
-    "es": "(Kha) ¿Son los agregados el agregado de la conciencia? El agregado de la conciencia es tanto un agregado como el agregado de la conciencia. Los agregados restantes no son el agregado de la conciencia."
+    "pt": "(Kha) Os agregados são a consciência?",
+    "es": "(Kha) ¿Son los agregados el agregado de la conciencia?"
   },
   {
     "id": 466,
@@ -4193,8 +4193,8 @@
     "paranum": "19",
     "pali": "(Ka) saṅkhārā khandho?",
     "en": "19. (Ka) Are formations the aggregate of formations?",
-    "pt": "19. (Ka) As formações são o agregado? Excluindo o agregado das formações, as formações restantes não são o agregado das formações. O agregado das formações é tanto as formações quanto o agregado das formações.",
-    "es": "19. (Ka) ¿Son las formaciones el agregado de las formaciones? Dejando a un lado el agregado de las formaciones, las formaciones restantes son formaciones pero no son el agregado de las formaciones. El agregado de las formaciones es tanto formaciones como el agregado de las formaciones."
+    "pt": "19. (Ka) As formações são o agregado?",
+    "es": "19. (Ka) ¿Son las formaciones el agregado de las formaciones?"
   },
   {
     "id": 467,
@@ -4202,8 +4202,8 @@
     "paranum": null,
     "pali": "(Kha) khandhā rūpaṃ?",
     "en": "(Kha) Are the aggregates the aggregate of form?",
-    "pt": "(Kha) Os agregados são a matéria? O agregado da matéria é tanto o agregado quanto a matéria. Os agregados restantes não são a matéria.",
-    "es": "(Kha) ¿Son los agregados el agregado de la forma? El agregado de la forma es tanto un agregado como el agregado de la forma. Los agregados restantes no son el agregado de la forma."
+    "pt": "(Kha) Os agregados são a matéria?",
+    "es": "(Kha) ¿Son los agregados el agregado de la forma?"
   },
   {
     "id": 468,
@@ -4211,8 +4211,8 @@
     "paranum": null,
     "pali": "(Ka) saṅkhārā khandho?",
     "en": "(Ka) Are formations the aggregate of formations?",
-    "pt": "(Ka) As formações são o agregado? Excluindo o agregado das formações, as formações restantes não são o agregado das formações. O agregado das formações é tanto as formações quanto o agregado das formações.",
-    "es": "(Ka) ¿Son las formaciones el agregado de las formaciones? Dejando a un lado el agregado de las formaciones, las formaciones restantes son formaciones pero no son el agregado de las formaciones. El agregado de las formaciones es tanto formaciones como el agregado de las formaciones."
+    "pt": "(Ka) As formações são o agregado?",
+    "es": "(Ka) ¿Son las formaciones el agregado de las formaciones?"
   },
   {
     "id": 469,
@@ -4220,8 +4220,8 @@
     "paranum": null,
     "pali": "(Kha) khandhā vedanā?",
     "en": "(Kha) Are the aggregates the aggregate of feeling?",
-    "pt": "(Kha) Os agregados são a vedanā? O agregado da vedanā é tanto o agregado quanto a vedanā. Os agregados restantes não são a vedanā.",
-    "es": "(Kha) ¿Son los agregados el agregado de la vedanā? El agregado de la vedanā es tanto un agregado como el agregado de la vedanā. Los agregados restantes no son el agregado de la vedanā."
+    "pt": "(Kha) Os agregados são a vedanā?",
+    "es": "(Kha) ¿Son los agregados el agregado de la vedanā?"
   },
   {
     "id": 470,
@@ -4229,8 +4229,8 @@
     "paranum": null,
     "pali": "(Ka) saṅkhārā khandho?",
     "en": "(Ka) Are formations the aggregate of formations?",
-    "pt": "(Ka) As formações são o agregado? Excluindo o agregado das formações, as formações restantes não são o agregado das formações. O agregado das formações é tanto as formações quanto o agregado das formações.",
-    "es": "(Ka) ¿Son las formaciones el agregado de las formaciones? Dejando a un lado el agregado de las formaciones, las formaciones restantes son formaciones pero no son el agregado de las formaciones. El agregado de las formaciones es tanto formaciones como el agregado de las formaciones."
+    "pt": "(Ka) As formações são o agregado?",
+    "es": "(Ka) ¿Son las formaciones el agregado de las formaciones?"
   },
   {
     "id": 471,
@@ -4238,8 +4238,8 @@
     "paranum": null,
     "pali": "(Kha) khandhā saññā?",
     "en": "(Kha) Are the aggregates the aggregate of perception?",
-    "pt": "(Kha) Os agregados são a saññā? O agregado da saññā é tanto o agregado quanto a saññā. Os agregados restantes não são a saññā.",
-    "es": "(Kha) ¿Son los agregados el agregado de la saññā? El agregado de la saññā es tanto un agregado como el agregado de la saññā. Los agregados restantes no son el agregado de la saññā."
+    "pt": "(Kha) Os agregados são a saññā?",
+    "es": "(Kha) ¿Son los agregados el agregado de la saññā?"
   },
   {
     "id": 472,
@@ -4247,8 +4247,8 @@
     "paranum": null,
     "pali": "(Ka) saṅkhārā khandho?",
     "en": "(Ka) Are formations the aggregate of formations?",
-    "pt": "(Ka) As formações são o agregado? Excluindo o agregado das formações, as formações restantes não são o agregado das formações. O agregado das formações é tanto as formações quanto o agregado das formações.",
-    "es": "(Ka) ¿Son las formaciones el agregado de las formaciones? Dejando a un lado el agregado de las formaciones, las formaciones restantes son formaciones pero no son el agregado de las formaciones. El agregado de las formaciones es tanto formaciones como el agregado de las formaciones."
+    "pt": "(Ka) As formações são o agregado?",
+    "es": "(Ka) ¿Son las formaciones el agregado de las formaciones?"
   },
   {
     "id": 473,
@@ -4256,8 +4256,8 @@
     "paranum": null,
     "pali": "(Kha) khandhā viññāṇaṃ?",
     "en": "(Kha) Are the aggregates the aggregate of consciousness?",
-    "pt": "(Kha) Os agregados são a consciência? O agregado da consciência é tanto o agregado quanto a consciência. Os agregados restantes não são a consciência.",
-    "es": "(Kha) ¿Son los agregados el agregado de la conciencia? El agregado de la conciencia es tanto un agregado como el agregado de la conciencia. Los agregados restantes no son el agregado de la conciencia."
+    "pt": "(Kha) Os agregados são a consciência?",
+    "es": "(Kha) ¿Son los agregados el agregado de la conciencia?"
   },
   {
     "id": 474,
@@ -4265,8 +4265,8 @@
     "paranum": "20",
     "pali": "(Ka) viññāṇaṃ khandho?",
     "en": "20. (Ka) Is consciousness the aggregate of consciousness?",
-    "pt": "20. (Ka) A consciência é o agregado? Sim.",
-    "es": "20. (Ka) ¿Es la conciencia el agregado de la conciencia? Sí."
+    "pt": "20. (Ka) A consciência é o agregado?",
+    "es": "20. (Ka) ¿Es la conciencia el agregado de la conciencia?"
   },
   {
     "id": 475,
@@ -4274,8 +4274,8 @@
     "paranum": null,
     "pali": "(Kha) khandhā rūpaṃ?",
     "en": "(Kha) Are the aggregates the aggregate of form?",
-    "pt": "(Kha) Os agregados são a matéria? O agregado da matéria é tanto o agregado quanto a matéria. Os agregados restantes não são a matéria.",
-    "es": "(Kha) ¿Son los agregados el agregado de la forma? El agregado de la forma es tanto un agregado como el agregado de la forma. Los agregados restantes no son el agregado de la forma."
+    "pt": "(Kha) Os agregados são a matéria?",
+    "es": "(Kha) ¿Son los agregados el agregado de la forma?"
   },
   {
     "id": 476,
@@ -4283,8 +4283,8 @@
     "paranum": null,
     "pali": "(Ka) viññāṇaṃ khandho?",
     "en": "(Ka) Is consciousness the aggregate of consciousness?",
-    "pt": "(Ka) A consciência é o agregado? Sim.",
-    "es": "(Ka) ¿Es la conciencia el agregado de la conciencia? Sí."
+    "pt": "(Ka) A consciência é o agregado?",
+    "es": "(Ka) ¿Es la conciencia el agregado de la conciencia?"
   },
   {
     "id": 477,
@@ -4292,8 +4292,8 @@
     "paranum": null,
     "pali": "(Kha) khandhā vedanā?",
     "en": "(Kha) Are the aggregates the aggregate of feeling?",
-    "pt": "(Kha) Os agregados são a vedanā? O agregado da vedanā é tanto o agregado quanto a vedanā. Os agregados restantes não são a vedanā.",
-    "es": "(Kha) ¿Son los agregados el agregado de la vedanā? El agregado de la vedanā es tanto un agregado como el agregado de la vedanā. Los agregados restantes no son el agregado de la vedanā."
+    "pt": "(Kha) Os agregados são a vedanā?",
+    "es": "(Kha) ¿Son los agregados el agregado de la vedanā?"
   },
   {
     "id": 478,
@@ -4301,8 +4301,8 @@
     "paranum": null,
     "pali": "(Ka) viññāṇaṃ khandho?",
     "en": "(Ka) Is consciousness the aggregate of consciousness?",
-    "pt": "(Ka) A consciência é o agregado? Sim.",
-    "es": "(Ka) ¿Es la conciencia el agregado de la conciencia? Sí."
+    "pt": "(Ka) A consciência é o agregado?",
+    "es": "(Ka) ¿Es la conciencia el agregado de la conciencia?"
   },
   {
     "id": 479,
@@ -4310,8 +4310,8 @@
     "paranum": null,
     "pali": "(Kha) khandhā saññā?",
     "en": "(Kha) Are the aggregates the aggregate of perception?",
-    "pt": "(Kha) Os agregados são a saññā? O agregado da saññā é tanto o agregado quanto a saññā. Os agregados restantes não são a saññā.",
-    "es": "(Kha) ¿Son los agregados el agregado de la saññā? El agregado de la saññā es tanto un agregado como el agregado de la saññā. Los agregados restantes no son el agregado de la saññā."
+    "pt": "(Kha) Os agregados são a saññā?",
+    "es": "(Kha) ¿Son los agregados el agregado de la saññā?"
   },
   {
     "id": 480,
@@ -4319,8 +4319,8 @@
     "paranum": null,
     "pali": "(Ka) viññāṇaṃ khandho?",
     "en": "(Ka) Is consciousness the aggregate of consciousness?",
-    "pt": "(Ka) A consciência é o agregado? Sim.",
-    "es": "(Ka) ¿Es la conciencia el agregado de la conciencia? Sí."
+    "pt": "(Ka) A consciência é o agregado?",
+    "es": "(Ka) ¿Es la conciencia el agregado de la conciencia?"
   },
   {
     "id": 481,
@@ -4329,7 +4329,7 @@
     "pali": "(Kha) khandhā saṅkhārā?",
     "en": "(Kha) Are the aggregates the formations-aggregate?",
     "pt": "(b) Os agregados são formações?",
-    "es": "(b) ¿Son los agregados el agregado de las formaciones? El agregado de las formaciones es tanto un agregado como el agregado de las formaciones; los restantes agregados son agregados, pero no son el agregado de las formaciones."
+    "es": "(b) ¿Son los agregados el agregado de las formaciones?"
   },
   {
     "id": 482,
@@ -4346,8 +4346,8 @@
     "paranum": "21",
     "pali": "(Ka) na rūpaṃ na khandho?",
     "en": "21. (Ka) Is that which is not form, not the form-aggregate?",
-    "pt": "21. (a) O que não é matéria não é o agregado da matéria? Sim.",
-    "es": "21. (a) ¿Lo que no es materia no es el agregado de la materia? Sí."
+    "pt": "21. (a) O que não é matéria não é o agregado da matéria?",
+    "es": "21. (a) ¿Lo que no es materia no es el agregado de la materia?"
   },
   {
     "id": 484,
@@ -4355,8 +4355,8 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na vedanā?",
     "en": "(Kha) Are those which are not aggregates, not the feeling-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado da vedanā? Sim.",
-    "es": "(b) ¿Lo que no son agregados no es el agregado de la vedanā? Sí."
+    "pt": "(b) O que não são agregados não é o agregado da vedanā?",
+    "es": "(b) ¿Lo que no son agregados no es el agregado de la vedanā?"
   },
   {
     "id": 485,
@@ -4364,8 +4364,8 @@
     "paranum": null,
     "pali": "(Ka) na rūpaṃ na khandho?",
     "en": "(Ka) Is that which is not form, not the form-aggregate?",
-    "pt": "(a) O que não é matéria não é o agregado da matéria? Sim.",
-    "es": "(a) ¿Lo que no es materia no es el agregado de la materia? Sí."
+    "pt": "(a) O que não é matéria não é o agregado da matéria?",
+    "es": "(a) ¿Lo que no es materia no es el agregado de la materia?"
   },
   {
     "id": 486,
@@ -4373,8 +4373,8 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na saññā?",
     "en": "(Kha) Are those which are not aggregates, not the perception-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado da saññā? Sim.",
-    "es": "(b) ¿Lo que no son agregados no es el agregado de la saññā? Sí."
+    "pt": "(b) O que não são agregados não é o agregado da saññā?",
+    "es": "(b) ¿Lo que no son agregados no es el agregado de la saññā?"
   },
   {
     "id": 487,
@@ -4382,8 +4382,8 @@
     "paranum": null,
     "pali": "(Ka) na rūpaṃ na khandho?",
     "en": "(Ka) Is that which is not form, not the form-aggregate?",
-    "pt": "(a) O que não é matéria não é o agregado da matéria? Sim.",
-    "es": "(a) ¿Lo que no es materia no es el agregado de la materia? Sí."
+    "pt": "(a) O que não é matéria não é o agregado da matéria?",
+    "es": "(a) ¿Lo que no es materia no es el agregado de la materia?"
   },
   {
     "id": 488,
@@ -4391,8 +4391,8 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na saṅkhārā?",
     "en": "(Kha) Are those which are not aggregates, not the formations-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado das formações? Sim.",
-    "es": "(b) ¿Lo que no son agregados no es el agregado de las formaciones? Sí."
+    "pt": "(b) O que não são agregados não é o agregado das formações?",
+    "es": "(b) ¿Lo que no son agregados no es el agregado de las formaciones?"
   },
   {
     "id": 489,
@@ -4400,8 +4400,8 @@
     "paranum": null,
     "pali": "(Ka) na rūpaṃ na khandho?",
     "en": "(Ka) Is that which is not form, not the form-aggregate?",
-    "pt": "(a) O que não é matéria não é o agregado da matéria? Sim.",
-    "es": "(a) ¿Lo que no es materia no es el agregado de la materia? Sí."
+    "pt": "(a) O que não é matéria não é o agregado da matéria?",
+    "es": "(a) ¿Lo que no es materia no es el agregado de la materia?"
   },
   {
     "id": 490,
@@ -4409,8 +4409,8 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na viññāṇaṃ?",
     "en": "(Kha) Are those which are not aggregates, not the consciousness-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado da consciência? Sim.",
-    "es": "(b) ¿Lo que no son agregados no es el agregado de la conciencia? Sí."
+    "pt": "(b) O que não são agregados não é o agregado da consciência?",
+    "es": "(b) ¿Lo que no son agregados no es el agregado de la conciencia?"
   },
   {
     "id": 491,
@@ -4418,8 +4418,8 @@
     "paranum": "22",
     "pali": "(Ka) na vedanā na khandho?",
     "en": "22. (Ka) Is that which is not feeling, not the feeling-aggregate?",
-    "pt": "22. (a) O que não é vedanā não é o agregado da vedanā? Sim.",
-    "es": "22. (a) ¿Lo que no es vedanā no es el agregado de la vedanā? Sí."
+    "pt": "22. (a) O que não é vedanā não é o agregado da vedanā?",
+    "es": "22. (a) ¿Lo que no es vedanā no es el agregado de la vedanā?"
   },
   {
     "id": 492,
@@ -4427,8 +4427,8 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na rūpaṃ?",
     "en": "(Kha) Are those which are not aggregates, not the form-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado da matéria? Sim.",
-    "es": "(b) ¿Lo que no son agregados no es el agregado de la materia? Sí."
+    "pt": "(b) O que não são agregados não é o agregado da matéria?",
+    "es": "(b) ¿Lo que no son agregados no es el agregado de la materia?"
   },
   {
     "id": 493,
@@ -4436,8 +4436,8 @@
     "paranum": null,
     "pali": "(Ka) na vedanā na khandho?",
     "en": "(Ka) Is that which is not feeling, not the feeling-aggregate?",
-    "pt": "(a) O que não é vedanā não é o agregado da vedanā? Sim.",
-    "es": "(a) ¿Lo que no es vedanā no es el agregado de la vedanā? Sí."
+    "pt": "(a) O que não é vedanā não é o agregado da vedanā?",
+    "es": "(a) ¿Lo que no es vedanā no es el agregado de la vedanā?"
   },
   {
     "id": 494,
@@ -4445,8 +4445,8 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na saññā?",
     "en": "(Kha) Are those which are not aggregates, not the perception-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado da saññā? Sim.",
-    "es": "(b) ¿Lo que no son agregados no es el agregado de la saññā? Sí."
+    "pt": "(b) O que não são agregados não é o agregado da saññā?",
+    "es": "(b) ¿Lo que no son agregados no es el agregado de la saññā?"
   },
   {
     "id": 495,
@@ -4454,8 +4454,8 @@
     "paranum": null,
     "pali": "(Ka) na vedanā na khandho?",
     "en": "(Ka) Is that which is not feeling, not the feeling-aggregate?",
-    "pt": "(a) O que não é vedanā não é o agregado da vedanā? Sim.",
-    "es": "(a) ¿Lo que no es vedanā no es el agregado de la vedanā? Sí."
+    "pt": "(a) O que não é vedanā não é o agregado da vedanā?",
+    "es": "(a) ¿Lo que no es vedanā no es el agregado de la vedanā?"
   },
   {
     "id": 496,
@@ -4463,8 +4463,8 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na saṅkhārā?",
     "en": "(Kha) Are those which are not aggregates, not the formations-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado das formações? Sim.",
-    "es": "(b) ¿Lo que no son agregados no es el agregado de las formaciones? Sí."
+    "pt": "(b) O que não são agregados não é o agregado das formações?",
+    "es": "(b) ¿Lo que no son agregados no es el agregado de las formaciones?"
   },
   {
     "id": 497,
@@ -4472,8 +4472,8 @@
     "paranum": null,
     "pali": "(Ka) na vedanā na khandho?",
     "en": "(Ka) Is that which is not feeling, not the feeling-aggregate?",
-    "pt": "(a) O que não é vedanā não é o agregado da vedanā? Sim.",
-    "es": "(a) ¿Lo que no es vedanā no es el agregado de la vedanā? Sí."
+    "pt": "(a) O que não é vedanā não é o agregado da vedanā?",
+    "es": "(a) ¿Lo que no es vedanā no es el agregado de la vedanā?"
   },
   {
     "id": 498,
@@ -4481,8 +4481,8 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na viññāṇaṃ?",
     "en": "(Kha) Are those which are not aggregates, not the consciousness-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado da consciência? Sim.",
-    "es": "(b) ¿Lo que no son agregados no es el agregado de la conciencia? Sí."
+    "pt": "(b) O que não são agregados não é o agregado da consciência?",
+    "es": "(b) ¿Lo que no son agregados no es el agregado de la conciencia?"
   },
   {
     "id": 499,
@@ -4490,8 +4490,8 @@
     "paranum": "23",
     "pali": "(Ka) na saññā na khandho?",
     "en": "23. (Ka) Is that which is not perception, not the perception-aggregate?",
-    "pt": "23. (a) O que não é saññā não é o agregado da saññā? Sim.",
-    "es": "23. (a) ¿Lo que no es saññā no es el agregado de la saññā? Sí."
+    "pt": "23. (a) O que não é saññā não é o agregado da saññā?",
+    "es": "23. (a) ¿Lo que no es saññā no es el agregado de la saññā?"
   },
   {
     "id": 500,
@@ -4499,8 +4499,8 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na rūpaṃ?",
     "en": "(Kha) Are those which are not aggregates, not the form-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado da matéria? Sim.",
-    "es": "(b) ¿Lo que no son agregados no es el agregado de la materia? Sí."
+    "pt": "(b) O que não são agregados não é o agregado da matéria?",
+    "es": "(b) ¿Lo que no son agregados no es el agregado de la materia?"
   },
   {
     "id": 501,
@@ -4508,8 +4508,8 @@
     "paranum": null,
     "pali": "(Ka) na saññā na khandho?",
     "en": "(Ka) Is that which is not perception, not the perception-aggregate?",
-    "pt": "(a) O que não é saññā não é o agregado da saññā? Sim.",
-    "es": "(a) ¿Lo que no es saññā no es el agregado de la saññā? Sí."
+    "pt": "(a) O que não é saññā não é o agregado da saññā?",
+    "es": "(a) ¿Lo que no es saññā no es el agregado de la saññā?"
   },
   {
     "id": 502,
@@ -4517,8 +4517,8 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na vedanā?",
     "en": "(Kha) Are those which are not aggregates, not the feeling-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado da vedanā? Sim.",
-    "es": "(b) ¿Lo que no son agregados no es el agregado de la vedanā? Sí."
+    "pt": "(b) O que não são agregados não é o agregado da vedanā?",
+    "es": "(b) ¿Lo que no son agregados no es el agregado de la vedanā?"
   },
   {
     "id": 503,
@@ -4526,8 +4526,8 @@
     "paranum": null,
     "pali": "(Ka) na saññā na khandho?",
     "en": "(Ka) Is that which is not perception, not the perception-aggregate?",
-    "pt": "(a) O que não é saññā não é o agregado da saññā? Sim.",
-    "es": "(a) ¿Lo que no es saññā no es el agregado de la saññā? Sí."
+    "pt": "(a) O que não é saññā não é o agregado da saññā?",
+    "es": "(a) ¿Lo que no es saññā no es el agregado de la saññā?"
   },
   {
     "id": 504,
@@ -4535,8 +4535,8 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na saṅkhārā?",
     "en": "(Kha) Are those which are not aggregates, not the formations-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado das formações? Sim.",
-    "es": "(b) ¿Lo que no son agregados no es el agregado de las formaciones? Sí."
+    "pt": "(b) O que não são agregados não é o agregado das formações?",
+    "es": "(b) ¿Lo que no son agregados no es el agregado de las formaciones?"
   },
   {
     "id": 505,
@@ -4544,8 +4544,8 @@
     "paranum": null,
     "pali": "(Ka) na saññā na khandho?",
     "en": "(Ka) Is that which is not perception, not the perception-aggregate?",
-    "pt": "(a) O que não é saññā não é o agregado da saññā? Sim.",
-    "es": "(a) ¿Lo que no es saññā no es el agregado de la saññā? Sí."
+    "pt": "(a) O que não é saññā não é o agregado da saññā?",
+    "es": "(a) ¿Lo que no es saññā no es el agregado de la saññā?"
   },
   {
     "id": 506,
@@ -4553,8 +4553,8 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na viññāṇaṃ?",
     "en": "(Kha) Are those which are not aggregates, not the consciousness-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado da consciência? Sim.",
-    "es": "(b) ¿Lo que no son agregados no es el agregado de la conciencia? Sí."
+    "pt": "(b) O que não são agregados não é o agregado da consciência?",
+    "es": "(b) ¿Lo que no son agregados no es el agregado de la conciencia?"
   },
   {
     "id": 507,
@@ -4562,8 +4562,8 @@
     "paranum": "24",
     "pali": "(Ka) na saṅkhārā na khandho?",
     "en": "24. (Ka) Are those which are not formations, not the formations-aggregate?",
-    "pt": "24. (a) O que não são formações não é o agregado das formações? Sim.",
-    "es": "24. (a) ¿Lo que no son formaciones no es el agregado de las formaciones? Sí."
+    "pt": "24. (a) O que não são formações não é o agregado das formações?",
+    "es": "24. (a) ¿Lo que no son formaciones no es el agregado de las formaciones?"
   },
   {
     "id": 508,
@@ -4571,8 +4571,8 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na rūpaṃ?",
     "en": "(Kha) Are those which are not aggregates, not the form-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado da matéria? Sim.",
-    "es": "(b) ¿Lo que no son agregados no es el agregado de la materia? Sí."
+    "pt": "(b) O que não são agregados não é o agregado da matéria?",
+    "es": "(b) ¿Lo que no son agregados no es el agregado de la materia?"
   },
   {
     "id": 509,
@@ -4580,8 +4580,8 @@
     "paranum": null,
     "pali": "(Ka) na saṅkhārā na khandho?",
     "en": "(Ka) Are those which are not formations, not the formations-aggregate?",
-    "pt": "(a) O que não são formações não é o agregado das formações? Sim.",
-    "es": "(a) ¿Lo que no son formaciones no es el agregado de las formaciones? Sí."
+    "pt": "(a) O que não são formações não é o agregado das formações?",
+    "es": "(a) ¿Lo que no son formaciones no es el agregado de las formaciones?"
   },
   {
     "id": 510,
@@ -4589,8 +4589,8 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na vedanā?",
     "en": "(Kha) Are those which are not aggregates, not the feeling-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado da vedanā? Sim.",
-    "es": "(b) ¿Lo que no son agregados no es el agregado de la vedanā? Sí."
+    "pt": "(b) O que não são agregados não é o agregado da vedanā?",
+    "es": "(b) ¿Lo que no son agregados no es el agregado de la vedanā?"
   },
   {
     "id": 511,
@@ -4598,7 +4598,7 @@
     "paranum": null,
     "pali": "(Ka) na saṅkhārā na khandho?",
     "en": "(Ka) Are those which are not formations, not the formations-aggregate?",
-    "pt": "(a) O que não são formações não é o agregado das formações? Sim.",
+    "pt": "(a) O que não são formações não é o agregado das formações?",
     "es": "(Ka) ¿Lo que no son las formaciones no es el agregado?"
   },
   {
@@ -4607,7 +4607,7 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na saññā?",
     "en": "(Kha) Are those which are not aggregates, not the perception-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado da saññā? Sim.",
+    "pt": "(b) O que não são agregados não é o agregado da saññā?",
     "es": "(Kha) ¿Lo que no son los agregados no es la saññā?"
   },
   {
@@ -4616,7 +4616,7 @@
     "paranum": null,
     "pali": "(Ka) na saṅkhārā na khandho?",
     "en": "(Ka) Are those which are not formations, not the formations-aggregate?",
-    "pt": "(a) O que não são formações não é o agregado das formações? Sim.",
+    "pt": "(a) O que não são formações não é o agregado das formações?",
     "es": "(Ka) ¿Lo que no son las formaciones no es el agregado?"
   },
   {
@@ -4625,7 +4625,7 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na viññāṇaṃ?",
     "en": "(Kha) Are those which are not aggregates, not the consciousness-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado da consciência? Sim.",
+    "pt": "(b) O que não são agregados não é o agregado da consciência?",
     "es": "(Kha) ¿Lo que no son los agregados no es la conciencia?"
   },
   {
@@ -4634,7 +4634,7 @@
     "paranum": "25",
     "pali": "(Ka) na viññāṇaṃ na khandho?",
     "en": "25. (Ka) Is that which is not consciousness, not an aggregate?",
-    "pt": "25. (a) O que não é consciência não é um agregado? À exceção da consciência, os agregados restantes não são consciência, mas são agregados; excetuando-se a consciência e os agregados, os dhammas restantes não são nem consciência nem agregados.",
+    "pt": "25. (a) O que não é consciência não é um agregado?",
     "es": "25. (Ka) ¿Lo que no es la conciencia no es el agregado?"
   },
   {
@@ -4643,7 +4643,7 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na rūpaṃ?",
     "en": "(Kha) Are those which are not aggregates, not the form-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado da matéria? Sim.",
+    "pt": "(b) O que não são agregados não é o agregado da matéria?",
     "es": "(Kha) ¿Lo que no son los agregados no es la materia?"
   },
   {
@@ -4652,7 +4652,7 @@
     "paranum": null,
     "pali": "(Ka) na viññāṇaṃ na khandho?",
     "en": "(Ka) Is that which is not consciousness, not an aggregate?",
-    "pt": "(a) O que não é consciência não é um agregado? À exceção da consciência, os agregados restantes não são consciência, mas são agregados; excetuando-se a consciência e os agregados, os dhammas restantes não são nem consciência nem agregados.",
+    "pt": "(a) O que não é consciência não é um agregado?",
     "es": "(Ka) ¿Lo que no es la conciencia no es el agregado?"
   },
   {
@@ -4661,7 +4661,7 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na vedanā?",
     "en": "(Kha) Are those which are not aggregates, not the feeling-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado da vedanā? Sim.",
+    "pt": "(b) O que não são agregados não é o agregado da vedanā?",
     "es": "(Kha) ¿Lo que no son los agregados no es la vedanā?"
   },
   {
@@ -4670,7 +4670,7 @@
     "paranum": null,
     "pali": "(Ka) na viññāṇaṃ na khandho?",
     "en": "(Ka) Is that which is not consciousness, not an aggregate?",
-    "pt": "(a) O que não é consciência não é um agregado? À exceção da consciência, os agregados restantes não são consciência, mas são agregados; excetuando-se a consciência e os agregados, os dhammas restantes não são nem consciência nem agregados.",
+    "pt": "(a) O que não é consciência não é um agregado?",
     "es": "(Ka) ¿Lo que no es la conciencia no es el agregado?"
   },
   {
@@ -4679,7 +4679,7 @@
     "paranum": null,
     "pali": "(Kha) na khandhā na saññā?",
     "en": "(Kha) Are those which are not aggregates, not the perception-aggregate?",
-    "pt": "(b) O que não são agregados não é o agregado da saññā? Sim.",
+    "pt": "(b) O que não são agregados não é o agregado da saññā?",
     "es": "(Kha) ¿Lo que no son los agregados no es la saññā?"
   },
   {
@@ -4688,7 +4688,7 @@
     "paranum": null,
     "pali": "(Ka) na viññāṇaṃ na khandho?",
     "en": "(Ka) Is that which is not consciousness, not an aggregate?",
-    "pt": "(a) O que não é consciência não é um agregado? À exceção da consciência, os agregados restantes não são consciência, mas são agregados; excetuando-se a consciência e os agregados, os dhammas restantes não são nem consciência nem agregados.",
+    "pt": "(a) O que não é consciência não é um agregado?",
     "es": "(Ka) ¿Lo que no es la conciencia no es el agregado?"
   },
   {

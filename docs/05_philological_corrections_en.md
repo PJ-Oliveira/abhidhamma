@@ -171,4 +171,4 @@ An earlier pass replaced translated terms by the Pāli word, also where the sent
 
 ### Limits
 
-The rules find known patterns only. They do not replace a human review of the translations (OI-009, OI-010 and OI-012 stay open).
+The rules find known patterns only. They do not replace a human review of the translations (OI-009 stays open; OI-010 and OI-012 were closed later, see `07_open_issues_en.md`).

@@ -50,7 +50,7 @@
     "paranum": null,
     "pali": "Tattha <b>hetupaccayo</b>ti lobho doso moho alobho adoso amohoti ime cha dhammā hetupaccayā. <b>Ārammaṇapaccayo</b>ti sabbalokiyalokuttaraṃ yaṃ yaṃ dhammaṃ ārabbha ye ye dhammā uppajjanti cittacetasikā dhammā, te te dhammā tesaṃ tesaṃ dhammānaṃ ārammaṇapaccayena paccayo.",
     "en": "Herein, root condition: greed, hatred, delusion, non-greed, non-hatred, and non-delusion—these six states are root condition. Object condition: whatever worldly or supramundane phenomena are taken as object, in dependence on which mental and concomitant phenomena arise, those latter phenomena have the former as their condition by way of object condition.",
-    "pt": "Entre elas, a condição de raiz (hetupaccaya): avidez, ódio, ilusão, não-avidez, não-ódio e não-ilusão — estes seis dhammas são condições de raiz. A condição de objeto (ārammaṇapaccaya): qualquer estado, mundano ou supramundano, tomando o qual como objeto surgem os dhammas de citta e cetasikas, esses estados são condições por meio da condição de objeto para esses respectivos estados.",
+    "pt": "Entre elas, a condição de raiz (hetupaccaya): avidez, aversão, ilusão, não-avidez, não-aversão e não-ilusão — estes seis dhammas são condições de raiz. A condição de objeto (ārammaṇapaccaya): qualquer estado, mundano ou supramundano, tomando o qual como objeto surgem os dhammas de citta e cetasikas, esses estados são condições por meio da condição de objeto para esses respectivos estados.",
     "es": "Allí, la condición de raíz son estos seis dhammas: avidez, aversión, ilusión, no-avidez, no-aversión y no-ilusión. La condición de objeto es: cualquier dhamma, mundano o supramundano, en dependencia del cual surjan cualesquiera dhammas de la mente y factores mentales; cada uno de esos dhammas es una condición para esos respectivos realidades por medio de la condición de objeto."
   },
   {
@@ -896,8 +896,8 @@
     "paranum": null,
     "pali": "Domanassasahagataṃ, paṭighena samāyutaṃ;</p><p rend=\"gathalast\">Dosamūlamasaṅkhāraṃ, sasaṅkhārantipi dvidhā.",
     "en": "Accompanied by displeasure and associated with aversion, the hate-rooted consciousness is twofold: unprompted and prompted.",
-    "pt": "Acompanhada de desprazer, unida à aversão;\nA mente com raiz no ódio é não induzida\nE induzida, sendo assim de dois tipos.",
-    "es": "Acompañada de desagrado y asociada con la aversión; la conciencia con raíz en el odio es de dos tipos: no provocada y provocada."
+    "pt": "Acompanhada de desprazer, unida à aversão;\nA mente com raiz na aversão é não induzida\nE induzida, sendo assim de dois tipos.",
+    "es": "Acompañada de desagrado y asociada con la aversión; la conciencia con raíz en la aversión es de dos tipos: no provocada y provocada."
   },
   {
     "id": 3235,
@@ -1257,7 +1257,7 @@
     "pali": "Mohāhirikānottappa-muddhaccaṃ sabbapāpajaṃ;</p><p rend=\"gathalast\">Issāmaccherakukkuccadosā tu paṭighe tathā.",
     "en": "Delusion, shamelessness, fearlessness of wrongdoing, and restlessness arise in all unwholesome consciousness. Envy, avarice, worry, and hatred, however, arise likewise in consciousness accompanied by aversion.",
     "pt": "Ilusão, falta de hiri, falta de ottappa e agitação surgem em todos os dhammas prejudiciais; inveja, avareza, remorso e aversão, por sua vez, ocorrem na mente com aversão.",
-    "es": "La ilusión, la falta de hiri, la falta de ottappa y la agitación surgen en todo lo perjudicial; la envidia, la tacañería, el remordimiento y el odio en la aversión."
+    "es": "La ilusión, la falta de hiri, la falta de ottappa y la agitación surgen en todo lo perjudicial; la envidia, la tacañería, el remordimiento y la aversión en la aversión."
   },
   {
     "id": 3275,
@@ -2373,7 +2373,7 @@
     "pali": "Adoso cittasākhalyaṃ, abyāpajjanalakkhaṇo;</p><p rend=\"gathalast\">Saṇhappavattanaraso, sommabhāvoti gayhati.",
     "en": "Non-hatred is gentleness of mind; it has non-ill-will as its characteristic. Its function is to act gently. It is apprehended as a gentle state.",
     "pt": "A não aversão (adosa) é a doçura do citta, tendo a característica de ausência de malevolência; sua função é agir com suavidade, e é apreendida como amabilidade.",
-    "es": "La ausencia de odio es la afabilidad de la mente; tiene la característica de no malevolencia; su función es actuar con suavidad; se percibe como un estado apacible."
+    "es": "La ausencia de aversión es la afabilidad de la mente; tiene la característica de no malevolencia; su función es actuar con suavidad; se percibe como un estado apacible."
   },
   {
     "id": 3399,
@@ -2391,7 +2391,7 @@
     "pali": "Amoho khalitābhāvo, paṭivijjhanalakkhaṇo;</p><p rend=\"gathalast\">Visayobhāsanaraso, paṭibodhoti gayhati.",
     "en": "Non-delusion is the absence of error; it has penetration as its characteristic. Its function is to illuminate the object. It is apprehended as understanding.",
     "pt": "A não ilusão (amoha) é a ausência de erro, tendo a característica de penetração; sua função é iluminar o objeto, e é apreendida como despertar.",
-    "es": "La ausencia de engaño es la ausencia de error; tiene la característica de la penetración; su función es iluminar el objeto; se percibe como el despertar de la comprensión."
+    "es": "La ausencia de ilusión es la ausencia de error; tiene la característica de la penetración; su función es iluminar el objeto; se percibe como el despertar de la comprensión."
   },
   {
     "id": 3401,
@@ -2643,7 +2643,7 @@
     "pali": "Cetobyāpajjanaṃ doso, sampadussanalakkhaṇo;</p><p rend=\"gathalast\">Ālambaṇaghātaraso, caṇḍikkamiti gayhati.",
     "en": "Hatred has the characteristic of corruption; its function is to destroy the object; it is apprehended as ferocity.",
     "pt": "A aversão (dosa) é a corrupção da mente, tendo a característica de irritabilidade; sua função é agredir o objeto, e é apreendida como ferocidade.",
-    "es": "El odio es la malevolencia de la mente, caracterizada por la corrupción; su función es golpear el objeto y se entiende como ferocidad."
+    "es": "La aversión es la malevolencia de la mente, caracterizada por la corrupción; su función es golpear el objeto y se entiende como ferocidad."
   },
   {
     "id": 3429,
@@ -2661,7 +2661,7 @@
     "pali": "Cetosammuyhanaṃ moho,</p><p rend=\"gatha2\">So sammuyhanalakkhaṇo;</p><p rend=\"gatha3\">Sabhāvacchādanaraso,</p><p rend=\"gathalast\">Andhabhāvoti gayhati.",
     "en": "Delusion is the mind's confusion; its characteristic is bewilderment; its function is to conceal intrinsic nature; it is apprehended as blindness.",
     "pt": "A ilusão (moha) é a confusão da mente, tendo a característica de obscurecimento; sua função é encobrir a verdadeira natureza das coisas, e é apreendida como cegueira.",
-    "es": "El engaño es el aturdimiento de la mente, caracterizado por ese mismo aturdimiento; su función es ocultar la naturaleza propia y se entiende como un estado de ceguera."
+    "es": "La ilusión es el aturdimiento de la mente, caracterizado por ese mismo aturdimiento; su función es ocultar la naturaleza propia y se entiende como un estado de ceguera."
   },
   {
     "id": 3431,
@@ -3453,7 +3453,7 @@
     "pali": "Lobho doso ca moho ca,</p><p rend=\"gatha2\">Ekantākusalā tayo;</p><p rend=\"gatha3\">Alobhādosāmoho ca,</p><p rend=\"gathalast\">Kusalābyākatā tathā.",
     "en": "Greed, hatred, and delusion—these three are exclusively unwholesome; likewise, non-greed, non-hatred, and non-delusion are wholesome or indeterminate.",
     "pt": "A avidez, a aversão e a ilusão são três dhammas exclusivamente prejudiciais; a não avidez, a não aversão e a não ilusão são kusala e indeterminados.",
-    "es": "La avidez, el odio y la ilusión: estos tres son exclusivamente perjudiciales. La no-avidez, el no-odio y la no-ilusión son kusala e indeterminados."
+    "es": "La avidez, la aversión y la ilusión: estos tres son exclusivamente perjudiciales. La no-avidez, la no-aversión y la no-ilusión son kusala e indeterminadas."
   },
   {
     "id": 3519,
@@ -3831,7 +3831,7 @@
     "pali": "Sitāvajjanaviññāṇaṃ, sampaṭicchanatīraṇā;</p><p rend=\"gathalast\">Aṭṭhārasāhetukāva, momūhā ekahetukā.",
     "en": "The smiling, adverting, and sense consciousnesses, along with the receiving and investigating consciousnesses—these eighteen are indeed rootless; those rooted in delusion are single-rooted.",
     "pt": "A consciência que produz o sorriso, a advertência, a consciência sensorial, a recepção e a investigação: estas dezoito são sem causa (ahetuka); as duas associadas à mera ilusão possuem uma única causa (ekahetuka).",
-    "es": "La sonrisa, la advertencia, las conciencias sensoriales, la recepción y la investigación son las dieciocho conciencias sin raíz; las de engaño total tienen una sola raíz."
+    "es": "La sonrisa, la advertencia, las conciencias sensoriales, la recepción y la investigación son las dieciocho conciencias sin raíz; las de ilusión total tienen una sola raíz."
   },
   {
     "id": 3561,

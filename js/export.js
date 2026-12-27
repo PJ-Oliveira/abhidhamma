@@ -1,6 +1,6 @@
-import { t } from "./i18n.js?v=55c05526";
-import { settings } from "./state.js?v=55c05526";
-import { createLogger } from "./logger.js?v=55c05526";
+import { t } from "./i18n.js?v=39e701e1";
+import { settings } from "./state.js?v=39e701e1";
+import { createLogger } from "./logger.js?v=39e701e1";
 const log = createLogger("export");
 let glossaryData = null;
 async function loadGlossary() {
@@ -580,7 +580,8 @@ export function segToHtml(seg, langMode, termsMap, linkPrefix = "glossary.xhtml"
         inner += `<${lineTag} class="line es" lang="es">${prefix}${fieldHtml(esText, termsMap, linkPrefix, true)}</${lineTag}>`;
     }
     let asidesHtml = "";
-    const notes = showEs && seg.notes_es ? seg.notes_es : seg.notes;
+    const own = showEs ? seg.notes_es : showPt ? undefined : seg.notes_en;
+    const notes = own ?? seg.notes;
     if (notes && notes.length > 0) {
         const safeSegId = String(seg.id).replace(/[^a-zA-Z0-9_-]/g, "_");
         notes.forEach((note, idx) => {
