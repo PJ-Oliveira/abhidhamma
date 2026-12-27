@@ -34,10 +34,8 @@ from scripts.en_pt_es_lexicon import (
     translate_dpd_gloss,
 )
 
-# The source database is kept outside the project, in a folder next to it.
-DB_PATH = os.path.join(BASE_DIR, "..", "source-folder", "source-databases", "dpd-mobile.db")
-if not os.path.exists(DB_PATH):
-    DB_PATH = os.path.join(BASE_DIR, "..", "source-databases", "dpd-mobile.db")
+# The source database is not part of the project: DPD_MOBILE_DB names it, or it sits in the project folder.
+DB_PATH = os.environ.get("DPD_MOBILE_DB") or os.path.join(BASE_DIR, "dpd-mobile.db")
 
 PALI_CORE_PATH = os.path.join(BASE_DIR, "data", "dictionary", "pali_core.json")
 COMMON_PALI_PATH = os.path.join(BASE_DIR, "data", "dictionary", "common_pali.json")
