@@ -166,3 +166,7 @@ All items were carried out. Work on them also turned up the following.
 - **Not changed:** the support card covers some reading text on desktop and has no close button; this is a decision for the project owner.
 
 Checks at the end of the work: 2,466 unit and integration tests, 478 browser tests (Puppeteer) and 161 Playwright tests, all passing; statement, branch, function and line coverage of the unit suite 100 %. Five Playwright screenshots of the Synthesis canvas no longer matched even before this work (the canvas is 8 to 36 pixels taller) and were taken again.
+
+### Second pass
+
+The test suites were then widened to the Python scripts, a real Chromium, every page of every text, failures, offline use and accessibility. They found more defects, all fixed. The list, the numbers and the limits are in [`en/12_testing.md`](en/12_testing.md); the text corrections are in [`05_philological_corrections_en.md`](05_philological_corrections_en.md), section 7.

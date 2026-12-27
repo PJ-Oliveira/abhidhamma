@@ -1,5 +1,5 @@
-import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, ONTOLOGICAL_COLLISION_RULES, PERIODIC_ELEMENTS_72, } from "./data.js?v=1ee95724";
-import { CHAPTER_2_ITEMS, CHAPTER_3_ITEMS, CHAPTER_4_ITEMS, CHAPTER_5_ITEMS, CHAPTER_6_ITEMS, CHAPTER_7_ITEMS, CHAPTER_8_ITEMS, CHAPTER_9_ITEMS, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=1ee95724";
+import { CANONICAL_CITTAS_89, CANONICAL_CITTAS_121, ONTOLOGICAL_COLLISION_RULES, PERIODIC_ELEMENTS_72, } from "./data.js?v=290b8929";
+import { CHAPTER_2_ITEMS, CHAPTER_3_ITEMS, CHAPTER_4_ITEMS, CHAPTER_5_ITEMS, CHAPTER_6_ITEMS, CHAPTER_7_ITEMS, CHAPTER_8_ITEMS, CHAPTER_9_ITEMS, getSubmatricesForChapter, } from "./nary-chapters-data.js?v=290b8929";
 export const MNEMONIC_STORAGE_KEY = "abhidhamma_mnemonic_lab_v1";
 function createEmptyLevelMastery() {
     return { 1: {}, 2: {}, 3: {} };
@@ -245,6 +245,13 @@ export function cittaProgressKey(cittaId, mode, drill = "encode") {
 export function naryProgressKey(itemId, drill = "encode") {
     return drill === "reverse" ? `rev:nary:${itemId}` : `nary:${itemId}`;
 }
+export function nextLeastMastered(items, scoreOf, compareIds, attempts, currentId) {
+    const ordered = [...items].sort((a, b) => scoreOf(a) - scoreOf(b) || compareIds(a, b));
+    const lowest = ordered.filter((item) => scoreOf(item) === scoreOf(ordered[0]));
+    const cycle = lowest.length > 1 || lowest[0].id !== currentId ? lowest : ordered;
+    const current = cycle.findIndex((item) => item.id === currentId);
+    return cycle[(current >= 0 ? current + 1 : attempts) % cycle.length] ?? items[0];
+}
 export function pickNextBinaryChallenge(progress, familyFilter, currentId, mode = 121, drill = "encode") {
     const keyOf = (c) => cittaProgressKey(c.id, mode, drill);
     const pool = getSynthesizableCittas(familyFilter, mode);
@@ -258,26 +265,8 @@ export function pickNextBinaryChallenge(progress, familyFilter, currentId, mode 
                 return hit;
         }
     }
-    const lvl = progress.level;
-    const sorted = [...pool].sort((a, b) => {
-        const scoreA = getMasteryScoreForLevel(progress, keyOf(a), lvl);
-        const scoreB = getMasteryScoreForLevel(progress, keyOf(b), lvl);
-        if (scoreA !== scoreB)
-            return scoreA - scoreB;
-        return a.id - b.id;
-    });
-    const minScore = getMasteryScoreForLevel(progress, keyOf(sorted[0]), lvl);
-    const lowestPool = sorted.filter((c) => getMasteryScoreForLevel(progress, keyOf(c), lvl) === minScore);
-    const activePool = lowestPool.length > 1 ? lowestPool : sorted;
-    if (currentId != null) {
-        const curIdx = activePool.findIndex((c) => c.id === currentId);
-        if (curIdx >= 0) {
-            return activePool[(curIdx + 1) % activePool.length];
-        }
-    }
-    const filtered = activePool.length > 1 && currentId != null ? activePool.filter((c) => c.id !== currentId) : activePool;
-    const idx = progress.totalAttempts % filtered.length;
-    return filtered[idx] ?? pool[0];
+    const scoreOf = (c) => getMasteryScoreForLevel(progress, keyOf(c), progress.level);
+    return nextLeastMastered(pool, scoreOf, (a, b) => a.id - b.id, progress.totalAttempts, currentId);
 }
 export function getCetasikaElementBySubId(cetasikaId) {
     return PERIODIC_ELEMENTS_72.find((el) => el.paramattha === "cetasika" && el.subId === cetasikaId);
@@ -387,25 +376,8 @@ export function pickNextPeriodicChallenge(progress, currentCittaId) {
     const pool = CHEMICAL_CHALLENGE_CITTA_IDS.map((id) => CANONICAL_CITTAS_89.find((c) => c.id === id)).filter(Boolean);
     if (pool.length === 0)
         return CANONICAL_CITTAS_89[0];
-    const sorted = [...pool].sort((a, b) => {
-        const scoreA = progress.masteredPeriodic[`chem:${a.id}`] ?? 0;
-        const scoreB = progress.masteredPeriodic[`chem:${b.id}`] ?? 0;
-        if (scoreA !== scoreB)
-            return scoreA - scoreB;
-        return a.id - b.id;
-    });
-    const minScore = progress.masteredPeriodic[`chem:${sorted[0].id}`] ?? 0;
-    const lowestPool = sorted.filter((c) => (progress.masteredPeriodic[`chem:${c.id}`] ?? 0) === minScore);
-    const activePool = lowestPool.length > 1 ? lowestPool : sorted;
-    if (currentCittaId != null) {
-        const curIdx = activePool.findIndex((c) => c.id === currentCittaId);
-        if (curIdx >= 0) {
-            return activePool[(curIdx + 1) % activePool.length];
-        }
-    }
-    const filtered = activePool.length > 1 && currentCittaId != null ? activePool.filter((c) => c.id !== currentCittaId) : activePool;
-    const idx = progress.totalAttempts % filtered.length;
-    return filtered[idx] ?? pool[0];
+    const scoreOf = (c) => progress.masteredPeriodic[`chem:${c.id}`] ?? 0;
+    return nextLeastMastered(pool, scoreOf, (a, b) => a.id - b.id, progress.totalAttempts, currentCittaId);
 }
 export function getNaryItemsForChapter(chapterNum, submatrixId) {
     let all;
@@ -456,26 +428,8 @@ export function pickNextNaryChapterChallenge(chapterNum, progress, currentItemId
                 return hit;
         }
     }
-    const lvl = progress.level;
-    const sorted = [...items].sort((a, b) => {
-        const scoreA = getMasteryScoreForLevel(progress, keyOf(a), lvl);
-        const scoreB = getMasteryScoreForLevel(progress, keyOf(b), lvl);
-        if (scoreA !== scoreB)
-            return scoreA - scoreB;
-        return a.id.localeCompare(b.id);
-    });
-    const minScore = getMasteryScoreForLevel(progress, keyOf(sorted[0]), lvl);
-    const lowestPool = sorted.filter((i) => getMasteryScoreForLevel(progress, keyOf(i), lvl) === minScore);
-    const activePool = lowestPool.length > 1 ? lowestPool : sorted;
-    if (currentItemId != null) {
-        const curIdx = activePool.findIndex((i) => i.id === currentItemId);
-        if (curIdx >= 0) {
-            return activePool[(curIdx + 1) % activePool.length];
-        }
-    }
-    const filtered = activePool.length > 1 && currentItemId != null ? activePool.filter((i) => i.id !== currentItemId) : activePool;
-    const idx = progress.totalAttempts % filtered.length;
-    return filtered[idx] ?? items[0];
+    const scoreOf = (i) => getMasteryScoreForLevel(progress, keyOf(i), progress.level);
+    return nextLeastMastered(items, scoreOf, (a, b) => a.id.localeCompare(b.id), progress.totalAttempts, currentItemId);
 }
 export function buildReverseChoices(target, pool, count, getId, getSimilarityScore, seed) {
     const targetId = getId(target);

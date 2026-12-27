@@ -273,6 +273,7 @@ describe("verse quest view", () => {
     const options = qa("[data-tt-choice]").map((b) => b.textContent);
     expect(options).toContain(wanted);
     qa("[data-tt-choice]").find((b) => b.textContent === wanted)!.click();
+    expect(progress.tetrads[item.key]!.level).toBe(1); // recognised, not yet typed from memory
     expect(q("[data-tt-feedback]").classList.contains("is-valid")).toBe(true);
     expect(qa("[data-tt-choice]")).toHaveLength(4);
     expect(host.querySelector("[data-tt-input]")).toBeNull();

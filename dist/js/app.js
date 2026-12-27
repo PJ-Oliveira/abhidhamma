@@ -1,19 +1,19 @@
-import { t } from "./i18n.js?v=1ee95724";
-import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, MIN_FONT_SIZE, MAX_FONT_SIZE, } from "./state.js?v=1ee95724";
-import { CORE_ASSETS } from "./offline-assets.js?v=1ee95724";
-import { expandSidePanel, PANEL_MIN_W, storedPanelWidth } from "./side-panel.js?v=1ee95724";
-import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=1ee95724";
-import { loadChunk, renderSegments } from "./reader.js?v=1ee95724";
-import { makeActivatable } from "./a11y.js?v=1ee95724";
-import { findDossier, loadAndRenderDossier } from "./dossier.js?v=1ee95724";
-import { initDictionaryPanel } from "./dictionary.js?v=1ee95724";
-import { initSearchPanel } from "./search.js?v=1ee95724";
-import { initExportPanel } from "./export.js?v=1ee95724";
-import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=1ee95724";
-import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=1ee95724";
-import { AbhidhammavataraUI } from "./abhidhammavatara/ui.js?v=1ee95724";
-import { initSelectionHandler, clearSelection } from "./selection.js?v=1ee95724";
-import { createLogger } from "./logger.js?v=1ee95724";
+import { t } from "./i18n.js?v=290b8929";
+import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, MIN_FONT_SIZE, MAX_FONT_SIZE, } from "./state.js?v=290b8929";
+import { CORE_ASSETS } from "./offline-assets.js?v=290b8929";
+import { expandSidePanel, PANEL_MIN_W, storedPanelWidth, storePanelWidth } from "./side-panel.js?v=290b8929";
+import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=290b8929";
+import { loadChunk, renderSegments } from "./reader.js?v=290b8929";
+import { makeActivatable } from "./a11y.js?v=290b8929";
+import { findDossier, loadAndRenderDossier } from "./dossier.js?v=290b8929";
+import { initDictionaryPanel } from "./dictionary.js?v=290b8929";
+import { initSearchPanel } from "./search.js?v=290b8929";
+import { initExportPanel } from "./export.js?v=290b8929";
+import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=290b8929";
+import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=290b8929";
+import { AbhidhammavataraUI } from "./abhidhammavatara/ui.js?v=290b8929";
+import { initSelectionHandler, clearSelection } from "./selection.js?v=290b8929";
+import { createLogger } from "./logger.js?v=290b8929";
 const log = createLogger("app");
 function el(id) {
     const found = document.getElementById(id);
@@ -295,6 +295,7 @@ function renderChapterNav() {
                 `<span>${passages.length}</span><span class="chap-arrow">▾</span>`;
         const list = document.createElement("ul");
         list.className = "chapter-nav-list";
+        list.setAttribute("role", "group");
         list.hidden = true;
         for (const item of passages) {
             const li = document.createElement("li");
@@ -345,6 +346,7 @@ function renderChapterNav() {
             `<span>${chapters.length}</span><span class="chap-arrow">▾</span>`;
     const list = document.createElement("ul");
     list.className = "chapter-nav-list";
+    list.setAttribute("role", "group");
     list.hidden = true;
     const isCommentary = getWorkGroup(state.work.id) === "comentarios";
     const commMode = isCommentary ? resolveCommentaryMode(state.work) : null;
@@ -427,6 +429,7 @@ function handleNoteHover(evt, text) {
     tooltip.style.visibility = "";
 }
 let selectWorkSeq = 0;
+let contentFailed = false;
 function showMessage(key) {
     el("content").innerHTML = `<p class="message" role="status">${t(key, settings.uiLang)}</p>`;
 }
@@ -454,6 +457,7 @@ async function selectWork(workId, partKey, chunkIndex, segId) {
         return;
     }
     const reqSeq = ++selectWorkSeq;
+    contentFailed = false;
     state.dossierId = null;
     state.dossierCtrl = null;
     state.work = work;
@@ -482,6 +486,7 @@ async function selectWork(workId, partKey, chunkIndex, segId) {
             return;
         log.error("não foi possível carregar o fragmento", err);
         showMessage("loadFailed");
+        contentFailed = true;
         return;
     }
     if (reqSeq !== selectWorkSeq)
@@ -525,6 +530,7 @@ async function selectDossier(dossierId, passageNum) {
         return;
     }
     const reqSeq = ++selectWorkSeq;
+    contentFailed = false;
     state.work = null;
     state.partKey = null;
     state.segments = [];
@@ -550,6 +556,7 @@ async function selectDossier(dossierId, passageNum) {
             return;
         log.error("não foi possível carregar o dossiê", err);
         showMessage("loadFailed");
+        contentFailed = true;
         return;
     }
     renderChapterNav();
@@ -623,7 +630,7 @@ function wireIconRail() {
         clearCollapseTimer();
         const w = currentRenderedW();
         if (w > 0)
-            localStorage.setItem("panelW", String(Math.round(w)));
+            storePanelWidth(w);
         sidePanel.classList.add("collapsed");
         collapseBtn.textContent = "›";
         collapseTimer = setTimeout(() => {
@@ -765,7 +772,7 @@ function wireIconRail() {
         document.body.style.userSelect = "";
         const finalW = currentRenderedW();
         if (finalW >= PANEL_MIN_W)
-            localStorage.setItem("panelW", String(Math.round(finalW)));
+            storePanelWidth(finalW);
     });
 }
 function rerenderContent() {
@@ -1217,7 +1224,7 @@ function wireRouting() {
             ensureAvataraMounted()?.setTab(route.avataraTab, false);
         }
         if (route.dossierId) {
-            if (state.dossierId === route.dossierId) {
+            if (state.dossierId === route.dossierId && !contentFailed) {
                 if (route.passageNum != null) {
                     if (window.innerWidth <= 860)
                         collapseSidePanel?.();
@@ -1230,7 +1237,7 @@ function wireRouting() {
             return;
         }
         if (route.workId && route.partKey && route.chunkIndex !== undefined) {
-            if (state.work?.id === route.workId && state.partKey === route.partKey && state.chunkIndex === route.chunkIndex) {
+            if (state.work?.id === route.workId && state.partKey === route.partKey && state.chunkIndex === route.chunkIndex && !contentFailed) {
                 if (route.segId != null) {
                     if (window.innerWidth <= 860) {
                         collapseSidePanel?.();
@@ -1346,7 +1353,7 @@ if (toggleInterlocutorBtn && interlocutorContainer) {
             isInterlocutorLoading = true;
             toggleInterlocutorBtn.textContent = t('debate_btn_loading', settings.uiLang);
             try {
-                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=1ee95724');
+                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=290b8929');
                 initInterlocutorPanel(interlocutorContainer);
                 isInterlocutorLoaded = true;
             }

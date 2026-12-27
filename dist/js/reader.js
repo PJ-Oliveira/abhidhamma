@@ -1,6 +1,6 @@
-import { settings } from "./state.js?v=1ee95724";
-import { createLogger } from "./logger.js?v=1ee95724";
-import { t } from "./i18n.js?v=1ee95724";
+import { settings } from "./state.js?v=290b8929";
+import { createLogger } from "./logger.js?v=290b8929";
+import { t } from "./i18n.js?v=290b8929";
 const log = createLogger("reader");
 const chunkCache = new Map();
 export async function loadChunk(workId, partKey, fileName) {

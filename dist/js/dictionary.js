@@ -1,7 +1,7 @@
-import { t } from "./i18n.js?v=1ee95724";
-import { settings } from "./state.js?v=1ee95724";
-import { createLogger } from "./logger.js?v=1ee95724";
-import { expandSidePanel } from "./side-panel.js?v=1ee95724";
+import { t } from "./i18n.js?v=290b8929";
+import { settings } from "./state.js?v=290b8929";
+import { createLogger } from "./logger.js?v=290b8929";
+import { expandSidePanel } from "./side-panel.js?v=290b8929";
 const log = createLogger("dictionary");
 let dictData = [];
 let coreData = [];
@@ -365,10 +365,12 @@ export function initDictionaryPanel(inputEl, resultsEl) {
             }
         }
         if (!dictReady) {
-            renderHint("dictNotReady");
+            renderHint("loading");
             void ensureLoaded().then(() => {
                 if (dictReady)
                     render();
+                else
+                    renderHint("loadFailed");
             });
             return;
         }
