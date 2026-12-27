@@ -692,7 +692,8 @@ export function segToHtml(
   }
 
   let asidesHtml = "";
-  const notes = showEs && seg.notes_es ? seg.notes_es : seg.notes;
+  const own = showEs ? seg.notes_es : showPt ? undefined : seg.notes_en;
+  const notes = own ?? seg.notes;
   if (notes && notes.length > 0) {
     const safeSegId = String(seg.id).replace(/[^a-zA-Z0-9_-]/g, "_");
     notes.forEach((note, idx) => {

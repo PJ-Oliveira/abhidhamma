@@ -439,6 +439,14 @@ describe('segToHtml', () => {
     expect(segToHtml(seg, 'pt')).toContain('Nota em português');
   });
 
+  it('the English modes print the English notes when the book has them', () => {
+    const seg = base({ notes: ['Nota em português'], notes_en: ['English note'] });
+    expect(segToHtml(seg, 'en')).toContain('English note');
+    expect(segToHtml(seg, 'pali')).toContain('English note');
+    expect(segToHtml(seg, 'pt')).toContain('Nota em português');
+    expect(segToHtml(base({ notes: ['Nota em português'] }), 'en')).toContain('Nota em português');
+  });
+
   it('the Spanish line shows the paragraph number only when it is the first line', () => {
     const seg = base({ paranum: '5', es: 'Estados saludables' });
     const numbered = (mode: Parameters<typeof segToHtml>[1]) => segToHtml(seg, mode).split('lang="es"')[1]!.includes('5');

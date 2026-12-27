@@ -8,6 +8,7 @@ export interface Segment {
   es: string;
   notes?: string[];
   notes_es?: string[];
+  notes_en?: string[];
 }
 
 export interface TocEntry {

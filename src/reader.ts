@@ -151,7 +151,8 @@ export function renderSegments(segments: Segment[], container: HTMLElement, opti
     div.querySelectorAll<HTMLElement>(".var-note").forEach((sup) => {
       sup.addEventListener("mouseenter", (evt) => {
         const idx = Number(sup.dataset.note);
-        const notes = lang === "es" && seg.notes_es ? seg.notes_es : (seg.notes ?? []);
+        const own = lang === "es" ? seg.notes_es : lang === "en" ? seg.notes_en : undefined;
+        const notes = own ?? seg.notes ?? [];
         const noteText = notes[idx];
         if (noteText) onNoteHover?.(evt as MouseEvent, noteText);
       });
