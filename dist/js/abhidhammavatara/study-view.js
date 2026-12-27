@@ -1,5 +1,5 @@
-import { getAvataraStrings } from "./i18n.js?v=290b8929";
-import { computeChapterStudySummary, computeGlobalStudySummary, getDueAvataraCards, } from "./study-engine.js?v=290b8929";
+import { getAvataraStrings } from "./i18n.js?v=f22494e1";
+import { computeChapterStudySummary, computeGlobalStudySummary, getDueAvataraCards, } from "./study-engine.js?v=f22494e1";
 function esc(s) {
     if (!s)
         return "";

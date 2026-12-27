@@ -1,19 +1,20 @@
-import { t } from "./i18n.js?v=290b8929";
-import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, MIN_FONT_SIZE, MAX_FONT_SIZE, } from "./state.js?v=290b8929";
-import { CORE_ASSETS } from "./offline-assets.js?v=290b8929";
-import { expandSidePanel, PANEL_MIN_W, storedPanelWidth, storePanelWidth } from "./side-panel.js?v=290b8929";
-import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=290b8929";
-import { loadChunk, renderSegments } from "./reader.js?v=290b8929";
-import { makeActivatable } from "./a11y.js?v=290b8929";
-import { findDossier, loadAndRenderDossier } from "./dossier.js?v=290b8929";
-import { initDictionaryPanel } from "./dictionary.js?v=290b8929";
-import { initSearchPanel } from "./search.js?v=290b8929";
-import { initExportPanel } from "./export.js?v=290b8929";
-import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=290b8929";
-import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=290b8929";
-import { AbhidhammavataraUI } from "./abhidhammavatara/ui.js?v=290b8929";
-import { initSelectionHandler, clearSelection } from "./selection.js?v=290b8929";
-import { createLogger } from "./logger.js?v=290b8929";
+import { t } from "./i18n.js?v=f22494e1";
+import { settings, updateSettings, getHistory, pushHistory, getBookmarks, toggleBookmark, isBookmarked, MIN_FONT_SIZE, MAX_FONT_SIZE, } from "./state.js?v=f22494e1";
+import { CORE_ASSETS } from "./offline-assets.js?v=f22494e1";
+import { expandSidePanel, PANEL_MIN_W, storedPanelWidth, storePanelWidth } from "./side-panel.js?v=f22494e1";
+import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js?v=f22494e1";
+import { loadChunk, renderSegments } from "./reader.js?v=f22494e1";
+import { makeActivatable } from "./a11y.js?v=f22494e1";
+import { findDossier, loadAndRenderDossier } from "./dossier.js?v=f22494e1";
+import { initDictionaryPanel } from "./dictionary.js?v=f22494e1";
+import { initSearchPanel } from "./search.js?v=f22494e1";
+import { initExportPanel } from "./export.js?v=f22494e1";
+import { APP_OFFLINE_CACHE_NAME, requestPersistentStorage, VAULT_CACHE_NAME, } from "./abhidhamma-srs/offline-store.js?v=f22494e1";
+import { MnemonicLabUI } from "./mnemonic-lab/ui.js?v=f22494e1";
+import { AbhidhammavataraUI } from "./abhidhammavatara/ui.js?v=f22494e1";
+import { initSelectionHandler, clearSelection } from "./selection.js?v=f22494e1";
+import { createLogger } from "./logger.js?v=f22494e1";
+import { initDonateCard } from "./donate-card.js?v=f22494e1";
 const log = createLogger("app");
 function el(id) {
     const found = document.getElementById(id);
@@ -1341,6 +1342,7 @@ async function init() {
     }
 }
 void init();
+initDonateCard();
 const toggleInterlocutorBtn = document.getElementById('btn-toggle-interlocutor');
 const interlocutorContainer = document.getElementById('interlocutor-container');
 if (toggleInterlocutorBtn && interlocutorContainer) {
@@ -1353,7 +1355,7 @@ if (toggleInterlocutorBtn && interlocutorContainer) {
             isInterlocutorLoading = true;
             toggleInterlocutorBtn.textContent = t('debate_btn_loading', settings.uiLang);
             try {
-                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=290b8929');
+                const { initInterlocutorPanel } = await import('./ai-feature/ui.js?v=f22494e1');
                 initInterlocutorPanel(interlocutorContainer);
                 isInterlocutorLoaded = true;
             }

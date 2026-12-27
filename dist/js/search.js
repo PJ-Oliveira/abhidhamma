@@ -1,7 +1,7 @@
-import { t } from "./i18n.js?v=290b8929";
-import { settings } from "./state.js?v=290b8929";
-import { createLogger } from "./logger.js?v=290b8929";
-import { makeActivatable } from "./a11y.js?v=290b8929";
+import { t } from "./i18n.js?v=f22494e1";
+import { settings } from "./state.js?v=f22494e1";
+import { createLogger } from "./logger.js?v=f22494e1";
+import { makeActivatable } from "./a11y.js?v=f22494e1";
 const log = createLogger("search");
 const MAX_RESULTS = 50;
 const MAX_QUERY_TOKENS = 6;

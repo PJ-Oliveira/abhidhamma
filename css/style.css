@@ -1697,7 +1697,27 @@ details[open] > summary::before { transform: rotate(90deg); }
   font-size: calc(var(--base-font) * 0.675);
 }
 
+.donate-close {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.donate-close:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
 #donate-card h2 {
+  padding: 0 18px;
   margin: 0 0 5px;
   font-size: inherit;
   font-weight: 700;
@@ -5442,6 +5462,14 @@ progress.mnem-progress-bar::-moz-progress-bar {
 /* The debate pill must not cover the bottom navigation bar on narrow screens (audit 2026-12). */
 @media (max-width: 860px) {
   #btn-toggle-interlocutor { bottom: 68px; }
+}
+
+/* Nor the lists: it leaves while a side panel or the study area covers the screen, unless the debate is open. */
+@media (max-width: 860px) {
+  body:has(#side-panel:not(.collapsed)) #btn-toggle-interlocutor:not([aria-expanded="true"]),
+  body:has(#reader-avatara:not([style*="display: none"]):not([style*="display:none"])) #btn-toggle-interlocutor:not([aria-expanded="true"]) {
+    display: none;
+  }
 }
 
 

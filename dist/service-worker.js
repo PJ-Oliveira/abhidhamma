@@ -1,4 +1,4 @@
-const CACHE_NAME = 'abhidhamma-cache-v37';
+const CACHE_NAME = 'abhidhamma-cache-v38';
 const VAULT_CACHE_NAME = 'abhidhamma-anki-vault-v1';
 const PROTECTED_CACHES = new Set([CACHE_NAME, VAULT_CACHE_NAME]);
 
@@ -37,6 +37,7 @@ const CORE_ASSETS = [
   './js/reader.js',
   './js/search.js',
   './js/side-panel.js',
+  './js/donate-card.js',
   './js/selection.js',
   './js/srs.js',
   './js/a11y.js',

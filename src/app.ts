@@ -29,6 +29,7 @@ import { AbhidhammavataraUI } from "./abhidhammavatara/ui.js";
 import type { AvataraSectionTab } from "./abhidhammavatara/types.js";
 import { initSelectionHandler, clearSelection } from "./selection.js";
 import { createLogger } from "./logger.js";
+import { initDonateCard } from "./donate-card.js";
 import type { Manifest, SearchIndex, WorkEntry, WorkPart, Segment, TranslationLang, UiLang, CommentaryMode } from "./types.js";
 
 const log = createLogger("app");
@@ -1470,6 +1471,7 @@ async function init(): Promise<void> {
 }
 
 void init();
+initDonateCard();
 
 // --- ABHIDHAMMIKA INTERLOCUTOR LAZY LOADING ---
 const toggleInterlocutorBtn = document.getElementById('btn-toggle-interlocutor');

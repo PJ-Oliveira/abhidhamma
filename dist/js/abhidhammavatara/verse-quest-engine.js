@@ -1,5 +1,5 @@
-import { localDayString } from "./study-engine.js?v=290b8929";
-import { mergeConfusionLogs, recordConfusion, sanitizeConfusionLog, spreadConfusables } from "./confusion-engine.js?v=290b8929";
+import { localDayString } from "./study-engine.js?v=f22494e1";
+import { mergeConfusionLogs, recordConfusion, sanitizeConfusionLog, spreadConfusables } from "./confusion-engine.js?v=f22494e1";
 const DAY_MS = 86_400_000;
 const RETRY_MS = 10 * 60_000;
 export const PASS_ACCURACY = 0.9;

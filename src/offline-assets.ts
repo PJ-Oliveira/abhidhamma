@@ -36,6 +36,7 @@ export const CORE_ASSETS: readonly string[] = [
   "./js/reader.js",
   "./js/search.js",
   "./js/side-panel.js",
+  "./js/donate-card.js",
   "./js/selection.js",
   "./js/srs.js",
   "./js/a11y.js",
