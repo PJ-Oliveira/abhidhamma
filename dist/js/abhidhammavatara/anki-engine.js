@@ -1,4 +1,4 @@
-import { DEFAULT_ANKI_CONFIG, DEFAULT_LEARN_AHEAD_MS, createInitialAnkiCardState, isCardMemorized, localDayString, normalizeAnkiConfig, scheduleAnkiCard, } from "../abhidhamma-srs/scheduler.js?v=9d252d06";
+import { DEFAULT_ANKI_CONFIG, DEFAULT_LEARN_AHEAD_MS, createInitialAnkiCardState, isCardMemorized, localDayString, normalizeAnkiConfig, scheduleAnkiCard, } from "../abhidhamma-srs/scheduler.js?v=39e701e1";
 export const AVATARA_ANKI_STORAGE_KEY = "abhidhammavatara.anki.v1";
 const WORD_RE = /[\p{L}\p{M}]+/gu;
 export function paliDifficulty(lines) {
@@ -110,6 +110,27 @@ export function normalizeAvataraAnkiState(raw, nowMs = Date.now()) {
         cards,
         newDay,
         newToday,
+    };
+}
+export function parseAvataraAnkiBackup(jsonText, nowMs = Date.now()) {
+    const raw = JSON.parse(jsonText);
+    const anki = isRecord(raw) ? raw.anki : null;
+    return isRecord(anki) && anki.version === 1 ? normalizeAvataraAnkiState(anki, nowMs) : null;
+}
+export function mergeAvataraAnkiStates(current, incoming) {
+    const cards = { ...current.cards };
+    for (const [id, b] of Object.entries(incoming.cards)) {
+        const a = cards[id];
+        if (!a || b.lastReviewAt > a.lastReviewAt || (b.lastReviewAt === a.lastReviewAt && b.reps > a.reps))
+            cards[id] = b;
+    }
+    const sameDay = current.newDay === incoming.newDay;
+    const later = current.newDay >= incoming.newDay ? current : incoming;
+    return {
+        ...current,
+        cards,
+        newDay: later.newDay,
+        newToday: sameDay ? Math.max(current.newToday, incoming.newToday) : later.newToday,
     };
 }
 export function loadAvataraAnkiState(storage = safeLocalStorage(), nowMs = Date.now()) {

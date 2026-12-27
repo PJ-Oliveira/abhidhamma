@@ -258,7 +258,7 @@ function build89CittaTiles(): ParamatthaTileSpec[] {
     paliName: "Upekkhāsahagataṃ santīraṇacittaṃ (akusalavipāka)",
     gloss: L("Citta investigador resultante akusala (santīraṇa / paṭisandhi apāya)", "Unwholesome-resultant investigating consciousness", "Citta investigador resultante akusala"),
     allowedCetasikas: [...UNIV_7, "ct_08", "ct_09", "ct_10"], rasaNote: "Santīraṇa / Apāya-paṭisandhi (10 cetasikas)",
-    padNote: L("Base cardíaca e fruto cármico akusala", "Heart-base & unwholesome kamma result", "Base cardíaca y resultado akusala"),
+    padNote: L("Base cardíaca e resultado de kamma akusala", "Heart-base & unwholesome kamma result", "Base cardíaca y resultado akusala"),
   });
 
   const subKusVipAh = L("Kusalavipāka Ahetuka (8 Sem Raiz Kusala)", "Kusalavipāka Ahetuka (8 Wholesome-Resultant Rootless)", "Kusalavipāka Ahetuka (8 Resultantes Kusala Sin Raíz)");

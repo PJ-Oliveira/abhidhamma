@@ -7,7 +7,11 @@ import {
   getBookmarks,
   toggleBookmark,
   isBookmarked,
+  MIN_FONT_SIZE,
+  MAX_FONT_SIZE,
 } from "./state.js";
+import { CORE_ASSETS } from "./offline-assets.js";
+import { expandSidePanel, PANEL_MIN_W, storedPanelWidth, storePanelWidth } from "./side-panel.js";
 import { renderTree, markActiveLeaf, markActiveDossierLeaf } from "./tree.js";
 import { loadChunk, renderSegments } from "./reader.js";
 import { makeActivatable } from "./a11y.js";
@@ -25,7 +29,8 @@ import { AbhidhammavataraUI } from "./abhidhammavatara/ui.js";
 import type { AvataraSectionTab } from "./abhidhammavatara/types.js";
 import { initSelectionHandler, clearSelection } from "./selection.js";
 import { createLogger } from "./logger.js";
-import type { Manifest, WorkEntry, WorkPart, Segment, TranslationLang, UiLang, CommentaryMode } from "./types.js";
+import { initDonateCard } from "./donate-card.js";
+import type { Manifest, SearchIndex, WorkEntry, WorkPart, Segment, TranslationLang, UiLang, CommentaryMode } from "./types.js";
 
 const log = createLogger("app");
 
@@ -70,13 +75,18 @@ function getWorkGroup(workId: string): string | undefined {
   return Object.keys(groups).find((g) => groups[g]!.some((w) => w.id === workId));
 }
 
+/** "Dhammasaṅgaṇī — Aṭṭhakathā" in the interface language, or null for a text that is no longer in the library. */
+function describePlace(workId: string, partKey: string): string | null {
+  const work = findWork(workId);
+  return work?.parts[partKey] ? `${work.title} — ${t(`part_${partKey}`, settings.uiLang)}` : null;
+}
+
 function workSupportsEs(work: WorkEntry | null): boolean {
   return Boolean(work?.languages?.includes("es"));
 }
 
 function resolveCommentaryMode(work: WorkEntry | null): CommentaryMode {
-  const raw: CommentaryMode =
-    settings.commentaryMode ?? (settings.translationLang === "es" ? "en+es" : "en+pt");
+  const raw = settings.commentaryMode;
   if (!workSupportsEs(work)) {
     if (raw === "en+es") return "en+pt";
     if (raw === "es") return "pt";
@@ -160,9 +170,10 @@ function updateHash(): void {
     base += `/${state.work.id}/${state.partKey}/${state.chunkIndex}`;
   }
   
-  // preserve existing query params (like ?q=citta or ?seg=123) when updating hash, 
-  // or maybe not. If they just switched panels, we might lose query params. 
-  // To be safe, we just set the new base. (Specific tools will override via history.replaceState)
+  // Keep the word being looked up, so that a reload or a shared link reopens it.
+  const query = panel === "dictionary" ? el<HTMLInputElement>("dict-search").value.trim() : "";
+  if (query) base += `?q=${encodeURIComponent(query)}`;
+
   if (location.hash !== base) {
     // Avoid triggering hashchange if we're just syncing state
     // We can't easily suppress hashchange, but our hashchange handler will be smart enough
@@ -327,6 +338,7 @@ function renderChapterNav(): void {
 
     const list = document.createElement("ul");
     list.className = "chapter-nav-list";
+    list.setAttribute("role", "group"); // its items are buttons
     list.hidden = true;
 
     for (const item of passages) {
@@ -339,6 +351,7 @@ function renderChapterNav(): void {
       textSpan.textContent = item.title.replace(/^\d+\.\s*/, "");
       li.appendChild(numSpan);
       li.appendChild(textSpan);
+      makeActivatable(li);
       li.addEventListener("click", () => {
         closeChapterNav();
         state.dossierCtrl?.scrollToPassage(item.num);
@@ -377,6 +390,7 @@ function renderChapterNav(): void {
 
   const list = document.createElement("ul");
   list.className = "chapter-nav-list";
+  list.setAttribute("role", "group"); // its items are buttons
   list.hidden = true;
 
   const isCommentary = getWorkGroup(state.work.id) === "comentarios";
@@ -412,6 +426,7 @@ function renderChapterNav(): void {
     textSpan.textContent = chapLabel;
     li.appendChild(numSpan);
     li.appendChild(textSpan);
+    makeActivatable(li);
     li.addEventListener("click", () => {
       closeChapterNav();
       void selectWork(state.work!.id, state.partKey!, chunkIdx, entry.id);
@@ -465,25 +480,46 @@ function handleNoteHover(evt: MouseEvent | null, text?: string): void {
 }
 
 let selectWorkSeq = 0;
+/** The text or dossier in `state` could not be loaded: a link to it must try again. */
+let contentFailed = false;
+
+function showMessage(key: string): void {
+  el("content").innerHTML = `<p class="message" role="status">${t(key, settings.uiLang)}</p>`;
+}
+
+/** A link to a text that does not exist: say so, and leave no half of the previous text on screen. */
+function showNotFound(): void {
+  selectWorkSeq++; // a text still loading must not replace the message
+  Object.assign(state, { work: null, partKey: null, segments: [], dossierId: null, dossierCtrl: null });
+  el("content").classList.remove("dossier-content-mode");
+  el("toc-nav").style.display = "none";
+  renderBreadcrumb();
+  renderPartTabs();
+  renderChapterNav();
+  showMessage("textNotFound");
+}
 
 async function selectWork(workId: string, partKey: string, chunkIndex: number, segId?: number | null): Promise<void> {
   const work = findWork(workId);
   if (!work) {
     log.warn(`obra desconhecida: ${workId}`);
+    showNotFound();
     return;
   }
   const part = work.parts[partKey];
   if (!part) {
     log.warn(`parte desconhecida: ${workId}/${partKey}`);
+    showNotFound();
     return;
   }
 
   const reqSeq = ++selectWorkSeq;
+  contentFailed = false;
   state.dossierId = null;
   state.dossierCtrl = null;
   state.work = work;
   state.partKey = partKey;
-  state.chunkIndex = Math.max(0, Math.min(chunkIndex, part.files.length - 1));
+  state.chunkIndex = Math.max(0, Math.min(Math.trunc(chunkIndex), part.files.length - 1));
   state.segments = [];
 
   el("toc-nav").style.display = "";
@@ -507,7 +543,8 @@ async function selectWork(workId: string, partKey: string, chunkIndex: number, s
   } catch (err) {
     if (reqSeq !== selectWorkSeq) return;
     log.error("não foi possível carregar o fragmento", err);
-    el("content").innerHTML = `<p class="loading">${t("noResults", settings.uiLang)}</p>`;
+    showMessage("loadFailed");
+    contentFailed = true;
     return;
   }
 
@@ -530,7 +567,7 @@ async function selectWork(workId: string, partKey: string, chunkIndex: number, s
     workId,
     partKey,
     chunk: state.chunkIndex,
-    title: `${work.title} — ${t(`part_${partKey}`, settings.uiLang)}`,
+    title: describePlace(workId, partKey)!,
   });
   renderHistory();
   updateSettingsLabels();
@@ -551,10 +588,12 @@ async function selectDossier(dossierId: string, passageNum?: number | null): Pro
   const entry = findDossier(dossierId);
   if (!entry) {
     log.warn(`dossiê desconhecido: ${dossierId}`);
+    showNotFound();
     return;
   }
 
   const reqSeq = ++selectWorkSeq;
+  contentFailed = false;
   state.work = null;
   state.partKey = null;
   state.segments = [];
@@ -584,7 +623,8 @@ async function selectDossier(dossierId: string, passageNum?: number | null): Pro
   } catch (err) {
     if (reqSeq !== selectWorkSeq) return;
     log.error("não foi possível carregar o dossiê", err);
-    contentEl.innerHTML = `<p class="loading">${t("noResults", settings.uiLang)}</p>`;
+    showMessage("loadFailed");
+    contentFailed = true;
     return;
   }
 
@@ -615,7 +655,8 @@ function renderHistory(): void {
     const div = document.createElement("div");
     div.className = "side-item";
     makeActivatable(div);
-    div.textContent = entry.title;
+    // The stored title is in the language of that visit.
+    div.textContent = describePlace(entry.workId, entry.partKey) ?? entry.title;
     div.addEventListener("click", () => void selectWork(entry.workId, entry.partKey, entry.chunk));
     listEl.appendChild(div);
   }
@@ -633,7 +674,8 @@ function renderBookmarks(): void {
     const div = document.createElement("div");
     div.className = "side-item";
     makeActivatable(div);
-    div.textContent = entry.snippet || `${entry.workId} / ${entry.partKey}`;
+    // Bookmarks made before this was fixed stored the paragraph's markup.
+    div.textContent = stripTags(entry.snippet) || (describePlace(entry.workId, entry.partKey) ?? entry.workId);
     div.addEventListener("click", () => void selectWork(entry.workId, entry.partKey, entry.chunk, entry.segId));
     listEl.appendChild(div);
   }
@@ -648,7 +690,6 @@ function wireIconRail(): void {
   const sidePanel = el("side-panel");
   const collapseBtn = el("panel-collapse") as HTMLButtonElement;
   const root = document.documentElement;
-  const MIN_W = 120;
   const MAX_W = 450;
 
   let collapseTimer: ReturnType<typeof setTimeout> | null = null;
@@ -667,7 +708,7 @@ function wireIconRail(): void {
   function doCollapse(): void {
     clearCollapseTimer();
     const w = currentRenderedW();
-    if (w > 0) localStorage.setItem("panelW", String(Math.round(w)));
+    if (w > 0) storePanelWidth(w);
     sidePanel.classList.add("collapsed");
     collapseBtn.textContent = "›";
     collapseTimer = setTimeout(() => {
@@ -680,19 +721,12 @@ function wireIconRail(): void {
 
   function doExpand(): void {
     clearCollapseTimer();
-    const saved = localStorage.getItem("panelW");
-    const w = saved ? Math.max(MIN_W, parseInt(saved, 10)) : 280;
-    root.style.setProperty("--panel-w", w + "px");
-    sidePanel.classList.remove("collapsed");
-    collapseBtn.textContent = "‹";
+    expandSidePanel();
   }
   collapseSidePanel = doCollapse;
 
-  const savedW = localStorage.getItem("panelW");
-  if (savedW) {
-    const w = parseInt(savedW, 10);
-    if (w >= MIN_W) root.style.setProperty("--panel-w", w + "px");
-  }
+  const savedW = storedPanelWidth();
+  if (savedW !== null) root.style.setProperty("--panel-w", `${savedW}px`);
 
   const FULLSCREEN_PANELS = new Set(["srs", "abhidhamma-srs", "mnemonic-srs", "study-abhidhammavatara"]);
   const COMPANION_PANELS = new Set(["dictionary"]);
@@ -827,7 +861,7 @@ function wireIconRail(): void {
     document.body.style.cursor = "";
     document.body.style.userSelect = "";
     const finalW = currentRenderedW();
-    if (finalW >= MIN_W) localStorage.setItem("panelW", String(Math.round(finalW)));
+    if (finalW >= PANEL_MIN_W) storePanelWidth(finalW);
   });
 }
 
@@ -848,14 +882,14 @@ function rerenderContent(): void {
     onNoteHover: handleNoteHover,
     isCommentary,
     ...(commFlags ?? {}),
-    isBookmarked: (segId) => isBookmarked(work.id, partKey, segId),
+    isBookmarked: (segId) => isBookmarked(work.id, partKey, state.chunkIndex, segId),
     onBookmarkToggle: (seg) => {
       const active = toggleBookmark({
         workId: work.id,
         partKey,
         segId: seg.id,
         chunk: state.chunkIndex,
-        snippet: (seg.pali || seg[settings.translationLang] || "").slice(0, 80),
+        snippet: stripTags(seg.pali || seg[settings.translationLang]).slice(0, 80),
       });
       renderBookmarks();
       return active;
@@ -895,90 +929,7 @@ async function cacheAllForOffline(btn: HTMLButtonElement): Promise<void> {
   try {
     void requestPersistentStorage();
     const cache = await caches.open(APP_OFFLINE_CACHE_NAME);
-    const urls: string[] = [
-      './',
-      './index.html',
-      './manifest.json',
-      './css/style.css',
-      './fonts/GentiumBookPlus-Regular.ttf',
-      './fonts/GentiumBookPlus-Italic.ttf',
-      './img/logo.png',
-      './img/icon-192.png',
-      './img/icon-512.png',
-      './data/manifest.json',
-      './data/search/manifest.json',
-      './data/dictionary/pali_core.json',
-      './data/dictionary/common_pali.json',
-      './data/srs/abhidhamma_cards.json',
-      './data/srs/vocabulary.json',
-      './data/srs/abhidhammavatara_dataset.json',
-      './data/srs/abhidhammavatara_verses.json',
-      './data/dossiers/sukkhavipassaka.html',
-      './js/app.js',
-      './js/dictionary.js',
-      './js/dossier.js',
-      './js/export.js',
-      './js/graph.js',
-      './js/i18n.js',
-      './js/logger.js',
-      './js/reader.js',
-      './js/search.js',
-      './js/selection.js',
-      './js/srs.js',
-      './js/state.js',
-      './js/tree.js',
-      './js/types.js',
-      './js/ai-feature/debate-scenarios.js',
-      './js/ai-feature/ui.js',
-      './js/ontology/cetasika.js',
-      './js/ontology/citta.js',
-      './js/ontology/commentary.js',
-      './js/ontology/formal_logic.js',
-      './js/ontology/kathavatthu.js',
-      './js/ontology/kathavatthu_logic.js',
-      './js/ontology/sampayoganaya.js',
-      './js/abhidhamma-srs/types.js',
-      './js/abhidhamma-srs/scheduler.js',
-      './js/abhidhamma-srs/offline-store.js',
-      './js/abhidhamma-srs/ui.js',
-      './js/mnemonic-lab/data.js',
-      './js/mnemonic-lab/nary-chapters-data.js',
-      './js/mnemonic-lab/chapters/ch0-synthesis.js',
-      './js/mnemonic-lab/chapters/ch2-laws.js',
-      './js/mnemonic-lab/chapters/ch2-sangaha.js',
-      './js/mnemonic-lab/chapters/ch3-pakinnaka.js',
-      './js/mnemonic-lab/chapters/ch4-vithi.js',
-      './js/mnemonic-lab/chapters/ch5-vithimutta.js',
-      './js/mnemonic-lab/chapters/ch6-rupa.js',
-      './js/mnemonic-lab/chapters/ch7-granular.js',
-      './js/mnemonic-lab/chapters/ch7-samuccaya.js',
-      './js/mnemonic-lab/chapters/ch8-paccaya.js',
-      './js/mnemonic-lab/chapters/ch9-kammatthana.js',
-      './js/mnemonic-lab/chapters/mula-supplements.js',
-      './js/mnemonic-lab/engine.js',
-      './js/mnemonic-lab/ui.js',
-      './js/abhidhammavatara/types.js',
-      './js/abhidhammavatara/i18n.js',
-      './js/abhidhammavatara/loader.js',
-      './js/abhidhammavatara/storage.js',
-      './js/abhidhammavatara/study-engine.js',
-      './js/abhidhammavatara/game-engine.js',
-      './js/abhidhammavatara/study-view.js',
-      './js/abhidhammavatara/game-view.js',
-      './js/abhidhammavatara/synthesis-types.js',
-      './js/abhidhammavatara/synthesis-catalog-dhammas.js',
-      './js/abhidhammavatara/synthesis-catalog.js',
-      './js/abhidhammavatara/synthesis-engine.js',
-      './js/abhidhammavatara/synthesis-challenge.js',
-      './js/abhidhammavatara/synthesis-challenge-view.js',
-      './js/abhidhammavatara/verse-quest-engine.js',
-      './js/abhidhammavatara/verse-quest-types.js',
-      './js/abhidhammavatara/verse-quest-view.js',
-      './js/abhidhammavatara/tetrad-engine.js',
-      './js/abhidhammavatara/confusion-engine.js',
-      './js/abhidhammavatara/synthesis-view.js',
-      './js/abhidhammavatara/ui.js',
-    ];
+    const urls = [...CORE_ASSETS];
     // The offline button is only shown once the manifest has loaded.
     for (const group of Object.values(state.manifest!.groups)) {
       for (const work of group) {
@@ -989,8 +940,12 @@ async function cacheAllForOffline(btn: HTMLButtonElement): Promise<void> {
         }
       }
     }
+    const searchIndex = (await (await fetch("./data/search/index.json")).json()) as SearchIndex;
+    for (const file of Object.values(searchIndex.shards)) urls.push(`./data/search/${file}`);
+    for (let n = 0; n < searchIndex.blocks; n++) urls.push(`./data/search/segments_${n}.json`);
     const total = urls.length;
     let done = 0;
+    let missing = 0;
     const BATCH = 6;
     for (let i = 0; i < total; i += BATCH) {
       const slice = urls.slice(i, i + BATCH);
@@ -1000,10 +955,12 @@ async function cacheAllForOffline(btn: HTMLButtonElement): Promise<void> {
             const existing = await cache.match(u);
             if (!existing) {
               const r = await fetch(u);
-              if (r.ok) await cache.put(u, r.clone());
+              if (!r.ok) throw new Error(`HTTP ${r.status}`);
+              await cache.put(u, r);
             }
-          } catch {
-            // ignore individual fetch errors
+          } catch (err) {
+            missing++;
+            log.warn(`not stored for offline use: ${u}`, err);
           }
         })
       );
@@ -1011,15 +968,16 @@ async function cacheAllForOffline(btn: HTMLButtonElement): Promise<void> {
       const pct = Math.round((done / total) * 100);
       btn.innerHTML = `<span style="font-size: 16px;">⏳</span> Offline (${pct}%)`;
     }
+    if (missing > 0) throw new Error(`${missing} of ${total} files missing`);
     btn.innerHTML = `<span style="font-size: 18px;">✅</span> Offline 100%`;
-    setTimeout(() => {
-      btn.disabled = false;
-      btn.innerHTML = origHtml;
-    }, 3500);
-  } catch {
+  } catch (err) {
+    log.warn("offline copy incomplete", err);
+    btn.textContent = `⚠ ${t("offlineIncomplete", settings.uiLang)}`;
+  }
+  setTimeout(() => {
     btn.disabled = false;
     btn.innerHTML = origHtml;
-  }
+  }, 3500);
 }
 
 function wireSettingsPanel(): void {
@@ -1056,7 +1014,7 @@ function wireSettingsPanel(): void {
     const newLang = langSelect.value as TranslationLang;
     let nextCommMode = settings.commentaryMode;
     if (newLang === "es") {
-      if (!nextCommMode || nextCommMode === "en+pt") nextCommMode = "en+es";
+      if (nextCommMode === "en+pt") nextCommMode = "en+es";
       else if (nextCommMode === "pt") nextCommMode = "es";
     } else if (newLang === "pt") {
       if (nextCommMode === "en+es") nextCommMode = "en+pt";
@@ -1065,7 +1023,7 @@ function wireSettingsPanel(): void {
     updateSettings({
       translationLang: newLang,
       uiLang: newLang as UiLang,
-      ...(nextCommMode ? { commentaryMode: nextCommMode } : {}),
+      commentaryMode: nextCommMode,
     });
     rerenderContent();
     refreshLocalizedUI();
@@ -1073,11 +1031,11 @@ function wireSettingsPanel(): void {
   });
 
   el("font-inc").addEventListener("click", () => {
-    updateSettings({ fontSize: Math.min(settings.fontSize + 1, 28) });
+    updateSettings({ fontSize: Math.min(settings.fontSize + 1, MAX_FONT_SIZE) });
     applySettingsToUI();
   });
   el("font-dec").addEventListener("click", () => {
-    updateSettings({ fontSize: Math.max(settings.fontSize - 1, 12) });
+    updateSettings({ fontSize: Math.max(settings.fontSize - 1, MIN_FONT_SIZE) });
     applySettingsToUI();
   });
 
@@ -1108,7 +1066,9 @@ function wireSettingsPanel(): void {
       handleCommentaryCheckboxChange("pali");
       return;
     }
-    updateSettings({ showPali: showPali.checked });
+    // Hiding one line shows the other: with both off there would be nothing to read.
+    updateSettings({ showPali: showPali.checked, showTranslation: settings.showTranslation || !showPali.checked });
+    updateSettingsLabels();
     rerenderContent();
   });
 
@@ -1118,7 +1078,8 @@ function wireSettingsPanel(): void {
       handleCommentaryCheckboxChange("transl");
       return;
     }
-    updateSettings({ showTranslation: showTranslation.checked });
+    updateSettings({ showTranslation: showTranslation.checked, showPali: settings.showPali || !showTranslation.checked });
+    updateSettingsLabels();
     rerenderContent();
   });
 }
@@ -1330,7 +1291,7 @@ function parseHash(): Route | null {
     route.partKey = partKey;
     const parsedChunk = Number(chunkIndexStr);
     // A malformed hash segment (e.g. "#/…/abc") would otherwise yield NaN and leave the reader stuck on "Loading…".
-    route.chunkIndex = Number.isFinite(parsedChunk) ? parsedChunk : 0;
+    route.chunkIndex = Number.isFinite(parsedChunk) ? Math.trunc(parsedChunk) : 0;
   }
   
   const queryPart = location.hash.split('?')[1];
@@ -1349,10 +1310,21 @@ function parseHash(): Route | null {
   return route;
 }
 
+/** "?q=" opens the dictionary or the search with that word. */
+function applyQuery(route: Route): void {
+  const id = route.panel === "dictionary" ? "dict-search" : route.panel === "search" ? "search-input" : null;
+  if (!id || !route.q) return;
+  const input = el<HTMLInputElement>(id);
+  if (input.value.trim() === route.q) return;
+  input.value = route.q;
+  input.dispatchEvent(new Event("input", { bubbles: true }));
+}
+
 function wireRouting(): void {
   window.addEventListener("hashchange", () => {
     const route = parseHash();
     if (!route) return;
+    applyQuery(route);
     
     // Check panel switch
     const activeBtn = document.querySelector(".rail-btn.active") as HTMLElement;
@@ -1371,7 +1343,7 @@ function wireRouting(): void {
     }
 
     if (route.dossierId) {
-      if (state.dossierId === route.dossierId) {
+      if (state.dossierId === route.dossierId && !contentFailed) {
         if (route.passageNum != null) {
           if (window.innerWidth <= 860) collapseSidePanel?.();
           state.dossierCtrl?.scrollToPassage(route.passageNum);
@@ -1383,7 +1355,7 @@ function wireRouting(): void {
     }
     
     if (route.workId && route.partKey && route.chunkIndex !== undefined) {
-      if (state.work?.id === route.workId && state.partKey === route.partKey && state.chunkIndex === route.chunkIndex) {
+      if (state.work?.id === route.workId && state.partKey === route.partKey && state.chunkIndex === route.chunkIndex && !contentFailed) {
          if (route.segId != null) {
             if (window.innerWidth <= 860) {
               collapseSidePanel?.();
@@ -1421,11 +1393,17 @@ async function init(): Promise<void> {
         }
       }).catch(() => {});
     }
-    navigator.serviceWorker.register('service-worker.js').then((reg) => {
-      void reg.update();
+    const { serviceWorker } = navigator;
+    serviceWorker.register('service-worker.js').then((reg) => {
+      // Offline there is nothing to update from.
+      reg?.update().catch(() => {});
     }).catch((err) => {
       console.error('Service Worker registration failed: ', err);
     });
+    // Once the page has settled, let the worker store the whole library for offline reading.
+    setTimeout(() => {
+      serviceWorker.ready?.then((reg) => reg.active?.postMessage({ type: "precache-corpus" })).catch(() => {});
+    }, 10_000);
   }
 
   try {
@@ -1434,7 +1412,7 @@ async function init(): Promise<void> {
     state.manifest = (await res.json()) as Manifest;
   } catch (err) {
     log.error("falha ao carregar manifest.json — o site não pode continuar", err);
-    el("content").innerHTML = `<p class="loading">${t("noResults", settings.uiLang)}</p>`;
+    showMessage("loadFailed");
     return;
   }
 
@@ -1455,8 +1433,11 @@ async function init(): Promise<void> {
   wireRouting();
   document.addEventListener("click", closeChapterNav);
   initDictionaryPanel(el<HTMLInputElement>("dict-search"), el("dict-results"));
-  initSearchPanel(el<HTMLInputElement>("search-input"), el("search-results"), (hit) =>
-    void selectWork(hit.workId, hit.partKey, hit.chunk || 0, hit.segId)
+  initSearchPanel(
+    el<HTMLInputElement>("search-input"),
+    el("search-results"),
+    (hit) => void selectWork(hit.workId, hit.partKey, hit.chunk, hit.segId),
+    (hit) => describePlace(hit.workId, hit.partKey) ?? hit.workId
   );
   initSelectionHandler(el("content"));
   initExportPanel(state.manifest, el("export-panel-body"), () => state.work?.id ?? null);
@@ -1470,6 +1451,7 @@ async function init(): Promise<void> {
 
   const route = parseHash();
   if (route) {
+    applyQuery(route);
     if (route.panel !== "tipitaka") {
        switchPanel?.(route.panel, true);
     }
@@ -1489,6 +1471,7 @@ async function init(): Promise<void> {
 }
 
 void init();
+initDonateCard();
 
 // --- ABHIDHAMMIKA INTERLOCUTOR LAZY LOADING ---
 const toggleInterlocutorBtn = document.getElementById('btn-toggle-interlocutor');
@@ -1496,23 +1479,24 @@ const interlocutorContainer = document.getElementById('interlocutor-container');
 
 if (toggleInterlocutorBtn && interlocutorContainer) {
     let isInterlocutorLoaded = false;
+    let isInterlocutorLoading = false;
     toggleInterlocutorBtn.addEventListener('click', async () => {
+        // A second click while the module loads would open the panel and close it again.
+        if (isInterlocutorLoading) return;
         if (!isInterlocutorLoaded) {
+            isInterlocutorLoading = true;
             toggleInterlocutorBtn.textContent = t('debate_btn_loading', settings.uiLang);
             try {
                 // Dynamically import the isolated UI module
                 const { initInterlocutorPanel } = await import('./ai-feature/ui.js');
                 initInterlocutorPanel(interlocutorContainer);
                 isInterlocutorLoaded = true;
-                
-                // Optional: listen to the submit event to log or connect to the actual LLM Worker
-                interlocutorContainer.addEventListener('interlocutor-submit', (e: any) => {
-                    console.log('[Interlocutor Event Caught by App]:', e.detail);
-                });
             } catch (err) {
                 console.error('Failed to load Abhidhammika Interlocutor:', err);
                 toggleInterlocutorBtn.textContent = t('debate_btn_error', settings.uiLang);
                 return;
+            } finally {
+                isInterlocutorLoading = false;
             }
         }
         
@@ -1528,5 +1512,3 @@ if (toggleInterlocutorBtn && interlocutorContainer) {
         }
     });
 }
-// Force cache bust 1788398610
-console.log('Cache Bust: 1788398640');

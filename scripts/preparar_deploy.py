@@ -54,7 +54,8 @@ def prepare_dist():
     # Copy directories
     for d in dirs_to_copy:
         if os.path.exists(d):
-            shutil.copytree(d, os.path.join(dist_dir, d))
+            # Helper scripts kept next to the data are not part of the site.
+            shutil.copytree(d, os.path.join(dist_dir, d), ignore=shutil.ignore_patterns("*.py", "__pycache__"))
             print(f"  - Copied directory: {d}/")
         else:
             print(f"  ! Warning: Directory {d}/ not found.")
@@ -69,5 +70,7 @@ def prepare_dist():
     print("   API keys in .env and internal source files are excluded.\n")
 
 if __name__ == "__main__":
+    # Every path here is relative to the project, and dist/ is deleted: never use the caller's folder.
+    os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     run_build()
     prepare_dist()

@@ -1,4 +1,5 @@
 import { describe, it, expect, beforeAll } from 'vitest';
+import { searchIndexFiles, searchResponse } from './search-index-helper.js';
 import * as fs from 'fs';
 import * as path from 'path';
 
@@ -26,23 +27,8 @@ describe('App Integration & User Journeys', () => {
           })
         } as any;
       }
-      if (urlStr.includes('data/search/manifest.json')) {
-        return {
-          ok: true,
-          json: async () => ({
-            shards: { 'c': 'shard_c.json' }
-          })
-        } as any;
-      }
-      if (urlStr.includes('shard_c.json')) {
-        return {
-          ok: true,
-          json: async () => ({
-            postings: { 'citta': [0] },
-            segments: [{ workId: 'test-1', partKey: '1', chunk: 0, segId: 1, snippet: 'citta ...' }]
-          })
-        } as any;
-      }
+      const found = searchResponse(urlStr, searchIndexFiles([{ words: 'citta', workId: 'test-1', partKey: '1', snippet: 'citta ...' }]));
+      if (found) return found;
       if (urlStr.includes('pali_core.json')) {
         return { ok: true, json: async () => JSON.parse(corePaliRaw) } as any;
       }

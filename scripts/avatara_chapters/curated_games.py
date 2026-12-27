@@ -193,13 +193,13 @@ EKAVIDHADI_MATRIX_CHALLENGES = [
         "chapter": 5,
         "foldLabel": _loc("Matriz Bhūmi × Citta (Arūpa)", "Bhūmi × Citta Matrix (Arūpa)", "Matriz Bhūmi × Citta (Arūpa)"),
         "prompt": _loc(
-            "Nos planos sem forma (arūpabhūmi), por que não surgem os 10 cittas de consciência dos cinco sentidos nem os cittas com ódio (dosa)?",
+            "Nos planos sem forma (arūpabhūmi), por que não surgem os 10 cittas de consciência dos cinco sentidos nem os cittas com aversão (dosa)?",
             "In the immaterial realms (arūpabhūmi), why do neither the ten five-sense consciousnesses nor aversion-rooted (dosa) cittas arise?",
             "En los planos sin forma (arūpabhūmi), ¿por qué no surgen ni las 10 conciencias sensoriales ni los cittas de aversión (dosa)?",
         ),
         "paliContext": "Arūpabhūmiyaṃ pañcadvārikacittāni ca dosamūlacittāni ca na uppajjanti.",
         "options": [
-            _loc("Ausência de matéria (portas sensoriais) e supressão do ódio pelo poder do jhāna de renascimento", "Absence of material sense bases and suppression of aversion by rebirth jhāna", "Ausencia de bases sensoriales materiales y supresión de aversión por el jhāna"),
+            _loc("Ausência de matéria (portas sensoriais) e supressão da aversão pelo poder do jhāna de renascimento", "Absence of material sense bases and suppression of aversion by rebirth jhāna", "Ausencia de bases sensoriales materiales y supresión de aversión por el jhāna"),
             _loc("Porque lá só existem arahants", "Because only arahants dwell there", "Porque allí solo habitan arahants"),
             _loc("Porque não há mano-dvāra nos planos sem forma", "Because there is no mind-door in immaterial realms", "Porque no hay puerta mental en los planos sin forma"),
             _loc("Porque falta bhavaṅga nesses planos", "Because bhavaṅga is absent there", "Porque falta bhavaṅga en esos planos"),
@@ -218,7 +218,7 @@ EKAVIDHADI_MATRIX_CHALLENGES = [
         "chapter": 6,
         "foldLabel": _loc("Matriz de Objetos (Ārammaṇa)", "Object Matrix (Ārammaṇa)", "Matriz de Objetos (Ārammaṇa)"),
         "prompt": _loc(
-            "No Cap. 6 (Ārammaṇavibhāganiddeso), quantos cittas têm como objeto exclusivamente fenômenos limitados (parittārammaṇa — esfera sensual)?",
+            "No Cap. 6 (Ārammaṇavibhāganiddeso), quantos cittas têm como objeto exclusivamente dhammas limitados (parittārammaṇa — esfera sensual)?",
             "In Chapter 6 (Ārammaṇavibhāganiddeso), how many cittas take exclusively limited sense-sphere objects (parittārammaṇa)?",
             "En el Cap. 6 (Ārammaṇavibhāganiddeso), ¿cuántos cittas toman exclusivamente objetos limitados de la esfera sensual (parittārammaṇa)?",
         ),
@@ -318,9 +318,9 @@ EKAVIDHADI_MATRIX_CHALLENGES = [
         "chapter": 10,
         "foldLabel": _loc("28 Rūpas & 4 Origens (Samuṭṭhāna)", "28 Rūpas & 4 Origins", "28 Rūpas y 4 Orígenes"),
         "prompt": _loc(
-            "No Cap. 10 (Rūpavibhāganiddeso), como se decompõem os 28 fenômenos materiais entre reais (nipphanna) e não-produzidos (anipphanna)?",
+            "No Cap. 10 (Rūpavibhāganiddeso), como se dividem as 28 realidades materiais entre produzidas (nipphanna) e não produzidas (anipphanna)?",
             "In Chapter 10 (Rūpavibhāganiddeso), how do the 28 material phenomena divide between concretely produced (nipphanna) and non-produced (anipphanna)?",
-            "En el Cap. 10 (Rūpavibhāganiddeso), ¿cómo se dividen los 28 fenómenos materiales entre nipphanna y anipphanna?",
+            "En el Cap. 10 (Rūpavibhāganiddeso), ¿cómo se dividen las 28 realidades materiales entre nipphanna y anipphanna?",
         ),
         "paliContext": "Aṭṭhavīsati rūpāni: aṭṭhārasa nipphannāni, dasa anipphannāni.",
         "options": [
@@ -406,9 +406,9 @@ EKAVIDHADI_MATRIX_CHALLENGES = [
         ],
         "correctIndex": 0,
         "explanation": _loc(
-            "Note a simetria comentarial: 1º e 3º arūpas tomam conceitos (espaço infinito / nada), enquanto 2º e 4º tomam cittas reais (o 1º e o 3º arūpacittas, respectivamente).",
+            "Note a simetria: 1º e 3º arūpas tomam conceitos (espaço infinito / nada), enquanto 2º e 4º tomam cittas reais (o 1º e o 3º arūpacittas, respectivamente).",
             "Note the commentarial symmetry: 1st and 3rd arūpas take concepts (space / nothingness), whereas 2nd and 4th take real cittas (the 1st and 3rd arūpacittas).",
-            "Simetría comentarial: 1º y 3º arūpas toman conceptos (espacio / nada), mientras 2º y 4º toman cittas reales (1º y 3º arūpacittas).",
+            "Observe la simetría: 1º y 3º arūpas toman conceptos (espacio / nada), mientras 2º y 4º toman cittas reales (1º y 3º arūpacittas).",
         ),
         "numericalFormula": "1:Paññatti(Space) · 2:Citta(1st) · 3:Paññatti(Nothing) · 4:Citta(3rd)",
         "mulaSegId": 2219,
@@ -418,9 +418,9 @@ EKAVIDHADI_MATRIX_CHALLENGES = [
         "chapter": 17,
         "foldLabel": _loc("Matriz Temporal das 7 Abhiññās", "Temporal Matrix of 7 Abhiññās", "Matriz Temporal de 7 Abhiññās"),
         "prompt": _loc(
-            "No Cap. 17 (Abhiññārammaṇaniddeso), qual das 7 abhiññās possui como objeto exclusivo fenômenos futuros (anāgata)?",
+            "No Cap. 17 (Abhiññārammaṇaniddeso), qual das 7 abhiññās possui como objeto exclusivo dhammas futuros (anāgata)?",
             "In Chapter 17 (Abhiññārammaṇaniddeso), which of the 7 abhiññās takes exclusively future (anāgata) phenomena as its object?",
-            "En el Cap. 17 (Abhiññārammaṇaniddeso), ¿cuál de los 7 abhiññās tiene como objeto exclusivo fenómenos futuros (anāgata)?",
+            "En el Cap. 17 (Abhiññārammaṇaniddeso), ¿cuál de los 7 abhiññās tiene como objeto exclusivo dhammas futuros (anāgata)?",
         ),
         "paliContext": "Anāgataṃsañāṇaṃ anāgatārammaṇameva; pubbenivāso atītārammaṇo.",
         "options": [
@@ -475,7 +475,7 @@ EKAVIDHADI_MATRIX_CHALLENGES = [
         "paliContext": "Pañcakkhandhesu ekekassa pañcahi paccayehi udayo ca vayo ca = paññāsa.",
         "options": [
             _loc("5 khandhas × 5 aspectos de surgimento (4 causas + momento) = 25, mais 25 de cessação = 50", "5 khandhas × 5 rise aspects (4 conditions + momentary rise) = 25, plus 25 fall aspects = 50", "5 khandhas × 5 aspectos de surgimiento = 25, más 25 de cesación = 50"),
-            _loc("10 vipassanūpakkilesas × 5 jhānas = 50", "10 corruptions of insight × 5 jhānas = 50", "10 corrupciones de insight × 5 jhānas = 50"),
+            _loc("10 vipassanupakkilesas × 5 jhānas = 50", "10 corruptions of insight × 5 jhānas = 50", "10 corrupciones de insight × 5 jhānas = 50"),
             _loc("25 sobhana cetasikas × 2 tempos = 50", "25 beautiful cetasikas × 2 times = 50", "25 cetasikas bellos × 2 tiempos = 50"),
             _loc("5 sentidos × 10 características de anicca = 50", "5 senses × 10 impermanence marks = 50", "5 sentidos × 10 marcas de anicca = 50"),
         ],
@@ -590,7 +590,7 @@ CODANA_ARENA_CHALLENGES = [
         "correctRefutationIndex": 0,
         "tikaAuthority": _loc(
             "Abhidhammatthavikāsinī (Cap. 1): explica a etimologia 'vicittakaraṇā cittaṃ' — a mente é diversa em si e produz a diversidade dos mundos e resultados.",
-            "Abhidhammatthavikāsinī (Ch. 1): unpacks 'vicittakaraṇā cittaṃ' — mind is variegated in itself and produces variegated karmic worlds.",
+            "Abhidhammatthavikāsinī (Ch. 1): unpacks 'vicittakaraṇā cittaṃ' — mind is variegated in itself and produces variegated worlds of kamma.",
             "Abhidhammatthavikāsinī (Cap. 1): explica 'vicittakaraṇā cittaṃ' — la mente es variada en sí y produce la variedad de mundos.",
         ),
         "mulaSegId": 24,
@@ -629,7 +629,7 @@ CODANA_ARENA_CHALLENGES = [
     {
         "id": "cd_ch09_kamma_continuity",
         "chapter": 9,
-        "debateTitle": _loc("Continuidade Cármica sem Transmigração", "Karmic Continuity Without Transmigration", "Continuidad Kármica sin Transmigración"),
+        "debateTitle": _loc("Continuidade do Kamma sem Transmigração", "The Continuity of Kamma Without Transmigration", "Continuidad del Kamma sin Transmigración"),
         "opponentThesis": _loc(
             "Se a consciência de morte (cuti) cessa completamente e nada passa para a próxima vida, então ou não há renascimento (niilismo), ou outro ser colhe o fruto do meu kamma.",
             "If death-consciousness (cuti) ceases completely and nothing travels to the next life, then either rebirth fails or another being reaps my kamma.",
@@ -663,7 +663,7 @@ CODANA_ARENA_CHALLENGES = [
         "opponentThesis": _loc(
             "Alguns mestres (como na tradição de Abhayagiri) classificam o torpor (middha) como uma 29ª qualidade material (rūpa), pois ele se manifesta como peso corporal e sonolência.",
             "Certain teachers (e.g., Abhayagiri) classify torpor (middha) as a 29th material phenomenon (rūpa) because it manifests as bodily heaviness and drowsiness.",
-            "Algunos maestros clasifican el torpor (middha) como un 29º fenómeno material (rūpa) porque se manifiesta como pesadez corporal y somnolencia.",
+            "Algunos maestros clasifican el torpor (middha) como una 29ª realidad material (rūpa) porque se manifiesta como pesadez corporal y somnolencia.",
         ),
         "paliObjection": "Middhaṃ rūpaṃ, kāyassa bhārabhāvato ca niddāyanato ca.",
         "fallacyDiagnosisOptions": [
@@ -739,9 +739,9 @@ CODANA_ARENA_CHALLENGES = [
         ],
         "correctRefutationIndex": 0,
         "tikaAuthority": _loc(
-            "Abhidhammāvatāra Cap. 13 & Vikāsinī: 'Kammassa kārako natthi, vipākassa ca vedako; suddhadhammā pavattanti' — apenas puros fenômenos se desenrolam.",
+            "Abhidhammāvatāra Cap. 13 & Vikāsinī: 'Kammassa kārako natthi, vipākassa ca vedako; suddhadhammā pavattanti' — apenas puros dhammas se desenrolam.",
             "Abhidhammāvatāra Ch. 13 & Vikāsinī: 'No doer of the deed exists, nor experiencer of the fruit; bare phenomena roll on.'",
-            "Abhidhammāvatāra Cap. 13 y Vikāsinī: 'No hay hacedor de la acción ni experimentador del fruto; solo puros fenómenos se despliegan.'",
+            "Abhidhammāvatāra Cap. 13 y Vikāsinī: 'No hay hacedor de la acción ni experimentador del fruto; solo puros dhammas se despliegan.'",
         ),
         "mulaSegId": 1805,
         "tikaSegId": 1851,
@@ -749,7 +749,7 @@ CODANA_ARENA_CHALLENGES = [
     {
         "id": "cd_ch20_upakkilesa_trap",
         "chapter": 20,
-        "debateTitle": _loc("A Armadilha dos 10 Vipassanūpakkilesas", "The Trap of the 10 Corruptions of Insight", "La Trampa de las 10 Corrupciones de Insight"),
+        "debateTitle": _loc("A Armadilha dos 10 Vipassanupakkilesas", "The Trap of the 10 Corruptions of Insight", "La Trampa de las 10 Corrupciones de Insight"),
         "opponentThesis": _loc(
             "Quando o meditador em udayabbaya experimenta intensa luminosidade (obhāsa), júbilo (pīti) e equanimidade extraordinária, isso significa que ele já atingiu o Caminho Supramundano (Magga).",
             "When a meditator in udayabbaya experiences intense radiance (obhāsa), rapture (pīti), and extraordinary equanimity, it proves attainment of the Supramundane Path.",
@@ -757,15 +757,15 @@ CODANA_ARENA_CHALLENGES = [
         ),
         "paliObjection": "Obhāsādayo uppannā, maggaṃ pattomhīti.",
         "fallacyDiagnosisOptions": [
-            _loc("Toma fenômenos condicionados produzidos pelo próprio insight tenro (taruṇa-vipassanā) como se fossem o Caminho Noble, gerando apego (nikanti).", "Mistakes conditioned byproducts of tender insight (taruṇa-vipassanā) for the Noble Path, breeding attachment (nikanti).", "Confunde subproductos condicionados del insight tierno con el Sendero Noble, generando apego (nikanti)."),
+            _loc("Toma estados condicionados produzidos pelo próprio insight tenro (taruṇa-vipassanā) como se fossem o Nobre Caminho, gerando apego (nikanti).", "Mistakes conditioned byproducts of tender insight (taruṇa-vipassanā) for the Noble Path, breeding attachment (nikanti).", "Confunde subproductos condicionados del insight tierno con el Sendero Noble, generando apego (nikanti)."),
             _loc("Confunde vipassanā com o 1º arūpajhāna.", "Confuses vipassanā with the 1st immaterial jhāna.", "Confunde vipassanā con el 1º arūpajhāna."),
             _loc("Nega a utilidade da moralidade (sīla).", "Denies the value of morality (sīla).", "Niega el valor de la moralidad (sīla)."),
         ],
         "correctFallacyIndex": 0,
         "refutationOptions": [
-            _loc("Os 10 fenômenos (de obhāsa a nikanti) são 'não-caminho' (amagga) quando apropriados com apego; devem ser contemplados como impermanentes (anicca) para restabelecer o verdadeiro caminho (Maggāmaggañāṇadassana).", "The 10 phenomena (obhāsa through nikanti) are 'not-path' (amagga) when clung to; discerning them as impermanent restores the genuine path.", "Los 10 fenómenos son 'no-camino' (amagga) si generan apego; contemplarlos como impermanentes restablece el verdadero camino."),
+            _loc("Os 10 estados (de obhāsa a nikanti) são 'não-caminho' (amagga) quando apropriados com apego; devem ser contemplados como impermanentes (anicca) para restabelecer o verdadeiro caminho (Maggāmaggañāṇadassana).", "The 10 phenomena (obhāsa through nikanti) are 'not-path' (amagga) when clung to; discerning them as impermanent restores the genuine path.", "Los 10 estados son 'no-camino' (amagga) si generan apego; contemplarlos como impermanentes restablece el verdadero camino."),
             _loc("O meditador deve abandonar vipassanā e cultivar apenas obhāsa.", "The meditator should drop vipassanā and cultivate radiance alone.", "El meditador debe abandonar vipassanā y cultivar solo la luminosidad."),
-            _loc("Os 10 vipassanūpakkilesas só ocorrem em não-meditadores.", "The 10 corruptions occur only in non-meditators.", "Las 10 corrupciones solo ocurren en no meditadores."),
+            _loc("Os 10 vipassanupakkilesas só ocorrem em não-meditadores.", "The 10 corruptions occur only in non-meditators.", "Las 10 corrupciones solo ocurren en no meditadores."),
         ],
         "correctRefutationIndex": 0,
         "tikaAuthority": _loc(

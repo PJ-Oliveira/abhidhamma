@@ -144,6 +144,8 @@ describe('Anki card front: Pāli and key-word hints', () => {
       const s = await openAnki({ lang });
       try {
         await startChapter(s.page, 0);
+        // hints come from their own file and are added to the card as soon as it arrives
+        await s.page.waitForSelector('.av-anki-hints');
         const card = await readCard(s.page);
         const verse = VERSE.get(card.verseNo)!;
         expect(verse.c).toBe(0);

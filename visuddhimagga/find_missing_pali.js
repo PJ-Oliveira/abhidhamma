@@ -1,7 +1,7 @@
 const fs = require('fs');
 
-const visuddhimaggaPath = "./source-folder/abhidhamma-pitaka-trilingue-site/data/works/visuddhimagga/mula__0.json";
-const dictPath = "visuddhimagga/src/data/paliDictionary.json";
+const visuddhimaggaPath = require("path").join(__dirname, "..", "data", "works", "visuddhimagga", "mula__0.json");
+const dictPath = require("path").join(__dirname, "src", "data", "paliDictionary.json");
 
 const data = JSON.parse(fs.readFileSync(visuddhimaggaPath, 'utf8'));
 const dictionary = JSON.parse(fs.readFileSync(dictPath, 'utf8'));

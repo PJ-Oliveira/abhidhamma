@@ -806,9 +806,9 @@ const RUPA_SEEDS: readonly RupaSeed[] = [
     id: "rp_17", code: "RP-JR", paliName: "Rūpajīvitindriya", gloss: L("Faculdade Vital Material", "Material Life Faculty", "Facultad Vital Material"),
     dependency: "upada", concreteness: "nipphanna", kalapaRole: "jivita", subId: "jivita_r", subLabel: SUB_JIVITA_R,
     lakPali: "Sahajātarūpa-anupālana", lak: L("Preservar as realidades materiais co-nascidas de kamma", "Maintaining co-arisen kamma-born material realities", "Preservar las realidades materiales nacidas de kamma"),
-    rasaPali: "Tesaṃ pavattana", rasa: L("Fazer durar os kalāpas cármicos até sua cessação", "Making kamma-born kalāpas occur", "Hacer transcurrir los kalāpas kármicos"),
+    rasaPali: "Tesaṃ pavattana", rasa: L("Fazer durar os kalāpas nascidos de kamma até sua cessação", "Making kamma-born kalāpas occur", "Hacer transcurrir los kalāpas nacidos de kamma"),
     paccPali: "Ṭhapana · Kammaja", pacc: L("Estabelecimento vital de todo kalāpa nascido de kamma", "Establishing presence of kamma-born matter", "Establecimiento vital de materia kármica"),
-    padPali: "Yapetabba-bhūta", pad: L("4 Mahābhūtas nascidos de kamma (compatível com qualquer década cármica)", "4 kamma-born great elements (present in every kamma-born kalāpa)", "4 grandes elementos nacidos de kamma"),
+    padPali: "Yapetabba-bhūta", pad: L("4 Mahābhūtas nascidos de kamma (compatível com qualquer década nascida de kamma)", "4 kamma-born great elements (present in every kamma-born kalāpa)", "4 grandes elementos nacidos de kamma"),
     incompatible: ["rp_11", "rp_19", "rp_20"],
   },
   {
@@ -836,7 +836,7 @@ const RUPA_SEEDS: readonly RupaSeed[] = [
     lakPali: "Cittaja-vāyo-vikāra", lak: L("Modo particular do elemento ar nascido da mente que comunica intenção gestual", "Mode of mind-born air element communicating bodily intention", "Modo del aire nacido de la mente que comunica intención gestual"),
     rasaPali: "Adhippāyappakāsana", rasa: L("Exprimir o propósito mental pelo gesto", "Displaying intention through bodily posture", "Expresar intención mediante el gesto"),
     paccPali: "Kāyavipphandana-hetu", pacc: L("Causa da movimentação expressiva do corpo", "Cause of expressive bodily movement", "Causa del gesto expresivo"),
-    padPali: "Cittasamutthāna-vāyodhātu", pad: L("Elemento ar nascido de citta (disjunto de vacīviññatti e décadas cármicas)", "Mind-born air element (disjoint from vocal intimation & kamma decades)", "Elemento aire nacido de citta"),
+    padPali: "Cittasamutthāna-vāyodhātu", pad: L("Elemento ar nascido de citta (disjunto de vacīviññatti e das décadas nascidas de kamma)", "Mind-born air element (disjoint from vocal intimation & kamma-born decads)", "Elemento aire nacido de citta"),
     incompatible: [...KAMMA_DECADE_HEADS, "rp_17", "rp_21"],
   },
   {

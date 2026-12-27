@@ -434,6 +434,35 @@ describe('Mnemonic Lab (area 4/5/6)', () => {
       }
     });
 
+    it('a solved question cannot be verified again; reverse options stay as they were after answering', async () => {
+      const s = await openLab(launched.browser);
+      try {
+        await click(s.page, `${M} [data-bin-mode="challenge"]`);
+        const code = (await text(s.page, '.mnem-challenge-prompt')).trim();
+        const id = CANONICAL_CITTAS_121.find((c) => code.includes(c.pali) && code.includes(c.name.en))!.id;
+        await click(s.page, `${M} [data-load-citta="${id}"]`);
+        await click(s.page, `${M} #mnem-bin-verify`);
+        await s.page.waitForSelector(`${M} .mnem-feedback-ok`);
+        const locked = () => s.page.$eval(`${M} #mnem-bin-verify`, (b) => (b as HTMLButtonElement).disabled);
+        expect(await locked()).toBe(true);
+        await click(s.page, `${M} [data-load-citta="${id}"]`);
+        await s.page.waitForFunction((m) => !document.querySelector(`${m} .mnem-feedback-ok`), {}, M);
+        expect(await locked()).toBe(true);
+        expect((await progress(s.page)).totalAttempts).toBe(1);
+
+        await click(s.page, `${M} [data-nary-drill="reverse"]`);
+        await s.page.waitForSelector(`${M} [data-reverse-choice]`);
+        const options = () => s.page.$$eval(`${M} [data-reverse-choice]`, (l) => l.map((b) => (b as HTMLElement).dataset.reverseChoice));
+        const before = await options();
+        await click(s.page, `${M} [data-reverse-choice="${before[0]}"]`);
+        await s.page.waitForSelector(`${M} .mnem-challenge-feedback`);
+        expect(await options()).toEqual(before);
+        clean(s);
+      } finally {
+        await s.dispose();
+      }
+    });
+
     it('rigor seals: clicking level 2 / 3 sets aria-pressed, the select and the persisted level; level 3 hides translations from the prompt', async () => {
       const s = await openLab(launched.browser);
       try {

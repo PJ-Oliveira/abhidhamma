@@ -11,6 +11,7 @@ import {
   tetradKeyForText,
   tetradModeFor,
   tetradTile,
+  translateTetradChoice,
   TETRAD_CHOOSE_LEVEL,
   TETRAD_LABELS,
   TETRAD_TYPE_LEVEL,
@@ -30,6 +31,7 @@ import {
   buildDailySession,
   buildExercise,
   chapterStatus,
+  currentStreak,
   evaluateCloze2,
   clozeConfusionTarget,
   evaluateMeaning,
@@ -245,6 +247,8 @@ interface ExtraCopy {
   readonly tetradAnswer: (label: string, attr: string) => string;
   readonly tetradSummary: (r: number, t: number) => string;
   readonly tetradNothing: string;
+  readonly tetradShort: string;
+  readonly leave: string;
   readonly checkpointsTitle: string;
   readonly checkpointHelp: string;
   readonly checkpointReady: (reached: number, total: number) => string;
@@ -269,7 +273,7 @@ const EXTRA: Readonly<Record<AvataraLang, ExtraCopy>> = {
     tetradTypeHelp: "Digite o termo em Pāli deste critério (acentos são opcionais; a grafia precisa estar certa).",
     tetradChooseHelp: "Escolha o significado do critério para esta realidade.",
     tetradAnswer: (label, attr) => `Termo: ${label}. ${attr}`, tetradSummary: (r, t) => `${r} de ${t} corretos`,
-    tetradNothing: "Nada para treinar agora. Volte amanhã.",
+    tetradNothing: "Nada para treinar agora. Volte amanhã.", tetradShort: "quatro critérios", leave: "Sair do treino",
     checkpointsTitle: "Checkpoints", checkpointHelp: "Os testes do plano: A (capítulos 1–13) na semana 13 e B (todo o tratado) na semana 22. Passa com 90% de acerto.",
     checkpointReady: (r, t) => `Liberado: ${r} de ${t} versos no exercício 3 ou acima`,
     checkpointLocked: (r, t) => `Bloqueado: ${r} de ${t} versos (precisa de 90% no exercício 3)`,
@@ -288,7 +292,7 @@ const EXTRA: Readonly<Record<AvataraLang, ExtraCopy>> = {
     tetradTypeHelp: "Type the Pāli term for this criterion (diacritics optional; the spelling must be right).",
     tetradChooseHelp: "Choose the meaning of this criterion for this reality.",
     tetradAnswer: (label, attr) => `Term: ${label}. ${attr}`, tetradSummary: (r, t) => `${r} of ${t} correct`,
-    tetradNothing: "Nothing to train right now. Come back tomorrow.",
+    tetradNothing: "Nothing to train right now. Come back tomorrow.", tetradShort: "four criteria", leave: "Leave session",
     checkpointsTitle: "Checkpoints", checkpointHelp: "The plan's tests: A (chapters 1–13) at week 13 and B (the whole treatise) at week 22. Pass at 90%.",
     checkpointReady: (r, t) => `Open: ${r} of ${t} verses at exercise 3 or above`,
     checkpointLocked: (r, t) => `Locked: ${r} of ${t} verses (90% at exercise 3 needed)`,
@@ -307,7 +311,7 @@ const EXTRA: Readonly<Record<AvataraLang, ExtraCopy>> = {
     tetradTypeHelp: "Escribe el término en Pāli de este criterio (los diacríticos son opcionales; la grafía debe ser correcta).",
     tetradChooseHelp: "Elige el significado del criterio para esta realidad.",
     tetradAnswer: (label, attr) => `Término: ${label}. ${attr}`, tetradSummary: (r, t) => `${r} de ${t} correctas`,
-    tetradNothing: "Nada que entrenar ahora. Vuelve mañana.",
+    tetradNothing: "Nada que entrenar ahora. Vuelve mañana.", tetradShort: "cuatro criterios", leave: "Salir del entrenamiento",
     checkpointsTitle: "Checkpoints", checkpointHelp: "Las pruebas del plan: A (capítulos 1–13) en la semana 13 y B (todo el tratado) en la semana 22. Se aprueba con 90%.",
     checkpointReady: (r, t) => `Disponible: ${r} de ${t} versos en el ejercicio 3 o superior`,
     checkpointLocked: (r, t) => `Bloqueado: ${r} de ${t} versos (se necesita 90% en el ejercicio 3)`,
@@ -327,6 +331,8 @@ interface Answered {
   readonly result: ExerciseResult;
   readonly xpGained: number;
   readonly typed: string;
+  /** What was written in each gap of exercise 3, kept on screen after the answer. */
+  readonly blanks: readonly string[];
   readonly accentsOnly: boolean;
   readonly confidence: ConfidenceLevel;
 }
@@ -361,7 +367,8 @@ export class AvataraVerseQuestView {
   private tetradChoices: string[] = [];
   private tetradAnswer: { result: ExerciseResult; chosenText: string | null; typed: string } | null = null;
   private tetradRight = 0;
-  private tetradConfidence: ConfidenceLevel = "unsure";
+  private tetradMode: "choose" | "type" = "choose";
+  private tetradLang: AvataraLang = "pt";
   private tetradStartedAt = 0;
 
   private progress!: VerseQuestProgress;
@@ -373,6 +380,8 @@ export class AvataraVerseQuestView {
   private now: number | undefined;
   private aids: StudyAids = { words: null, skeleton: null };
   private readChapter = 1;
+  /** Set by a step of the learner (start, answer, next); a plain redraw never moves the focus. */
+  private moveFocus = false;
 
   private nowMs(): number {
     return this.now ?? Date.now();
@@ -399,6 +408,31 @@ export class AvataraVerseQuestView {
     }
     this.bank = options.bank;
     this.draw();
+  }
+
+  /** Focuses the first of the given targets that exists, only right after a step of the learner. */
+  private focusStep(...selectors: readonly string[]): void {
+    if (!this.moveFocus) return;
+    this.moveFocus = false;
+    for (const sel of selectors) {
+      const el = this.host.querySelector<HTMLElement>(sel);
+      if (el) {
+        el.focus();
+        return;
+      }
+    }
+  }
+
+  /** Short message next to the button that was pressed; a new one replaces the last. */
+  private notice(near: Element, text: string): void {
+    this.host.querySelectorAll("[data-vq-notice]").forEach((el) => el.remove());
+    near.insertAdjacentHTML("beforeend", `<p class="av-vq-msg" role="status" data-vq-notice>${esc(text)}</p>`);
+  }
+
+  private goHome(): void {
+    this.phase = "home";
+    this.moveFocus = true;
+    this.drawHome();
   }
 
   private badgeHtml(id: string): string {
@@ -473,11 +507,11 @@ export class AvataraVerseQuestView {
     this.host.innerHTML = `
       <div class="av-vq">
         <header class="av-vq-head">
-          <h2>${esc(c.title)}</h2>
+          <h2 tabindex="-1" data-vq-heading>${esc(c.title)}</h2>
           <div class="av-vq-stats">
             <span class="av-badge">${esc(c.level)} <strong data-vq-level>${lv.level}</strong></span>
             <span class="av-badge">${esc(c.xp)}: <strong data-vq-xp>${p.xp}</strong></span>
-            <span class="av-badge">🔥 ${esc(c.streak)}: <strong data-vq-streak>${p.streakDays}</strong> ${esc(c.days)}</span>
+            <span class="av-badge">🔥 ${esc(c.streak)}: <strong data-vq-streak>${currentStreak(p, now)}</strong> ${esc(c.days)}</span>
             <span class="av-badge">${esc(c.mastered)}: <strong data-vq-mastered>${masteredCount(p)}</strong>/${this.bank.length}</span>
             <span class="av-badge">${esc(c.accuracy)}: <strong>${accuracy}</strong></span>
           </div>
@@ -503,38 +537,42 @@ export class AvataraVerseQuestView {
         </section>
       </div>`;
     this.host.querySelector("[data-vq-start]")?.addEventListener("click", () => {
-      this.startSession(planned, null);
+      this.startSession(planned);
     });
-    this.host.querySelector("[data-vq-tetrad]")?.addEventListener("click", () => this.startTetrad());
+    const tetradBtn = this.host.querySelector<HTMLButtonElement>("[data-vq-tetrad]")!;
+    tetradBtn.addEventListener("click", () => this.startTetrad(tetradBtn));
     this.host.querySelectorAll<HTMLButtonElement>("[data-vq-checkpoint]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const cp = CHECKPOINTS.find((x) => x.id === btn.dataset.vqCheckpoint)!;
         const items = buildCheckpointSession(this.bank, this.progress, cp, Math.random);
-        if (items.length === 0) return;
-        this.checkpoint = cp;
-        this.startSession(items, null);
+        this.startSession(items, { checkpoint: cp });
       });
     });
     this.host.querySelectorAll<HTMLButtonElement>("[data-vq-read]").forEach((btn) => {
       btn.addEventListener("click", () => {
         this.readChapter = Number(btn.dataset.vqRead);
         this.phase = "read";
+        this.moveFocus = true;
         this.drawRead(false);
       });
     });
     this.host.querySelectorAll<HTMLButtonElement>("[data-vq-train]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const ch = Number(btn.dataset.vqTrain);
-        const s = buildDailySession(this.bank, this.progress, this.nowMs(), { size: 20, chapter: ch, newLimit: 20 });
-        this.startSession(s, null);
-      });
+      btn.addEventListener("click", () => this.trainChapter(Number(btn.dataset.vqTrain), btn.closest("li")!));
     });
     this.host.querySelectorAll<HTMLButtonElement>("[data-vq-boss]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const ch = Number(btn.dataset.vqBoss);
-        this.startSession(buildBossSession(this.bank, this.progress, ch), ch);
+        this.startSession(buildBossSession(this.bank, this.progress, ch), { boss: ch });
       });
     });
+    this.focusStep("[data-vq-heading]");
+  }
+
+  /** Trains one chapter, or says next to the button that nothing in it is due. */
+  private trainChapter(ch: number, near: Element): void {
+    const items = buildDailySession(this.bank, this.progress, this.nowMs(), { size: 20, chapter: ch, newLimit: 20 });
+    if (items.length === 0) this.notice(near, EXTRA[this.lang].tetradNothing);
+    else this.startSession(items);
   }
 
   private homeExtrasHtml(): string {
@@ -547,7 +585,7 @@ export class AvataraVerseQuestView {
     const timing = ["1", "2", "3", "4", "5", "tetrad"]
       .map((k) => {
         const sec = meanSeconds(p, k);
-        return sec === null ? null : x.fluency(k === "tetrad" ? "4" : k, sec.toFixed(1));
+        return sec === null ? null : x.fluency(k === "tetrad" ? x.tetradShort : k, sec.toFixed(1));
       })
       .filter((t): t is string => t !== null);
     const checkpoints = CHECKPOINTS.map((cp) => {
@@ -581,25 +619,29 @@ export class AvataraVerseQuestView {
 
   // ── Four criteria (tetrads) ──────────────────────────────────────────────
 
-  private startTetrad(): void {
+  private startTetrad(button: Element): void {
     const items = buildTetradSession(this.progress, this.nowMs(), 10);
     if (items.length === 0) {
-      this.host.querySelector(".av-vq-today")?.insertAdjacentHTML("afterend", `<p class="av-vq-msg" role="status">${esc(EXTRA[this.lang].tetradNothing)}</p>`);
+      this.notice(button.closest("section")!, EXTRA[this.lang].tetradNothing);
       return;
     }
     this.tetradItems = items;
     this.tetradIndex = 0;
     this.tetradRight = 0;
     this.phase = "tetrad";
+    this.moveFocus = true;
     this.loadTetrad();
     this.draw();
   }
 
   private loadTetrad(): void {
     const item = this.tetradItems[this.tetradIndex]!;
-    this.tetradChoices = tetradModeFor(this.progress.tetrads[item.key]) === "choose" ? tetradChoices(item, this.lang) : [];
+    // Fixed when the question is drawn: a right choice moves the item to typed recall, but only next time.
+    this.tetradMode = tetradModeFor(this.progress.tetrads[item.key]);
+    this.tetradLang = this.lang;
+    this.tetradChoices = this.tetradMode === "choose" ? tetradChoices(item, this.lang) : [];
     this.tetradAnswer = null;
-    this.tetradConfidence = "unsure";
+    this.confidence = "unsure";
     this.tetradStartedAt = Date.now();
   }
 
@@ -611,7 +653,16 @@ export class AvataraVerseQuestView {
   private drawTetrad(): void {
     const x = EXTRA[this.lang];
     const item = this.tetradItems[this.tetradIndex]!;
-    const mode = tetradModeFor(this.progress.tetrads[item.key]);
+    const mode = this.tetradMode;
+    if (this.tetradLang !== this.lang) {
+      const from = this.tetradLang;
+      const translate = (text: string): string => translateTetradChoice(item, text, from, this.lang);
+      this.tetradChoices = this.tetradChoices.map(translate);
+      if (this.tetradAnswer?.chosenText) {
+        this.tetradAnswer = { ...this.tetradAnswer, chosenText: translate(this.tetradAnswer.chosenText) };
+      }
+      this.tetradLang = this.lang;
+    }
     const done = this.tetradAnswer !== null;
     const tile = tetradTile(item);
     const choices = this.tetradChoices
@@ -628,9 +679,10 @@ export class AvataraVerseQuestView {
       ? `<div class="av-synth-feedback ${this.tetradAnswer!.result.passed ? "is-valid" : "is-invalid"}" role="status" aria-live="polite" data-tt-feedback><strong>${this.tetradAnswer!.result.passed ? "✦ " : "✕ "}${esc(this.tetradAnswer!.result.passed ? COPY[this.lang].right : COPY[this.lang].wrong)}</strong><p>${esc(x.tetradAnswer(tile.edges[item.side].paliLabel, tile.edges[item.side].attribute[this.lang]))}</p></div>`
       : "";
     this.host.innerHTML = `
-      <div class="av-vq av-vq-play">
+      <div class="av-vq av-vq-play" tabindex="-1">
         <header class="av-vq-head">
           <div class="av-vq-stats">
+            ${this.leaveHtml()}
             <span class="av-badge">${esc(COPY[this.lang].step(this.tetradIndex + 1, this.tetradItems.length))}</span>
             <span class="av-badge">${esc(x.tetradTitle)}</span>
           </div>
@@ -646,6 +698,7 @@ export class AvataraVerseQuestView {
         ${feedback}
       </div>`;
     this.wireConfidence(this.host);
+    this.wireLeave();
     this.host.querySelectorAll<HTMLButtonElement>("[data-tt-choice]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const text = this.tetradChoices[Number(btn.dataset.ttChoice)]!;
@@ -657,6 +710,7 @@ export class AvataraVerseQuestView {
       this.submitTetrad(evaluateTetradType(item, typed), null, typed, TETRAD_TYPE_LEVEL);
     });
     this.host.querySelector<HTMLButtonElement>("[data-tt-next]")?.addEventListener("click", () => {
+      this.moveFocus = true;
       if (this.tetradIndex < this.tetradItems.length - 1) {
         this.tetradIndex++;
         this.loadTetrad();
@@ -666,12 +720,17 @@ export class AvataraVerseQuestView {
         this.drawTetradSummary();
       }
     });
-    (this.host.querySelector<HTMLElement>("[data-tt-input]") ?? this.host.querySelector<HTMLElement>("[data-tt-next]"))?.focus();
+    this.host.querySelector<HTMLInputElement>("[data-tt-input]")?.addEventListener("keydown", (ev) => {
+      if (ev.key !== "Enter") return;
+      ev.preventDefault();
+      this.host.querySelector<HTMLButtonElement>("[data-tt-check]")?.click();
+    });
+    this.focusStep("[data-tt-next]", "[data-tt-input]", ".av-vq-play");
   }
 
   private submitTetrad(result: ExerciseResult, chosenText: string | null, typed: string, level: number): void {
     const item = this.tetradItems[this.tetradIndex]!;
-    const meta = { confidence: this.tetradConfidence, ms: Date.now() - this.tetradStartedAt };
+    const meta = { confidence: this.confidence, ms: Date.now() - this.tetradStartedAt };
     const confusedWith = chosenText === null ? undefined : tetradKeyForText(item, this.lang, chosenText);
     this.progress = recordMetrics(
       applyTetradOutcome(this.progress, item, level, result, this.nowMs(), confusedWith),
@@ -682,6 +741,7 @@ export class AvataraVerseQuestView {
     if (result.passed) this.tetradRight++;
     this.tetradAnswer = { result, chosenText, typed };
     this.callbacks.onUpdate(this.progress);
+    this.moveFocus = true;
     this.drawTetrad();
   }
 
@@ -689,23 +749,34 @@ export class AvataraVerseQuestView {
     const x = EXTRA[this.lang];
     this.host.innerHTML = `
       <div class="av-vq av-vq-summary">
-        <h2>${esc(x.tetradTitle)}</h2>
+        <h2 tabindex="-1" data-vq-heading>${esc(x.tetradTitle)}</h2>
         <ul class="av-vq-summary-list"><li data-tt-summary>${esc(x.tetradSummary(this.tetradRight, this.tetradItems.length))}</li></ul>
         <button type="button" class="av-btn av-btn-primary" data-vq-home>${esc(COPY[this.lang].back)}</button>
       </div>`;
-    this.host.querySelector("[data-vq-home]")?.addEventListener("click", () => {
-      this.phase = "home";
-      this.drawHome();
-    });
+    this.host.querySelector("[data-vq-home]")?.addEventListener("click", () => this.goHome());
+    this.focusStep("[data-vq-heading]");
   }
 
   // ── Session flow ──────────────────────────────────────────────────────────
 
-  private startSession(items: readonly SessionItem[], bossChapter: number | null): void {
+  private leaveHtml(): string {
+    return `<button type="button" class="av-btn av-btn-ghost" data-vq-leave>← ${esc(EXTRA[this.lang].leave)}</button>`;
+  }
+
+  /** Leaves a session half way: answers already given stay saved, but a boss or checkpoint gets no result. */
+  private wireLeave(): void {
+    this.host.querySelector("[data-vq-leave]")!.addEventListener("click", () => this.goHome());
+  }
+
+  private startSession(
+    items: readonly SessionItem[],
+    kind: { readonly boss?: number; readonly checkpoint?: CheckpointDef } = {}
+  ): void {
     if (items.length === 0) return;
     this.session = items;
     this.index = 0;
-    this.bossChapter = bossChapter;
+    this.bossChapter = kind.boss ?? null;
+    this.checkpoint = kind.checkpoint ?? null;
     this.combo = 0;
     this.sessionXp = 0;
     this.sessionRight = 0;
@@ -715,6 +786,7 @@ export class AvataraVerseQuestView {
     this.bossWon = null;
     this.checkpointResult = null;
     this.phase = "play";
+    this.moveFocus = true;
     this.loadExercise();
     this.draw();
   }
@@ -766,7 +838,9 @@ export class AvataraVerseQuestView {
           }
           if (ex.level === 3) {
             if (shown!.has(i)) return esc(shownText);
-            return `<input class="av-vq-blank" data-vq-blank="${i}" aria-label="${esc(c.ex[3])} ${i + 1}" autocomplete="off" autocapitalize="off" spellcheck="false" size="${Math.max(4, w.length)}"${done ? " disabled" : ""} />`;
+            const status = this.answered?.result.diffs?.[ex.hidden.indexOf(i)]?.status;
+            const written = this.answered?.blanks[ex.hidden.indexOf(i)] ?? "";
+            return `<input class="av-vq-blank${status ? ` is-${status}` : ""}" data-vq-blank="${i}" aria-label="${esc(c.ex[3])} ${i + 1}" autocomplete="off" autocapitalize="off" spellcheck="false" size="${Math.max(4, w.length)}"${done ? " disabled" : ""} value="${esc(written)}" />`;
           }
           return shown!.has(i) ? esc(shownText) : null;
         });
@@ -851,7 +925,7 @@ export class AvataraVerseQuestView {
     this.host.innerHTML = `
       <div class="av-vq av-rd-root${interlinear ? " is-interlinear" : ""}" data-vq-reading="${ch}">
         <header class="av-vq-head">
-          <h2>${esc(r.readTitle(this.chapterName(ch)))}</h2>
+          <h2 tabindex="-1" data-vq-heading>${esc(r.readTitle(this.chapterName(ch)))}</h2>
           <p class="av-vq-help">${esc(r.readHelp)}</p>
           <div class="av-rd-toolbar">
             <button type="button" class="av-btn av-btn-ghost" data-vq-back>← ${esc(c.back)}</button>
@@ -866,15 +940,11 @@ export class AvataraVerseQuestView {
       </div>`;
     const root = this.host.querySelector<HTMLElement>(".av-rd-root")!;
     wireReading(root);
-    this.host.querySelector("[data-vq-back]")?.addEventListener("click", () => {
-      this.phase = "home";
-      this.drawHome();
-    });
-    this.host.querySelector("[data-vq-read-train]")?.addEventListener("click", () => {
-      const s = buildDailySession(this.bank, this.progress, this.nowMs(), { size: 20, chapter: ch, newLimit: 20 });
-      this.startSession(s, null);
-    });
+    this.host.querySelector("[data-vq-back]")?.addEventListener("click", () => this.goHome());
+    const train = this.host.querySelector("[data-vq-read-train]")!;
+    train.addEventListener("click", () => this.trainChapter(ch, train.parentElement!));
     for (const [el, top] of scrolled) el.scrollTop = top;
+    this.focusStep("[data-vq-heading]");
   }
 
   private drawPlay(): void {
@@ -884,9 +954,10 @@ export class AvataraVerseQuestView {
     const done = this.answered !== null;
     const verse = this.verseOf(ex.verseN);
     this.host.innerHTML = `
-      <div class="av-vq av-vq-play">
+      <div class="av-vq av-vq-play" tabindex="-1">
         <header class="av-vq-head">
           <div class="av-vq-stats">
+            ${this.leaveHtml()}
             <span class="av-badge" data-vq-step>${esc(c.step(this.index + 1, this.session.length))}</span>
             <span class="av-badge">${esc(c.ex[ex.level])}</span>
             <span class="av-badge" data-vq-verse="${verse.n}">${esc(c.verse)} ${verse.n} · ${esc(this.chapterName(verse.chapter))}</span>
@@ -932,6 +1003,7 @@ export class AvataraVerseQuestView {
   private wirePlay(): void {
     const ex = this.exercise!;
     this.wireConfidence(this.host);
+    this.wireLeave();
     const q = <T extends Element>(s: string) => this.host.querySelector<T>(s);
     this.host.querySelectorAll<HTMLButtonElement>("[data-vq-meaning]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -945,7 +1017,8 @@ export class AvataraVerseQuestView {
         if (this.chosen.length >= (ex as Cloze2Exercise).hidden.length) return;
         this.chosen.push(btn.dataset.vqOpt!);
         this.drawPlay();
-        this.host.querySelector<HTMLButtonElement>("[data-vq-check]")?.focus();
+        const full = this.chosen.length === (ex as Cloze2Exercise).hidden.length;
+        this.host.querySelector<HTMLButtonElement>(full ? "[data-vq-check]" : "[data-vq-opt]:enabled")?.focus();
       });
     });
     q("[data-vq-clear]")?.addEventListener("click", () => {
@@ -957,11 +1030,9 @@ export class AvataraVerseQuestView {
         this.submit(evaluateCloze2(this.bank, ex, this.chosen), "", clozeConfusionTarget(this.bank, ex, this.chosen));
         return;
       }
-      const typed =
-        ex.level === 3
-          ? [...this.host.querySelectorAll<HTMLInputElement>("[data-vq-blank]")].map((i) => i.value).join(" ")
-          : q<HTMLTextAreaElement>("[data-vq-typed]")!.value;
-      this.submit(evaluateTypedExercise(this.bank, ex as TypedExercise, typed), typed, typedConfusionTarget(this.bank, ex.verseN, typed));
+      const blanks = [...this.host.querySelectorAll<HTMLInputElement>("[data-vq-blank]")].map((i) => i.value);
+      const typed = ex.level === 3 ? blanks.join(" ") : q<HTMLTextAreaElement>("[data-vq-typed]")!.value;
+      this.submit(evaluateTypedExercise(this.bank, ex as TypedExercise, typed), typed, typedConfusionTarget(this.bank, ex.verseN, typed), blanks);
     });
     this.host.querySelectorAll<HTMLInputElement>("[data-vq-blank]").forEach((inp) => {
       inp.addEventListener("keydown", (ev) => {
@@ -975,10 +1046,10 @@ export class AvataraVerseQuestView {
       this.submit({ passed: false, accuracy: 0, exact: false }, "");
     });
     q("[data-vq-next]")?.addEventListener("click", () => this.advance());
-    (q<HTMLElement>("[data-vq-blank]") ?? q<HTMLElement>("[data-vq-typed]"))?.focus();
+    this.focusStep("[data-vq-next]", "[data-vq-blank]", "[data-vq-typed]", ".av-vq-play");
   }
 
-  private submit(result: ExerciseResult, typed: string, confusedWith?: number): void {
+  private submit(result: ExerciseResult, typed: string, confusedWith?: number, blanks: readonly string[] = []): void {
     const item = this.session[this.index]!;
     const meta = {
       confidence: this.confidence,
@@ -993,13 +1064,19 @@ export class AvataraVerseQuestView {
     this.sessionBadges.push(...out.newBadges);
     if (out.leveledUp) this.levelUps.push(playerLevel(out.progress.xp).level);
     this.goalMetNow = this.goalMetNow || out.goalJustMet;
-    const accentsOnly = result.passed && !!result.diffs && !result.exact;
-    this.answered = { result, xpGained: out.xpGained, typed, accentsOnly, confidence: this.confidence };
+    // Only when every word is there and at least one differs just in its diacritics.
+    const accentsOnly =
+      !!result.diffs &&
+      result.diffs.every((d) => d.status === "exact" || d.status === "tolerant") &&
+      result.diffs.some((d) => d.status === "tolerant");
+    this.answered = { result, xpGained: out.xpGained, typed, blanks, accentsOnly, confidence: this.confidence };
     this.callbacks.onUpdate(this.progress);
+    this.moveFocus = true;
     this.drawPlay();
   }
 
   private advance(): void {
+    this.moveFocus = true;
     if (this.index < this.session.length - 1) {
       this.index++;
       this.loadExercise();
@@ -1008,6 +1085,9 @@ export class AvataraVerseQuestView {
     }
     if (this.bossChapter !== null) {
       const res = recordBossResult(this.bank, this.progress, this.bossChapter, this.sessionRight, this.session.length);
+      this.sessionXp += res.progress.xp - this.progress.xp;
+      const level = playerLevel(res.progress.xp).level;
+      if (level > playerLevel(this.progress.xp).level) this.levelUps.push(level);
       this.progress = res.progress;
       this.bossWon = res.won;
       this.sessionBadges.push(...res.newBadges);
@@ -1029,7 +1109,7 @@ export class AvataraVerseQuestView {
     const badges = this.sessionBadges.map((id) => this.badgeHtml(id)).join("");
     this.host.innerHTML = `
       <div class="av-vq av-vq-summary">
-        <h2>${esc(c.summaryTitle)}</h2>
+        <h2 tabindex="-1" data-vq-heading>${esc(c.summaryTitle)}</h2>
         ${this.checkpointResult === null ? "" : `<p class="av-synth-feedback ${this.checkpointResult.passed ? "is-valid" : "is-invalid"}" role="status" data-vq-checkpoint-result>${esc(this.checkpointResult.passed ? EXTRA[this.lang].checkpointPassed(this.checkpointResult.score) : EXTRA[this.lang].checkpointFailed(this.checkpointResult.score))}</p>`}
         ${this.bossWon === null ? "" : `<p class="av-synth-feedback ${this.bossWon ? "is-valid" : "is-invalid"}" role="status" data-vq-boss-result>${esc(this.bossWon ? c.bossVictory : c.bossDefeat)}</p>`}
         <ul class="av-vq-summary-list">
@@ -1041,9 +1121,7 @@ export class AvataraVerseQuestView {
         ${badges ? `<h3>${esc(c.newBadge)}</h3><ul class="av-vq-badges">${badges}</ul>` : ""}
         <button type="button" class="av-btn av-btn-primary" data-vq-home>${esc(c.back)}</button>
       </div>`;
-    this.host.querySelector("[data-vq-home]")?.addEventListener("click", () => {
-      this.phase = "home";
-      this.drawHome();
-    });
+    this.host.querySelector("[data-vq-home]")?.addEventListener("click", () => this.goHome());
+    this.focusStep("[data-vq-heading]");
   }
 }

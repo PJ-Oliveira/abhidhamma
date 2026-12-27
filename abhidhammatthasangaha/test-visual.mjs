@@ -1,8 +1,9 @@
 // test-visual.mjs — Visual testing script for Visuddhimagga Reader
 import puppeteer from 'puppeteer';
+import { fileURLToPath } from 'url';
 import { writeFileSync } from 'fs';
 
-const SCREENSHOTS_DIR = 'screenshots';
+const SCREENSHOTS_DIR = fileURLToPath(new URL('.', import.meta.url));
 const URL = 'http://localhost:8081';
 
 async function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }

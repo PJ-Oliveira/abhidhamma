@@ -1,6 +1,7 @@
 import { lookupPali } from "./dictionary.js";
 import { settings } from "./state.js";
 import { t } from "./i18n.js";
+import { expandSidePanel } from "./side-panel.js";
 import type { CoreDictEntry, DictEntry } from "./types.js";
 
 let selectedWordSpans: HTMLElement[] = [];
@@ -72,14 +73,7 @@ function activateDictionaryTabWithWord(word: string): void {
   if (!cleaned) return;
 
   const sidePanel = document.getElementById("side-panel");
-  const collapseBtn = document.getElementById("panel-collapse");
-  if (sidePanel && sidePanel.classList.contains("collapsed")) {
-    const saved = localStorage.getItem("panelW");
-    const w = saved ? Math.max(120, parseInt(saved, 10)) : 280;
-    document.documentElement.style.setProperty("--panel-w", `${w}px`);
-    sidePanel.classList.remove("collapsed");
-    if (collapseBtn) collapseBtn.textContent = "‹";
-  }
+  if (sidePanel?.classList.contains("collapsed")) expandSidePanel();
 
   document.querySelectorAll<HTMLElement>(".rail-btn").forEach((b) => {
     b.classList.toggle("active", b.dataset.panel === "dictionary");

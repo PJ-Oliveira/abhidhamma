@@ -107,6 +107,41 @@ describe('state.ts language auto-detection (detectDefaultLang)', () => {
   });
 });
 
+describe('state.ts stored settings', () => {
+  const stored = async (value: unknown) => {
+    localStorage.setItem('atp.settings.v1', JSON.stringify(value));
+    return { ...(await freshState()).settings };
+  };
+  afterEach(() => localStorage.clear());
+
+  it('valid values are used as they are', async () => {
+    const mine = { translationLang: 'es', uiLang: 'pt', fontSize: 20, showPali: false, showTranslation: true, commentaryMode: 'es' };
+    expect(await stored(mine)).toEqual(mine);
+  });
+
+  it('each invalid value is replaced by its default, without losing the others', async () => {
+    const got = await stored({ translationLang: 'fr', uiLang: 7, fontSize: '20', showPali: 'yes', showTranslation: false, commentaryMode: 'bogus', extra: 1 });
+    expect(got).toEqual({ translationLang: 'en', uiLang: 'en', fontSize: 17, showPali: true, showTranslation: false, commentaryMode: 'en+pt' });
+  });
+
+  it.each([[5, 12], [99, 28], [NaN, 17]])('font size %s becomes %s', async (size, expected) => {
+    expect((await stored({ fontSize: size })).fontSize).toBe(expected);
+  });
+
+  it('a text with neither line shown is never restored', async () => {
+    const got = await stored({ showPali: false, showTranslation: false });
+    expect(got.showPali || got.showTranslation).toBe(true);
+  });
+
+  it.each([['es', 'en+es'], ['pt', 'en+pt'], ['en', 'en+pt']])('without a stored version, %s readers get %s', async (lang, mode) => {
+    expect((await stored({ translationLang: lang })).commentaryMode).toBe(mode);
+  });
+
+  it.each([['text'], [3], [[1, 2]]])('%j instead of an object gives the defaults', async (value) => {
+    expect(await stored(value)).toMatchObject({ translationLang: 'en', fontSize: 17, showPali: true });
+  });
+});
+
 describe('state.ts persistence helpers', () => {
   beforeEach(() => {
     localStorage.clear();
@@ -159,18 +194,21 @@ describe('state.ts persistence helpers', () => {
     expect(s.getHistory().filter((e) => e.chunk === 10)).toHaveLength(2);
   });
 
-  it('toggleBookmark adds (true), removes (false) and isBookmarked reflects it per work/part/seg', async () => {
+  it('toggleBookmark adds (true), removes (false) and isBookmarked reflects it per work/part/chunk/seg', async () => {
     const s = await freshState();
     const e = { workId: 'w', partKey: 'p', segId: 3, chunk: 0, snippet: 'x' };
-    expect(s.isBookmarked('w', 'p', 3)).toBe(false);
+    expect(s.isBookmarked('w', 'p', 0, 3)).toBe(false);
     expect(s.toggleBookmark(e)).toBe(true);
-    expect(s.isBookmarked('w', 'p', 3)).toBe(true);
-    expect(s.isBookmarked('w', 'p', 4)).toBe(false);
-    expect(s.isBookmarked('w', 'q', 3)).toBe(false);
-    expect(s.isBookmarked('v', 'p', 3)).toBe(false);
+    expect(s.isBookmarked('w', 'p', 0, 3)).toBe(true);
+    // ids start again in the next volume of Paṭṭhāna and Yamaka
+    expect(s.isBookmarked('w', 'p', 1, 3)).toBe(false);
+    expect(s.isBookmarked('w', 'p', 0, 4)).toBe(false);
+    expect(s.isBookmarked('w', 'q', 0, 3)).toBe(false);
+    expect(s.isBookmarked('v', 'p', 0, 3)).toBe(false);
     expect(s.toggleBookmark({ ...e, segId: 4 })).toBe(true);
     expect(s.getBookmarks().map((b) => b.segId)).toEqual([4, 3]);
+    expect(s.toggleBookmark({ ...e, chunk: 1 })).toBe(true);
     expect(s.toggleBookmark(e)).toBe(false);
-    expect(s.getBookmarks().map((b) => b.segId)).toEqual([4]);
+    expect(s.getBookmarks().map((b) => [b.chunk, b.segId])).toEqual([[1, 3], [0, 4]]);
   });
 });

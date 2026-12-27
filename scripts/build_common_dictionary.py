@@ -10,6 +10,9 @@ pos: m./f./nt. = substantivo masc./fem./neutro; adj.; v. = verbo;
      abs. = absolutivo; ind. = partícula indeclinável; pron.; num.
 """
 import json
+from pathlib import Path
+
+OUT = Path(__file__).resolve().parent.parent / "data/dictionary/common_pali.json"
 
 E = []
 
@@ -81,10 +84,10 @@ add("nava", "num.", "nine", "nove", "nueve", freq=6796)
 add("dasa", "num.", "ten", "dez", "diez", freq=681)
 
 # ---- C. vocabulário nuclear (khandhas, nāma-rūpa) ----
-add("dhamma", "m./nt.", "phenomenon; mental/physical state; quality; teaching; the Dhamma (the Buddha's teaching)", "fenômeno; estado mental/físico; qualidade; ensinamento; o Dhamma (o ensinamento do Buda)", "fenómeno; estado mental/físico; cualidad; enseñanza; el Dhamma (la enseñanza del Buda)", root="√dhar (sustentar, manter)", syn=["sabhāva", "guṇa"], usage="Termo mais central de todo o Abhidhamma: tanto \"fenômenos\" analisados quanto o corpo de ensinamentos que os descreve.", freq=13876)
+add("dhamma", "m./nt.", "phenomenon; mental/physical state; quality; teaching; the Dhamma (the Buddha's teaching)", "realidade última discreta (paramattha-dhamma); estado mental/físico; qualidade; ensinamento; o Dhamma (o ensinamento do Buddha)", "realidad última discreta (paramattha-dhamma); estado mental/físico; cualidad; enseñanza; el Dhamma (la enseñanza del Buddha)", root="√dhar (sustentar, manter)", syn=["sabhāva", "guṇa"], usage="Termo mais central de todo o Abhidhamma: designa a unidade discreta de realidade última (paramattha-dhamma) nas análises do Piṭaka, e o corpo de ensinamentos do Buddha nos Nikāyas. Nunca traduzir como \"fenômeno\" neste corpus.", freq=13876)
 add("citta", "nt.", "mind; consciousness; mental state", "mente; consciência; estado mental", "mente; consciencia; estado mental", root="√cit (pensar, perceber)", syn=["viññāṇa", "mano", "hadaya"], usage="No Abhidhamma, sinônimo funcional de \"viññāṇa\"; cada citta surge e cessa acompanhado de fatores mentais (cetasika).", freq=4754)
-add("rūpa", "nt.", "materiality; matter; physical phenomenon; form", "materialidade; matéria; fenômeno físico; forma", "materialidad; materia; fenómeno físico; forma", syn=["mahābhūta (elemento material)"], usage="Metade do par nāma-rūpa; no Abhidhamma é analisado em 28 tipos de matéria.", freq=5828)
-add("vedanā", "f.", "feeling; sensation (pleasant, painful or neutral)", "sensação; sentimento (agradável, doloroso ou neutro)", "sensación; sentimiento (agradable, doloroso o neutro)", root="√vid (sentir, experimentar)", usage="Um dos cinco agregados (khandha); classifica-se em sukha, dukkha e adukkhamasukha.", freq=1369)
+add("rūpa", "nt.", "materiality; matter; physical phenomenon; form", "materialidade; matéria; rūpa; forma", "materialidad; materia; rūpa; forma", syn=["mahābhūta (elemento material)"], usage="Metade do par nāma-rūpa; no Abhidhamma é analisado em 28 tipos de matéria.", freq=5828)
+add("vedanā", "f.", "feeling; sensation (pleasant, painful or neutral)", "sensação; tonalidade afetiva (agradável, dolorosa ou neutra)", "sensación; tonalidad afectiva (agradable, dolorosa o neutra)", root="√vid (sentir, experimentar)", usage="Um dos cinco agregados (khandha); classifica-se em sukha, dukkha e adukkhamasukha.", freq=1369)
 add("saññā", "f.", "perception; recognition", "percepção; reconhecimento", "percepción; reconocimiento", root="√ñā (conhecer) + saṃ- (junto)", usage="O agregado que reconhece e rotula o objeto percebido (\"isto é azul\", \"isto é uma pessoa\").", freq=907)
 add("saṅkhāra", "m.", "mental formations; volitional activities; conditioned things", "formações mentais; atividades volitivas; coisas condicionadas", "formaciones mentales; actividades volitivas; cosas condicionadas", root="saṃ- + √kar (fazer)", usage="Sentido duplo: (1) o agregado dos fatores mentais volitivos; (2) qualquer coisa condicionada/formada.", freq=830)
 add("viññāṇa", "nt.", "consciousness", "consciência", "consciencia", root="vi- + √jñā (conhecer)", syn=["citta", "mano"], usage="O agregado que simplesmente cognoscente do objeto, sem ainda julgá-lo (isso é feito por saññā/saṅkhāra).", freq=1008)
@@ -107,10 +110,10 @@ add("saddāyatana", "nt.", "sound (as sense-object)", "som (como objeto sensoria
 add("gandhāyatana", "nt.", "smell (as sense-object)", "odor (como objeto sensorial)", "olor (como objeto sensorial)", usage="Objeto do nariz.")
 add("rasāyatana", "nt.", "taste (as sense-object)", "sabor (como objeto sensorial)", "sabor (como objeto sensorial)", usage="Objeto da língua.")
 add("phoṭṭhabbāyatana", "nt.", "tangible object (as sense-object)", "objeto tangível (como objeto sensorial)", "objeto tangible (como objeto sensorial)", usage="Objeto do corpo (tato).", freq=371)
-add("dhammāyatana", "nt.", "mental object (as sense-object, the 6th external āyatana)", "objeto mental (como objeto sensorial, o 6º āyatana externo)", "objeto mental (como objeto sensorial, el 6º āyatana externo)", usage="Objeto da mente; inclui os cetasikas, o nibbāna e sutis fenômenos mentais.", freq=840)
+add("dhammāyatana", "nt.", "mental object (as sense-object, the 6th external āyatana)", "objeto mental (como objeto sensorial, o 6º āyatana externo)", "objeto mental (como objeto sensorial, el 6º āyatana externo)", usage="Objeto da mente; inclui os cetasikas, o nibbāna e dhammas sutis.", freq=840)
 
 # ---- D. ética, causalidade, defilements ----
-add("paccaya", "m.", "condition; cause; requisite", "condição; causa; requisito", "condición; causa; requisito", root="prati- + √i (ir)", usage="Termo-chave do Paṭṭhāna, que descreve 24 tipos de paccaya (relação condicional) entre os fenômenos.", freq=15560)
+add("paccaya", "m.", "condition; cause; requisite", "condição; causa; requisito", "condición; causa; requisito", root="prati- + √i (ir)", usage="Termo-chave do Paṭṭhāna, que descreve 24 tipos de paccaya (relação condicional) entre os dhammas.", freq=15560)
 add("hetu", "m.", "root cause; the six roots (lobha, dosa, moha, alobha, adosa, amoha)", "causa raiz; as seis raízes (lobha, dosa, moha, alobha, adosa, amoha)", "causa raíz; las seis raíces (lobha, dosa, moha, alobha, adosa, amoha)", usage="Também nome do primeiro dos 24 paccayas (hetupaccaya).", freq=2150)
 add("kusala", "adj./nt.", "wholesome; skilful; meritorious", "saudável; hábil; meritório", "sano; hábil; meritorio", syn=["sobhana"], usage="Estado mental (citta) sem lobha/dosa/moha nas raízes, opondo-se a akusala.", freq=1940)
 add("akusala", "adj./nt.", "unwholesome; unskilful", "não saudável; não hábil", "insano; no hábil", usage="Estado mental enraizado em lobha, dosa ou moha.", freq=1329)
@@ -201,7 +204,7 @@ add("purejātapaccaya", "m.", "pre-nascence condition (10th of the 24 paccayas)"
 add("pacchājātapaccaya", "m.", "post-nascence condition (11th of the 24 paccayas)", "condição de pós-nascença (11º dos 24 paccayas)", "condición de post-nacencia (11º de los 24 paccayas)", usage="Um citta posterior sustenta, por sua presença, o corpo material já surgido antes dele.", freq=421)
 add("āsevanapaccaya", "m.", "repetition condition (12th of the 24 paccayas)", "condição de repetição (12º dos 24 paccayas)", "condición de repetición (12º de los 24 paccayas)", usage="Um citta condiciona o citta seguinte da mesma série por repetição, tornando-o mais forte/hábil (ex.: em processos cognitivos consecutivos).", freq=477)
 add("kammapaccaya", "m.", "kamma condition (13th of the 24 paccayas)", "condição de kamma (13º dos 24 paccayas)", "condición de kamma (13º de los 24 paccayas)", usage="A volição (cetanā) condiciona seus resultados (vipāka) por kammapaccaya.", freq=921)
-add("vipākapaccaya", "m.", "kamma-result condition (14th of the 24 paccayas)", "condição de resultado kármico (14º dos 24 paccayas)", "condición de resultado kármico (14º de los 24 paccayas)", usage="Um citta/cetasika resultante (vipāka) condiciona os fatores mentais coexistentes.")
+add("vipākapaccaya", "m.", "kamma-result condition (14th of the 24 paccayas)", "condição de resultado de kamma (14º dos 24 paccayas)", "condición de resultado de kamma (14.º de los 24 paccayas)", usage="Um citta/cetasika resultante (vipāka) condiciona os fatores mentais coexistentes.")
 add("āhārapaccaya", "m.", "nutriment condition (15th of the 24 paccayas)", "condição de nutrimento (15º dos 24 paccayas)", "condición de nutrimento (15º de los 24 paccayas)", usage="Os quatro nutrimentos (alimento material, contato, volição mental, consciência) sustentam os dhammas resultantes.", freq=400)
 add("indriyapaccaya", "m.", "faculty condition (16th of the 24 paccayas)", "condição de faculdade (16º dos 24 paccayas)", "condición de facultad (16º de los 24 paccayas)", usage="As faculdades (indriya) controlam e condicionam os dhammas associados na sua esfera.")
 add("jhānapaccaya", "m.", "jhāna condition (17th of the 24 paccayas)", "condição de jhāna (17º dos 24 paccayas)", "condición de jhāna (17º de los 24 paccayas)", usage="Os fatores de absorção meditativa (jhāna) condicionam os dhammas coexistentes por meio de sua atenção total ao objeto.", freq=1732)
@@ -235,7 +238,6 @@ data = {
     "entries": E,
 }
 
-with open("data/dictionary/common_pali.json", "w", encoding="utf-8") as f:
-    json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
+OUT.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
 print(f"wrote {len(E)} entries to data/dictionary/common_pali.json")

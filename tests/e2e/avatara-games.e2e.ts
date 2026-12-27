@@ -202,7 +202,8 @@ describe('Games tab: single-choice modes and the Codanā Arena', () => {
       const [c] = queueOf('ekavidhadi_matrix', ALL_MODES_CHAPTER);
       await startMatch(s.page, 'ekavidhadi_matrix', ALL_MODES_CHAPTER);
       expect(await text(s.page, '.av-arena-prompt')).toBe(norm(c!.prompt.en));
-      expect(await texts(s.page, '[data-single-choice]')).toEqual(c!.options.map((o) => norm(o.en)));
+      // shown in a shuffled order: in the data the right answer comes first
+      expect((await texts(s.page, '[data-single-choice]')).sort()).toEqual(c!.options.map((o) => norm(o.en)).sort());
       await clickAndRedraw(s.page, `[data-single-choice="${c!.correctIndex}"]`);
       await clickAndRedraw(s.page, '[data-action="submit-answer"]');
       expect((await feedback(s.page)).correct).toBe(true);

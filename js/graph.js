@@ -1,6 +1,6 @@
-import { t } from "./i18n.js?v=9d252d06";
-import { settings } from "./state.js?v=9d252d06";
-import { createLogger } from "./logger.js?v=9d252d06";
+import { t } from "./i18n.js?v=39e701e1";
+import { settings } from "./state.js?v=39e701e1";
+import { createLogger } from "./logger.js?v=39e701e1";
 const log = createLogger("graph");
 const GROUP_COLORS = {
     citta: "#c96b32",
@@ -131,7 +131,7 @@ function drawGraph(ctx, data, w, h, hoveredNode, zoom, panX, panY) {
         vipaka: "#9b59b6",
         ahara: "#4a8c50",
     };
-    const DEFAULT_EDGE_COLOR = "rgba(100,80,60,0.5)";
+    const DEFAULT_EDGE_COLOR = "#64503c";
     const visibleEdges = data.edges.filter((e) => e.visible);
     const NODE_R = 18;
     for (const edge of visibleEdges) {

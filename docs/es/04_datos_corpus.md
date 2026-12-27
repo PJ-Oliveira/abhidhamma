@@ -108,7 +108,7 @@ Diccionario Pāli general. 182 entradas de sentido único usadas para búsqueda 
 El índice de búsqueda se divide en fragmentos por carácter inicial. `data/search/manifest.json`:
 
 ```json
-{ "shards": { "a": "shard_a.json", "b": "shard_b.json", ... "misc": "shard_misc.json" } }
+{ "version": 2, "blockSize": 1024, "blocks": 94, "parts": [["dhammasangani", "mula"], ...], "shards": { "a": "tokens_a.json", ... } }
 ```
 
 Existen fragmentos para `a-z`, letras latinas con diacríticos (`ā`, `ī`, `ū`, etc.) y `misc` para cualquier otra cosa.

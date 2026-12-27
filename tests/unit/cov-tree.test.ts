@@ -87,7 +87,9 @@ describe('tree.ts', () => {
     const caret = label.querySelector('.caret') as HTMLElement;
     expect(partsUl.style.display).toBe('none');
     expect(caret.textContent).toBe('▸');
+    expect(label.getAttribute('aria-expanded')).toBe('false');
     label.click();
+    expect(label.getAttribute('aria-expanded')).toBe('true');
     expect(partsUl.style.display).toBe('block');
     expect(caret.classList.contains('open')).toBe(true);
     expect(onSelect).not.toHaveBeenCalled();
@@ -98,6 +100,7 @@ describe('tree.ts', () => {
     label.click();
     expect(partsUl.style.display).toBe('none');
     expect(caret.classList.contains('open')).toBe(false);
+    expect(label.getAttribute('aria-expanded')).toBe('false');
     expect(onSelect).not.toHaveBeenCalled();
     leaves[1]!.click();
     expect(onSelect).toHaveBeenCalledTimes(1);
@@ -152,6 +155,23 @@ describe('tree.ts', () => {
       const active2 = container.querySelectorAll('.leaf-active');
       expect(active2).toHaveLength(1);
       expect((active2[0] as HTMLElement).dataset.workId).toBe('countwork');
+    });
+
+    it('opening a book inside a commentary shelf leaves every caret agreeing with its list', () => {
+      renderTree(manifest, container, vi.fn());
+      markActiveLeaf(container, 'the-buddhas-path', 'texto');
+      const labels = Array.from(container.querySelectorAll<HTMLElement>('.node-label[aria-expanded]'));
+      expect(labels.length).toBeGreaterThan(2);
+      const opened = labels.filter((l) => l.getAttribute('aria-expanded') === 'true');
+      expect(opened.length).toBeGreaterThan(0);
+      for (const l of labels) {
+        const open = l.getAttribute('aria-expanded') === 'true';
+        expect(l.querySelector('.caret')!.classList.contains('open')).toBe(open);
+        expect((l.nextElementSibling as HTMLElement).style.display).toBe(open ? 'block' : 'none');
+      }
+      // only the ancestors of the leaf are open
+      const leaf = container.querySelector('.leaf-active')!;
+      for (const l of opened) expect(l.nextElementSibling!.contains(leaf)).toBe(true);
     });
 
     it('unknown leaf: previous mark is cleared and nothing new is marked or expanded', () => {

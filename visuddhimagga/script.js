@@ -101,4 +101,4 @@ const data = [
   { pali: "lokuttaracittesu", meaning: { en: "in the supramundane consciousnesses", pt: "nas consciências supramundanas", es: "en las conciencias supramundanas" }, grammar: "noun (loc. pl.)" }
 ];
 
-fs.writeFileSync('visuddhimagga/out2k_ae.json', JSON.stringify(data, null, 2));
+fs.writeFileSync(require('path').join(__dirname, 'out2k_ae.json'), JSON.stringify(data, null, 2));

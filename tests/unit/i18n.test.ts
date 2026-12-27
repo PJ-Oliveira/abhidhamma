@@ -87,6 +87,7 @@ describe("i18n Parity, PT/ES Purity, and Pāli Terminology Preservation", () => 
 
       settings.uiLang = "es";
       window.dispatchEvent(new Event("languageChanged"));
+      await new Promise((r) => setTimeout(r, 0));
       expect(results.textContent).toBe(t("typeToSearch", "es"));
 
       // Reader Pāli word tokenization handles both ṃ/ṁ and Spanish ü

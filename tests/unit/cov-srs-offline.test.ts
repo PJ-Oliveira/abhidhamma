@@ -36,12 +36,13 @@ import {
   STORAGE_STATES_KEY,
 } from '../../src/abhidhamma-srs/scheduler.js';
 import { MNEMONIC_STORAGE_KEY, type MnemonicProgressState } from '../../src/mnemonic-lab/engine.js';
+import { IN_BROWSER } from '../setup/environment.js';
 import type { AnkiCardState, AnkiConfig, AnkiStats } from '../../src/abhidhamma-srs/types.js';
 
 const NOW = new Date(2026, 5, 15, 12, 0, 0).getTime();
 const TODAY = '2026-06-15';
 const DAY = 86_400_000;
-const KEY_URL = `http://localhost:3000${VAULT_SNAPSHOT_PATH}`;
+const KEY_URL = `${location.origin}${VAULT_SNAPSHOT_PATH}`;
 
 const stats = (over: Partial<AnkiStats> = {}): AnkiStats => ({
   totalReviewed: 0, reviewedToday: 0, correctToday: 0, newStudiedToday: 0, streak: 0, lastSessionDate: TODAY, ...over,
@@ -58,7 +59,7 @@ const snap = (over: Partial<AnkiProgressSnapshot> = {}): AnkiProgressSnapshot =>
 });
 
 // ── fakes ───────────────────────────────────────────────────────────────────
-interface IdbOpts { existing?: string[]; throwOpen?: boolean; failOpen?: boolean; throwTx?: boolean; txError?: boolean; countResult?: unknown }
+interface IdbOpts { existing?: string[]; throwOpen?: boolean; failOpen?: boolean; throwTx?: boolean; txError?: boolean; txAbort?: boolean; countResult?: unknown }
 function makeIdb(opts: IdbOpts = {}) {
   const stores: Record<string, Map<string, unknown>> = { snapshots: new Map(), review_log: new Map() };
   const rec = { opens: [] as unknown[][], createStore: [] as unknown[][], createIndex: [] as unknown[][], closes: 0, txModes: [] as string[] };
@@ -70,7 +71,7 @@ function makeIdb(opts: IdbOpts = {}) {
     transaction: (_names: string[], mode: string) => {
       if (opts.throwTx) throw new Error('tx boom');
       rec.txModes.push(mode);
-      const tx: any = { oncomplete: null, onerror: null };
+      const tx: any = { oncomplete: null, onerror: null, onabort: null };
       tx.objectStore = (name: string) => {
         const map = stores[name]!;
         return {
@@ -80,7 +81,7 @@ function makeIdb(opts: IdbOpts = {}) {
           clear: () => { map.clear(); },
         };
       };
-      queueMicrotask(() => (opts.txError ? tx.onerror?.() : tx.oncomplete?.()));
+      queueMicrotask(() => (opts.txError ? tx.onerror?.() : opts.txAbort ? tx.onabort?.() : tx.oncomplete?.()));
       return tx;
     },
   };
@@ -183,7 +184,7 @@ afterEach(() => {
 
 describe('exported constants', () => {
   it('expose the documented vault identifiers', () => {
-    expect(APP_OFFLINE_CACHE_NAME).toBe('abhidhamma-cache-v35');
+    expect(APP_OFFLINE_CACHE_NAME).toBe('abhidhamma-cache-v38');
     expect(VAULT_CACHE_NAME).toBe('abhidhamma-anki-vault-v1');
     expect(VAULT_SNAPSHOT_PATH).toBe('/_offline_vault/abhidhamma-anki-progress.json');
     expect(VAULT_OPFS_FILENAME).toBe('abhidhamma-anki-progress.json');
@@ -424,6 +425,16 @@ describe('hydrateOfflineVault — reconciliation & self-healing', () => {
     expect(JSON.parse(localStorage.getItem(STORAGE_STATES_KEY)!).z.reps).toBe(6);
     expect(h.status.cachedAnswersCount).toBe(40);
   });
+  it('keeps what the learner saves while the other layers are still being read', async () => {
+    const c = makeCaches();
+    g.caches = c.caches;
+    c.bucket(VAULT_CACHE_NAME).set(KEY_URL, new Response(JSON.stringify(snap({ updatedAt: 5, mnemonics: { old: 'from the vault' } }))));
+    const hydrating = hydrateOfflineVault(NOW);
+    localStorage.setItem(STORAGE_MNEMONICS_KEY, JSON.stringify({ fresh: 'just written' }));
+    const h = await hydrating;
+    expect(h.snapshot.mnemonics).toEqual({ old: 'from the vault', fresh: 'just written' });
+    expect(JSON.parse(localStorage.getItem(STORAGE_MNEMONICS_KEY)!)).toEqual({ old: 'from the vault', fresh: 'just written' });
+  });
   it('recovers from the Cache API only (cacheAPI) and from OPFS only (opfs)', async () => {
     const c = makeCaches();
     g.caches = c.caches;
@@ -518,12 +529,14 @@ describe('IndexedDB layer', () => {
     g.indexedDB = t.idb;
     expect((await hydrateOfflineVault(NOW)).status.hasIdb).toBe(false);
     expect(t.rec.closes).toBeGreaterThan(0);
-    const e = makeIdb({ txError: true });
-    g.indexedDB = e.idb;
-    e.stores.snapshots.set('latest', snap({ states: { a: cardState('a') } }));
-    const h = await hydrateOfflineVault(NOW);
-    expect(h.status).toMatchObject({ hasIdb: true, recoveredFrom: null });
-    expect(e.rec.closes).toBeGreaterThan(0);
+    for (const opts of [{ txError: true }, { txAbort: true }]) {
+      const e = makeIdb(opts);
+      g.indexedDB = e.idb;
+      e.stores.snapshots.set('latest', snap({ states: { a: cardState('a') } }));
+      const h = await hydrateOfflineVault(NOW);
+      expect(h.status).toMatchObject({ hasIdb: true, recoveredFrom: null });
+      expect(e.rec.closes).toBeGreaterThan(0);
+    }
   });
   it('read: snapshots with another schemaVersion are ignored; a non-numeric count is treated as 0', async () => {
     const a = makeIdb();
@@ -548,14 +561,14 @@ describe('IndexedDB layer', () => {
     await persistOfflineProgress({}, stats(), DEFAULT_ANKI_CONFIG, {}, [], undefined, NOW);
     expect(idb.stores.review_log.size).toBe(1);
   });
-  it('write failures (tx throws / tx error) do not corrupt other layers and close the DB', async () => {
+  it('write failures (tx throws / tx error / disk full) do not corrupt other layers and close the DB', async () => {
     const o = makeOpfs();
     setStorage(o.storage);
-    for (const opts of [{ throwTx: true }, { txError: true }]) {
+    for (const opts of [{ throwTx: true }, { txError: true }, { txAbort: true }]) {
       const idb = makeIdb(opts);
       g.indexedDB = idb.idb;
       const s = await persistOfflineProgress({ a: cardState('a') }, stats(), DEFAULT_ANKI_CONFIG, {}, [], undefined, NOW);
-      expect(idb.stores.snapshots.size).toBe(0 + (opts.txError ? 1 : 0)); // tx error fires after put in the fake; throwTx never reaches put
+      expect(idb.stores.snapshots.size).toBe('throwTx' in opts ? 0 : 1); // a failing tx fires after put in the fake; throwTx never reaches put
       expect(idb.rec.closes).toBe(1);
       expect(JSON.parse(o.files.get(VAULT_OPFS_FILENAME)!).updatedAt).toBe(s.updatedAt);
     }
@@ -567,7 +580,7 @@ describe('IndexedDB layer', () => {
     idb.stores.review_log.set('x', logEntry('x', 1));
     await resetOfflineVault();
     expect(idb.stores.snapshots.size + idb.stores.review_log.size).toBe(0);
-    for (const opts of [{ throwTx: true }, { txError: true }]) {
+    for (const opts of [{ throwTx: true }, { txError: true }, { txAbort: true }]) {
       const f = makeIdb(opts);
       g.indexedDB = f.idb;
       await resetOfflineVault();
@@ -617,7 +630,8 @@ describe('Cache Storage vault layer', () => {
     g.caches = { open: async () => { throw new Error('x'); } };
     await resetOfflineVault();
   });
-  it('snapshot key falls back to location.href when origin is "null" and to the bare path when URL building fails', async () => {
+  // A real browser does not let anyone replace `window`.
+  it.skipIf(IN_BROWSER)('snapshot key falls back to location.href when origin is "null" and to the bare path when URL building fails', async () => {
     const fakeWin = (loc: unknown) => { const w = Object.create(window); Object.defineProperty(w, 'location', { get: () => loc }); return w; };
     const keyFor = async (loc: unknown) => {
       const c = makeCaches();

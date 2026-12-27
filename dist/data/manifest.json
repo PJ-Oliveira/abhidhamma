@@ -52222,6 +52222,13 @@
       {
         "id": "buddhism-in-daily-life",
         "title": "Buddhism in Daily Life",
+        "author": "Nina van Gorkom",
+        "emphasis": "vipassana",
+        "languages": [
+          "en",
+          "pt",
+          "es"
+        ],
         "parts": {
           "texto": {
             "label": "Text",
@@ -52284,7 +52291,7 @@
                 "rend": "chapter",
                 "text": "4. Wholesome Deeds",
                 "chunk": 4,
-                "pt": "4 Ações Benéficas",
+                "pt": "4 Ações kusala",
                 "es": "4 Acciones Saludables"
               },
               {
@@ -52340,64 +52347,64 @@
                 "rend": "chapter",
                 "text": "11. The Development of Calm",
                 "chunk": 11,
-                "pt": "Capítulo 11: O Desenvolvimento da Calma 71",
-                "es": "Capítulo 11: El Desarrollo de la Calma 71"
+                "pt": "Capítulo 11: O Desenvolvimento da Calma",
+                "es": "Capítulo 11: El Desarrollo de la Calma"
               },
               {
                 "id": 211,
                 "rend": "chapter",
                 "text": "12. Vipassanā",
                 "chunk": 12,
-                "pt": "Capítulo 12: Vipassanā 77",
-                "es": "Capítulo 12: Vipassanā 77"
+                "pt": "Capítulo 12: Vipassanā",
+                "es": "Capítulo 12: Vipassanā"
               },
               {
                 "id": 225,
                 "rend": "chapter",
                 "text": "13. The Eightfold Path",
                 "chunk": 13,
-                "pt": "Capítulo 13: O Caminho Óctuplo 85",
-                "es": "Capítulo 13: El Camino Óctuple 85"
+                "pt": "Capítulo 13: O Caminho Óctuplo",
+                "es": "Capítulo 13: El Camino Óctuple"
               },
               {
                 "id": 237,
                 "rend": "chapter",
                 "text": "14. Factors of the Eightfold Path",
                 "chunk": 14,
-                "pt": "Capítulo 14: Fatores do Caminho Óctuplo 91",
-                "es": "Capítulo 14: Factores del Camino Óctuple 91"
+                "pt": "Capítulo 14: Fatores do Caminho Óctuplo",
+                "es": "Capítulo 14: Factores del Camino Óctuple"
               },
               {
                 "id": 253,
                 "rend": "chapter",
                 "text": "15. Right Effort",
                 "chunk": 15,
-                "pt": "Capítulo 15: Esforço Correto 99",
-                "es": "Capítulo 15: Esfuerzo Correcto 99"
+                "pt": "Capítulo 15: Esforço Correto",
+                "es": "Capítulo 15: Esfuerzo Correcto"
               },
               {
                 "id": 267,
                 "rend": "chapter",
                 "text": "16. Right Mindfulness",
                 "chunk": 15,
-                "pt": "Capítulo 16: Atenção Plena Correta 105",
-                "es": "Capítulo 16: Atención Plena Correcta 105"
+                "pt": "Capítulo 16: Sati Correta",
+                "es": "Capítulo 16: Sati Correcta"
               },
               {
                 "id": 282,
                 "rend": "chapter",
                 "text": "17. Right Concentration",
                 "chunk": 16,
-                "pt": "Capítulo 17: Concentração Correta 113",
-                "es": "Capítulo 17: Concentración Correcta 113"
+                "pt": "Capítulo 17: Samādhi Correto",
+                "es": "Capítulo 17: Samādhi Correcto"
               },
               {
                 "id": 297,
                 "rend": "chapter",
                 "text": "18. The Highest Blessings",
                 "chunk": 17,
-                "pt": "Capítulo 18: As Maiores Bênçãos 121",
-                "es": "Capítulo 18: Las Mayores Bendiciones 121"
+                "pt": "Capítulo 18: As Maiores Bênçãos",
+                "es": "Capítulo 18: Las Mayores Bendiciones"
               },
               {
                 "id": 314,
@@ -52408,7 +52415,7 @@
                 "es": "Glosario"
               }
             ],
-            "count": 343,
+            "count": 287,
             "chunkStarts": [
               1,
               22,
@@ -52428,16 +52435,21 @@
               253,
               274,
               297,
-              313
+              314
             ]
           }
-        },
-        "author": "Nina van Gorkom",
-        "emphasis": "vipassana"
+        }
       },
       {
         "id": "the-buddhas-path",
         "title": "The Buddha's Path",
+        "author": "Nina van Gorkom",
+        "emphasis": "vipassana",
+        "languages": [
+          "en",
+          "pt",
+          "es"
+        ],
         "parts": {
           "texto": {
             "label": "Text",
@@ -52461,89 +52473,94 @@
                 "rend": "chapter",
                 "text": "Chapter 1: Introduction",
                 "chunk": 0,
-                "pt": "Capítulo 1",
-                "es": "Capítulo 1"
+                "pt": "Capítulo 1: Introdução",
+                "es": "Capítulo 1: Introducción"
               },
               {
-                "id": 56,
+                "id": 54,
                 "rend": "chapter",
                 "text": "Chapter 2: The Truth of Suffering",
-                "chunk": 1,
-                "pt": "Capítulo 2",
-                "es": "Capítulo 2"
+                "chunk": 0,
+                "pt": "Capítulo 2: A Verdade do dukkha",
+                "es": "Capítulo 2: La Verdad del dukkha"
               },
               {
-                "id": 85,
+                "id": 86,
                 "rend": "chapter",
                 "text": "Chapter 3: The Truth of Non-Self",
-                "chunk": 1,
-                "pt": "Capítulo 3",
-                "es": "Capítulo 3"
+                "chunk": 0,
+                "pt": "Capítulo 3: A Verdade do não-eu",
+                "es": "Capítulo 3: La Verdad del no-yo"
               },
               {
                 "id": 122,
                 "rend": "chapter",
                 "text": "Chapter 4: The Mind",
                 "chunk": 1,
-                "pt": "Capítulo 4",
-                "es": "Capítulo 4"
+                "pt": "Capítulo 4: A mente",
+                "es": "Capítulo 4: La mente"
               },
               {
-                "id": 148,
+                "id": 152,
                 "rend": "chapter",
                 "text": "Chapter 5: Deeds and Their Results",
                 "chunk": 1,
-                "pt": "Capítulo 5",
-                "es": "Capítulo 5"
+                "pt": "Capítulo 5: Ações e seus resultados",
+                "es": "Capítulo 5: Las acciones y sus resultados"
               },
               {
-                "id": 182,
+                "id": 188,
                 "rend": "chapter",
                 "text": "Chapter 6: Good Deeds and a Wholesome Life",
                 "chunk": 2,
-                "pt": "Capítulo 6",
-                "es": "Capítulo 6"
+                "pt": "Capítulo 6: Boas ações e uma vida benéfica",
+                "es": "Capítulo 6: Buenas acciones y una vida beneficiosa"
               },
               {
-                "id": 229,
+                "id": 242,
                 "rend": "chapter",
                 "text": "Chapter 7: Mental Development",
-                "chunk": 2,
-                "pt": "Capítulo 7",
-                "es": "Capítulo 7"
+                "chunk": 3,
+                "pt": "Capítulo 7: Desenvolvimento mental",
+                "es": "Capítulo 7: Desarrollo mental"
               },
               {
-                "id": 261,
+                "id": 281,
                 "rend": "chapter",
                 "text": "Chapter 8: The Eightfold Path",
-                "chunk": 2,
-                "pt": "Capítulo 8",
-                "es": "Capítulo 8"
+                "chunk": 3,
+                "pt": "Capítulo 8: O Caminho Óctuplo",
+                "es": "Capítulo 8: El Camino Óctuple"
               },
               {
-                "id": 311,
+                "id": 313,
                 "rend": "chapter",
                 "text": "Chapter 9: Pāli Glossary",
                 "chunk": 3,
-                "pt": "Capítulo 9",
-                "es": "Capítulo 9"
+                "pt": "Capítulo 9: Glossário de termos pāli",
+                "es": "Capítulo 9: Glosario de términos pāli"
               }
             ],
             "chunkStarts": [
               1,
-              29,
-              160,
-              281
+              90,
+              166,
+              242
             ],
-            "count": 328
+            "count": 303
           }
-        },
-        "author": "Nina van Gorkom",
-        "emphasis": "vipassana"
+        }
       },
       {
         "id": "introduction-to-the-abhidhamma",
         "title": "Introduction to the Abhidhamma",
+        "author": "Nina van Gorkom",
+        "emphasis": "abhidhamma",
+        "languages": [
+          "en",
+          "pt",
+          "es"
+        ],
         "parts": {
           "texto": {
             "label": "Text",
@@ -52636,16 +52653,16 @@
                 "rend": "chapter",
                 "text": "Chapter 11: Feelings (part 1)",
                 "chunk": 0,
-                "pt": "Capítulo 11: Sentimentos (parte 1)",
-                "es": "Capítulo 11: Sentimientos (parte 1)"
+                "pt": "Capítulo 11: Vedanās (parte 1)",
+                "es": "Capítulo 11: Vedanās (parte 1)"
               },
               {
                 "id": 72,
                 "rend": "chapter",
                 "text": "Chapter 12: Feelings (part 2)",
                 "chunk": 0,
-                "pt": "Capítulo 12: Sentimentos (parte 2)",
-                "es": "Capítulo 12: Sentimientos (parte 2)"
+                "pt": "Capítulo 12: Vedanās (parte 2)",
+                "es": "Capítulo 12: Vedanās (parte 2)"
               },
               {
                 "id": 74,
@@ -52762,7 +52779,7 @@
               {
                 "id": 116,
                 "rend": "chapter",
-                "text": "Chapter 27: The Dhammasaṅganı̄, the first Book of the Abhidhamma",
+                "text": "Chapter 27: The Dhammasaṅganī, the first Book of the Abhidhamma",
                 "chunk": 0,
                 "pt": "Capítulo 27: O Dhammasaṅgaṇī, o primeiro Livro do Abhidhamma",
                 "es": "Capítulo 27: El Dhammasaṅgaṇī, el primer Libro del Abhidhamma"
@@ -52786,7 +52803,7 @@
               {
                 "id": 122,
                 "rend": "chapter",
-                "text": "Chapter 30: Puggalapa~ nn ~atti, the Fourth Book",
+                "text": "Chapter 30: Puggalapaññatti, the Fourth Book",
                 "chunk": 0,
                 "pt": "Capítulo 30: Puggalapaññatti, o Quarto Livro",
                 "es": "Capítulo 30: Puggalapaññatti, el Cuarto Libro"
@@ -52810,7 +52827,7 @@
               {
                 "id": 128,
                 "rend": "chapter",
-                "text": "Chapter 33: The Pat.t.hāna, the seventh book of the Abhidhamma",
+                "text": "Chapter 33: The Paṭṭhāna, the seventh book of the Abhidhamma",
                 "chunk": 0,
                 "pt": "Capítulo 33: O Paṭṭhāna, o sétimo livro do Abhidhamma",
                 "es": "Capítulo 33: El Paṭṭhāna, el séptimo libro del Abhidhamma"
@@ -52827,15 +52844,20 @@
             "chunkStarts": [
               1
             ],
-            "count": 95
+            "count": 82
           }
-        },
-        "author": "Nina van Gorkom",
-        "emphasis": "abhidhamma"
+        }
       },
       {
         "id": "abhidhamma-in-daily-life",
         "title": "Abhidhamma in Daily Life",
+        "author": "Nina van Gorkom",
+        "emphasis": "abhidhamma",
+        "languages": [
+          "en",
+          "pt",
+          "es"
+        ],
         "parts": {
           "texto": {
             "label": "Text",
@@ -53283,13 +53305,18 @@
             ],
             "count": 904
           }
-        },
-        "author": "Nina van Gorkom",
-        "emphasis": "abhidhamma"
+        }
       },
       {
         "id": "the-conditionality-of-life",
         "title": "The Conditionality of Life",
+        "author": "Nina van Gorkom",
+        "emphasis": "abhidhamma",
+        "languages": [
+          "en",
+          "pt",
+          "es"
+        ],
         "parts": {
           "texto": {
             "label": "Text",
@@ -53303,152 +53330,152 @@
                 "rend": "chapter",
                 "text": "Preface",
                 "chunk": 0,
-                "pt": "Prefácio 1",
-                "es": "Prefacio 1"
+                "pt": "Prefácio",
+                "es": "Prefacio"
               },
               {
                 "id": 41,
                 "rend": "chapter",
                 "text": "Chapter 1: Introduction",
                 "chunk": 0,
-                "pt": "Capítulo 1: Introdução 5",
-                "es": "Capítulo 1: Introducción 5"
+                "pt": "Capítulo 1: Introdução",
+                "es": "Capítulo 1: Introducción"
               },
               {
                 "id": 55,
                 "rend": "chapter",
                 "text": "Chapter 2: Root-Condition",
                 "chunk": 0,
-                "pt": "Capítulo 2: Condição-Raiz 11",
-                "es": "Capítulo 2: Condición-Raíz 11"
+                "pt": "Capítulo 2: Condição-Raiz",
+                "es": "Capítulo 2: Condición-Raíz"
               },
               {
                 "id": 81,
                 "rend": "chapter",
                 "text": "Chapter 3: Object-Condition",
                 "chunk": 0,
-                "pt": "Capítulo 3: Condição-Objeto 19",
-                "es": "Capítulo 3: Condición-Objeto 19"
+                "pt": "Capítulo 3: Condição-Objeto",
+                "es": "Capítulo 3: Condición-Objeto"
               },
               {
                 "id": 96,
                 "rend": "chapter",
                 "text": "Chapter 4: Predominance-Condition",
                 "chunk": 0,
-                "pt": "Capítulo 4: Condição de Predominância 27",
-                "es": "Capítulo 4: Condición de predominio 27"
+                "pt": "Capítulo 4: Condição de Predominância",
+                "es": "Capítulo 4: Condición de predominio"
               },
               {
                 "id": 112,
                 "rend": "chapter",
                 "text": "Chapter 5: Proximity and Contiguity-Condition",
                 "chunk": 0,
-                "pt": "Capítulo 5: Condição de Proximidade e Contiguidade 35",
-                "es": "Capítulo 5: Condición de proximidad y de contigüidad 35"
+                "pt": "Capítulo 5: Condição de Proximidade e Contiguidade",
+                "es": "Capítulo 5: Condición de proximidad y de contigüidad"
               },
               {
                 "id": 123,
                 "rend": "chapter",
                 "text": "Chapter 6: Conascence and Mutuality-Condition",
                 "chunk": 1,
-                "pt": "Capítulo 6: Condição de Conascença e de Mutualidade 39",
-                "es": "Capítulo 6: Condición de conacimiento y de reciprocidad 39"
+                "pt": "Capítulo 6: Condição de Conascença e de Mutualidade",
+                "es": "Capítulo 6: Condición de conacimiento y de reciprocidad"
               },
               {
                 "id": 136,
                 "rend": "chapter",
                 "text": "Chapter 7: Dependence-Condition",
                 "chunk": 1,
-                "pt": "Capítulo 7: Condição de Dependência 45",
-                "es": "Capítulo 7: Condición de dependencia 45"
+                "pt": "Capítulo 7: Condição de Dependência",
+                "es": "Capítulo 7: Condición de dependencia"
               },
               {
                 "id": 143,
                 "rend": "chapter",
                 "text": "Chapter 8: Decisive Support-Condition (Part I)",
                 "chunk": 1,
-                "pt": "Capítulo 8: Condição de Suporte Decisivo (Parte I) 49",
-                "es": "Capítulo 8: Condición de apoyo decisivo (Parte I) 49"
+                "pt": "Capítulo 8: Condição de Suporte Decisivo (Parte I)",
+                "es": "Capítulo 8: Condición de apoyo decisivo (Parte I)"
               },
               {
                 "id": 162,
                 "rend": "chapter",
                 "text": "Chapter 9: Decisive Support-Condition (Part II)",
                 "chunk": 1,
-                "pt": "Capítulo 9: Condição de Suporte Decisivo (Parte II) 55",
-                "es": "Capítulo 9: Condición de Apoyo Decisivo (Parte II) 55"
+                "pt": "Capítulo 9: Condição de Suporte Decisivo (Parte II)",
+                "es": "Capítulo 9: Condición de Apoyo Decisivo (Parte II)"
               },
               {
                 "id": 179,
                 "rend": "chapter",
                 "text": "Chapter 10: Prenascence and Postnascence-Condition",
                 "chunk": 1,
-                "pt": "Capítulo 10: Condição de Pré-nascença, Pós-nascença 63",
-                "es": "Capítulo 10: Condición de Prenacimiento, Posnacimiento 63"
+                "pt": "Capítulo 10: Condição de Pré-nascença, Pós-nascença",
+                "es": "Capítulo 10: Condición de Prenacimiento, Posnacimiento"
               },
               {
                 "id": 192,
                 "rend": "chapter",
                 "text": "Chapter 11: Repetition-Condition",
                 "chunk": 1,
-                "pt": "Capítulo 11: Condição de Repetição 69",
-                "es": "Capítulo 11: Condición de Repetición 69"
+                "pt": "Capítulo 11: Condição de Repetição",
+                "es": "Capítulo 11: Condición de Repetición"
               },
               {
                 "id": 206,
                 "rend": "chapter",
                 "text": "Chapter 12: Kamma and Vipāka-Condition",
                 "chunk": 1,
-                "pt": "Capítulo 12: Condição de Kamma e Vipāka 75",
-                "es": "Capítulo 12: Condición de Kamma y Vipāka 75"
+                "pt": "Capítulo 12: Condição de Kamma e Vipāka",
+                "es": "Capítulo 12: Condición de Kamma y Vipāka"
               },
               {
                 "id": 219,
                 "rend": "chapter",
                 "text": "Chapter 13: Nutriment-Condition",
                 "chunk": 1,
-                "pt": "Capítulo 13: Condição de Nutriente 81",
-                "es": "Capítulo 13: Condición de Nutriente 81"
+                "pt": "Capítulo 13: Condição de Nutriente",
+                "es": "Capítulo 13: Condición de Nutriente"
               },
               {
                 "id": 230,
                 "rend": "chapter",
                 "text": "Chapter 14: Faculty-Condition",
                 "chunk": 1,
-                "pt": "Capítulo 14: Condição de Faculdade 87",
-                "es": "Capítulo 14: Condición de Facultad 87"
+                "pt": "Capítulo 14: Condição de Faculdade",
+                "es": "Capítulo 14: Condición de Facultad"
               },
               {
                 "id": 248,
                 "rend": "chapter",
                 "text": "Chapter 15: Jhāna-Condition",
                 "chunk": 1,
-                "pt": "Capítulo 15: Condição de Jhāna 95",
-                "es": "Capítulo 15: Condición de Jhāna 95"
+                "pt": "Capítulo 15: Condição de Jhāna",
+                "es": "Capítulo 15: Condición de Jhāna"
               },
               {
                 "id": 263,
                 "rend": "chapter",
                 "text": "Chapter 16: Path-Condition",
                 "chunk": 1,
-                "pt": "Capítulo 16: Condição de Caminho 101",
-                "es": "Capítulo 16: Condición de Camino 101"
+                "pt": "Capítulo 16: Condição de Caminho",
+                "es": "Capítulo 16: Condición de Camino"
               },
               {
                 "id": 276,
                 "rend": "chapter",
                 "text": "Chapter 17: Three Pairs of Conditions",
                 "chunk": 1,
-                "pt": "Capítulo 17: Três Pares de Condições 107",
-                "es": "Capítulo 17: Tres Pares de Condiciones 107"
+                "pt": "Capítulo 17: Três Pares de Condições",
+                "es": "Capítulo 17: Tres Pares de Condiciones"
               },
               {
                 "id": 292,
                 "rend": "chapter",
                 "text": "Chapter 18: Aspects of the Twenty-Four Conditions",
                 "chunk": 1,
-                "pt": "Capítulo 18: Aspectos das Vinte e Quatro Condições 115",
-                "es": "Capítulo 18: Aspectos de las Veinticuatro Condiciones 115"
+                "pt": "Capítulo 18: Aspectos das Vinte e Quatro Condições",
+                "es": "Capítulo 18: Aspectos de las Veinticuatro Condiciones"
               },
               {
                 "id": 308,
@@ -53487,15 +53514,20 @@
               1,
               121
             ],
-            "count": 312
+            "count": 209
           }
-        },
-        "author": "Nina van Gorkom",
-        "emphasis": "abhidhamma"
+        }
       },
       {
         "id": "the-buddhist-teaching-on-physical-phenomena",
         "title": "The Buddhist Teaching on Physical Phenomena",
+        "author": "Nina van Gorkom",
+        "emphasis": "abhidhamma",
+        "languages": [
+          "en",
+          "pt",
+          "es"
+        ],
         "parts": {
           "texto": {
             "label": "Text",
@@ -53524,80 +53556,80 @@
                 "rend": "chapter",
                 "text": "Chapter 1: The Four Great Elements",
                 "chunk": 0,
-                "pt": "Capítulo 1",
-                "es": "Capítulo 1"
+                "pt": "Capítulo 1: Os Quatro Grandes Elementos",
+                "es": "Capítulo 1: Los Cuatro Grandes Elementos"
               },
               {
                 "id": 97,
                 "rend": "chapter",
                 "text": "Chapter 2: The Eight Inseparable Rūpas",
                 "chunk": 0,
-                "pt": "Capítulo 2",
-                "es": "Capítulo 2"
+                "pt": "Capítulo 2: Os Oito Rūpas Inseparáveis",
+                "es": "Capítulo 2: Los Ocho Rūpas Inseparables"
               },
               {
                 "id": 130,
                 "rend": "chapter",
                 "text": "Chapter 3: The Sense-Organs (Pasāda Rūpas)",
                 "chunk": 0,
-                "pt": "Capítulo 3",
-                "es": "Capítulo 3"
+                "pt": "Capítulo 3: Os Órgãos dos Sentidos (Pasāda Rūpas)",
+                "es": "Capítulo 3: Los Órganos de los Sentidos (Pasāda Rūpas)"
               },
               {
                 "id": 164,
                 "rend": "chapter",
                 "text": "Chapter 4: Sense Objects",
                 "chunk": 0,
-                "pt": "Capítulo 4",
-                "es": "Capítulo 4"
+                "pt": "Capítulo 4: Objetos dos Sentidos",
+                "es": "Capítulo 4: Objetos de los Sentidos"
               },
               {
                 "id": 205,
                 "rend": "chapter",
                 "text": "Chapter 5: Subtle Rūpas Produced by Kamma",
                 "chunk": 0,
-                "pt": "Capítulo 5",
-                "es": "Capítulo 5"
+                "pt": "Capítulo 5: Rūpas Sutis produzidos por Kamma",
+                "es": "Capítulo 5: Rūpas sutiles producidos por el kamma"
               },
               {
                 "id": 235,
                 "rend": "chapter",
                 "text": "Chapter 6: Intimation through Body and Speech",
                 "chunk": 0,
-                "pt": "Capítulo 6",
-                "es": "Capítulo 6"
+                "pt": "Capítulo 6: Expressão através do Corpo e da Fala",
+                "es": "Capítulo 6: Expresión a través del cuerpo y del habla"
               },
               {
                 "id": 262,
                 "rend": "chapter",
                 "text": "Chapter 7: Rūpas from Different Factors",
                 "chunk": 0,
-                "pt": "Capítulo 7",
-                "es": "Capítulo 7"
+                "pt": "Capítulo 7: Rūpas Provenientes de Fatores Diferentes",
+                "es": "Capítulo 7: Rūpas procedentes de diferentes factores"
               },
               {
                 "id": 290,
                 "rend": "chapter",
                 "text": "Chapter 8: Characteristics of Rūpas",
                 "chunk": 0,
-                "pt": "Capítulo 8",
-                "es": "Capítulo 8"
+                "pt": "Capítulo 8: Características dos Rūpas",
+                "es": "Capítulo 8: Características de los Rūpas"
               },
               {
                 "id": 345,
                 "rend": "chapter",
                 "text": "Chapter 9: Groups of Rūpas",
                 "chunk": 0,
-                "pt": "Capítulo 9",
-                "es": "Capítulo 9"
+                "pt": "Capítulo 9: Grupos de Rūpas",
+                "es": "Capítulo 9: Grupos de Rūpas"
               },
               {
                 "id": 370,
                 "rend": "chapter",
                 "text": "Chapter 10: Conclusion",
                 "chunk": 0,
-                "pt": "Capítulo 10",
-                "es": "Capítulo 10"
+                "pt": "Capítulo 10: Conclusão",
+                "es": "Capítulo 10: Conclusión"
               },
               {
                 "id": 380,
@@ -53611,15 +53643,20 @@
             "chunkStarts": [
               1
             ],
-            "count": 477
+            "count": 397
           }
-        },
-        "author": "Nina van Gorkom",
-        "emphasis": "abhidhamma"
+        }
       },
       {
         "id": "path-without-ownership",
         "title": "Path Without Ownership",
+        "author": "Robert Kirkpatrick",
+        "emphasis": "vipassana",
+        "languages": [
+          "en",
+          "pt",
+          "es"
+        ],
         "parts": {
           "texto": {
             "label": "Text",
@@ -53704,8 +53741,8 @@
                 "rend": "chapter",
                 "text": "Clinging to rules and rituals",
                 "chunk": 0,
-                "pt": "Apego a regras e rituais",
-                "es": "Apego a reglas y rituales"
+                "pt": "Upādāna a regras e rituais",
+                "es": "Upādāna a reglas y rituales"
               },
               {
                 "id": 332,
@@ -53799,11 +53836,9 @@
             "chunkStarts": [
               1
             ],
-            "count": 629
+            "count": 488
           }
-        },
-        "author": "Robert Kirkpatrick",
-        "emphasis": "vipassana"
+        }
       },
       {
         "id": "lessons-in-abhidhamma",
@@ -55667,6 +55702,13 @@
       {
         "id": "letters-on-vipassana",
         "title": "Letters on Vipassanā",
+        "author": "Nina van Gorkom",
+        "emphasis": "vipassana",
+        "languages": [
+          "en",
+          "pt",
+          "es"
+        ],
         "parts": {
           "texto": {
             "label": "Text",
@@ -55810,15 +55852,18 @@
             ],
             "count": 526
           }
-        },
-        "author": "Nina van Gorkom",
-        "emphasis": "vipassana"
+        }
       },
       {
         "id": "listening-to-the-dhamma",
         "title": "Listening to the Dhamma",
         "author": "Nina van Gorkom",
         "emphasis": "vipassana",
+        "languages": [
+          "en",
+          "pt",
+          "es"
+        ],
         "parts": {
           "texto": {
             "label": "Text",
@@ -55907,6 +55952,11 @@
         "title": "Alone with Dhamma",
         "author": "Nina van Gorkom",
         "emphasis": "vipassana",
+        "languages": [
+          "en",
+          "pt",
+          "es"
+        ],
         "parts": {
           "texto": {
             "label": "Text",
@@ -55961,6 +56011,11 @@
         "title": "Buddhism: Learning to Understand Life",
         "author": "Nina van Gorkom",
         "emphasis": "vipassana",
+        "languages": [
+          "en",
+          "pt",
+          "es"
+        ],
         "parts": {
           "texto": {
             "label": "Text",

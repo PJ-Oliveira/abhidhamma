@@ -273,10 +273,10 @@ def build_units_and_cards(mula_by_id: dict[int, dict], tika_by_id: dict[int, dic
         ),
         (
             {"pt": "Núcleo Analítico & Classificação", "en": "Analytical Core & Classification", "es": "Núcleo Analítico y Clasificación"},
-            {"pt": "Desenvolvimento técnico de Ācariya Buddhadatta com aprofundamento comentarial sobre termos e métodos.", "en": "Technical development by Ācariya Buddhadatta with commentarial expansion on terms and methods.", "es": "Desarrollo técnico de Ācariya Buddhadatta con expansión comentarial sobre términos y métodos."},
+            {"pt": "Desenvolvimento técnico de Ācariya Buddhadatta com o aprofundamento dos comentários sobre termos e métodos.", "en": "Technical development by Ācariya Buddhadatta with commentarial expansion on terms and methods.", "es": "Desarrollo técnico de Ācariya Buddhadatta con la ampliación de los comentarios sobre términos y métodos."},
         ),
         (
-            {"pt": "Síntese Doutrinária & Chave Comentarial", "en": "Doctrinal Synthesis & Commentarial Key", "es": "Síntesis Doctrinal y Clave Comentarial"},
+            {"pt": "Síntese Doutrinária & Chave do Comentário", "en": "Doctrinal Synthesis & Commentarial Key", "es": "Síntesis Doctrinal y Clave del Comentario"},
             {"pt": "Fechamento do pariccheda consolidando a articulação entre texto-raiz e aparato exegético.", "en": "Closing consolidation integrating the root text with its twofold commentarial apparatus.", "es": "Cierre del pariccheda integrando el texto raíz con su aparato exegético."},
         ),
     ]
@@ -510,6 +510,11 @@ def main() -> None:
     validate_dataset(dataset, mula_by_id, tika_by_id)
 
     OUTPUT_DATASET.parent.mkdir(parents=True, exist_ok=True)
+    if OUTPUT_DATASET.exists():
+        # The same content keeps its date, so that a rebuild without changes leaves the file as it was.
+        previous = json.loads(OUTPUT_DATASET.read_text(encoding="utf-8"))
+        if {**previous, "generatedAt": None} == {**dataset, "generatedAt": None}:
+            dataset["generatedAt"] = previous["generatedAt"]
     OUTPUT_DATASET.write_text(json.dumps(dataset, ensure_ascii=False), encoding="utf-8")
 
     kb = OUTPUT_DATASET.stat().st_size / 1024

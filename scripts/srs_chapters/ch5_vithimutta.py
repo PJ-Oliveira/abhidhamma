@@ -6,7 +6,7 @@ CHAPTER_META = {
     "title": {
         "pt": "Cap. 5: Processo-Livre (Planos, Kamma e Renascimento)",
         "en": "Ch. 5: Compendium of Process-Freed (Planes, Kamma & Rebirth)",
-        "es": "Cap. 5: Compendio del Proceso-Libre (Planos, Kamma y Renacimiento)",
+        "es": "Cap. 5: Compendio de lo Libre de Procesos (Planos, Kamma y Renacimiento)",
     },
     "subtitle": {
         "pt": "31 planos (4 categorias), 4 tipos de paṭisandhi, 16 classes de kamma e a mecânica de morte-religação.",
@@ -171,12 +171,12 @@ def build_cards():
             "prompt": {
                 "pt": "Explique por que o Paṭisandhi-citta do próximo nascimento toma o mesmo objeto que o último processo cognitivo da vida anterior (maraṇāsanna-vīthi), mas NÃO o objeto da Cuti-citta anterior.",
                 "en": "Explain why the next life's Paṭisandhi-citta takes the same object as the dying person's final maraṇāsanna-vīthi, rather than the preceding Cuti-citta's object.",
-                "es": "Explique por qué el Paṭisandhi-citta siguiente toma el mismo objeto que el último maraṇāsanna-vīthi, y NO el objeto de la Cuti-citta anterior.",
+                "es": "Explique por qué el Paṭisandhi-citta siguiente toma el mismo objeto que el último maraṇāsanna-vīthi, y NO el objeto del Cuti-citta anterior.",
             },
             "answer": {
                 "pt": "A Cuti-citta pertence ainda ao kamma da vida que está terminando (carrega o objeto do renascimento anterior). O novo Paṭisandhi-citta é fruto (vipāka) do kamma que amadureceu no último maraṇāsanna-vīthi: portanto herda diretamente o objeto (kamma, kammanimitta ou gatinimitta) apreendido naquele último processo cognitivo, tornando-o o objeto de Paṭisandhi, Bhavaṅga e Cuti de toda a nova existência.",
                 "en": "The Cuti-citta still belongs to the ending life's kamma (carrying the old life's object). The new Paṭisandhi-citta is the vipāka of the kamma triggered in the final maraṇāsanna-vīthi; hence it inherits that final process's object (kamma, kammanimitta, or gatinimitta) for the new life's Paṭisandhi, Bhavaṅga, and Cuti.",
-                "es": "La Cuti-citta aún pertenece al kamma de la vida saliente. El nuevo Paṭisandhi-citta es fruto del kamma activado en el último maraṇāsanna-vīthi, heredando ese objeto para todo el nuevo Paṭisandhi, Bhavaṅga y Cuti.",
+                "es": "El Cuti-citta aún pertenece al kamma de la vida saliente. El nuevo Paṭisandhi-citta es fruto del kamma activado en el último maraṇāsanna-vīthi, heredando ese objeto para todo el nuevo Paṭisandhi, Bhavaṅga y Cuti.",
             },
             "source": {"as": "V.33–36", "cma": "V §33–36", "segId": 462},
         },

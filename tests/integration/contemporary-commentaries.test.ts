@@ -179,7 +179,7 @@ describe("Contemporary Commentaries — Full Integration (3 New Works & 5 Versio
       expect(firstSeg.querySelector(".translation-line .bookmark-toggle")).not.toBeNull();
     }
 
-    // Non-regression A: Legacy commentary (`buddhism-in-daily-life`) shows 3 modes and falls back cleanly from `es` -> `pt`
+    // Non-regression A: A book added before the Spanish translations (`buddhism-in-daily-life`) keeps the Spanish version chosen above
     const legacyLeaf = document.querySelector<HTMLElement>(
       '.node-label.leaf[data-work-id="buddhism-in-daily-life"][data-part-key="texto"]'
     )!;
@@ -188,8 +188,8 @@ describe("Contemporary Commentaries — Full Integration (3 New Works & 5 Versio
     const legacyModes = Array.from(
       document.querySelectorAll<HTMLButtonElement>("#part-tabs .version-tab")
     ).map((b) => b.dataset.versionMode);
-    expect(legacyModes).toEqual(["en", "en+pt", "pt"]);
-    expect(document.querySelector("#content .seg .translation-line")?.textContent?.trim().length).toBeGreaterThan(0);
+    expect(legacyModes).toEqual(["en", "en+pt", "en+es", "pt", "es"]);
+    expect(document.querySelector("#content .seg .translation-line")?.textContent).toContain("El Budismo en la Vida Diaria");
 
     // Non-regression B: Canonical Pāli work (`dhammasangani`) shows Pāli + Translation intact even after viewing monolingual mode
     const paliLeaf = document.querySelector<HTMLElement>(

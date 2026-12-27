@@ -1,18 +1,21 @@
-"""Builds a compact client-side inverted search index over all extracted
-Abhidhamma segments (Pāli + EN/PT/ES translations).
+"""Builds the client-side inverted search index over all segments (Pāli + EN/PT/ES translations).
 
-Reads data/manifest.json + data/works/*/*.json (produced by extract_data.py)
-and writes one shard per token-initial under data/search/shard_<key>.json,
-plus data/search/manifest.json listing the shard keys. Sharding lets the
-browser fetch only the slice of the index it needs for a given query
-instead of one huge blob.
+Reads data/manifest.json + data/works/*/*.json and writes to data/search/:
 
-Each shard is {"postings": {token: [segIdx, ...]}, "segments": [posting, ...]}
-where postings reference segments by index to avoid repeating the same
-{workId, partKey, chunk, segId, snippet} object once per matching token.
+  index.json          {"version", "blockSize", "blocks", "parts": [[workId, partKey]], "shards": {letter: file}}
+  tokens_<letter>.json  {token: [first segment number, then the distance to each next one, ...]}
+  segments_<n>.json   [[part number, chunk, segment id, snippet], ...] for blockSize consecutive segments
+
+A segment's number is its position in the corpus. Each segment is stored once, and every posting is kept: the
+former format repeated the segment records in all 47 shards and dropped each token's postings after the first 50,
+so common words silently lost most of their results.
+
+Tokens keep their diacritics, so an exact match can rank first, but they are filed under their first letter
+without diacritics: "jhana", "Jhāna" and "ñāṇa"/"nana" need one shard each. src/search.ts mirrors fold().
 """
 import json
 import re
+import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
@@ -21,118 +24,86 @@ DATA_DIR = ROOT / "data"
 WORKS_DIR = DATA_DIR / "works"
 OUT_DIR = DATA_DIR / "search"
 
+VERSION = 2
+BLOCK_SIZE = 1024
 TAG_RE = re.compile(r"<[^>]+>")
 TOKEN_RE = re.compile(r"[^\W\d_]+", re.UNICODE)
-MAX_POSTINGS_PER_TOKEN = 50
-MIN_TOKEN_LEN = 3
+MIN_TOKEN_LEN = 2
 SNIPPET_LEN = 90
 
 
+def fold(text):
+    return "".join(c for c in unicodedata.normalize("NFD", text) if not unicodedata.combining(c))
+
+
 def plain_text(html_or_text):
-    if not html_or_text:
-        return ""
-    return TAG_RE.sub("", html_or_text)
+    text = unicodedata.normalize("NFC", TAG_RE.sub("", html_or_text or ""))
+    return re.sub(r"\s+", " ", text).strip()
 
 
 def make_snippet(seg):
-    pali = plain_text(seg.get("pali"))
-    if pali:
-        return pali[:SNIPPET_LEN]
-    for lang in ("pt", "en", "es"):
-        text = seg.get(lang)
+    for lang in ("pali", "pt", "en", "es"):
+        text = plain_text(seg.get(lang))
         if text:
             return text[:SNIPPET_LEN]
     return ""
 
 
 def tokens_of(seg):
-    parts = [plain_text(seg.get("pali"))]
-    for lang in ("en", "pt", "es"):
-        parts.append(seg.get(lang) or "")
-    text = " ".join(parts).lower()
+    text = " ".join(plain_text(seg.get(lang)) for lang in ("pali", "en", "pt", "es")).lower()
     return {tok for tok in TOKEN_RE.findall(text) if len(tok) >= MIN_TOKEN_LEN}
 
 
-def shard_key(token):
-    ch = token[0]
-    return ch if ch.isalpha() else "misc"
+def write(name, payload):
+    path = OUT_DIR / name
+    path.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return path.stat().st_size
 
 
 def main():
     manifest = json.loads((DATA_DIR / "manifest.json").read_text(encoding="utf-8"))
-
-    # shard_key -> token -> list[int] (indices into that shard's segments list)
-    shard_postings = defaultdict(lambda: defaultdict(list))
-    # shard_key -> list[posting dict]
-    shard_segments = defaultdict(list)
-    # shard_key -> {posting-identity-tuple: segment index} for dedup within shard
-    shard_seg_index = defaultdict(dict)
-    capped_tokens = set()
-    total_segments = 0
+    parts = []
+    records = []
+    postings = defaultdict(list)
 
     for group_works in manifest["groups"].values():
         for work in group_works:
-            work_id = work["id"]
             for part_key, part in work["parts"].items():
+                parts.append([work["id"], part_key])
                 for chunk_idx, file_name in enumerate(part["files"]):
-                    chunk_path = WORKS_DIR / work_id / file_name
-                    segments = json.loads(chunk_path.read_text(encoding="utf-8"))
-                    for seg in segments:
-                        total_segments += 1
+                    for seg in json.loads((WORKS_DIR / work["id"] / file_name).read_text(encoding="utf-8")):
                         snippet = make_snippet(seg)
                         if not snippet:
                             continue
-                        identity = (work_id, part_key, chunk_idx, seg["id"])
                         for tok in tokens_of(seg):
-                            key = shard_key(tok)
-                            if (key, tok) in capped_tokens:
-                                continue
-                            seg_index = shard_seg_index[key].get(identity)
-                            if seg_index is None:
-                                seg_index = len(shard_segments[key])
-                                shard_segments[key].append(
-                                    {
-                                        "workId": work_id,
-                                        "partKey": part_key,
-                                        "chunk": chunk_idx,
-                                        "segId": seg["id"],
-                                        "snippet": snippet,
-                                    }
-                                )
-                                shard_seg_index[key][identity] = seg_index
-                            bucket = shard_postings[key][tok]
-                            if seg_index not in bucket:
-                                bucket.append(seg_index)
-                            if len(bucket) >= MAX_POSTINGS_PER_TOKEN:
-                                capped_tokens.add((key, tok))
+                            postings[tok].append(len(records))
+                        records.append([len(parts) - 1, chunk_idx, seg["id"], snippet])
+
+    shards = defaultdict(dict)
+    for tok in sorted(postings):
+        numbers = postings[tok]
+        shards[fold(tok)[0]][tok] = [numbers[0], *(b - a for a, b in zip(numbers, numbers[1:]))]
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    for old_shard in OUT_DIR.glob("shard_*.json"):
-        old_shard.unlink()
-    shard_files = {}
-    total_tokens = 0
-    for key in sorted(shard_postings):
-        payload = {
-            "postings": shard_postings[key],
-            "segments": shard_segments[key],
-        }
-        out_path = OUT_DIR / f"shard_{key}.json"
-        out_path.write_text(
-            json.dumps(payload, ensure_ascii=False, separators=(",", ":")),
-            encoding="utf-8",
-        )
-        shard_files[key] = out_path.name
-        total_tokens += len(shard_postings[key])
+    for pattern in ("shard_*.json", "tokens_*.json", "segments_*.json"):
+        for old in OUT_DIR.glob(pattern):
+            old.unlink()
 
-    (OUT_DIR / "manifest.json").write_text(
-        json.dumps({"shards": shard_files}, ensure_ascii=False, indent=2),
-        encoding="utf-8",
-    )
+    size = 0
+    files = {}
+    for number, key in enumerate(sorted(shards)):
+        # Letters outside a–z (ª, ʼ …) get a number, so that every file name stays plain ASCII.
+        files[key] = f"tokens_{key if key.isascii() else number}.json"
+        size += write(files[key], shards[key])
+    blocks = range(0, len(records), BLOCK_SIZE)
+    for number, start in enumerate(blocks):
+        size += write(f"segments_{number}.json", records[start:start + BLOCK_SIZE])
+    size += write("index.json", {
+        "version": VERSION, "blockSize": BLOCK_SIZE, "blocks": len(blocks), "parts": parts, "shards": files,
+    })
 
-    print(f"{total_segments} segmentos processados")
-    print(f"{total_tokens} tokens indexados em {len(shard_files)} fragmentos ({len(capped_tokens)} tokens atingiram o teto de {MAX_POSTINGS_PER_TOKEN})")
-    total_size = sum((OUT_DIR / f).stat().st_size for f in shard_files.values())
-    print(f"Tamanho total dos fragmentos: {total_size / 1_000_000:.1f} MB")
+    print(f"{len(records)} segments, {len(postings)} tokens, {sum(map(len, postings.values()))} postings")
+    print(f"{len(files)} token files + {len(blocks)} segment files: {size / 1_000_000:.1f} MB")
 
 
 if __name__ == "__main__":

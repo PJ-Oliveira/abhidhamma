@@ -1,6 +1,11 @@
 {
   "id": "alone-with-dhamma",
   "title": "Alone with Dhamma",
+  "languages": [
+    "en",
+    "pt",
+    "es"
+  ],
   "parts": {
     "texto": {
       "label": "Text",

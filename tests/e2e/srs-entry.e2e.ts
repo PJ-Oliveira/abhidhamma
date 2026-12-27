@@ -23,7 +23,7 @@ import {
 const EN = {
   title: 'Abhi-Saṅgaha Mnemonic Lab',
   desc: 'N-ary decompression (9 Chapters · 89/121) & Periodic Table (72/82)',
-  short: 'Abhi-Saṅgaha Mnemonic Lab',
+  short: 'Mnemonic Lab',
 };
 
 let launched: LaunchedBrowser;

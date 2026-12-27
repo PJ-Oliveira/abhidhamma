@@ -1,5 +1,5 @@
-import { getAvataraStrings } from "./i18n.js?v=9d252d06";
-import { computeChapterStudySummary, computeGlobalStudySummary, getDueAvataraCards, } from "./study-engine.js?v=9d252d06";
+import { getAvataraStrings } from "./i18n.js?v=39e701e1";
+import { computeChapterStudySummary, computeGlobalStudySummary, getDueAvataraCards, } from "./study-engine.js?v=39e701e1";
 function esc(s) {
     if (!s)
         return "";
@@ -22,6 +22,7 @@ export class AvataraStudyView {
     srsIndex = 0;
     srsRevealed = false;
     savedNoteUnitId = null;
+    noteDrafts = new Map();
     resetToMap() {
         this.screen = "map";
         this.srsChapterFilter = null;
@@ -54,6 +55,9 @@ export class AvataraStudyView {
     renderMapView(container, dataset, progress, lang, callbacks) {
         const s = getAvataraStrings(lang);
         const global = computeGlobalStudySummary(dataset, progress);
+        const dimension = this.dimensionFilter === "all" ? null : this.dimensionFilter;
+        const act = this.actFilter === "all" ? null : this.actFilter;
+        const filteredDue = getDueAvataraCards(dataset, progress, { act, dimension }).length;
         const visibleActs = this.actFilter === "all"
             ? dataset.acts
             : dataset.acts.filter((a) => a.id === this.actFilter);
@@ -72,6 +76,7 @@ export class AvataraStudyView {
             const cardsHtml = chapters
                 .map((ch) => {
                 const sum = computeChapterStudySummary(dataset, progress, ch.chapter);
+                const srsDue = getDueAvataraCards(dataset, progress, { chapter: ch.chapter, dimension }).length;
                 return `
               <article class="av-chapter-card" data-chapter="${ch.chapter}">
                 <div class="av-chapter-head">
@@ -81,7 +86,7 @@ export class AvataraStudyView {
                 <h4 class="av-chapter-pali">${esc(ch.paliSubhead)}</h4>
                 <div class="av-chapter-title">${esc(ch.title[lang])}</div>
                 <p class="av-chapter-focus">${esc(ch.focus[lang])}</p>
-                <div class="av-progress-bar" role="progressbar" aria-valuenow="${sum.progressPct}" aria-valuemin="0" aria-valuemax="100">
+                <div class="av-progress-bar" role="progressbar" aria-label="${esc(s.studyChapterProgress)} ${ch.chapter}" aria-valuenow="${sum.progressPct}" aria-valuemin="0" aria-valuemax="100">
                   <div class="av-progress-fill" style="width:${sum.progressPct}%"></div>
                 </div>
                 <div class="av-chapter-metrics">
@@ -92,7 +97,7 @@ export class AvataraStudyView {
                 </div>
                 <div class="av-chapter-actions">
                   <button type="button" class="av-btn av-btn-primary" data-action="open-chapter" data-chapter="${ch.chapter}">${esc(s.studyOpenChapter)}</button>
-                  <button type="button" class="av-btn av-btn-ghost" data-action="chapter-srs" data-chapter="${ch.chapter}">SRS (${sum.dueCards})</button>
+                  <button type="button" class="av-btn av-btn-ghost" data-action="chapter-srs" data-chapter="${ch.chapter}">SRS (${srsDue})</button>
                   <button type="button" class="av-btn av-btn-ghost" data-action="chapter-game" data-chapter="${ch.chapter}">🎮</button>
                 </div>
               </article>
@@ -128,7 +133,7 @@ export class AvataraStudyView {
             <select class="av-select" data-filter="dimension" aria-label="${esc(s.studyAllDimensions)}">${dimOptions}</select>
           </div>
           <button type="button" class="av-btn av-btn-accent" data-action="start-global-srs">
-            🧠 ${esc(s.studyStartSrs)} (${global.dueCards})
+            🧠 ${esc(s.studyStartSrs)} (${filteredDue})
           </button>
         </div>
 
@@ -186,7 +191,7 @@ export class AvataraStudyView {
         const readSet = new Set(progress.readUnitIds);
         const renderUnit = (u) => {
             const isRead = readSet.has(u.id);
-            const noteText = progress.notes[u.id]?.text ?? "";
+            const noteText = this.noteDrafts.get(u.id) ?? progress.notes[u.id]?.text ?? "";
             const noteSavedBadge = this.savedNoteUnitId === u.id ? `<span class="av-saved-pill">${esc(s.studyNoteSaved)}</span>` : "";
             const puranaBlock = u.puranaExcerpt
                 ? `
@@ -243,7 +248,7 @@ export class AvataraStudyView {
           </div>
 
           <div class="av-note-editor">
-            <textarea class="av-textarea" rows="2" data-note-input="${u.id}" placeholder="${esc(s.studyNotePlaceholder)}">${esc(noteText)}</textarea>
+            <textarea class="av-textarea" rows="2" data-note-input="${u.id}" aria-label="${esc(`${s.studyNoteLabel}: ${u.title[lang]}`)}" placeholder="${esc(s.studyNotePlaceholder)}">${esc(noteText)}</textarea>
             <div class="av-note-actions">
               <button type="button" class="av-btn av-btn-ghost" data-action="save-note" data-unit-id="${u.id}">${esc(s.studySaveNote)}</button>
               ${noteSavedBadge}
@@ -294,11 +299,17 @@ export class AvataraStudyView {
                 callbacks.onToggleUnitRead(btn.dataset.unitId);
             });
         });
+        container.querySelectorAll("textarea[data-note-input]").forEach((input) => {
+            input.addEventListener("input", () => {
+                this.noteDrafts.set(input.dataset.noteInput, input.value);
+            });
+        });
         container.querySelectorAll('[data-action="save-note"]').forEach((btn) => {
             btn.addEventListener("click", () => {
                 const uid = btn.dataset.unitId;
                 const input = container.querySelector(`textarea[data-note-input="${uid}"]`);
                 this.savedNoteUnitId = uid;
+                this.noteDrafts.delete(uid);
                 callbacks.onSaveNote(uid, input.value);
             });
         });

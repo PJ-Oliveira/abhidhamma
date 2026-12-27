@@ -1,7 +1,7 @@
 import json
 import os
 
-source_file = "./source-folder/abhidhamma-pitaka-trilingue-site/data/works/abhidhammatthasangaha/mula__0.json"
+source_file = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "works", "abhidhammatthasangaha", "mula__0.json"))
 dest_dir = "src/data/chapters"
 
 with open(source_file, "r", encoding="utf-8") as f:

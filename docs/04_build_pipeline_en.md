@@ -14,7 +14,7 @@ data/works/**/*.json  +  data/manifest.json
        ├──► scripts/build_search_index.py
        │           │ writes
        │           ▼
-       │    data/search/shard_*.json  +  data/search/manifest.json
+       │    data/search/index.json, tokens_*.json, segments_*.json
        │
        └──► scripts/build_core_dictionary.py   (manual stage-by-stage)
        │           │ writes
@@ -89,21 +89,17 @@ python3 scripts/build_search_index.py
 ```
 
 **Algorithm:**
-1. Reads all segment files via manifest
-2. Tokenizes: strips HTML tags, lowercases, extracts Unicode word tokens ≥ 3 chars
-3. For each token, records which shard (first char or `misc`) it belongs to
-4. Builds `shard_postings[key][token] → [segIdx...]` and `shard_segments[key] → [SearchHit...]`
-5. Caps each token's posting list at 30 entries
-6. Writes one JSON file per shard key + `manifest.json`
+1. Reads all segment files via the manifest; a segment's number is its position in the corpus
+2. Tokenizes: strips HTML tags, lowercases, extracts Unicode words of 2 letters or more, diacritics kept
+3. Files every token under its first letter without diacritics (`ñāṇa` and `nana` are both in `n`)
+4. Keeps **every** posting, stored as the distance to the previous one
+5. Writes `index.json`, `tokens_<letter>.json` and `segments_<n>.json`, and deletes older index files
 
-**Constants in the script:**
-- `MAX_POSTINGS_PER_TOKEN = 30`
-- `MIN_TOKEN_LEN = 3`
-- `SNIPPET_LEN = 90` (chars)
+**Constants in the script:** `VERSION = 2`, `BLOCK_SIZE = 1024` (segments per file), `MIN_TOKEN_LEN = 2`, `SNIPPET_LEN = 90`.
 
-**Last run result:** 91,065 segments processed, 50 shards written.
+**Last run result (2026-12):** 96,086 segments, 26 token files + 94 segment files, 37.5 MB (the former format took 102 MB).
 
-**Important:** The search index strips all HTML from snippets (via `TAG_RE = re.compile(r"<[^>]+")`). Snippets are therefore always plain text regardless of inline markup in the source.
+**Important:** Snippets are always plain text. `fold()` in the script and in `src/search.ts` must stay the same.
 
 ## 5. `build_core_dictionary.py` — Core Dictionary Builder
 
@@ -205,3 +201,24 @@ Key settings:
 `scripts/word_frequency.py` counts token frequencies across the corpus and writes `pali_word_freq.tsv`. This TSV is used by `build_core_dictionary.py` to determine which lemmas to include in each stage. `pali_word_freq.tsv` is committed to the site folder as a static reference file.
 
 The corpus has 1,878,244 total Pāli token occurrences.
+
+---
+
+## 10. Safety Rules of the Scripts
+
+- **Same input, same output.** Running a generator twice gives the same file. `tests/scripts/test_reproducible_data.py` checks this for the committed data.
+- **No silent overwrite.** `extract_data.py`, `build_core_dictionary.py` and `integrate_books.py` stop when the target already holds corrected data. `--force` overwrites it.
+- **No surprise writes.** The four correction scripts below refuse an option they do not know, so a typing mistake never changes the corpus.
+
+### Correction scripts that can be run again
+
+| Script | Corrects | Default | Writes with |
+|---|---|---|---|
+| `apply_pali_spelling.py` | Misspelt Pāli in PT and ES | lists changes | `--apply` |
+| `apply_repeated_terms.py` | A term that explains itself: "kusala (kusala)" | lists changes | `--apply` |
+| `apply_term_agreement.py` | Adjectives and articles that disagree with the Pāli noun | lists changes | `--apply` |
+| `repair_corpus_2026_12.py` | The repairs listed in `corpus_repairs_2026_12.json` | **writes** | (`--check` only counts) |
+
+On the committed corpus all four find nothing to change; the tests check it. After changing a text, run them, then `npm run rebuild-search`.
+
+The other `apply_*.py` and `fix_*.py` files are migrations that ran once. Do not run them again.

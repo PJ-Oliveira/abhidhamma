@@ -9,6 +9,8 @@ import {
   MNEMONIC_STORAGE_KEY,
   CHEMICAL_CHALLENGE_CITTA_IDS,
   buildReverseChoices,
+  cittaProgressKey,
+  naryProgressKey,
   computeChapterProgress,
   computeChapterProgressForLevel,
   computeChapterScopeProgress,
@@ -694,7 +696,7 @@ describe("engine: pickNextBinaryChallenge", () => {
     // sorted by (score, id): [5, 1, 2, 3, 4, 6, 7, 8]; single lowest -> whole sorted list is the cycle
     expect(pickNextBinaryChallenge(p, "lobha").id).toBe(5);
     expect(pickNextBinaryChallenge(p, "lobha", 5).id).toBe(1);
-    expect(pickNextBinaryChallenge(p, "lobha", 8).id).toBe(5); // wraps from the last of the sorted cycle
+    for (const id of [1, 2, 3, 4, 6, 7, 8]) expect(pickNextBinaryChallenge(p, "lobha", id).id).toBe(5);
   });
 
   it("only the lowest-score tier is cycled when it has more than one member", () => {
@@ -1460,5 +1462,44 @@ describe("engine: legacy states and corrupted counters in the pickers", () => {
   it("a NaN attempt counter is handled the same way", () => {
     const p = { ...createInitialProgress(), totalAttempts: NaN };
     expect(pickNextBinaryChallenge(p, "dosa").id).toBe(9);
+  });
+});
+
+describe("engine: a learner who answers every question right", () => {
+  const right = (p: MnemonicProgressState, key: string) => recordMnemonicAttempt(p, "binary", key, true);
+
+  it("meets every item once before any item comes back, whichever question comes first", () => {
+    for (const start of [1, 40, 121]) {
+      let p = createInitialProgress();
+      let id = start;
+      const seen = new Set<number>();
+      while (!seen.has(id)) {
+        seen.add(id);
+        p = right(p, cittaProgressKey(id, 121));
+        id = pickNextBinaryChallenge(p, "all", id).id;
+      }
+      expect(seen.size).toBe(121);
+    }
+    for (const chapter of [2, 5, 9] as const) {
+      const items = getNaryItemsForChapter(chapter);
+      let p = createInitialProgress();
+      let id = items[3]!.id;
+      const seen = new Set<string>();
+      while (!seen.has(id)) {
+        seen.add(id);
+        p = right(p, naryProgressKey(id));
+        id = pickNextNaryChapterChallenge(chapter, p, id).id;
+      }
+      expect(seen.size).toBe(items.length);
+    }
+    let p = createInitialProgress();
+    let id = 9;
+    const seen = new Set<number>();
+    while (!seen.has(id)) {
+      seen.add(id);
+      p = recordMnemonicAttempt(p, "periodic", `chem:${id}`, true);
+      id = pickNextPeriodicChallenge(p, id).id;
+    }
+    expect(seen.size).toBe(CHEMICAL_CHALLENGE_CITTA_IDS.length);
   });
 });

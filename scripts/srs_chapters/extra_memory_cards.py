@@ -31,7 +31,6 @@ def _card(
     answer: dict[str, str],
     src: dict,
     *,
-    mechanics: dict[str, str] | None = None,
     checklist: list[dict[str, str]] | None = None,
     sequence_items: list[dict[str, str]] | None = None,
 ) -> dict:
@@ -48,8 +47,6 @@ def _card(
         "answer": answer,
         "source": src,
     }
-    if mechanics is not None:
-        c["mechanics"] = mechanics
     if checklist is not None:
         c["checklist"] = checklist
     if sequence_items is not None:
@@ -58,7 +55,7 @@ def _card(
 
 
 def build_cards() -> list[dict]:
-    CAT_CHK = T("Esqueleto Numérico · Checksum", "Numerical Skeleton · Checksum", "Esqueleto Numérico · Checksum")
+    CAT_CHK = T("Esqueleto Numérico · Verificação", "Numerical Skeleton · Checksum", "Esqueleto Numérico · Checksum")
     CAT_ENUM = T("Produção · Enumeração", "Production · Enumeration", "Producción · Enumeración")
     CAT_SEQ = T("Produção · Sequência Ordenada", "Production · Ordered Sequence", "Producción · Secuencia Ordenada")
     CAT_CONF = T("Discriminação · Confundíveis", "Discrimination · Confusables", "Discriminación · Confundibles")
@@ -74,7 +71,7 @@ def build_cards() -> list[dict]:
             ["c0.citta_atom", "c0.cetasika_atom", "c0.rupa_atom", "c0.nibbana_atom"],
             "4 = 3 Saṅkhata + 1 Asaṅkhata · 72 Sabhāva + 10 Anipphanna = 82",
             CAT_CHK,
-            T("Decomponha o checksum dos 4 Paramatthas: quantos são condicionados (saṅkhata), quantos formam as 72 realidades com sabhāva (vatthu-dhammas) e como chegam às 82 subdivisões?",
+            T("Decomponha a verificação dos 4 Paramatthas: quantos são condicionados (saṅkhata), quantos formam as 72 realidades com sabhāva (vatthu-dhammas) e como chegam às 82 subdivisões?",
               "Decompose the checksum of the 4 Paramatthas: how many are conditioned (saṅkhata), how do they sum to 72 realities with intrinsic nature (vatthu-dhammas), and how do they reach 82 subdivisions?",
               "Descomponga el checksum de los 4 Paramatthas: ¿cuántos son condicionados (saṅkhata), cómo suman 72 realidades con naturaleza propia (vatthu-dhammas) y cómo llegan a 82 subdivisiones?"),
             T("4 = 3 condicionados (Citta, Cetasika, Rūpa) + 1 incondicionado (Nibbāna). 72 vatthu-dhammas (com sabhāva) = 1 Citta + 52 Cetasikas + 18 Nipphanna-rūpas + 1 Nibbāna (AS VII.41). Somando os 10 Anipphanna-rūpas (1+2+3+4) = 82 subdivisões totais (1 + 52 + 28 + 1 = 82).",
@@ -87,7 +84,7 @@ def build_cards() -> list[dict]:
             ["c1.struct_kamavacara_54", "c1.struct_mahaggata_27", "c1.struct_lokuttara_nibbana_object"],
             "89 = 54 + 15 + 12 + 8",
             CAT_CHK,
-            T("Checksum dos 89 Cittas por plano (bhūmi): qual é a soma exata das 4 esferas e como os 54 kāmāvacara se subdividem?",
+            T("Verificação dos 89 Cittas por plano (bhūmi): qual é a soma exata das 4 esferas e como os 54 kāmāvacara se subdividem?",
               "Checksum of the 89 Cittas by plane (bhūmi): what is the exact sum of the 4 spheres and how do the 54 kāmāvacara subdivide?",
               "Checksum de los 89 Cittas por plano (bhūmi): ¿cuál es la suma exacta de las 4 esferas y cómo se subdividen los 54 kāmāvacara?"),
             T("89 = 54 kāmāvacara + 15 rūpāvacara + 12 arūpāvacara + 8 lokuttara. Os 54 kāmāvacara = 12 akusala (8+2+2) + 18 ahetuka (7+8+3) + 24 sobhana (8+8+8).",
@@ -100,7 +97,7 @@ def build_cards() -> list[dict]:
             ["c1.house_121_expansion"],
             "121 = 89 + 32 (8 → 40)",
             CAT_CHK,
-            T("Checksum da expansão 89 → 121 Cittas: por que se somam exatamente 32 e qual é a decomposição por classe (jāti) nos 89 e nos 121?",
+            T("Verificação da expansão 89 → 121 Cittas: por que se somam exatamente 32 e qual é a decomposição por classe (jāti) nos 89 e nos 121?",
               "Checksum of the 89 → 121 Cittas expansion: why are exactly 32 added, and what is the class (jāti) breakdown in 89 and in 121?",
               "Checksum de la expansión 89 → 121 Cittas: ¿por qué se suman exactamente 32 y cuál es el desglose por clase (jāti) en 89 y en 121?"),
             T("Cada um dos 8 lokuttara desdobra-se em 5 jhānas (8×5 = 40; +32). Por classe (89): 12 akusala + 21 kusala + 36 vipāka + 20 kiriya = 89. Em 121: 12 akusala + 37 kusala + 52 vipāka + 20 kiriya = 121.",
@@ -113,7 +110,7 @@ def build_cards() -> list[dict]:
             ["c2.struct_annasamana_13", "c2.struct_akusala_14"],
             "52 = 7 + 6 + 14 + 25",
             CAT_CHK,
-            T("Checksum dos 52 Cetasikas: decomponha os 3 grandes blocos e todos os seus subgrupos numéricos até fechar 52.",
+            T("Verificação dos 52 Cetasikas: decomponha os 3 grandes blocos e todos os seus subgrupos numéricos até fechar 52.",
               "Checksum of the 52 Cetasikas: decompose the 3 major blocks and every numeric subgroup until they sum to 52.",
               "Checksum de los 52 Cetasikas: descomponga los 3 grandes bloques y todos sus subgrupos numéricos hasta sumar 52."),
             T("52 = 13 aññasamāna (7 universais + 6 ocasionais) + 14 akusala (4 moha + 3 lobha + 4 dosa + 2 thīna-middha + 1 vicikicchā) + 25 sobhana (19 universais belos [7 + 6 pares] + 3 virati + 2 appamaññā + 1 paññā).",
@@ -126,9 +123,9 @@ def build_cards() -> list[dict]:
             ["c3.struct_vedana_5", "c3.struct_hetu_distribution"],
             "5 · 6 · 14 · 6 · 6 · 6",
             CAT_CHK,
-            T("Checksum das 6 grelhas do Cap. 3 (Pakiṇṇaka): quais são os números exatos de Vedanā, Hetu, Kicca, Dvāra, Ārammaṇa e Vatthu — e como os 89 cittas fecham por raízes (0, 1, 2, 3)?",
+            T("Verificação das 6 grelhas do Cap. 3 (Pakiṇṇaka): quais são os números exatos de Vedanā, Hetu, Kicca, Dvāra, Ārammaṇa e Vatthu — e como os 89 cittas fecham por raízes (0, 1, 2, 3)?",
               "Checksum of the 6 grids of Ch. 3 (Pakiṇṇaka): what are the exact counts of Vedanā, Hetu, Kicca, Dvāra, Ārammaṇa, and Vatthu — and how do the 89 cittas sum by roots (0, 1, 2, 3)?",
-              "Checksum de las 6 grillas del Cap. 3 (Pakiṇṇaka): ¿cuáles son los números exactos de Vedanā, Hetu, Kicca, Dvāra, Ārammaṇa y Vatthu, y cómo suman los 89 cittas por raíces (0, 1, 2, 3)?"),
+              "Checksum de las 6 rejillas del Cap. 3 (Pakiṇṇaka): ¿cuáles son los números exactos de Vedanā, Hetu, Kicca, Dvāra, Ārammaṇa y Vatthu, y cómo suman los 89 cittas por raíces (0, 1, 2, 3)?"),
             T("5 vedanās · 6 hetus · 14 kiccas (em 10 lugares/ṭhāna) · 6 dvāras · 6 ārammaṇas · 6 vatthus. Por raízes nos 89 cittas: 18 ahetuka (0) + 2 ekahetuka (1) + 22 dvihetuka (2) + 47 tihetuka (3) = 89.",
               "5 vedanās · 6 hetus · 14 kiccas (at 10 stages/ṭhāna) · 6 dvāras · 6 ārammaṇas · 6 vatthus. By roots in 89 cittas: 18 ahetuka (0) + 2 ekahetuka (1) + 22 dvihetuka (2) + 47 tihetuka (3) = 89.",
               "5 vedanās · 6 hetus · 14 kiccas (en 10 etapas/ṭhāna) · 6 dvāras · 6 ārammaṇas · 6 vatthus. Por raíces en 89 cittas: 18 ahetuka (0) + 2 ekahetuka (1) + 22 dvihetuka (2) + 47 tihetuka (3) = 89."),
@@ -137,9 +134,9 @@ def build_cards() -> list[dict]:
         _card(
             "c4.chk_vithi_17", 4, "vithi", "structure", "checksum",
             ["c4.vithi_16_17_tadarammana"],
-            "17 = 3 Bhavaṅga + 5 Porta + 7 Javana + 2 Tadārammaṇa",
+            T(*(f"17 = 3 Bhavaṅga + 5 {door} + 7 Javana + 2 Tadārammaṇa" for door in ("Porta", "Door", "Puerta"))),
             CAT_CHK,
-            T("Checksum dos 17 momentos (cittakkhaṇas) do processo sensorial muito grande (atimahanta): como os 17 momentos somam exato e quantos sub-instantes (khaṇas) correspondem a 1 rūpa?",
+            T("Verificação dos 17 momentos (cittakkhaṇas) do processo sensorial muito grande (atimahanta): como os 17 momentos somam exato e quantos sub-instantes (khaṇas) correspondem a 1 rūpa?",
               "Checksum of the 17 moments (cittakkhaṇas) of a very great (atimahanta) five-door process: how do the 17 moments add up, and how many sub-instants (khaṇas) equal 1 rūpa?",
               "Checksum de los 17 momentos (cittakkhaṇas) del proceso sensorial muy grande (atimahanta): ¿cómo suman los 17 momentos y cuántos sub-instantes (khaṇas) equivalen a 1 rūpa?"),
             T("17 = 1 atīta-bhavaṅga + 1 bhavaṅga-calana + 1 bhavaṅgupaccheda + 1 pañcadvārāvajjana + 1 pañcaviññāṇa + 1 sampaṭicchana + 1 santīraṇa + 1 voṭṭhabbana + 7 javana + 2 tadārammaṇa. 17 × 3 = 51 sub-instantes (uppāda, ṭhiti, bhaṅga).",
@@ -152,7 +149,7 @@ def build_cards() -> list[dict]:
             ["c5.bhumi_apaya", "c5.bhumi_kamasugati", "c5.bhumi_rupa_arupa"],
             "31 = 11 + 16 + 4 · 19 Paṭisandhi",
             CAT_CHK,
-            T("Checksum do Cap. 5: como somam os 31 planos de existência, os 19 cittas de religação (paṭisandhi) e as 16 classes de kamma?",
+            T("Verificação do Cap. 5: como somam os 31 planos de existência, os 19 cittas de religação (paṭisandhi) e as 16 classes de kamma?",
               "Checksum of Ch. 5: how do the 31 planes of existence, the 19 rebirth-linking (paṭisandhi) cittas, and the 16 classes of kamma sum up?",
               "Checksum del Cap. 5: ¿cómo suman los 31 planos de existencia, los 19 cittas de reconexión (paṭisandhi) y las 16 clases de kamma?"),
             T("31 planos = 11 kāma (4 apāya + 1 humano + 6 devas) + 16 rūpa (3+3+3+7) + 4 arūpa. 19 paṭisandhi = 2 santīraṇa + 8 mahāvipāka + 5 rūpa-vipāka + 4 arūpa-vipāka. 16 kammas = 4 tétrades (função, prioridade, tempo, local).",
@@ -165,7 +162,7 @@ def build_cards() -> list[dict]:
             ["c6.rupa_samutthana_4"],
             "28 = 18 + 10 · 21 = 9 + 6 + 4 + 2",
             CAT_CHK,
-            T("Checksum do Cap. 6: decomponha os 28 Rūpas (concretos e não-concretos) e os 21 Kalāpas por origem (samuṭṭhāna).",
+            T("Verificação do Cap. 6: decomponha os 28 Rūpas (concretos e não-concretos) e os 21 Kalāpas por origem (samuṭṭhāna).",
               "Checksum of Ch. 6: decompose the 28 Rūpas (concrete and non-concrete) and the 21 Kalāpas by origin (samuṭṭhāna).",
               "Checksum del Cap. 6: descomponga los 28 Rūpas (concretos y no concretos) y los 21 Kalāpas por origen (samuṭṭhāna)."),
             T("28 rūpas = 18 nipphanna (4 mahābhūta + 5 pasāda + 4 gocara + 2 bhāva + 1 hadaya + 1 jīvita + 1 āhāra) + 10 anipphanna (1 pariccheda + 2 viññatti + 3 vikāra + 4 lakkhaṇa). 21 kalāpas = 9 kammaja + 6 cittaja + 4 utuja + 2 āhāraja.",
@@ -176,9 +173,9 @@ def build_cards() -> list[dict]:
         _card(
             "c7.chk_37_bodhipakkhiya", 7, "samuccaya", "structure", "checksum",
             ["c7.bodhipakkhiya_37"],
-            "37 = 4+4+4+5+5+7+8 · 14 Dhammas reais",
+            T(*(f"37 = 4+4+4+5+5+7+8 · 14 {name}" for name in ("Dhammas reais", "real Dhammas", "Dhammas reales"))),
             CAT_CHK,
-            T("Checksum dos 37 Bodhipakkhiya-dhammā: qual é a soma dos 7 grupos e a quantos dhammas últimos (paramattha) distintos eles se reduzem?",
+            T("Verificação dos 37 Bodhipakkhiya-dhammā: qual é a soma dos 7 grupos e a quantos dhammas últimos (paramattha) distintos eles se reduzem?",
               "Checksum of the 37 Bodhipakkhiya-dhammā: what is the sum of the 7 groups, and to how many distinct ultimate dhammas (paramattha) do they reduce?",
               "Checksum de los 37 Bodhipakkhiya-dhammā: ¿cuál es la suma de los 7 grupos y a cuántos dhammas últimos (paramattha) distintos se reducen?"),
             T("37 = 4 satipaṭṭhāna + 4 sammappadhāna + 4 iddhipāda + 5 indriya + 5 bala + 7 bojjhaṅga + 8 maggaṅga. Reduzem-se a 14 dhammas últimos (1 citta + 13 cetasikas), com vīriya aparecendo 9 vezes e sati 8 vezes.",
@@ -191,12 +188,12 @@ def build_cards() -> list[dict]:
             ["c8.struct_ps_architecture", "c8.pat_01", "c8.pat_24"],
             "24 Paccayas · 6 Modos (6+5+1+1+2+9)",
             CAT_CHK,
-            T("Checksum do Cap. 8: como se somam os 6 modos de relação do Paṭṭhāna (nāma/rūpa/paññatti) e a arquitetura 3-4-3-20 do Paṭiccasamuppāda?",
+            T("Verificação do Cap. 8: como se somam os 6 modos de relação do Paṭṭhāna (nāma/rūpa/paññatti) e a arquitetura 3-4-3-20 do Paṭiccasamuppāda?",
               "Checksum of Ch. 8: how do the 6 relational modes of the Paṭṭhāna (nāma/rūpa/paññatti) sum up, and what is the 3-4-3-20 architecture of Paṭiccasamuppāda?",
               "Checksum del Cap. 8: ¿cómo suman los 6 modos relacionales del Paṭṭhāna (nāma/rūpa/paññatti) y cuál es la arquitectura 3-4-3-20 del Paṭiccasamuppāda?"),
             T("6 modos: nāma→nāma (6), nāma→nāmarūpa (5), nāma→rūpa (1), rūpa→nāma (1), paññatti-nāmarūpa→nāma (2), nāmarūpa→nāmarūpa (9). Paṭiccasamuppāda: 12 elos · 3 períodos · 4 grupos (5+5+5+5 = 20 modos) · 3 junções (sandhi) · 3 rondas (vaṭṭa).",
               "6 modes: nāma→nāma (6), nāma→nāmarūpa (5), nāma→rūpa (1), rūpa→nāma (1), paññatti-nāmarūpa→nāma (2), nāmarūpa→nāmarūpa (9). Paṭiccasamuppāda: 12 links · 3 periods · 4 groups (5+5+5+5 = 20 modes) · 3 links (sandhi) · 3 rounds (vaṭṭa).",
-              "6 modos: nāma→nāma (6), nāma→nāmarūpa (5), nāma→rūpa (1), rūpa→nāma (1), paññatti-nāmarūpa→nāma (2), nāmarūpa→nāmarūpa (9). Paṭiccasamuppāda: 12 eslabones · 3 períodos · 4 grupos (5+5+5+5 = 20 modos) · 3 uniones (sandhi) · 3 rondas (vaṭṭa)."),
+              "6 modos: nāma→nāma (6), nāma→nāmarūpa (5), nāma→rūpa (1), rūpa→nāma (1), paññatti-nāmarūpa→nāma (2), nāmarūpa→nāmarūpa (9). Paṭiccasamuppāda: 12 eslabones · 3 períodos · 4 grupos (5+5+5+5 = 20 modos) · 3 uniones (sandhi) · 3 ruedas (vaṭṭa)."),
             {"as": "VIII.15", "cma": "VIII §15", "segId": 672},
         ),
         _card(
@@ -204,9 +201,9 @@ def build_cards() -> list[dict]:
             ["c9.samatha_40"],
             "40 = 10 + 10 + 10 + (4 + 1 + 1 + 4)",
             CAT_CHK,
-            T("Checksum dos 40 Kammaṭṭhānas de Samatha: decomponha a simetria dos 7 grupos e a soma em concentração de acesso (upacāra) vs. absorção (appanā).",
+            T("Verificação dos 40 Kammaṭṭhānas de Samatha: decomponha a simetria dos 7 grupos e a soma em samādhi de acesso (upacāra) vs. absorção (appanā).",
               "Checksum of the 40 Samatha Kammaṭṭhānas: decompose the symmetry of the 7 groups and the split between access concentration (upacāra) vs. absorption (appanā).",
-              "Checksum de los 40 Kammaṭṭhānas de Samatha: descomponga la simetría de los 7 grupos y el reparto entre concentración de acceso (upacāra) y absorción (appanā)."),
+              "Checksum de los 40 Kammaṭṭhānas de Samatha: descomponga la simetría de los 7 grupos y el reparto entre samādhi de acceso (upacāra) y absorción (appanā)."),
             T("40 = 10 kasiṇa + 10 asubha + 10 anussati (30) + espelho 4 appamaññā + 1 āhāre + 1 catudhātu + 4 āruppa (10). Por bhāvanā: 10 conduzem só a upacāra e 30 conduzem a appanā (jhāna).",
               "40 = 10 kasiṇa + 10 asubha + 10 anussati (30) + mirror 4 appamaññā + 1 āhāre + 1 catudhātu + 4 āruppa (10). By bhāvanā: 10 lead only to upacāra and 30 lead to appanā (jhāna).",
               "40 = 10 kasiṇa + 10 asubha + 10 anussati (30) + espejo 4 appamaññā + 1 āhāre + 1 catudhātu + 4 āruppa (10). Por bhāvanā: 10 conducen solo a upacāra y 30 a appanā (jhāna)."),
@@ -229,7 +226,7 @@ def build_cards() -> list[dict]:
         _card(
             "c1.math_ahetuka_mirror_jhana_sub", 1, "citta", "structure", "checksum",
             ["c1.citta_13", "c1.citta_20", "c1.citta_55", "c1.citta_70"],
-            "Espelho 7→8 · Subtração 5→4→3→2→2",
+            T("Espelho 7→8 · Subtração 5→4→3→2→2", "Mirror 7→8 · Subtraction 5→4→3→2→2", "Espejo 7→8 · Sustracción 5→4→3→2→2"),
             CAT_CHK,
             T("Estrutura matemática: (a) por que Ahetuka soma 7 + 8 + 3 = 18? (b) qual lei algébrica gera os 15 Rūpāvacara (3×5) e os 12 Arūpāvacara (3×4)?",
               "Mathematical structure: (a) why does Ahetuka sum 7 + 8 + 3 = 18? (b) what algebraic rule generates the 15 Rūpāvacara (3×5) and 12 Arūpāvacara (3×4)?",
@@ -257,10 +254,10 @@ def build_cards() -> list[dict]:
             ["c3.struct_vedana_5", "c3.kicca_04"],
             "121 = 62+55+2+1+1 · 14 = 10−1+5",
             CAT_CHK,
-            T("Estrutura matemática do Cap. 3: (a) qual é a soma exata das 5 sensações (Vedanā) nos 121 cittas? (b) como os 10 estágios (ṭhāna) geram exatamente 14 funções (kicca)?",
+            T("Estrutura matemática do Cap. 3: (a) qual é a soma exata das 5 vedanās nos 121 cittas? (b) como os 10 estágios (ṭhāna) geram exatamente 14 funções (kicca)?",
               "Mathematical structure of Ch. 3: (a) what is the exact sum of the 5 feelings (Vedanā) across 121 cittas? (b) how do the 10 stages (ṭhāna) yield exactly 14 functions (kicca)?",
-              "Estructura matemática del Cap. 3: (a) ¿cuál es la suma exacta de las 5 sensaciones (Vedanā) en 121 cittas? (b) ¿cómo producen 10 etapas (ṭhāna) exactamente 14 funciones (kicca)?"),
-            T("(a) 62 somanassa + 55 upekkhā + 2 domanassa + 1 sukha (tátil hábil) + 1 dukkha (tátil inábil) = 121. (b) 10 estágios têm 1 função cada, exceto o 4º (Pañcaviññāṇa) que se abre em 5 sentidos: 10 − 1 + 5 = 14 kiccas.",
+              "Estructura matemática del Cap. 3: (a) ¿cuál es la suma exacta de las 5 vedanās en 121 cittas? (b) ¿cómo producen 10 etapas (ṭhāna) exactamente 14 funciones (kicca)?"),
+            T("(a) 62 somanassa + 55 upekkhā + 2 domanassa + 1 sukha (tátil kusala) + 1 dukkha (tátil akusala) = 121. (b) 10 estágios têm 1 função cada, exceto o 4º (Pañcaviññāṇa) que se abre em 5 sentidos: 10 − 1 + 5 = 14 kiccas.",
               "(a) 62 somanassa + 55 upekkhā + 2 domanassa + 1 sukha (wholesome body) + 1 dukkha (unwholesome body) = 121. (b) 10 stages have 1 function each except the 4th (Pañcaviññāṇa), which expands into 5 senses: 10 − 1 + 5 = 14 kiccas.",
               "(a) 62 somanassa + 55 upekkhā + 2 domanassa + 1 sukha + 1 dukkha = 121. (b) 10 etapas tienen 1 función cada una excepto la 4.ª (Pañcaviññāṇa), que se abre en 5 sentidos: 10 − 1 + 5 = 14 kiccas."),
             {"as": "III.5", "cma": "III §3 & §8", "segId": 186},
@@ -298,8 +295,8 @@ def build_cards() -> list[dict]:
             {"as": "II.2", "cma": "II §2", "segId": 83},
             checklist=[
                 T("Phassa (Contato)", "Phassa (Contact)", "Phassa (Contacto)"),
-                T("Vedanā (Sensação)", "Vedanā (Feeling)", "Vedanā (Sensación)"),
-                T("Saññā (Percepção)", "Saññā (Perception)", "Saññā (Percepción)"),
+                T("Vedanā", "Vedanā (Feeling)", "Vedanā"),
+                T("Saññā", "Saññā (Perception)", "Saññā"),
                 T("Cetanā (Volição)", "Cetanā (Volition)", "Cetanā (Volición)"),
                 T("Ekaggatā (Unificação)", "Ekaggatā (One-pointedness)", "Ekaggatā (Unificación)"),
                 T("Jīvitindriya (Faculdade vital mental)", "Jīvitindriya (Mental life faculty)", "Jīvitindriya (Facultad vital mental)"),
@@ -332,9 +329,9 @@ def build_cards() -> list[dict]:
             ["c2.struct_akusala_14"],
             "Akusala-cetasika (14)",
             CAT_ENUM,
-            T("Produção: liste todos os 14 Cetasikas Inábeis (Akusala) agrupados em 4 + 3 + 4 + 2 + 1.",
+            T("Produção: liste todos os 14 Cetasikas Akusala agrupados em 4 + 3 + 4 + 2 + 1.",
               "Production: list all 14 Unwholesome Cetasikas (Akusala) grouped as 4 + 3 + 4 + 2 + 1.",
-              "Producción: enumere todos los 14 Cetasikas Inhábiles (Akusala) agrupados en 4 + 3 + 4 + 2 + 1."),
+              "Producción: enumere todos los 14 Cetasikas Akusala agrupados en 4 + 3 + 4 + 2 + 1."),
             T("Moha-4: Moha, Ahirika, Anottappa, Uddhacca | Lobha-3: Lobha, Diṭṭhi, Māna | Dosa-4: Dosa, Issā, Macchariya, Kukkucca | Par-2: Thīna, Middha | Isolado-1: Vicikicchā.",
               "Moha-4: Moha, Ahirika, Anottappa, Uddhacca | Lobha-3: Lobha, Diṭṭhi, Māna | Dosa-4: Dosa, Issā, Macchariya, Kukkucca | Pair-2: Thīna, Middha | Single-1: Vicikicchā.",
               "Moha-4: Moha, Ahirika, Anottappa, Uddhacca | Lobha-3: Lobha, Diṭṭhi, Māna | Dosa-4: Dosa, Issā, Macchariya, Kukkucca | Par-2: Thīna, Middha | Único-1: Vicikicchā."),
@@ -360,7 +357,7 @@ def build_cards() -> list[dict]:
               "7: Saddhā, Sati, Hiri, Ottappa, Alobha, Adosa, Tatramajjhattatā | 6 pares (12): Passaddhi, Lahutā, Mudutā, Kammaññatā, Pāguññatā, Ujukatā (kāya & citta) | 3 Virati: Sammāvācā, Sammākammanta, Sammā-ājīva | 2 Appamaññā: Karuṇā, Muditā | 1 Paññindriya."),
             {"as": "II.6", "cma": "II §5–7", "segId": 92},
             checklist=[
-                P("7 primeiros: Saddhā · Sati · Hiri · Ottappa · Alobha · Adosa · Tatramajjhattatā"),
+                T(*(f"{first}: Saddhā · Sati · Hiri · Ottappa · Alobha · Adosa · Tatramajjhattatā" for first in ("7 primeiros", "First 7", "7 primeros"))),
                 P("Par 1–2: Kāya/Citta-passaddhi · Kāya/Citta-lahutā"),
                 P("Par 3–4: Kāya/Citta-mudutā · Kāya/Citta-kammaññatā"),
                 P("Par 5–6: Kāya/Citta-pāguññatā · Kāya/Citta-ujukatā"),
@@ -430,11 +427,11 @@ def build_cards() -> list[dict]:
         _card(
             "c9.enum_upakkilesa_10", 9, "kammatthana", "structure", "enumeration",
             ["c9.vipassana_nanas_10"],
-            "Vipassanūpakkilesa (10)",
+            "Vipassanupakkilesa (10)",
             CAT_ENUM,
-            T("Produção: liste as 10 Corrupções do Insight (Vipassanūpakkilesa) que surgem no conhecimento de udayabbaya jovem.",
-              "Production: list the 10 Corruptions of Insight (Vipassanūpakkilesa) arising in tender udayabbaya knowledge.",
-              "Producción: enumere las 10 Corrupciones del Insight (Vipassanūpakkilesa) que surgen en el conocimiento tierno de udayabbaya."),
+            T("Produção: liste as 10 Corrupções da Visão Penetrante (Vipassanupakkilesa) que surgem no conhecimento de udayabbaya jovem.",
+              "Production: list the 10 Corruptions of Insight (Vipassanupakkilesa) arising in tender udayabbaya knowledge.",
+              "Producción: enumere las 10 Corrupciones de la Visión Penetrante (Vipassanupakkilesa) que surgen en el conocimiento tierno de udayabbaya."),
             T("1. Obhāsa (iluminação) · 2. Ñāṇa · 3. Pīti · 4. Passaddhi · 5. Sukha · 6. Adhimokkha · 7. Paggaha · 8. Upaṭṭhāna · 9. Upekkhā · 10. Nikanti (apego sutil).",
               "1. Obhāsa (illumination) · 2. Ñāṇa · 3. Pīti · 4. Passaddhi · 5. Sukha · 6. Adhimokkha · 7. Paggaha · 8. Upaṭṭhāna · 9. Upekkhā · 10. Nikanti (subtle attachment).",
               "1. Obhāsa (iluminación) · 2. Ñāṇa · 3. Pīti · 4. Passaddhi · 5. Sukha · 6. Adhimokkha · 7. Paggaha · 8. Upaṭṭhāna · 9. Upekkhā · 10. Nikanti (apego sutil)."),
@@ -454,7 +451,7 @@ def build_cards() -> list[dict]:
         _card(
             "c3.seq_kicca_14", 3, "pakinnaka", "house", "sequence",
             ["c3.kicca_01", "c3.kicca_02", "c3.kicca_03", "c3.kicca_09", "c3.kicca_12", "c3.kicca_14"],
-            "14 Kicca (Sequência Canônica)",
+            T("14 Kicca (Sequência Canônica)", "14 Kicca (Canonical Sequence)", "14 Kicca (Secuencia Canónica)"),
             CAT_SEQ,
             T("Ordene as etapas principais das 14 funções (Kicca) do ciclo mental, da religação (paṭisandhi) à morte (cuti).",
               "Order the core stages of the 14 functions (Kicca) of the mental cycle, from rebirth-linking (paṭisandhi) to death (cuti).",
@@ -525,7 +522,7 @@ def build_cards() -> list[dict]:
         _card(
             "c8.seq_nidana_12", 8, "paccaya", "structure", "sequence",
             ["c8.ps_01", "c8.ps_06", "c8.ps_12"],
-            "Dvādasa Nidānā (12 Elos)",
+            T("Dvādasa Nidānā (12 Elos)", "Dvādasa Nidānā (12 Links)", "Dvādasa Nidānā (12 Eslabones)"),
             CAT_SEQ,
             T("Ordene na sequência canônica os 12 elos da Originação Dependente (Paṭiccasamuppāda).",
               "Order the 12 links of Dependent Origination (Paṭiccasamuppāda) in canonical sequence.",
@@ -543,7 +540,7 @@ def build_cards() -> list[dict]:
         _card(
             "c9.seq_visuddhi_7", 9, "kammatthana", "structure", "sequence",
             ["c9.visuddhi_1_4", "c9.visuddhi_5_7"],
-            "Satta Visuddhi (7 Purificações)",
+            T("Satta Visuddhi (7 Purificações)", "Satta Visuddhi (7 Purifications)", "Satta Visuddhi (7 Purificaciones)"),
             CAT_SEQ,
             T("Ordene as 7 Purificações (Visuddhi) do caminho de Vipassanā da 1ª à 7ª.",
               "Order the 7 Purifications (Visuddhi) of the Vipassanā path from 1st to 7th.",
@@ -573,9 +570,9 @@ def build_cards() -> list[dict]:
             ["c2.cet_30", "c2.cet_31"],
             "Hiri vs. Ottappa",
             CAT_CONF,
-            T("Confundíveis: qual é a diferença exata (causa próxima e direção) entre Hiri (vergonha moral) e Ottappa (temor moral)?",
+            T("Confundíveis: qual é a diferença exata (causa próxima e direção) entre Hiri e Ottappa?",
               "Confusables: what is the exact difference (proximate cause and orientation) between Hiri (moral shame) and Ottappa (moral dread)?",
-              "Confundibles: ¿cuál es la diferencia exacta (causa próxima y orientación) entre Hiri (vergüenza moral) y Ottappa (temor moral)?"),
+              "Confundibles: ¿cuál es la diferencia exacta (causa próxima y orientación) entre Hiri y Ottappa?"),
             T("Hiri nasce do autorrespeito interno (repulsa intrínseca ao mal, como tocar sujeira). Ottappa nasce do respeito pelos outros e pelo temor às consequências (como tocar ferro em brasa). Juntos são os «guardiões do mundo» (lokapāla).",
               "Hiri arises from internal self-respect (intrinsic disgust at evil, like touching filth). Ottappa arises from regard for others and fear of consequences (like touching red-hot iron). Together they are the 'guardians of the world' (lokapāla).",
               "Hiri nace del autorrespeto interno (repulsión intrínseca al mal, como tocar inmundicia). Ottappa nace del respeto por los demás y el temor a las consecuencias (como tocar hierro candente). Juntos son los «guardianes del mundo» (lokapāla)."),
@@ -589,9 +586,9 @@ def build_cards() -> list[dict]:
             T("Confundíveis: qual é a distinção precisa entre Thīna (preguiça) e Middha (torpor), e em quais cittas eles podem surgir?",
               "Confusables: what is the precise distinction between Thīna (sloth) and Middha (torpor), and in which cittas can they arise?",
               "Confundibles: ¿cuál es la distinción precisa entre Thīna (pereza) y Middha (torpor), y en qué cittas pueden surgir?"),
-            T("Thīna é a morbidez/rigidez da consciência (citta); Middha é a morbidez/peso do corpo mental dos fatores (cetasika-kāya). Surgem sempre juntos e apenas nos 5 akusala-cittas instigados (sasaṅkhārika: 4 lobha + 1 dosa).",
+            T("Thīna é a morbidez/rigidez do citta; Middha é a morbidez/peso do corpo mental dos cetasikas (cetasika-kāya). Surgem sempre juntos e apenas nos 5 akusala-cittas instigados (sasaṅkhārika: 4 lobha + 1 dosa).",
               "Thīna is the dullness/stiffness of consciousness (citta); Middha is the dullness/heaviness of the mental body of factors (cetasika-kāya). They always arise together and only in the 5 prompted (sasaṅkhārika) akusala cittas (4 lobha + 1 dosa).",
-              "Thīna es la rigidez/letargo de la conciencia (citta); Middha es la pesadez del cuerpo mental de factores (cetasika-kāya). Surgen siempre juntos y solo en los 5 akusala-cittas instigados (sasaṅkhārika: 4 lobha + 1 dosa)."),
+              "Thīna es la rigidez/letargo del citta; Middha es la pesadez del cuerpo mental de cetasikas (cetasika-kāya). Surgen siempre juntos y solo en los 5 akusala-cittas instigados (sasaṅkhārika: 4 lobha + 1 dosa)."),
             {"as": "II.13", "cma": "II §14", "segId": 107},
         ),
         _card(
@@ -602,7 +599,7 @@ def build_cards() -> list[dict]:
             T("Confundíveis: nos 6 pares de sobhana-sādhāraṇa (Passaddhi, Lahutā, Mudutā, Kammaññatā, Pāguññatā, Ujukatā), a que se refere «Kāya» versus «Citta»?",
               "Confusables: in the 6 pairs of sobhana-sādhāraṇa (Passaddhi, Lahutā, Mudutā, Kammaññatā, Pāguññatā, Ujukatā), what does 'Kāya' refer to versus 'Citta'?",
               "Confundibles: en los 6 pares de sobhana-sādhāraṇa (Passaddhi, Lahutā, Mudutā, Kammaññatā, Pāguññatā, Ujukatā), ¿a qué se refiere «Kāya» frente a «Citta»?"),
-            T("«Kāya» aqui NÃO é o corpo físico (rūpa), mas o «corpo mental» (nāmakāya = os 3 agregados dos cetasikas: vedanā, saññā, saṅkhāra). «Citta» é a própria consciência (viññāṇakkhandha). Os 12 fatores surgem sempre juntos em todo citta belo.",
+            T("«Kāya» aqui NÃO é o corpo físico (rūpa), mas o «corpo mental» (nāmakāya = os 3 agregados dos cetasikas: vedanā, saññā, saṅkhāra). «Citta» é a própria consciência (viññāṇakkhandha). Os 12 cetasikas surgem sempre juntos em todo citta belo.",
               "'Kāya' here is NOT the physical body (rūpa), but the 'mental body' (nāmakāya = the 3 cetasika aggregates: vedanā, saññā, saṅkhāra). 'Citta' is consciousness itself (viññāṇakkhandha). All 12 arise together in every beautiful citta.",
               "«Kāya» aquí NO es el cuerpo físico (rūpa), sino el «cuerpo mental» (nāmakāya = los 3 agregados de cetasikas: vedanā, saññā, saṅkhāra). «Citta» es la conciencia misma (viññāṇakkhandha). Los 12 surgen juntos en todo citta bello."),
             {"as": "II.6", "cma": "II §5", "segId": 92},
@@ -615,9 +612,9 @@ def build_cards() -> list[dict]:
             T("Confundíveis: qual é a diferença operacional entre Vitakka e Vicāra (e em qual jhāna cada um desaparece)?",
               "Confusables: what is the operational difference between Vitakka and Vicāra (and in which jhāna does each drop away)?",
               "Confundibles: ¿cuál es la diferencia operacional entre Vitakka y Vicāra (y en qué jhāna desaparece cada uno)?"),
-            T("Vitakka dirige/lança a mente ao objeto (como o golpe inicial no sino); Vicāra examina e mantém a mente esfregando-se no objeto (como a reverberação do sino). No sistema de 5 jhānas, Vitakka cessa no 2º jhāna e Vicāra no 3º.",
+            T("Vitakka dirige/lança o citta ao objeto (como o golpe inicial no sino); Vicāra examina e mantém o citta esfregando-se no objeto (como a reverberação do sino). No sistema de 5 jhānas, Vitakka cessa no 2º jhāna e Vicāra no 3º.",
               "Vitakka directs/mounts the mind onto the object (like striking a bell); Vicāra sustains and rubs the mind against the object (like the bell's reverberation). In the 5-jhāna system, Vitakka drops in the 2nd jhāna and Vicāra in the 3rd.",
-              "Vitakka dirige/lanza la mente al objeto (como golpear una campana); Vicāra sostiene y examina el objeto (como la reverberación). En el sistema de 5 jhānas, Vitakka cesa en el 2.º jhāna y Vicāra en el 3.º."),
+              "Vitakka dirige/lanza el citta al objeto (como golpear una campana); Vicāra sostiene y examina el objeto (como la reverberación). En el sistema de 5 jhānas, Vitakka cesa en el 2.º jhāna y Vicāra en el 3.º."),
             {"as": "II.3", "cma": "II §3", "segId": 85},
         ),
         _card(
@@ -625,12 +622,12 @@ def build_cards() -> list[dict]:
             ["c2.cet_22", "c2.cet_23", "c2.cet_24"],
             "Issā vs. Macchariya vs. Kukkucca",
             CAT_CONF,
-            T("Confundíveis: diferencie os 3 fatores ocasionais da tétrade de Dosa (Issā, Macchariya, Kukkucca) quanto ao objeto de aversão e sua regra de co-ocorrência.",
+            T("Confundíveis: diferencie os 3 cetasikas ocasionais da tétrade de Dosa (Issā, Macchariya, Kukkucca) quanto ao objeto de aversão e sua regra de co-ocorrência.",
               "Confusables: distinguish the 3 occasional factors of the Dosa tetrad (Issā, Macchariya, Kukkucca) by their object of aversion and their co-occurrence rule.",
-              "Confundibles: distinga los 3 factores ocasionales de la tétrada de Dosa (Issā, Macchariya, Kukkucca) según su objeto de aversión y su regla de co-ocurrencia."),
+              "Confundibles: distinga los 3 cetasikas ocasionales de la tétrada de Dosa (Issā, Macchariya, Kukkucca) según su objeto de aversión y su regla de coocurrencia."),
             T("Issā (inveja) detesta a prosperidade alheia; Macchariya (avareza) oculta/recusa partilhar a própria prosperidade; Kukkucca (remorso) lamenta o mal feito ou o bem omitido. Como têm objetos distintos, são mutuamente excludentes (no máx. 1 por citta).",
               "Issā (envy) resents others' prosperity; Macchariya (avarice) conceals/refuses to share one's own prosperity; Kukkucca (worry/remorse) broods over wrongs done or good omitted. Having distinct objects, they are mutually exclusive (at most 1 per citta).",
-              "Issā (envidia) resiente la prosperidad ajena; Macchariya (avaricia) oculta/rehúsa compartir la propia; Kukkucca (remordimiento) lamenta el mal hecho o el bien omitido. Al tener objetos distintos, son mutuamente excluyentes (máx. 1 por citta)."),
+              "Issā (envidia) siente resentimiento por la prosperidad ajena; Macchariya (avaricia) oculta/rehúsa compartir la propia; Kukkucca (remordimiento) lamenta el mal hecho o el bien omitido. Al tener objetos distintos, son mutuamente excluyentes (máx. 1 por citta)."),
             {"as": "II.13", "cma": "II §14", "segId": 106},
         ),
         _card(
@@ -641,9 +638,9 @@ def build_cards() -> list[dict]:
             T("Confundíveis: distinga Somanassa, Sukha (corporal) e Pīti quanto ao agregado (khandha), natureza e momento em que cessam nos jhānas.",
               "Confusables: distinguish Somanassa, bodily Sukha, and Pīti by aggregate (khandha), nature, and when they drop across the jhānas.",
               "Confundibles: distinga Somanassa, Sukha (corporal) y Pīti por agregado (khandha), naturaleza y momento en que cesan en los jhānas."),
-            T("Somanassa (alegria mental) e Sukha (prazer corporal, só na consciência tátil hábil resultante) pertencem a vedanā-kkhandha. Pīti (entusiasmo/interesse ativo pelo objeto) pertence a saṅkhāra-kkhandha. Nos 5 jhānas, Pīti cessa no 4º e Somanassa (sukha mental) no 5º.",
+            T("Somanassa (alegria mental) e Sukha (prazer corporal, só na consciência tátil kusala resultante) pertencem a vedanā-kkhandha. Pīti (entusiasmo/interesse ativo pelo objeto) pertence a saṅkhāra-kkhandha. Nos 5 jhānas, Pīti cessa no 4º e Somanassa (sukha mental) no 5º.",
               "Somanassa (mental joy) and Sukha (bodily pleasure, only in wholesome-resultant body-consciousness) belong to vedanā-kkhandha. Pīti (zest/active interest in the object) belongs to saṅkhāra-kkhandha. In the 5 jhānas, Pīti ceases in the 4th and Somanassa in the 5th.",
-              "Somanassa (alegría mental) y Sukha (placer corporal, solo en conciencia táctil resultante hábil) son vedanā-kkhandha. Pīti (entusiasmo por el objeto) es saṅkhāra-kkhandha. En los 5 jhānas, Pīti cesa en el 4.º y Somanassa en el 5.º."),
+              "Somanassa (alegría mental) y Sukha (placer corporal, solo en conciencia táctil resultante kusala) son vedanā-kkhandha. Pīti (entusiasmo por el objeto) es saṅkhāra-kkhandha. En los 5 jhānas, Pīti cesa en el 4.º y Somanassa en el 5.º."),
             {"as": "III.2", "cma": "III §2", "segId": 182},
         ),
         _card(
@@ -667,9 +664,9 @@ def build_cards() -> list[dict]:
             T("Confundíveis: contraste as funções, classes de citta (vipāka vs. kiriya) e quantidades de Sampaṭicchana, Santīraṇa e Voṭṭhabbana na porta sensorial.",
               "Confusables: contrast the functions, citta classes (vipāka vs. kiriya), and counts of Sampaṭicchana, Santīraṇa, and Voṭṭhabbana in a sense-door process.",
               "Confundibles: contraste las funciones, clases de citta (vipāka vs. kiriya) y cantidades de Sampaṭicchana, Santīraṇa y Voṭṭhabbana en la puerta sensorial."),
-            T("Sampaṭicchana (2 vipāka ahetuka) RECEBE o objeto; Santīraṇa (3 vipāka ahetuka) INVESTIGA o objeto; Voṭṭhabbana (1 kiriya ahetuka = Manodvārāvajjana) DETERMINA o objeto, decidindo a guinada para javana hábil ou inábil.",
+            T("Sampaṭicchana (2 vipāka ahetuka) RECEBE o objeto; Santīraṇa (3 vipāka ahetuka) INVESTIGA o objeto; Voṭṭhabbana (1 kiriya ahetuka = Manodvārāvajjana) DETERMINA o objeto, decidindo a guinada para javana kusala ou akusala.",
               "Sampaṭicchana (2 rootless vipāka) RECEIVES the object; Santīraṇa (3 rootless vipāka) INVESTIGATES the object; Voṭṭhabbana (1 rootless kiriya = Manodvārāvajjana) DETERMINES the object, setting the turn toward wholesome or unwholesome javana.",
-              "Sampaṭicchana (2 vipāka ahetuka) RECIBE el objeto; Santīraṇa (3 vipāka ahetuka) INVESTIGA el objeto; Voṭṭhabbana (1 kiriya ahetuka = Manodvārāvajjana) DETERMINA el objeto, abriendo paso al javana hábil o inhábil."),
+              "Sampaṭicchana (2 vipāka ahetuka) RECIBE el objeto; Santīraṇa (3 vipāka ahetuka) INVESTIGA el objeto; Voṭṭhabbana (1 kiriya ahetuka = Manodvārāvajjana) DETERMINA el objeto, abriendo paso al javana kusala o akusala."),
             {"as": "IV.6", "cma": "IV §8", "segId": 286},
         ),
         _card(
@@ -680,9 +677,9 @@ def build_cards() -> list[dict]:
             T("Confundíveis: qual é o paramattha-dhamma único por trás de Lobha, Rāga, Taṇhā, Kāmāsava e Kāmupādāna, e por que recebem nomes distintos no Cap. 7?",
               "Confusables: what single paramattha-dhamma underlies Lobha, Rāga, Taṇhā, Kāmāsava, and Kāmupādāna, and why do they bear distinct names in Ch. 7?",
               "Confundibles: ¿qué único paramattha-dhamma subyace a Lobha, Rāga, Taṇhā, Kāmāsava y Kāmupādāna, y por qué reciben nombres distintos en el Cap. 7?"),
-            T("Todos são o MESMO cetasika único: Lobha. Recebem nomes conforme o papel/intensidade: Lobha (raiz/cobiça geral), Rāga (paixão que tinge a mente), Taṇhā (sede/ânsia no Paṭiccasamuppāda), Kāmāsava (fluxo) e Kāmupādāna (apego agarrado aos prazeres).",
+            T("Todos são o MESMO cetasika único: Lobha. Recebem nomes conforme o papel/intensidade: Lobha (raiz/cobiça geral), Rāga (paixão que tinge a mente), Taṇhā (no Paṭiccasamuppāda), Kāmāsava (fluxo) e Kāmupādāna (upādāna agarrado aos prazeres).",
               "All are the SINGLE cetasika Lobha. They take different names by role/intensity: Lobha (root/general greed), Rāga (lust dyeing the mind), Taṇhā (craving/thirst in Paṭiccasamuppāda), Kāmāsava (taint), and Kāmupādāna (clinging to sense-pleasures).",
-              "Todos son el ÚNICO cetasika Lobha. Reciben distintos nombres según rol/intensidad: Lobha (raíz/codicia general), Rāga (pasión que tiñe la mente), Taṇhā (sed/ansia en Paṭiccasamuppāda), Kāmāsava (contaminación) y Kāmupādāna (aferramiento sensual)."),
+              "Todos son el ÚNICO cetasika Lobha. Reciben distintos nombres según rol/intensidad: Lobha (raíz/codicia general), Rāga (pasión que tiñe la mente), Taṇhā (en Paṭiccasamuppāda), Kāmāsava (kilesa) y Kāmupādāna (upādāna sensual)."),
             {"as": "VII.2", "cma": "VII §2–8", "segId": 581},
         ),
         _card(
@@ -721,7 +718,7 @@ def build_cards() -> list[dict]:
               "Confundibles: distinga los 3 signos meditativos (Nimitta) en Samatha respecto a estabilidad, defectos y relación con el jhāna."),
             T("Parikamma-nimitta: o objeto inicial bruto (ex.: disco físico de argila). Uggaha-nimitta: cópia mental exata vista com olhos fechados, ainda com imperfeições. Paṭibhāga-nimitta: sinal de contrapartida purificado, luminoso e conceitual (paññatti) que sustenta upacāra e appanā (jhāna).",
               "Parikamma-nimitta: the raw preliminary object (e.g., physical clay disk). Uggaha-nimitta: exact mental replica seen with eyes closed, still carrying flaws. Paṭibhāga-nimitta: purified, luminous conceptual counterpart sign (paññatti) supporting upacāra and appanā (jhāna).",
-              "Parikamma-nimitta: el objeto preliminar bruto (ej.: disco físico de arcilla). Uggaha-nimitta: réplica mental exacta vista con ojos cerrados, aún con imperfecciones. Paṭibhāga-nimitta: signo de contrapartida purificado, luminoso y conceptual (paññatti) que sostiene upacāra y appanā (jhāna)."),
+              "Parikamma-nimitta: el objeto preliminar bruto (ej.: disco físico de arcilla). Uggaha-nimitta: réplica mental exacta vista con ojos cerrados, aún con imperfecciones. Paṭibhāga-nimitta: signo de contraparte purificado, luminoso y conceptual (paññatti) que sostiene upacāra y appanā (jhāna)."),
             {"as": "IX.18", "cma": "IX §18", "segId": 737},
         ),
     ])
@@ -762,18 +759,18 @@ def build_cards() -> list[dict]:
             ["c5.kamma_kicca_4"],
             "10 Akusalakammapatha · 10 Puññakiriyavatthu",
             CAT_ENUM,
-            T("Como se decompõem matematicamente os 10 cursos de ação inábil (3 + 4 + 3 = 10) e as 10 bases de ação meritória (Puññakiriyavatthu)?",
+            T("Como se decompõem matematicamente os 10 cursos de ação akusala (3 + 4 + 3 = 10) e as 10 bases de ação meritória (Puññakiriyavatthu)?",
               "How do the 10 unwholesome courses of action decompose (3 + 4 + 3 = 10), and what are the 10 bases of meritorious action (Puññakiriyavatthu)?",
-              "¿Cómo se descomponen los 10 cursos de acción inhábil (3 + 4 + 3 = 10) y cuáles son las 10 bases de acción meritoria (Puññakiriyavatthu)?"),
+              "¿Cómo se descomponen los 10 cursos de acción akusala (3 + 4 + 3 = 10) y cuáles son las 10 bases de acción meritoria (Puññakiriyavatthu)?"),
             T("10 Akusala: 3 corporais (matar, roubar, má conduta sexual) + 4 verbais (mentira, calúnia, fala áspera, futilidade) + 3 mentais (cobiça, má vontade, visão errônea). 10 Méritos: dāna, sīla, bhāvanā, apacāyana, veyyāvacca, pattidāna, pattānumodanā, dhammassavana, dhammadesanā, diṭṭhijukamma.",
               "10 Unwholesome: 3 bodily (killing, stealing, sexual misconduct) + 4 verbal (lying, slander, harsh speech, idle chatter) + 3 mental (covetousness, ill will, wrong view). 10 Meritorious: dāna, sīla, bhāvanā, reverence, service, sharing merit, rejoicing in merit, hearing Dhamma, teaching Dhamma, straightening views.",
-              "10 Inhábiles: 3 corporales + 4 verbales + 3 mentales. 10 Meritorias: dāna, sīla, bhāvanā, reverencia, servicio, compartir mérito, regocijo, oír Dhamma, enseñar Dhamma, rectificar la visión."),
+              "10 Akusala: 3 corporales + 4 verbales + 3 mentales. 10 Meritorias: dāna, sīla, bhāvanā, reverencia, servicio, compartir mérito, regocijo, oír Dhamma, enseñar Dhamma, rectificar la visión."),
             {"as": "V.22", "cma": "V §22–24", "segId": 419},
             checklist=[
                 T("3 corporais + 4 verbais + 3 mentais = 10 Akusalakammapatha", "3 bodily + 4 verbal + 3 mental = 10 Akusalakammapatha", "3 corporales + 4 verbales + 3 mentales = 10 Akusalakammapatha"),
                 T("Dāna · Sīla · Bhāvanā (3 raízes do mérito)", "Dāna · Sīla · Bhāvanā (3 roots of merit)", "Dāna · Sīla · Bhāvanā (3 raíces del mérito)"),
                 T("Apacāyana · Veyyāvacca · Pattidāna · Pattānumodanā (4 sociais)", "Apacāyana · Veyyāvacca · Pattidāna · Pattānumodanā (4 social)", "Apacāyana · Veyyāvacca · Pattidāna · Pattānumodanā (4 sociales)"),
-                T("Dhammassavana · Dhammadesanā · Diṭṭhijukamma (3 de sabedoria)", "Dhammassavana · Dhammadesanā · Diṭṭhijukamma (3 wisdom)", "Dhammassavana · Dhammadesanā · Diṭṭhijukamma (3 de sabiduría)"),
+                T("Dhammassavana · Dhammadesanā · Diṭṭhijukamma (3 de paññā)", "Dhammassavana · Dhammadesanā · Diṭṭhijukamma (3 wisdom)", "Dhammassavana · Dhammadesanā · Diṭṭhijukamma (3 de paññā)"),
             ],
         ),
         # ── Ch. 6: Rūpavibhāga progression (5,6,7,8,12) & 21 Kalāpas formula ──
@@ -834,9 +831,9 @@ def build_cards() -> list[dict]:
             ["c9.samatha_40"],
             "6 Caritas · 40 = 10+11+3+1+11+4 (Jhānas)",
             CAT_CHK,
-            T("Quais são os 6 temperamentos (Carita) e como os 40 objetos de Samatha fecham a soma por nível de concentração alcançável (upacāra vs. jhānas)?",
+            T("Quais são os 6 temperamentos (Carita) e como os 40 objetos de Samatha fecham a soma por nível de samādhi alcançável (upacāra vs. jhānas)?",
               "What are the 6 temperaments (Carita), and how do the 40 Samatha subjects sum by attainable concentration level (upacāra vs. jhānas)?",
-              "¿Cuáles son los 6 temperamentos (Carita) y cómo suman los 40 objetos de Samatha según el nivel de concentración alcanzable?"),
+              "¿Cuáles son los 6 temperamentos (Carita) y cómo suman los 40 objetos de Samatha según el nivel de samādhi alcanzable?"),
             T("6 Caritas: Rāga, Dosa, Moha, Saddhā, Buddhi, Vitakka. Mapa dos 40 por jhāna: 10 só upacāra (8 anussati + āhāre + catudhātu) + 11 só 1º jhāna (10 asubha + kāyagatāsati) + 3 jhānas 1–4 (mettā, karuṇā, muditā) + 1 só 5º jhāna (upekkhā) + 11 todos os 5 jhānas (10 kasiṇa + ānāpānasati) + 4 arūpa = 40.",
               "6 Caritas: Rāga, Dosa, Moha, Saddhā, Buddhi, Vitakka. Map of 40 by jhāna: 10 upacāra-only + 11 1st-jhāna-only (10 asubha + kāyagatāsati) + 3 jhānas 1–4 (mettā, karuṇā, muditā) + 1 5th-jhāna-only (upekkhā) + 11 all 5 jhānas (10 kasiṇa + ānāpānasati) + 4 arūpa = 40.",
               "6 Caritas: Rāga, Dosa, Moha, Saddhā, Buddhi, Vitakka. Mapa de 40: 10 solo upacāra + 11 solo 1.er jhāna + 3 jhānas 1–4 + 1 solo 5.º jhāna + 11 los 5 jhānas + 4 arūpa = 40."),
@@ -1030,7 +1027,7 @@ def _rupa_math(idx: int) -> dict[str, str]:
         elif idx <= 9:
             sub = f"5 Pasāda (#{idx-4}/5)"
         elif idx <= 13:
-            sub = f"4 Gocara (#{idx-9}/4; 5º está nos 3 bhūtas)"
+            sub = f"4 Gocara (#{idx-9}/4"  # closed below with a note in each language
         elif idx <= 15:
             sub = f"2 Bhāva (#{idx-13}/2)"
         elif idx == 16:
@@ -1039,11 +1036,11 @@ def _rupa_math(idx: int) -> dict[str, str]:
             sub = "1 Jīvitindriya"
         else:
             sub = "1 Āhāra"
-        return T(
-            f"28 Rūpas = 18 Nipphanna (4+5+4+2+1+1+1) + 10 Anipphanna · {sub}.",
-            f"28 Rūpas = 18 Nipphanna (4+5+4+2+1+1+1) + 10 Anipphanna · {sub}.",
-            f"28 Rūpas = 18 Nipphanna (4+5+4+2+1+1+1) + 10 Anipphanna · {sub}.",
-        )
+        fifth = ("5º está nos 3 bhūtas", "the 5th is in the 3 bhūtas", "el 5.º está en los 3 bhūtas")
+        return T(*(
+            f"28 Rūpas = 18 Nipphanna (4+5+4+2+1+1+1) + 10 Anipphanna · {sub}{f'; {note})' if 10 <= idx <= 13 else ''}."
+            for note in fifth
+        ))
     if idx == 19:
         sub = "1 Pariccheda (1/1)"
     elif idx <= 21:

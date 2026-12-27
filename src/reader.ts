@@ -107,14 +107,19 @@ export function renderSegments(segments: Segment[], container: HTMLElement, opti
 
     const bookmarkBtn = document.createElement("button");
     bookmarkBtn.className = "bookmark-toggle";
+    bookmarkBtn.type = "button";
     bookmarkBtn.title = t("bookmarkParagraph", settings.uiLang);
+    bookmarkBtn.setAttribute("aria-label", bookmarkBtn.title);
     bookmarkBtn.style.cssText =
-      "border:none;background:none;cursor:pointer;color:var(--text-muted);float:right;font-size:.85em;";
-    bookmarkBtn.textContent = isBookmarked?.(seg.id) ? "★" : "☆";
+      "border:none;background:none;cursor:pointer;color:var(--text-muted);float:right;font-size:.85em;min-width:28px;min-height:24px;";
+    const showBookmarked = (active: boolean): void => {
+      bookmarkBtn.textContent = active ? "★" : "☆";
+      bookmarkBtn.setAttribute("aria-pressed", String(active));
+    };
+    showBookmarked(isBookmarked?.(seg.id) ?? false);
     bookmarkBtn.addEventListener("click", () => {
       if (!onBookmarkToggle) return;
-      const active = onBookmarkToggle(seg);
-      bookmarkBtn.textContent = active ? "★" : "☆";
+      showBookmarked(onBookmarkToggle(seg));
     });
     if (showPali) paliLine.appendChild(bookmarkBtn);
 
@@ -146,7 +151,8 @@ export function renderSegments(segments: Segment[], container: HTMLElement, opti
     div.querySelectorAll<HTMLElement>(".var-note").forEach((sup) => {
       sup.addEventListener("mouseenter", (evt) => {
         const idx = Number(sup.dataset.note);
-        const notes = lang === "es" && seg.notes_es ? seg.notes_es : (seg.notes ?? []);
+        const own = lang === "es" ? seg.notes_es : lang === "en" ? seg.notes_en : undefined;
+        const notes = own ?? seg.notes ?? [];
         const noteText = notes[idx];
         if (noteText) onNoteHover?.(evt as MouseEvent, noteText);
       });

@@ -1,4 +1,4 @@
-import { createLogger } from "./logger.js?v=9d252d06";
+import { createLogger } from "./logger.js?v=39e701e1";
 const log = createLogger("state");
 const SETTINGS_KEY = "atp.settings.v1";
 const HISTORY_KEY = "atp.history.v1";
@@ -52,11 +52,33 @@ function save(key, value) {
         log.warn(`falha ao salvar "${key}" no localStorage`, err);
     }
 }
-const storedSettings = load(SETTINGS_KEY, null);
-export const settings = {
-    ...DEFAULT_SETTINGS,
-    ...(storedSettings && typeof storedSettings === "object" ? storedSettings : {}),
-};
+export const MIN_FONT_SIZE = 12;
+export const MAX_FONT_SIZE = 28;
+const LANGS = ["pt", "en", "es"];
+const COMMENTARY_MODES = ["en", "en+pt", "en+es", "pt", "es"];
+function validSettings(stored) {
+    const result = { ...DEFAULT_SETTINGS };
+    if (!stored || typeof stored !== "object")
+        return result;
+    if (LANGS.includes(stored.translationLang))
+        result.translationLang = stored.translationLang;
+    if (LANGS.includes(stored.uiLang))
+        result.uiLang = stored.uiLang;
+    result.commentaryMode = result.translationLang === "es" ? "en+es" : "en+pt";
+    if (COMMENTARY_MODES.includes(stored.commentaryMode))
+        result.commentaryMode = stored.commentaryMode;
+    if (typeof stored.fontSize === "number" && Number.isFinite(stored.fontSize)) {
+        result.fontSize = Math.min(MAX_FONT_SIZE, Math.max(MIN_FONT_SIZE, stored.fontSize));
+    }
+    if (typeof stored.showPali === "boolean")
+        result.showPali = stored.showPali;
+    if (typeof stored.showTranslation === "boolean")
+        result.showTranslation = stored.showTranslation;
+    if (!result.showPali && !result.showTranslation)
+        result.showPali = true;
+    return result;
+}
+export const settings = validSettings(load(SETTINGS_KEY, null));
 export function updateSettings(patch) {
     Object.assign(settings, patch);
     save(SETTINGS_KEY, settings);
@@ -73,10 +95,12 @@ export function pushHistory(entry) {
 export function getBookmarks() {
     return load(BOOKMARKS_KEY, []);
 }
+function sameSegment(a, b) {
+    return a.workId === b.workId && a.partKey === b.partKey && a.chunk === b.chunk && a.segId === b.segId;
+}
 export function toggleBookmark(entry) {
     const list = getBookmarks();
-    const key = `${entry.workId}/${entry.partKey}/${entry.segId}`;
-    const idx = list.findIndex((e) => `${e.workId}/${e.partKey}/${e.segId}` === key);
+    const idx = list.findIndex((e) => sameSegment(e, entry));
     if (idx >= 0) {
         list.splice(idx, 1);
         save(BOOKMARKS_KEY, list);
@@ -86,7 +110,7 @@ export function toggleBookmark(entry) {
     save(BOOKMARKS_KEY, list);
     return true;
 }
-export function isBookmarked(workId, partKey, segId) {
-    return getBookmarks().some((e) => e.workId === workId && e.partKey === partKey && e.segId === segId);
+export function isBookmarked(workId, partKey, chunk, segId) {
+    return getBookmarks().some((e) => sameSegment(e, { workId, partKey, chunk, segId }));
 }
 //# sourceMappingURL=state.js.map

@@ -11,13 +11,17 @@
     "rebuild-search": "python3 scripts/build_search_index.py",
     "build:avatara-data": "python3 scripts/build_abhidhammavatara_dataset.py",
     "test:e2e": "vitest run --config vitest.e2e.config.ts",
-    "test:browser": "playwright test"
+    "test:browser": "playwright test",
+    "test:chromium": "vitest run --config vitest.browser.config.ts",
+    "test:python": "python3 -m coverage run -m pytest tests/scripts && python3 -m coverage report"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.63.0",
     "@types/node": "^26.4.0",
+    "@vitest/browser-playwright": "^4.1.11",
     "@vitest/coverage-v8": "^4.1.11",
+    "axe-core": "^4.14.1",
     "jsdom": "^29.1.1",
     "puppeteer": "^25.12.0",
     "typescript": "^5.6.0",

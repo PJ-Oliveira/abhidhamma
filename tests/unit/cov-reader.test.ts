@@ -253,11 +253,15 @@ describe('reader.ts renderSegments', () => {
       render([s1] as any, c, { onBookmarkToggle: toggle });
       const btn = c.querySelector<HTMLButtonElement>('.bookmark-toggle')!;
       expect(btn.textContent).toBe('☆');
+      expect(btn.getAttribute('aria-pressed')).toBe('false');
+      expect(btn.getAttribute('aria-label')).toBe(btn.title);
       btn.click();
       expect(toggle).toHaveBeenCalledWith(s1);
       expect(btn.textContent).toBe('★');
+      expect(btn.getAttribute('aria-pressed')).toBe('true');
       btn.click();
       expect(btn.textContent).toBe('☆');
+      expect(btn.getAttribute('aria-pressed')).toBe('false');
       expect(toggle).toHaveBeenCalledTimes(2);
     });
 

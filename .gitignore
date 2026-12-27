@@ -18,3 +18,9 @@ playwright-report/
 
 # Browser-side E2E coverage (scripts/e2e_coverage.mjs)
 coverage-e2e/
+
+# Reports of the test runners
+.vitest-reports/
+.coverage
+.coverage.*
+.pytest_cache/

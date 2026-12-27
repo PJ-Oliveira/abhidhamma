@@ -54,7 +54,7 @@ def build_cards():
                 "es": "¿Cómo se correlacionan los 3 signos (nimitta) y las 3 etapas de cultivo (bhāvanā)?",
             },
             "answer": {
-                "pt": "(1) Parikamma-nimitta (objeto preliminar físico) corresponde à Parikamma-bhāvanā (preparo); (2) Uggaha-nimitta (imagem mental eidética apreendida) surge ao fim do preparo; (3) Paṭibhāga-nimitta (sinal contraparte purificado, livre de defeitos conceituais) surge na Upacāra-bhāvanā (concentração de acesso) e conduz à Appanā-bhāvanā (absorção jhāna).",
+                "pt": "(1) Parikamma-nimitta (objeto preliminar físico) corresponde à Parikamma-bhāvanā (preparo); (2) Uggaha-nimitta (imagem mental eidética apreendida) surge ao fim do preparo; (3) Paṭibhāga-nimitta (sinal contraparte purificado, livre de defeitos conceituais) surge na Upacāra-bhāvanā (samādhi de acesso) e conduz à Appanā-bhāvanā (jhāna).",
                 "en": "(1) Parikamma-nimitta (preliminary object) corresponds to preliminary cultivation; (2) Uggaha-nimitta (learning sign/mental replica) arises upon steady focus; (3) Paṭibhāga-nimitta (purified counterpart sign) arises at access concentration (Upacāra) and matures into absorption (Appanā).",
                 "es": "(1) Parikamma-nimitta (preliminar) con Parikamma-bhāvanā; (2) Uggaha-nimitta (imagen mental aprendida); (3) Paṭibhāga-nimitta (contraparte purificada) en Upacāra conduciendo a Appanā.",
             },
@@ -102,9 +102,9 @@ def build_cards():
                 "es": "Defina las 3 Purificaciones superiores (5–7): Maggāmagga-ñāṇadassana, Paṭipadā-ñāṇadassana y Ñāṇadassana-visuddhi.",
             },
             "answer": {
-                "pt": "5. Maggāmagga-ñāṇadassana-visuddhi: discernir o verdadeiro caminho separando-o das 10 corrupções do insight (upakkilesa, ex.: luz/pīti); 6. Paṭipadā-ñāṇadassana-visuddhi: os 9 conhecimentos de vipassanā de Udayabbaya (ascensão e queda) até Saṅkhārupekkhā + Anuloma; 7. Ñāṇadassana-visuddhi: conhecimento direto dos 4 Caminhos Supramundanos (Magga-ñāṇa) tomando Nibbāna por objeto.",
+                "pt": "5. Maggāmagga-ñāṇadassana-visuddhi: discernir o verdadeiro caminho separando-o das 10 corrupções da visão penetrante (upakkilesa, ex.: luz/pīti); 6. Paṭipadā-ñāṇadassana-visuddhi: os 9 conhecimentos de vipassanā de Udayabbaya (ascensão e queda) até Saṅkhārupekkhā + Anuloma; 7. Ñāṇadassana-visuddhi: conhecimento direto dos 4 Caminhos Supramundanos (Magga-ñāṇa) tomando Nibbāna por objeto.",
                 "en": "5. Maggāmagga-ñāṇadassana: distinguishing the true path from the 10 corruptions of insight; 6. Paṭipadā-ñāṇadassana: the 9 insight-knowledges from Udayabbaya (rise & fall) through Equanimity + Conformity; 7. Ñāṇadassana-visuddhi: the 4 Supramundane Paths (Magga) taking Nibbāna as object.",
-                "es": "5. Maggāmagga-ñāṇadassana: distinguir el camino verdadero de las 10 corrupciones del insight; 6. Paṭipadā-ñāṇadassana: los 9 conocimientos de vipassanā hasta Anuloma; 7. Ñāṇadassana-visuddhi: los 4 Caminos Supramundanos.",
+                "es": "5. Maggāmagga-ñāṇadassana: distinguir el camino verdadero de las 10 corrupciones de la visión penetrante; 6. Paṭipadā-ñāṇadassana: los 9 conocimientos de vipassanā hasta Anuloma; 7. Ñāṇadassana-visuddhi: los 4 Caminos Supramundanos.",
             },
             "source": {"as": "IX.27–33", "cma": "IX §27–33", "segId": 775},
         },
@@ -115,7 +115,7 @@ def build_cards():
             "tier": "structure",
             "requires": ["c9.visuddhi_5_7"],
             "paliTerm": {"pt": "Os 10 Vipassanā-ñāṇas", "en": "The 10 Vipassanā-ñāṇas", "es": "Los 10 Vipassanā-ñāṇas"},
-            "categoryLabel": {"pt": "Vipassanā · Conhecimentos de Insight", "en": "Vipassanā · Insight Knowledges", "es": "Vipassanā · Conocimientos de Insight"},
+            "categoryLabel": {"pt": "Vipassanā · Conhecimentos de Visão Penetrante", "en": "Vipassanā · Insight Knowledges", "es": "Vipassanā · Conocimientos de Visión Penetrante"},
             "prompt": {
                 "pt": "Enumere em ordem canônica os 10 Vipassanā-ñāṇas (do discernimento das Três Características até Anuloma).",
                 "en": "List in canonical order the 10 Vipassanā-ñāṇas (from comprehension of Three Marks to Conformity).",
@@ -142,7 +142,7 @@ def build_cards():
                 "es": "¿Cómo determinan las 3 contemplaciones los 3 portales de emancipación (Vimokkha-mukha) y qué es Nirodha-samāpatti?",
             },
             "answer": {
-                "pt": "Anupassanā → Vimokkha: (1) Anicca → Animitta-vimokkha (sem sinal); (2) Dukkha → Appaṇihita-vimokkha (sem anseio); (3) Anattā → Suññata-vimokkha (vazio). Nirodha-samāpatti é a suspensão temporária de todos os cittas, cetasikas e matéria nascida da mente (cittaja-rūpa), acessível apenas a Anāgāmīs e Arahats que dominam as 8 absorções (samāpattis) e unem samatha-vipassanā até o 8º reino.",
+                "pt": "Anupassanā → Vimokkha: (1) Anicca → Animitta-vimokkha (sem sinal); (2) Dukkha → Appaṇihita-vimokkha (sem anseio); (3) Anattā → Suññata-vimokkha (vazio). Nirodha-samāpatti é a suspensão temporária de todos os cittas, cetasikas e matéria nascida do citta (cittaja-rūpa), acessível apenas a Anāgāmīs e Arahats que dominam as 8 absorções (samāpattis) e unem samatha-vipassanā até o 8º reino.",
                 "en": "Anicca → Signless (Animitta); Dukkha → Desireless (Appaṇihita); Anattā → Void (Suññata). Nirodha-samāpatti is the temporary suspension of all cittas, cetasikas, and mind-born matter, accessible solely to Non-Returners and Arahants who master all 8 jhānas.",
                 "es": "Anicca → Animitta; Dukkha → Appaṇihita; Anattā → Suññata. Nirodha-samāpatti es la suspensión temporal de citta, cetasikas y materia nacida de citta, accesible solo a Anāgāmīs y Arahats con las 8 absorciones.",
             },
@@ -166,9 +166,9 @@ def build_cards():
                 "es": "Integre todo el edificio del Abhidhammatthasaṅgaha: ¿cómo culminan la anatomía (Cap. 1–2, 6) y la dinámica condicional (Cap. 3–5, 8) en la realización de Nibbāna (Cap. 9)?",
             },
             "answer": {
-                "pt": "Através das 7 Visuddhis e 10 Vipassanā-ñāṇas, a sabedoria (paññindriya) disseca citta (89), cetasika (52) e rūpa (28, ciclo 17:1) e vê sua dependência condicional (Paṭiccasamuppāda + 24 Paccayas). No ápice de Saṅkhārupekkhā, um Manodvāra-vīthi de Appanā (Parikamma → Upacāra → Anuloma → Gotrabhū) abandona os objetos condicionados e dá lugar ao Magga-citta (1 cittakkhaṇa) e Phala-cittas (2–3 cittakkhaṇas), únicos processos que apreendem o Nibbāna asaṅkhata como ārammaṇa, erradicando os grilhões.",
+                "pt": "Através das 7 Visuddhis e 10 Vipassanā-ñāṇas, a paññindriya disseca citta (89), cetasika (52) e rūpa (28, ciclo 17:1) e vê sua dependência condicional (Paṭiccasamuppāda + 24 Paccayas). No ápice de Saṅkhārupekkhā, um Manodvāra-vīthi de Appanā (Parikamma → Upacāra → Anuloma → Gotrabhū) abandona os objetos condicionados e dá lugar ao Magga-citta (1 cittakkhaṇa) e Phala-cittas (2–3 cittakkhaṇas), únicos processos que apreendem o Nibbāna asaṅkhata como ārammaṇa, erradicando os grilhões.",
                 "en": "Through the 7 Purifications and 10 Insight Knowledges, wisdom dissects citta (89), cetasika (52), and rūpa (28, 17:1 ratio) and discerns conditionality (Paṭiccasamuppāda + 24 Paccayas). At the peak of equanimity, a mind-door Appanā-vīthi (Parikamma → Upacāra → Anuloma → Gotrabhū) relinquishes conditioned formations and triggers Magga-citta (1 moment) + Phala-cittas, the sole cognitive processes taking unconditioned Nibbāna as ārammaṇa.",
-                "es": "Mediante las 7 Purificaciones y 10 Vipassanā-ñāṇas, la sabiduría disecciona citta (89), cetasika (52), rūpa (28, 17:1) y la condicionalidad. En la cúspide, un Manodvāra-vīthi de Appanā produce el Magga-citta y Phala-cittas, únicos procesos que toman Nibbāna asaṅkhata como ārammaṇa.",
+                "es": "Mediante las 7 Purificaciones y 10 Vipassanā-ñāṇas, la paññā disecciona citta (89), cetasika (52), rūpa (28, 17:1) y la condicionalidad. En la cúspide, un Manodvāra-vīthi de Appanā produce el Magga-citta y Phala-cittas, únicos procesos que toman Nibbāna asaṅkhata como ārammaṇa.",
             },
             "source": {"as": "IX.32–44", "cma": "IX §32–44", "segId": 801},
         },

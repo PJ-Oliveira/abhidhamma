@@ -1,0 +1,31 @@
+# Coverage of the data pipeline: python3 -m coverage run -m pytest tests/scripts && python3 -m coverage report
+[run]
+branch = True
+source = scripts
+omit =
+    # Migrations that already ran once on data that no longer exists in that form. The result is what the data
+    # tests check; running one again is not supported.
+    scripts/apply_avatara_verse_fixes.py
+    scripts/apply_es_terms_policy.py
+    scripts/apply_manual_fixes.py
+    scripts/apply_onhold_terms_policy.py
+    scripts/apply_pt_audit_fixes.py
+    scripts/apply_pt_terms_policy.py
+    scripts/apply_terms_policy_tier1.py
+    scripts/clean_html.py
+    scripts/fix_*.py
+    scripts/reorder_manifest.py
+    scripts/update_translated_index.py
+    # Needs the Digital Pāli Dictionary database at a fixed place on the author's computer.
+    scripts/build_full_dictionary.py
+    scripts/en_pt_es_lexicon.py
+    # Replaced by integrate_books.py, by the data tests, or by data/tetris that is gone.
+    scripts/extract_pdf_text.py
+    scripts/audit_all.py
+    scripts/validate_tetris.py
+    scripts/build_full_nary_db.py
+
+[report]
+show_missing = True
+skip_covered = True
+fail_under = 100

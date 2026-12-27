@@ -141,15 +141,15 @@ describe("ES quality: gender and number of untranslated Pāli terms", () => {
 
   it("kilesa stays feminine and kusala/akusala stay invariable", () => {
     const sup = read("src/mnemonic-lab/chapters/mula-supplements.ts");
-    expect(sup).toContain("Revisar kilesas abandonadas y restantes es opcional");
+    expect(sup).toContain("Revisar las kilesas erradicadas y las restantes es opcional");
     const ch2 = read("src/mnemonic-lab/chapters/ch2-laws.ts");
-    expect(ch2).toContain("surgen en los 12 Cittas Akusala;");
+    expect(ch2).toContain("En los 12 Akusala surgen 14 comunes");
     expect(esLiterals(ch2).join("\n")).not.toMatch(/\bAkusalas\b/);
     const ch0 = read("src/mnemonic-lab/chapters/ch0-synthesis.ts");
     expect(ch0).toContain("20 kusala/akusala y 11 funcionales");
     expect(ch0).not.toContain("kusalas/akusalas");
     const g = read("src/mnemonic-lab/chapters/ch7-granular.ts");
-    expect(g).toContain("En las 10 Kilesas, Thīna entra sin Middha.");
+    expect(g).toContain("Entre las 10 Kilesas (10→10), Thīna entra por sí solo (sin Middha).");
     expect(g).toContain("10.ª y última Kilesa");
   });
 
@@ -175,7 +175,7 @@ describe("ES quality: calques, spelling and truncated text", () => {
     expect(nary).toContain("Álgebra del Octeto");
     expect(nary).toContain("por autorrespeto");
     const sup = read("src/mnemonic-lab/chapters/mula-supplements.ts");
-    expect(sup).toContain("corresponden a los 9 planos Brahmā.");
+    expect(sup).toContain("Subhakiṇhā) = 9.");
     expect(sup).not.toContain("mapean a los 9 planos");
     const laws = read("src/mnemonic-lab/chapters/ch2-laws.ts");
     expect(laws).toContain("nace en el submomento uppāda exacto de su Citta asociado.");

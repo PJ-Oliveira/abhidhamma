@@ -1,6 +1,11 @@
 {
   "id": "introduction-to-the-abhidhamma",
   "title": "Introduction to the Abhidhamma",
+  "languages": [
+    "en",
+    "pt",
+    "es"
+  ],
   "parts": {
     "texto": {
       "label": "Text",
@@ -8,6 +13,11 @@
         "texto__0.json"
       ],
       "toc": [
+        {
+          "id": 2,
+          "rend": "subhead",
+          "text": "Nina van Gorkom"
+        },
         {
           "id": 41,
           "rend": "chapter",
@@ -76,7 +86,7 @@
         {
           "id": 76,
           "rend": "chapter",
-          "text": "Chapter 14: The Eight Inseparable Rūpas"
+          "text": "Chapter 14: The Eight Inseparable Rūpas"
         },
         {
           "id": 78,
@@ -141,27 +151,27 @@
         {
           "id": 116,
           "rend": "chapter",
-          "text": "Chapter 27: The Dhammasaṅganı̄, the first Book of the Abhidhamma"
+          "text": "Chapter 27: The Dhammasaṅganī, the first Book of the Abhidhamma"
         },
         {
           "id": 118,
           "rend": "chapter",
-          "text": "Chapter 28: The Vibhaṅga, the Second Book of the Abhidhamma"
+          "text": "Chapter 28: The Vibhaṅga, the Second Book of the Abhidhamma"
         },
         {
           "id": 120,
           "rend": "chapter",
-          "text": "Chapter 29: The Dhātu-Kathā, the Third Book"
+          "text": "Chapter 29: The Dhātu-Kathā, the Third Book"
         },
         {
           "id": 122,
           "rend": "chapter",
-          "text": "Chapter 30: Puggalapa~ nn ~atti, the Fourth Book"
+          "text": "Chapter 30: Puggalapaññatti, the Fourth Book"
         },
         {
           "id": 124,
           "rend": "chapter",
-          "text": "Chapter 31: Kathāvatthu, the Fifth Book"
+          "text": "Chapter 31: Kathāvatthu, the Fifth Book"
         },
         {
           "id": 126,
@@ -171,7 +181,7 @@
         {
           "id": 128,
           "rend": "chapter",
-          "text": "Chapter 33: The Pat.t.hāna, the seventh book of the Abhidhamma"
+          "text": "Chapter 33: The Paṭṭhāna, the seventh book of the Abhidhamma"
         },
         {
           "id": 132,

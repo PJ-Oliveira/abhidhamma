@@ -1,5 +1,5 @@
-import { computeModeSummary, evaluateCodanaArena, evaluateEkavidhadiMatrix, evaluateGathaForge, evaluateLakkhanaUpama, selectGameQueue, } from "./game-engine.js?v=9d252d06";
-import { getAvataraStrings } from "./i18n.js?v=9d252d06";
+import { computeModeSummary, evaluateCodanaArena, evaluateEkavidhadiMatrix, evaluateGathaForge, evaluateLakkhanaUpama, selectGameQueue, } from "./game-engine.js?v=39e701e1";
+import { getAvataraStrings } from "./i18n.js?v=39e701e1";
 const MODES = [
     "gatha_forge",
     "ekavidhadi_matrix",
@@ -24,6 +24,7 @@ function esc(s) {
 function nl2brEsc(s) {
     return esc(s).replace(/\n/g, "<br/>");
 }
+const DATE_LOCALES = { pt: "pt-BR", en: "en", es: "es" };
 export class AvataraGameView {
     screen = "lobby";
     chapterFilter = null;
@@ -35,6 +36,7 @@ export class AvataraGameView {
     singleChoice = null;
     codanaFallacyChoice = null;
     codanaRefutationChoice = null;
+    optionOrders = new Map();
     lastEvaluation = null;
     sessionScore = 0;
     sessionCorrect = 0;
@@ -47,7 +49,20 @@ export class AvataraGameView {
         this.screen = "lobby";
         this.clearStepState();
     }
+    displayOrder(group, count) {
+        const known = this.optionOrders.get(group);
+        if (known)
+            return known;
+        const order = Array.from({ length: count }, (_, i) => i);
+        for (let i = count - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [order[i], order[j]] = [order[j], order[i]];
+        }
+        this.optionOrders.set(group, order);
+        return order;
+    }
     clearStepState() {
+        this.optionOrders.clear();
         this.gathaChosenTokens = [];
         this.gathaChosenTika = null;
         this.singleChoice = null;
@@ -131,7 +146,7 @@ export class AvataraGameView {
             .map((entry) => {
             const pct = entry.total > 0 ? Math.round((entry.correct / entry.total) * 100) : 0;
             const scope = entry.chapterFilter == null ? s.gameChapterFilterAll : `Pariccheda ${entry.chapterFilter}`;
-            const dateStr = new Date(entry.playedAt).toLocaleDateString();
+            const dateStr = new Date(entry.playedAt).toLocaleDateString(DATE_LOCALES[lang]);
             return `
           <tr>
             <td>${MODE_ICONS[entry.mode]} ${esc(s.gameModeNames[entry.mode])}</td>
@@ -290,8 +305,9 @@ export class AvataraGameView {
             return `<button type="button" class="av-token-pill${used ? " is-selected" : ""}" data-gatha-token="${esc(tok)}"${locked || used ? " disabled" : ""}>${esc(tok)}</button>`;
         })
             .join("");
-        const tikaBtns = ch.tikaOptions
-            .map((opt, idx) => {
+        const tikaBtns = this.displayOrder("tika", ch.tikaOptions.length)
+            .map((idx) => {
+            const opt = ch.tikaOptions[idx];
             const selected = this.gathaChosenTika === idx;
             const statusCls = locked
                 ? idx === ch.correctTikaIndex
@@ -327,8 +343,9 @@ export class AvataraGameView {
     renderMatrixBody(ch, lang) {
         const s = getAvataraStrings(lang);
         const locked = this.lastEvaluation !== null;
-        const opts = ch.options
-            .map((opt, idx) => {
+        const opts = this.displayOrder("single", ch.options.length)
+            .map((idx) => {
+            const opt = ch.options[idx];
             const selected = this.singleChoice === idx;
             const statusCls = locked
                 ? idx === ch.correctIndex
@@ -353,8 +370,9 @@ export class AvataraGameView {
     renderCodanaBody(ch, lang) {
         const s = getAvataraStrings(lang);
         const locked = this.lastEvaluation !== null;
-        const fallacyBtns = ch.fallacyDiagnosisOptions
-            .map((opt, idx) => {
+        const fallacyBtns = this.displayOrder("fallacy", ch.fallacyDiagnosisOptions.length)
+            .map((idx) => {
+            const opt = ch.fallacyDiagnosisOptions[idx];
             const selected = this.codanaFallacyChoice === idx;
             const statusCls = locked
                 ? idx === ch.correctFallacyIndex
@@ -368,8 +386,9 @@ export class AvataraGameView {
             return `<button type="button" class="av-choice-btn${statusCls}" data-codana-fallacy="${idx}"${locked ? " disabled" : ""}>${esc(opt[lang])}</button>`;
         })
             .join("");
-        const refutationBtns = ch.refutationOptions
-            .map((opt, idx) => {
+        const refutationBtns = this.displayOrder("refutation", ch.refutationOptions.length)
+            .map((idx) => {
+            const opt = ch.refutationOptions[idx];
             const selected = this.codanaRefutationChoice === idx;
             const statusCls = locked
                 ? idx === ch.correctRefutationIndex
@@ -403,8 +422,9 @@ export class AvataraGameView {
     }
     renderLakkhanaBody(ch, lang) {
         const locked = this.lastEvaluation !== null;
-        const opts = ch.options
-            .map((opt, idx) => {
+        const opts = this.displayOrder("single", ch.options.length)
+            .map((idx) => {
+            const opt = ch.options[idx];
             const selected = this.singleChoice === idx;
             const statusCls = locked
                 ? idx === ch.correctIndex

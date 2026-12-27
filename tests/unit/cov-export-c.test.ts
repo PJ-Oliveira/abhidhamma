@@ -11,6 +11,7 @@ const FILES: Record<string, Segment[]> = {
   'w1/b.json': [seg(4, 'bodytext', 'beta words', 'beta text', 'texto beta'), seg(5, 'chapter', 'Ch Gamma', 'Gamma', 'Gama'), seg(6, 'bodytext', 'gamma words', 'gamma text', 'texto gama')],
   'w1/c.json': [seg(1, 'bodytext', 'attha body', 'attha text', 'texto attha')],
   'cm/t.json': [seg(1, 'chapter', 'Comm title', 'Comm title EN', 'Título Com'), seg(2, 'bodytext', 'body of commentary', 'commentary text', 'texto com')],
+  'cm2/t.json': [seg(1, 'bodytext', 'english only', 'english only', 'texto')],
   'sym.x/s.json': [seg(1, 'bodytext', 'p', 'e', 'x')],
 };
 
@@ -24,7 +25,7 @@ const TOC_W1_MULA = [
 const MANIFEST: Manifest = {
   groups: {
     comentarios: [
-      { id: 'cm', title: 'Comm ES', languages: ['pt', 'es'], parts: { texto: { label: 'Texto', count: 1, files: ['t.json'], toc: [{ id: 1, rend: 'chapter', text: 'Comm title' }] } } },
+      { id: 'cm', title: 'Comm ES', author: 'A. Author', languages: ['pt', 'es'], parts: { texto: { label: 'Texto', count: 1, files: ['t.json'], toc: [{ id: 1, rend: 'chapter', text: 'Comm title' }] } } },
       { id: 'cm2', title: 'Comm PT', languages: ['pt'], parts: { texto: { label: 'Texto', count: 1, files: ['t.json'], toc: [] } } },
     ],
     abhidhamma: [
@@ -39,10 +40,12 @@ const MANIFEST: Manifest = {
         },
       },
       { id: 'sym.x', title: '***', parts: { mula: { label: 'M', count: 1, files: ['s.json'], toc: [] }, attha: { label: 'A', count: 1, files: ['s.json'], toc: [] } } },
-      { id: 'bad', title: 'Broken', parts: { mula: { label: 'M', count: 1, files: ['nope.json'], toc: [] } } },
     ],
   },
 };
+
+const BROKEN = { id: 'bad', title: 'Broken', parts: { mula: { label: 'M', count: 1, files: ['nope.json'], toc: [] } } };
+const WITH_BROKEN: Manifest = { groups: { ...MANIFEST.groups, abhidhamma: [...MANIFEST.groups.abhidhamma!, BROKEN] } };
 
 const GLOSSARY = { entries: [{ h: 'kusala', en: 'wholesome', pt: 'hábil', es: 'hábil' }, { h: 'zzz', en: 'never used', pt: 'nunca' }] };
 
@@ -75,11 +78,12 @@ interface Harness {
   waitIdle: () => Promise<void>;
 }
 
-async function setup(opts: { currentId?: string | null; fonts?: 'ok' | 'throw' | 'italic404' | 'reg404'; glossary?: boolean; entries?: any[]; uiLang?: 'pt' | 'en' | 'es'; commentaryMode?: any; popup?: boolean } = {}): Promise<Harness> {
+async function setup(opts: { currentId?: string | null; fonts?: 'ok' | 'throw' | 'italic404' | 'reg404'; glossary?: boolean; entries?: any[]; uiLang?: 'pt' | 'en' | 'es'; commentaryMode?: any; translationLang?: 'pt' | 'en' | 'es'; popup?: boolean; manifest?: Manifest } = {}): Promise<Harness> {
   document.body.innerHTML = '<div id="c"></div>';
   const { exp, settings } = await freshExport();
   settings.uiLang = opts.uiLang ?? 'en';
   if (opts.commentaryMode) settings.commentaryMode = opts.commentaryMode;
+  if (opts.translationLang) settings.translationLang = opts.translationLang;
   const container = document.getElementById('c')!;
   const h = {} as Harness;
   const status = () => (container.lastElementChild as HTMLElement).textContent ?? '';
@@ -134,7 +138,7 @@ async function setup(opts: { currentId?: string | null; fonts?: 'ok' | 'throw' |
   vi.spyOn(console, 'warn').mockImplementation(() => {});
   vi.spyOn(console, 'error').mockImplementation(() => {});
 
-  exp.initExportPanel(MANIFEST, container, () => (opts.currentId === undefined ? null : opts.currentId));
+  exp.initExportPanel(opts.manifest ?? MANIFEST, container, () => (opts.currentId === undefined ? null : opts.currentId));
   h.exp = exp;
   h.settings = settings;
   h.container = container;
@@ -180,19 +184,24 @@ describe('initExportPanel: structure and selectors', () => {
     const h = await setup();
     const kids = Array.from(h.container.children) as HTMLElement[];
     expect(kids.map((k) => k.tagName + (k.id ? '#' + k.id : ''))).toEqual([
-      'LABEL', 'SELECT#export-work', 'LABEL', 'DIV#export-parts', 'DIV#export-chapters', 'LABEL', 'SELECT#export-lang', 'BUTTON#export-btn-pdf', 'BUTTON#export-btn-epub', 'DIV',
+      'LABEL', 'SELECT#export-work', 'DIV#export-parts-title', 'DIV#export-parts', 'DIV#export-chapters', 'LABEL', 'SELECT#export-lang', 'BUTTON#export-btn-pdf', 'BUTTON#export-btn-epub', 'DIV',
     ]);
     expect(kids[0]!.textContent).toBe(t('exportWork', 'en'));
     expect(kids[2]!.textContent).toBe(t('exportPart', 'en'));
     expect(kids[5]!.textContent).toBe(t('exportLang', 'en'));
+    // every control has a name, and progress is announced
+    expect(h.container.querySelectorAll('select')).toHaveLength(4);
+    for (const s of h.container.querySelectorAll('select')) expect(s.labels, s.id).toHaveLength(1);
+    expect(h.$('export-parts').getAttribute('role')).toBe('group');
+    expect(h.$(h.$('export-parts').getAttribute('aria-labelledby')!).textContent).toBe(t('exportPart', 'en'));
+    expect(kids.at(-1)!.getAttribute('role')).toBe('status');
     const opts = Array.from(h.sel('export-work').options);
-    expect(opts.map((o) => o.value)).toEqual(['all_works', '────────────────────', 'w1', 'sym.x', 'bad', 'cm', 'cm2']);
+    expect(opts.map((o) => o.value)).toEqual(['all_works', '────────────────────', 'w1', 'sym.x', 'cm', 'cm2']);
     expect(opts[0]!.textContent).toBe('📚 ' + t('exportAllWorks', 'en'));
     expect(opts[1]!.disabled).toBe(true);
     expect(opts.slice(2).map((o) => o.textContent)).toEqual([
       `${t('groupTitle_abhidhamma', 'en')}: Work One`,
       `${t('groupTitle_abhidhamma', 'en')}: ***`,
-      `${t('groupTitle_abhidhamma', 'en')}: Broken`,
       `${t('groupTitle_comentarios', 'en')}: Comm ES`,
       `${t('groupTitle_comentarios', 'en')}: Comm PT`,
     ]);
@@ -215,14 +224,15 @@ describe('initExportPanel: structure and selectors', () => {
     expect(h.sel('export-work').options[0]!.textContent).toBe('📚 ' + t('exportAllWorks', 'pt'));
   });
 
-  it('language selector for the all-works / canonical case lists eight modes in order with localized labels, defaulting to the first', async () => {
+  it('language selector for the all-works / canonical case lists eight modes in order with localized labels, starting with Pāli and the reading language', async () => {
     const h = await setup();
     const l = h.sel('export-lang');
     expect(optionValues(l)).toEqual(['en', 'pali+en', 'pali+en+pt', 'pt', 'pali+pt', 'es', 'pali+es', 'pali+en+es']);
     expect(Array.from(l.options).map((o) => o.textContent)).toEqual([
       'English only', 'Pāli + English', 'Pāli + English + Portuguese', 'Portuguese only', 'Pāli + Portuguese', 'Spanish only', 'Pāli + Spanish', 'Pāli + English + Spanish',
     ]);
-    expect(l.value).toBe('en');
+    expect(l.value).toBe('pali+en');
+    expect((await setup({ translationLang: 'es' })).sel('export-lang').value).toBe('pali+es');
   });
 
   it('preselects the current work when the callback returns a known id, otherwise stays on all works', async () => {
@@ -601,7 +611,7 @@ describe('initExportPanel: export of a single work', () => {
     const html = new TextDecoder().decode(await blobBytes(h.blobs[0]!));
     const doc = new DOMParser().parseFromString(html, 'text/html');
     expect(Array.from(doc.querySelectorAll('p.glossary-entry')).map((p) => p.textContent)).toEqual(['kusala — hábil']);
-    expect(h.clicks[0]!.download).toBe('work_one_mla_texto_raiz.html');
+    expect(h.clicks[0]!.download).toBe('work_one_mula_texto_raiz.html');
     await h.waitIdle();
 
     pickWork(h, 'sym.x');
@@ -620,17 +630,27 @@ describe('initExportPanel: export of a single work', () => {
     await h.waitIdle();
     const html = new TextDecoder().decode(await blobBytes(h.blobs[0]!));
     expect(html).toContain('<span class="line pali" lang="en">Comm title</span>');
-    expect(html).toContain('<meta name="author" content="Nina van Gorkom"/>');
+    expect(html).toContain('<meta name="author" content="A. Author"/>');
   });
 
-  it('a failing chunk (HTTP error) aborts with the localized error and an error log naming the file', async () => {
-    const h = await setup({ currentId: 'bad' });
+  it.each(['bad', 'all_works'])('%s: when a text cannot be loaded nothing is saved and the message names it', async (work) => {
+    const h = await setup({ currentId: 'w1', manifest: WITH_BROKEN });
+    pickWork(h, work);
     h.epub.click();
-    await vi.waitFor(() => expect(h.status()).toBe(t('exportFailed', 'en')));
-    expect(console.error).toHaveBeenCalledWith('[export] export failed', expect.objectContaining({ message: 'HTTP 404 fetching nope.json' }));
+    const place = `Broken — ${h.exp.getPartDisplayTitle('mula', 'M', 'en')}`;
+    await vi.waitFor(() => expect(h.status()).toBe(`Could not load “${place}”. Nothing was exported; check your connection and try again.`), 5000);
+    expect(console.error).toHaveBeenCalledWith(expect.stringContaining('export failed'), expect.objectContaining({ message: `Could not load ${place}` }));
+    expect(h.fetchLog.filter((f) => f.url.endsWith('nope.json'))).toHaveLength(3);
     expect(h.blobs).toHaveLength(0);
     expect(h.pdf.disabled).toBe(false);
     expect(h.epub.disabled).toBe(false);
+  });
+
+  it('single work: another failure shows the general message', async () => {
+    const h = await setup({ currentId: 'w1' });
+    (URL.createObjectURL as any).mockImplementation(() => { throw new Error('blob failure'); });
+    h.epub.click();
+    await vi.waitFor(() => expect(h.status()).toBe(t('exportFailed', 'en')));
   });
 
   it('font loading problems in the EPUB path only warn and produce an EPUB without fonts', async () => {

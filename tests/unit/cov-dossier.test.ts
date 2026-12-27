@@ -59,7 +59,7 @@ describe('dossier.ts full-branch coverage', () => {
       expect(root.querySelector('#chrome-text')!.textContent).toBe('Todos os Estratos (55)');
       expect(root.querySelector('#chrome-html')!.innerHTML).toBe('Todos os Estratos (55)');
       expect(root.querySelector('#chrome-aria')!.getAttribute('aria-label')).toBe('Filtrar passagens e ajustar tipografia');
-      expect((root.querySelector('#chrome-title') as HTMLElement).title).toBe('Aumentar tamanho da fonte');
+      expect((root.querySelector('#chrome-title') as HTMLElement).title).toBe('Aumentar tamanho da fonte: A+');
       // empty keys: nothing overwritten
       expect(root.querySelector('#chrome-empty')!.textContent).toBe('keep-text');
       expect(root.querySelector('#chrome-html-empty')!.innerHTML).toBe('keep-html');

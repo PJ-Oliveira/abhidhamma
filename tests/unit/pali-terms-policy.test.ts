@@ -146,9 +146,9 @@ describe("Pāli terms policy, tier 1 (vedanā, saññā, sati, paññā, dukkha,
     expect(granular).toContain('"Poder 7 · Ottappa", "Power 7 · Moral Dread (Ottappa)", "Poder 7 · Ottappa"');
     expect(granular).toContain('"Agregado 2 · Vedanā (1 Cetasika)", "Aggregate 2 · Feeling (1 Cetasika)", "Agregado 2 · Vedanā (1 Cetasika)"');
     expect(granular).toContain('"Agregado 3 · Saññā (1 Cetasika)", "Aggregate 3 · Perception (1 Cetasika)", "Agregado 3 · Saññā (1 Cetasika)"');
-    expect(granular).toContain('"Upādāna 1 · Upādāna aos Prazeres Sensuais", "Clinging 1 · Clinging to Sense-Pleasures", "Upādāna 1 · Upādāna Sensual"');
+    expect(granular).toContain('"Upādāna 1 · Upādāna aos Prazeres Sensuais", "Clinging 1 · Clinging to Sense-Pleasures", "Upādāna 1 · Upādāna a los Placeres Sensuales"');
     expect(granular).toContain("das 5 faculdades de vedanā");
-    expect(granular).toContain("de 5 vedanās");
+    expect(granular).toContain("de las 5 facultades de vedanā");
 
     const paccaya = read("src/mnemonic-lab/chapters/ch8-paccaya.ts");
     expect(paccaya).toContain('pt: "Elo 7 · Vedanā (Presente · Roda de Vipāka)"');

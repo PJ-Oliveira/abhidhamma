@@ -1,6 +1,7 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { t } from '../../src/i18n.js';
 import { APP_OFFLINE_CACHE_NAME, VAULT_CACHE_NAME } from '../../src/abhidhamma-srs/offline-store.js';
+import { IN_BROWSER } from '../setup/environment.js';
 import { bootApp, disposeBoot, indexHtml, dossierHtml, json, chunk, $, $$, waitUntil, setWidth, openWorkByTree, COMM_CHUNK } from './cov-shell-helpers.js';
 
 let warn: ReturnType<typeof vi.spyOn>;
@@ -50,7 +51,8 @@ describe('app.ts init', () => {
     expect($('#content .welcome')).not.toBeNull();
   });
 
-  it('missing mandatory DOM element rejects init with a clear message', async () => {
+  // Listens to a rejection through Node's process.
+  it.skipIf(IN_BROWSER)('missing mandatory DOM element rejects init with a clear message', async () => {
     const saved = process.listeners('unhandledRejection');
     process.removeAllListeners('unhandledRejection');
     const got: any[] = [];
@@ -74,18 +76,18 @@ describe('app.ts init', () => {
   it.each([
     ['HTTP error', () => new Response('x', { status: 500 })],
     ['invalid JSON', () => new Response('<html>', { status: 200 })],
-  ])('manifest failure (%s) shows noResults and renders no tree', async (_n, resp) => {
+  ])('manifest failure (%s) says that loading failed and renders no tree', async (_n, resp) => {
     await bootApp({ router: (u) => (u.endsWith('data/manifest.json') ? (resp() as Response) : undefined), skipWait: true });
-    await waitUntil(() => expect($('#content').textContent).toBe(t('noResults', 'en')));
+    await waitUntil(() => expect($('#content').textContent).toBe(t('loadFailed', 'en')));
     expect(document.querySelector('#tree ul')).toBeNull();
     expect(logged(error)).toContain('manifest.json');
   });
 
   it('syncs a legacy uiLang to translationLang, persists it, sets html lang, --font-scale and the language select', async () => {
-    await bootApp({ storage: { 'atp.settings.v1': JSON.stringify({ translationLang: 'pt', uiLang: 'en', fontSize: 34 }) } });
+    await bootApp({ storage: { 'atp.settings.v1': JSON.stringify({ translationLang: 'pt', uiLang: 'en', fontSize: 28 }) } });
     expect(settingsStored()).toMatchObject({ translationLang: 'pt', uiLang: 'pt' });
     expect(document.documentElement.lang).toBe('pt');
-    expect(document.documentElement.style.getPropertyValue('--font-scale')).toBe('2');
+    expect(document.documentElement.style.getPropertyValue('--font-scale')).toBe(String(28 / 17));
     expect($<HTMLSelectElement>('#setting-lang').value).toBe('pt');
     expect($('#content .welcome-text').textContent).toBe(t('welcomeBody', 'pt'));
     expect($('#tree .group-title').textContent).toBe(t('groupTitle_abhidhamma', 'pt'));
@@ -212,11 +214,12 @@ describe('app.ts selectWork', () => {
     expect(document.querySelector('.seg-flash')).toBeNull();
   });
 
-  it('unknown work and unknown / null part only warn and leave the page untouched', async () => {
+  it('unknown work and unknown / null part say that the text was not found', async () => {
     const h = await bootApp({ hash: '#/tipitaka/nope/mula/0' });
     await vi.waitFor(() => expect(logged(warn)).toContain('obra desconhecida: nope'));
     expect($('#breadcrumb').textContent).toBe('');
     expect($('#chunk-indicator').textContent).toBe('');
+    expect($('#content').textContent).toBe(t('textNotFound', 'en'));
     expect(h.calls.filter((c) => c.includes('data/works/'))).toEqual([]);
 
     await bootApp({ hash: '#/tipitaka/dhammasangani/zzz/0' });
@@ -226,13 +229,14 @@ describe('app.ts selectWork', () => {
     warn.mockClear();
     await bootApp({ hash: '#/tipitaka/dhammasangani/ghost/0' });
     await vi.waitFor(() => expect(logged(warn)).toContain('parte desconhecida: dhammasangani/ghost'));
+    expect($('#content').textContent).toBe(t('textNotFound', 'en'));
   });
 
-  it('shows noResults and logs when the chunk cannot be loaded', async () => {
+  it('says so and logs when the chunk cannot be loaded', async () => {
     await bootApp({
       hash: '#/tipitaka/dhammasangani/mula/0',
       router: (u) => (u.includes('mula__0.json') ? new Response('x', { status: 500 }) : undefined),
-      waitFor: () => expect($('#content').textContent).toBe(t('noResults', 'en')),
+      waitFor: () => expect($('#content').textContent).toBe(t('loadFailed', 'en')),
     });
     expect($('#breadcrumb').textContent).toContain('Dhammasaṅgaṇī');
     expect(logged(error)).toContain('não foi possível carregar o fragmento');
@@ -474,7 +478,7 @@ describe('app.ts dossier', () => {
     expect(document.querySelector('.seg-flash')).toBeNull();
   });
 
-  it('hashchange from a text to a dossier loads the dossier; unknown dossier warns', async () => {
+  it('hashchange from a text to a dossier loads the dossier; an unknown one leaves nothing of it on screen', async () => {
     await bootApp({ hash: '#/tipitaka/dhammasangani/mula/0', waitFor: () => expect($$('#content .seg')).toHaveLength(2) });
     history.replaceState(null, '', '#/dossier/sukkhavipassaka?p=1');
     window.dispatchEvent(new HashChangeEvent('hashchange'));
@@ -483,7 +487,10 @@ describe('app.ts dossier', () => {
     history.replaceState(null, '', '#/dossier/does-not-exist');
     window.dispatchEvent(new HashChangeEvent('hashchange'));
     await vi.waitFor(() => expect(logged(warn)).toContain('dossiê desconhecido: does-not-exist'));
-    expect($('#breadcrumb').textContent).toContain('Sukkhavipassaka');
+    expect($('#content').textContent).toBe(t('textNotFound', 'en'));
+    expect($('#breadcrumb').textContent).toBe('');
+    expect($('#chapter-nav').hidden).toBe(true);
+    expect($('#content').classList.contains('dossier-content-mode')).toBe(false);
   });
 
   it('selecting a work after a dossier restores reader chrome and clears dossier state', async () => {
@@ -496,13 +503,29 @@ describe('app.ts dossier', () => {
     await waitUntil(() => expect(location.hash).toBe('#/tipitaka/dhammasangani/mula/0'));
   });
 
-  it('dossier load failure shows noResults; no hash update', async () => {
+  it('dossier load failure says so; no hash update', async () => {
     await bootApp({ router: (u) => (u.includes('sukkhavipassaka.html') ? new Response('x', { status: 500 }) : undefined) });
     $('.dossier-leaf').click();
-    await waitUntil(() => expect($('#content').textContent).toBe(t('noResults', 'en')));
+    await waitUntil(() => expect($('#content').textContent).toBe(t('loadFailed', 'en')));
     expect(logged(error)).toContain('não foi possível carregar o dossiê');
     expect(location.hash).not.toBe('#/dossier/sukkhavipassaka');
     expect($('#chapter-nav').hidden).toBe(true);
+  });
+
+  it.each([
+    ['dossier', 'sukkhavipassaka.html', '#/dossier/sukkhavipassaka', '#/dossier/sukkhavipassaka?p=2', '.dossier-root'],
+    ['text', 'mula__0.json', '#/tipitaka/dhammasangani/mula/0', '#/tipitaka/dhammasangani/mula/0?seg=1', '.seg'],
+  ])('a link to a %s that could not be loaded tries again; once loaded, it is not loaded twice', async (_n, file, hash, again, ready) => {
+    let failures = 1;
+    let requests = 0;
+    await bootApp({ hash, skipWait: true, router: (u) => (u.includes(file) && (requests++, failures-- > 0) ? new Response('x', { status: 500 }) : undefined) });
+    await waitUntil(() => expect($('#content').textContent).toBe(t('loadFailed', 'en')));
+    location.hash = again;
+    await waitUntil(() => expect(document.querySelector(`#content ${ready}`)).not.toBeNull());
+    const loaded = requests;
+    location.hash = `${hash}?`;
+    await new Promise((r) => setTimeout(r, 30));
+    expect(requests).toBe(loaded);
   });
 
   it('an outdated dossier load (superseded by a work) neither renders nor errors', async () => {
@@ -663,9 +686,9 @@ describe('app.ts commentary modes and settings labels', () => {
     expect(labels()[1]).toBe(t('settingShowES', 'es'));
   });
 
-  it('unknown stored mode renders like en+pt but marks no tab active', async () => {
+  it('an unknown stored mode is replaced by the default of the language', async () => {
     await open({ translationLang: 'pt', commentaryMode: 'bogus' });
-    expect(active()).toEqual([]);
+    expect(active()).toEqual(['en+pt']);
     expect(checks()).toEqual([true, true]);
     expect(seg2().querySelector('.translation-line')!.textContent).toBe('O Dhamma é real.');
   });
@@ -787,7 +810,8 @@ describe('app.ts chapter nav for regular works (segment -> chunk mapping)', () =
   });
 
   it('without count every chapter maps to chunk 0', async () => {
-    await bootApp({ hash: '#/tipitaka/countwork/attha/1', waitFor: () => expect($('#chunk-indicator').textContent).toBe('2 / 2') });
+    await bootApp({ hash: '#/tipitaka/countwork/attha/1', waitFor: () => expect($$('#content .seg').length).toBeGreaterThan(0) });
+    expect($('#chunk-indicator').textContent).toBe('2 / 2');
     await clickChapter(0);
     await waitUntil(() => expect($('#chunk-indicator').textContent).toBe('1 / 2'));
   });

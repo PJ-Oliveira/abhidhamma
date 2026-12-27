@@ -186,16 +186,11 @@ describe("Full Corpus Encoding, Diacritic & Font Glyph Integrity", () => {
     expect(violations).toEqual([]);
   }, 30_000);
 
-  it("has zero orphan or missing search index shards relative to data/search/manifest.json", () => {
+  it("the search index lists exactly the files that are on disk", () => {
     const searchDir = path.join(ROOT, "data/search");
-    const manifest = JSON.parse(fs.readFileSync(path.join(searchDir, "manifest.json"), "utf8"));
-    const expected = new Set<string>(Object.values(manifest.shards));
-    const onDisk = new Set<string>(
-      fs.readdirSync(searchDir).filter((f) => f.startsWith("shard_") && f.endsWith(".json"))
-    );
-    const orphans = [...onDisk].filter((f) => !expected.has(f));
-    const missing = [...expected].filter((f) => !onDisk.has(f));
-    expect(orphans).toEqual([]);
-    expect(missing).toEqual([]);
+    const index = JSON.parse(fs.readFileSync(path.join(searchDir, "index.json"), "utf8"));
+    const blocks = Array.from({ length: index.blocks }, (_, n) => `segments_${n}.json`);
+    const expected = ["index.json", ...Object.values<string>(index.shards), ...blocks];
+    expect(fs.readdirSync(searchDir).sort()).toEqual(expected.sort());
   });
 });

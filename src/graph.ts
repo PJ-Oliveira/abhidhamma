@@ -210,7 +210,7 @@ function drawGraph(
     vipaka: "#9b59b6",
     ahara: "#4a8c50",
   };
-  const DEFAULT_EDGE_COLOR = "rgba(100,80,60,0.5)";
+  const DEFAULT_EDGE_COLOR = "#64503c"; // hex, because the alpha is appended below
 
   // Draw edges
   const visibleEdges = data.edges.filter((e) => e.visible);

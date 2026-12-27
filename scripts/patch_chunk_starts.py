@@ -50,22 +50,29 @@ for group_works in manifest["groups"].values():
                 tid = entry["id"]
                 ttext = strip_text(entry.get("text", ""))
                 found_idx = None
-                # Pass 1: exact id + matching text from cursor onward
+                # Pass 1: exact id + same kind of heading from cursor onward (ids can repeat at a chapter boundary,
+                # and a heading may be longer in the text than in the contents)
                 for i in range(cursor, len(ordered_segs)):
-                    c_idx, sid, _rend, stext = ordered_segs[i]
-                    if sid == tid and (not ttext or stext == ttext or ttext in stext or stext in ttext):
+                    if ordered_segs[i][1] == tid and ordered_segs[i][2] == entry.get("rend"):
                         found_idx = i
                         break
-                # Pass 2: exact id from cursor onward
+                # Pass 2: exact id + matching text from cursor onward
+                if found_idx is None:
+                    for i in range(cursor, len(ordered_segs)):
+                        _c_idx, sid, _rend, stext = ordered_segs[i]
+                        if sid == tid and (not ttext or ttext in stext or stext in ttext):
+                            found_idx = i
+                            break
+                # Pass 3: exact id from cursor onward
                 if found_idx is None:
                     for i in range(cursor, len(ordered_segs)):
                         if ordered_segs[i][1] == tid:
                             found_idx = i
                             break
-                # Pass 3: exact id + matching text anywhere
+                # Pass 4: exact id + matching text anywhere
                 if found_idx is None:
                     for i, (_c_idx, sid, _rend, stext) in enumerate(ordered_segs):
-                        if sid == tid and (not ttext or stext == ttext or ttext in stext):
+                        if sid == tid and (not ttext or ttext in stext):
                             found_idx = i
                             break
                 if found_idx is not None:

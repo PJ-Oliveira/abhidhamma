@@ -132,6 +132,16 @@ export function tetradKeyForText(item: TetradItem, lang: AvataraLang, text: stri
   return hit ? tetradKey(hit.id, item.side) : undefined;
 }
 
+/** The same answer in another language, so a question on screen can follow a change of the interface language. */
+export function translateTetradChoice(item: TetradItem, text: string, from: AvataraLang, to: AvataraLang): string {
+  const own = tetradTile(item);
+  const tile =
+    own.edges[item.side].attribute[from] === text
+      ? own
+      : PARAMATTHA_TILES_170.find((t) => t.edges[item.side].attribute[from] === text);
+  return tile ? tile.edges[item.side].attribute[to] : text;
+}
+
 export function applyTetradOutcome(
   progress: VerseQuestProgress,
   item: TetradItem,

@@ -169,13 +169,12 @@ describe("Mnemonic Lab UI - cross-chapter synthesis (Mūla 0)", () => {
     expect((ui as any).synthesisTarget.id).toBe(sorted[(idx + 1) % sorted.length]);
   });
 
-  it("next with exactly one lowest-score item walks the score-sorted full list (lowest first, then by id)", () => {
+  it("next with exactly one item left to learn asks that item, then the others in order", () => {
     const { host, ui } = mountLab("pt", 1);
     click(host, '[data-nary-drill="synthesis"]');
     const cur = (ui as any).synthesisTarget.id as string;
     const ids = MULA_SYNTHESIS_ITEMS.map((i) => i.id).sort((a, b) => a.localeCompare(b));
     const first = ids[ids.length - 1] === cur ? ids[0]! : ids[ids.length - 1]!; // an item other than the current one
-    const order = [first, ...ids.filter((i) => i !== first)];
     const mastered: Record<string, number> = {};
     for (const it of MULA_SYNTHESIS_ITEMS) if (it.id !== first) mastered[it.id] = 1;
     (ui as any).progress = {
@@ -184,8 +183,9 @@ describe("Mnemonic Lab UI - cross-chapter synthesis (Mūla 0)", () => {
       totalAttempts: 0,
     };
     click(host, "#mnem-syn-next");
-    // lowest has a single element, so the whole sorted list is used and the successor of the current item is returned
-    expect((ui as any).synthesisTarget.id).toBe(order[(order.indexOf(cur) + 1) % order.length]);
+    expect((ui as any).synthesisTarget.id).toBe(first);
+    click(host, "#mnem-syn-next");
+    expect((ui as any).synthesisTarget.id).toBe(ids.find((i) => i !== first));
   });
 
   it("axis filter limits the pool; a stale target outside the axis is replaced on render", () => {

@@ -253,6 +253,13 @@ export function computeChapterStudySummary(
   };
 }
 
+/** Days in a row up to today; a streak whose last day is before yesterday is already broken. */
+export function currentStudyStreak(stats: AvataraProgressSnapshot["studyStats"], now: number = Date.now()): number {
+  const today = localDayString(now);
+  const yesterday = previousLocalDayString(now);
+  return stats.lastStudyDate === today || stats.lastStudyDate === yesterday ? stats.streakDays : 0;
+}
+
 export function computeGlobalStudySummary(
   dataset: AvataraDataset,
   progress: AvataraProgressSnapshot,
@@ -269,7 +276,7 @@ export function computeGlobalStudySummary(
     totalCards: dataset.cards.length,
     masteredCards,
     dueCards,
-    streakDays: progress.studyStats.streakDays,
+    streakDays: currentStudyStreak(progress.studyStats, now),
     totalReviews: progress.studyStats.totalReviews,
   };
 }

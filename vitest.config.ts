@@ -6,7 +6,7 @@ export default defineConfig({
     include: ['tests/**/*.test.ts'],
     coverage: {
       provider: 'v8',
-      include: ['src/**/*.ts'],
+      include: ['src/**/*.ts', 'service-worker.js', 'scripts/*.mjs'],
       exclude: ['src/types.ts', 'src/abhidhamma-srs/types.ts'],
       reporter: ['text', 'json-summary'],
     },

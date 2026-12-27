@@ -239,6 +239,8 @@ Total acumulado (etapa 1 + etapa 2 + etapa 3 + etapa 4 + etapa 5 + etapa 6),
 sem sobreposição: 1.129.071 ocorrências (60,11% do corpus).
 """
 import json
+import sys
+from pathlib import Path
 
 TOTAL_CORPUS_TOKENS = 1878244
 
@@ -15353,7 +15355,13 @@ data = {
     "entries": ENTRIES,
 }
 
-with open("data/dictionary/pali_core.json", "w", encoding="utf-8") as f:
-    json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
+# build_full_dictionary.py later extended this file to the whole vocabulary of the corpus. Writing these entries
+# over it would throw that away, so it takes an explicit --force.
+OUT = Path(__file__).resolve().parent.parent / "data/dictionary/pali_core.json"
+if OUT.exists() and "--force" not in sys.argv:
+    published = len(json.loads(OUT.read_text(encoding="utf-8"))["entries"])
+    if published > len(ENTRIES):
+        sys.exit(f"{OUT.name} has {published} entries and this script writes {len(ENTRIES)}. Nothing written; --force overwrites it.")
+OUT.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 print(f"wrote {len(ENTRIES)} headwords ({sum(len(e['senses']) for e in ENTRIES)} sentidos) to data/dictionary/pali_core.json")
 print(f"cobertura acumulada (etapa 1 + etapa 2 + etapa 3 + etapa 4 + etapa 5 + etapa 6 + etapa 7 parcial): {data['meta']['pct_covered']}% de {data['meta']['total_corpus_tokens']} tokens ({total_freq} ocorrências)")

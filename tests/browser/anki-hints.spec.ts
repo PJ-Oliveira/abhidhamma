@@ -53,10 +53,13 @@ for (const size of SIZES) {
         expect(await items.count()).toBeGreaterThanOrEqual(1);
 
         // The hint box fits the viewport horizontally and its items are not clipped.
-        const geometry = await box.boundingBox();
-        expect(geometry).not.toBeNull();
-        expect(geometry!.x).toBeGreaterThanOrEqual(0);
-        expect(geometry!.x + geometry!.width).toBeLessThanOrEqual(size.width + 0.5);
+        // The screen redraws while its data arrives, so a box is read again until it belongs to the element shown.
+        await expect(async () => {
+          const geometry = await box.boundingBox();
+          expect(geometry).not.toBeNull();
+          expect(geometry!.x).toBeGreaterThanOrEqual(0);
+          expect(geometry!.x + geometry!.width).toBeLessThanOrEqual(size.width + 0.5);
+        }).toPass();
         const clipped = await items.evaluateAll((els) =>
           els.map((e) => (e as HTMLElement).scrollWidth - (e as HTMLElement).clientWidth)
         );
@@ -72,9 +75,11 @@ for (const size of SIZES) {
         // Hints come before the reveal button, and remain visible after the translation is shown.
         const reveal = page.locator("[data-anki-reveal]");
         await expect(reveal).toBeVisible();
-        const hintsY = (await box.boundingBox())!.y;
-        const revealY = (await reveal.boundingBox())!.y;
-        expect(hintsY).toBeLessThan(revealY);
+        await expect(async () => {
+          const hintsY = (await box.boundingBox())!.y;
+          const revealY = (await reveal.boundingBox())!.y;
+          expect(hintsY).toBeLessThan(revealY);
+        }).toPass();
         expect(await reveal.evaluate((e) => (e as HTMLElement).offsetHeight)).toBeGreaterThanOrEqual(36);
 
         await reveal.click();

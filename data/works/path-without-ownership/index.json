@@ -1,6 +1,11 @@
 {
   "id": "path-without-ownership",
   "title": "Path Without Ownership",
+  "languages": [
+    "en",
+    "pt",
+    "es"
+  ],
   "parts": {
     "texto": {
       "label": "Text",
@@ -9,9 +14,19 @@
       ],
       "toc": [
         {
+          "id": 2,
+          "rend": "subhead",
+          "text": "Robert Kirkpatrick"
+        },
+        {
           "id": 6,
           "rend": "chapter",
           "text": "Introduction"
+        },
+        {
+          "id": 9,
+          "rend": "subhead",
+          "text": "Personal Reflection on Anatta"
         },
         {
           "id": 18,
@@ -24,9 +39,24 @@
           "text": "In Sri Lanka"
         },
         {
+          "id": 41,
+          "rend": "subhead",
+          "text": "With Venerable Devananda"
+        },
+        {
           "id": 59,
           "rend": "chapter",
           "text": "In Varanasi and Bodhgaya (2024)"
+        },
+        {
+          "id": 93,
+          "rend": "subhead",
+          "text": "Nibbana"
+        },
+        {
+          "id": 100,
+          "rend": "subhead",
+          "text": "Bodhgaya"
         },
         {
           "id": 120,
@@ -34,14 +64,34 @@
           "text": "In Bangkok (June and July, 2024)"
         },
         {
+          "id": 139,
+          "rend": "subhead",
+          "text": "Now: Nina’s travelogues"
+        },
+        {
+          "id": 145,
+          "rend": "subhead",
+          "text": "July 2024"
+        },
+        {
           "id": 161,
           "rend": "chapter",
           "text": "Cambodia (August 2024)"
         },
         {
+          "id": 186,
+          "rend": "subhead",
+          "text": "Saṃyutta Nikāya 45:177, Hindrances"
+        },
+        {
           "id": 202,
           "rend": "chapter",
           "text": "Nepal (2024)"
+        },
+        {
+          "id": 228,
+          "rend": "subhead",
+          "text": "Rural scene near Lumbini"
         },
         {
           "id": 267,
@@ -54,6 +104,11 @@
           "text": "Overcoming wrong views"
         },
         {
+          "id": 291,
+          "rend": "subhead",
+          "text": "Anatta"
+        },
+        {
           "id": 309,
           "rend": "chapter",
           "text": "Clinging to rules and rituals"
@@ -64,9 +119,29 @@
           "text": "Accumulations"
         },
         {
+          "id": 339,
+          "rend": "subhead",
+          "text": "Nikaya 135"
+        },
+        {
           "id": 349,
           "rend": "chapter",
           "text": "Bhavana in Daily life"
+        },
+        {
+          "id": 385,
+          "rend": "subhead",
+          "text": "Further:"
+        },
+        {
+          "id": 403,
+          "rend": "subhead",
+          "text": "Sutta"
+        },
+        {
+          "id": 424,
+          "rend": "subhead",
+          "text": "More on ‘Method’"
         },
         {
           "id": 429,
@@ -79,6 +154,11 @@
           "text": "Viññanam anidassanam"
         },
         {
+          "id": 448,
+          "rend": "subhead",
+          "text": "Dhammanando:"
+        },
+        {
           "id": 460,
           "rend": "chapter",
           "text": "Heart base"
@@ -89,6 +169,21 @@
           "text": "Abhidhamma"
         },
         {
+          "id": 485,
+          "rend": "subhead",
+          "text": "Doubts"
+        },
+        {
+          "id": 500,
+          "rend": "subhead",
+          "text": "Kathāvatthu"
+        },
+        {
+          "id": 506,
+          "rend": "subhead",
+          "text": "Historical Reverence"
+        },
+        {
           "id": 518,
           "rend": "chapter",
           "text": "Momentariness"
@@ -97,6 +192,11 @@
           "id": 550,
           "rend": "chapter",
           "text": "Anatta and Effort"
+        },
+        {
+          "id": 564,
+          "rend": "subhead",
+          "text": "Insight"
         },
         {
           "id": 583,
@@ -112,6 +212,11 @@
           "id": 629,
           "rend": "chapter",
           "text": "Final"
+        },
+        {
+          "id": 635,
+          "rend": "subhead",
+          "text": "Robert"
         }
       ],
       "count": 635,

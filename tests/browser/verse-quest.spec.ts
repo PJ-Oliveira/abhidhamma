@@ -117,7 +117,7 @@ test.describe("verse quest — playing", () => {
     await page.locator("[data-vq-giveup]").click();
     await expect(page.locator("[data-vq-feedback]")).toContainText("Not yet.");
     await expect(page.locator("[data-vq-feedback] .av-vq-verse")).toBeVisible();
-    await page.keyboard.press("Tab");
+    // The focused button is gone from the page: focus moves to "next" by itself.
     await expect(page.locator("[data-vq-next]")).toBeFocused();
     await page.keyboard.press("Enter");
     await expect(page.locator("[data-vq-step]")).toContainText("Question 2");

@@ -8,6 +8,7 @@ export interface Segment {
   es: string;
   notes?: string[];
   notes_es?: string[];
+  notes_en?: string[];
 }
 
 export interface TocEntry {
@@ -52,7 +53,7 @@ export interface Settings {
   fontSize: number;
   showPali: boolean;
   showTranslation: boolean;
-  commentaryMode?: CommentaryMode;
+  commentaryMode: CommentaryMode;
 }
 
 export interface HistoryEntry {
@@ -150,11 +151,19 @@ export interface SearchHit {
   snippet: string;
 }
 
-export interface SearchShard {
-  postings: Record<string, number[]>;
-  segments: SearchHit[];
-}
-
-export interface SearchManifest {
+/** data/search/index.json, written by scripts/build_search_index.py. */
+export interface SearchIndex {
+  version: number;
+  blockSize: number;
+  blocks: number;
+  /** [workId, partKey] by part number. */
+  parts: Array<[string, string]>;
+  /** First letter without diacritics → file with that letter's words. */
   shards: Record<string, string>;
 }
+
+/** Word → number of its first segment, then the distance from each segment to the next. */
+export type SearchPostings = Record<string, number[]>;
+
+/** [part number, chunk, segment id, snippet] */
+export type SearchRecord = [part: number, chunk: number, segId: number, snippet: string];

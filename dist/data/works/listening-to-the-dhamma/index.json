@@ -1,6 +1,11 @@
 {
   "id": "listening-to-the-dhamma",
   "title": "Listening to the Dhamma",
+  "languages": [
+    "en",
+    "pt",
+    "es"
+  ],
   "parts": {
     "texto": {
       "label": "Text",

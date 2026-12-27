@@ -1,7 +1,7 @@
-import { t } from "./i18n.js?v=9d252d06";
-import { settings } from "./state.js?v=9d252d06";
-import { DOSSIERS } from "./dossier.js?v=9d252d06";
-import { makeActivatable } from "./a11y.js?v=9d252d06";
+import { t } from "./i18n.js?v=39e701e1";
+import { settings } from "./state.js?v=39e701e1";
+import { DOSSIERS } from "./dossier.js?v=39e701e1";
+import { makeActivatable } from "./a11y.js?v=39e701e1";
 const GROUP_ORDER = ["abhidhamma", "outros", "visuddhimagga", "comentarios"];
 export function renderTree(manifest, container, onSelect, onSelectDossier) {
     container.innerHTML = "";
@@ -80,6 +80,11 @@ function buildCommentaryNodes(works, onSelect) {
     }
     return nodes;
 }
+function setOpen(label, list, open) {
+    list.style.display = open ? "block" : "none";
+    label.setAttribute("aria-expanded", String(open));
+    label.querySelector(".caret").classList.toggle("open", open);
+}
 function buildCollapsibleNode(title, children) {
     const li = document.createElement("li");
     const label = document.createElement("div");
@@ -93,13 +98,11 @@ function buildCollapsibleNode(title, children) {
     text.textContent = title;
     label.appendChild(text);
     const childUl = document.createElement("ul");
-    childUl.style.display = "none";
+    setOpen(label, childUl, false);
     for (const child of children)
         childUl.appendChild(child);
     label.addEventListener("click", () => {
-        const open = childUl.style.display !== "none";
-        childUl.style.display = open ? "none" : "block";
-        caret.classList.toggle("open", !open);
+        setOpen(label, childUl, childUl.style.display === "none");
     });
     li.appendChild(label);
     li.appendChild(childUl);
@@ -118,7 +121,7 @@ function buildWorkNode(work, onSelect) {
     text.textContent = work.title;
     label.appendChild(text);
     const partsUl = document.createElement("ul");
-    partsUl.style.display = "none";
+    setOpen(label, partsUl, false);
     const partKeys = Object.keys(work.parts);
     for (const partKey of partKeys) {
         const part = work.parts[partKey];
@@ -136,10 +139,9 @@ function buildWorkNode(work, onSelect) {
         partsUl.appendChild(partLi);
     }
     label.addEventListener("click", () => {
-        const open = partsUl.style.display !== "none";
-        partsUl.style.display = open ? "none" : "block";
-        caret.classList.toggle("open", !open);
-        if (!open && partKeys.length === 1 && partKeys[0]) {
+        const opening = partsUl.style.display === "none";
+        setOpen(label, partsUl, opening);
+        if (opening && partKeys.length === 1 && partKeys[0]) {
             onSelect(work.id, partKeys[0], 0, null);
         }
     });
@@ -157,10 +159,10 @@ export function markActiveLeaf(container, workId, partKey) {
     el.classList.add("leaf-active");
     let parent = el.closest("ul");
     while (parent && parent !== container) {
-        parent.style.display = "block";
         const parentLi = parent.closest("li");
-        const parentCaret = parentLi?.querySelector(".caret");
-        parentCaret?.classList.add("open");
+        const label = parentLi?.querySelector(":scope > .node-label");
+        if (label?.querySelector(".caret"))
+            setOpen(label, parent, true);
         parent = parentLi?.parentElement?.closest("ul") ?? null;
     }
 }

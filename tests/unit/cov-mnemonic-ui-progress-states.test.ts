@@ -9,6 +9,7 @@ import {
   type MnemonicProgressState,
 } from "../../src/mnemonic-lab/engine.js";
 import { MULA_SYNTHESIS_ITEMS } from "../../src/mnemonic-lab/chapters/ch0-synthesis.js";
+import { cittaProgressKey } from "../../src/mnemonic-lab/engine.js";
 import { mountLab, qa, q, click, chapter, settle } from "./cov-mnui-helpers.js";
 
 afterEach(async () => {
@@ -18,7 +19,7 @@ afterEach(async () => {
 
 function fullyMastered(level: 1 | 2 | 3 = 1): MnemonicProgressState {
   const bin: Record<string, number> = {};
-  for (const c of CANONICAL_CITTAS_121) bin[`citta:${c.id}`] = 1;
+  for (const c of CANONICAL_CITTAS_121) bin[cittaProgressKey(c.id, 121)] = 1;
   for (let ch = 2; ch <= 9; ch++) for (const it of getNaryItemsForChapter(ch as any)) bin[`nary:${it.id}`] = 1;
   for (const it of MULA_SYNTHESIS_ITEMS) bin[it.id] = 1;
   const per: Record<string, number> = {};

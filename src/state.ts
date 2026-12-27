@@ -56,11 +56,30 @@ function save<T>(key: string, value: T): void {
   }
 }
 
-const storedSettings = load<Partial<Settings> | null>(SETTINGS_KEY, null);
-export const settings: Settings = {
-  ...DEFAULT_SETTINGS,
-  ...(storedSettings && typeof storedSettings === "object" ? storedSettings : {}),
-};
+export const MIN_FONT_SIZE = 12;
+export const MAX_FONT_SIZE = 28;
+const LANGS: readonly unknown[] = ["pt", "en", "es"] satisfies TranslationLang[];
+const COMMENTARY_MODES: readonly unknown[] = ["en", "en+pt", "en+es", "pt", "es"] satisfies CommentaryMode[];
+
+/** Keeps each stored setting only if it still has a value the app understands. */
+function validSettings(stored: Partial<Settings> | null): Settings {
+  const result: Settings = { ...DEFAULT_SETTINGS };
+  if (!stored || typeof stored !== "object") return result;
+  if (LANGS.includes(stored.translationLang)) result.translationLang = stored.translationLang!;
+  if (LANGS.includes(stored.uiLang)) result.uiLang = stored.uiLang!;
+  result.commentaryMode = result.translationLang === "es" ? "en+es" : "en+pt";
+  if (COMMENTARY_MODES.includes(stored.commentaryMode)) result.commentaryMode = stored.commentaryMode!;
+  if (typeof stored.fontSize === "number" && Number.isFinite(stored.fontSize)) {
+    result.fontSize = Math.min(MAX_FONT_SIZE, Math.max(MIN_FONT_SIZE, stored.fontSize));
+  }
+  if (typeof stored.showPali === "boolean") result.showPali = stored.showPali;
+  if (typeof stored.showTranslation === "boolean") result.showTranslation = stored.showTranslation;
+  // With both off the reader would open on an empty page.
+  if (!result.showPali && !result.showTranslation) result.showPali = true;
+  return result;
+}
+
+export const settings: Settings = validSettings(load<Partial<Settings> | null>(SETTINGS_KEY, null));
 
 export function updateSettings(patch: Partial<Settings>): void {
   Object.assign(settings, patch);
@@ -84,10 +103,14 @@ export function getBookmarks(): BookmarkEntry[] {
   return load(BOOKMARKS_KEY, [] as BookmarkEntry[]);
 }
 
+// Segment ids start again in several works (Paṭṭhāna, Yamaka), so a bookmark also needs its chunk.
+function sameSegment(a: Omit<BookmarkEntry, "ts" | "snippet">, b: Omit<BookmarkEntry, "ts" | "snippet">): boolean {
+  return a.workId === b.workId && a.partKey === b.partKey && a.chunk === b.chunk && a.segId === b.segId;
+}
+
 export function toggleBookmark(entry: Omit<BookmarkEntry, "ts">): boolean {
   const list = getBookmarks();
-  const key = `${entry.workId}/${entry.partKey}/${entry.segId}`;
-  const idx = list.findIndex((e) => `${e.workId}/${e.partKey}/${e.segId}` === key);
+  const idx = list.findIndex((e) => sameSegment(e, entry));
   if (idx >= 0) {
     list.splice(idx, 1);
     save(BOOKMARKS_KEY, list);
@@ -98,6 +121,6 @@ export function toggleBookmark(entry: Omit<BookmarkEntry, "ts">): boolean {
   return true;
 }
 
-export function isBookmarked(workId: string, partKey: string, segId: number): boolean {
-  return getBookmarks().some((e) => e.workId === workId && e.partKey === partKey && e.segId === segId);
+export function isBookmarked(workId: string, partKey: string, chunk: number, segId: number): boolean {
+  return getBookmarks().some((e) => sameSegment(e, { workId, partKey, chunk, segId }));
 }

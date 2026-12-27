@@ -1,61 +1,17 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { initSearchPanel } from '../../src/search';
+import { searchIndexFiles, searchResponse } from './search-index-helper';
 
-const fakeManifest = {
-  shards: {
-    "c": "shard_c.json",
-    "m": "shard_m.json",
-    "ā": "shard_ā.json",
-    "ú": "shard_ú.json"
-  }
-};
-
-const fakeShardC = {
-  postings: {
-    "citta": [0, 1]
-  },
-  segments: [
-    { snippet: "Snippet about Citta 1", workId: "w1", partKey: "p1", chunkIndex: 0, segId: 10 },
-    { snippet: "Snippet about Citta 2", workId: "w1", partKey: "p1", chunkIndex: 0, segId: 20 }
-  ]
-};
-
-const fakeShardAMacron = {
-  postings: {
-    "ārammaṇa": [0]
-  },
-  segments: [
-    { snippet: "Ārammaṇapaccayo snippet", workId: "patthana", partKey: "mula", chunk: 0, segId: 5 }
-  ]
-};
-
-const fakeShardUAcute = {
-  postings: {
-    "última": [0]
-  },
-  segments: [
-    { snippet: "Realidade última snippet", workId: "dhammasangani", partKey: "mula", chunk: 0, segId: 8 }
-  ]
-};
+const files = searchIndexFiles([
+  { words: "citta", snippet: "Snippet about Citta 1", workId: "w1", partKey: "p1", segId: 10 },
+  { words: "citta", snippet: "Snippet about Citta 2", workId: "w1", partKey: "p1", segId: 20 },
+  { words: "ārammaṇa", snippet: "Ārammaṇapaccayo snippet", workId: "patthana", partKey: "mula", segId: 5 },
+  { words: "última", snippet: "Realidade última snippet", workId: "dhammasangani", partKey: "mula", segId: 8 }
+]);
 
 describe('Search Module', () => {
   beforeEach(() => {
-    vi.stubGlobal('fetch', vi.fn().mockImplementation((url: string) => {
-      const decoded = decodeURIComponent(url);
-      if (decoded.includes('manifest.json')) {
-        return Promise.resolve({ ok: true, json: () => Promise.resolve(fakeManifest) });
-      }
-      if (decoded.includes('shard_c.json')) {
-        return Promise.resolve({ ok: true, json: () => Promise.resolve(fakeShardC) });
-      }
-      if (decoded.includes('shard_ā.json')) {
-        return Promise.resolve({ ok: true, json: () => Promise.resolve(fakeShardAMacron) });
-      }
-      if (decoded.includes('shard_ú.json')) {
-        return Promise.resolve({ ok: true, json: () => Promise.resolve(fakeShardUAcute) });
-      }
-      return Promise.resolve({ ok: false, status: 404 });
-    }));
+    vi.stubGlobal('fetch', async (url: string) => searchResponse(url, files));
   });
 
   it('initSearchPanel should render search results', async () => {
@@ -115,10 +71,10 @@ describe('Search Module', () => {
     await new Promise(r => setTimeout(r, 350));
     expect(results.innerHTML).toContain('Realidade última snippet');
 
-    // Multi-word query intersecting across shards
+    // No segment has both words: those with one of them are listed
     input.value = "citta ārammaṇa";
     input.dispatchEvent(new Event('input'));
     await new Promise(r => setTimeout(r, 350));
-    expect(results.querySelectorAll('.side-item').length).toBeGreaterThan(0);
+    expect(results.querySelectorAll('.side-item').length).toBe(3);
   });
 });

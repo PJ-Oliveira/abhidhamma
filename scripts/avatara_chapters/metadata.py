@@ -13,9 +13,9 @@ MACRO_ACTS = [
             "es": "Acto I — Conciencia, Factores Mentales y Matrices Operativas (Caps. 1–9)",
         },
         "description": {
-            "pt": "Dos 89/121 cittas e 52 cetasikas aos métodos de 1 a 14 dobras (ekavidhādi), planos × indivíduos, objetos, vipāka, processo cognitivo e continuidade cármica.",
-            "en": "From 89/121 cittas and 52 cetasikas through 1-to-14-fold methods (ekavidhādi), planes × individuals, objects, vipāka, cognitive process, and karmic continuity.",
-            "es": "De los 89/121 cittas y 52 cetasikas a los métodos de 1 a 14 divisiones (ekavidhādi), planos × individuos, objetos, vipāka, proceso cognitivo y continuidad kármica.",
+            "pt": "Dos 89/121 cittas e 52 cetasikas aos métodos de 1 a 14 dobras (ekavidhādi), planos × indivíduos, objetos, vipāka, processo cognitivo e continuidade do kamma.",
+            "en": "From 89/121 cittas and 52 cetasikas through 1-to-14-fold methods (ekavidhādi), planes × individuals, objects, vipāka, cognitive process, and the continuity of kamma.",
+            "es": "De los 89/121 cittas y 52 cetasikas a los métodos de 1 a 14 divisiones (ekavidhādi), planos × individuos, objetos, vipāka, proceso cognitivo y continuidad del kamma.",
         },
     },
     {
@@ -32,7 +32,7 @@ MACRO_ACTS = [
         "description": {
             "pt": "As 28 qualidades materiais e kalāpas, a defesa dialética da realidade de Nibbāna, a taxonomia das paññattis e a refutação de um agente permanente (Kārakapaṭivedha).",
             "en": "The 28 material phenomena and kalāpas, dialectical defense of Nibbāna's reality, taxonomy of paññattis, and refutation of a permanent agent (Kārakapaṭivedha).",
-            "es": "Los 28 fenómenos materiales y kalāpas, defensa dialéctica de la realidad de Nibbāna, taxonomía de paññattis y refutación de un agente permanente (Kārakapaṭivedha).",
+            "es": "Las 28 realidades materiales y los kalāpas, defensa dialéctica de la realidad de Nibbāna, taxonomía de paññattis y refutación de un agente permanente (Kārakapaṭivedha).",
         },
     },
     {
@@ -225,7 +225,7 @@ CHAPTERS_META = [
         "verseRange": "vv. 779–788 + prosa",
         "mulaSegStart": 1800, "mulaSegEnd": 1832, "puranaSegStart": 543, "puranaSegEnd": 557, "abhinavaSegStart": 1850, "abhinavaSegEnd": 1878,
         "keyFeatures": [
-            {"pt": "Apenas fenômenos condicionam fenômenos — nenhum agente separado", "en": "Only phenomena condition phenomena — no separate agent", "es": "Solo fenómenos condicionan fenómenos — ningún agente separado"},
+            {"pt": "Apenas dhammas condicionam dhammas — nenhum agente separado", "en": "Only phenomena condition phenomena — no separate agent", "es": "Solo dhammas condicionan dhammas — ningún agente separado"},
             {"pt": "Sammuti-sacca vs. paramattha-sacca na Vikāsinī", "en": "Sammuti-sacca vs. paramattha-sacca in Vikāsinī", "es": "Sammuti-sacca vs. paramattha-sacca en Vikāsinī"},
         ],
     },
@@ -305,12 +305,12 @@ CHAPTERS_META = [
         "chapter": 20, "act": "act4_vipassana_patthana",
         "paliTitle": "20. Vīsatimo paricchedo", "paliSubhead": "Maggāmaggañāṇadassanavisuddhiniddeso",
         "title": {"pt": "Purificação do Caminho e do Não-Caminho", "en": "Purification of Path and Not-Path", "es": "Purificación del Camino y No-Camino"},
-        "focus": {"pt": "Sammasana-ñāṇa, 50 características de udayabbaya (25 surgimento + 25 cessação) e os 10 vipassanūpakkilesas.", "en": "Sammasana-ñāṇa, 50 characteristics of udayabbaya (25 rise + 25 fall), and the 10 corruptions of insight.", "es": "Sammasana-ñāṇa, 50 características de udayabbaya y las 10 corrupciones de la introspección."},
+        "focus": {"pt": "Sammasana-ñāṇa, 50 características de udayabbaya (25 surgimento + 25 cessação) e os 10 vipassanupakkilesas.", "en": "Sammasana-ñāṇa, 50 characteristics of udayabbaya (25 rise + 25 fall), and the 10 corruptions of insight.", "es": "Sammasana-ñāṇa, 50 características de udayabbaya y las 10 corrupciones de la introspección."},
         "verseRange": "vv. 1263–1297",
         "mulaSegStart": 2820, "mulaSegEnd": 2893, "puranaSegStart": 704, "puranaSegEnd": 716, "abhinavaSegStart": 2173, "abhinavaSegEnd": 2200,
         "keyFeatures": [
             {"pt": "50 aspectos de udayabbaya (5 khandhas × 5 origens × 2)", "en": "50 aspects of udayabbaya (5 khandhas × 5 causes × 2)", "es": "50 aspectos de udayabbaya (5 khandhas × 5 causas × 2)"},
-            {"pt": "10 vipassanūpakkilesas (obhāsa, ñāṇa, pīti, passaddhi…)", "en": "10 vipassanūpakkilesas (illumination, knowledge, rapture, calm…)", "es": "10 vipassanūpakkilesas (luminosidad, conocimiento, júbilo, calma…)"},
+            {"pt": "10 vipassanupakkilesas (obhāsa, ñāṇa, pīti, passaddhi…)", "en": "10 vipassanupakkilesas (illumination, knowledge, rapture, calm…)", "es": "10 vipassanupakkilesas (luminosidad, conocimiento, júbilo, calma…)"},
         ],
     },
     {

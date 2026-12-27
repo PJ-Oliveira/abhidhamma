@@ -1,8 +1,8 @@
-const CACHE_NAME = 'abhidhamma-cache-v35';
+const CACHE_NAME = 'abhidhamma-cache-v38';
 const VAULT_CACHE_NAME = 'abhidhamma-anki-vault-v1';
 const PROTECTED_CACHES = new Set([CACHE_NAME, VAULT_CACHE_NAME]);
 
-// App shell files to cache on install
+// App shell files to cache on install. src/offline-assets.ts holds the same list; a unit test compares them.
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -14,7 +14,7 @@ const CORE_ASSETS = [
   './img/icon-192.png',
   './img/icon-512.png',
   './data/manifest.json',
-  './data/search/manifest.json',
+  './data/search/index.json',
   './data/dictionary/pali_core.json',
   './data/dictionary/common_pali.json',
   './data/srs/abhidhamma_cards.json',
@@ -24,6 +24,7 @@ const CORE_ASSETS = [
   './data/srs/abhidhammavatara_words.json',
   './data/srs/abhidhammavatara_skeleton.json',
   './data/srs/abhidhammavatara_synonyms.json',
+  './data/srs/abhidhammavatara_hints.json',
   './data/dossiers/sukkhavipassaka.html',
   './js/app.js',
   './js/dictionary.js',
@@ -32,8 +33,11 @@ const CORE_ASSETS = [
   './js/graph.js',
   './js/i18n.js',
   './js/logger.js',
+  './js/offline-assets.js',
   './js/reader.js',
   './js/search.js',
+  './js/side-panel.js',
+  './js/donate-card.js',
   './js/selection.js',
   './js/srs.js',
   './js/a11y.js',
@@ -100,29 +104,13 @@ const CORE_ASSETS = [
 
 async function precacheAllData() {
   try {
-    await new Promise(resolve => setTimeout(resolve, 10000));
-
     const cache = await caches.open(CACHE_NAME);
     const res = await fetch('./data/manifest.json');
     if (!res.ok) return;
     const manifest = await res.json();
 
-    const urlsToCache = [];
-    if (manifest.groups) {
-      for (const group of Object.values(manifest.groups)) {
-        for (const work of group) {
-          if (work.parts) {
-            for (const part of Object.values(work.parts)) {
-              if (part.files) {
-                for (const file of part.files) {
-                  urlsToCache.push(`./data/works/${work.id}/${file}`);
-                }
-              }
-            }
-          }
-        }
-      }
-    }
+    const urlsToCache = Object.values(manifest.groups).flat().flatMap((work) =>
+      Object.values(work.parts).flatMap((part) => part.files.map((file) => `./data/works/${work.id}/${file}`)));
 
     const BATCH_SIZE = 3;
     for (let i = 0; i < urlsToCache.length; i += BATCH_SIZE) {
@@ -131,7 +119,7 @@ async function precacheAllData() {
         cache.match(url).then(existing => {
           if (existing) return;
           return fetch(url).then(r => {
-            if (r.ok) cache.put(url, r.clone());
+            if (r.ok) return cache.put(url, r);
           });
         }).catch(() => {})
       ));
@@ -148,8 +136,12 @@ self.addEventListener('install', (event) => {
       return cache.addAll(CORE_ASSETS).catch((err) => { console.error('[SW] Install cache failed:', err); });
     })
   );
-  // Run background precache without blocking install completion
-  void precacheAllData();
+});
+
+// The page asks for the corpus once it is idle. waitUntil keeps this worker alive for the download; started from
+// "install" without it, the browser could stop the worker half-way.
+self.addEventListener('message', (event) => {
+  if (event.data?.type === 'precache-corpus') event.waitUntil(precacheAllData());
 });
 
 self.addEventListener('activate', (event) => {
@@ -176,6 +168,13 @@ self.addEventListener('activate', (event) => {
   })());
 });
 
+/** Keeps a copy of a good answer. A full disk must not break the page, so a failure is ignored. */
+function store(event, response) {
+  if (!response.ok) return;
+  const copy = response.clone();
+  event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy)).catch(() => {}));
+}
+
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   if (!event.request.url.startsWith('http')) return;
@@ -190,53 +189,39 @@ self.addEventListener('fetch', (event) => {
     );
     return;
   }
-  const isLocalhost = url.hostname === 'localhost' || url.hostname === '127.0.0.1';
 
-  // Network-first on localhost or for app code/HTML/SRS deck so updates appear immediately
-  if (isLocalhost || url.pathname.endsWith('.js') || url.pathname.endsWith('.css') || url.pathname.endsWith('.html') || url.pathname.endsWith('abhidhamma_cards.json') || url.pathname === '/') {
+  // Network-first on localhost and for the page (also when the site is in a folder), its code and the SRS deck, so
+  // that updates appear immediately
+  const isLocalhost = url.hostname === 'localhost' || url.hostname === '127.0.0.1';
+  if (isLocalhost || /(?:\/|\.js|\.css|\.html|abhidhamma_cards\.json)$/.test(url.pathname)) {
     event.respondWith(
       fetch(event.request)
         .then((networkResponse) => {
-          if (networkResponse.ok) {
-            const responseClone = networkResponse.clone();
-            caches.open(CACHE_NAME).then((cache) => {
-              cache.put(event.request, responseClone);
-            });
-          }
+          store(event, networkResponse);
           return networkResponse;
         })
-        .catch(() => caches.match(event.request, { ignoreSearch: true }))
+        // Exact version first: ignoring "?v=" at once could pair a module with another release's.
+        .catch(async () => (await caches.match(event.request)) ?? caches.match(event.request, { ignoreSearch: true }))
     );
     return;
   }
 
-  event.respondWith(
-    caches.match(event.request).then((cachedResponse) => {
-      if (cachedResponse) {
-        fetch(event.request).then((networkResponse) => {
-          if (networkResponse.ok) {
-            caches.open(CACHE_NAME).then((cache) => {
-              cache.put(event.request, networkResponse);
-            });
-          }
-        }).catch(() => {});
-        return cachedResponse;
-      }
-
-      return fetch(event.request).then((networkResponse) => {
-        if (networkResponse.ok) {
-          const responseClone = networkResponse.clone();
-          caches.open(CACHE_NAME).then((cache) => {
-            cache.put(event.request, responseClone);
-          });
-        }
-        return networkResponse;
-      }).catch(() => {
-        if (event.request.headers.get('accept')?.includes('text/html')) {
-          return caches.match('./index.html', { ignoreSearch: true });
-        }
-      });
-    })
-  );
+  event.respondWith((async () => {
+    const cachedResponse = await caches.match(event.request);
+    const fresh = fetch(event.request).then((networkResponse) => {
+      store(event, networkResponse);
+      return networkResponse;
+    });
+    if (cachedResponse) {
+      event.waitUntil(fresh.catch(() => {}));
+      return cachedResponse;
+    }
+    try {
+      return await fresh;
+    } catch (err) {
+      const page = event.request.headers.get('accept')?.includes('text/html') && (await caches.match('./index.html', { ignoreSearch: true }));
+      if (page) return page;
+      throw err;
+    }
+  })());
 });
-

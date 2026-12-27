@@ -11,7 +11,10 @@ Steps:
 
 Usage:
   python3 scripts/integrate_books.py           # all books
-  python3 scripts/integrate_books.py buddhism  # single book by id prefix
+  python3 scripts/integrate_books.py buddhism  # single book by part of its id
+  python3 scripts/integrate_books.py --force   # also books that are already in the library
+
+A book that is already in the library is skipped: its text was translated and corrected after the extraction.
 
 Requirements (choose one):
   brew install poppler      # provides pdftotext (recommended)
@@ -25,8 +28,6 @@ PDF_DIR = BASE
 EXT_DIR = os.path.join(BASE, "scripts", "extracted")
 DAT_DIR = os.path.join(BASE, "data", "works")
 MAN     = os.path.join(BASE, "data", "manifest.json")
-
-os.makedirs(EXT_DIR, exist_ok=True)
 
 CHUNK_SIZE = 900  # same as main corpus
 
@@ -66,7 +67,7 @@ BOOKS = [
         "id":       "the-buddhist-teaching-on-physical-phenomena",
         "pdf":      "The-Buddhist-Teaching-on-Physical-Phenomena.pdf",
         "title":    "The Buddhist Teaching on Physical Phenomena",
-        "pt_title": "O Ensinamento Budista sobre os Fenômenos Físicos",
+        "pt_title": "O Ensinamento Budista sobre as Realidades Físicas",
         "author":   "Nina van Gorkom",
     },
     {
@@ -279,13 +280,8 @@ def extract_book(book: dict) -> list:
     raw = extract_raw(pdf_path)
 
     if not raw.strip():
-        print("EMPTY — check PDF extractor installation")
-        return [
-            {"id": 1, "rend": "book",    "paranum": None,
-             "pali": book["title"],  "pt": book["pt_title"], "en": "", "es": ""},
-            {"id": 2, "rend": "subhead", "paranum": None,
-             "pali": book["author"], "pt": book["author"],   "en": "", "es": ""},
-        ]
+        print("EMPTY — check the PDF and the extractor installation")
+        return []
 
     lines      = clean_lines(raw)
     paragraphs = lines_to_paragraphs(lines)
@@ -314,6 +310,7 @@ def extract_book(book: dict) -> list:
                          "pali": para, "pt": "", "en": "", "es": ""})
         sid += 1
 
+    os.makedirs(EXT_DIR, exist_ok=True)
     with open(ext_path, "w", encoding="utf-8") as f:
         json.dump(segments, f, ensure_ascii=False, indent=2)
     print(f"{len(segments)} segments → {ext_path}")
@@ -334,8 +331,7 @@ def chunk_segments(segments: list) -> list:
             chunks.append(current)
             current = []
         current.append(seg)
-    if current:
-        chunks.append(current)
+    chunks.append(current)
     return chunks
 
 
@@ -406,29 +402,19 @@ def patch_manifest(new_works: list):
         work_entry = {
             "id":    index["id"],
             "title": index["title"],
-            "parts": {
-                pk: {
-                    "label":       pd["label"],
-                    "files":       pd["files"],
-                    "toc":         pd["toc"],
-                    "chunkStarts": pd["chunkStarts"],
-                }
-                for pk, pd in index["parts"].items()
-            }
+            "parts": index["parts"],
         }
         if index["id"] not in existing_ids:
             manifest["groups"].setdefault("comentarios", []).append(work_entry)
             existing_ids.add(index["id"])
             print(f"  [manifest] Added {index['id']}")
         else:
-            for i, w in enumerate(manifest["groups"]["comentarios"]):
-                if w["id"] == index["id"]:
-                    manifest["groups"]["comentarios"][i] = work_entry
-                    print(f"  [manifest] Updated {index['id']}")
-                    break
+            entry = next(w for w in manifest["groups"]["comentarios"] if w["id"] == index["id"])
+            entry.update(work_entry)  # keeps author, languages…
+            print(f"  [manifest] Updated {index['id']}")
 
     with open(MAN, "w", encoding="utf-8") as f:
-        json.dump(manifest, f, ensure_ascii=False)
+        json.dump(manifest, f, ensure_ascii=False, indent=2)
     print(f"  [manifest] {os.path.getsize(MAN):,} bytes")
 
 
@@ -437,7 +423,9 @@ def patch_manifest(new_works: list):
 # ──────────────────────────────────────────────
 
 def main():
-    target = sys.argv[1] if len(sys.argv) > 1 else None
+    force  = "--force" in sys.argv
+    names  = [a for a in sys.argv[1:] if a != "--force"]
+    target = names[0] if names else None
 
     books_to_process = [b for b in BOOKS
                         if target is None or target in b["id"]]
@@ -445,17 +433,29 @@ def main():
         print(f"No book matched filter: {target}")
         sys.exit(1)
 
+    with open(MAN, encoding="utf-8") as f:
+        integrated = {w["id"] for w in json.load(f)["groups"].get("comentarios", [])}
+
     new_works = []
     for book in books_to_process:
         print(f"\n=== {book['title']} ===")
+        if book["id"] in integrated and not force:
+            print("  [skip] already in the library; --force replaces its corrected text")
+            continue
         segments = extract_book(book)
+        if not segments:
+            continue
         index    = write_work(book, segments)
         new_works.append(index)
+
+    if not new_works:
+        print("\nNothing to integrate.")
+        return
 
     print(f"\n=== Patching manifest ===")
     patch_manifest(new_works)
 
-    print(f"\nDone. {len(books_to_process)} book(s) integrated.")
+    print(f"\nDone. {len(new_works)} book(s) integrated.")
     print("Next steps:")
     print("  python3 scripts/translate_books.py")
     print("  python3 scripts/build_search_index.py")

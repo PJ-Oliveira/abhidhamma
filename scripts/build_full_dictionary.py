@@ -25,7 +25,7 @@ import sys
 import unicodedata
 from collections import Counter
 
-BASE_DIR = "./abhidhamma"
+BASE_DIR = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 sys.path.insert(0, BASE_DIR)
 
 from scripts.en_pt_es_lexicon import (
@@ -34,9 +34,8 @@ from scripts.en_pt_es_lexicon import (
     translate_dpd_gloss,
 )
 
-DB_PATH = "./source-folder/source-databases/dpd-mobile.db"
-if not os.path.exists(DB_PATH):
-    DB_PATH = "./source-databases/dpd-mobile.db"
+# The source database is not part of the project: DPD_MOBILE_DB names it, or it sits in the project folder.
+DB_PATH = os.environ.get("DPD_MOBILE_DB") or os.path.join(BASE_DIR, "dpd-mobile.db")
 
 PALI_CORE_PATH = os.path.join(BASE_DIR, "data", "dictionary", "pali_core.json")
 COMMON_PALI_PATH = os.path.join(BASE_DIR, "data", "dictionary", "common_pali.json")

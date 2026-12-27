@@ -65,11 +65,6 @@ const CANONICAL_LANGS: Array<[string, string]> = [
   ['pali+es', 'Pāli + Spanish'],
   ['pali+en+es', 'Pāli + English + Spanish'],
 ];
-const COMMENTARY_LANGS_NO_ES: Array<[string, string]> = [
-  ['en', 'English (Formatted Original)'],
-  ['pali+pt', 'Bilingual: English – Portuguese'],
-  ['pt', 'Portuguese (Monolingual)'],
-];
 const COMMENTARY_LANGS_ES: Array<[string, string]> = [
   ['en', 'English (Formatted Original)'],
   ['pali+pt', 'Bilingual: English – Portuguese'],
@@ -376,28 +371,28 @@ describe('Export panel', () => {
       });
     });
 
-    it('commentary works switch the language options: no-Spanish work -> 3 options; Spanish-capable work -> 5; canonical -> 8; selection is kept when still valid, otherwise mapped from the reader mode', async () => {
-      expect(workById('buddhism-in-daily-life').languages).toBeUndefined();
-      expect(workById('lessons-in-abhidhamma').languages).toContain('es');
+    it('modern books offer their own language options; the choice is kept while it exists', async () => {
+      expect(workById('buddhism-in-daily-life').languages).toContain('es');
       await withSite(async (c) => {
+        const value = () => c.page.$eval('#export-lang', (e) => (e as HTMLSelectElement).value);
         await openPanel(c.page, 'export');
         await c.page.select('#export-work', 'vibhanga');
-        await c.page.select('#export-lang', 'pali+es');
         expect(await selectOptions(c.page, '#export-lang')).toEqual(CANONICAL_LANGS.map(([value, text]) => ({ value, text, disabled: false })));
 
+        await c.page.select('#export-lang', 'pali+es');
         await c.page.select('#export-work', 'buddhism-in-daily-life');
-        expect(await selectOptions(c.page, '#export-lang')).toEqual(COMMENTARY_LANGS_NO_ES.map(([value, text]) => ({ value, text, disabled: false })));
-        // "pali+es" is gone -> falls back to the reader's commentary mode (en+pt -> pali+pt)
-        expect(await c.page.$eval('#export-lang', (e) => (e as HTMLSelectElement).value)).toBe('pali+pt');
-
-        await c.page.select('#export-work', 'lessons-in-abhidhamma');
         expect(await selectOptions(c.page, '#export-lang')).toEqual(COMMENTARY_LANGS_ES.map(([value, text]) => ({ value, text, disabled: false })));
-        expect(await c.page.$eval('#export-lang', (e) => (e as HTMLSelectElement).value)).toBe('pali+pt');
+        expect(await value()).toBe('pali+es');
+
+        // "pali+en" does not exist for an English book -> the version open in the reader (en+pt)
+        await c.page.select('#export-work', 'vibhanga');
+        await c.page.select('#export-lang', 'pali+en');
+        await c.page.select('#export-work', 'lessons-in-abhidhamma');
+        expect(await value()).toBe('pali+pt');
 
         await c.page.select('#export-lang', 'es');
         await c.page.select('#export-work', 'vibhanga');
-        expect(await selectOptions(c.page, '#export-lang')).toEqual(CANONICAL_LANGS.map(([value, text]) => ({ value, text, disabled: false })));
-        expect(await c.page.$eval('#export-lang', (e) => (e as HTMLSelectElement).value)).toBe('es');
+        expect(await value()).toBe('es');
         noErrors(c);
       });
     });
@@ -677,7 +672,7 @@ describe('Export panel', () => {
         await prepare(s.page, 'puggalapannatti', ['mula']);
         await s.page.click('#export-btn-pdf');
         const dl = await downloads.wait();
-        expect(dl.filename).toBe('puggalapaatti_mla_root_text.html');
+        expect(dl.filename).toBe('puggalapannatti_mula_root_text.html');
         expect(dl.bytes.length).toBeGreaterThan(100_000);
         expect(dl.bytes.subarray(0, 100).toString('utf8').toLowerCase()).toContain('<!doctype html');
         expect(dialogs).toEqual([
@@ -710,7 +705,7 @@ describe('Export panel', () => {
       });
     });
 
-    it('a failing data request shows "Export failed. See console.", re-enables the buttons and downloads nothing', async () => {
+    it('a failing data request names the text that could not be loaded, re-enables the buttons and downloads nothing', async () => {
       const s = await openSite(launched.browser, {});
       const downloads = await captureDownloads(launched, s.page);
       try {
@@ -721,7 +716,7 @@ describe('Export panel', () => {
           else void req.continue();
         });
         await s.page.click('#export-btn-epub');
-        await s.page.waitForFunction(() => document.querySelector('#export-panel-body > div:last-child')?.textContent === 'Export failed. See console.');
+        await s.page.waitForFunction(() => document.querySelector('#export-panel-body > div:last-child')?.textContent?.startsWith('Could not load “Puggalapaññatti'));
         await waitIdle(s.page);
         expect(downloads.started()).toBe(0);
         expect(s.httpErrors.some((e) => e.startsWith('failed') && e.includes('/data/works/puggalapannatti/'))).toBe(true);
@@ -816,7 +811,8 @@ describe('Debate (Interlocutor)', () => {
         expect(await ariaExpanded(c.page)).toBe('false');
         expect(await boxDisplay(c.page)).toBe('none');
         expect(await c.page.$eval(BOX, (e) => e.children.length)).toBe(0);
-        expect(await c.page.$eval(BTN, (e) => e.getAttribute('aria-label'))).toBe('Toggle Canonical Debate');
+        // The visible text is the name: a different aria-label would break voice control (WCAG 2.5.3).
+        expect(await c.page.$eval(BTN, (e) => e.hasAttribute('aria-label'))).toBe(false);
         const loaded = await c.page.evaluate(() => performance.getEntriesByType('resource').map((r) => r.name).filter((n) => n.includes('ai-feature/ui.js')));
         expect(loaded).toEqual([]);
         noErrors(c);
@@ -866,15 +862,14 @@ describe('Debate (Interlocutor)', () => {
   });
 
   describe('language of the interface', () => {
-    for (const [lang, open, close, aria, title, def] of [
-      ['pt', '💬 Debate', '❌ Fechar Debate', 'Alternar Simulador de Debate Canônico', 'Simulador de Debate Abhidhamma', '-- Escolha um cenário --'],
-      ['es', '💬 Debate', '❌ Cerrar Debate', 'Alternar Simulador de Debate Canónico', 'Simulador de Debate Abhidhamma', '-- Elige un escenario --'],
+    for (const [lang, open, close, title, def] of [
+      ['pt', '💬 Debate', '❌ Fechar Debate', 'Simulador de Debate Abhidhamma', '-- Escolha um cenário --'],
+      ['es', '💬 Debate', '❌ Cerrar Debate', 'Simulador de Debate Abhidhamma', '-- Elige un escenario --'],
     ] as const) {
-      it(`${lang}: while closed the aria-label is translated; while open the button label and the panel (title, default option, scenario titles) switch language`, async () => {
+      it(`${lang}: while open the button label and the panel (title, default option, scenario titles) switch language`, async () => {
         await withSite(async (c) => {
           await setLang(c.page, lang);
           expect(await btnText(c.page)).toBe(open);
-          expect(await c.page.$eval(BTN, (e) => e.getAttribute('aria-label'))).toBe(aria);
           await openDebate(c.page);
           expect(await btnText(c.page)).toBe(close);
           expect(await c.page.$eval(`${BOX} h2`, (e) => e.textContent)).toBe(title);
@@ -957,14 +952,12 @@ describe('Debate (Interlocutor)', () => {
     for (const sc of CanonicalScenarios) {
       it(`scenario "${sc.id}": submit -> analysing state -> verdict "${VERDICT_EN[sc.id]}" with context, meta-logic, paradox and syllogism`, async () => {
         await withSite(async (c) => {
-          const logs: Array<{ text: string; detail: unknown }> = [];
-          c.page.on('console', async (m) => {
-            if (m.type() === 'log' && m.text().startsWith('[Interlocutor Event Caught by App]')) {
-              const args = m.args();
-              logs.push({ text: m.text(), detail: args[1] ? await args[1].jsonValue() : null });
-            }
-          });
           await openDebate(c.page);
+          await c.page.evaluate(() => {
+            const w = window as unknown as { __ev: unknown[] };
+            w.__ev = [];
+            document.addEventListener('interlocutor-submit', (e) => w.__ev.push((e as CustomEvent).detail));
+          });
           await c.page.select('#scenario-select', sc.id);
           await c.page.click('#interlocutor-submit');
           // transient feedback state
@@ -989,10 +982,7 @@ describe('Debate (Interlocutor)', () => {
           expect(await isDisplayed(c.page, '#pedagogical-display')).toBe(false);
           expect(await isDisplayed(c.page, '#btn-elaborate')).toBe(true);
 
-          // event observed by the app's own listener (console.log with the CustomEvent detail)
-          for (let i = 0; i < 100 && logs.length === 0; i++) await new Promise((r) => setTimeout(r, 50));
-          expect(logs.length).toBe(1);
-          expect(logs[0]!.detail).toEqual({ claim: sc.claimText.en, scenarioId: sc.id });
+          expect(await c.page.evaluate(() => (window as unknown as { __ev: unknown[] }).__ev)).toEqual([{ claim: sc.claimText.en, scenarioId: sc.id }]);
           noErrors(c);
         });
       });

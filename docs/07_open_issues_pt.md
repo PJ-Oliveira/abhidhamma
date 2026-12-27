@@ -85,19 +85,27 @@ Severity: **CRITICAL** (data integrity or complete feature failure) · **HIGH** 
 **Impact:** Degraded user experience on mobile devices when using the advanced analytical tools.
 **Next action:** Test the UI on mobile viewports and implement `position: sticky` for the first column/row in the Paṭṭhāna matrix.
 
-### OI-007 · OPEN (MEDIUM) · Content/Philology · Inline footnotes in *The Buddhist Teaching on Physical Phenomena*
-**Nature:** The PDF extraction flattened the page-bottom footnotes into the body text ("… 1 See Introduction …") in all three languages. Preface, Introduction, Chapter 1 and the first part of Chapter 2 are converted: the marker sits at its PDF position in `pali` (`<sup class="var-note" data-note="N">`), and the note text moved to `notes` (PT) and `notes_es` (ES). Segments that held only note text were removed and the manifest `count` was updated (now 477).
-**Remaining:** 40 segments still carry inline notes: 131, 133, 135, 141, 142, 144, 147, 149, 151, 152, 173, 175, 176, 187, 211, 216, 217, 222, 232, 239, 240, 247, 255, 269, 270, 275, 280, 291, 348, 349, 350, 351, 354, 355, 357, 358, 368, 374, 375, 379.
-**Next action:** Work page by page against the PDF image. The marker is often in an earlier segment than the note block (the block sits where the page broke), and some notes run into the next segment. After each chapter, check that every segment has as many markers as notes.
+### OI-007 · RESOLVED (MEDIUM, 2026-12) · Content/Philology · Inline footnotes in *The Buddhist Teaching on Physical Phenomena*
+**Nature:** The PDF extraction had flattened the page-bottom footnotes into the body text in all three languages.
+**Resolution:** All 78 footnotes of the printed book are now notes: a marker in `pali` at its position in the PDF, and the text in `notes` (PT), `notes_es` (ES) and `notes_en` (EN). The reader and the export show the English notes. Segments that held only note text were removed (397 remain); a bookmark on one of them no longer resolves.
 
-### OI-008 · OPEN (LOW) · Content · Running page headers in *Physical Phenomena*
-**Nature:** 45 segments are page headers copied into the text ("8 CHAPTER 1. THE FOUR GREAT ELEMENTS", "vi PREFACE"), and some are listed as chapters in `index.json`: 24, 29, 34, 38, 42, 51, 57, 71, 80, 87, 96, 104, 109, 116, 124, 132, 136, 148, 153, 157, 172, 181, 189, 198, 207, 212, 219, 234, 238, 244, 249, 256, 264, 274, 281, 292, 296, 307, 339, 344, 347, 353, 360, 372, 376.
-**Next action:** Remove these segments, drop them from the `index.json` TOC, update the manifest `count`, rebuild the search index.
+### OI-008 · RESOLVED (LOW, 2026-12) · Content · Running page headers in the printed books
+**Resolution:** `scripts/repair_corpus_2026_12.py` removes them from *Physical Phenomena* and the other five books taken from a PDF, repairs the contents lists and the counts. Segment ids are unchanged, so a bookmark on a removed header no longer resolves.
+**Remaining:** a sentence that ran over a page break is still two segments.
 
 ### OI-009 · OPEN (MEDIUM) · Content/Philology · Sense review of the older PT/ES translations
-**Nature:** *Path Without Ownership* and *Buddhism in Daily Life* had a style and quotation-mark pass only; the other older works had length and number checks only. No segment-by-segment comparison of meaning with the English/Pāli source has been done.
-**Next action:** Review segment by segment against the source, one work per commit. A native speaker or the teacher should review before publication.
+**Done (2026-12):** Automated checks ran over every PT and ES segment (empty or untranslated text, leftover English, length, negation and number mismatches). What was read by hand:
+- the segments flagged in the modern books for leftover English, length, negation or identical text, and a sample of 70 of the 9,580 negation flags in the canonical works (no reversed meaning found);
+- the end of each long paragraph of *Path Without Ownership*.
 
-### OI-010 · OPEN (LOW) · Terminology · Pending decisions
-**Nature:** (1) "insalutaridade" (3 PT occurrences, *Path Without Ownership*) has no established Pāli-policy rendering. (2) Spanish paragraph numbers use two spaces ("1384.  Ahora"); browsers collapse the extra space, so it is invisible to readers.
-**Next action:** Decide (1); (2) needs no action unless the text is exported to a format that keeps whitespace.
+**Fixed:** six paragraphs of *Path Without Ownership* that had been rewritten, extended or cut in PT/ES; 153 answers added to questions of the Yamaka outline (segments 423–521) that have none in the source; "sap-tree" rendered as a *sāla* tree; one inverted idiom in *The Conditionality of Life* (ES).
+**Remaining:** Most segments have not been compared with the source. The number-mismatch flags were not reviewed one by one, and a paragraph rewritten only in its middle would pass these checks.
+**Next action:** A segment-by-segment review by a native speaker or the teacher, starting with *Path Without Ownership*.
+
+### OI-012 · RESOLVED (MEDIUM, 2026-12) · Terminology · Masculine renderings of dosa and moha
+**Nature:** 1,983 occurrences of *engaño*, *odio*, *delirio* (ES) and *ódio* (PT).
+**Resolution:** Each was classified by the Pāli or English source of its segment; the doubtful contexts were read. Those that render *dosa* or *moha* are now *aversión*/*aversão* and *ilusión*, with determiners, adjectives and participles changed to the feminine. Those that render *māyā*, *vera*, *kodha* or a plain English word, and *odio* used as a verb, stay.
+**Limit:** Agreement was checked by pattern and by reading the matches, not by reading every sentence. A native speaker may still find a masculine form far from its noun.
+
+### OI-010 · RESOLVED (LOW, 2026-12) · Terminology · Pending decisions
+**Resolution:** "insalutaridade"/"insalubridad" in *Path Without Ownership* is now *akusala*, as the Pāli-term policy asks. Spanish paragraph numbers keep their two spaces: browsers collapse them.

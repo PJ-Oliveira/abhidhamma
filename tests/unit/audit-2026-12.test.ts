@@ -2,6 +2,7 @@
  * Regression tests for the December-2026 technical/philological audit.
  * Each describe block maps to one entry of docs/AUDIT_2026-12_en.md.
  */
+import { searchIndexFiles, searchResponse } from "./search-index-helper.js";
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import * as fs from "node:fs";
 import * as path from "node:path";
@@ -269,15 +270,8 @@ describe("dossier loader does not clobber the reader after navigation", () => {
 // ── 7. Prototype-key lookups ────────────────────────────────────────────────
 describe("prototype member names are treated as ordinary (missing) words", () => {
   it("search: a query equal to an Object.prototype member does not throw", async () => {
-    vi.stubGlobal(
-      "fetch",
-      vi.fn().mockImplementation((url: string) => {
-        const u = decodeURIComponent(url);
-        if (u.includes("manifest.json")) return Promise.resolve({ ok: true, json: () => Promise.resolve({ shards: { c: "shard_c.json" } }) });
-        if (u.includes("shard_c.json")) return Promise.resolve({ ok: true, json: () => Promise.resolve({ postings: { citta: [0] }, segments: [{ snippet: "Citta", workId: "w", partKey: "p", chunk: 0, segId: 1 }] }) });
-        return Promise.resolve({ ok: false, status: 404 });
-      })
-    );
+    const files = searchIndexFiles([{ words: "citta" }]);
+    vi.stubGlobal("fetch", async (url: string) => searchResponse(url, files));
     const input = document.createElement("input");
     const results = document.createElement("div");
     initSearchPanel(input, results, vi.fn());
@@ -309,7 +303,7 @@ describe("prototype member names are treated as ordinary (missing) words", () =>
 describe("router guards against a non-numeric chunk index", () => {
   it("parseHash coerces NaN to chunk 0", () => {
     const src = read("src/app.ts");
-    expect(src).toMatch(/Number\.isFinite\(parsedChunk\)\s*\?\s*parsedChunk\s*:\s*0/);
+    expect(src).toMatch(/Number\.isFinite\(parsedChunk\)\s*\?\s*Math\.trunc\(parsedChunk\)\s*:\s*0/);
   });
 });
 
@@ -333,8 +327,10 @@ describe("index.html / CSS accessibility", () => {
     const buttons = html.match(/<button class="rail-btn[^>]*>[\s\S]*?<\/button>/g) ?? [];
     expect(buttons.length).toBe(7);
     for (const b of buttons) {
-      expect(b).toMatch(/aria-label="[^"]+"/);
-      expect(b).toMatch(/data-i18n-aria-label="[^"]+"/);
+      // "Config." is an abbreviation of its title: there the visible text is the name (WCAG 2.5.3, label in name).
+      if (b.includes('data-panel="settings"')) expect(b).not.toContain("aria-label");
+      else expect(b).toMatch(/data-i18n-aria-label="[^"]+" aria-label="[^"]+"/);
+      expect(b).toMatch(/<span class="lbl" data-i18n="[^"]+">[^<]+<\/span>/);
       expect(b).toMatch(/<span class="icon" aria-hidden="true">/);
     }
   });
@@ -460,9 +456,10 @@ describe("level-2 follow-ups", () => {
     expect(src).toMatch(/!\('onbeforeinstallprompt' in window\)/);
   });
 
-  it("debate pill is lifted above the bottom navigation bar on narrow screens", () => {
+  it("debate pill is lifted above the bottom navigation bar on phones, the only screens that have one", () => {
     const css = read("css/style.css");
-    expect(css).toMatch(/@media \(max-width: 860px\) \{\s*#btn-toggle-interlocutor \{ bottom: 68px; \}/);
+    // the rail becomes a bottom bar up to 600 px; the pill is lifted at the same breakpoint
+    expect(css).toMatch(/@media \(max-width: 600px\) \{\s*#btn-toggle-interlocutor \{ bottom: 68px; \}/);
   });
 
   it("vocabulary.json: unique ids, no single-character 'compounds' arrays, no English 'common' placeholder", () => {

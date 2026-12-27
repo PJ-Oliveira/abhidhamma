@@ -1,4 +1,5 @@
 import json
+import os
 
 data = [
     {"pali": "samasaṭṭhi", "meaning": {"en": "even sixty", "pt": "exatos sessenta", "es": "exactamente sesenta"}, "grammar": "adj."},
@@ -103,5 +104,5 @@ data = [
     {"pali": "kāmalokasmiṃ", "meaning": {"en": "in the sense-sphere world", "pt": "no mundo da esfera dos sentidos", "es": "en el mundo de la esfera de los sentidos"}, "grammar": "noun, loc."}
 ]
 
-with open("visuddhimagga/out1k_ai.json", "w", encoding="utf-8") as f:
+with open(os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "out1k_ai.json")), "w", encoding="utf-8") as f:
     json.dump(data, f, ensure_ascii=False, indent=2)

@@ -12,12 +12,13 @@ import {
   type PageSession,
   type Viewport,
 } from './helpers.js';
+import { t } from '../../src/i18n.js';
 
 /**
  * E2E: Dictionary panel (#panel-dictionary) and global Search panel (#panel-search).
  *
  * Expected values come from the SOURCE DATA on disk (data/dictionary/*.json,
- * data/search/*.json) and from literals taken from src/i18n.ts, never from a
+ * data/works/**) and from literals taken from src/i18n.ts, never from a
  * previous run of the UI.
  */
 
@@ -99,63 +100,64 @@ function expectedDictHeadwords(query: string, resolvedHeadword: string | null): 
   return out;
 }
 
-// Search index
-const searchManifest = readJson<{ shards: Record<string, string> }>('data/search/manifest.json');
-const shardCache = new Map<string, { postings: Record<string, number[]>; segments: Hit[] }>();
-function shardFor(token: string): { postings: Record<string, number[]>; segments: Hit[] } | null {
-  const ch = token.normalize('NFC')[0] ?? '';
-  const key = /\p{L}/u.test(ch) ? ch.toLowerCase() : 'misc';
-  const file = searchManifest.shards[key];
-  if (!file) return null;
-  let s = shardCache.get(file);
-  if (!s) {
-    s = readJson(`data/search/${file}`);
-    shardCache.set(file, s);
-  }
-  return s;
-}
-function expectedSingle(token: string): Hit[] {
-  const shard = shardFor(token);
-  if (!shard) return [];
-  const idx = new Set<number>(Object.hasOwn(shard.postings, token) ? shard.postings[token]! : []);
-  if (idx.size < 50) {
-    for (const [cand, posts] of Object.entries(shard.postings)) {
-      if (cand === token || !cand.startsWith(token)) continue;
-      for (const i of posts) idx.add(i);
-      if (idx.size >= 50) break;
+// Search. The expected hits come from the texts themselves, not from the index files.
+interface Doc { hit: Hit; lower: string; folded: string }
+const foldText = (s: string): string => s.normalize('NFD').replace(/\p{M}/gu, '');
+let docs: Doc[] | null = null;
+function allDocs(): Doc[] {
+  if (docs) return docs;
+  docs = [];
+  const manifest = readJson<{ groups: Record<string, Array<{ id: string; parts: Record<string, { files: string[] }> }>> }>('data/manifest.json');
+  const plain = (s?: string): string => (s ?? '').replace(/<[^>]*>/g, '').normalize('NFC').replace(/\s+/g, ' ').trim();
+  for (const work of Object.values(manifest.groups).flat()) {
+    for (const [partKey, part] of Object.entries(work.parts)) {
+      part.files.forEach((file, chunk) => {
+        for (const seg of readJson<Array<{ id: number; pali: string; en: string; pt: string; es: string }>>(`data/works/${work.id}/${file}`)) {
+          const texts = [seg.pali, seg.pt, seg.en, seg.es].map(plain);
+          const snippet = [...(texts.find(Boolean) ?? '')].slice(0, 90).join('');
+          if (!snippet) continue;
+          const lower = texts.join(' ').toLowerCase();
+          docs!.push({ hit: { workId: work.id, partKey, chunk, segId: seg.id, snippet }, lower, folded: foldText(lower) });
+        }
+      });
     }
   }
-  return [...idx].slice(0, 50).map((i) => shard.segments[i]!);
+  return docs;
 }
-function expectedSearch(query: string): Hit[] {
-  const tokens = query
-    .trim()
-    .normalize('NFC')
-    .toLowerCase()
-    .split(/[^\p{L}]+/u)
-    .filter((w) => w.length > 0);
-  if (tokens.length === 0) return [];
-  if (tokens.length === 1) return expectedSingle(tokens[0]!);
-  const uniq = [...new Set(tokens)].slice(0, 6);
-  const by = new Map<string, { hit: Hit; count: number }>();
-  for (const tok of uniq) {
-    const seen = new Set<string>();
-    for (const hit of expectedSingle(tok)) {
-      const k = `${hit.workId}|${hit.partKey}|${hit.chunk ?? 0}|${hit.segId}`;
-      if (seen.has(k)) continue;
-      seen.add(k);
-      const prev = by.get(k);
-      if (prev) prev.count++;
-      else by.set(k, { hit, count: 1 });
+
+const searched = new Map<string, { hits: Hit[]; total: number }>();
+/** Every word must be there (or, failing that, as many as possible); exact words first, then without diacritics, then beginnings. */
+function expectedResults(query: string): { hits: Hit[]; total: number } {
+  const known = searched.get(query);
+  if (known) return known;
+  const words = [...new Set(query.trim().normalize('NFC').toLowerCase().split(/\s+/))];
+  const found: Array<{ hit: Hit; words: number; rank: number }> = [];
+  for (const { hit, lower, folded } of allDocs()) {
+    const ranks: number[] = [];
+    for (const word of words) {
+      const bare = foldText(word);
+      if (!folded.includes(bare)) continue;
+      let best = 4;
+      for (const w of lower.match(/\p{L}{2,}/gu) ?? []) {
+        const b = foldText(w);
+        best = Math.min(best, w === word ? 0 : b === bare ? 1 : w.startsWith(word) ? 2 : b.startsWith(bare) ? 3 : 4);
+      }
+      if (best < 4) ranks.push(best);
     }
+    if (ranks.length) found.push({ hit, words: ranks.length, rank: ranks.reduce((a, b) => a + b, 0) });
   }
-  const all = [...by.values()];
-  const exact = all.filter((x) => x.count === uniq.length);
-  return (exact.length ? exact : all)
-    .sort((a, b) => b.count - a.count)
-    .slice(0, 50)
-    .map((x) => x.hit);
+  const complete = found.filter((f) => f.words === words.length);
+  const ranked = (complete.length ? complete : found).sort((a, b) => b.words - a.words || a.rank - b.rank);
+  const results = { hits: ranked.slice(0, 50).map((f) => f.hit), total: ranked.length };
+  searched.set(query, results);
+  return results;
 }
+const workTitle = (id: string): string =>
+  Object.values(readJson<{ groups: Record<string, Array<{ id: string; title: string }>> }>('data/manifest.json').groups)
+    .flat()
+    .find((w) => w.id === id)!.title;
+const partLabel = (partKey: string): string => t(`part_${partKey}`, 'en');
+const expectedSearch = (query: string): Hit[] => expectedResults(query).hits;
 
 // ───────────────────────── i18n literals (src/i18n.ts) ─────────────────────────
 
@@ -214,7 +216,7 @@ async function waitDictFirst(page: Page, headword: string): Promise<void> {
 }
 
 async function searchSnippets(page: Page): Promise<string[]> {
-  return page.$$eval('#search-results .side-item', (els) => els.map((e) => e.textContent ?? ''));
+  return page.$$eval('#search-results .side-item', (els) => els.map((e) => e.firstChild?.textContent ?? ''));
 }
 
 async function waitSearchDone(page: Page): Promise<void> {
@@ -567,13 +569,12 @@ describe('Dictionary panel', () => {
       });
     });
 
-    it('KNOWN GAP: a deep link #/dictionary?q=kusala opens the Dictionary panel but does NOT restore the query (input stays empty, hint shown)', async () => {
+    it('a deep link #/dictionary?q=kusala opens the Dictionary panel and looks the word up', async () => {
       await withSite(
         async (s) => {
-          await s.page.waitForFunction(() => document.getElementById('panel-dictionary')?.classList.contains('active') === true);
-          await waitDictHint(s.page, MSG.en.type);
-          expect(await s.page.$eval('#dict-search', (e) => (e as HTMLInputElement).value)).toBe('');
-          expect(await s.page.$$eval('#dict-results .dict-entry', (e) => e.length)).toBe(0);
+          await waitDictFirst(s.page, 'kusala');
+          expect(await s.page.$eval('#panel-dictionary', (e) => e.classList.contains('active'))).toBe(true);
+          expect(await s.page.$eval('#dict-search', (e) => (e as HTMLInputElement).value)).toBe('kusala');
           noErrors(s);
         },
         { hash: '#/dictionary?q=kusala' },
@@ -700,37 +701,40 @@ describe('Global search panel', () => {
   });
 
   describe('hits and ranking', () => {
-    it('"kusala": exactly 50 hits (the cap), identical in text and order to the index shard data', async () => {
+    it('"kusala": exactly 50 hits (the cap), those of the texts in order of relevance, and the total is shown', async () => {
       const expected = expectedSearch('kusala');
       expect(expected.length).toBe(50);
-      expect(expected[0]!.snippet).toBe('(Ka) kusalā dhammā.');
       await withSite(async (s) => {
         await openPanel(s.page, 'search');
         await s.page.type('#search-input', 'kusala');
         await waitSearchDone(s.page);
         expect(await searchSnippets(s.page)).toEqual(expected.map((h) => h.snippet));
+        expect(await s.page.$eval('#search-results .side-count', (e) => e.textContent)).toBe(
+          `Showing 50 of ${expectedResults('kusala').total.toLocaleString('en')} results. Add a word to narrow them down.`,
+        );
         noErrors(s);
       });
     });
 
-    it('hits show only the Pāli snippet text (no work/part labels are rendered in the list items)', async () => {
+    it('every hit says which book and part it comes from', async () => {
+      const places = expectedSearch('kusala').map((h) => `${workTitle(h.workId)} — ${partLabel(h.partKey)}`);
       await withSite(async (s) => {
         await openPanel(s.page, 'search');
         await s.page.type('#search-input', 'kusala');
         await waitSearchDone(s.page);
         const items = await s.page.$$eval('#search-results .side-item', (els) =>
-          els.map((e) => ({ children: e.children.length, text: e.textContent, role: e.getAttribute('role'), tab: e.getAttribute('tabindex') })),
+          els.map((e) => ({ place: e.querySelector('.meta')?.textContent, role: e.getAttribute('role'), tab: e.getAttribute('tabindex') })),
         );
         expect(items.length).toBe(50);
+        expect(items.map((it) => it.place)).toEqual(places);
         for (const it of items) {
-          expect(it.children).toBe(0);
           expect(it.role).toBe('button');
           expect(it.tab).toBe('0');
         }
       });
     });
 
-    it('prefix search "nānākkhaṇ" returns the exact set of hits of every posting starting with the prefix (diacritic shard "n")', async () => {
+    it('prefix search "nānākkhaṇ" finds every word that begins with it', async () => {
       const expected = expectedSearch('nānākkhaṇ');
       expect(expected.length).toBeGreaterThan(0);
       await withSite(async (s) => {
@@ -742,7 +746,7 @@ describe('Global search panel', () => {
       });
     });
 
-    it('multi-word query "kusala citta" is ranked by the index (AND first) and matches the expected ordered list', async () => {
+    it('multi-word query "kusala citta" finds the segments that have both words', async () => {
       const expected = expectedSearch('kusala citta');
       expect(expected.length).toBeGreaterThan(0);
       await withSite(async (s) => {
@@ -754,7 +758,7 @@ describe('Global search panel', () => {
       });
     });
 
-    it('single-letter query "k" does not break: returns the capped prefix list from shard k', async () => {
+    it('single-letter query "k" does not break: returns words beginning with k', async () => {
       const expected = expectedSearch('k');
       expect(expected.length).toBe(50);
       await withSite(async (s) => {
@@ -781,8 +785,9 @@ describe('Global search panel', () => {
       ['Portuguese', 'consciência'],
       ['Spanish', 'conciencia'],
       ['Pāli with diacritics', 'ñāṇa'],
+      ['Pāli typed without diacritics', 'patisandhivinnana'],
     ] as const) {
-      it(`index covers ${label}: "${q}" returns the hits listed in the shard (Pāli snippets shown)`, async () => {
+      it(`index covers ${label}: "${q}" returns the segments that contain it (Pāli snippets shown)`, async () => {
         const expected = expectedSearch(q);
         expect(expected.length).toBeGreaterThan(0);
         await withSite(async (s) => {
@@ -815,12 +820,12 @@ describe('Global search panel', () => {
   });
 
   describe('opening a hit', () => {
-    it('clicking the first "kusala" hit navigates to dhammasangani/mula/0 and flashes segment 6 (.seg-flash)', async () => {
-      const hit = expectedSearch('kusala')[0]!;
+    it('clicking the first "kusalā dhammā" hit navigates to dhammasangani/mula/0 and flashes segment 6 (.seg-flash)', async () => {
+      const hit = expectedSearch('kusalā dhammā')[0]!;
       expect(hit).toMatchObject({ workId: 'dhammasangani', partKey: 'mula', chunk: 0, segId: 6 });
       await withSite(async (s) => {
         await openPanel(s.page, 'search');
-        await s.page.type('#search-input', 'kusala');
+        await s.page.type('#search-input', 'kusalā dhammā');
         await waitSearchDone(s.page);
         await s.page.click('#search-results .side-item');
         await s.page.waitForFunction(
@@ -872,9 +877,9 @@ describe('Global search panel', () => {
         await openPanel(s.page, 'search');
         await s.page.type('#search-input', 'kusala');
         await waitSearchDone(s.page);
-        await s.page.click('#search-results .side-item:nth-child(1)');
+        await s.page.click('#search-results .side-item:nth-of-type(1)');
         await s.page.waitForFunction(() => document.querySelector('.seg.seg-flash') !== null);
-        await s.page.click('#search-results .side-item:nth-child(2)');
+        await s.page.click('#search-results .side-item:nth-of-type(2)');
         await s.page.waitForFunction(
           (id) => Array.from(document.querySelectorAll('.seg.seg-flash')).every((e) => e.getAttribute('data-seg-id') === String(id)) &&
             document.querySelectorAll('.seg.seg-flash').length === 1,

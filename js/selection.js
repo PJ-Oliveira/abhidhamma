@@ -1,6 +1,7 @@
-import { lookupPali } from "./dictionary.js?v=9d252d06";
-import { settings } from "./state.js?v=9d252d06";
-import { t } from "./i18n.js?v=9d252d06";
+import { lookupPali } from "./dictionary.js?v=39e701e1";
+import { settings } from "./state.js?v=39e701e1";
+import { t } from "./i18n.js?v=39e701e1";
+import { expandSidePanel } from "./side-panel.js?v=39e701e1";
 let selectedWordSpans = [];
 let popoverEl = null;
 let contentEl = null;
@@ -58,15 +59,8 @@ function activateDictionaryTabWithWord(word) {
     if (!cleaned)
         return;
     const sidePanel = document.getElementById("side-panel");
-    const collapseBtn = document.getElementById("panel-collapse");
-    if (sidePanel && sidePanel.classList.contains("collapsed")) {
-        const saved = localStorage.getItem("panelW");
-        const w = saved ? Math.max(120, parseInt(saved, 10)) : 280;
-        document.documentElement.style.setProperty("--panel-w", `${w}px`);
-        sidePanel.classList.remove("collapsed");
-        if (collapseBtn)
-            collapseBtn.textContent = "‹";
-    }
+    if (sidePanel?.classList.contains("collapsed"))
+        expandSidePanel();
     document.querySelectorAll(".rail-btn").forEach((b) => {
         b.classList.toggle("active", b.dataset.panel === "dictionary");
     });

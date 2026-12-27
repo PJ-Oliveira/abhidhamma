@@ -141,8 +141,14 @@ describe('normalizePali (exact candidate lists, order matters for lookup precede
     // -o
     ['paccayo', ['paccayo', 'paccaya']],
     // -ānaṃ
-    ['dhammānaṃ', ['dhammānaṃ', 'dhamma']],
-    ['bānaṃ', ['bānaṃ']],
+    ['dhammānaṃ', ['dhammānaṃ', 'dhamma', 'dhammā', 'dhammāna']],
+    ['bānaṃ', ['bānaṃ', 'bāna']],
+    // -aṃ
+    ['jhānaṃ', ['jhānaṃ', 'jha', 'jhā', 'jhāna']],
+    ['akaṃ', ['akaṃ']],
+    // -iyā
+    ['jātiyā', ['jātiyā', 'jāti', 'jātiya']],
+    ['diyā', ['diyā', 'diya']],
     // -ā
     ['dhammā', ['dhammā', 'dhamma']],
     ['abā', ['abā']],
@@ -169,8 +175,8 @@ describe('normalizePali (exact candidate lists, order matters for lookup precede
     ['dhātūhi', ['dhātūhi', 'dhātu']],
     ['abūhi', ['abūhi']],
     // -esaṃ
-    ['sabbesaṃ', ['sabbesaṃ', 'sabba']],
-    ['abesaṃ', ['abesaṃ']],
+    ['sabbesaṃ', ['sabbesaṃ', 'sabbesa', 'sabba']],
+    ['abesaṃ', ['abesaṃ', 'abesa']],
     // -āya
     ['vedanāya', ['vedanāya', 'vedanā', 'vedana']],
     ['abāya', ['abāya']],
@@ -186,10 +192,10 @@ describe('normalizePali (exact candidate lists, order matters for lookup precede
     ['napaccayo', ['napaccayo', 'napaccaya', 'paccayo', 'paccaya']],
     ['napaccayena', ['napaccayena', 'napaccaya', 'paccayena', 'paccaya']],
     ['nadhammehi', ['nadhammehi', 'nadhamma', 'dhammehi', 'dhamma']],
-    ['nadhammānaṃ', ['nadhammānaṃ', 'nadhamma', 'dhammānaṃ', 'dhamma']],
+    ['nadhammānaṃ', ['nadhammānaṃ', 'nadhamma', 'nadhammā', 'nadhammāna', 'dhammānaṃ', 'dhamma']],
     ['nakena', ['nakena', 'naka', 'kena']],
     ['nakehi', ['nakehi', 'naka', 'kehi']],
-    ['nabānaṃ', ['nabānaṃ', 'naba', 'bānaṃ']],
+    ['nabānaṃ', ['nabānaṃ', 'naba', 'nabā', 'nabāna', 'bānaṃ']],
     // neva-prefix
     ['nevabcd', ['nevabcd']],
     ['nevabcde', ['nevabcde', 'nevabcda', 'bcde', 'bcda']],
@@ -483,7 +489,7 @@ describe('showWordInDictionaryPanel', () => {
     expect(activePanels).toEqual(['panel-dictionary']);
   });
 
-  it('collapsed panel with a larger saved width uses it; no saved width uses 280', async () => {
+  it('collapsed panel with a larger saved width uses it; with none saved the stylesheet decides', async () => {
     const { dict } = await fresh({});
     const sp = document.getElementById('side-panel')!;
     sp.classList.add('collapsed');
@@ -493,7 +499,7 @@ describe('showWordInDictionaryPanel', () => {
     sp.classList.add('collapsed');
     localStorage.removeItem('panelW');
     dict.showWordInDictionaryPanel('citta');
-    expect(document.documentElement.style.getPropertyValue('--panel-w')).toBe('280px');
+    expect(document.documentElement.style.getPropertyValue('--panel-w')).toBe('');
   });
 
   it('collapsed panel without the collapse button still expands; non-collapsed panel is not touched', async () => {
@@ -561,20 +567,24 @@ describe('initDictionaryPanel rendering', () => {
     f.dict.initDictionaryPanel(input, results);
     expect(results.children).toHaveLength(1);
     expect(results.firstElementChild!.className).toBe('dict-hint');
-    expect(results.textContent).toBe('Dicionário ainda não disponível nesta versão do site.');
+    expect(results.textContent).toBe('Carregando…');
     await vi.waitFor(() => expect(results.textContent).toBe('Digite para pesquisar.'));
   });
 
-  it('keeps showing "not ready" when loading fails and does not render again', async () => {
+  it('says so when loading fails, and the next search tries again', async () => {
     vi.spyOn(console, 'warn').mockImplementation(() => {});
     const f = await fresh({ core: 'fail', common: 'fail' });
     const input = document.createElement('input');
     const results = document.createElement('div');
     document.body.append(input, results);
     f.dict.initDictionaryPanel(input, results);
-    await vi.waitFor(() => expect(f.fetchMock.mock.calls.length).toBeGreaterThanOrEqual(4));
-    await new Promise((r) => setTimeout(r, 0));
-    expect(results.textContent).toBe('Dictionary not available in this build yet.');
+    expect(results.textContent).toBe('Loading…');
+    await vi.waitFor(() => expect(results.textContent).toBe('Could not load. Check your connection and try again.'));
+    const before = f.fetchMock.mock.calls.length;
+    type(input, 'citta');
+    expect(results.textContent).toBe('Loading…');
+    await vi.waitFor(() => expect(results.textContent).toBe('Could not load. Check your connection and try again.'));
+    expect(f.fetchMock.mock.calls.length).toBeGreaterThan(before);
   });
 
   it('empty query (also punctuation-only) shows the type-to-search hint in each UI language', async () => {
@@ -832,5 +842,17 @@ describe('initDictionaryPanel rendering', () => {
       expect(spy).not.toHaveBeenCalled();
       expect(location.hash).toBe('#/x');
     });
+  });
+});
+
+describe('the forms map against words the dictionary lacks', () => {
+  it('a map target without an entry is ignored; a negated term without one still shows its parts', async () => {
+    const { dict } = await fresh({
+      core: { entries: [{ h: 'citta', freq: 1, pct: 1, senses: [mkSense('citta_1')] }], roots: {}, forms: { ghostaṃ: 'ghosta', nazamo: 'na+zama' } },
+      common: { entries: [] },
+    });
+    expect(await dict.lookupPali('ghostaṃ')).toBeNull();
+    const negated = (await dict.lookupPali('nazamo')) as AnyObj;
+    expect(negated.senses[0].grammar).toBe('na + zama');
   });
 });

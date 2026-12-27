@@ -1,7 +1,7 @@
-import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=9d252d06";
-import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js?v=9d252d06";
-import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=9d252d06";
-import { mergeVerseQuest, sanitizeVerseQuest } from "./verse-quest-engine.js?v=9d252d06";
+import { PARAMATTHA_TILE_MAP } from "./synthesis-catalog.js?v=39e701e1";
+import { sanitizeChallengeStats, mergeChallengeStats } from "./synthesis-challenge.js?v=39e701e1";
+import { createEmptySynthesisProgress } from "./synthesis-engine.js?v=39e701e1";
+import { mergeVerseQuest, sanitizeVerseQuest } from "./verse-quest-engine.js?v=39e701e1";
 export const AVATARA_IDB_NAME = "abhidhammavatara-study-vault-v1";
 export const AVATARA_IDB_VERSION = 1;
 const AVATARA_IDB_STORE = "snapshots";
@@ -264,8 +264,8 @@ export function normalizeAvataraProgress(raw) {
         ...(obj.verseQuest !== undefined ? { verseQuest: sanitizeVerseQuest(obj.verseQuest) } : {}),
     };
 }
-export function serializeAvataraBackupJson(snapshot) {
-    return JSON.stringify(normalizeAvataraProgress(snapshot), null, 2);
+export function serializeAvataraBackupJson(snapshot, anki) {
+    return JSON.stringify({ ...normalizeAvataraProgress(snapshot), ...(anki ? { anki } : {}) }, null, 2);
 }
 export function parseAvataraBackupJson(jsonText) {
     let parsed;
@@ -470,6 +470,10 @@ async function readIdbSnapshot() {
                 db.close();
                 resolve(null);
             };
+            tx.onabort = () => {
+                db.close();
+                resolve(null);
+            };
         }
         catch {
             db.close();
@@ -490,6 +494,10 @@ async function writeIdbSnapshot(snapshot) {
                 resolve(true);
             };
             tx.onerror = () => {
+                db.close();
+                resolve(false);
+            };
+            tx.onabort = () => {
                 db.close();
                 resolve(false);
             };

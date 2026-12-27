@@ -181,6 +181,30 @@ export function normalizeAvataraAnkiState(raw: unknown, nowMs: number = Date.now
   };
 }
 
+/** The Anki part of a backup file; null when the file has none (backups made before it was included). */
+export function parseAvataraAnkiBackup(jsonText: string, nowMs: number = Date.now()): AvataraAnkiState | null {
+  const raw: unknown = JSON.parse(jsonText);
+  const anki = isRecord(raw) ? raw.anki : null;
+  return isRecord(anki) && anki.version === 1 ? normalizeAvataraAnkiState(anki, nowMs) : null;
+}
+
+/** Joins two Anki states card by card: the most recent review wins. Settings of `current` are kept. */
+export function mergeAvataraAnkiStates(current: AvataraAnkiState, incoming: AvataraAnkiState): AvataraAnkiState {
+  const cards: Record<string, AnkiCardState> = { ...current.cards };
+  for (const [id, b] of Object.entries(incoming.cards)) {
+    const a = cards[id];
+    if (!a || b.lastReviewAt > a.lastReviewAt || (b.lastReviewAt === a.lastReviewAt && b.reps > a.reps)) cards[id] = b;
+  }
+  const sameDay = current.newDay === incoming.newDay;
+  const later = current.newDay >= incoming.newDay ? current : incoming;
+  return {
+    ...current,
+    cards,
+    newDay: later.newDay,
+    newToday: sameDay ? Math.max(current.newToday, incoming.newToday) : later.newToday,
+  };
+}
+
 export function loadAvataraAnkiState(
   storage: Pick<Storage, "getItem"> | null = safeLocalStorage(),
   nowMs: number = Date.now()

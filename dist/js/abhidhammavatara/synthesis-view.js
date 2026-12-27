@@ -1,7 +1,7 @@
-import { CATEGORY_LABELS, filterCatalogTiles, getCascadeFilterOptions, L, PARAMATTHA_TILE_MAP, PARAMATTHA_TILES_170, } from "./synthesis-catalog.js?v=9d252d06";
-import { computeActiveBonds, detectSynthesisMilestones, evaluateEdgeCompatibility, clampToBoard, findFreeSpawnSlot, findMagneticSnapCandidate, getClusterSpecsForInstance, TILE_HEIGHT, TILE_WIDTH, } from "./synthesis-engine.js?v=9d252d06";
-import { AvataraSynthesisChallengeView } from "./synthesis-challenge-view.js?v=9d252d06";
-import { createEmptyChallengeStats } from "./synthesis-challenge.js?v=9d252d06";
+import { CATEGORY_LABELS, filterCatalogTiles, getCascadeFilterOptions, L, PARAMATTHA_TILE_MAP, PARAMATTHA_TILES_170, } from "./synthesis-catalog.js?v=39e701e1";
+import { computeActiveBonds, detectSynthesisMilestones, evaluateEdgeCompatibility, clampToBoard, findFreeSpawnSlot, findMagneticSnapCandidate, getClusterSpecsForInstance, TILE_HEIGHT, TILE_WIDTH, } from "./synthesis-engine.js?v=39e701e1";
+import { AvataraSynthesisChallengeView } from "./synthesis-challenge-view.js?v=39e701e1";
+import { createEmptyChallengeStats } from "./synthesis-challenge.js?v=39e701e1";
 const COPY = {
     pt: {
         title: "Combinatória — Síntese Abhidhámmica (170 Realidades Últimas)",
@@ -132,7 +132,7 @@ const MILESTONE_LABELS = {
     milestone_nama_rupa_demarcation: L("Fronteira Nāma–Rūpa", "Nāma–Rūpa Demarcation", "Demarcación Nāma–Rūpa"),
     milestone_sabbacitta_heptad: L("Heptade Universal (7 Sabbacitta)", "Universal Heptad (7 Sabbacitta)", "Héptada Universal (7 Sabbacitta)"),
     milestone_avinibbhoga_octad: L("Octeto Inseparável (8 Avinibbhoga-rūpa)", "Inseparable Octad (8 Avinibbhoga-rūpa)", "Octeto Inseparable (8 Avinibbhoga-rūpa)"),
-    milestone_dasaka_kalapa: L("Década Cármica Completa (Dasaka-kalāpa)", "Complete Karmic Decade (Dasaka-kalāpa)", "Década Kármica Completa (Dasaka-kalāpa)"),
+    milestone_dasaka_kalapa: L("Década Completa Nascida de Kamma (Dasaka-kalāpa)", "Complete Kamma-born Decad (Dasaka-kalāpa)", "Década Completa Nacida de Kamma (Dasaka-kalāpa)"),
     milestone_complete_cittuppada: L("Unidade Cognitiva (Cittuppāda)", "Cognitive Unit (Cittuppāda)", "Unidad Cognitiva (Cittuppāda)"),
 };
 const MIN_ZOOM = 0.65;
@@ -467,13 +467,18 @@ export class AvataraSynthesisView {
         this.nextInstanceSeq += 1;
         return id;
     }
-    commitPlacement(tileId, rawX, rawY, existingInstanceId, progress, activeBonds, callbacks) {
+    commitPlacement(tileId, rawX, rawY, existingInstanceId, progress, activeBonds, callbacks, byKeyboard = false) {
         const movingSpec = PARAMATTHA_TILE_MAP.get(tileId);
         if (!movingSpec)
             return;
         const instanceId = existingInstanceId ?? this.nextInstanceId(progress);
         const withoutMoving = progress.placedTiles.filter((t) => t.instanceId !== instanceId);
-        const snap = findMagneticSnapCandidate(rawX, rawY, instanceId, withoutMoving);
+        let snap = findMagneticSnapCandidate(rawX, rawY, instanceId, withoutMoving);
+        if (snap && byKeyboard) {
+            const from = progress.placedTiles.find((t) => t.instanceId === instanceId);
+            if (Math.hypot(from.x - snap.x, from.y - snap.y) <= snap.distance)
+                snap = null;
+        }
         const clamped = clampToBoard(rawX, rawY);
         let finalX = clamped.x;
         let finalY = clamped.y;
@@ -495,7 +500,11 @@ export class AvataraSynthesisView {
                 if (verdict.compatible) {
                     finalX = snap.x;
                     finalY = snap.y;
-                    nextValidCount += 1;
+                    const { anchorInstanceId, anchorSide, movingSide } = snap;
+                    const held = activeBonds.some((b) => (b.fromInstanceId === instanceId && b.fromSide === movingSide && b.toInstanceId === anchorInstanceId && b.toSide === anchorSide) ||
+                        (b.toInstanceId === instanceId && b.toSide === movingSide && b.fromInstanceId === anchorInstanceId && b.fromSide === anchorSide));
+                    if (!held)
+                        nextValidCount += 1;
                     this.rejectedFlash = null;
                 }
                 else {
@@ -753,7 +762,7 @@ export class AvataraSynthesisView {
                 const stepX = ev.shiftKey ? TILE_WIDTH : KEYBOARD_STEP_PX;
                 const stepY = ev.shiftKey ? TILE_HEIGHT : KEYBOARD_STEP_PX;
                 this.pendingFocusInstance = instId;
-                this.commitPlacement(tid, record.x + dir[0] * stepX, record.y + dir[1] * stepY, instId, progress, activeBonds, callbacks);
+                this.commitPlacement(tid, record.x + dir[0] * stepX, record.y + dir[1] * stepY, instId, progress, activeBonds, callbacks, true);
             });
         });
         viewport.addEventListener("keydown", (ev) => {

@@ -1,4 +1,5 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
+import { searchIndexFiles, searchResponse } from './search-index-helper.js';
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
 
@@ -143,16 +144,8 @@ describe('src/app.ts full interactive coverage', () => {
     globalThis.fetch = vi.fn(async (url: RequestInfo | URL) => {
       const u = String(url);
       if (u.endsWith('data/manifest.json')) return new Response(JSON.stringify(MINI_MANIFEST), { status: 200 });
-      if (u.includes('data/search/manifest.json')) return new Response(JSON.stringify({ shards: { c: 'shard_c.json' } }), { status: 200 });
-      if (u.includes('shard_c.json')) {
-        return new Response(
-          JSON.stringify({
-            postings: { citta: [0] },
-            segments: [{ workId: 'dhammasangani', partKey: 'mula', chunk: 0, segId: 1, snippet: 'citta' }],
-          }),
-          { status: 200 }
-        );
-      }
+      const found = searchResponse(u, searchIndexFiles([{ words: 'citta', workId: 'dhammasangani', partKey: 'mula' }]));
+      if (found) return found;
       if (u.includes('dhammasangani/mula__0.json')) return new Response(JSON.stringify(MULA_CHUNK_0), { status: 200 });
       if (u.includes('dhammasangani/mula__1.json')) return new Response(JSON.stringify(MULA_CHUNK_1), { status: 200 });
       if (u.includes('dhammasangani/attha__0.json')) return new Response('fail', { status: 500 });

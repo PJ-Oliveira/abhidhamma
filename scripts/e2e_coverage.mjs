@@ -26,7 +26,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
-const failUnder = Number((args.find((a) => a.startsWith('--fail-under=')) ?? '').split('=')[1] ?? NaN);
+const failUnder = Number(args.find((a) => a.startsWith('--fail-under='))?.split('=')[1] ?? 0);
 const rawDir = path.resolve(ROOT, args.find((a) => !a.startsWith('--')) ?? 'coverage-e2e/raw');
 const outDir = path.dirname(rawDir);
 
@@ -71,27 +71,13 @@ const jsFiles = [];
   }
 })(path.join(ROOT, 'js'));
 
-/** Splits a source text into lines that carry code, with the offset of their first code character. */
+/** The offsets of the lines that carry code: not empty, not a comment, not only closing braces and brackets. */
 function codeLines(text) {
   const lines = [];
   let offset = 0;
-  let inBlockComment = false;
-  for (const raw of text.split('\n')) {
-    const lead = raw.length - raw.trimStart().length;
-    let t = raw.trim();
-    let isCode = t.length > 0;
-    if (inBlockComment) {
-      isCode = false;
-      if (t.includes('*/')) inBlockComment = false;
-    } else if (t.startsWith('/*')) {
-      isCode = false;
-      if (!t.includes('*/')) inBlockComment = true;
-    } else if (t.startsWith('//') || t.startsWith('*')) {
-      isCode = false;
-    } else if (/^[\]\[(){},;\s]*$/.test(t)) {
-      isCode = false; // closing braces and brackets only
-    }
-    if (isCode) lines.push(offset + lead);
+  const blanked = text.replace(/^[ \t]*\/\*[\s\S]*?\*\//gm, (comment) => comment.replace(/[^\n]/g, ' '));
+  for (const raw of blanked.split('\n')) {
+    if (!/^\s*(?:\/\/|[\][(){},;\s]*$)/.test(raw)) lines.push(offset + raw.length - raw.trimStart().length);
     offset += raw.length + 1;
   }
   return lines;
@@ -115,7 +101,7 @@ for (const rel of jsFiles.sort()) {
   totalCovered += covered;
 }
 
-const pct = (a, b) => (b === 0 ? 100 : (a / b) * 100);
+const pct = (a, b) => (a / b) * 100;
 const width = Math.max(...rows.map((r) => r.file.length), 10);
 console.log(`${'File'.padEnd(width)}  Lines  Run   %`);
 for (const r of rows) {
@@ -130,7 +116,7 @@ fs.writeFileSync(
   JSON.stringify({ totalLines, totalCovered, percent: Number(total.toFixed(2)), files: rows }, null, 1) + '\n',
 );
 
-if (!Number.isNaN(failUnder) && total < failUnder) {
+if (total < failUnder) {
   console.error(`E2E line coverage ${total.toFixed(2)}% is below the required ${failUnder}%.`);
   process.exit(1);
 }

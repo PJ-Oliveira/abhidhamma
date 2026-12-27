@@ -1062,7 +1062,7 @@ const CHAPTER_2_CETASIKAS_52: readonly NaryChallengeItem[] = [
     asRef: "AS II.5",
     code: "Cet-18",
     pali: "Lobha",
-    name: { pt: "Avidez (Lobha)", en: "Greed / Attachment (Lobha)", es: "Apego / Codicia (Lobha)" },
+    name: { pt: "Avidez (Lobha)", en: "Greed / Attachment (Lobha)", es: "Avidez / Apego (Lobha)" },
     formulaNote: {
       pt: "Ārammaṇaggahaṇalakkhaṇo (apego pegajoso como visgo). Presente nas 8 Lobhamūla Cittas.",
       en: "Characteristic of grasping and sticking to the object like birdlime. In 8 Lobha Cittas.",
@@ -1110,7 +1110,7 @@ const CHAPTER_2_CETASIKAS_52: readonly NaryChallengeItem[] = [
     asRef: "AS II.5",
     code: "Cet-21",
     pali: "Dosa",
-    name: { pt: "Aversão (Dosa / Paṭigha)", en: "Hatred / Ill-will (Dosa)", es: "Odio / Aversión (Dosa)" },
+    name: { pt: "Aversão (Dosa / Paṭigha)", en: "Hatred / Ill-will (Dosa)", es: "Aversión / Mala Voluntad (Dosa)" },
     formulaNote: {
       pt: "Caṇḍikkalakkhaṇo (ferocidade destrutiva como cobra irritada). Presente nas 2 Dosamūla Cittas.",
       en: "Characteristic of ferocity, burning agitation like provoked viper. In 2 Dosa Cittas.",
@@ -1206,7 +1206,7 @@ const CHAPTER_2_CETASIKAS_52: readonly NaryChallengeItem[] = [
     asRef: "AS II.5",
     code: "Cet-27",
     pali: "Vicikicchā",
-    name: { pt: "Dúvida Cética / Incerteza Paralisante (Vicikicchā)", en: "Sceptical Doubt (Vicikicchā)", es: "Duda Escéptica (Vicikicchā)" },
+    name: { pt: "Dúvida Cética / Incerteza Paralisante (Vicikicchā)", en: "Sceptical Doubt (Vicikicchā)", es: "Duda Escéptica / Incertidumbre Paralizante (Vicikicchā)" },
     formulaNote: {
       pt: "Saṃsayalakkhaṇā (hesitação entre duas opções; divide o citta). Presente apenas em 1 Citta (#11).",
       en: "Characteristic of wavering and indecision. Present only in 1 Citta (#11 Mohamūla).",
@@ -1304,7 +1304,7 @@ const CHAPTER_2_CETASIKAS_52: readonly NaryChallengeItem[] = [
     asRef: "AS II.6",
     code: "Cet-33",
     pali: "Adosa",
-    name: { pt: "Não-Aversão / Bondade Amorosa (Adosa / Mettā)", en: "Non-Hatred / Loving-kindness (Adosa)", es: "No-Odio / Benevolencia (Adosa)" },
+    name: { pt: "Não-Aversão / Benevolência (Adosa / Mettā)", en: "Non-Hatred / Loving-kindness (Adosa)", es: "No Aversión / Benevolencia (Adosa / Mettā)" },
     formulaNote: {
       pt: "Acaṇḍikkalakkhaṇo (mansidão benévola como amigo amoroso). Em 59/91 Cittas.",
       en: "Characteristic of absence of ferocity; genuine gentle friendliness. In 59/91 Cittas.",
@@ -1619,7 +1619,7 @@ const CHAPTER_2_CETASIKAS_52: readonly NaryChallengeItem[] = [
     formulaNote: {
       pt: "Dhammasabhāvapaṭivedhalakkhaṇaṃ (penetração da natureza real anicca-dukkha-anattā). 47 ou 79 (121c).",
       en: "Characteristic of penetrating ultimate reality as it is. 47 (89c) or 79 (121c).",
-      es: "Característica de penetrar la verdadera naturaleza de las cosas. 47 (89c) o 79 (121c).",
+      es: "Dhammasabhāvapaṭivedhalakkhaṇaṃ (penetración de la naturaleza real anicca-dukkha-anattā). 47 (89c) o 79 (121c).",
     },
     primaryGroup: "sobhana",
     secondaryGroup: "pannindriya",

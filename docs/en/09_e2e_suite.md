@@ -1,5 +1,8 @@
 # End-to-end suite: state, fixes and coverage (December 2026)
 
+> This page is the record of the first repair of the suite. The current suites, commands and numbers are in
+> [12_testing.md](12_testing.md).
+
 ## How to run
 
 Two real-browser suites exist:

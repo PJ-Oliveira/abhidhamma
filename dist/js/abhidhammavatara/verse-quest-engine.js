@@ -1,5 +1,5 @@
-import { localDayString } from "./study-engine.js?v=9d252d06";
-import { mergeConfusionLogs, recordConfusion, sanitizeConfusionLog, spreadConfusables } from "./confusion-engine.js?v=9d252d06";
+import { localDayString } from "./study-engine.js?v=39e701e1";
+import { mergeConfusionLogs, recordConfusion, sanitizeConfusionLog, spreadConfusables } from "./confusion-engine.js?v=39e701e1";
 const DAY_MS = 86_400_000;
 const RETRY_MS = 10 * 60_000;
 export const PASS_ACCURACY = 0.9;
@@ -121,6 +121,15 @@ function shuffle(items, rng) {
 function pickDistinct(pool, count, rng) {
     return shuffle(pool, rng).slice(0, count);
 }
+function foldText(text) {
+    return text.normalize("NFD").replace(/[^\p{L}\p{N}]+/gu, "").toLowerCase();
+}
+function isSameMeaning(a, b) {
+    return (foldText(a.lines.join("")) === foldText(b.lines.join("")) ||
+        foldText(a.tr.pt) === foldText(b.tr.pt) ||
+        foldText(a.tr.en) === foldText(b.tr.en) ||
+        foldText(a.tr.es) === foldText(b.tr.es));
+}
 export function exerciseLevelFor(state) {
     const next = (state?.level ?? 0) + 1;
     return (next > 5 ? 5 : next);
@@ -131,14 +140,27 @@ export function buildExercise(bank, verseN, level, rng = Math.random) {
     if (level === 1) {
         const sameChapter = bank.filter((v) => v.chapter === verse.chapter && v.n !== verseN);
         const others = sameChapter.length >= 3 ? sameChapter : bank.filter((v) => v.n !== verseN);
-        const wrong = pickDistinct(others, 3, rng).map((v) => v.n);
-        return { level: 1, verseN, optionVerseNs: shuffle([verseN, ...wrong], rng) };
+        const options = [verse];
+        for (const v of shuffle(others, rng)) {
+            if (options.length === 4)
+                break;
+            if (!options.some((o) => isSameMeaning(o, v)))
+                options.push(v);
+        }
+        return { level: 1, verseN, optionVerseNs: shuffle(options.map((v) => v.n), rng) };
     }
     const idx = words.map((_, i) => i);
     if (level === 2) {
         const long = idx.filter((i) => foldWord(words[i]).length >= 4);
         const pool = long.length >= 2 ? long : idx;
-        const hidden = pickDistinct(pool, Math.min(2, pool.length), rng).sort((a, b) => a - b);
+        const seen = new Set();
+        const hidden = shuffle(pool, rng)
+            .filter((i) => {
+            const key = foldWord(words[i]);
+            return seen.has(key) ? false : (seen.add(key), true);
+        })
+            .slice(0, 2)
+            .sort((a, b) => a - b);
         const correct = hidden.map((i) => words[i]);
         const chapterWords = new Set();
         for (const v of bank) {
@@ -448,6 +470,9 @@ export function buildBossSession(bank, progress, chapter, rng = Math.random) {
 }
 export function bossVictory(correct, total) {
     return total > 0 && correct / total >= BOSS_PASS_RATIO;
+}
+export function currentStreak(progress, now = Date.now()) {
+    return progress.lastDay === localDayString(now) || progress.lastDay === previousDay(now) ? progress.streakDays : 0;
 }
 export function recordBossResult(bank, progress, chapter, correct, total) {
     const won = bossVictory(correct, total);

@@ -94,6 +94,7 @@ interface ExportDocLabels {
   goToFullToc: string;
   backToFullToc: string;
   coverSubtitleSingle: string;
+  coverSubtitleTranslation: string;
   coverTitleFull: string;
   coverSubtitleFull: string;
   landmarkToc: string;
@@ -118,6 +119,7 @@ function getExportDocLabels(langMode: LangMode): ExportDocLabels {
       goToFullToc: "↑ Go to General Index",
       backToFullToc: "↑ Back to General Index",
       coverSubtitleSingle: "Tipiṭaka Chaṭṭha Saṅgāyana Edition — Pāḷi & Translation",
+      coverSubtitleTranslation: "Tipiṭaka Chaṭṭha Saṅgāyana Edition — Translation",
       coverTitleFull: "Abhidhamma Piṭaka — Complete Collection",
       coverSubtitleFull: "Canonical Texts (Mūla), Commentaries (Aṭṭhakathā), Subcommentaries (Ṭīkā & Anuṭīkā), Treatises & Visuddhimagga",
       landmarkToc: "Table of Contents",
@@ -140,6 +142,7 @@ function getExportDocLabels(langMode: LangMode): ExportDocLabels {
       goToFullToc: "↑ Ir al Índice General de la Colección",
       backToFullToc: "↑ Volver al Índice General de la Colección",
       coverSubtitleSingle: "Edición Tipiṭaka Chaṭṭha Saṅgāyana — Pāḷi y Traducción",
+      coverSubtitleTranslation: "Edición Tipiṭaka Chaṭṭha Saṅgāyana — Traducción",
       coverTitleFull: "Abhidhamma Piṭaka — Colección Completa",
       coverSubtitleFull: "Textos Canónicos (Mūla), Comentarios (Aṭṭhakathā), Subcomentarios (Ṭīkā y Anuṭīkā), Tratados y Visuddhimagga",
       landmarkToc: "Índice",
@@ -150,7 +153,7 @@ function getExportDocLabels(langMode: LangMode): ExportDocLabels {
   return {
     docLang,
     glossaryTitle: "Glossário Pāḷi",
-    tocTitleSingle: "Índice Geral (Obras, Comentários, Capítulos e Subcapítulos)",
+    tocTitleSingle: "Índice Geral (Partes, Capítulos e Subcapítulos)",
     tocTitleFull: "Índice Geral — Tratados, Obras, Comentários, Capítulos e Subcapítulos",
     navAnalyticalTitle: "Índice Analítico (Partes, Capítulos e Subcapítulos)",
     navFullAnalyticalTitle: "Índice Analítico Completo (Tratados, Obras, Comentários, Capítulos e Subcapítulos)",
@@ -161,12 +164,20 @@ function getExportDocLabels(langMode: LangMode): ExportDocLabels {
     goToFullToc: "↑ Ir para o Índice Geral da Coleção",
     backToFullToc: "↑ Voltar ao Índice Geral da Coleção",
     coverSubtitleSingle: "Edição Tipiṭaka Chaṭṭha Saṅgāyana — Pāḷi & Tradução",
+      coverSubtitleTranslation: "Edição Tipiṭaka Chaṭṭha Saṅgāyana — Tradução",
     coverTitleFull: "Abhidhamma Piṭaka — Coleção Completa",
     coverSubtitleFull: "Textos Canônicos (Mūla), Comentários (Aṭṭhakathā), Subcomentários (Ṭīkā & Anuṭīkā), Tratados e Visuddhimagga",
     landmarkToc: "Índice",
     landmarkStart: "Início do Texto",
     landmarkStartCorpus: "Início do Corpus",
   };
+}
+
+function coverSubtitle(langMode: LangMode, group: string | undefined): string {
+  const labels = getExportDocLabels(langMode);
+  // Modern books are neither from the Tipiṭaka nor in Pāḷi.
+  if (group === "comentarios") return getGroupDisplayTitle(group, labels.docLang);
+  return langMode.startsWith("pali") ? labels.coverSubtitleSingle : labels.coverSubtitleTranslation;
 }
 
 export function buildGlossaryHtml(
@@ -269,11 +280,11 @@ const PART_TITLES_BY_LANG: Record<"pt" | "en" | "es", Record<string, string>> = 
   },
   es: {
     mula: "Mūla (Texto Raíz)",
-    nidanakatha: "Nidānakathā (Introducción Comentarial)",
+    nidanakatha: "Nidānakathā (Introducción del Comentario)",
     attha: "Aṭṭhakathā (Comentario)",
     tika: "Ṭīkā (Subcomentario)",
     anutika: "Anuṭīkā (Sub-subcomentario)",
-    texto: "Texto Integral",
+    texto: "Texto Completo",
   },
 };
 
@@ -325,24 +336,16 @@ const GROUP_AUTHORS: Record<string, string> = {
   abhidhamma: "Tipiṭaka (Chaṭṭha Saṅgāyana) · Ācariya Buddhaghosa · Ācariya Dhammapāla",
   visuddhimagga: "Bhadantācariya Buddhaghosa · Ācariya Dhammapāla",
   outros: "Ācariya Buddhadatta · Ācariya Anuruddha",
-  comentarios: "Nina van Gorkom",
 };
 
-const WORK_AUTHORS: Record<string, string> = {
-  "the-buddhas-path": "Nina van Gorkom",
-  "introduction-to-the-abhidhamma": "Nina van Gorkom",
-  "buddhism-in-daily-life": "Nina van Gorkom",
-  "abhidhamma-in-daily-life": "Nina van Gorkom",
-  "the-conditionality-of-life": "Nina van Gorkom",
-  "the-buddhist-teaching-on-physical-phenomena": "Nina van Gorkom",
-  "path-without-ownership": "Robert Kirkpatrick",
-  "lessons-in-abhidhamma": "Bhikkhu Subhūti",
-  "dhamma-now": "Sarah Procter Abbott",
-  "dhamma-now-2": "Sarah Procter Abbott",
-};
+/** The manifest names the author of each modern book; the classical groups share theirs. */
+function getAuthor(group: string, author?: string): string {
+  return author ?? GROUP_AUTHORS[group] ?? "Abhidhamma Piṭaka Tradition";
+}
 
-function getAuthor(workId: string, group: string): string {
-  return WORK_AUTHORS[workId] ?? GROUP_AUTHORS[group] ?? "Abhidhamma Piṭaka Tradition";
+function corpusAuthors(manifest: Manifest): string {
+  const modern = (manifest.groups.comentarios ?? []).flatMap((work) => work.author ?? []);
+  return [...new Set(["Buddha", "Buddhaghosa", "Dhammapāla", "Anuruddha", "Buddhadatta", ...modern])].join("; ");
 }
 
 // ── CRC32 & Minimal ZIP encoder ──────────────────────────────────────────────
@@ -377,7 +380,16 @@ export function writeUint32LE(view: DataView, offset: number, value: number): vo
   view.setUint32(offset, value, true);
 }
 
-export function buildZip(entries: ZipEntry[]): Uint8Array {
+/** Time and date in the MS-DOS form that ZIP headers use (local time, two-second steps, years from 1980). */
+function dosTimeAndDate(when: Date): [time: number, date: number] {
+  return [
+    (when.getHours() << 11) | (when.getMinutes() << 5) | (when.getSeconds() >> 1),
+    (Math.max(0, when.getFullYear() - 1980) << 9) | ((when.getMonth() + 1) << 5) | when.getDate(),
+  ];
+}
+
+export function buildZip(entries: ZipEntry[], when: Date = new Date()): Uint8Array {
+  const [dosTime, dosDate] = dosTimeAndDate(when);
   const enc = new TextEncoder();
   const fileData: Array<{ name: Uint8Array; data: Uint8Array; crc: number; offset: number; flags: number }> = [];
   const parts: Uint8Array[] = [];
@@ -395,8 +407,8 @@ export function buildZip(entries: ZipEntry[]): Uint8Array {
     writeUint16LE(lv, 4, 20);
     writeUint16LE(lv, 6, flags);
     writeUint16LE(lv, 8, 0);      // store
-    writeUint16LE(lv, 10, 0);
-    writeUint16LE(lv, 12, 0);
+    writeUint16LE(lv, 10, dosTime);
+    writeUint16LE(lv, 12, dosDate);
     writeUint32LE(lv, 14, crc);
     writeUint32LE(lv, 18, data.length);
     writeUint32LE(lv, 22, data.length);
@@ -419,8 +431,8 @@ export function buildZip(entries: ZipEntry[]): Uint8Array {
     writeUint16LE(cv, 6, 20);
     writeUint16LE(cv, 8, flags);
     writeUint16LE(cv, 10, 0);
-    writeUint16LE(cv, 12, 0);
-    writeUint16LE(cv, 14, 0);
+    writeUint16LE(cv, 12, dosTime);
+    writeUint16LE(cv, 14, dosDate);
     writeUint32LE(cv, 16, crc);
     writeUint32LE(cv, 20, data.length);
     writeUint32LE(cv, 24, data.length);
@@ -622,12 +634,8 @@ export function segToHtml(
   const ptText = seg.pt != null ? String(seg.pt) : "";
   const esText = seg.es != null ? String(seg.es) : "";
 
-  const isEnglishBase = Boolean(
-    paliText &&
-      (isCommentary ||
-        paliText === enText ||
-        (!enText && /\b(the|and|is|of|to|chapter|preface|introduction|part|appendix|contents)\b/i.test(paliText)))
-  );
+  // Modern books keep their English original in the "pali" field.
+  const isEnglishBase = paliText !== "" && (isCommentary || paliText === enText);
   const forcePaliLinkTest = !isEnglishBase && !langMode.startsWith("pali") && hasMappedTerm(paliText, termsMap);
   const showPali = langMode.startsWith("pali") || forcePaliLinkTest;
   const showEn =
@@ -684,9 +692,11 @@ export function segToHtml(
   }
 
   let asidesHtml = "";
-  if (seg.notes && seg.notes.length > 0) {
+  const own = showEs ? seg.notes_es : showPt ? undefined : seg.notes_en;
+  const notes = own ?? seg.notes;
+  if (notes && notes.length > 0) {
     const safeSegId = String(seg.id).replace(/[^a-zA-Z0-9_-]/g, "_");
-    seg.notes.forEach((note, idx) => {
+    notes.forEach((note, idx) => {
       const noteId = notePrefix ? `${notePrefix}_note_${safeSegId}_${idx}` : `note_${safeSegId}_${idx}`;
       inner += ` <a epub:type="noteref" class="footnote-ref" href="#${noteId}"><sup>[${idx + 1}]</sup></a>`;
       asidesHtml += `\n<aside epub:type="footnote" id="${noteId}" class="epub-footnote"><p>${escHtml(note)}</p></aside>`;
@@ -1696,6 +1706,41 @@ function renderChaptersTocListHtml(
   return `<ol>\n${items.join("\n")}\n</ol>`;
 }
 
+// ── Loading the text ─────────────────────────────────────────────────────────
+
+const LOAD_ATTEMPTS = 3;
+
+/** Part of a book that could not be loaded; the export stops instead of producing a book with a hole in it. */
+class MissingTextError extends Error {
+  constructor(readonly place: string, cause: unknown) {
+    super(`Could not load ${place}`, { cause });
+  }
+}
+
+async function loadPartSegments(workId: string, files: string[], place: string): Promise<Segment[]> {
+  const segments: Segment[] = [];
+  for (const file of files) {
+    for (let attempt = 1; ; attempt++) {
+      try {
+        const res = await fetch(`data/works/${workId}/${file}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status} fetching ${file}`);
+        segments.push(...((await res.json()) as Segment[]));
+        break;
+      } catch (err) {
+        if (attempt === LOAD_ATTEMPTS) throw new MissingTextError(place, err);
+        await new Promise((resolve) => setTimeout(resolve, 250 * attempt));
+      }
+    }
+  }
+  return segments;
+}
+
+function failureMessage(err: unknown): string {
+  return err instanceof MissingTextError
+    ? t("exportMissingText", settings.uiLang).replace("{place}", err.place)
+    : t("exportFailed", settings.uiLang);
+}
+
 // ── PDF Builder (Single Work & Full Corpus) ──────────────────────────────────
 
 export function buildPrintHtml(
@@ -1704,12 +1749,12 @@ export function buildPrintHtml(
   langMode: LangMode,
   glossaryHtml: string,
   termsMap: Map<string, string>,
-  workId?: string,
+  author?: string,
   group?: string,
   partSections?: PartExportSection[],
   embeddedFonts?: EmbeddedPrintFonts
 ): string {
-  const author = getAuthor(workId ?? "", group ?? "");
+  const authorName = getAuthor(group ?? "", author);
   const baseHref = getBaseHref();
   const css = buildPrintCss(baseHref, embeddedFonts);
   const labels = getExportDocLabels(langMode);
@@ -1764,16 +1809,15 @@ export function buildPrintHtml(
 <html lang="${labels.docLang}">
 <head>
 <meta charset="utf-8"/>
-<base href="${escHtml(baseHref)}"/>
-<meta name="author" content="${escHtml(author)}"/>
+<meta name="author" content="${escHtml(authorName)}"/>
 <title>${escHtml(title)}</title>
 <style>${css}</style>
 </head>
 <body>
 <div class="print-cover">
   <h1>${escHtml(title)}</h1>
-  <p class="subtitle">${escHtml(labels.coverSubtitleSingle)}</p>
-  <p class="author">${escHtml(author)}</p>
+  <p class="subtitle">${escHtml(coverSubtitle(langMode, group))}</p>
+  <p class="author">${escHtml(authorName)}</p>
 </div>
 <nav class="print-toc" id="toc_top">
   <h1>${escHtml(labels.tocTitleSingle)}</h1>
@@ -1841,18 +1885,7 @@ export async function buildFullCorpusPrintHtml(
         const partAnchor = `${partPrefix}_top`;
         const partTitle = getPartDisplayTitle(partKey, part.label, labels.docLang);
 
-        const segs: Segment[] = [];
-        for (const file of part.files) {
-          try {
-            const res = await fetch(`data/works/${work.id}/${file}`);
-            if (res.ok) {
-              const chunk = (await res.json()) as Segment[];
-              segs.push(...chunk);
-            }
-          } catch {
-            // skip missing chunk
-          }
-        }
+        const segs = await loadPartSegments(work.id, part.files, `${work.title} — ${partTitle}`);
         if (segs.length === 0) continue;
 
         const { bodyHtml, chapters } = buildSectionBodyAndToc(
@@ -1901,7 +1934,6 @@ export async function buildFullCorpusPrintHtml(
 <html lang="${labels.docLang}">
 <head>
 <meta charset="utf-8"/>
-<base href="${escHtml(baseHref)}"/>
 <title>${escHtml(labels.coverTitleFull)}</title>
 <style>${css}</style>
 </head>
@@ -1940,7 +1972,9 @@ function openPrintWindow(html: string, title: string): void {
   if (!w) {
     const a = document.createElement("a");
     a.href = url;
-    const slug = title.replace(/[^\w\s-]/g, "").trim().replace(/\s+/g, "_").toLowerCase();
+    // "Dhammasaṅgaṇī" becomes "dhammasangani", not "dhammasaga".
+    const plain = title.normalize("NFD").replace(/\p{M}/gu, "").replace(/[^\w\s-]/g, "");
+    const slug = plain.trim().replace(/[\s_]+/g, "_").toLowerCase();
     a.download = (slug || "export") + ".html";
     document.body.appendChild(a);
     a.click();
@@ -1982,8 +2016,8 @@ ${subPoints ? subPoints + "\n" : ""}${indent}</navPoint>`;
 
 function renderLocalPartTocXhtml(
   chapters: ChapterTocNode[],
-  hrefPrefix: string = "",
-  headingTitle: string = "Sumário desta Parte (Capítulos e Subcapítulos)"
+  hrefPrefix: string,
+  headingTitle: string
 ): string {
   if (chapters.length === 0) return "";
   return `<div class="local-toc">
@@ -2000,12 +2034,12 @@ export function buildEpub(
   termsMap: Map<string, string>,
   fontReg: Uint8Array,
   fontIta: Uint8Array,
-  workId?: string,
+  author?: string,
   group?: string,
   partSections?: PartExportSection[]
 ): Uint8Array {
   const enc = new TextEncoder();
-  const author = getAuthor(workId ?? "", group ?? "");
+  const authorName = getAuthor(group ?? "", author);
   const labels = getExportDocLabels(langMode);
   const grpTitle = group ? getGroupDisplayTitle(group, labels.docLang) : "Abhidhamma Piṭaka";
   const bookUid = `abhidhamma-export-${Date.now()}`;
@@ -2100,7 +2134,7 @@ ${glossaryHtml}
 <div class="part-header-box">
   <div class="breadcrumb-line">${escHtml(grpTitle)}</div>
   <h1>${escHtml(title)}</h1>
-  <div class="part-subtitle">${escHtml(author)}</div>
+  <div class="part-subtitle">${escHtml(authorName)}</div>
 </div>
 <nav epub:type="toc" id="toc">
   <h1>${escHtml(labels.navAnalyticalTitle)}</h1>
@@ -2136,7 +2170,7 @@ ${hasGlossary ? `    <li><a epub:type="glossary" href="glossary.xhtml">${escHtml
 <package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid" version="3.0">
 <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
   <dc:title>${escHtml(title)}</dc:title>
-  <dc:creator>${escHtml(author)}</dc:creator>
+  <dc:creator>${escHtml(authorName)}</dc:creator>
   <dc:language>${labels.docLang}</dc:language>
   <dc:identifier id="uid">${bookUid}</dc:identifier>
   <meta property="dcterms:modified">${new Date().toISOString().replace(/\.\d+Z$/, "Z")}</meta>
@@ -2294,18 +2328,7 @@ export async function buildFullCorpusEpub(
         const href = `${fileId}.xhtml`;
         const partTitle = getPartDisplayTitle(partKey, part.label, labels.docLang);
 
-        const partSegs: Segment[] = [];
-        for (const file of part.files) {
-          try {
-            const res = await fetch(`data/works/${work.id}/${file}`);
-            if (res.ok) {
-              const segs = (await res.json()) as Segment[];
-              partSegs.push(...segs);
-            }
-          } catch {
-            // skip broken chunk
-          }
-        }
+        const partSegs = await loadPartSegments(work.id, part.files, `${work.title} — ${partTitle}`);
         if (partSegs.length === 0) continue;
 
         const { bodyHtml, chapters } = buildSectionBodyAndToc(
@@ -2560,7 +2583,7 @@ ${hasGlossary ? `    <li><a epub:type="glossary" href="glossary.xhtml">${escHtml
 <package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uid" version="3.0">
 <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
   <dc:title>${escHtml(labels.coverTitleFull)}</dc:title>
-  <dc:creator>Buddha; Buddhaghosa; Dhammapāla; Anuruddha; Buddhadatta; Nina van Gorkom</dc:creator>
+  <dc:creator>${escHtml(corpusAuthors(manifest))}</dc:creator>
   <dc:language>${labels.docLang}</dc:language>
   <dc:identifier id="uid">${bookUid}</dc:identifier>
   <meta property="dcterms:modified">${new Date().toISOString().replace(/\.\d+Z$/, "Z")}</meta>
@@ -2670,23 +2693,6 @@ export function sliceSegmentsByChapterRange(
   return all.slice(startPos, endPos);
 }
 
-async function fetchWorkSegments(
-  workId: string,
-  files: string[],
-  chapters: TocEntry[],
-  fromChapIdx: number | null,
-  toChapIdx: number | null
-): Promise<Segment[]> {
-  const all: Segment[] = [];
-  for (const file of files) {
-    const res = await fetch(`data/works/${workId}/${file}`);
-    if (!res.ok) throw new Error(`HTTP ${res.status} fetching ${file}`);
-    const segs = (await res.json()) as Segment[];
-    all.push(...segs);
-  }
-  return sliceSegmentsByChapterRange(all, chapters, fromChapIdx, toChapIdx);
-}
-
 // ── UI helpers ────────────────────────────────────────────────────────────────
 
 function makeSelect(id: string): HTMLSelectElement {
@@ -2697,9 +2703,12 @@ function makeSelect(id: string): HTMLSelectElement {
   return s;
 }
 
-function makeLabel(text: string): HTMLLabelElement {
+const LABEL_CSS = "font-size:.85em;color:var(--text-muted);display:block;margin-top:.6em;";
+
+function makeLabel(text: string, forId: string): HTMLLabelElement {
   const l = document.createElement("label");
-  l.style.cssText = "font-size:.85em;color:var(--text-muted);display:block;margin-top:.6em;";
+  l.htmlFor = forId;
+  l.style.cssText = LABEL_CSS;
   l.textContent = text;
   return l;
 }
@@ -2726,7 +2735,7 @@ export function initExportPanel(
     for (const work of works) allWorks.push({ group, work });
   }
 
-  container.appendChild(makeLabel(t("exportWork", settings.uiLang)));
+  container.appendChild(makeLabel(t("exportWork", settings.uiLang), "export-work"));
   const workSel = makeSelect("export-work");
 
   const optAll = document.createElement("option");
@@ -2747,17 +2756,23 @@ export function initExportPanel(
   }
   container.appendChild(workSel);
 
-  container.appendChild(makeLabel(t("exportPart", settings.uiLang)));
+  const partsTitle = document.createElement("div");
+  partsTitle.id = "export-parts-title";
+  partsTitle.style.cssText = LABEL_CSS;
+  partsTitle.textContent = t("exportPart", settings.uiLang);
+  container.appendChild(partsTitle);
   const partsDiv = document.createElement("div");
   partsDiv.id = "export-parts";
+  partsDiv.setAttribute("role", "group");
+  partsDiv.setAttribute("aria-labelledby", partsTitle.id);
   partsDiv.style.cssText = "margin-bottom:.8em;";
   container.appendChild(partsDiv);
 
   const chapDiv = document.createElement("div");
   chapDiv.id = "export-chapters";
-  const chapFromLabel = makeLabel(t("exportChaptersFrom", settings.uiLang));
+  const chapFromLabel = makeLabel(t("exportChaptersFrom", settings.uiLang), "export-from");
   const chapFromSel = makeSelect("export-from");
-  const chapToLabel = makeLabel(t("exportChaptersTo", settings.uiLang));
+  const chapToLabel = makeLabel(t("exportChaptersTo", settings.uiLang), "export-to");
   const chapToSel = makeSelect("export-to");
   chapDiv.appendChild(chapFromLabel);
   chapDiv.appendChild(chapFromSel);
@@ -2765,7 +2780,7 @@ export function initExportPanel(
   chapDiv.appendChild(chapToSel);
   container.appendChild(chapDiv);
 
-  container.appendChild(makeLabel(t("exportLang", settings.uiLang)));
+  container.appendChild(makeLabel(t("exportLang", settings.uiLang), "export-lang"));
   const langSel = makeSelect("export-lang");
   const canonicalLangOptions: Array<[LangMode, string]> = [
     ["en", t("exportLangEn", settings.uiLang)],
@@ -2829,8 +2844,8 @@ export function initExportPanel(
       } else {
         langSel.value = "pali+pt";
       }
-    } else if (prevVal && opts.some(([v]) => v === prevVal)) {
-      langSel.value = prevVal;
+    } else {
+      langSel.value = opts.some(([v]) => v === prevVal) ? prevVal : `pali+${settings.translationLang}`;
     }
   }
 
@@ -2844,6 +2859,7 @@ export function initExportPanel(
   container.appendChild(epubBtn);
 
   const statusDiv = document.createElement("div");
+  statusDiv.setAttribute("role", "status");
   statusDiv.style.cssText = "font-size:.8em;color:var(--text-muted);margin-top:.5em;min-height:1.2em;";
   container.appendChild(statusDiv);
 
@@ -2898,7 +2914,7 @@ export function initExportPanel(
     partsDiv.innerHTML = "";
     for (const partKey of orderedPartKeys(work.parts)) {
       const label = document.createElement("label");
-      label.style.cssText = "display:flex;align-items:center;gap:6px;margin:.25em 0;cursor:pointer;";
+      label.style.cssText = "display:flex;align-items:center;gap:6px;margin:.25em 0;min-height:24px;cursor:pointer;";
       const cb = document.createElement("input");
       cb.type = "checkbox";
       cb.value = partKey;
@@ -2958,7 +2974,7 @@ export function initExportPanel(
         statusDiv.textContent = "";
       } catch (err) {
         log.error("full corpus export failed", err);
-        statusDiv.textContent = t("exportFailed", settings.uiLang);
+        statusDiv.textContent = failureMessage(err);
       } finally {
         pdfBtn.disabled = false;
         epubBtn.disabled = false;
@@ -3000,12 +3016,12 @@ export function initExportPanel(
         const pTitle = getPartDisplayTitle(partKey, part.label, docLang);
         partLabel += (partLabel ? " + " : "") + pTitle;
         const partChapters = getChapterToc(work, partKey);
-        const segs = await fetchWorkSegments(
-          work.id,
-          part.files,
+        // The chapter range is only offered, and so only set, when a single part is selected.
+        const segs = sliceSegmentsByChapterRange(
+          await loadPartSegments(work.id, part.files, `${work.title} — ${pTitle}`),
           partChapters,
-          partKeys.length === 1 ? fromChapIdx : null,
-          partKeys.length === 1 ? toChapIdx : null
+          fromChapIdx,
+          toChapIdx
         );
         allSegs = allSegs.concat(segs);
         partSegsList.push({ partKey, partTitle: pTitle, segs });
@@ -3059,7 +3075,7 @@ export function initExportPanel(
           langMode,
           glossaryHtml,
           termsMap,
-          work.id,
+          work.author,
           workGroup,
           partSections,
           embeddedFonts
@@ -3086,7 +3102,7 @@ export function initExportPanel(
           termsMap,
           fontReg,
           fontIta,
-          work.id,
+          work.author,
           workGroup,
           partSections
         );
@@ -3096,7 +3112,7 @@ export function initExportPanel(
       statusDiv.textContent = "";
     } catch (err) {
       log.error("export failed", err);
-      statusDiv.textContent = t("exportFailed", settings.uiLang);
+      statusDiv.textContent = failureMessage(err);
     } finally {
       pdfBtn.disabled = false;
       epubBtn.disabled = false;

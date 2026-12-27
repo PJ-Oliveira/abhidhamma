@@ -1,8 +1,11 @@
 import json
 import re
+import sys
 from pathlib import Path
 
-ROOT_DIR = Path("./source-folder/abhidhamma-pitaka-trilingue-site")
+if len(sys.argv) != 2:
+    sys.exit("usage: fix_issues.py SITE_FOLDER  (one-off migration: it rewrites the data of that folder)")
+ROOT_DIR = Path(sys.argv[1])
 
 # 1. Fix Dictionary (PT and ES)
 DICT_DIR = ROOT_DIR / "data" / "dictionary"

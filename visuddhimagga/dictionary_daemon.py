@@ -25,8 +25,8 @@ class DictionaryBatch(BaseModel):
     entries: List[DictionaryEntry]
 
 apps = [
-    "visuddhimagga",
-    "abhidhammatthasangaha"
+    os.path.dirname(os.path.abspath(__file__)),
+    os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "abhidhammatthasangaha"))
 ]
 
 def load_missing_words():

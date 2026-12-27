@@ -21,9 +21,9 @@ CHAPTER_META = {
 RUPAS_28 = [
     # 4 Mahābhūta
     (1, "Pathavī-dhātu", "Mahābhūta (1/4)", "Mahābhūta (1/4)", "Mahābhūta (1/4)",
-     "Elemento Terra (solidez/extensão): o princípio de dureza ou suavidade que serve de suporte aos demais fenômenos materiais no mesmo kalāpa.",
+     "Elemento Terra (solidez/extensão): o princípio de dureza ou suavidade que serve de suporte aos demais dhammas materiais no mesmo kalāpa.",
      "Earth Element (solidity/extension): hardness or softness acting as foundation/support for co-arisen matter in a kalāpa.",
-     "Elemento Tierra (solidez/extensión): dureza o suavidad que sirve de soporte a los demás fenómenos materiales.",
+     "Elemento Tierra (solidez/extensión): dureza o suavidad que sirve de soporte a los demás dhammas materiales.",
      "Dureza ou suavidade (kakkhaḷatta).", "Hardness or softness (kakkhaḷatta).", "Dureza o suavidad (kakkhaḷatta).",
      "Atuar como fundação / suporte (patiṭṭhāna).", "Acting as foundation / support (patiṭṭhāna).", "Actuar como fundamento / soporte (patiṭṭhāna)."),
     (2, "Āpo-dhātu", "Mahābhūta (2/4)", "Mahābhūta (2/4)", "Mahābhūta (2/4)",
@@ -37,7 +37,7 @@ RUPAS_28 = [
      "Fire Element (heat/cold): thermal energy of maturation that ripens and maintains or ages matter.",
      "Elemento Fuego (calor/frío): energía térmica que madura, digiere o envejece la materia.",
      "Calor ou frio (uṇhatta).", "Heat or cold (uṇhatta).", "Calor o frío (uṇhatta).",
-     "Amadurecer os fenômenos materiais (paripācana).", "Maturing / ripening material phenomena (paripācana).", "Madurar los fenómenos materiales (paripācana)."),
+     "Amadurecer os dhammas materiais (paripācana).", "Maturing / ripening material phenomena (paripācana).", "Madurar los dhammas materiales (paripācana)."),
     (4, "Vāyo-dhātu", "Mahābhūta (4/4)", "Mahābhūta (4/4)", "Mahābhūta (4/4)",
      "Elemento Ar (distensão/movimento): princípio de suporte tensivo, pressão e deslocamento no espaço.",
      "Air Element (distension/motion): principle of supporting tension, pressure, and motion.",
@@ -85,7 +85,7 @@ RUPAS_28 = [
      "Impingir sobre o olho (cakkhuppaṭihanana).", "Impinging on the eye.", "Impactar en el ojo.",
      "Servir de campo/objeto para cakkhu-viññāṇa.", "Serving as object for eye-consciousness.", "Servir de objeto para cakkhu-viññāṇa."),
     (11, "Sadda", "Upādāya · Gocara (2/4)", "Upādāya · Gocara (2/4)", "Upādāya · Gocara (2/4)",
-     "Som: realidade derivada produzida exclusivamente por consciência (citta, ex.: fala) ou temperatura (utu, ex.: vento/trovão); objeto da consciência auditiva.",
+     "Som: realidade derivada produzida exclusivamente por citta (ex.: fala) ou temperatura (utu, ex.: vento/trovão); objeto da consciência auditiva.",
      "Sound: derived matter originated solely by consciousness (citta, e.g. speech) or temperature (utu); object of ear-consciousness.",
      "Sonido: materia derivada originada solo por citta o temperatura (utu); objeto de la conciencia auditiva.",
      "Impingir sobre o ouvido (sotappaṭihanana).", "Impinging on the ear.", "Impactar en el oído.",
@@ -125,7 +125,7 @@ RUPAS_28 = [
      "Fornecer suporte material para manodhātu e manoviññāṇadhātu.", "Providing material support for mind-element and mind-consciousness.", "Proveer soporte material a manodhātu y manoviññāṇadhātu.",
      "Sustentar esses estados mentais.", "Supporting those mental states.", "Sostener esos estados mentales."),
     (17, "Jīvitindriya (Rūpa-jīvita)", "Upādāya · Jīvita (1/1)", "Upādāya · Jīvita (1/1)", "Upādāya · Jīvita (1/1)",
-     "Faculdade vital material (gerada apenas por kamma): sustenta a vitalidade dos fenômenos materiais nascidos do kamma (como água que nutre o lótus).",
+     "Faculdade vital material (gerada apenas por kamma): sustenta a vitalidade dos dhammas materiais nascidos do kamma (como água que nutre o lótus).",
      "Material life faculty (kamma-born only): maintains and preserves kamma-born material phenomena in the same kalāpa.",
      "Facultad vital material (nacida solo de kamma): sostiene la vitalidad de la materia nacida de kamma.",
      "Proteção/manutenção da matéria nascida de kamma.", "Maintaining kamma-born matter.", "Mantener la materia nacida de kamma.",
@@ -147,13 +147,13 @@ RUPAS_28 = [
 
     # 2 Viññatti-rūpa
     (20, "Kāya-viññatti", "Upādāya · Viññatti (1/2)", "Upādāya · Viññatti (1/2)", "Upādāya · Viññatti (1/2)",
-     "Intimação / comunicação corporal: modo particular de tensão e movimento dos elementos originados pela mente (cittaja-vāyo) para comunicar intenção por gestos.",
+     "Intimação / comunicação corporal: modo particular de tensão e movimento dos elementos originados pelo citta (cittaja-vāyo) para comunicar intenção por gestos.",
      "Bodily intimation: special mode of movement/tension in citta-born air element communicating intention via bodily gesture.",
      "Intimación corporal: modo especial de movimiento en el elemento aire nacido de citta para comunicar intención por gestos.",
      "Alteração peculiar do movimento corporal comunicando intenção.", "Special mode of bodily movement conveying intention.", "Modo peculiar de movimiento corporal que comunica intención.",
      "Tornar conhecida a intenção através do corpo.", "Making intention known via body.", "Dar a conocer la intención mediante el cuerpo."),
     (21, "Vacī-viññatti", "Upādāya · Viññatti (2/2)", "Upādāya · Viññatti (2/2)", "Upādāya · Viññatti (2/2)",
-     "Intimação / comunicação vocal: modo particular dos elementos originados pela mente (cittaja-pathavī) que produz fala articulada comunicando intenção.",
+     "Intimação / comunicação vocal: modo particular dos elementos originados pelo citta (cittaja-pathavī) que produz fala articulada comunicando intenção.",
      "Vocal intimation: special mode of citta-born earth element striking vocal organs to produce speech communicating intention.",
      "Intimación vocal: modo especial del elemento tierra nacido de citta que produce habla articulada.",
      "Alteração peculiar dos órgãos vocais comunicando intenção.", "Special mode of vocal apparatus conveying intention.", "Modo peculiar del aparato vocal que comunica intención.",
@@ -161,7 +161,7 @@ RUPAS_28 = [
 
     # 3 Vikāra-rūpa
     (22, "Rūpassa Lahutā", "Upādāya · Vikāra (1/3)", "Upādāya · Vikāra (1/3)", "Upādāya · Vikāra (1/3)",
-     "Leveza da matéria: ausência de peso/letargia nos fenômenos materiais vivos originados por citta, utu e āhāra (nunca nos gerados apenas por kamma).",
+     "Leveza da matéria: ausência de peso/letargia nos dhammas materiais vivos originados por citta, utu e āhāra (nunca nos gerados apenas por kamma).",
      "Lightness of matter: buoyancy/non-sluggishness in living matter born of citta, utu, and āhāra (never in kamma-born matter alone).",
      "Ligereza de la materia: ausencia de pesadez en la materia viva originada por citta, utu y āhāra.",
      "Não-lentidão / agilidade da matéria (adandhatā).", "Non-sluggishness of matter (adandhatā).", "Agilidad / no-lentitud de la materia.",
@@ -197,7 +197,7 @@ RUPAS_28 = [
      "Decay / Aging of matter: the presence/maturation phase (ṭhiti, 49 sub-moments) driving matter toward dissolution.",
      "Decadencia / Envejecimiento de la materia: fase de presencia (ṭhiti, 49 submomentos) previa a la disolución.",
      "Amadurecimento e desgaste (paripāka).", "Maturing / aging (paripāka).", "Maduración y desgaste (paripāka).",
-     "Conduzir os fenômenos materiais à dissolução.", "Leading material phenomena toward breakup.", "Conducir los fenómenos materiales a la disolución."),
+     "Conduzir os dhammas materiais à dissolução.", "Leading material phenomena toward breakup.", "Conducir los dhammas materiales a la disolución."),
     (28, "Rūpassa Aniccatā", "Upādāya · Lakkhaṇa (4/4)", "Upādāya · Lakkhaṇa (4/4)", "Upādāya · Lakkhaṇa (4/4)",
      "Impermanência da matéria: dissolução / cessação (bhaṅga) ao término exato do 17º cittakkhaṇa.",
      "Impermanence of matter: complete breakup / dissolution (bhaṅga) at the exact end of the 17th cittakkhaṇa.",
@@ -231,7 +231,7 @@ def build_cards():
             "prompt": {
                 "pt": f"Defina o elemento material #{num}/28 ({pali}), sua característica (lakkhaṇa) e função (rasa).",
                 "en": f"Define material phenomenon #{num}/28 ({pali}), its characteristic (lakkhaṇa), and function (rasa).",
-                "es": f"Defina el fenómeno material #{num}/28 ({pali}), su característica (lakkhaṇa) y función (rasa).",
+                "es": f"Defina el dhamma material #{num}/28 ({pali}), su característica (lakkhaṇa) y función (rasa).",
             },
             "answer": {"pt": def_pt, "en": def_en, "es": def_es},
             "characteristics": {
@@ -261,14 +261,14 @@ def build_cards():
                 "es": "Rūpa · Ley Temporal Estricta",
             },
             "prompt": {
-                "pt": "Qual é a razão temporal exata entre a duração de uma unidade material (rūpa) e um momento de consciência (cittakkhaṇa), expressa também em submomentos?",
+                "pt": "Qual é a razão temporal exata entre a duração de uma unidade material (rūpa) e um momento de citta (cittakkhaṇa), expressa também em submomentos?",
                 "en": "What is the exact temporal ratio between the lifespan of one material unit (rūpa) and a consciousness-moment (cittakkhaṇa), including sub-moments?",
-                "es": "¿Cuál es la razón temporal exacta entre la duración de una unidad material (rūpa) y un momento de conciencia (cittakkhaṇa), incluyendo submomentos?",
+                "es": "¿Cuál es la razón temporal exacta entre la duración de una unidad material (rūpa) y un momento de citta (cittakkhaṇa), incluyendo submomentos?",
             },
             "answer": {
-                "pt": "Uma unidade material concreta (18 nipphanna-rūpa, junto com ākāsa e os 3 vikāras que acompanham seus kalāpas) perdura por EXATAMENTE 17 momentos de consciência (cittakkhaṇas) = 51 submomentos (1 uppāda + 49 ṭhiti + 1 bhaṅga). Exceções nos anipphanna-rūpas: os 2 viññatti-rūpas duram apenas 1 cittakkhaṇa (coextensivos com a citta que os gera), e os 4 lakkhaṇa-rūpas correspondem a fases isoladas (upacaya/santati = 1 submomento uppāda; jaratā = 49 submomentos ṭhiti; aniccatā = 1 submomento bhaṅga).",
+                "pt": "Uma unidade material concreta (18 nipphanna-rūpa, junto com ākāsa e os 3 vikāras que acompanham seus kalāpas) perdura por EXATAMENTE 17 momentos de citta (cittakkhaṇas) = 51 submomentos (1 uppāda + 49 ṭhiti + 1 bhaṅga). Exceções nos anipphanna-rūpas: os 2 viññatti-rūpas duram apenas 1 cittakkhaṇa (coextensivos com a citta que os gera), e os 4 lakkhaṇa-rūpas correspondem a fases isoladas (upacaya/santati = 1 submomento uppāda; jaratā = 49 submomentos ṭhiti; aniccatā = 1 submomento bhaṅga).",
                 "en": "One concrete material unit (18 nipphanna-rūpas, along with ākāsa and the 3 vikāras tracking their kalāpas) lasts for EXACTLY 17 consciousness-moments (cittakkhaṇas) = 51 sub-moments (1 uppāda + 49 ṭhiti + 1 bhaṅga). Exceptions among the 10 anipphanna-rūpas: the 2 viññatti-rūpas last only 1 cittakkhaṇa (co-extensive with their originating citta), and the 4 lakkhaṇa-rūpas denote single phases (upacaya/santati = 1 uppāda sub-moment; jaratā = 49 ṭhiti sub-moments; aniccatā = 1 bhaṅga sub-moment).",
-                "es": "Una unidad material concreta (18 nipphanna-rūpas, junto con ākāsa y los 3 vikāras) dura EXACTAMENTE 17 momentos de conciencia (cittakkhaṇas) = 51 submomentos (1 uppāda + 49 ṭhiti + 1 bhaṅga). Excepciones en los anipphanna-rūpas: los 2 viññatti-rūpas duran solo 1 cittakkhaṇa, y los 4 lakkhaṇa-rūpas designan fases individuales (upacaya/santati = 1 submomento uppāda; jaratā = 49 submomentos ṭhiti; aniccatā = 1 submomento bhaṅga).",
+                "es": "Una unidad material concreta (18 nipphanna-rūpas, junto con ākāsa y los 3 vikāras) dura EXACTAMENTE 17 momentos de citta (cittakkhaṇas) = 51 submomentos (1 uppāda + 49 ṭhiti + 1 bhaṅga). Excepciones en los anipphanna-rūpas: los 2 viññatti-rūpas duran solo 1 cittakkhaṇa, y los 4 lakkhaṇa-rūpas designan fases individuales (upacaya/santati = 1 submomento uppāda; jaratā = 49 submomentos ṭhiti; aniccatā = 1 submomento bhaṅga).",
             },
             "mechanics": {
                 "pt": "Por isso um processo sensorial completo de 17 momentos (Pañcadvāra-vīthi) consegue apreender o mesmo objeto físico 'presente' do momento 1 ao 17.",
@@ -344,7 +344,7 @@ def build_cards():
                 "es": "¿Por qué es un error categórico grave clasificar Nibbāna como 'conciencia cósmica' o 'estado cognitivo trascendente'?",
             },
             "answer": {
-                "pt": "Porque conhecer um objeto é característica exclusiva de Citta e Cetasikas (fenômenos condicionados/saṅkhata que duram 1 cittakkhaṇa). Nibbāna carece em absoluto de capacidade de experiência subjetiva ou cognição: ele é exclusivamente o ALVO OBJETIVO (ārammaṇa) conhecido pelos Lokuttara cittas (Magga e Phala).",
+                "pt": "Porque conhecer um objeto é característica exclusiva de Citta e Cetasikas (dhammas condicionados/saṅkhata que duram 1 cittakkhaṇa). Nibbāna carece em absoluto de capacidade de experiência subjetiva ou cognição: ele é exclusivamente o ALVO OBJETIVO (ārammaṇa) conhecido pelos Lokuttara cittas (Magga e Phala).",
                 "en": "Because cognizing an object belongs exclusively to conditioned Citta and Cetasikas (which arise and cease in 1 cittakkhaṇa). Nibbāna utterly lacks subjective experience or cognitive agency: it is strictly the OBJECTIVE REFERENT (ārammaṇa) cognized by Lokuttara cittas (Magga and Phala).",
                 "es": "Porque conocer pertenece exclusivamente a Citta y Cetasikas condicionados. Nibbāna carece en absoluto de experiencia subjetiva o agencia cognitiva: es estrictamente el OBJETO (ārammaṇa) conocido por los Lokuttara cittas.",
             },
@@ -368,7 +368,7 @@ def build_cards():
                 "es": "¿Cómo se distinguen Sopādisesa-nibbānadhātu y Anupādisesa-nibbānadhātu siendo Nibbāna intrínsecamente único?",
             },
             "answer": {
-                "pt": "Nibbāna é uno em sua natureza intrínseca (sabhāva), mas designado duplamente segundo o contexto dos agregados: (1) Sopādisesa-nibbānadhātu (com resíduo de combustíveis/agregados): a extinção total dos kilesas alcançada pelo Arahat ainda vivo; (2) Anupādisesa-nibbānadhātu (sem resíduo): a cessação definitiva dos cinco agregados no Parinibbāna sem futuro renascimento.",
+                "pt": "Nibbāna é uno em sua natureza intrínseca (sabhāva), mas designado duplamente segundo o contexto dos agregados: (1) Sopādisesa-nibbānadhātu (com resíduo de combustíveis/agregados): a extinção total das kilesas alcançada pelo Arahat ainda vivo; (2) Anupādisesa-nibbānadhātu (sem resíduo): a cessação definitiva dos cinco agregados no Parinibbāna sem futuro renascimento.",
                 "en": "Nibbāna is single in intrinsic nature, designated twofold by aggregate-status: (1) Sopādisesa (with residue of aggregates): complete extinction of defilements while the Arahat lives; (2) Anupādisesa (without residue): final cessation of the five aggregates at Parinibbāna with no future rebirth.",
                 "es": "Nibbāna es único en su naturaleza intrínseca, designado doblemente: (1) Sopādisesa (con residuo de agregados en vida del Arahat); (2) Anupādisesa (sin residuo al cesar los cinco agregados en el Parinibbāna).",
             },
@@ -394,7 +394,7 @@ def build_cards():
             "answer": {
                 "pt": "(1) Suññata (Vazio): vazio de avidez, ódio, ilusão e de qualquer 'eu'; (2) Animitta (Sem Sinal): livre dos sinais do condicionado (nascido/impermanente/composto); (3) Appaṇihita (Sem Anseio/Desejo): livre da ânsia (taṇhā) e alcançado pela contemplação de dukkha.",
                 "en": "(1) Suññata (Void): empty of greed, hatred, delusion, and self; (2) Animitta (Signless): free from signs of conditioned formations; (3) Appaṇihita (Desireless): free from craving (taṇhā).",
-                "es": "(1) Suññata (Vacío de impurezas y yo); (2) Animitta (Sin signos de lo condicionado); (3) Appaṇihita (Libre de anhelo/deseo).",
+                "es": "(1) Suññata (Vacío de kilesas y yo); (2) Animitta (Sin signos de lo condicionado); (3) Appaṇihita (Libre de anhelo/deseo).",
             },
             "source": {"as": "VI.32", "cma": "VI §32", "segId": 572},
         },

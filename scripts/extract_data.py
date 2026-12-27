@@ -8,6 +8,7 @@ alem de data/manifest.json com a arvore de navegacao.
 import json
 import re
 import sqlite3
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -265,12 +266,17 @@ def chunk_segments(segments):
             chunks.append(current)
             current = []
         current.append(seg)
-    if current:
-        chunks.append(current)
+    chunks.append(current)
     return chunks
 
 
 def main():
+    missing = [path.name for path, _col in DBS.values() if not path.exists()]
+    if missing:
+        sys.exit(f"Source databases not found in {ROOT}: {', '.join(missing)}")
+    if (ROOT / "data" / "manifest.json").exists() and "--force" not in sys.argv:
+        sys.exit("data/ already holds a corpus with later corrections and books that the databases do not have. "
+                 "Nothing written; --force overwrites it.")
     conns = open_conns()
     manifest = {"groups": {}}
 

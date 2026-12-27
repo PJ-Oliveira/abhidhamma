@@ -42,3 +42,20 @@ describe("reader: variant notes in Spanish", () => {
     expect(hover).toHaveBeenLastCalledWith(expect.any(MouseEvent), "Nota en español");
   });
 });
+
+describe("reader: variant notes in English", () => {
+  it("shows the English note to an English reader, and the other note when there is none", () => {
+    const seg = (extra: Record<string, unknown>) =>
+      ({ id: 1, rend: "bodytext", paranum: "1", pali: 'Text<sup class="var-note" data-note="0">1</sup>', en: "", pt: "Texto", es: "Texto", ...extra }) as any;
+    const hover = vi.fn();
+    for (const [extra, shown] of [
+      [{ notes: ["Nota"], notes_en: ["Note"] }, "Note"],
+      [{ notes: ["Nota"] }, "Nota"],
+    ] as const) {
+      const container = document.createElement("div");
+      renderSegments([seg(extra)], container, { effectiveLang: "en", onNoteHover: hover });
+      container.querySelector<HTMLElement>(".var-note")!.dispatchEvent(new MouseEvent("mouseenter"));
+      expect(hover).toHaveBeenLastCalledWith(expect.any(MouseEvent), shown);
+    }
+  });
+});

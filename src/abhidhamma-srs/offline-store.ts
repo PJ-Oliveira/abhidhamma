@@ -26,7 +26,7 @@ import {
   type MnemonicProgressState,
 } from "../mnemonic-lab/engine.js";
 
-export const APP_OFFLINE_CACHE_NAME = "abhidhamma-cache-v35";
+export const APP_OFFLINE_CACHE_NAME = "abhidhamma-cache-v38";
 /** Permanent user progress cache — never deleted by Service Worker updates. */
 export const VAULT_CACHE_NAME = "abhidhamma-anki-vault-v1";
 export const VAULT_SNAPSHOT_PATH = "/_offline_vault/abhidhamma-anki-progress.json";
@@ -300,7 +300,8 @@ async function readIdbSnapshot(): Promise<{ snapshot: AnkiProgressSnapshot | nul
           resolve({ snapshot: null, hasIdb: true });
         }
       };
-      tx.onerror = () => {
+      // A full disk aborts the transaction without an error event.
+      tx.onabort = tx.onerror = () => {
         db.close();
         resolve({ snapshot: null, hasIdb: true });
       };
@@ -328,7 +329,8 @@ async function writeIdbSnapshot(
         db.close();
         resolve(true);
       };
-      tx.onerror = () => {
+      // A full disk aborts the transaction without an error event.
+      tx.onabort = tx.onerror = () => {
         db.close();
         resolve(false);
       };
@@ -351,7 +353,8 @@ async function clearIdbVault(): Promise<void> {
         db.close();
         resolve();
       };
-      tx.onerror = () => {
+      // A full disk aborts the transaction without an error event.
+      tx.onabort = tx.onerror = () => {
         db.close();
         resolve();
       };
@@ -512,7 +515,6 @@ export async function requestPersistentStorage(): Promise<boolean> {
  * If any individual layer is cleared, the remaining layers automatically rebuild the progress.
  */
 export async function hydrateOfflineVault(nowMs = Date.now()): Promise<HydrateResult> {
-  const localSnap = buildLocalStorageSnapshot([], undefined, nowMs);
   const [idbRes, cacheRes, opfsRes, persistent, deckCached] = await Promise.all([
     readIdbSnapshot(),
     readCacheVaultSnapshot(),
@@ -520,6 +522,9 @@ export async function hydrateOfflineVault(nowMs = Date.now()): Promise<HydrateRe
     requestPersistentStorage(),
     isDeckCachedOffline(),
   ]);
+  // Read last, with no wait before it is written again: an answer given while the other layers were being read
+  // would be overwritten otherwise.
+  const localSnap = buildLocalStorageSnapshot([], undefined, nowMs);
 
   const sources: { name: "localStorage" | "indexedDB" | "cacheAPI" | "opfs"; snap: AnkiProgressSnapshot }[] = [];
   if (hasProgressData(localSnap)) sources.push({ name: "localStorage", snap: localSnap });

@@ -2,12 +2,9 @@ import json
 import re
 import os
 
-files = [
-    "./source-folder/abhidhamma-pitaka-trilingue-site/data/works/the-buddhas-path/texto__0.json",
-    "./source-folder/abhidhamma-pitaka-trilingue-site/data/works/the-buddhas-path/texto__1.json",
-    "./source-folder/abhidhamma-pitaka-trilingue-site/data/works/the-buddhas-path/texto__2.json",
-    "./source-folder/abhidhamma-pitaka-trilingue-site/data/works/the-buddhas-path/texto__3.json"
-]
+# The book files sit next to this script.
+here = os.path.dirname(os.path.abspath(__file__))
+files = [os.path.join(here, f"texto__{n}.json") for n in range(4)]
 
 replacements = [
     (r'\btodos as realidades\b', 'todas as realidades'),

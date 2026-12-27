@@ -71,6 +71,10 @@ afterEach(() => {
   vi.useRealTimers();
 });
 
+/** Without a measured size, as in jsdom, the popover counts as 320 × 200. */
+const unmeasured = () =>
+  Object.defineProperties(popover(), { offsetWidth: { value: 0, configurable: true }, offsetHeight: { value: 0, configurable: true } });
+
 describe('selection.ts: click on a Pāli word', () => {
   it('highlights the word, opens the dictionary panel with the word, fires paliWordSelected and keeps the popover hidden', async () => {
     mount();
@@ -137,7 +141,7 @@ describe('selection.ts: click on a Pāli word', () => {
     expect($('#panel-collapse').textContent).toBe('‹');
   });
 
-  it('uses saved panelW when >= 120 and 280px when nothing is saved', async () => {
+  it('uses the saved panelW, and the width of the stylesheet when nothing is saved', async () => {
     localStorage.setItem('panelW', '333');
     mount();
     await up($('#w1'));
@@ -145,7 +149,7 @@ describe('selection.ts: click on a Pāli word', () => {
     localStorage.clear();
     mount();
     await up($('#w1'));
-    expect(document.documentElement.style.getPropertyValue('--panel-w')).toBe('280px');
+    expect(document.documentElement.style.getPropertyValue('--panel-w')).toBe('');
   });
 
   it('does not touch an already expanded panel width', async () => {
@@ -474,6 +478,7 @@ describe('selection.ts: popover (no dictionary panel in the UI)', () => {
       w === 'dhammā' ? { h: 'dhamma', senses: [{ pos: 'n.', en: 'phenomenon', pt: 'fenômeno', es: 'fenómeno' }] } : null
     );
     mount(NO_DICT());
+    unmeasured();
     const a = textOf('#w1');
     const b = textOf('#w2');
     select(a, 0, b, 6);
@@ -600,6 +605,7 @@ describe('selection.ts: popover (no dictionary panel in the UI)', () => {
       (Range.prototype.getBoundingClientRect = () => ({ left: l, right: r, top: tp, bottom: tp + 10, width: r - l, height: 10 } as DOMRect));
     const open = async () => {
       mount(NO_DICT());
+      unmeasured();
       select(textOf('#w1'), 0, textOf('#w1'), 3);
       await up($('#w1'));
       return popover();
@@ -637,6 +643,8 @@ describe('selection.ts: popover (no dictionary panel in the UI)', () => {
 
     it('falls back to the element rect when Range has no getBoundingClientRect (jsdom)', async () => {
       mount(NO_DICT());
+      unmeasured();
+      vi.spyOn($('#w1'), 'getBoundingClientRect').mockReturnValue({ left: 0, right: 0, top: 0, bottom: 0 } as DOMRect);
       select(textOf('#w1'), 0, textOf('#w1'), 3);
       await up($('#w1'));
       expect(popover().style.left).toBe('14px');
@@ -645,6 +653,7 @@ describe('selection.ts: popover (no dictionary panel in the UI)', () => {
 
     it('click on a word with the popover shown uses the word span rect', async () => {
       mount(NO_DICT());
+      unmeasured();
       vi.spyOn($('#w1'), 'getBoundingClientRect').mockReturnValue({ left: 40, right: 60, top: 300, bottom: 310, width: 20, height: 10 } as DOMRect);
       await up($('#w1'));
       expect($('#w1').classList.contains('pali-word-selected')).toBe(true);
